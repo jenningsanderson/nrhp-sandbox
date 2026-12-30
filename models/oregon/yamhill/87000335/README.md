@@ -32,11 +32,8 @@ quality:
   provisional: false
   footprint_mismatch: footprint-oversize-merged-dayton-block
   gaps_count: null
-  judge_summary: 'Review verdicts: Verdict: Held — HELD footprint 1675m2/64x53m merged Dayton block shared
-    with neighbouring listings vs 60x70ft (390m2) building; needs split/rematch | Verdict: Held after
-    independent review.'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.0/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/87000335.py
 model_file: models/oregon/yamhill/models-by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2.gltf
 index: models/oregon/yamhill/index.yaml
 ---
@@ -47,7 +44,7 @@ index: models/oregon/yamhill/index.yaml
 
 Status **held** — held: Latest Overture footprint b8b16bb9 1675m2 merged Dayton block shared with neighbouring listings vs 60x70ft building (390m2); modelled at text dims for judge but footprint-fit 1.5/5, held pending block split/rematch.. GERS `b8b16bb9-26c6-4c09-9528-859d21f71ba2`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000335.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -227,31 +224,27 @@ footprint-oversize-merged-dayton-block
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Held — HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2) building; needs split/rematch | Verdict: Held after independent review.
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.0/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**87000335 — Commercial Club--Stuckey, S. C., Building, Dayton**
+County: Yamhill | 308 Ferry St., Dayton
+Match: GERS b8b16bb9-26c6-4c09-9528-859d21f71ba2 (previous b8b16bb9-26c6-4c09-9528-859d21f71ba2) distanceM 0.0 areaM2 1674.7 64.2x53.6m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current b8b16bb9 contains 306/308/310 Ferry St point inside but 1675m2/64x53m merged Dayton block shared neighbouring listings vs 390m2 building, no delineated 60x70ft lobe Neighbouring Alder St polygons rejected other block buildings
 
-Verdict: Held — HELD footprint 1675m2/64x53m merged Dayton block shared with neighbouring listings vs 60x70ft (390m2) building; needs split/rematch
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: 2st brick Commercial Club-Stuckey 60x70ft common bond rowlock/soldier cornice title blocks 1911, stringcourse, 4-bay 2nd 1/1 sash transoms, 3-bay 1st two storefronts flanking central arched entry; photo front + plat map
-Model: eave 7.6 m, total 8.4 m, floors 2, roof flat, front azimuth 0, GERS b8b16bb9-26c6-4c09-9528-859d21f71ba2, footprint area 1675 m2, queue height 6.647799491882324, queue floors None, score 77.4. Bespoke features: band(b,3.8,4.15,'trim',0.16); band(b,7.15,7.6,'trim',0.22); awning_front(b,FRONT,3.5,0.92,1.7)
-Iterations: render1 viewed against nomination photo/text. Fix: render1 vs photo (held merged block): storefront awning under-read; deeper awning. Render2 regenerated after fix and viewed.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W; ensemble secondary buildings not in matched footprint noted where applicable
-Files: pipeline/manual/87000335.py; models/oregon/by-gers/b8b16bb9-26c6-4c09-9528-859d21f71ba2/model.gltf + metadata.json; render1, render2, 87000335-REVIEW.md
+Evidence: 2st brick Commercial Club-Stuckey 60x70ft cornice stringcourse 4-bay upper sash 3-bay storefronts arched entry
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000335.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000335.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/87000335-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-### Independent review (separate agent, did not sculpt) — render3
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3, 3.5, 3.5, 3.5, 1.5) mean 3.0. Footprint-fit >=2.5 required to publish.
 
-Verdict: Held after independent review.
+### Gaps
+- HELD footprint-fit 1.5/5 shared merged block
 
-Re-read Section 7 from `conflation/oregon/cache/87000335-Text.pdf` and viewed nomination photos (`conflation/oregon/cache/87000335-Photos.pdf`, first photo pages) and render2 before fixing. Largest discrepancy / fix: HELD confirmed: 1,675m2/64x53m merged Dayton block vs 60x70ft (390m2) building in Section 7. Opening rhythm set to the documented four-bay second storey and awning reduced; still held for split/rematch.
-
-Regenerated from bespoke `pipeline/manual/87000335.py`; render3:
-render3, viewed against the nomination
-photo/text. Overture footprint/GERS roots the model; nomination canonical
-for form. No procedural/generator output. Unseen elevations remain
-undocumented inference as noted above.
+Result: held — Latest Overture footprint b8b16bb9 1675m2 merged Dayton block shared with neighbouring listings vs 60x70ft building (390m2); modelled at text dims for judge but footprint-fit 1.5/5, held pending block split/rematch.

@@ -1,4 +1,4 @@
-"""Footprint-rooted builder for the Oregon held rematch of 2026-12-28 (Clackamas, Jackson, Marion).
+"""Footprint-rooted builder for the Oregon held rematch of 2026-12-28 (Clackamas, Jackson, Lane, Marion, Yamhill).
 Each script holds its own FOOTPRINTS: Overture GERS ID, version and lon/lat outline.
 Each building script is bespoke: form/material/roof/openings from nomination text and photos.
 B.set_poly(i) switches between the footprints of a multi-building listing.
@@ -233,6 +233,9 @@ def volume(b,eave,roof='gable',total=None,mat='wall'):
 def storefront(b,edge,count,h=3.4,w=2.2):
     panels(b,edge,count,0.25,h,w=w,doors={count//2})
     band(b,h,h+0.45,'trim',0.12)
+
+def spire(b,x,y,h0,h,r=1.2,mat='wall'):
+    prism(b,x,y,r,h0,h,mat=mat,n=8); cone(b,x,y,r*1.25,h,h+3.2,mat='roof',n=8)
 
 def finish(b, county):
     """Write the glTF where the county index expects it."""

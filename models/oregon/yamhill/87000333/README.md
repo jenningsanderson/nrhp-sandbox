@@ -30,10 +30,8 @@ quality:
   provisional: false
   footprint_mismatch: footprint-oversize
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: Held — Footprint 207m2/12-19m edges vs nomination 26x32ft
-    (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs rematch | Verdict: held'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/87000333.py
 model_file: models/oregon/yamhill/models-by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68.gltf
 index: models/oregon/yamhill/index.yaml
 ---
@@ -44,7 +42,7 @@ index: models/oregon/yamhill/index.yaml
 
 Status **held** — held: Latest Overture ML footprint afeaa9cc 207m2 vs 26x32ft T-plan house (77m2) merges adjacent mass; exact address identity but footprint-fit 1.5/5, held pending split/redraw.. GERS `afeaa9cc-799f-4de0-9c18-d487d44d3f68`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000333.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -57,43 +55,27 @@ footprint-oversize
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Held — Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs rematch | Verdict: held
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**87000333 — Cain House (Dayton)**
+County: Yamhill | 208 Alder St., Dayton
+Match: GERS afeaa9cc-799f-4de0-9c18-d487d44d3f68 (previous afeaa9cc-799f-4de0-9c18-d487d44d3f68) distanceM 26.4 areaM2 206.8 19.3x22.1m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current afeaa9cc ML 207m2 contains exact 208 Alder St but vs 77m2 cottage merges adjacent mass, no delineated T-plan lobe; NRHP point 26.4m 7ee7a9c8/12f4d3fb exact-address-near rejected neighbours similar oversize
 
-Verdict: Held — Footprint 207m2/12-19m edges vs nomination 26x32ft (7.9x9.8m,77m2) 1st house; oversize/merges adjacent mass, needs rematch
+Evidence: T-plan 1st 26x32ft tongue-groove gable boxed eaves hip porch 4 turned posts 3 bays
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000333.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000333.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/87000333-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, `conflation/oregon/cache/87000333-Text.pdf`, `87000333-Photos.pdf`). Nomination Section 7 text read and photos viewed (pdf->images) before sculpting.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-Evidence: Sec7: T-plan 1st 26x32ft, tongue-groove siding, gable wood shingles boxed eaves, hip-roof front porch 4 turned posts, 3 bays; photo small cottage porch
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3, 3, 3, 3.5, 1.5) mean 2.8. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/87000333.py` rooted on the Overture footprint from
-`conflation/oregon/queue.json` (area 207 m2, GERS `afeaa9cc-799f-4de0-9c18-d487d44d3f68`).
-Eave 3.4 m, total 5.6 m, roof `gable`, floors/opening rows 1.
-Features written in script: porch.
-No generic generator, no photo textures. Unseen elevations use the documented
-bay rhythm and are undocumented inference.
+### Gaps
+- HELD footprint-fit 1.5/5 ML oversize merged
 
-Iterations: render1 viewed against nomination photos/text; largest discrepancy
-was front-edge/render-azimuth choice hiding the principal facade features
-(and, where applicable, roof/feature placement noted in script comments).
-Render2 after fix: render azimuth corrected to principal front elevation,
-feature placement corrected where render1 put it on a long side.
-Renders: render1, render2.
-
-Gaps: Secondary elevations/additions simplified to footprint walls + principal
-roof mass; fine ornament (brackets, cresting, patterned shingles/brick,
-signage) is represented by bands/blocks, not literal detail.
-Held packet excluded from publishable; needs rematch/split before publishing. Separate reviewer follows; render3/independent review not done by sculptor.
-
-Files: script `pipeline/manual/87000333.py`; packet `models/oregon/by-gers/afeaa9cc-799f-4de0-9c18-d487d44d3f68/model.gltf` +
-`metadata.json` (60409 bytes, sha256 8fa923d5620a…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/87000333-Text.pdf`), nomination photos viewed (`87000333-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: held confirmed: footprint long merged mass vs 26x32ft T-plan cottage in photo; azimuth corrected to front porch elevation, porch widened. Regenerated bespoke script (no procedural generator), render3 saved: render3 and viewed against nomination photo.
+Result: held — Latest Overture ML footprint afeaa9cc 207m2 vs 26x32ft T-plan house (77m2) merges adjacent mass; exact address identity but footprint-fit 1.5/5, held pending split/redraw.

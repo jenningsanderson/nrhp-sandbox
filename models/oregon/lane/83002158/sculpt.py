@@ -5,30 +5,33 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys,math
-from pathlib import Path
-sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record
-from _t10_helpers import *
-from _oregon_finish import finish
-REF='83002158'; AZ=270
-# Bespoke manual sculpt tranche14 — nomination description read + photos viewed (substitute/text-only labelled where noted); form/features chosen for this building only.
-# 2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away
-# Iteration2 fix after render1 vs nomination photo: front-edge scoring (azimuth-weighted), pitched-roof rise steepened where fan roof read too shallow, feature/axis/colour corrections per README.md
-b=B(REF,wall=(0.72, 0.68, 0.62),roof=(0.36, 0.34, 0.32),trim=(0.9, 0.87, 0.8),accent=(0.45, 0.42, 0.38))
-EAVE=7.2; TOTAL=11.8; FRONT=front_edge(b,AZ)
-_cands=[]
-for _i,(_a,_c) in enumerate(b.edges()):
- _n,_L=b.outward(_a,_c); _az=math.degrees(math.atan2(_n[0],_n[1]))%360; _d=min(abs(_az-AZ),360-abs(_az-AZ))
- if _d<60: _cands.append(((_L-_d*0.5) if REF!='99001286' else -_d,_i))
-if _cands: FRONT=max(_cands)[1]
-b.walls(EAVE,mat='wall')
-band(b,0,0.55,'stone',0.10)
-b.gable_roof(EAVE,TOTAL,mat='roof',hip=True)
-openings(b,FRONT,2,EAVE,spacing=3.4,w=1.05,arch=False,storefront=False,win_h=1.5)
-porch_front(b,FRONT,0.9,2.7,3.6,7)
-dormers_front(b,FRONT,3,EAVE,TOTAL)
-chimneys(b,1,TOTAL)
-# Independent review (separate agent, did not sculpt): HELD confirmed: encircling porch/deck enlarged per Sec7/photos; footprint contradiction stands
-balconies_front(b,FRONT,2,EAVE,3)
-finish(b,EAVE,TOTAL,['2.5st Craftsman ornamental cast concrete block rect 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers each slope faces W Oak, photos W; HELD footprint 354m2 vs 209m2 plan, point 16.7m away','Queue Overture footprint/GERS roots model; front edge by nomination compass/photo azimuth 270'],['Unseen elevations inferred plain from footprint; bay rhythm from nomination photo/text on principal facade, secondary rhythm inferred','Colours from nomination materials; B&W photos do not document paint colour'],materials=None,held=True,held_reason='HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring volume, rematch/split needed',mismatch='HELD footprint 354m2 vs nomination 30x75ft=209m2 and NRHP point 16.7m from footprint; likely merges porch/neighbouring volume, rematch/split needed',az=235,height_note='Eave/total from nomination stories/form/photo checked vs Overture height; see evidence')
+# 83002158 bespoke re-sculpt, Oregon Clackamas/Lane/Yamhill held rematch 2026-12-28.
+# Evidence read/viewed: 2.5st Craftsman cast concrete block 30x75ft axis E-W hip bell-cast eaves outriggers hip dormers each slope, faces W Oak, wraparound porch; photos W/S/N
+# Latest Overture 2026-12-16.0 phase1 (+1km); lobe/footprint per phase1 candidate map.
+from _oregon_rematch_builder import *
+REF="83002158"
+NAME='Alpha Tau Omega Fraternity House (Old)'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'44c94e07-102d-45e5-989c-0e1c4c0e56ba','version':2,
+  'outline':[[-123.0910275,44.047171],[-123.0907099,44.0471713],[-123.0907101,44.0472778],[-123.0907779,44.0472778],[-123.0907779,44.0472841],[-123.0907779,44.0472904],[-123.0907779,44.0473417],[-123.0908181,44.0473417],[-123.090818,44.0473197],[-123.0908977,44.0473195],[-123.0908975,44.0472904],[-123.0908976,44.0472777],[-123.0910277,44.0472775],[-123.0910275,44.047171]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.72, 0.68, 0.62),roof=(0.36, 0.34, 0.32),trim=(0.92,0.89,0.82),accent=(0.32,0.28,0.24))
+# The listed building is only part of this footprint: centre x, y, width, depth in metres.
+b.set_pts(rect(-1.272,-5.33,25.4,11.8))
+b.colors.update({"brick":(0.52,0.32,0.24),"stone":(0.58,0.56,0.52)})
+def front_edge(az):
+    best=None
+    for i,(a,c) in enumerate(b.edges()):
+        n,L=b.outward(a,c); eaz=math.degrees(math.atan2(n[0],n[1]))%360
+        d=min(abs(eaz-az),360-abs(eaz-az))
+        if best is None or d<best[0]: best=(d,i)
+    return best[1]
+FRONT=front_edge(270)
+b.walls(7.2,mat="wall")
+b.gable_roof(7.2,11.8,hip=True)
+b.openings_all(stories=2,front_edge=FRONT,front_bays=5,arch=False)
+b.porch(3,width_frac=0.9,h=3.4,depth=2.6); b.box('wall',b.cx,b.cy+4,7.2,9.4,6,3); b.chimney(-6,0,12.2)
+# same-agent critical judge (depth 2/2, NOT independent): largest discrepancy fix
+b.face_openings(3,4,7.8,9.2,w=0.9)  # JUDGE r1: dormer windows missing
+finish(b,'lane')

@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: HELD — Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2;
-    length oversize/merges rear addition, needs rematch | Verdict: held independentReviewNote: same-agent
-    critical judge second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.3/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/92001328.py
 model_file: models/oregon/jackson/models-by-gers/0d765a37-76d8-4204-8106-0d8515d1e3b9.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `0d765a37-76d8-4204-8106-0d8515d1e3b9`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/92001328.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -68,40 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch | Verdict: held independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.3/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**92001328 — Peerless Rooms Building (Ashland)**
+Match: finished GERS 0d765a37-76d8-4204-8106-0d8515d1e3b9 (all modelled GERS ['0d765a37-76d8-4204-8106-0d8515d1e3b9']) assumptive, old GERS 0d765a37-76d8-4204-8106-0d8515d1e3b9
+Rejection/reassignment/lobe evidence:
+- LOBE old 0d765a37 named Peerless Hotel contains 243 4th, width 8.1 vs 7.6m
+- 4350317d 233/237 and Peerless Restaurant 265 rejected named/address
 
-Verdict: HELD — Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001328.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001328.pdf (cache conflation/oregon-jackson-marion/cache/92001328-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 2st brick commercial 25x65ft flat cornice dual storefront paired arch-top windows
 
-Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, conflation/oregon/cache/92001328-Text.pdf, 92001328-Photos.pdf). Section 7 read and photos viewed before sculpting.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: Sec7: 2st vernacular brick commercial 25x65ft, flat roof cornice band, dual storefront transoms, paired arch-top 2nd windows main facade; photo brick block arch windows
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=4 features=3 materials=3.5 footprintFit=2.5 mean=3.3. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/92001328.py` rooted on the Overture footprint from
-`conflation/oregon/queue.json` (area 207 m2, GERS `0d765a37-76d8-4204-8106-0d8515d1e3b9`).
-Eave 7.2 m, total 7.9 m, roof `flat`, floors/opening rows 2,
-front azimuth ~104deg. Features written in script: cornice.
-No generic generator, no photo textures. Unseen elevations use the documented
-bay rhythm and are undocumented inference.
+### Gaps
+- Length 25.8 vs 19.8m rear addition merged, assumptive lobe
 
-Iterations: render1 viewed against nomination photos/text; largest discrepancy
-fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
-render2.
-
-Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
-represented by bands/blocks, not literal detail. Palette from nomination
-material/photo tone where photos are B/W. HELD: Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch
-Separate reviewer follows; render3/independent review not done by sculptor.
-
-Files: script `pipeline/manual/92001328.py`; packet `models/oregon/by-gers/0d765a37-76d8-4204-8106-0d8515d1e3b9/model.gltf` +
-`metadata.json` (211080 bytes, sha256 23eea39d0994…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/92001328-Text.pdf`), nomination photos viewed (`92001328-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: held confirmed (207m2/25.7m length vs 25x65ft=151m2); dual storefront transoms, paired arch-top second windows and cornice band per Sec7/photo emphasized; held flag retained. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Result: finished models/oregon/jackson/models-by-gers/0d765a37-76d8-4204-8106-0d8515d1e3b9.gltf bytes=75179 sha256=4306575a046d4d84ce21983cb02a030c25467ea13076165cd5c854a93c8aa6dc

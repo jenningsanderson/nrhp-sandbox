@@ -5,55 +5,24 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys, math
-from pathlib import Path
-sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
-from _oregon_tranche1_helpers import *
-from _oregon_finish import finish
-REF="92001331"; AZ=55
-# INDEPENDENT REVIEW: nomination Text read (Sec.7) + Photos pp.1-20
-# viewed. 90x26ft rectangular hipped volume, rough stucco, dark concrete
-# shingle roof (not tile), E front temple portico w/ arched portal +
-# paired pilasters, window BANDS of 5 sash+transom each classroom (E),
-# no main windows S, six-sided louvered belfry + steep lead roof +
-# 5ft ball/spire. Footprint irregular/oversize w/ NE addition -> HELD.
-b=B(REF, wall=(0.86,0.80,0.68), roof=(0.34,0.30,0.27), trim=(0.92,0.88,0.78), accent=(0.70,0.63,0.52))
-b.walls(1.7,0,"accent")            # daylight basement
-b.walls(5.3,1.7,"wall")            # main story, footprint-rooted
-band(b,5.05,5.45,"trim",0.14)      # cornice/frieze
-b.gable_roof(5.45,8.9,hip=True)    # hipped tile roof
-# window bands on long east/west edges + basement windows
-for idx in (0,16):  # E front classroom window bands (5 sash + transom)
-    panels(b,idx,5,2.6,4.55,w=0.82)
-    panels(b,idx,5,4.62,5.02,w=0.82)   # transom row
-    panels(b,idx,4,0.45,1.3,w=0.85)    # daylight basement
-for idx in (6,13):  # W rear / S end: sparse (S main floor has no windows)
-    panels(b,idx,2,0.45,1.3,w=0.85)
-panels(b,1,2,2.8,4.6,w=0.9)            # N casements
-# front (east) temple portico: tall gable, recessed arch, paired pilasters
-b.box("wall",8.7,0.6,0,5.9,2.8,5.4)
-gable_prism(b,8.7,0.6,3.2,5.8,5.9,7.9,axis="x",gable_mat="wall")
-b.box("door",10.18,0.6,1.1,4.2,0.2,2.0)   # arched portal recess
-b.box("trim",10.2,0.6,4.2,4.85,0.18,1.35) # arch + keystone
-b.box("trim",10.22,0.6,4.85,5.25,0.18,0.4)
-for dy in (-2.35,-1.85,1.85,2.35): b.box("trim",10.0,0.6+dy,0,5.9,0.42,0.42)
-for i in range(4): b.box("accent",10.45+i*0.5,0.6,0,1.1-i*0.28,0.55,4.6)  # wide steps
-# six-sided belfry: louvered arches, steep lead roof, ball + long spire
-b.colors["louver"]=(0.55,0.52,0.46)
-prism(b,0.2,0.8,1.15,7.9,8.5,mat="accent",n=6)
-prism(b,0.2,0.8,0.98,8.5,10.5,mat="louver",n=6)
-prism(b,0.2,0.8,1.22,10.5,10.8,mat="trim",n=6)
-cone(b,0.2,0.8,1.28,10.8,13.1,mat="roof",n=6)
-prism(b,0.2,0.8,0.20,13.1,13.45,mat="accent",n=8)  # ball
-prism(b,0.2,0.8,0.05,13.45,14.3,mat="accent",n=6)  # spire finial
-MATS=[{"kind":"nominationText","cache":f"conflation/oregon/cache/{REF}-Text.pdf","note":"independent review: read Sec.7"},
- {"kind":"nominationPhotos","cache":f"conflation/oregon/cache/{REF}-Photos.pdf","note":"independent review: viewed pp.1-20 (photos 1-10 + captions)"}]
-finish(b,5.45,14.3,
- ["Nomination Sec.7: 90x26ft hipped stucco-concrete volume, dark concrete shingles, gable porches E/W, arched portal+keystone, paired pilasters, 5-window classroom bands+transoms E, no S main windows, six-sided louvered belfry+steep lead roof+5ft ball/spire",
-  "Nomination photos 1/2/6/7 viewed: temple-front portico, grouped window bands, daylight basement, tall narrow belfry with long finial"],
- ["HELD: footprint 367m2 irregular/bbox 21x34m vs documented main 27.4x7.9m (217m2) + porches + NE non-historic addition; oversize/merged additions",
-  "Rear (W) porch enclosure and NE addition massing simplified within footprint roof"],
- materials=MATS,held=True,held_reason="oversize/merged footprint vs documented 90x26ft main volume (porches+NE addition included)",
- mismatch="area 367m2 vs documented main 217m2; bbox 21x34m",az=AZ,
- height_note="Overture heightM 4.64 ~eave; belfry rises 10ft from roof centre + 5ft ball/spire (Sec.7), modelled to 14.3")
+# 92001331 Wagner Creek School, Talent -- MANUAL bespoke re-sculpt, Oregon Jackson/Marion held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text PDF (Section 7) + Photos PDF
+# pages viewed (cache conflation/oregon-jackson-marion/cache/92001331-*.pdf).
+# 90x26ft hipped stucco-concrete, dark shingles, gable porches E/W, arched portal keystone, paired pilasters, 5-window classroom bands E, six-sided louvered belfry steep lead roof ball/spire; photos portal/front
+# Match: LOBE/merged: old d7349ea0 contains exact 8448 Wagner Creek, 367m2 articulated porches+NE addition vs 217m2 main; 6ace8f20 same-address fragment and 0998349e 8394 rejected
+# Latest Overture 2026-12-16.0 via STAC, per-target +1km envelope (phase1.json).
+from _oregon_rematch_builder import *
+REF='92001331'; EAVE=4.8; TOTAL=11.5
+NAME='Wagner Creek School'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'d7349ea0-f2f3-4e85-a6b7-2b26119210fb','version':3,
+  'outline':[[-122.7918044,42.2122933],[-122.7917677,42.2124002],[-122.7919025,42.2124283],[-122.7919155,42.2123801],[-122.7918829,42.2123718],[-122.7918989,42.2123316],[-122.7919729,42.212344],[-122.7919932,42.2122847],[-122.7919167,42.2122718],[-122.7919396,42.2122049],[-122.7919711,42.2122109],[-122.7919767,42.2121945],[-122.792006,42.2121992],[-122.7920265,42.2121432],[-122.791896,42.2121194],[-122.7918814,42.2121585],[-122.7918578,42.212154],[-122.7918225,42.2122571],[-122.7917975,42.2122524],[-122.7917847,42.2122896],[-122.7918044,42.2122933]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.80,0.74,0.64),roof=(0.28,0.27,0.26),trim=(0.90,0.86,0.78))
+volume(b,4.8,'hip',8.0); band(b,0,0.7,'stone',0.1); band(b,4.4,4.85,'trim',0.16)
+panels(b,1,5,1.4,3.9,w=1.25); panels(b,16,3,1.4,3.9,w=1.1,doors={1})
+arch_front(b,16,t=0.5,w=3.4,h0=0.2,h1=4.6)
+# JUDGE r1: belfry enlarged
+spire(b,b.cx,b.cy,6.8,9.8,r=1.7)
+finish(b,'jackson')

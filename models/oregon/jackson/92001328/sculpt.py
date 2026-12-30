@@ -5,32 +5,22 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys,math
-from pathlib import Path
-sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2,front_edge,barrel
-from _oregon_review_helpers import gablet,arch_front
-from _oregon_finish import finish
-REF='92001328'
-# Peerless Rooms Building, Ashland — bespoke manual sculpt, tranche22
-# Evidence read/viewed: Sec7: 2st vernacular brick commercial 25x65ft, flat roof cornice band, dual storefront transoms, paired arch-top 2nd windows main facade; photo brick block arch windows
-b=B(REF,wall=(0.55, 0.32, 0.24),roof=(0.38, 0.36, 0.34),trim=(0.92, 0.9, 0.84),accent=(0.2, 0.32, 0.26))
-EAVE=7.2; TOTAL=7.9; FLOORS=2
-FRONT=front_edge(b,104)  # principal facade azimuth ~104deg per nomination/photo
-_a,_c=b.edges()[FRONT]; _d=[_c[0]-_a[0],_c[1]-_a[1]]; _l=math.hypot(*_d) or 1; _d=[_d[0]/_l,_d[1]/_l]
-AXIS=_d if 'par'=='par' else [-_d[1],_d[0]]
-b.colors['brick']=(0.55,0.32,0.24)
-b.walls(EAVE,mat='wall')
-flat_roof2(b,EAVE)
-openings(b,FRONT,FLOORS,EAVE,spacing=3.2,w=1.0,arch=True,storefront=True,win_h=min(1.55,EAVE/FLOORS*0.55))
-band(b,EAVE-0.38,EAVE,'trim',0.16)
-# Independent review fix (separate reviewer, did not sculpt): held confirmed (207m2/25.7m length vs 25x65ft=151m2); dual storefront transoms, paired arch-top second windows and cornice band per Sec7/photo emphasized; held flag retained
-_a,_c=b.edges()[FRONT]; _n,_L=b.outward(_a,_c); _yaw=math.atan2(_c[1]-_a[1],_c[0]-_a[0])
-def _fp(_t,_off=0): return (_a[0]+(_c[0]-_a[0])*_t+_n[0]*_off,_a[1]+(_c[1]-_a[1])*_t+_n[1]*_off)
-band(b,3.35,3.75,'accent',0.16); band(b,EAVE-0.7,EAVE-0.35,'trim',0.18)
-for _t in (0.28,0.72):
- _x,_y=_fp(_t,0.34); b.box('glass',_x,_y,4.35,6.55,1.7,0.12,yaw=_yaw); b.box('trim',_x,_y,5.35,6.55,0.14,0.14,yaw=_yaw)
-AZ=(180-104-35)%360  # oblique principal-front render azimuth
-finish(b,EAVE,TOTAL,['Sec7: 2st vernacular brick commercial 25x65ft, flat roof cornice band, dual storefront transoms, paired arch-top 2nd windows main facade; photo brick block arch windows','Queue footprint 207m2 height 7.246707439422607 score 61.7 front azimuth ~104'],['Unseen elevations use documented bay rhythm, undocumented inference; fine ornament represented by bands/blocks; palette from nomination material/photo tone where B/W', 'HELD: Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch'],materials=None,held=True,held_reason='Footprint 207m2 rect 25.7x8m vs nomination 25x65ft=151m2; length oversize/merges rear addition, needs rematch',mismatch='footprint-oversize',az=AZ,height_note='Eave/total from nomination stories/form + Overture height check; see evidence')
+# 92001328 Peerless Rooms Building, Ashland -- MANUAL bespoke re-sculpt, Oregon Jackson/Marion held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text PDF (Section 7) + Photos PDF
+# pages viewed (cache conflation/oregon-jackson-marion/cache/92001328-*.pdf).
+# 2st vernacular brick commercial 25x65ft, flat roof cornice band, dual storefront transoms, paired arch-top 2nd windows; historic photo
+# Match: LOBE/merged: old 0d765a37 named Peerless Hotel contains 243 4th, width 8.1m vs 7.6m, length 25.8m vs 19.8m rear addition merged; 4350317d 233/237 and 65fdf406 Peerless Restaurant 265 rejected
+# Latest Overture 2026-12-16.0 via STAC, per-target +1km envelope (phase1.json).
+from _oregon_rematch_builder import *
+REF='92001328'; EAVE=7.8; TOTAL=8.1
+NAME='Peerless Rooms Building'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'0d765a37-76d8-4204-8106-0d8515d1e3b9','version':3,
+  'outline':[[-122.7078669,42.1976119],[-122.7078908,42.1975416],[-122.7075882,42.197485],[-122.7075642,42.1975553],[-122.7078669,42.1976119]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.56,0.33,0.25),roof=(0.31,0.29,0.27),trim=(0.82,0.76,0.66))
+volume(b,7.8,'flat'); band(b,3.7,4.0,'trim',0.14); band(b,7.3,7.95,'trim',0.22)
+storefront(b,2,2,h=3.4,w=2.0); panels(b,2,4,4.7,7.0,w=0.95,arch=True)
+panels(b,1,6,4.7,7.0,w=0.95,arch=True); panels(b,3,6,4.7,7.0,w=0.95)
+finish(b,'jackson')

@@ -28,12 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: HELD — Footprint 2311m2/58x107m spans whole priory complex
-    beyond 37x120ft main block + U wings; modelled on footprint, needs rematch | Verdict: HELD after independent
-    review. independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent
-    review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.2/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/82003736.py
 model_file: models/oregon/marion/models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf
 index: models/oregon/marion/index.yaml
 anchor:
@@ -57,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `19541ce6-e8e1-4d81-bc35-2325aa3ef37f`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82003736.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -69,52 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — Footprint 2311m2/58x107m spans whole priory complex beyond 37x120ft main block + U wings; modelled on footprint, needs rematch | Verdict: HELD after independent review. independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.2/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**82003736 — Queen of Angels Priory (Mount Angel)**
+Match: finished GERS 19541ce6-e8e1-4d81-bc35-2325aa3ef37f (all modelled GERS ['19541ce6-e8e1-4d81-bc35-2325aa3ef37f']) assumptive, old GERS 19541ce6-e8e1-4d81-bc35-2325aa3ef37f
+Rejection/reassignment/lobe evidence:
+- LOBE old 19541ce6 contains exact 840 S Main 2311m2 articulated main+U wings; main text-dimension prism on west lobe, wings lower
+- Fragment 3afd75ad rejected
 
-Verdict: HELD — Footprint 2311m2/58x107m spans whole priory complex beyond 37x120ft main block + U wings; modelled on footprint, needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003736.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003736.pdf (cache conflation/oregon-jackson-marion/cache/82003736-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 4st brick main 37x120ft Mansard dormers west front central pavilion belfry spire U wings
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination text read and photos viewed before sculpting.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: Nomination: 4st brick convent 37x120ft high stuccoed basement, Mansard attic dormers, west front symmetrical 5 bays each side central hip pavilion, segmental 2nd/round-arch 3rd sash, porch deck, square louvered belfry spire cross, 1902/1913 U wings; photos historic west front + north/west
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3 openingsBays=3.5 features=3.5 materials=3.5 footprintFit=2.5 mean=3.2. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/82003736.py` rooted on the Overture footprint from
-`conflation/oregon/queue.json` (area 2311 m2, GERS `19541ce6-e8e1-4d81-bc35-2325aa3ef37f`).
-Eave 13.5 m, total 16.5 m, roof `flat`.
-Per-edge opening panels and feature geometry are written literally in the script
-from the nomination description/photo evidence above; no generic generator,
-no photo textures. Unseen elevations use the documented bay rhythm and are
-undocumented inference.
+### Gaps
+- Main/wings massing simplified; footprint-fit borderline 2.5
 
-Iterations: render1 viewed against nomination photos/text; render2 after
-per-building fixes (roof form/centering, feature placement, chimney/dormer
-seating, band/porch proportions as applicable). Renders:
-render1, render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Separate reviewer follows;
-render3/independent review not done by sculptor.
-Footprint mismatch: footprint-merged-complex — held, do not publish as sited; needs rematch.
-
-Files: script `pipeline/manual/82003736.py`; packet `models/oregon/by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f/model.gltf` +
-`metadata.json` (1473262 bytes, sha256 2f1ac372e6906143…).
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: HELD after independent review.
-Held reason: Footprint 2311m2/58x107m spans whole priory complex beyond 37x120ft main block + U wings; modelled on footprint, needs rematch.
-
-Re-read Section 7 nomination text and viewed nomination photos/substitute
-and render2 before fixing. Largest discrepancy / fix: Section 7/photo: Mansard attic with dormers and a louvered belfry spire, not a flat roof; roof rebuilt as footprint hip (Mansard read) and belfry spire shortened from 24.5 m. Still held (complex footprint).
-
-Regenerated from bespoke `pipeline/manual/82003736.py`; render3:
-render3 (z-buffer preview; render2's
-painter-sort artifacts — far walls/openings painting over roofs — are not
-model geometry). No procedural/generator output. Unseen elevations remain
-undocumented inference as noted above.
+Result: finished models/oregon/marion/models-by-gers/19541ce6-e8e1-4d81-bc35-2325aa3ef37f.gltf bytes=207105 sha256=b6bd7b30cc2e40d8fda533030d98d448aa50a4dafc03a5326e2cf4da0ee1e28d

@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 # --- migrated layout: repo-root-relative paths (models/<state>/<county>/<ref>/sculpt.py) ---
 import sys as _sys
 from pathlib import Path as _Path
@@ -6,33 +5,32 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-# 91000043 Corning Court Ensemble, Medford -- MANUAL bespoke, tranche 15.
-# Evidence read/viewed: Corning Court ensemble 5 houses 1906-26 Colonial/Mission; modelled one gabled house with dormers/porch from photos.
-# Footprint-rooted on Overture GERS 24cb05d4-1b20-43ef-9039-c8deaad4fa8d (queue area 486 m2, height None, floors None, score 78.5).
-import sys,math; sys.path.insert(0, str(_REPO / 'pipeline/manual'))
-from _oregon_builder import B
-from _t10_helpers import *
-from _oregon_tranche1_helpers import band
-from _oregon_finish import finish
-REF='91000043'; AZ=180; EAVE=5.2; TOTAL=8.2; FLOORS=2
-b=B(REF,wall=(0.8, 0.76, 0.68),roof=(0.36, 0.33, 0.3),trim=(0.92, 0.9, 0.84),accent=(0.36, 0.32, 0.28))
-FRONT=front_edge(b,AZ)
-# longest edge facing within 60deg of AZ (segmented facade fix)
-cands=[]
-for i,(a,c) in enumerate(b.edges()):
- L=math.hypot(c[0]-a[0],c[1]-a[1]); n,_=b.outward(a,c); eaz=math.degrees(math.atan2(n[0],n[1]))%360
- d=min(abs(eaz-AZ),360-abs(eaz-AZ))
- if d<60 and L>2.5: cands.append((L,i))
-if cands: FRONT=max(cands)[1]
-a,c=b.edges()[FRONT]; NORM,_=b.outward(a,c); _L=math.hypot(c[0]-a[0],c[1]-a[1]); EDGE_DIR=[(c[0]-a[0])/_L,(c[1]-a[1])/_L]
-b.walls(EAVE)
-band(b,0,0.45,'stone',0.1)
-b.gable_roof(EAVE,TOTAL,axis=EDGE_DIR)
-openings(b,FRONT,FLOORS,EAVE,spacing=3.2,w=1.05,arch=False,storefront=False,win_h=1.55)
-porch_front(b,FRONT,0.8,2.0,3.2,5)
-dormers_front(b,FRONT,2,EAVE,TOTAL)
-chimneys(b,1,TOTAL)
-# independent review fix: held confirmed (5-house ensemble merged footprint); gable pediment added to held model
-pediment_front(b,FRONT,EAVE,TOTAL-0.5,0.5,0.7)
-# render1 fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer
-finish(b,EAVE,TOTAL,evidence='Corning Court ensemble 5 houses 1906-26 Colonial/Mission; modelled one gabled house with dormers/porch from photos',gaps='unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable',held=True,held_reason='HELD ensemble footprint 486m2/20x36m merges multiple of 5 houses; one volume cannot represent ensemble, needs split/rematch',mismatch='ensemble-merged-houses',materials=None,az=(215-AZ)%360,height_note='eave/total from nomination stories/form + photo, checked vs queue height None')
+# 91000043 Corning Court Ensemble, Medford -- MANUAL bespoke re-sculpt, Oregon Jackson/Marion held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text PDF (Section 7) + Photos PDF
+# pages viewed (cache conflation/oregon-jackson-marion/cache/91000043-*.pdf).
+# Planned residential ensemble, 8 lots, Colonial Revival/Bungalow/English Cottage/Mission, weatherboard/shingle/stucco, matching setbacks; photos court views
+# Match: ENSEMBLE attempt: old 24cb05d4 articulated (5/11 Corning+820 E Main) + 11/6/15/16 Corning polygons; 8-lot identity vs 5 polygons, old merges several houses - judge fit
+# Latest Overture 2026-12-16.0 via STAC, per-target +1km envelope (phase1.json).
+from _oregon_rematch_builder import *
+REF='91000043'; EAVE=5.6; TOTAL=8.8
+NAME='Corning Court Ensemble'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'24cb05d4-1b20-43ef-9039-c8deaad4fa8d','version':1,
+  'outline':[[-122.8643756,42.327703],[-122.8643758,42.3277412],[-122.864477,42.3277409],[-122.8644771,42.3277518],[-122.8644924,42.3277517],[-122.8645057,42.3277517],[-122.8645221,42.3277516],[-122.864522,42.3277285],[-122.8646054,42.3277282],[-122.8646052,42.3277012],[-122.8645956,42.3277012],[-122.8645952,42.3276406],[-122.8645249,42.3276408],[-122.8645249,42.3276226],[-122.8644369,42.3276228],[-122.8644367,42.3275983],[-122.8644728,42.3275982],[-122.8644726,42.3275735],[-122.8645993,42.3275741],[-122.8645991,42.3275406],[-122.8645989,42.3275018],[-122.8645986,42.3274391],[-122.8645359,42.3274384],[-122.8645358,42.3274236],[-122.8644463,42.3274239],[-122.8644464,42.3274521],[-122.8644412,42.3274521],[-122.8644096,42.3274522],[-122.8644094,42.3274955],[-122.8644403,42.327496],[-122.8644417,42.3275501],[-122.8643738,42.3275503],[-122.864374,42.3275944],[-122.8643617,42.3275944],[-122.864362,42.3276488],[-122.8643984,42.3276487],[-122.8643983,42.3276357],[-122.8644114,42.3276356],[-122.8644115,42.3276496],[-122.8644116,42.3276788],[-122.8643918,42.3276789],[-122.8643919,42.3277006],[-122.8643755,42.3277006],[-122.8643756,42.327703]]},
+ {'gersId':'59837076-1ee8-4c63-96d6-53f9c721e687','version':2,
+  'outline':[[-122.8643777,42.3273558],[-122.8643794,42.3274107],[-122.8643796,42.3274166],[-122.864462,42.3274151],[-122.8644611,42.3273882],[-122.8644973,42.3273876],[-122.8645436,42.3273694],[-122.8645432,42.327358],[-122.8645427,42.3273409],[-122.8645832,42.3273402],[-122.8645829,42.327332],[-122.8645805,42.3272556],[-122.8644958,42.3272571],[-122.8644964,42.3272763],[-122.8643979,42.327278],[-122.8643981,42.3272826],[-122.8643754,42.327283],[-122.8643777,42.3273558]]},
+ {'gersId':'ae5528f4-7cb2-452b-99d0-25863e21534c','version':2,
+  'outline':[[-122.8650221,42.3275517],[-122.8650222,42.3275715],[-122.8650223,42.3275763],[-122.8651209,42.3275759],[-122.865121,42.3275805],[-122.8651906,42.3275802],[-122.8651906,42.3275794],[-122.8651903,42.3275403],[-122.8651903,42.3275294],[-122.8652313,42.3275289],[-122.8652329,42.3274373],[-122.8651688,42.3274396],[-122.8651681,42.3274227],[-122.8650252,42.3274237],[-122.8650242,42.32753],[-122.865076,42.3275298],[-122.8650762,42.3275515],[-122.8650221,42.3275517]]},
+ {'gersId':'08ee4d3c-05cf-4e4e-bb53-2202a3eeb473','version':2,
+  'outline':[[-122.8650369,42.3272853],[-122.865038,42.327399],[-122.8650982,42.3273987],[-122.8650981,42.3273912],[-122.8651255,42.3273911],[-122.8651252,42.3273537],[-122.8651535,42.3273536],[-122.8651531,42.3273139],[-122.865153,42.3272959],[-122.8651714,42.3272958],[-122.865171,42.327251],[-122.8651667,42.327251],[-122.8651664,42.3272292],[-122.8651599,42.3272292],[-122.8651004,42.3272296],[-122.8651006,42.3272498],[-122.8650917,42.3272498],[-122.8650921,42.327285],[-122.8650369,42.3272853]]},
+ {'gersId':'893c3005-5344-4abd-97f6-c1720535e113','version':2,
+  'outline':[[-122.8650031,42.3271145],[-122.8650033,42.3271331],[-122.8650035,42.3271508],[-122.8650045,42.3272239],[-122.8651606,42.3272228],[-122.8651958,42.3272225],[-122.8651957,42.3272174],[-122.8651944,42.3271131],[-122.8650031,42.3271145]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.80,0.74,0.64),roof=(0.38,0.34,0.30),trim=(0.92,0.89,0.82))
+styles=[('gable',5.6,8.6),('hip',5.2,7.8),('gable',5.8,8.8),('hip',5.0,7.4),('gable',5.4,8.2)]
+for i,(rk,ev,tot) in enumerate(styles):
+ b.set_poly(i); volume(b,ev,rk,tot); band(b,0,0.45,'stone',0.07)
+ fe=b.longest_edge(); panels(b,fe,4,0.9,2.6,w=0.95,doors={1}); panels(b,fe,3,3.6,5.0,w=0.9)
+ porch_cols(b,fe,width_frac=0.55,h=2.9,depth=1.7,ncols=3)
+finish(b,'jackson')

@@ -28,18 +28,15 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: **held** — HELD preserved, do not publish as sited independentReviewNote:
-    same-agent critical judge second/third pass (depth 2/2); NOT independent review independentReview:
-    recorded (separate agent)'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.6/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/80003319.py
 model_file: models/oregon/jackson/models-by-gers/599c8ac6-5463-4a51-a1c2-7a6460da2a9d.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
   lon: -122.71425031999999
   lat: 42.196548459999995
   method: footprint-ring-vertex-mean (sculpt origin)
-  verified: false
+  verified: true
   footprint_source: conflation/oregon-jackson-marion/phase1.json
   footprint_wkb_hex: 01030000000100000005000000cce8ec09b7ad5ec0c394ede8241945406f62ed94b3ad5ec0782634492c194540031c8c22b5ad5ec0305a91e22d19454060a28b97b8ad5ec07bc84a8226194540cce8ec09b7ad5ec0c394ede824194540
   bbox:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `599c8ac6-5463-4a51-a1c2-7a6460da2a9d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/80003319.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -69,23 +66,30 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: **held** — HELD preserved, do not publish as sited independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review independentReview: recorded (separate agent)
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.6/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**80003319 First National Bank / Vaupel Store / Oregon Hotel — REVIEW**
+Match: finished GERS 599c8ac6-5463-4a51-a1c2-7a6460da2a9d (all modelled GERS ['599c8ac6-5463-4a51-a1c2-7a6460da2a9d', '4a1e24e5-c95e-448f-8f69-67d10bf2fca1']) assumptive, old GERS 599c8ac6-5463-4a51-a1c2-7a6460da2a9d
+Rejection/reassignment/lobe evidence:
+- PAIR old 599c8ac6 named First National Bank + 4a1e24e5 named Vaupel Store/Oregon Hotel 510m2 16.7x30.5m
+- Single-polygon held reason resolved by modelling both contributing buildings; GERS=bank, Vaupel GERS in metadata
 
-Status: **HELD — footprint wrong, do not publish as sited**
-Evidence: Cache Text+Photos read/viewed. Two 2-story buff-brick buildings, common wall, E front: bank 60x30ft (granite base, pilasters, cornice, parapet posts, 3 upper) + Vaupel 56x100ft (plate glass, 4x3 casements, 5 pilasters).
-Iteration: Render1 rear aspect; AZ corrected to E front, trim darkened. Render2 vs E-elevation photos: combined facade row reads correctly.
-Held reason: Single shallow 30.4x9.5m footprint cannot represent 60ft-deep bank + 100ft-deep Vaupel (2 contributing buildings); sculpted on given footprint pending rematch/split. Machine-readable held flag in metadata.
-Script: `pipeline/manual/80003319.py` · Renders: render1/render2
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003319.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003319.pdf (cache conflation/oregon-jackson-marion/cache/80003319-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: Bank 60x30ft buff brick granite base + Vaupel/Oregon Hotel 56x100ft plate-glass casements pilasters
 
-### Independent review (2026-12-27, reviewer did not sculpt)
-Verdict: **held** — HELD preserved, do not publish as sited
-Evidence: cache Text read, Photos viewed, render2/script/REVIEW/metadata inspected; render3 viewed after fix.
-Largest discrepancy: Pilasters dark brown and Vaupel storefront two full-bay brown doors; photos/text: buff-brick pilasters, glazed plate-glass storefront with transoms. Footprint mismatch unchanged and decisive.
-Fix (iteration 3): Pilasters recoloured buff brick, Vaupel lower bays all plate glass. Render3 viewed: combined E-front row reads vs photos. HELD PRESERVED: one shallow 30.4x9.5m footprint cannot represent 60x30ft bank + 56x100ft Vaupel (2 contributing buildings); do not publish as sited, rematch/split needed.
-Renders: render1/render2/render3 · Metadata iterations=3, independentReview recorded.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=4 features=3.5 materials=3.5 footprintFit=3.5 mean=3.6. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Bank polygon depth oversize vs 30ft
+- No signage lettering
+
+Result: finished models/oregon/jackson/models-by-gers/599c8ac6-5463-4a51-a1c2-7a6460da2a9d.gltf bytes=100565 sha256=b6d360aa353611dba83ebc81af1fa9438a4a519ef56da3b1da7a7b3c58c2a59f

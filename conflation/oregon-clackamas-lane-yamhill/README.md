@@ -10,7 +10,7 @@ nomination Text+Photos PDFs cache-first sequential in `cache/` (72001082
 companion also fetched), text read + photo sheets viewed
 (`pages/*-thumb.png`; 14000180/100002598 photos embedded in Text PDF,
 Photos PDF not digitized/stub, labelled). Bespoke re-sculpt per ref
-(`<ref>.py` + `_cly_builder.py`), render1 + same-agent critical judge fix +
+(now `models/oregon/<county>/<ref>/sculpt.py`), render1 + same-agent critical judge fix +
 render2 (`renders/`), judge labelled same-agent (depth 2/2, NOT independent),
 footprint-fit >=2.5 publish else held. Only clackamas/lane/yamhill
 `index.yaml` + their `models-by-gers/` edited. No manifest/site touched,

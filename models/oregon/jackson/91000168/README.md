@@ -34,9 +34,8 @@ quality:
     office lobe not delineated in latest Overture 2026-12-16.0, sculpted complex held footprint-fit 2/5
     pending split/rematch.
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: held | Verdict: held'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.9/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/91000168.py
 model_file: models/oregon/jackson/models-by-gers/0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5.gltf
 index: models/oregon/jackson/index.yaml
 ---
@@ -47,7 +46,7 @@ index: models/oregon/jackson/index.yaml
 
 Status **held** — held: Footprint 0cec70ea 522m2 cross merges ranger office+residence/other station buildings; office lobe not delineated in latest Overture 2026-12-16.0, sculpted complex held footprint-fit 2/5 pending split/rematch.. GERS `0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000168.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -59,25 +58,29 @@ Footprint 0cec70ea 522m2 cross merges ranger office+residence/other station buil
 
 ## Judge / review summary
 
-Review verdicts: Verdict: held | Verdict: held
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.9/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**91000168 — Star Ranger Station, Ruch**
+Match: held GERS 0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5 (all modelled GERS ['0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5']) assumptive, old GERS 0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5
+Rejection/reassignment/lobe evidence:
+- LOBE attempt old 0cec70ea named Star Ranger Station contains exact 6941 Upper Applegate 522m2 cross
+- Long a4ad1f95 polygon rejected; office lobe within cross not delineated
 
-Verdict: held
-Source: NPS nomination Text+Photos PDFs (cache-first, sequential fetch), Section 7 description read and photos viewed
-Evidence: 1st wood-frame ranger office,shiplap,medium wood-shingle gable,projecting centre gable porch timber posts,6/1 sash; residence/garage in station complex,photo office
-Model: eave 3.6 m, total 6.6 m; GERS 0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5; Overture footprint area 522 m2, queue height 4.70652961730957, floors None, match score 58.6. Bespoke script pipeline/manual/91000168.py (footprint-rooted, no generic generator, no photo textures).
-Iterations: render1 reviewed against nomination photo/text — largest discrepancies were render azimuth hiding principal facade/portico/tower, roof ridge conflated with tower/cupola total on landmark buildings, and landmark features too small/hidden. Render2 fixes: facade-azimuth render, roof ridge separated from tower/cupola total where applicable, belfry/dome/gallery features raised/enlarged, window height increased on tall civic facades where noted in script.
-Held: HELD footprint 27x37m cross merges office+residence/other station buildings; one gabled volume misrepresents separate buildings
-Gaps: unseen elevations inferred plain from footprint; secondary bay rhythm inferred; colours from nomination materials (most photos B&W, paint colour not documented). Separate reviewer follows.
-Files: pipeline/manual/91000168.py; models/oregon/by-gers/0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5/model.gltf; models/oregon/by-gers/0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5/metadata.json; render1; render2; 91000168-REVIEW.md
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000168.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000168.pdf (cache conflation/oregon-jackson-marion/cache/91000168-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 1st wood-frame ranger office shiplap gable centre porch timber posts 6/1 sash; residence/garage complex
 
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read and nomination photos viewed; render2 compared side-by-side with photo.
-Largest discrepancy fix: held confirmed (office+residence/other buildings merged in cross footprint); projecting centre gable porch enlarged per office photo/Sec7. Regenerated bespoke script (no procedural generator), render3 saved: render3.
-Held reason: HELD footprint 27x37m cross merges office+residence/other station buildings; one gabled volume misrepresents separate buildings
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3 openingsBays=3 features=3 materials=3.5 footprintFit=2 mean=2.9. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- HELD footprint-fit 2/5: office vs residence/garage lobes unestablished
+
+Result: held models/oregon/jackson/models-by-gers/0cec70ea-cc1f-45b0-8b50-4fc5c8407fe5.gltf bytes=34121 sha256=521d3090edf8926f83152c31a9f82dd654398c58aca8ba6fe2f031a1b7305961 — Footprint 0cec70ea 522m2 cross merges ranger office+residence/other station buildings; office lobe not delineated in latest Overture 2026-12-16.0, sculpted complex held footprint-fit 2/5 pending split/rematch.
