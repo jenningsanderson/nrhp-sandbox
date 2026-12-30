@@ -106,9 +106,8 @@ IDs, area, height, subtype/class, and representative lon/lat.
   are provisional, mostly low-confidence proximity matches. They should be
   modeled only with the provisional label visible, per `AGENTS.md`.
 - **Non-OSM matches are real matches.** 88 Oregon and 119 Montana matched
-  footprints have no OSM source, mostly Microsoft ML Buildings. For the
-  national map they still count as footprint matches; for OSM improvement
-  they are a mapping queue: add/verify the building in OSM.
+  footprints have no OSM source, mostly Microsoft ML Buildings. They still
+  count as footprint matches.
 - **Unmatched does not mean demolished.** NPS `IS_EXTANT` is mostly
   “Unknown” in these extracts. Unmatched can mean missing footprint, offset
   NRHP point, descriptive address, rural/farmstead complex, structure without
@@ -133,7 +132,7 @@ Next steps, in order:
 4. Only then scale the same pipeline nationally, state by state, with
    per-state match reports like this one.
 
-## NRHP database, footprints, IDs, and OSM precedent
+## NRHP database, footprints, and IDs
 
 The NRHP database is not one table. The working pieces are: NRIS (National
 Register Information System) structured records; NPGallery nomination/photo
@@ -157,12 +156,3 @@ to but not always the certification/listing year. Request-type prefixes
 public reference number. GIS also carries internal GUIDs (cultural resource
 GUID, location GUID, NARA catalog ID); use the reference number as the join
 key and preserve GUIDs only as provenance.
-
-OSM precedent: yes. `ref:nrhp=*` is documented and in use, with
-`heritage=2` and `heritage:operator=nrhp`; useful companions include
-`nrhp:inscription_date=*`, `nrhp:criteria=*`, `heritage:website=*`, and
-`wikidata=*`. Taginfo counts found in search results were roughly 15.8k
-objects, far below the ~69k individually listed buildings, so most matched
-buildings probably lack the tag. Bulk-adding IDs is an OSM import/editing
-question: only high-confidence, reviewed matches should be proposed, with
-community discussion for any automated edit.
