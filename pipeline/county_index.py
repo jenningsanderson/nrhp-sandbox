@@ -23,6 +23,20 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 STATES = sorted(p.name for p in (ROOT / "models").iterdir() if p.is_dir()) if (ROOT / "models").exists() else []
 
+# What stops a footprint from fitting its building: the allowed values of `footprintProblem`.
+FOOTPRINT_PROBLEMS = {
+    "none": "the footprint fits, or is close enough to build on",
+    "too-big": "it also covers something else, or is much larger than the building",
+    "too-small": "it covers only part of the building",
+    "wrong-shape": "its size, shape or direction contradicts the nomination",
+    "wrong-building": "it belongs to a different building",
+    "unsure-match": "we can't tell whether it is this building",
+    "one-of-several": "the listing has several buildings and this is only one of them",
+    "missing": "Overture has no footprint for the building",
+    "demolished": "the building no longer exists",
+    "unchecked": "nobody has recorded whether it fits (older entries only)",
+}
+
 def load_indexes(state):
     for idx in sorted((ROOT / "models" / state).glob("*/index.yaml")):
         yield idx, yaml.safe_load(open(idx))
@@ -42,6 +56,8 @@ def validate():
                 assert (e["gersId"] == gers or (e["gersId"] is None and gers.startswith("unmatched-"))) and e["status"] in ("finished", "held", "queued", "unmatched")
                 # legacy publishable flag mirrors finished; shipping is
                 # ship-everything-with-quality, see INDEX_SCHEMA.md
+                if e["status"] in ("finished", "held") and e.get("footprintProblem") not in FOOTPRINT_PROBLEMS:
+                    print("BAD footprintProblem", idx, gers, e.get("footprintProblem")); ok = False
                 if e["status"] == "finished": finished += 1; pub_refs += len(e["nrhpRefs"])
                 elif e["status"] == "held": held += 1
                 else: queued += 1

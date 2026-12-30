@@ -25,33 +25,16 @@ REGISTER = ("https://mapservices.nps.gov/arcgis/rest/services/cultural_resources
 NEAR_M = 50     # Register points are often this far off
 SEARCH_M = 150
 
-# Our notes on why a footprint doesn't fit, sorted into what a mapper would see. First match wins.
-PROBLEMS = [
-    ("another building", r"named '|wrong building|successor"),
-    ("too small", r"fragment|undersized|far too small|too small for|covers only|only part of|only one of|main block only|slice of|/partial"),
-    ("too big", r"merg|oversize|over-?extent|far larger|block-scale|whole block|cannot contain|covers "),
-    ("wrong shape", r"clearly wrong|wrong|rematch|contradict"),
-]
-# Notes on finished models are often graded; only the serious ones need a mapper.
-FINE = re.compile(r"^\W*(minor|moderate|partial:|none\b)|:\s*good\b|\b(used|followed) as-is\b|consistent with|not held", re.I)
-WHAT = {
-    "another building": "The outline we matched seems to be a different building.",
-    "too small": "The outline seems to cover only part of the building.",
-    "too big": "The outline seems to cover more than this building, such as a neighbour, garage or addition.",
-    "wrong shape": "The outline doesn't fit the building described in the nomination.",
+# What to tell a mapper, by the index's footprintProblem. The other values aren't mapping jobs.
+REDRAW = {
+    "too-big": "The outline seems to cover more than this building, such as a neighbour, garage or addition.",
+    "too-small": "The outline seems to cover only part of the building.",
+    "wrong-shape": "The outline doesn't fit the building described in the nomination.",
 }
-NO_FOOTPRINT = re.compile(r"no defensible footprint|no footprint for|0 buildings in|only footprint", re.I)
-
-
-def problem(note, name=""):
-    """What's wrong with a footprint according to our note, or None if it fits or the note is about something else."""
-    if not note or FINE.search(note): return None
-    found = next((kind for kind, words in PROBLEMS if re.search(words, note, re.I)), None)
-    if found == "another building":  # the outline may simply carry this building's own name
-        words = lambda text: {w for w in re.findall(r"[a-z]{4,}", text.lower())} - {"building", "house", "school", "church", "hall", "county"}
-        named = re.search(r"named '([^']+)'", note)
-        if named and words(name) and words(name) <= words(named[1]): return problem(note.replace(named[0], ""), name)
-    return found
+FIND = {
+    "wrong-building": "The outline we matched seems to be a different building.",
+    "unsure-match": "We matched one of them but aren't sure it's the right one.",
+}
 
 
 def metres(a, b):
@@ -93,33 +76,26 @@ def register(state, refresh=False):
 
 
 def indexed(state):
-    """Reference number -> (index entry, note on a poor footprint)."""
+    """Reference number -> index entry."""
     loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
-    out = {}
-    for index in sorted((ROOT / "models" / state).glob("*/index.yaml")):
-        for e in (yaml.load(index.read_text(), loader).get("models") or {}).values():
-            for ref in map(str, e.get("nrhpRefs") or []):
-                if e["status"] == "finished":
-                    notes = [w.get("footprintMismatch") for w in e.get("web") or [] if str(w.get("ref")) == ref]
-                    note = next((n for n in notes if isinstance(n, str)), None)
-                else: note = e.get("heldReason")
-                out[ref] = (e, note)
-    return out
+    return {str(ref): e for index in sorted((ROOT / "models" / state).glob("*/index.yaml"))
+            for e in (yaml.load(index.read_text(), loader).get("models") or {}).values() for ref in e.get("nrhpRefs") or []}
 
 
-def sort_out(record, entry, note, near, footprint):
+def sort_out(record, entry, near, footprint):
     """(file, problem) for one Register building, or None when mapping wouldn't help.
 
     near: distances in metres to buildings around the point. footprint: the matched building, if it still exists.
     """
     if record["ResType"] != "building" or record["STATUS"] != "Listed": return None
-    status = entry["status"] if entry else "not indexed"
-    if status in ("finished", "held") and not NO_FOOTPRINT.search(note or ""):
-        wrong = problem(note, record["RESNAME"])
-        if wrong == "another building": return "find", wrong
-        return ("redraw", wrong) if wrong and footprint else None
-    if status == "queued": return None
-    return ("find", "several nearby" if sum(d <= NEAR_M for d in near) > 1 else "one nearby") if any(d <= NEAR_M for d in near) else ("draw", "nothing nearby")
+    if entry and entry["status"] == "queued": return None
+    if entry and entry["status"] in ("finished", "held"):
+        problem = entry["footprintProblem"]
+        if problem in FIND: return "find", problem
+        if problem in REDRAW and footprint: return "redraw", problem
+        if problem not in REDRAW and problem != "missing": return None  # not a mapping job
+    nearby = sum(d <= NEAR_M for d in near)
+    return ("find", "several-nearby" if nearby > 1 else "one-nearby") if nearby else ("draw", "nothing-nearby")
 
 
 def feature(ref, state, record, kind, wrong, footprint):
@@ -129,7 +105,7 @@ def feature(ref, state, record, kind, wrong, footprint):
     where = ", ".join(x for x in (record["Address"], record["City"], f"{record['County']} County") if x and x.strip())
     house = re.match(r"\d", record["Address"] or "")
     props = {"ref": ref, "name": record["RESNAME"], "where": where, "state": state,
-             "problem": WHAT.get(wrong, ""), "problemType": wrong,
+             "problem": (REDRAW | FIND).get(wrong, ""), "problemType": wrong,
              "register": f"https://npgallery.nps.gov/AssetDetail/NRIS/{ref}",
              "nomination": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",
              "photos": f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/{ref}.pdf",
@@ -158,19 +134,19 @@ def main():
         entries |= {(state, r): e for r, e in indexed(state).items()}
         records |= {(state, r): x for r, x in register(state, args.refresh).items()}
     todo = {k: x for k, x in records.items() if x["ResType"] == "building" and
-            (k not in entries or entries[k][0]["status"] != "finished" or problem(entries[k][1], x["RESNAME"]))}
+            (k not in entries or entries[k].get("footprintProblem") not in ("none", "unchecked"))}
     say(f"Looking for {len(todo)} buildings in Overture (about a minute)...")
-    points = [x["point"] for x in todo.values()] + [[w["lon"], w["lat"]] for k in todo if k in entries for w in entries[k][0].get("web") or [] if w.get("lon")]
+    points = [x["point"] for x in todo.values()] + [[w["lon"], w["lat"]] for k in todo if k in entries for w in entries[k].get("web") or [] if w.get("lon")]
     release, rows = buildings_near(points, ["id", "geometry", "sources"], 0.0025)
     for r in rows: r["shape"] = from_wkb(r["geometry"])
     by_id = {r["id"]: r for r in rows}; rows = list(by_id.values()); tree = STRtree([r["shape"] for r in rows])
 
     files, skipped = {"draw": [], "find": [], "redraw": []}, Counter()
     for (state, ref), record in sorted(todo.items()):
-        entry, note = entries.get((state, ref), (None, None))
+        entry = entries.get((state, ref))
         around = [distance(record["point"], rows[i]["shape"]) for i in tree.query(Point(record["point"]).buffer(0.0025))]
         footprint = by_id.get(entry.get("gersId")) if entry else None
-        found = sort_out(record, entry, note, [d for d in around if d <= SEARCH_M], footprint)
+        found = sort_out(record, entry, [d for d in around if d <= SEARCH_M], footprint)
         if not found: skipped[entry["status"] if entry else "not indexed"] += 1; continue
         files[found[0]].append(feature(ref, state, record, *found, footprint if found[0] == "redraw" else None))
     OUT.mkdir(exist_ok=True)

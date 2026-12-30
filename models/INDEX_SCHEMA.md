@@ -36,6 +36,8 @@ counts: {entries, finished, held, queued, publishableRefs}
 models:            # keyed by GERS ID (unmatched-<ref> if no GERS)
   <GERS_ID>:
     gersId: <GERS_ID>
+    overture: [...]          # gersId + version of each footprint the model uses
+    footprintProblem: ...    # finished/held only; one of the values below
     nrhpRefs: [...]          # all refs sharing this GERS/model
     status: finished|held|queued|unmatched
     publishable: true|false  # legacy mirror of status == finished
@@ -74,6 +76,27 @@ models:            # keyed by GERS ID (unmatched-<ref> if no GERS)
 
 Entry-level `status`/`heldRefs`/`staleHeldReason` win over stale flags
 nested in `metadata`.
+
+## footprintProblem — why a footprint doesn't fit
+
+Every `finished` or `held` entry has exactly one of these. The list lives in
+`FOOTPRINT_PROBLEMS` in `pipeline/county_index.py`.
+
+| Value | Meaning | Mapping task |
+|---|---|---|
+| `none` | It fits, or is close enough to build on | |
+| `too-big` | It also covers something else, or is much larger than the building | redraw |
+| `too-small` | It covers only part of the building | redraw |
+| `wrong-shape` | Its size, shape or direction contradicts the nomination | redraw |
+| `wrong-building` | It belongs to a different building | find |
+| `unsure-match` | We can't tell whether it is this building | find |
+| `missing` | Overture has no footprint for the building | draw or find |
+| `one-of-several` | The listing has several buildings and this is only one of them | |
+| `demolished` | The building no longer exists | |
+| `unchecked` | Nobody has recorded whether it fits. Older entries only | |
+
+Pick the main problem if there are several. Details still go in `heldReason`
+or `footprintMismatch`, but nothing reads those to decide what's wrong.
 
 ## Tooling
 
