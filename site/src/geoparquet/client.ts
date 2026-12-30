@@ -115,8 +115,8 @@ export class GeoParquetClient {
   }
 
   /** Whole catalog: every row group, catalog columns only (no blobs).
-   *  This is the map's only catalog source -- dots, search and extrusion
-   *  exclusion all derive from it. Footer still read once; row groups
+   *  This is the map's only catalog source -- dots and search
+   *  both derive from it. Footer still read once; row groups
    *  cached and reused by viewport queries. */
   async queryCatalog(): Promise<NrhpRow[]> {
     const metadata = await this.init();

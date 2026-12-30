@@ -51,6 +51,8 @@ export class ModelLayer implements maplibregl.CustomLayerInterface {
   render(_gl: WebGLRenderingContext, args: maplibregl.CustomRenderMethodInput) {
     if (!this.renderer || !this.scene) return;
     const main = new THREE.Matrix4().fromArray(args.defaultProjectionData.mainMatrix);
+    // Models go over the map's own building of the same shape; sharing its depth makes the two flicker.
+    this.renderer.resetState(); this.renderer.clearDepth();
     for (const { scene: obj, model } of this.loaded.values()) {
       const merc = maplibregl.MercatorCoordinate.fromLngLat([model.lon, model.lat], 0);
       const s = merc.meterInMercatorCoordinateUnits();

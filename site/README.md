@@ -12,7 +12,7 @@ Proper Vite + TypeScript site. Components in `src/components/`
 Range requests only for intersecting row groups, column-pruned
 (catalog vs model_blob), in-flight dedup, row-group cache.
 ModelLayer uses the same client for model blobs (cap 40 resident).
-Catalog/dots/search/extrusion exclusion come from `client.queryCatalog()`
+Catalog/dots/search come from `client.queryCatalog()`
 (catalog columns only) — GeoParquet is the only catalog, no fallback.
 Default parquet, one file per state (`STATES` in `src/geoparquet/client.ts`):
 `https://nrhp.yetigeolabs.com/<state>/latest.parquet`

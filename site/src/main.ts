@@ -24,7 +24,7 @@ const setStatus = (text = message) => {
 };
 setStatus();
 try {
-  // Catalog (dots/search/extrusion exclusion) comes from the GeoParquet
+  // Catalog (dots/search) comes from the GeoParquet
   // itself: catalog columns only, no model blobs, no fallback. The map opens
   // without waiting for it, and each state is added as its file is read.
   const models: NrhpModel[] = [];

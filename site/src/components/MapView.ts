@@ -1,7 +1,6 @@
-// Map component: Americana style, Overture building extrusions (NRHP
-// footprints excluded), dots, ModelLayer, click/search wiring.
+// Map component: Americana style with its own buildings, dots, ModelLayer,
+// click/search wiring.
 import maplibregl from 'maplibre-gl';
-import { Protocol } from 'pmtiles';
 import type { NrhpModel } from '../types';
 import { GeoParquetProtocol } from '../geoparquet/protocol';
 import { MIN_MODEL_ZOOM, ModelLayer } from './ModelLayer';
@@ -12,23 +11,11 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
     protocol: GeoParquetProtocol, detail: DetailPanel,
     onStatus: (s: string) => void) {
   const byRef = new Map<string, NrhpModel>();
-  try { maplibregl.addProtocol('pmtiles', new Protocol().tile); } catch {}
   protocol.register(maplibregl);   // geoparquet:// + footer read once
   const style = await fetch('https://americanamap.org/style.json').then(r => r.json());
-  style.sources.buildings = { type: 'vector',
-    url: 'pmtiles://https://tiles.overturemaps.org/2026-11-18.0/buildings.pmtiles',
-    attribution: '© Overture Maps Foundation' };
   // Flat map: drop the style's hill shading and its elevation tiles as well.
   delete style.sources.dem;
-  style.layers = style.layers.filter((l: { id: string; source?: string }) =>
-    l.id !== 'building' && l.source !== 'dem');
-  style.layers.push({ id: 'buildings-3d', type: 'fill-extrusion', source: 'buildings',
-    'source-layer': 'building', minzoom: 13,
-    paint: { 'fill-extrusion-color': ['match', ['get', 'subtype'], 'commercial', '#b49a72',
-        'industrial', '#9a8f7d', 'civic', '#c2b096', 'education', '#c2b096', '#b7a58c'],
-      'fill-extrusion-height': ['coalesce', ['get', 'height'],
-        ['*', ['coalesce', ['get', 'num_floors'], 1], 3.2], 5],
-      'fill-extrusion-base': 0, 'fill-extrusion-opacity': 0.92 } });
+  style.layers = style.layers.filter((l: { source?: string }) => l.source !== 'dem');
   style.sources['nrhp-dots'] = { type: 'geojson', data: { type: 'FeatureCollection', features: [] } };
   style.layers.push({ id: 'nrhp-dots', type: 'circle', source: 'nrhp-dots', maxzoom: 15,
     paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 5, 2.5, 10, 4, 14, 6],
@@ -39,7 +26,8 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
   let startRef = new URLSearchParams(location.search).get('ref');
   const keepView = location.hash.length > 1;   // the URL already says where to look
   const map = new maplibregl.Map({ container, style,
-    center: [-110.0, 47.05], zoom: 6.2, maxPitch: 85, hash: true });
+    center: [-110.0, 47.05], zoom: 6.2, maxPitch: 85, hash: true,
+    attributionControl: { customAttribution: '© Overture Maps Foundation' } });   // the models' footprints
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-right');
   map.addControl(new maplibregl.GeolocateControl(
     { trackUserLocation: true }), 'top-right');
@@ -54,8 +42,6 @@ export async function createMap(container: HTMLElement, models: NrhpModel[],
       features: models.map(m => ({ type: 'Feature' as const,
         properties: { ref: m.ref, name: m.name },
         geometry: { type: 'Point' as const, coordinates: [m.lon, m.lat] } })) });
-    // Our model stands in for the plain extrusion of the same building.
-    map.setFilter('buildings-3d', ['!', ['in', ['get', 'id'], ['literal', models.map(m => m.gers)]]]);
     const start = startRef ? byRef.get(startRef) : undefined;
     if (start) {
       startRef = null;
