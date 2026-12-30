@@ -207,7 +207,7 @@ class B:
             views.append(v); return len(views)-1
         for name,tris in self.tris.items():
             col=self.colors.get(name,(0.7,0.7,0.7))
-            mats.append({"name":name,"pbrMetallicRoughness":{"baseColorFactor":[col[0],col[1],col[2],1],"roughnessFactor":0.92},"doubleSided":True})
+            mats.append({"name":name,"pbrMetallicRoughness":{"baseColorFactor":[col[0],col[1],col[2],1],"metallicFactor":0,"roughnessFactor":0.92},"doubleSided":True})
             pos=[]; norm=[]; uv=[]; idx=[]
             for a,b,c in tris:
                 ab=[b[i]-a[i] for i in range(3)]; ac=[c[i]-a[i] for i in range(3)]
