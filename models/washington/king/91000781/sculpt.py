@@ -67,4 +67,5 @@ b.tri("shingle",[7.5,EAVE,1.4],[-3.6,EAVE,1.4],[1.95,8.55,1.4])
 for ang in (215,250,285):
     x=cx+2.58*math.cos(math.radians(ang)); y=cy+2.58*math.sin(math.radians(ang))
     b.box("trim",x,y,3.75,5.55,0.95,0.95); b.box("accent",x,y,3.9,5.4,0.7,0.7)
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)
