@@ -1,0 +1,750 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Divide
+countySlug: divide
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -103.90017647699997
+- 48.822809347000046
+- -99.38578180399995
+- 48.924305025000066
+counts:
+  entries: 5
+  finished: 2
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  c45575e2-a2ca-4e5e-bc84-3c07c20a9100:
+    gersId: c45575e2-a2ca-4e5e-bc84-3c07c20a9100
+    nrhpRefs: &id001
+    - '10000423'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Grey pressed-sandstone,
+      segmental windows and stepped cornice improved, but merged/assumptive 755 m2 footprint vs 2500 sq ft/floor
+      hotel fails fit.
+    heldRefs: *id001
+    county: Divide
+    countySlug: divide
+    alsoInCounties: []
+    modelFile: 10000423/candidate.gltf
+    modelPath: models/north-dakota/divide/10000423/candidate.gltf
+    bytes: 154773
+    sha256: 1f90e546e3d686b860113b14cd17e05935c5d1159d2845e8f05700c8c67a8709
+    web:
+    - ref: '10000423'
+      name: Travelers Hotel
+      city: Noonan
+      county: Divide
+      address: 121 Main St
+      lon: -103.00868465833332
+      lat: 48.890273075
+      gers: c45575e2-a2ca-4e5e-bc84-3c07c20a9100
+      eave: 7.6
+      total: 8.8
+    anchor:
+      lon: -103.00868465833332
+      lat: 48.890273075
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c000000ee0d19ea8bc059c0b18119f8f6714840290fc1278cc059c00a37740ef971484073918ce692c059c040225cb7f77148401a1b159392c059c0180b43e4f471484050d54ede91c059c0aadd0abcee7148400bdc700e8dc059c06e63fdb0ef7148407c7dad4b8dc059c05bd82ec8f1714840d69a9c908cc059c0efc517edf17148408e3056e58cc059c0fa9573cef47148405e1c4b0e8ec059c04733bb93f47148401ca0ea468ec059c0f9bd4d7ff6714840ee0d19ea8bc059c0b18119f8f6714840
+      bbox:
+      - -103.0089661
+      - 48.8900981
+      - -103.0085397
+      - 48.8904131
+    metadata:
+      nrhp:
+        ref: '10000423'
+        name: Travelers Hotel
+        resourceType: building
+        address: 121 Main St
+        city: Noonan
+        county: Divide
+        state: NORTH DAKOTA
+        certDate: 2010-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.00903999999997
+        - 48.89017000000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000423.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000423.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000423
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'assumptive+merged: nearest footprint 8.7m, score 31.3 (<34), 755m2 merged block vs 2500sqft/floor
+          hotel; hotel block modelled within footprint, identity held'
+        chosen:
+          gers: c45575e2-a2ca-4e5e-bc84-3c07c20a9100
+          version: 4
+          score: 31.3
+          distM: 8.7
+          areaM2: 755.1
+          height: 4.042844772338867
+          floors: null
+          name: null
+          sources: &id002
+          - Microsoft ML Buildings
+          evidence: &id003
+          - dist 8.7m
+          centroid: &id004
+          - -103.0087671
+          - 48.8902587
+        topCandidates:
+        - gers: c45575e2-a2ca-4e5e-bc84-3c07c20a9100
+          version: 4
+          score: 31.3
+          distM: 8.7
+          areaM2: 755.1
+          height: 4.042844772338867
+          floors: null
+          name: null
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
+        - gers: 61ef3374-eaa2-4fef-af0a-565a9d416ebf
+          version: 4
+          score: 5.5
+          distM: 34.5
+          areaM2: 20.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0085639
+          - 48.8902519
+        - gers: 1ae05a72-2e77-49c1-971d-36e7d7ceca6c
+          version: 4
+          score: 0.0
+          distM: 295.9
+          areaM2: 583.6
+          height: 5.138469219207764
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0094299
+          - 48.8873322
+        - gers: 90d0094b-d9e8-4527-a268-00c8aaf2a874
+          version: 4
+          score: 0.0
+          distM: 292.3
+          areaM2: 164.5
+          height: 4.830811023712158
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0102278
+          - 48.887586
+      synthesis:
+        evidence: 'Travelers Hotel (1909), 121 Main St, Noonan. Section 7 read (Photos not digitized): 2-story rectangular
+          brick hotel, 5000sqft total, grey pressed sandstone brick exterior over red brick, poured concrete foundation,
+          segmented-arch windows, stepped cornice across front, shed roof sloping front-to-back hidden by built-up
+          brick front/side parapet walls, 2 large picture windows originally front (now smaller), lobby entry with
+          sidelights, 12 rooms upstairs double-hung windows. Lots 50x140ft facing Main St (east).'
+        heightNote: Eave 7.6m/parapet 8.8m from 2-story form; Overture height 4.04m is merged-block mean.
+        eave: 7.6
+        total: 8.8
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 2.5
+        largestDiscrepancy: Grey pressed-sandstone, segmental windows and stepped cornice improved, but merged/assumptive
+          755 m2 footprint vs 2500 sq ft/floor hotel fails fit.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+      gaps: 'assumptive+merged: nearest footprint 8.7m, score 31.3 (<34), 755m2 merged block vs 2500sqft/floor hotel;
+        hotel block modelled within footprint, identity held'
+  21f86a85-db7a-42cd-9fdf-11e7d171d48e:
+    gersId: 21f86a85-db7a-42cd-9fdf-11e7d171d48e
+    nrhpRefs:
+    - '10000997'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Divide
+    countySlug: divide
+    alsoInCounties: []
+    modelFile: 10000997/candidate.gltf
+    modelPath: models/north-dakota/divide/10000997/candidate.gltf
+    bytes: 91112
+    sha256: 57da4a0cda73d9f07bf8c71fdd31f003f9f38c2c8e3ccececd9b7195ba23e92a
+    web:
+    - ref: '10000997'
+      name: Alkabo School
+      city: Divide
+      county: Divide
+      address: North end of Main St
+      lon: -103.8869996
+      lat: 48.86614572857143
+      gers: 21f86a85-db7a-42cd-9fdf-11e7d171d48e
+      eave: 5.2
+      total: 8.6
+    anchor:
+      lon: -103.8869996
+      lat: 48.86614572857143
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ae06cd53c2f859c0bd0974dcdf6e4840a634513ac7f859c08e29b39cdf6e4840e8dec325c7f859c042c6ede1dc6e48407771d17fc5f859c05f3bbdf7dc6e4840a7f56d77c5f859c08a4ad9d8db6e48402035dc36c2f859c09bb5ca02dc6e4840ae06cd53c2f859c0bd0974dcdf6e4840
+      bbox:
+      - -103.8871599
+      - 48.8660842
+      - -103.8868539
+      - 48.8662067
+    metadata:
+      nrhp:
+        ref: '10000997'
+        name: Alkabo School
+        resourceType: building
+        address: North end of Main St
+        city: Divide
+        county: Divide
+        state: NORTH DAKOTA
+        certDate: 2010-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.88717647699997
+        - 48.866224715000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000997.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000997.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000997
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: 3.1m, score 61.9, Overture name Alkabo School'
+        chosen:
+          gers: 21f86a85-db7a-42cd-9fdf-11e7d171d48e
+          version: 2
+          score: 61.9
+          distM: 3.1
+          areaM2: 259.6
+          height: 25.589324951171875
+          floors: null
+          name: Alkabo School
+          sources: &id005
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id006
+          - dist 3.1m
+          - name-sim 1.00 'Alkabo School'
+          centroid: &id007
+          - -103.8869964
+          - 48.866149
+        topCandidates:
+        - gers: 21f86a85-db7a-42cd-9fdf-11e7d171d48e
+          version: 2
+          score: 61.9
+          distM: 3.1
+          areaM2: 259.6
+          height: 25.589324951171875
+          floors: null
+          name: Alkabo School
+          sources: *id005
+          evidence: *id006
+          centroid: *id007
+        - gers: 20a1ae75-1fa7-4bac-ad32-465ae0120575
+          version: 2
+          score: 0.0
+          distM: 265.9
+          areaM2: 90.6
+          height: 2.6920528411865234
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8872647
+          - 48.8638054
+        - gers: 243eadc0-0907-4823-8593-74ec7ef5a4d3
+          version: 4
+          score: 0.0
+          distM: 281.1
+          areaM2: 54.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.888741
+          - 48.8638695
+        - gers: 6684a50c-54b7-4aca-90f3-30bcbce88e0e
+          version: 4
+          score: 0.0
+          distM: 250.5
+          areaM2: 114.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8872445
+          - 48.8639425
+      synthesis:
+        evidence: 'Alkabo School (1933-34), N end Main St, Alkabo. Section 7 read (Photos not digitized): story-and-a-half
+          wood-frame wood-siding school on tall cast-concrete foundation (6.5ft above grade south, gymnasium basement),
+          hipped roof weathered cedar shingles, gabled entry projection ~7ft from main massing with paired entry
+          doors + signboard above, tall classroom windows with 6-pane ventilating sash upper portion. Footprint
+          22.4x13.5m with south entry notch.'
+        heightNote: Eave 5.2m/ridge 8.6m incl tall foundation; Overture height 25.6m rejected as outlier.
+        eave: 5.2
+        total: 8.6
+      review:
+        verdict: PASS
+        mean: 3.7
+        scores:
+          massing_roof: 4
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3
+          footprint_fit: 4.5
+        largestDiscrepancy: Wood siding renders tan and tall classroom windows with 6-pane ventilating sash are
+          simplified; entry signboard is token.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+      gaps: null
+  602a8310-d6b6-4ec6-917e-5245ef4d596a:
+    gersId: 602a8310-d6b6-4ec6-917e-5245ef4d596a
+    nrhpRefs:
+    - '80002910'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Divide
+    countySlug: divide
+    alsoInCounties: []
+    modelFile: 80002910/candidate.gltf
+    modelPath: models/north-dakota/divide/80002910/candidate.gltf
+    bytes: 278958
+    sha256: 25a0e54d4113ee8962b71d6dfe6fe054231c54ed6d60a68c08eb97267292f08c
+    web:
+    - ref: '80002910'
+      name: Divide County Courthouse
+      city: Crosby
+      county: Divide
+      address: In Crosby
+      lon: -103.2945223681818
+      lat: 48.915463154545456
+      gers: 602a8310-d6b6-4ec6-917e-5245ef4d596a
+      eave: 11.0
+      total: 19.5
+    anchor:
+      lon: -103.2945223681818
+      lat: 48.915463154545456
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000160000009ee4b3e1d5d259c0bec6890a307548407a1c06f3d7d259c0b779e3a43075484050864fdfd7d259c046be011c317548404f667220dad259c0222a9ec431754840435c9434dad259c0ff25a94c317548405a50734ddcd259c0b71787e931754840302dea93dcd259c02f68c64730754840838769dfdcd259c04cdd955d307548408f49905bddd259c06c8ce77d2d7548403cef1010ddd259c04e1718682d7548404d710b4cddd259c0370994032c754840377d2c33dbd259c07f17b6662b7548409ccf6f4edbd259c0de67a6c52a7548409c5fde2ddad259c026d2ec702a754840d28fe10cd9d259c002fc091d2a7548406d3d9ef1d8d259c0386bf0be2a75484092054ce0d6d259c03eb896242a754840b623e6a3d6d259c055c61a892b75484009c61c5fd6d259c0f68fcf752b754840fe03f6e2d5d259c04221a7542e75484075c12a28d6d259c03617c9682e7548409ee4b3e1d5d259c0bec6890a30754840
+      bbox:
+      - -103.2947606
+      - 48.9153477
+      - -103.2943043
+      - 48.9155857
+    metadata:
+      nrhp:
+        ref: '80002910'
+        name: Divide County Courthouse
+        resourceType: building
+        address: In Crosby
+        city: Crosby
+        county: Divide
+        state: NORTH DAKOTA
+        certDate: 1980-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -103.29435835899994
+        - 48.915305025000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002910.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002910.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002910
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: score 35.1 with margin, 4.9m; footprint 33x26m courthouse block (jail/residence NE separate, not
+          modelled)
+        chosen:
+          gers: 602a8310-d6b6-4ec6-917e-5245ef4d596a
+          version: 1
+          score: 35.1
+          distM: 4.9
+          areaM2: 669.7
+          height: null
+          floors: null
+          name: null
+          sources: &id008
+          - OpenStreetMap
+          evidence: &id009
+          - dist 4.9m
+          centroid: &id010
+          - -103.2945313
+          - 48.9154661
+        topCandidates:
+        - gers: 602a8310-d6b6-4ec6-917e-5245ef4d596a
+          version: 1
+          score: 35.1
+          distM: 4.9
+          areaM2: 669.7
+          height: null
+          floors: null
+          name: null
+          sources: *id008
+          evidence: *id009
+          centroid: *id010
+        - gers: 8ec048ec-afbb-43cf-9799-e4f97d693154
+          version: 2
+          score: 12.7
+          distM: 27.3
+          areaM2: 867.1
+          height: 7.393627643585205
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2944681
+          - 48.9157266
+        - gers: af06d781-d288-4880-a126-4d6503a5bdac
+          version: 1
+          score: 5.2
+          distM: 34.8
+          areaM2: 223.5
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.2941262
+          - 48.9156421
+        - gers: eed03f5a-031e-43ab-9cba-5fe8e50a9521
+          version: 2
+          score: 0.0
+          distM: 280.7
+          areaM2: 878.2
+          height: 5.422345161437988
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2941812
+          - 48.9125873
+      synthesis:
+        evidence: 'Divide County Courthouse (1917), Crosby. Section 7 (Buechner & Orth thematic) + Photos 28-29
+          viewed: red brick, white limestone water table/pilaster caps/sills/lintels, front (south) dentiled pediment+frieze
+          on single Composite columns + flanking brick pilasters, tall octagonal dome tower, round aperture each
+          cardinal point (clock facing Main St), 4/4 windows other faces, dome bull''s-eye windows, paneled vaulting,
+          ball finial; 3-story block, raised basement, regular tall windows, hipped/flat roof behind cornice.'
+        heightNote: Eave 11m/dome top 19.5m from photos (3 stories + tall tower).
+        eave: 11.0
+        total: 19.5
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4
+        largestDiscrepancy: Red brick/white limestone, drum clock/apertures, bull's-eyes and Composite pediment
+          now read vs front photo.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+      gaps: null
+  a10e4da5-0766-4a12-ab4e-5a86f002a093:
+    gersId: a10e4da5-0766-4a12-ab4e-5a86f002a093
+    nrhpRefs:
+    - '86002743'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Continuous 14-section roof
+      and panel doors/windows fixed the split tier, but roof reads as a tall smooth dome vs the lower gambrel profile
+      in Photo 10.
+    heldRefs: []
+    county: Divide
+    countySlug: divide
+    alsoInCounties: []
+    modelFile: 86002743/candidate.gltf
+    modelPath: models/north-dakota/divide/86002743/candidate.gltf
+    bytes: 134222
+    sha256: 8ff4419ee1320c1acb49302ed5f497d3a0dd17dded0e44cf3f92dd077c265e93
+    web:
+    - ref: '86002743'
+      name: Nielsen, Niels, Fourteen-Side Barn Farm
+      city: Noonan
+      county: Divide
+      address: ND 38
+      lon: -102.959732
+      lat: 48.8317956
+      gers: a10e4da5-0766-4a12-ab4e-5a86f002a093
+      eave: 4.2
+      total: 10.5
+    anchor:
+      lon: -102.959732
+      lat: 48.8317956
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000075cde49b6dbd59c0d9af3bdd796a4840454948a46dbd59c02fa699ee756a4840d0807a336abd59c05e2a36e6756a4840e7c2482f6abd59c00934d8d4796a484075cde49b6dbd59c0d9af3bdd796a4840
+      bbox:
+      - -102.959817
+      - 48.831723
+      - -102.959606
+      - 48.831844
+    metadata:
+      nrhp:
+        ref: '86002743'
+        name: Nielsen, Niels, Fourteen-Side Barn Farm
+        resourceType: building
+        address: ND 38
+        city: Noonan
+        county: Divide
+        state: NORTH DAKOTA
+        certDate: 1986-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.95961650299995
+        - 48.831809347000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002743.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002743.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002743
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint score 90; footprint square 15.5x13.4m is ML simplification of 14-sided
+          round barn, modelled round within it'
+        chosen:
+          gers: a10e4da5-0766-4a12-ab4e-5a86f002a093
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 205.5
+          height: null
+          floors: null
+          name: null
+          sources: &id011
+          - Microsoft ML Buildings
+          evidence: &id012
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id013
+          - -102.9597113
+          - 48.8317835
+        topCandidates:
+        - gers: a10e4da5-0766-4a12-ab4e-5a86f002a093
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 205.5
+          height: null
+          floors: null
+          name: null
+          sources: *id011
+          evidence: *id012
+          centroid: *id013
+        - gers: 840aeafb-169b-4829-b4ea-00c75742385b
+          version: 4
+          score: 0.0
+          distM: 98.2
+          areaM2: 340.0
+          height: 3.6460964679718018
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.9592805
+          - 48.8308692
+        - gers: ddca961b-1e1c-4523-ab20-24c419dc9b3d
+          version: 4
+          score: 0.0
+          distM: 57.3
+          areaM2: 214.7
+          height: 3.7858057022094727
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.9593802
+          - 48.8312407
+        - gers: a4b14b5c-80a1-47a8-8846-ec020e918eb1
+          version: 4
+          score: 0.0
+          distM: 48.7
+          areaM2: 60.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.9598495
+          - 48.831337
+      synthesis:
+        evidence: 'Niels Nielsen Fourteen-Side Barn (1914), Noonan vicinity. Section 7 + Photo 10 viewed: round
+          barn kit, identical wall panels each with pedestrian door + window left, fixed 4-light 2/2 windows, large
+          door north side (photo: large overhead door south-facing view), gambrel-profile roof in 14 sections rising
+          from wall corners to low cupola, rock+concrete foundation, white horizontal siding, shingled roof.'
+        heightNote: Eave 4.2m/cupola 10.5m from photo proportions (diameter ~15m).
+        eave: 4.2
+        total: 10.5
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 4
+        largestDiscrepancy: Continuous 14-section roof and panel doors/windows fixed the split tier, but roof reads
+          as a tall smooth dome vs the lower gambrel profile in Photo 10.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+      gaps: null
+  unmatched-14000587:
+    gersId: null
+    nrhpRefs:
+    - '14000587'
+    status: unmatched
+    publishable: false
+    held: true
+    heldReason: 'no defensible footprint: nomination UTM easting 910655 erroneous (impossible); corrected 610655
+      puts station at Ambrose border (-103.487,48.997) with no Overture building within 800m; census point -99.399
+      derived from typo, candidates there rejected'
+    heldRefs:
+    - '14000587'
+    county: Divide
+    countySlug: divide
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000587'
+      name: U.S. Inspection Station--Ambrose, North Dakota
+      city: Ambrose
+      county: Divide
+      address: ND 42
+      lon: -99.39878180399995
+      lat: 48.871208584000044
+      gers: null
+      eave: null
+      total: null
+    metadata:
+      nrhp:
+        ref: '14000587'
+        name: U.S. Inspection Station--Ambrose, North Dakota
+        resourceType: building
+        address: ND 42
+        city: Ambrose
+        county: Divide
+        state: NORTH DAKOTA
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.39878180399995
+        - 48.871208584000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000587.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000587.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000587
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'no defensible footprint: nomination UTM easting 910655 erroneous (impossible); corrected 610655
+          puts station at Ambrose border (-103.487,48.997) with no Overture building within 800m; census point -99.399
+          derived from typo, candidates there rejected'
+        chosen: null
+        topCandidates:
+        - gers: d393906c-c271-4230-bc75-d3542184f60c
+          version: 4
+          score: 0.0
+          distM: 298.6
+          areaM2: 714.5
+          height: 4.549644470214844
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.401061
+          - 48.8687353
+        - gers: 259fdc81-2fcb-4853-b99a-a9839b567c25
+          version: 4
+          score: 0.0
+          distM: 274.3
+          areaM2: 74.6
+          height: 3.0296521186828613
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.4013069
+          - 48.8693104
+      review:
+        verdict: pending-judge
+        sculptorAgent: e410dd0f-afdc-4f06-8dfc-163ca03f4625
+        judgeAgent: null
+      gaps: 'no defensible footprint: nomination UTM easting 910655 erroneous (impossible); corrected 610655 puts
+        station at Ambrose border (-103.487,48.997) with no Overture building within 800m; census point -99.399
+        derived from typo, candidates there rejected'

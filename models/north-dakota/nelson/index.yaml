@@ -1,0 +1,970 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Nelson
+countySlug: nelson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -98.369255
+- 47.728339
+- -97.98769
+- 48.050822
+counts:
+  entries: 6
+  finished: 1
+  held: 4
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  e23ee03f-6810-416f-a0fb-dd710e7d7e29:
+    gersId: e23ee03f-6810-416f-a0fb-dd710e7d7e29
+    nrhpRefs:
+    - '100001743'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted; Flared belfry, Celtic cross
+      and green trim now read, but lancet/rose/triptych windows are sparse triangles and red shingle extends over
+      the whole roof vs documented gable ends; assumptive identity.
+    heldRefs:
+    - '100001743'
+    county: Nelson
+    countySlug: nelson
+    alsoInCounties: []
+    modelFile: 100001743/candidate.gltf
+    modelPath: models/north-dakota/nelson/100001743/candidate.gltf
+    bytes: 64737
+    sha256: 7bc4e02899f44ff045a759919bb8cb3414926fa530cc6276d976648d557bc275
+    web:
+    - ref: '100001743'
+      name: Episcopal Church of the Good Shepard-Lakota
+      city: Lakota
+      county: Nelson
+      address: 216 D Ave. W.
+      lon: -98.346282825
+      lat: 48.0438694
+      gers: e23ee03f-6810-416f-a0fb-dd710e7d7e29
+      eave: 2.44
+      total: 13.7
+    anchor:
+      lon: -98.346282825
+      lat: 48.0438694
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000003faa61bf279658c0a3edf3739e054840f6ee8ff72a9658c002dc87179f0548402beb483f2b9658c0eb5d72929c0548403f068607289658c08c6fdeee9b0548403faa61bf279658c0a3edf3739e054840
+      bbox:
+      - -98.3463896
+      - 48.0438212
+      - -98.346176
+      - 48.0439176
+    metadata:
+      nrhp:
+        ref: '100001743'
+        name: Episcopal Church of the Good Shepard-Lakota
+        resourceType: building
+        address: 216 D Ave. W.
+        city: Lakota
+        county: Nelson
+        state: NORTH DAKOTA
+        certDate: 2017-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.34501627299994
+        - 48.041775149000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001743.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001743.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001743
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'held reassignment: nomination coordinates + 14.8x8.6m footprint; NRHP point-in-library rejected
+          with evidence'
+        chosen:
+          gers: e23ee03f-6810-416f-a0fb-dd710e7d7e29
+          version: 1
+          score: null
+          distM: null
+          areaM2: 127.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - 'reassignment: nomination coordinates 48.04389,-98.34639 at west edge of footprint'
+          - 14.8x8.6m, 127.0m2
+          - NRHP GIS point-in-library 94e3c3a3 rejected
+          centroid:
+          - -98.346282825
+          - 48.0438694
+        topCandidates:
+        - gers: e23ee03f-6810-416f-a0fb-dd710e7d7e29
+          version: 1
+          score: null
+          distM: null
+          areaM2: 127.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - 'reassignment: nomination coordinates 48.04389,-98.34639 at west edge of footprint'
+          - 14.8x8.6m, 127.0m2
+          - NRHP GIS point-in-library 94e3c3a3 rejected
+          centroid:
+          - -98.346282825
+          - 48.0438694
+        - gers: 94e3c3a3-b7c1-42bd-b967-3acca2b5389f
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 128.6
+          height: null
+          floors: null
+          name: Lakota City Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -98.3451006
+          - 48.0417616
+        - gers: 25a433c7-2cd4-4bbd-91ec-99c4fc2b97bf
+          version: 1
+          score: 32.9
+          distM: 7.1
+          areaM2: 214.2
+          height: 3.29213285446167
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.1m
+          centroid:
+          - -98.3451455
+          - 48.0419145
+        - gers: 3a521a90-672f-400b-bc03-eb310c5fd04d
+          version: 1
+          score: 30.5
+          distM: 9.5
+          areaM2: 116.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.5m
+          centroid:
+          - -98.3448096
+          - 48.0418266
+        - gers: 95bd82f4-acf6-4b12-ac0d-5d4c8d2b91c2
+          version: 1
+          score: 4.6
+          distM: 35.4
+          areaM2: 173.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.3449874
+          - 48.042153
+      review:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 2.5
+          features: 3.5
+          materials_color: 3
+          footprint_fit: 3
+        largestDiscrepancy: Flared belfry, Celtic cross and green trim now read, but lancet/rose/triptych windows
+          are sparse triangles and red shingle extends over the whole roof vs documented gable ends; assumptive
+          identity.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: e23ee03f-6810-416f-a0fb-dd710e7d7e29
+      version: 1
+  1b7b8ae9-fe63-4a8c-9e40-1d26601e63a7:
+    gersId: 1b7b8ae9-fe63-4a8c-9e40-1d26601e63a7
+    nrhpRefs:
+    - '10000366'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Chamfered corners, double-hip
+      veranda, denser clerestory and SE ramp improved; roof still reads as plain slabs and identity is held reassignment.
+    heldRefs:
+    - '10000366'
+    county: Nelson
+    countySlug: nelson
+    alsoInCounties: []
+    modelFile: 10000366/candidate.gltf
+    modelPath: models/north-dakota/nelson/10000366/candidate.gltf
+    bytes: 266485
+    sha256: e6f165fcc1ea2eb75f9883dc19f2ae6d7b3b18b152223614b7cbccb6cd9c0aa7
+    web:
+    - ref: '10000366'
+      name: Old Settler's Pavilion
+      city: Pekin
+      county: Nelson
+      address: 63 Pavilion Rd
+      lon: -98.3554873875
+      lat: 47.8703475
+      gers: 1b7b8ae9-fe63-4a8c-9e40-1d26601e63a7
+      eave: 3.6
+      total: 8.1
+    anchor:
+      lon: -98.3554873875
+      lat: 47.8703475
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b8c777cebb9658c03ad5100b6bef4740e0f599b3be9658c0278cc11e6eef4740aa0ab20ac09658c00feeceda6def47406049a8cfc49658c0f03504c765ef47404ef5bfb7c49658c00822e6ed63ef474026c79dd2c19658c01c6b35da60ef474062fc8fa7c09658c0396a3b5c61ef4740761d05e3bb9658c05922067069ef4740b8c777cebb9658c03ad5100b6bef4740
+      bbox:
+      - -98.3557624
+      - 47.8701432
+      - -98.3552128
+      - 47.8705481
+    metadata:
+      nrhp:
+        ref: '10000366'
+        name: Old Settler's Pavilion
+        resourceType: building
+        address: 63 Pavilion Rd
+        city: Pekin
+        county: Nelson
+        state: NORTH DAKOTA
+        certDate: 2010-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.35584906899999
+        - 47.87232234800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000366.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000366.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000366
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'held reassignment: 1033.6m2 chamfered footprint vs nomination overall 23.0x42.9m (c.986m2); nearest
+          candidates at NRHP point are small park buildings, rejected'
+        chosen:
+          gers: 1b7b8ae9-fe63-4a8c-9e40-1d26601e63a7
+          version: 2
+          score: 0.0
+          distM: 200.1
+          areaM2: 1033.6
+          height: 8.09643268585205
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.3554901
+          - 47.8703486
+        topCandidates:
+        - gers: 1b7b8ae9-fe63-4a8c-9e40-1d26601e63a7
+          version: 2
+          score: 0.0
+          distM: 200.1
+          areaM2: 1033.6
+          height: 8.09643268585205
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.3554901
+          - 47.8703486
+        - gers: a6d09278-6dde-4e5b-97bc-1ef434c00f68
+          version: 1
+          score: 0.0
+          distM: 203.0
+          areaM2: 71.5
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.3560693
+          - 47.8704487
+        - gers: 71c1ea52-f7bd-4965-b2ec-17483a2f6157
+          version: 1
+          score: 0.0
+          distM: 209.0
+          areaM2: 87.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.3544876
+          - 47.8706221
+        - gers: cf79bfe9-159b-46a0-8595-d826100ce686
+          version: 4
+          score: 0.0
+          distM: 173.4
+          areaM2: 42.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.3536695
+          - 47.8716805
+        - gers: cc8213b2-d76e-4ba5-a4db-a1767541698e
+          version: 1
+          score: 0.0
+          distM: 232.3
+          areaM2: 168.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.352779
+          - 47.8716924
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 3
+        largestDiscrepancy: Chamfered corners, double-hip veranda, denser clerestory and SE ramp improved; roof
+          still reads as plain slabs and identity is held reassignment.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 1b7b8ae9-fe63-4a8c-9e40-1d26601e63a7
+      version: 2
+  f9871d1a-678b-4b7c-80b3-0e7422886e73:
+    gersId: f9871d1a-678b-4b7c-80b3-0e7422886e73
+    nrhpRefs:
+    - '100010902'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Gambrel silhouette and
+      white doors/trim improved, but red barn colour does not read (walls render tan) and evidence is web-photo
+      only, nomination not digitized; silo omitted outside footprint.
+    heldRefs: []
+    county: Nelson
+    countySlug: nelson
+    alsoInCounties: []
+    modelFile: 100010902/candidate.gltf
+    modelPath: models/north-dakota/nelson/100010902/candidate.gltf
+    bytes: 94760
+    sha256: 2dde729dd002f8f57b8edb656aeeed76041de5b61dffef156beaed4c2f559876
+    web:
+    - ref: '100010902'
+      name: Ophaug, Nels, Barn
+      city: McVille
+      county: Nelson
+      address: 3087 116th Ave NE
+      lon: -98.09987125
+      lat: 47.8581585
+      gers: f9871d1a-678b-4b7c-80b3-0e7422886e73
+      eave: 5.4
+      total: 8.6
+    anchor:
+      lon: -98.09987125
+      lat: 47.8581585
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002e043928618658c06f2f698cd6ed474021567f84618658c0fb1f60addaed47408a22a46e678658c061191bbad9ed4740ae122c0e678658c0d4282499d5ed47402e043928618658c06f2f698cd6ed4740
+      bbox:
+      - -98.100063
+      - 47.858081
+      - -98.09968
+      - 47.858236
+    metadata:
+      nrhp:
+        ref: '100010902'
+        name: Ophaug, Nels, Barn
+        resourceType: building
+        address: 3087 116th Ave NE
+        city: McVille
+        county: Nelson
+        state: NORTH DAKOTA
+        certDate: 2024-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -98.09978999999998
+        - 47.858183000000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010902.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010902.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010902
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint, 383.1m2 rotated barn rectangle'
+        chosen:
+          gers: f9871d1a-678b-4b7c-80b3-0e7422886e73
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 383.1
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -98.0998713
+          - 47.8581585
+        topCandidates:
+        - gers: f9871d1a-678b-4b7c-80b3-0e7422886e73
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 383.1
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -98.0998713
+          - 47.8581585
+        - gers: c48977b2-7d3e-4197-938f-956d012edd8a
+          version: 4
+          score: 1.2
+          distM: 38.8
+          areaM2: 312.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.1003585
+          - 47.8579435
+        - gers: e03cdd10-4e4e-4aab-8612-281ce7cb9f73
+          version: 4
+          score: 0.0
+          distM: 51.7
+          areaM2: 214.9
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.100599
+          - 47.858309
+        - gers: 8ecb351c-5fcc-4c34-aeb6-bebf3586163b
+          version: 4
+          score: 0.0
+          distM: 63.9
+          areaM2: 148.4
+          height: 3.3099050521850586
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.1004409
+          - 47.858669
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3
+          materials_color: 3
+          footprint_fit: 4.5
+        largestDiscrepancy: Gambrel silhouette and white doors/trim improved, but red barn colour does not read
+          (walls render tan) and evidence is web-photo only, nomination not digitized; silo omitted outside footprint.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: f9871d1a-678b-4b7c-80b3-0e7422886e73
+      version: 4
+  b51acd16-562a-4661-954f-6c45f8e60cbc:
+    gersId: b51acd16-562a-4661-954f-6c45f8e60cbc
+    nrhpRefs:
+    - '100012309'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted; Stepped central bay/pilasters/strips/lanterns
+      remain token on a plain long box; Art Moderne identity still weak, nomination not digitized, assumptive identity.
+    heldRefs:
+    - '100012309'
+    county: Nelson
+    countySlug: nelson
+    alsoInCounties: []
+    modelFile: 100012309/candidate.gltf
+    modelPath: models/north-dakota/nelson/100012309/candidate.gltf
+    bytes: 87600
+    sha256: f1929a3ed2b7a98f712be9b432589d1a415a8469c0c5251766c4b744c494b708
+    web:
+    - ref: '100012309'
+      name: Petersburg Auditorium
+      city: Petersburg
+      county: Nelson
+      address: 116 5th Street
+      lon: -98.00101299
+      lat: 48.012314520000004
+      gers: b51acd16-562a-4661-954f-6c45f8e60cbc
+      eave: 6.4
+      total: 7.6
+    anchor:
+      lon: -98.00101299
+      lat: 48.012314520000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000311290e5138058c0e371ace694014840a20ff16a148058c0f772446392014840116b96700d8058c0ab3d91cc8f014840a64412bd0c8058c03e4d1c2f93014840c30fcea70e8058c067b224e5930148400a044bbf0e8058c0142a93759301484027cf06aa108058c03d8f9b2b940148409e3017a7108058c01f48de3994014840b59abf53128058c001b969d894014840bbcdc06d128058c0cc77955a94014840311290e5138058c0e371ace694014840
+      bbox:
+      - -98.0012462
+      - 48.0122009
+      - -98.0007775
+      - 48.0123566
+    metadata:
+      nrhp:
+        ref: '100012309'
+        name: Petersburg Auditorium
+        resourceType: building
+        address: 116 5th Street
+        city: Petersburg
+        county: Nelson
+        state: NORTH DAKOTA
+        certDate: 2025-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -98.00109599999996
+        - 48.01217800000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012309.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012309.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012309
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'held assumptive nearest: 346.9m2 irregular auditorium footprint 7.9m from NRHP point'
+        chosen:
+          gers: b51acd16-562a-4661-954f-6c45f8e60cbc
+          version: 4
+          score: 32.1
+          distM: 7.9
+          areaM2: 346.9
+          height: 3.804473638534546
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.9m
+          centroid:
+          - -98.0010031
+          - 48.0122844
+        topCandidates:
+        - gers: b51acd16-562a-4661-954f-6c45f8e60cbc
+          version: 4
+          score: 32.1
+          distM: 7.9
+          areaM2: 346.9
+          height: 3.804473638534546
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.9m
+          centroid:
+          - -98.0010031
+          - 48.0122844
+        - gers: be5ea6ea-1af9-463c-a0bc-eff35efda21b
+          version: 4
+          score: 18.6
+          distM: 21.4
+          areaM2: 153.2
+          height: 2.9856321811676025
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -98.0010645
+          - 48.0119258
+        - gers: 5715ea43-3378-45a2-a6c6-6ebdfdc2f5f3
+          version: 4
+          score: 18.3
+          distM: 21.7
+          areaM2: 278.0
+          height: 3.7716264724731445
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          centroid:
+          - -98.0013802
+          - 48.0123923
+        - gers: aef62ae3-2854-4cc9-abf9-a3cdfadbfb02
+          version: 4
+          score: 14.8
+          distM: 25.2
+          areaM2: 311.1
+          height: 2.9628727436065674
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0009953
+          - 48.0124533
+        - gers: 5ab60df6-2d16-4b14-84b9-954a0c432802
+          version: 4
+          score: 0.0
+          distM: 258.2
+          areaM2: 43.5
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.9998194
+          - 48.0099758
+      review:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 2.5
+          openings_bays: 2.5
+          features: 2.5
+          materials_color: 3.5
+          footprint_fit: 3
+        largestDiscrepancy: Stepped central bay/pilasters/strips/lanterns remain token on a plain long box; Art
+          Moderne identity still weak, nomination not digitized, assumptive identity.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: b51acd16-562a-4661-954f-6c45f8e60cbc
+      version: 4
+  94e3c3a3-b7c1-42bd-b967-3acca2b5389f:
+    gersId: 94e3c3a3-b7c1-42bd-b967-3acca2b5389f
+    nrhpRefs:
+    - '91001467'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Nelson
+    countySlug: nelson
+    alsoInCounties: []
+    modelFile: 91001467/candidate.gltf
+    modelPath: models/north-dakota/nelson/91001467/candidate.gltf
+    bytes: 80763
+    sha256: 5776e646a53b6fc7cf811e8079ba2e332c6b709bbcc193961d9c3a99031c0ba1
+    web:
+    - ref: '91001467'
+      name: Tofthagen Library Museum
+      city: Lakota
+      county: Nelson
+      address: 116 W. B Ave.
+      lon: -98.3451006
+      lat: 48.0417616
+      gers: 94e3c3a3-b7c1-42bd-b967-3acca2b5389f
+      eave: 4.6
+      total: 5.1
+    anchor:
+      lon: -98.3451006
+      lat: 48.0417616
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005b327d65149658c091589c7b5905484029d082ab179658c00e60dbec59054840e2372adc179658c0f7e1c56757054840139a2496149658c07ada86f6560548405b327d65149658c091589c7b59054840
+      bbox:
+      - -98.3452063
+      - 48.0417164
+      - -98.3449949
+      - 48.0418068
+    metadata:
+      nrhp:
+        ref: '91001467'
+        name: Tofthagen Library Museum
+        resourceType: building
+        address: 116 W. B Ave.
+        city: Lakota
+        county: Nelson
+        state: NORTH DAKOTA
+        certDate: 1991-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.34514299399996
+        - 48.04157472900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001467.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001467.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001467
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain by name/address convergence: Overture name ''Lakota City Library'', 16.7m from NRHP point,
+          128.6m2; same GERS rejected for Episcopal Church (its GIS point is erroneous)'
+        chosen:
+          gers: 94e3c3a3-b7c1-42bd-b967-3acca2b5389f
+          version: 1
+          score: 23.3
+          distM: 16.7
+          areaM2: 128.6
+          height: null
+          floors: null
+          name: Lakota City Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -98.3451006
+          - 48.0417616
+        topCandidates:
+        - gers: 94e3c3a3-b7c1-42bd-b967-3acca2b5389f
+          version: 1
+          score: 23.3
+          distM: 16.7
+          areaM2: 128.6
+          height: null
+          floors: null
+          name: Lakota City Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -98.3451006
+          - 48.0417616
+        - gers: 25a433c7-2cd4-4bbd-91ec-99c4fc2b97bf
+          version: 1
+          score: 13.0
+          distM: 27.0
+          areaM2: 214.2
+          height: 3.29213285446167
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.3451455
+          - 48.0419145
+        - gers: c1f77ab8-3a5c-4df4-96e9-11b37c578bb5
+          version: 1
+          score: 12.8
+          distM: 27.2
+          areaM2: 98.4
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.3448839
+          - 48.0413118
+        - gers: 5bf228ff-3199-443f-b861-4c167c3392f2
+          version: 1
+          score: 12.1
+          distM: 27.9
+          areaM2: 196.4
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.345173
+          - 48.0412764
+        - gers: 3a521a90-672f-400b-bc03-eb310c5fd04d
+          version: 1
+          score: 10.1
+          distM: 29.9
+          areaM2: 116.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.3448096
+          - 48.0418266
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3
+          materials_color: 4
+          footprint_fit: 4
+        largestDiscrepancy: Corbeled dentil cornice, concrete tablet, solid brick railings and label moldings weak/absent;
+          entry bay projection shallow.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 94e3c3a3-b7c1-42bd-b967-3acca2b5389f
+      version: 1
+  unmatched-97000185:
+    gersId: null
+    nrhpRefs:
+    - '97000185'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint (Nesheim Bridge)'
+    heldRefs: []
+    county: Nelson
+    countySlug: nelson
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000185'
+      name: Nesheim Bridge
+      city: McVille
+      county: Nelson
+      address: Across the Sheyenne River, unnamed co. rd., approximately 2 mi. SW of McVille
+      lon: -98.21865342099994
+      lat: 47.73738598800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000185'
+        name: Nesheim Bridge
+        resourceType: structure
+        address: Across the Sheyenne River, unnamed co. rd., approximately 2 mi. SW of McVille
+        city: McVille
+        county: Nelson
+        state: NORTH DAKOTA
+        certDate: 1997-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -98.21865342099994
+        - 47.73738598800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000185.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000185.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000185
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'structure: tier S, never forced into a building footprint (Nesheim Bridge)'
+        chosen: null
+        topCandidates:
+        - gers: 8cc42998-bcd9-4503-b425-78b3f15afe5b
+          version: 4
+          score: 0.0
+          distM: 211.3
+          areaM2: 426.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.2156465
+          - 47.7372667
+        - gers: 49004466-4b43-42bc-a877-28cba16152ec
+          version: 4
+          score: 0.0
+          distM: 61.7
+          areaM2: 87.9
+          height: 3.219775438308716
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.2194614
+          - 47.7376401
+        - gers: 1b9763f8-3c93-4f56-b29b-bc49934289b2
+          version: 4
+          score: 0.0
+          distM: 63.5
+          areaM2: 116.0
+          height: 4.563549041748047
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.219106
+          - 47.7379505
+      review:
+        sculptorAgent: a004f02e-0a0b-40c6-be3b-891f32dfb9c2
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
