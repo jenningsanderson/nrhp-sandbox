@@ -6,28 +6,64 @@ overtureRelease: 2026-12-16.0
 counts:
   entries: 73
   finished: 0
-  held: 0
-  queued: 43
+  held: 43
+  queued: 0
   unmatched: 30
   publishableRefs: 0
 models:
   4a8a3a10-7688-422a-8f1e-ec38ee63a9ea:
     gersId: 4a8a3a10-7688-422a-8f1e-ec38ee63a9ea
-    nrhpRefs:
+    nrhpRefs: &id001
     - '78002785'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id001
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002785/candidate.gltf
+    modelPath: models/washington/whatcom/78002785/candidate.gltf
+    bytes: 159802
+    sha256: 4b7c0ab14f4b2422d93f7f6bb671b1df5d52288ac7c52fa49615ff2c28ca4a66
+    web:
+    - ref: '78002785'
+      name: Aftermath Clubhouse
+      city: Bellingham
+      county: Whatcom
+      address: 1300 Broadway
+      lon: -122.4909776
+      lat: 48.7576635
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4a8a3a10-7688-422a-8f1e-ec38ee63a9ea
+      confidence: high
+      provisional: false
+      bytes: 159802
+      path: models/washington/whatcom/78002785/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id005
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id003
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002785.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002785.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002785
+      matchEvidence: &id002
+      - NRHP point 6.3 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '78002785'
@@ -51,10 +87,7 @@ models:
         distanceM: 6.3
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 6.3 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id002
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -70,10 +103,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002785.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002785.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002785
+      materials: *id003
+      model:
+        slug: '78002785'
+        name: Aftermath Clubhouse
+        nrhpRef: '78002785'
+        buildingId: 4a8a3a10-7688-422a-8f1e-ec38ee63a9ea
+        eaveHeightM: 6.6
+        totalHeightM: 9.2
+        lon: -122.4909776
+        lat: 48.7576635
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/78002785/sculpt.py
+        quality:
+          scores: *id004
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id005
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/78002785/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-90001866:
     gersId: null
     nrhpRefs:
@@ -134,21 +186,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001866
   688ff75d-da51-4c6f-ab25-8840d38c1843:
     gersId: 688ff75d-da51-4c6f-ab25-8840d38c1843
-    nrhpRefs:
+    nrhpRefs: &id006
     - '12000087'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id006
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 12000087/candidate.gltf
+    modelPath: models/washington/whatcom/12000087/candidate.gltf
+    bytes: 210738
+    sha256: 2e8f6273fbce4a1f713975dcf3e4334cfc678b9693e984c31e368db087980d85
+    web:
+    - ref: '12000087'
+      name: Axtell, Dr. William H. and Frances C., House
+      city: Bellingham
+      county: Whatcom
+      address: 413 E. Maple St.
+      lon: -122.4782146
+      lat: 48.7454495
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 688ff75d-da51-4c6f-ab25-8840d38c1843
+      confidence: low
+      provisional: true
+      bytes: 210738
+      path: models/washington/whatcom/12000087/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id010
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id008
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000087.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000087.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000087
+      matchEvidence: &id007
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id009
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '12000087'
@@ -174,8 +261,7 @@ models:
         distanceM: 958.9
         addressDistanceM: 0.0
         nameSimilarity: 0.17
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id007
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -192,27 +278,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000087.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000087.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000087
+      materials: *id008
+      model:
+        slug: '12000087'
+        name: Axtell, Dr. William H. and Frances C., House
+        nrhpRef: '12000087'
+        buildingId: 688ff75d-da51-4c6f-ab25-8840d38c1843
+        eaveHeightM: 9.2
+        totalHeightM: 11.8
+        lon: -122.4782146
+        lat: 48.7454495
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/12000087/sculpt.py
+        quality:
+          scores: *id009
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id010
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/12000087/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   47b1ead8-c8f4-4f62-9368-691d6dfc82e6:
     gersId: 47b1ead8-c8f4-4f62-9368-691d6dfc82e6
-    nrhpRefs:
+    nrhpRefs: &id011
     - '92000282'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id011
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92000282/candidate.gltf
+    modelPath: models/washington/whatcom/92000282/candidate.gltf
+    bytes: 326780
+    sha256: 211fc4cb889de18731f40003b64f94923696cf156f65f108433dd65a7170bb3b
+    web:
+    - ref: '92000282'
+      name: B. P. O. E. Building
+      city: Bellingham
+      county: Whatcom
+      address: 1412--1414 Cornwall Ave.
+      lon: -122.4766894
+      lat: 48.751041
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 47b1ead8-c8f4-4f62-9368-691d6dfc82e6
+      confidence: medium
+      provisional: false
+      bytes: 326780
+      path: models/washington/whatcom/92000282/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000282.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000282.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000282
+      matchEvidence: &id012
+      - NRHP point 16.8 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '92000282'
@@ -236,9 +376,7 @@ models:
         distanceM: 16.8
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 16.8 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id012
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -254,27 +392,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000282.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000282.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000282
+      materials: *id013
+      model:
+        slug: '92000282'
+        name: B. P. O. E. Building
+        nrhpRef: '92000282'
+        buildingId: 47b1ead8-c8f4-4f62-9368-691d6dfc82e6
+        eaveHeightM: 8.0
+        totalHeightM: 8.8
+        lon: -122.4766894
+        lat: 48.751041
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/92000282/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id015
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/92000282/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   6333b493-3ff3-42bb-befb-f614d033b209:
     gersId: 6333b493-3ff3-42bb-befb-f614d033b209
-    nrhpRefs:
+    nrhpRefs: &id016
     - '74001989'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id016
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001989/candidate.gltf
+    modelPath: models/washington/whatcom/74001989/candidate.gltf
+    bytes: 151673
+    sha256: 284448100d4bef5f696103a29cb3e50fa2783d81f0f8896a0a570060a4fba4ed
+    web:
+    - ref: '74001989'
+      name: Bacon, George H., House
+      city: Bellingham
+      county: Whatcom
+      address: 2001 Eldridge Ave.
+      lon: -122.4966718
+      lat: 48.758954
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 6333b493-3ff3-42bb-befb-f614d033b209
+      confidence: high
+      provisional: false
+      bytes: 151673
+      path: models/washington/whatcom/74001989/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id020
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001989.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001989.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001989
+      matchEvidence: &id017
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id019
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '74001989'
@@ -298,9 +490,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id017
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -317,27 +507,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001989.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001989.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001989
+      materials: *id018
+      model:
+        slug: '74001989'
+        name: Bacon, George H., House
+        nrhpRef: '74001989'
+        buildingId: 6333b493-3ff3-42bb-befb-f614d033b209
+        eaveHeightM: 7.2
+        totalHeightM: 10.2
+        lon: -122.4966718
+        lat: 48.758954
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/74001989/sculpt.py
+        quality:
+          scores: *id019
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id020
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/74001989/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   fb81a790-cdbb-409c-9e31-aabe0bd39003:
     gersId: fb81a790-cdbb-409c-9e31-aabe0bd39003
-    nrhpRefs:
+    nrhpRefs: &id021
     - '04001371'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint rect0.57 merged/irregular; inset main block.
+    heldRefs: *id021
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 04001371/candidate.gltf
+    modelPath: models/washington/whatcom/04001371/candidate.gltf
+    bytes: 301790
+    sha256: a3e9b288d9fcffc154d953ed805edab2bdab1adc519240b6469e5ba90ff6cb31
+    web:
+    - ref: '04001371'
+      name: Barlow Building
+      city: Bellingham
+      county: Whatcom
+      address: 211 W. Holly St.
+      lon: -122.4815708
+      lat: 48.7521541
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fb81a790-cdbb-409c-9e31-aabe0bd39003
+      confidence: medium
+      provisional: false
+      bytes: 301790
+      path: models/washington/whatcom/04001371/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id025
+      - Footprint rect0.57 merged/irregular; inset main block.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint rect0.57 merged/irregular; inset main block.
+      materials: &id023
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001371.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001371.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001371
+      matchEvidence: &id022
+      - NRHP point inside footprint
+      judgeSelfCheck: &id024
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.4
+      judgeMean: 2.98
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '04001371'
@@ -361,8 +605,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 147.2
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id022
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -379,10 +622,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001371.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001371.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001371
+      materials: *id023
+      model:
+        slug: '04001371'
+        name: Barlow Building
+        nrhpRef: '04001371'
+        buildingId: fb81a790-cdbb-409c-9e31-aabe0bd39003
+        eaveHeightM: 7.4
+        totalHeightM: 8.1
+        lon: -122.4815708
+        lat: 48.7521541
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/04001371/sculpt.py
+        quality:
+          scores: *id024
+          mean: 2.98
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id025
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/04001371/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88003448:
     gersId: null
     nrhpRefs:
@@ -443,21 +705,58 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003448
   573968e2-35cc-49de-a352-2cf36e13f4d3:
     gersId: 573968e2-35cc-49de-a352-2cf36e13f4d3
-    nrhpRefs:
+    nrhpRefs: &id026
     - '11000987'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id026
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 11000987/candidate.gltf
+    modelPath: models/washington/whatcom/11000987/candidate.gltf
+    bytes: 378739
+    sha256: 6b23b4b8ba056b0440b44dcbae741a1d73a24a59a85f17c5cf276d3675bdcd83
+    web:
+    - ref: '11000987'
+      name: Bellingham City Hall
+      city: Bellingham
+      county: Whatcom
+      address: 210 Lottie St.
+      lon: -122.4789333
+      lat: 48.7553677
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 573968e2-35cc-49de-a352-2cf36e13f4d3
+      confidence: high
+      provisional: false
+      bytes: 378739
+      path: models/washington/whatcom/11000987/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id030
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id028
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000987.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000987.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000987
+      matchEvidence: &id027
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id029
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '11000987'
@@ -481,10 +780,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id027
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -501,27 +797,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000987.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000987.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000987
+      materials: *id028
+      model:
+        slug: '11000987'
+        name: Bellingham City Hall
+        nrhpRef: '11000987'
+        buildingId: 573968e2-35cc-49de-a352-2cf36e13f4d3
+        eaveHeightM: 11.0
+        totalHeightM: 13.5
+        lon: -122.4789333
+        lat: 48.7553677
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/11000987/sculpt.py
+        quality:
+          scores: *id029
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id030
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/11000987/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   cb955645-c433-44ff-a893-b5fc5dfdad4b:
     gersId: cb955645-c433-44ff-a893-b5fc5dfdad4b
-    nrhpRefs:
+    nrhpRefs: &id031
     - '13001032'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id031
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 13001032/candidate.gltf
+    modelPath: models/washington/whatcom/13001032/candidate.gltf
+    bytes: 448968
+    sha256: 11a249812f8327956dc32605287a54a4c93881a00c140f5c5407d7041905ce7b
+    web:
+    - ref: '13001032'
+      name: Bellingham Herald Building
+      city: Bellingham
+      county: Whatcom
+      address: 1155 N. State St.
+      lon: -122.4792544
+      lat: 48.747385
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cb955645-c433-44ff-a893-b5fc5dfdad4b
+      confidence: high
+      provisional: true
+      bytes: 448968
+      path: models/washington/whatcom/13001032/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id035
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id033
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13001032.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13001032.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13001032
+      matchEvidence: &id032
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '13001032'
@@ -546,9 +897,7 @@ models:
         distanceM: 210.8
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id032
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -564,27 +913,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13001032.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13001032.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13001032
+      materials: *id033
+      model:
+        slug: '13001032'
+        name: Bellingham Herald Building
+        nrhpRef: '13001032'
+        buildingId: cb955645-c433-44ff-a893-b5fc5dfdad4b
+        eaveHeightM: 21.0
+        totalHeightM: 22.0
+        lon: -122.4792544
+        lat: 48.747385
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/13001032/sculpt.py
+        quality:
+          scores: *id034
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id035
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/13001032/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   8706e5ec-c73a-4d8e-b1bc-f129f0135c20:
     gersId: 8706e5ec-c73a-4d8e-b1bc-f129f0135c20
-    nrhpRefs:
+    nrhpRefs: &id036
     - '83004275'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id036
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83004275/candidate.gltf
+    modelPath: models/washington/whatcom/83004275/candidate.gltf
+    bytes: 357216
+    sha256: 2b49bf713dda489effd6415b87a74de985213407b1d5df7f53a8b6ecc9d6dc8f
+    web:
+    - ref: '83004275'
+      name: Bellingham National Bank Building
+      city: Bellingham
+      county: Whatcom
+      address: 101-111 E. Holly St.
+      lon: -122.4786536
+      lat: 48.7497312
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8706e5ec-c73a-4d8e-b1bc-f129f0135c20
+      confidence: high
+      provisional: false
+      bytes: 357216
+      path: models/washington/whatcom/83004275/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id040
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004275.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004275.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004275
+      matchEvidence: &id037
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id039
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83004275'
@@ -608,10 +1012,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id037
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -627,27 +1028,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004275.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004275.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004275
+      materials: *id038
+      model:
+        slug: '83004275'
+        name: Bellingham National Bank Building
+        nrhpRef: '83004275'
+        buildingId: 8706e5ec-c73a-4d8e-b1bc-f129f0135c20
+        eaveHeightM: 18.0
+        totalHeightM: 19.0
+        lon: -122.4786536
+        lat: 48.7497312
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/83004275/sculpt.py
+        quality:
+          scores: *id039
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id040
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/83004275/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   49bcbcc8-2fe9-413d-ad5a-c54126b44aba:
     gersId: 49bcbcc8-2fe9-413d-ad5a-c54126b44aba
-    nrhpRefs:
+    nrhpRefs: &id041
     - '03000306'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id041
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 03000306/candidate.gltf
+    modelPath: models/washington/whatcom/03000306/candidate.gltf
+    bytes: 147123
+    sha256: 8836ae9c7787a5532b7801c0a57bdda85cfb866610ca87d6ffbb90e6f68d562a
+    web:
+    - ref: '03000306'
+      name: Berthusen Barn and Privy
+      city: Lynden
+      county: Whatcom
+      address: 8837 Bethusen Rd.
+      lon: -122.5083678
+      lat: 48.9619664
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 49bcbcc8-2fe9-413d-ad5a-c54126b44aba
+      confidence: medium
+      provisional: false
+      bytes: 147123
+      path: models/washington/whatcom/03000306/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id045
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id043
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000306.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000306.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000306
+      matchEvidence: &id042
+      - NRHP point 4.2 m from footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id044
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '03000306'
@@ -671,9 +1126,7 @@ models:
         distanceM: 4.2
         addressDistanceM: null
         nameSimilarity: 0.67
-        evidence:
-        - NRHP point 4.2 m from footprint
-        - name similarity 0.67
+        evidence: *id042
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -689,27 +1142,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000306.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000306.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000306
+      materials: *id043
+      model:
+        slug: '03000306'
+        name: Berthusen Barn and Privy
+        nrhpRef: '03000306'
+        buildingId: 49bcbcc8-2fe9-413d-ad5a-c54126b44aba
+        eaveHeightM: 7.0
+        totalHeightM: 15.0
+        lon: -122.5083678
+        lat: 48.9619664
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/03000306/sculpt.py
+        quality:
+          scores: *id044
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id045
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/03000306/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   d67c3bc1-a9ed-47ea-9df4-5b285952faf3:
     gersId: d67c3bc1-a9ed-47ea-9df4-5b285952faf3
-    nrhpRefs:
+    nrhpRefs: &id046
     - '80004012'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id046
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 80004012/candidate.gltf
+    modelPath: models/washington/whatcom/80004012/candidate.gltf
+    bytes: 146007
+    sha256: c795baaad76205c71cd76fe228cdc4d8c7ea4e4466cb8851b6ac0dbe45d62352
+    web:
+    - ref: '80004012'
+      name: Black, Alfred L., House
+      city: Bellingham
+      county: Whatcom
+      address: 158 S. Forest St.
+      lon: -122.4949949
+      lat: 48.7352194
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d67c3bc1-a9ed-47ea-9df4-5b285952faf3
+      confidence: medium
+      provisional: false
+      bytes: 146007
+      path: models/washington/whatcom/80004012/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id050
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id048
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004012.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004012.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004012
+      matchEvidence: &id047
+      - NRHP point 3.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id049
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '80004012'
@@ -733,9 +1240,7 @@ models:
         distanceM: 3.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 3.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id047
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -752,10 +1257,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004012.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004012.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004012
+      materials: *id048
+      model:
+        slug: '80004012'
+        name: Black, Alfred L., House
+        nrhpRef: '80004012'
+        buildingId: d67c3bc1-a9ed-47ea-9df4-5b285952faf3
+        eaveHeightM: 7.4
+        totalHeightM: 10.8
+        lon: -122.4949949
+        lat: 48.7352194
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/80004012/sculpt.py
+        quality:
+          scores: *id049
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id050
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/80004012/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-75001881:
     gersId: null
     nrhpRefs:
@@ -932,21 +1456,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001219
   abf2b2f5-b14f-42d4-b74c-9f0616fd5f1c:
     gersId: abf2b2f5-b14f-42d4-b74c-9f0616fd5f1c
-    nrhpRefs:
+    nrhpRefs: &id051
     - '88003446'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id051
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88003446/candidate.gltf
+    modelPath: models/washington/whatcom/88003446/candidate.gltf
+    bytes: 47384
+    sha256: cbb88f10e942a7be71f2f209b2bccc09386f265c0a559b3ed471d1ef619ce5fe
+    web:
+    - ref: '88003446'
+      name: Copper Mountain Fire Lookout
+      city: Newhalem
+      county: Whatcom
+      address: On Copper Mountain, 10 mi. E of Hannegan Campground
+      lon: -121.4626274
+      lat: 48.9084506
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: abf2b2f5-b14f-42d4-b74c-9f0616fd5f1c
+      confidence: medium
+      provisional: false
+      bytes: 47384
+      path: models/washington/whatcom/88003446/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id055
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id053
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003446.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003446.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003446
+      matchEvidence: &id052
+      - NRHP point 55.3 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id054
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88003446'
@@ -970,9 +1529,7 @@ models:
         distanceM: 55.3
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 55.3 m from footprint
-        - name similarity 1.00
+        evidence: *id052
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -988,27 +1545,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003446.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003446.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003446
+      materials: *id053
+      model:
+        slug: '88003446'
+        name: Copper Mountain Fire Lookout
+        nrhpRef: '88003446'
+        buildingId: abf2b2f5-b14f-42d4-b74c-9f0616fd5f1c
+        eaveHeightM: 2.9
+        totalHeightM: 4.6
+        lon: -121.4626274
+        lat: 48.9084506
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/88003446/sculpt.py
+        quality:
+          scores: *id054
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id055
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/88003446/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   8273f17c-e796-401d-a04e-4f71cd34d1bf:
     gersId: 8273f17c-e796-401d-a04e-4f71cd34d1bf
-    nrhpRefs:
+    nrhpRefs: &id056
     - '04001370'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id056
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 04001370/candidate.gltf
+    modelPath: models/washington/whatcom/04001370/candidate.gltf
+    bytes: 171906
+    sha256: 27c0f32110c6137c6fdcf5abf3bab0bc252adb4a5a4548e9c53cc3275e81ab02
+    web:
+    - ref: '04001370'
+      name: Daylight Building
+      city: Bellingham
+      county: Whatcom
+      address: 1201-1213 N. State St.
+      lon: -122.4786141
+      lat: 48.7477698
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8273f17c-e796-401d-a04e-4f71cd34d1bf
+      confidence: medium
+      provisional: true
+      bytes: 171906
+      path: models/washington/whatcom/04001370/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id060
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001370.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001370.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001370
+      matchEvidence: &id057
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id059
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '04001370'
@@ -1033,9 +1644,7 @@ models:
         distanceM: 193.0
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id057
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1052,10 +1661,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001370.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001370.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001370
+      materials: *id058
+      model:
+        slug: '04001370'
+        name: Daylight Building
+        nrhpRef: '04001370'
+        buildingId: 8273f17c-e796-401d-a04e-4f71cd34d1bf
+        eaveHeightM: 8.2
+        totalHeightM: 9.0
+        lon: -122.4786141
+        lat: 48.7477698
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/04001370/sculpt.py
+        quality:
+          scores: *id059
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id060
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/04001370/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88003452:
     gersId: null
     nrhpRefs:
@@ -1116,21 +1744,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003452
   b93da5bc-4943-4c46-ad3c-ce736528e11c:
     gersId: b93da5bc-4943-4c46-ad3c-ce736528e11c
-    nrhpRefs:
+    nrhpRefs: &id061
     - '88003451'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id061
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88003451/candidate.gltf
+    modelPath: models/washington/whatcom/88003451/candidate.gltf
+    bytes: 47372
+    sha256: e6654bdc73c986be1e16240a7f04aeef511cac874500b7680dee71aa13486052
+    web:
+    - ref: '88003451'
+      name: Desolation Peak Lookout
+      city: Hozomeen
+      county: Whatcom
+      address: On Desolation Peak E of Ross Lake, 6 mi. S of Canadian border
+      lon: -121.0163179
+      lat: 48.9113032
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b93da5bc-4943-4c46-ad3c-ce736528e11c
+      confidence: medium
+      provisional: false
+      bytes: 47372
+      path: models/washington/whatcom/88003451/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id065
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id063
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003451.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003451.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003451
+      matchEvidence: &id062
+      - NRHP point 20.7 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id064
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88003451'
@@ -1154,9 +1817,7 @@ models:
         distanceM: 20.7
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 20.7 m from footprint
-        - name similarity 1.00
+        evidence: *id062
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1172,10 +1833,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003451.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003451.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003451
+      materials: *id063
+      model:
+        slug: '88003451'
+        name: Desolation Peak Lookout
+        nrhpRef: '88003451'
+        buildingId: b93da5bc-4943-4c46-ad3c-ce736528e11c
+        eaveHeightM: 2.9
+        totalHeightM: 4.6
+        lon: -121.0163179
+        lat: 48.9113032
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/88003451/sculpt.py
+        quality:
+          scores: *id064
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id065
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/88003451/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-74000909:
     gersId: null
     nrhpRefs:
@@ -1468,21 +2148,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002566
   16289633-02e4-4cff-8c33-33a98da0cfdb:
     gersId: 16289633-02e4-4cff-8c33-33a98da0cfdb
-    nrhpRefs:
+    nrhpRefs: &id066
     - '83003357'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint rect0.60 irregular; bounds model.
+    heldRefs: *id066
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003357/candidate.gltf
+    modelPath: models/washington/whatcom/83003357/candidate.gltf
+    bytes: 151456
+    sha256: 68b7d71f40e6ccde1d696cc47a32faca44cbe028a03e7e1a04d87704295b9953
+    web:
+    - ref: '83003357'
+      name: Eldridge Homesite and Mansion
+      city: Bellingham
+      county: Whatcom
+      address: 2915 Eldridge Ave.
+      lon: -122.5095113
+      lat: 48.7627066
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 16289633-02e4-4cff-8c33-33a98da0cfdb
+      confidence: medium
+      provisional: false
+      bytes: 151456
+      path: models/washington/whatcom/83003357/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id070
+      - Footprint rect0.60 irregular; bounds model.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint rect0.60 irregular; bounds model.
+      materials: &id068
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003357.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003357.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003357
+      matchEvidence: &id067
+      - NRHP point 10.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id069
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.8
+      judgeMean: 3.06
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003357'
@@ -1506,9 +2222,7 @@ models:
         distanceM: 10.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 10.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id067
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1525,10 +2239,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003357.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003357.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003357
+      materials: *id068
+      model:
+        slug: '83003357'
+        name: Eldridge Homesite and Mansion
+        nrhpRef: '83003357'
+        buildingId: 16289633-02e4-4cff-8c33-33a98da0cfdb
+        eaveHeightM: 7.6
+        totalHeightM: 11.4
+        lon: -122.5095113
+        lat: 48.7627066
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/83003357/sculpt.py
+        quality:
+          scores: *id069
+          mean: 3.06
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id070
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/83003357/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-77001363:
     gersId: null
     nrhpRefs:
@@ -1589,21 +2322,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001363
   cb9301e4-189a-4f0a-90ad-e0031f7bdb19:
     gersId: cb9301e4-189a-4f0a-90ad-e0031f7bdb19
-    nrhpRefs:
+    nrhpRefs: &id071
     - '82004907'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id071
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004907/candidate.gltf
+    modelPath: models/washington/whatcom/82004907/candidate.gltf
+    bytes: 186818
+    sha256: 2a1f857533bc1f696f1cd2e9ba72d72967def76d72cc2e5e0b1811438d9ff7a5
+    web:
+    - ref: '82004907'
+      name: Fairhaven Library
+      city: Bellingham
+      county: Whatcom
+      address: 1105 12th St.
+      lon: -122.5018353
+      lat: 48.7214195
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cb9301e4-189a-4f0a-90ad-e0031f7bdb19
+      confidence: medium
+      provisional: true
+      bytes: 186818
+      path: models/washington/whatcom/82004907/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id075
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id073
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004907.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004907.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004907
+      matchEvidence: &id072
+      - NRHP point 53.6 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id074
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '82004907'
@@ -1628,9 +2396,7 @@ models:
         distanceM: 53.6
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 53.6 m from footprint
-        - name similarity 1.00
+        evidence: *id072
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1647,10 +2413,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004907.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004907.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004907
+      materials: *id073
+      model:
+        slug: '82004907'
+        name: Fairhaven Library
+        nrhpRef: '82004907'
+        buildingId: cb9301e4-189a-4f0a-90ad-e0031f7bdb19
+        eaveHeightM: 7.6
+        totalHeightM: 10.6
+        lon: -122.5018353
+        lat: 48.7214195
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/82004907/sculpt.py
+        quality:
+          scores: *id074
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id075
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/82004907/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88003454:
     gersId: null
     nrhpRefs:
@@ -1711,21 +2496,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003454
   2d5087a6-f624-4409-8777-5b7d29957235:
     gersId: 2d5087a6-f624-4409-8777-5b7d29957235
-    nrhpRefs:
+    nrhpRefs: &id076
     - '83003358'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id076
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83003358/candidate.gltf
+    modelPath: models/washington/whatcom/83003358/candidate.gltf
+    bytes: 383256
+    sha256: 086822e08ba67b34cf10c70e4200919642c388a52ecf77f0f68194dc95f1cb7c
+    web:
+    - ref: '83003358'
+      name: Flatiron Building
+      city: Bellingham
+      county: Whatcom
+      address: 1311-1319 Bay St.
+      lon: -122.480745
+      lat: 48.7516757
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 2d5087a6-f624-4409-8777-5b7d29957235
+      confidence: medium
+      provisional: false
+      bytes: 383256
+      path: models/washington/whatcom/83003358/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id080
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id078
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003358.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003358.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003358
+      matchEvidence: &id077
+      - NRHP point 6.4 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id079
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83003358'
@@ -1749,9 +2569,7 @@ models:
         distanceM: 6.4
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 6.4 m from footprint
-        - name similarity 1.00
+        evidence: *id077
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1768,27 +2586,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003358.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003358.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003358
+      materials: *id078
+      model:
+        slug: '83003358'
+        name: Flatiron Building
+        nrhpRef: '83003358'
+        buildingId: 2d5087a6-f624-4409-8777-5b7d29957235
+        eaveHeightM: 22.0
+        totalHeightM: 22.8
+        lon: -122.480745
+        lat: 48.7516757
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/83003358/sculpt.py
+        quality:
+          scores: *id079
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id080
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/83003358/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   db6c3243-b568-4672-a517-c0004039c4d7:
     gersId: db6c3243-b568-4672-a517-c0004039c4d7
-    nrhpRefs:
+    nrhpRefs: &id081
     - '72001282'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id081
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 72001282/candidate.gltf
+    modelPath: models/washington/whatcom/72001282/candidate.gltf
+    bytes: 158905
+    sha256: 3cbfa5bd3d5eb4a71fbf0ff158801f882e041abedac065e49ef59feb8b65cb7c
+    web:
+    - ref: '72001282'
+      name: Gamwell House
+      city: Bellingham
+      county: Whatcom
+      address: 1001 16th St.
+      lon: -122.4968095
+      lat: 48.7237881
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: db6c3243-b568-4672-a517-c0004039c4d7
+      confidence: medium
+      provisional: false
+      bytes: 158905
+      path: models/washington/whatcom/72001282/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id085
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id083
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001282.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001282.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001282
+      matchEvidence: &id082
+      - NRHP point 0.6 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id084
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '72001282'
@@ -1812,9 +2684,7 @@ models:
         distanceM: 0.6
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 0.6 m from footprint
-        - name similarity 1.00
+        evidence: *id082
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1831,10 +2701,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001282.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001282.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001282
+      materials: *id083
+      model:
+        slug: '72001282'
+        name: Gamwell House
+        nrhpRef: '72001282'
+        buildingId: db6c3243-b568-4672-a517-c0004039c4d7
+        eaveHeightM: 7.6
+        totalHeightM: 10.8
+        lon: -122.4968095
+        lat: 48.7237881
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/72001282/sculpt.py
+        quality:
+          scores: *id084
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id085
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/72001282/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-80004013:
     gersId: null
     nrhpRefs:
@@ -1953,21 +2842,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000499
   6e03b1b5-60d0-461e-a805-dbe1d7f19354:
     gersId: 6e03b1b5-60d0-461e-a805-dbe1d7f19354
-    nrhpRefs:
+    nrhpRefs: &id086
     - '75001879'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id086
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001879/candidate.gltf
+    modelPath: models/washington/whatcom/75001879/candidate.gltf
+    bytes: 108989
+    sha256: d00e9a04da954678f98fbb3102e88f33a13e2d3768e9c296392d09bc5d366aa9
+    web:
+    - ref: '75001879'
+      name: Great Northern Passenger Station
+      city: Bellingham
+      county: Whatcom
+      address: S end of D St.
+      lon: -122.486538
+      lat: 48.7538103
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 6e03b1b5-60d0-461e-a805-dbe1d7f19354
+      confidence: high
+      provisional: false
+      bytes: 108989
+      path: models/washington/whatcom/75001879/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id090
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id088
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001879.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001879.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001879
+      matchEvidence: &id087
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id089
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '75001879'
@@ -1991,9 +2915,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id087
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2010,27 +2932,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001879.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001879.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001879
+      materials: *id088
+      model:
+        slug: '75001879'
+        name: Great Northern Passenger Station
+        nrhpRef: '75001879'
+        buildingId: 6e03b1b5-60d0-461e-a805-dbe1d7f19354
+        eaveHeightM: 4.6
+        totalHeightM: 7.6
+        lon: -122.486538
+        lat: 48.7538103
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/75001879/sculpt.py
+        quality:
+          scores: *id089
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id090
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/75001879/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   4c9eaee4-a93e-4f3e-9b7f-dbfc517b2ee0:
     gersId: 4c9eaee4-a93e-4f3e-9b7f-dbfc517b2ee0
-    nrhpRefs:
+    nrhpRefs: &id091
     - '01000477'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id091
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 01000477/candidate.gltf
+    modelPath: models/washington/whatcom/01000477/candidate.gltf
+    bytes: 253502
+    sha256: 4c5b9665e7ba4c0f2cad61bc0438c39f79112bb7d72aff9e1d0fba0f745da0b8
+    web:
+    - ref: '01000477'
+      name: Hotel Laube
+      city: Bellingham
+      county: Whatcom
+      address: 1226 N. State St.
+      lon: -122.4776684
+      lat: 48.7475885
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4c9eaee4-a93e-4f3e-9b7f-dbfc517b2ee0
+      confidence: high
+      provisional: false
+      bytes: 253502
+      path: models/washington/whatcom/01000477/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id095
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id093
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000477.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000477.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000477
+      matchEvidence: &id092
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id094
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '01000477'
@@ -2054,10 +3031,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id092
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2073,10 +3047,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000477.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000477.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000477
+      materials: *id093
+      model:
+        slug: '01000477'
+        name: Hotel Laube
+        nrhpRef: '01000477'
+        buildingId: 4c9eaee4-a93e-4f3e-9b7f-dbfc517b2ee0
+        eaveHeightM: 10.6
+        totalHeightM: 11.4
+        lon: -122.4776684
+        lat: 48.7475885
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/01000477/sculpt.py
+        quality:
+          scores: *id094
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id095
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/01000477/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-74001990:
     gersId: null
     nrhpRefs:
@@ -2137,21 +3130,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001990
   0374e685-80d0-42db-9fdb-dac946626e24:
     gersId: 0374e685-80d0-42db-9fdb-dac946626e24
-    nrhpRefs:
+    nrhpRefs: &id096
     - '03001127'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id096
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 03001127/candidate.gltf
+    modelPath: models/washington/whatcom/03001127/candidate.gltf
+    bytes: 129298
+    sha256: c4a42d3a81c343cfdea5b02006acae0809cb44f4111126ff123a4b435fede7c8
+    web:
+    - ref: '03001127'
+      name: Immanuel School of Industries--Department of Public Welfare
+      city: Bellingham
+      county: Whatcom
+      address: 1303 Astor St.
+      lon: -122.4894259
+      lat: 48.7572802
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0374e685-80d0-42db-9fdb-dac946626e24
+      confidence: medium
+      provisional: false
+      bytes: 129298
+      path: models/washington/whatcom/03001127/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id100
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id098
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001127.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001127.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001127
+      matchEvidence: &id097
+      - NRHP point 9.9 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id099
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '03001127'
@@ -2175,9 +3203,7 @@ models:
         distanceM: 9.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 9.9 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id097
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2194,10 +3220,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001127.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001127.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001127
+      materials: *id098
+      model:
+        slug: '03001127'
+        name: Immanuel School of Industries--Department of Public Welfare
+        nrhpRef: '03001127'
+        buildingId: 0374e685-80d0-42db-9fdb-dac946626e24
+        eaveHeightM: 6.8
+        totalHeightM: 9.6
+        lon: -122.4894259
+        lat: 48.7572802
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/03001127/sculpt.py
+        quality:
+          scores: *id099
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id100
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/03001127/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88003450:
     gersId: null
     nrhpRefs:
@@ -2317,21 +3362,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000708
   42b0525f-4e12-41c2-8e57-44ce30bf3609:
     gersId: 42b0525f-4e12-41c2-8e57-44ce30bf3609
-    nrhpRefs:
+    nrhpRefs: &id101
     - '75001880'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id101
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001880/candidate.gltf
+    modelPath: models/washington/whatcom/75001880/candidate.gltf
+    bytes: 135581
+    sha256: d4cab07d80b877584d5f9ce0abfccb28d4d6ff326fdb88b39c9314f2bde29bc9
+    web:
+    - ref: '75001880'
+      name: Larrabee House
+      city: Bellingham
+      county: Whatcom
+      address: 405 Fieldstone Rd.
+      lon: -122.5085952
+      lat: 48.7117622
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 42b0525f-4e12-41c2-8e57-44ce30bf3609
+      confidence: medium
+      provisional: false
+      bytes: 135581
+      path: models/washington/whatcom/75001880/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id105
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id103
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001880.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001880.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001880
+      matchEvidence: &id102
+      - NRHP point inside footprint
+      judgeSelfCheck: &id104
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '75001880'
@@ -2355,8 +3434,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id102
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2372,27 +3450,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001880.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001880.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001880
+      materials: *id103
+      model:
+        slug: '75001880'
+        name: Larrabee House
+        nrhpRef: '75001880'
+        buildingId: 42b0525f-4e12-41c2-8e57-44ce30bf3609
+        eaveHeightM: 7.4
+        totalHeightM: 10.2
+        lon: -122.5085952
+        lat: 48.7117622
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/75001880/sculpt.py
+        quality:
+          scores: *id104
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id105
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/75001880/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   1a45e02d-54da-4c1d-973b-aa982b92564e:
     gersId: 1a45e02d-54da-4c1d-973b-aa982b92564e
-    nrhpRefs:
+    nrhpRefs: &id106
     - '82004306'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id106
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004306/candidate.gltf
+    modelPath: models/washington/whatcom/82004306/candidate.gltf
+    bytes: 1440348
+    sha256: 1e7efba38c5bfdb2ba63a0f2ca308391309835e49b5374e5137ccb8b0efc5a61
+    web:
+    - ref: '82004306'
+      name: Leopold Hotel
+      city: Bellingham
+      county: Whatcom
+      address: 1224 Cornwall Ave.
+      lon: -122.4797461
+      lat: 48.7490523
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1a45e02d-54da-4c1d-973b-aa982b92564e
+      confidence: high
+      provisional: false
+      bytes: 1440348
+      path: models/washington/whatcom/82004306/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id110
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id108
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004306.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004306.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004306
+      matchEvidence: &id107
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id109
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '82004306'
@@ -2416,10 +3549,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id107
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2435,27 +3565,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004306.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004306.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004306
+      materials: *id108
+      model:
+        slug: '82004306'
+        name: Leopold Hotel
+        nrhpRef: '82004306'
+        buildingId: 1a45e02d-54da-4c1d-973b-aa982b92564e
+        eaveHeightM: 29.0
+        totalHeightM: 31.5
+        lon: -122.4797461
+        lat: 48.7490523
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/82004306/sculpt.py
+        quality:
+          scores: *id109
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id110
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/82004306/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   e464ad67-a4af-4b57-a957-ce96f8b92672:
     gersId: e464ad67-a4af-4b57-a957-ce96f8b92672
-    nrhpRefs:
+    nrhpRefs: &id111
     - '11000476'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id111
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 11000476/candidate.gltf
+    modelPath: models/washington/whatcom/11000476/candidate.gltf
+    bytes: 270994
+    sha256: 6d8e780800869d6eb2d022be24c2d3255685ee4d41ef0ff9b82a1acef240be56
+    web:
+    - ref: '11000476'
+      name: Lynden Department Store
+      city: Lynden
+      county: Whatcom
+      address: 444 Front St.
+      lon: -122.4528906
+      lat: 48.9431541
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e464ad67-a4af-4b57-a957-ce96f8b92672
+      confidence: high
+      provisional: false
+      bytes: 270994
+      path: models/washington/whatcom/11000476/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id115
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id113
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000476.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000476.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000476
+      matchEvidence: &id112
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id114
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '11000476'
@@ -2479,9 +3664,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.2
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id112
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2497,10 +3680,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000476.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000476.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000476
+      materials: *id113
+      model:
+        slug: '11000476'
+        name: Lynden Department Store
+        nrhpRef: '11000476'
+        buildingId: e464ad67-a4af-4b57-a957-ce96f8b92672
+        eaveHeightM: 10.8
+        totalHeightM: 11.6
+        lon: -122.4528906
+        lat: 48.9431541
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/11000476/sculpt.py
+        quality:
+          scores: *id114
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id115
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/11000476/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-97000551:
     gersId: null
     nrhpRefs:
@@ -2677,21 +3879,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000371
   513b4cd9-7ab5-4ee3-91fc-92d9366777e0:
     gersId: 513b4cd9-7ab5-4ee3-91fc-92d9366777e0
-    nrhpRefs:
+    nrhpRefs: &id116
     - 04001594
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id116
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 04001594/candidate.gltf
+    modelPath: models/washington/whatcom/04001594/candidate.gltf
+    bytes: 148879
+    sha256: d78ff433d2d09133893ac06dc95ad5f896e2d4f451aa992541a86e0e6c5e009f
+    web:
+    - ref: 04001594
+      name: Morse Hardware Company Building
+      city: Bellingham
+      county: Whatcom
+      address: 1023-1025 N. State St.
+      lon: -122.4814093
+      lat: 48.7459157
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 513b4cd9-7ab5-4ee3-91fc-92d9366777e0
+      confidence: low
+      provisional: true
+      bytes: 148879
+      path: models/washington/whatcom/04001594/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id120
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id118
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001594.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001594.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001594
+      matchEvidence: &id117
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id119
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: 04001594
@@ -2717,8 +3953,7 @@ models:
         distanceM: 197.4
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id117
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2734,27 +3969,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001594.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001594.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001594
+      materials: *id118
+      model:
+        slug: 04001594
+        name: Morse Hardware Company Building
+        nrhpRef: 04001594
+        buildingId: 513b4cd9-7ab5-4ee3-91fc-92d9366777e0
+        eaveHeightM: 7.8
+        totalHeightM: 8.6
+        lon: -122.4814093
+        lat: 48.7459157
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/04001594/sculpt.py
+        quality:
+          scores: *id119
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id120
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/04001594/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   c7dbbec1-5755-4717-97f8-982b05fefe08:
     gersId: c7dbbec1-5755-4717-97f8-982b05fefe08
-    nrhpRefs:
+    nrhpRefs: &id121
     - '77001364'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id121
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 77001364/candidate.gltf
+    modelPath: models/washington/whatcom/77001364/candidate.gltf
+    bytes: 148513
+    sha256: 5984d11c45e3c3f1cbcb1d68cb9a1432a7a6418e8537d59db3453a156ec4c9b1
+    web:
+    - ref: '77001364'
+      name: Morse, Robert I., House
+      city: Bellingham
+      county: Whatcom
+      address: 1014 N. Garden St.
+      lon: -122.4783679
+      lat: 48.7444002
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c7dbbec1-5755-4717-97f8-982b05fefe08
+      confidence: medium
+      provisional: true
+      bytes: 148513
+      path: models/washington/whatcom/77001364/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id125
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id123
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001364.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001364.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001364
+      matchEvidence: &id122
+      - NRHP point inside footprint
+      - exact address 5.8 m from footprint
+      judgeSelfCheck: &id124
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '77001364'
@@ -2779,9 +4068,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 5.8
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact address 5.8 m from footprint
+        evidence: *id122
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2798,27 +4085,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001364.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001364.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001364
+      materials: *id123
+      model:
+        slug: '77001364'
+        name: Morse, Robert I., House
+        nrhpRef: '77001364'
+        buildingId: c7dbbec1-5755-4717-97f8-982b05fefe08
+        eaveHeightM: 7.2
+        totalHeightM: 10.0
+        lon: -122.4783679
+        lat: 48.7444002
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/77001364/sculpt.py
+        quality:
+          scores: *id124
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id125
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/77001364/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   3fee4063-1e17-4164-8c5e-42960b21aa13:
     gersId: 3fee4063-1e17-4164-8c5e-42960b21aa13
-    nrhpRefs:
+    nrhpRefs: &id126
     - '78002786'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id126
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002786/candidate.gltf
+    modelPath: models/washington/whatcom/78002786/candidate.gltf
+    bytes: 423015
+    sha256: 9b1feacf78e3e6fa1a43c24517733831dd7de915edefca764e6f315e9b8cd005
+    web:
+    - ref: '78002786'
+      name: Mount Baker Theatre
+      city: Bellingham
+      county: Whatcom
+      address: 106 N. Commercial St.
+      lon: -122.4776537
+      lat: 48.7523748
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3fee4063-1e17-4164-8c5e-42960b21aa13
+      confidence: high
+      provisional: false
+      bytes: 423015
+      path: models/washington/whatcom/78002786/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id130
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id128
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002786.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002786.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002786
+      matchEvidence: &id127
+      - NRHP point 6.9 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id129
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '78002786'
@@ -2842,10 +4184,7 @@ models:
         distanceM: 6.9
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 6.9 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id127
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2862,10 +4201,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002786.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002786.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002786
+      materials: *id128
+      model:
+        slug: '78002786'
+        name: Mount Baker Theatre
+        nrhpRef: '78002786'
+        buildingId: 3fee4063-1e17-4164-8c5e-42960b21aa13
+        eaveHeightM: 8.0
+        totalHeightM: 8.8
+        lon: -122.4776537
+        lat: 48.7523748
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/78002786/sculpt.py
+        quality:
+          scores: *id129
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id130
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/78002786/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88002735:
     gersId: null
     nrhpRefs:
@@ -2926,21 +4284,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002735
   ea9fe4b5-dc23-4740-b58b-06db8d49120c:
     gersId: ea9fe4b5-dc23-4740-b58b-06db8d49120c
-    nrhpRefs:
+    nrhpRefs: &id131
     - '99000403'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint rect0.57 irregular; inset.
+    heldRefs: *id131
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 99000403/candidate.gltf
+    modelPath: models/washington/whatcom/99000403/candidate.gltf
+    bytes: 217231
+    sha256: c829257148ded2679c40b741707714beec86f83ada7f461d36d26d31f7c1ac2d
+    web:
+    - ref: '99000403'
+      name: Oakland Block
+      city: Bellingham
+      county: Whatcom
+      address: 310-318 W. Holly St. and 419 Champion St.
+      lon: -122.4817119
+      lat: 48.7517329
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ea9fe4b5-dc23-4740-b58b-06db8d49120c
+      confidence: high
+      provisional: true
+      bytes: 217231
+      path: models/washington/whatcom/99000403/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id135
+      - Footprint rect0.57 irregular; inset.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint rect0.57 irregular; inset.
+      materials: &id133
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000403.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000403.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000403
+      matchEvidence: &id132
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id134
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.6
+      judgeMean: 3.02
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '99000403'
@@ -2965,9 +4359,7 @@ models:
         distanceM: 200.2
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id132
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2984,27 +4376,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000403.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000403.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000403
+      materials: *id133
+      model:
+        slug: '99000403'
+        name: Oakland Block
+        nrhpRef: '99000403'
+        buildingId: ea9fe4b5-dc23-4740-b58b-06db8d49120c
+        eaveHeightM: 10.4
+        totalHeightM: 11.2
+        lon: -122.4817119
+        lat: 48.7517329
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/99000403/sculpt.py
+        quality:
+          scores: *id134
+          mean: 3.02
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id135
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/99000403/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   149fedfb-93bc-4140-a554-79f3ab454549:
     gersId: 149fedfb-93bc-4140-a554-79f3ab454549
-    nrhpRefs:
+    nrhpRefs: &id136
     - '77001365'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 3989m2 rect0.53 campus complex; inset main block.
+    heldRefs: *id136
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 77001365/candidate.gltf
+    modelPath: models/washington/whatcom/77001365/candidate.gltf
+    bytes: 629395
+    sha256: 3fe1378d40381df031927aeff4c4385ec54d8d698da387969b58c5ce86c2b7a6
+    web:
+    - ref: '77001365'
+      name: Old Main, Western Washington State College
+      city: Bellingham
+      county: Whatcom
+      address: 516 High St.
+      lon: -122.48402
+      lat: 48.7380186
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 149fedfb-93bc-4140-a554-79f3ab454549
+      confidence: medium
+      provisional: false
+      bytes: 629395
+      path: models/washington/whatcom/77001365/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id140
+      - Footprint 3989m2 rect0.53 campus complex; inset main block.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 3989m2 rect0.53 campus complex; inset main block.
+      materials: &id138
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001365.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001365.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001365
+      matchEvidence: &id137
+      - NRHP point inside footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id139
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.2
+      judgeMean: 2.94
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '77001365'
@@ -3028,9 +4475,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.33
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 0.33
+        evidence: *id137
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3047,27 +4492,84 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001365.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001365.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001365
+      materials: *id138
+      model:
+        slug: '77001365'
+        name: Old Main, Western Washington State College
+        nrhpRef: '77001365'
+        buildingId: 149fedfb-93bc-4140-a554-79f3ab454549
+        eaveHeightM: 12.0
+        totalHeightM: 15.5
+        lon: -122.48402
+        lat: 48.7380186
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/77001365/sculpt.py
+        quality:
+          scores: *id139
+          mean: 2.94
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id140
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/77001365/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   e58ae414-3a3a-40c0-b030-07ba4291da0b:
     gersId: e58ae414-3a3a-40c0-b030-07ba4291da0b
-    nrhpRefs:
+    nrhpRefs: &id141
     - '15000456'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Six-building complex; matched footprint rect0.58.
+    heldRefs: *id141
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 15000456/candidate.gltf
+    modelPath: models/washington/whatcom/15000456/candidate.gltf
+    bytes: 174467
+    sha256: 464b819a1ac4595c1aa6cbb918c8e64c05d9c94118bb2178198f6acf5edf5d11
+    web:
+    - ref: '15000456'
+      name: Orchard Terrace Apartments
+      city: Bellingham
+      county: Whatcom
+      address: 901 N. Forest St.
+      lon: -122.4823619
+      lat: 48.743667
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e58ae414-3a3a-40c0-b030-07ba4291da0b
+      confidence: high
+      provisional: false
+      bytes: 174467
+      path: models/washington/whatcom/15000456/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id145
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Six-building complex; matched footprint rect0.58.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Six-building complex; matched footprint rect0.58.
+      materials: &id143
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000456.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000456.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000456
+      matchEvidence: &id142
+      - NRHP point 14.9 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id144
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.8
+      judgeMean: 2.96
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '15000456'
@@ -3091,10 +4593,7 @@ models:
         distanceM: 14.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 14.9 m from footprint
-        - NRHP polygon overlap 1.00
-        - exact Overture address inside/on footprint
+        evidence: *id142
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3111,27 +4610,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000456.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000456.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000456
+      materials: *id143
+      model:
+        slug: '15000456'
+        name: Orchard Terrace Apartments
+        nrhpRef: '15000456'
+        buildingId: e58ae414-3a3a-40c0-b030-07ba4291da0b
+        eaveHeightM: 6.6
+        totalHeightM: 9.2
+        lon: -122.4823619
+        lat: 48.743667
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/15000456/sculpt.py
+        quality:
+          scores: *id144
+          mean: 2.96
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id145
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/15000456/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   958cb257-9fc1-421c-9012-8d12b5052f45:
     gersId: 958cb257-9fc1-421c-9012-8d12b5052f45
-    nrhpRefs:
+    nrhpRefs: &id146
     - '87001189'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id146
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87001189/candidate.gltf
+    modelPath: models/washington/whatcom/87001189/candidate.gltf
+    bytes: 51394
+    sha256: 785eab633bbb7352d2a61abd0107b4ae7ba33a5feccdb5dab563d61afd3f6bb7
+    web:
+    - ref: '87001189'
+      name: Park Butte Lookout
+      city: Sedro Wooley
+      county: Whatcom
+      address: Mt. Baker Ranger District, SW of the Easton Glacier of Mt. Baker
+      lon: -121.8564708
+      lat: 48.7165897
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 958cb257-9fc1-421c-9012-8d12b5052f45
+      confidence: medium
+      provisional: false
+      bytes: 51394
+      path: models/washington/whatcom/87001189/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id150
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id148
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001189.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001189.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001189
+      matchEvidence: &id147
+      - NRHP point 32.3 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id149
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87001189'
@@ -3155,9 +4708,7 @@ models:
         distanceM: 32.3
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 32.3 m from footprint
-        - name similarity 1.00
+        evidence: *id147
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3173,10 +4724,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001189.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001189.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001189
+      materials: *id148
+      model:
+        slug: '87001189'
+        name: Park Butte Lookout
+        nrhpRef: '87001189'
+        buildingId: 958cb257-9fc1-421c-9012-8d12b5052f45
+        eaveHeightM: 2.9
+        totalHeightM: 4.6
+        lon: -121.8564708
+        lat: 48.7165897
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/87001189/sculpt.py
+        quality:
+          scores: *id149
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id150
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/87001189/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-96001493:
     gersId: null
     nrhpRefs:
@@ -3295,21 +4865,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003447
   1d6138c6-91c1-4afc-a10e-c0443bec5da7:
     gersId: 1d6138c6-91c1-4afc-a10e-c0443bec5da7
-    nrhpRefs:
+    nrhpRefs: &id151
     - '71000881'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id151
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 71000881/candidate.gltf
+    modelPath: models/washington/whatcom/71000881/candidate.gltf
+    bytes: 78190
+    sha256: 21d7aa6ea0da93d7706271e6f47a4462af8c1488c66d99e18cbcb150318a5435
+    web:
+    - ref: '71000881'
+      name: Pickett House
+      city: Bellingham
+      county: Whatcom
+      address: 910 Bancroft St.
+      lon: -122.4856298
+      lat: 48.7561293
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1d6138c6-91c1-4afc-a10e-c0443bec5da7
+      confidence: high
+      provisional: false
+      bytes: 78190
+      path: models/washington/whatcom/71000881/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id155
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id153
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000881.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000881.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000881
+      matchEvidence: &id152
+      - NRHP point 8.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id154
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '71000881'
@@ -3333,10 +4939,7 @@ models:
         distanceM: 8.6
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 8.6 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id152
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3352,27 +4955,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000881.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000881.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000881
+      materials: *id153
+      model:
+        slug: '71000881'
+        name: Pickett House
+        nrhpRef: '71000881'
+        buildingId: 1d6138c6-91c1-4afc-a10e-c0443bec5da7
+        eaveHeightM: 5.8
+        totalHeightM: 8.2
+        lon: -122.4856298
+        lat: 48.7561293
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/71000881/sculpt.py
+        quality:
+          scores: *id154
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id155
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/71000881/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   cee7ef38-92c4-4f23-a5de-967780d9ce28:
     gersId: cee7ef38-92c4-4f23-a5de-967780d9ce28
-    nrhpRefs:
+    nrhpRefs: &id156
     - 03000861
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id156
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 03000861/candidate.gltf
+    modelPath: models/washington/whatcom/03000861/candidate.gltf
+    bytes: 76751
+    sha256: 31dd25752b766e4a9f431e28991862ea0e2742dfab36cdb9cb12a3dc61d54e4b
+    web:
+    - ref: 03000861
+      name: Richards, T.G., and Company Store
+      city: Bellingham
+      county: Whatcom
+      address: 1308 E St.
+      lon: -122.4863142
+      lat: 48.7548386
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cee7ef38-92c4-4f23-a5de-967780d9ce28
+      confidence: high
+      provisional: false
+      bytes: 76751
+      path: models/washington/whatcom/03000861/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id160
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id158
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000861.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000861.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000861
+      matchEvidence: &id157
+      - NRHP point 17.8 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id159
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: 03000861
@@ -3396,10 +5054,7 @@ models:
         distanceM: 17.8
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 17.8 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id157
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3416,27 +5071,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000861.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000861.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000861
+      materials: *id158
+      model:
+        slug: 03000861
+        name: Richards, T.G., and Company Store
+        nrhpRef: 03000861
+        buildingId: cee7ef38-92c4-4f23-a5de-967780d9ce28
+        eaveHeightM: 6.8
+        totalHeightM: 9.4
+        lon: -122.4863142
+        lat: 48.7548386
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/03000861/sculpt.py
+        quality:
+          scores: *id159
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id160
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/03000861/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   8e5d9d42-c2c7-4e36-95e7-5c698d5cda65:
     gersId: 8e5d9d42-c2c7-4e36-95e7-5c698d5cda65
-    nrhpRefs:
+    nrhpRefs: &id161
     - '77001366'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id161
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 77001366/candidate.gltf
+    modelPath: models/washington/whatcom/77001366/candidate.gltf
+    bytes: 148543
+    sha256: c6f4e9e5705203eee59dab08a8c0c66357ffe411b80aa8d5dca7d753373b7ad7
+    web:
+    - ref: '77001366'
+      name: Roeder, Victor A., House
+      city: Bellingham
+      county: Whatcom
+      address: 2600 Sunset Dr.
+      lon: -122.4791686
+      lat: 48.766069
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8e5d9d42-c2c7-4e36-95e7-5c698d5cda65
+      confidence: medium
+      provisional: true
+      bytes: 148543
+      path: models/washington/whatcom/77001366/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id165
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id163
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001366.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001366.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001366
+      matchEvidence: &id162
+      - exact Overture address inside/on footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id164
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '77001366'
@@ -3461,9 +5170,7 @@ models:
         distanceM: 62.2
         addressDistanceM: 0.0
         nameSimilarity: 0.25
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.25
+        evidence: *id162
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3480,27 +5187,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001366.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001366.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001366
+      materials: *id163
+      model:
+        slug: '77001366'
+        name: Roeder, Victor A., House
+        nrhpRef: '77001366'
+        buildingId: 8e5d9d42-c2c7-4e36-95e7-5c698d5cda65
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -122.4791686
+        lat: 48.766069
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/77001366/sculpt.py
+        quality:
+          scores: *id164
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id165
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/77001366/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   5d2f16f4-0f0d-4d8b-947c-b3dac2237aa6:
     gersId: 5d2f16f4-0f0d-4d8b-947c-b3dac2237aa6
-    nrhpRefs:
+    nrhpRefs: &id166
     - '78002787'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id166
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002787/candidate.gltf
+    modelPath: models/washington/whatcom/78002787/candidate.gltf
+    bytes: 344154
+    sha256: 1403a250781d642a431374915d0544a0048aa9ff2c99ac49f916abe41b675734
+    web:
+    - ref: '78002787'
+      name: Roth, Lottie, Block
+      city: Bellingham
+      county: Whatcom
+      address: 1106 W. Holly St.
+      lon: -122.4884238
+      lat: 48.755984
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5d2f16f4-0f0d-4d8b-947c-b3dac2237aa6
+      confidence: high
+      provisional: false
+      bytes: 344154
+      path: models/washington/whatcom/78002787/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id170
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id168
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002787.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002787.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002787
+      matchEvidence: &id167
+      - NRHP point 0.2 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id169
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '78002787'
@@ -3524,10 +5286,7 @@ models:
         distanceM: 0.2
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 0.2 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id167
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3544,27 +5303,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002787.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002787.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002787
+      materials: *id168
+      model:
+        slug: '78002787'
+        name: Roth, Lottie, Block
+        nrhpRef: '78002787'
+        buildingId: 5d2f16f4-0f0d-4d8b-947c-b3dac2237aa6
+        eaveHeightM: 11.4
+        totalHeightM: 12.2
+        lon: -122.4884238
+        lat: 48.755984
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/78002787/sculpt.py
+        quality:
+          scores: *id169
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id170
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/78002787/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   59235e7c-e672-4439-90d2-157b1aa6b3fd:
     gersId: 59235e7c-e672-4439-90d2-157b1aa6b3fd
-    nrhpRefs:
+    nrhpRefs: &id171
     - 04001593
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id171
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 04001593/candidate.gltf
+    modelPath: models/washington/whatcom/04001593/candidate.gltf
+    bytes: 92212
+    sha256: f7d17df9ed98228d7338f01e69e9d682c69a5b5f3d808e25676da15dcd3c9ec9
+    web:
+    - ref: 04001593
+      name: Sanitary Meat Market
+      city: Bellingham
+      county: Whatcom
+      address: 1015-1019 N. State St.
+      lon: -122.4814064
+      lat: 48.7458211
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 59235e7c-e672-4439-90d2-157b1aa6b3fd
+      confidence: low
+      provisional: true
+      bytes: 92212
+      path: models/washington/whatcom/04001593/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id175
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id173
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001593.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001593.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001593
+      matchEvidence: &id172
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id174
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: 04001593
@@ -3591,8 +5403,7 @@ models:
         distanceM: 204.3
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id172
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3608,10 +5419,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001593.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001593.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001593
+      materials: *id173
+      model:
+        slug: 04001593
+        name: Sanitary Meat Market
+        nrhpRef: 04001593
+        buildingId: 59235e7c-e672-4439-90d2-157b1aa6b3fd
+        eaveHeightM: 7.2
+        totalHeightM: 8.0
+        lon: -122.4814064
+        lat: 48.7458211
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/04001593/sculpt.py
+        quality:
+          scores: *id174
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id175
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/04001593/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-01000063:
     gersId: null
     nrhpRefs:
@@ -3788,21 +5618,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000016
   bc3afc37-3c3b-4c57-ac63-2cdd3b4168f7:
     gersId: bc3afc37-3c3b-4c57-ac63-2cdd3b4168f7
-    nrhpRefs:
+    nrhpRefs: &id176
     - '88003449'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id176
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88003449/candidate.gltf
+    modelPath: models/washington/whatcom/88003449/candidate.gltf
+    bytes: 47382
+    sha256: 6afeeb63bedba62f2a9bfc29ac885d35683ce72d502993fd195fd8edb076c6f1
+    web:
+    - ref: '88003449'
+      name: Sourdough Mountain Lookout
+      city: Diablo
+      county: Whatcom
+      address: On Sourdough Mountain, 5 mi. NE of Diablo
+      lon: -121.1095486
+      lat: 48.7427116
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bc3afc37-3c3b-4c57-ac63-2cdd3b4168f7
+      confidence: medium
+      provisional: false
+      bytes: 47382
+      path: models/washington/whatcom/88003449/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id180
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id178
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003449.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003449.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003449
+      matchEvidence: &id177
+      - NRHP point 7.8 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id179
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88003449'
@@ -3826,9 +5691,7 @@ models:
         distanceM: 7.8
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 7.8 m from footprint
-        - name similarity 1.00
+        evidence: *id177
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3844,10 +5707,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003449.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003449.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003449
+      materials: *id178
+      model:
+        slug: '88003449'
+        name: Sourdough Mountain Lookout
+        nrhpRef: '88003449'
+        buildingId: bc3afc37-3c3b-4c57-ac63-2cdd3b4168f7
+        eaveHeightM: 2.9
+        totalHeightM: 4.6
+        lon: -121.1095486
+        lat: 48.7427116
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/88003449/sculpt.py
+        quality:
+          scores: *id179
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id180
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/88003449/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-09001296:
     gersId: null
     nrhpRefs:
@@ -3908,21 +5790,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001296
   ef97b7c8-a471-4e24-bc1c-91ef10eba0e0:
     gersId: ef97b7c8-a471-4e24-bc1c-91ef10eba0e0
-    nrhpRefs:
+    nrhpRefs: &id181
     - '79003157'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id181
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79003157/candidate.gltf
+    modelPath: models/washington/whatcom/79003157/candidate.gltf
+    bytes: 468856
+    sha256: 2886c6d91d2a2281ff4434e695f2f54a2fe8e707ec2da523a72a9423f7b619fc
+    web:
+    - ref: '79003157'
+      name: U.S. Post Office and Courthouse
+      city: Bellingham
+      county: Whatcom
+      address: 104 W. Magnolia St.
+      lon: -122.4776415
+      lat: 48.7511652
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ef97b7c8-a471-4e24-bc1c-91ef10eba0e0
+      confidence: high
+      provisional: false
+      bytes: 468856
+      path: models/washington/whatcom/79003157/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id185
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id183
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003157.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003157.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003157
+      matchEvidence: &id182
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id184
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '79003157'
@@ -3946,10 +5864,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.33
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.33
+        evidence: *id182
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3966,27 +5881,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003157.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003157.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003157
+      materials: *id183
+      model:
+        slug: '79003157'
+        name: U.S. Post Office and Courthouse
+        nrhpRef: '79003157'
+        buildingId: ef97b7c8-a471-4e24-bc1c-91ef10eba0e0
+        eaveHeightM: 11.6
+        totalHeightM: 14.6
+        lon: -122.4776415
+        lat: 48.7511652
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/79003157/sculpt.py
+        quality:
+          scores: *id184
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id185
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/79003157/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   1b00ed74-0e90-42ce-9ede-55463c9783fe:
     gersId: 1b00ed74-0e90-42ce-9ede-55463c9783fe
-    nrhpRefs:
+    nrhpRefs: &id186
     - '91000648'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id186
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000648/candidate.gltf
+    modelPath: models/washington/whatcom/91000648/candidate.gltf
+    bytes: 82060
+    sha256: 5621e1cd03a2d1a5a220484074743739f5ddfac1dc6a90c5d0482f1298414203
+    web:
+    - ref: '91000648'
+      name: US Post Office--Lyden Main
+      city: Lyden
+      county: Whatcom
+      address: 600 Front St.
+      lon: -122.454901
+      lat: 48.9425471
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1b00ed74-0e90-42ce-9ede-55463c9783fe
+      confidence: high
+      provisional: false
+      bytes: 82060
+      path: models/washington/whatcom/91000648/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id190
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id188
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000648.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000648.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000648
+      matchEvidence: &id187
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id189
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '91000648'
@@ -4010,10 +5980,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.33
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.33
+        evidence: *id187
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4030,27 +5997,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000648.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000648.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000648
+      materials: *id188
+      model:
+        slug: '91000648'
+        name: US Post Office--Lyden Main
+        nrhpRef: '91000648'
+        buildingId: 1b00ed74-0e90-42ce-9ede-55463c9783fe
+        eaveHeightM: 5.4
+        totalHeightM: 6.0
+        lon: -122.454901
+        lat: 48.9425471
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/91000648/sculpt.py
+        quality:
+          scores: *id189
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id190
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/91000648/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   98b5fef4-8b62-450a-bafd-a5e2d8cebae9:
     gersId: 98b5fef4-8b62-450a-bafd-a5e2d8cebae9
-    nrhpRefs:
+    nrhpRefs: &id191
     - '88002744'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id191
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88002744/candidate.gltf
+    modelPath: models/washington/whatcom/88002744/candidate.gltf
+    bytes: 163746
+    sha256: a89f905affb9977f89d55ebd4c4c1cae63c9413c4a07131e5aaee1cff2387445
+    web:
+    - ref: '88002744'
+      name: Wardner, James F., House
+      city: Bellingham
+      county: Whatcom
+      address: 1103 15th St.
+      lon: -122.4980674
+      lat: 48.7221434
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 98b5fef4-8b62-450a-bafd-a5e2d8cebae9
+      confidence: medium
+      provisional: false
+      bytes: 163746
+      path: models/washington/whatcom/88002744/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id195
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id193
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002744.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002744.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002744
+      matchEvidence: &id192
+      - NRHP point inside footprint
+      judgeSelfCheck: &id194
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88002744'
@@ -4074,8 +6094,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.2
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id192
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4092,27 +6111,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002744.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002744.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002744
+      materials: *id193
+      model:
+        slug: '88002744'
+        name: Wardner, James F., House
+        nrhpRef: '88002744'
+        buildingId: 98b5fef4-8b62-450a-bafd-a5e2d8cebae9
+        eaveHeightM: 7.4
+        totalHeightM: 10.6
+        lon: -122.4980674
+        lat: 48.7221434
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/88002744/sculpt.py
+        quality:
+          scores: *id194
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id195
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/88002744/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   fbdd53de-efa5-48ec-baaa-18ad7a5689df:
     gersId: fbdd53de-efa5-48ec-baaa-18ad7a5689df
-    nrhpRefs:
+    nrhpRefs: &id196
     - '96001494'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id196
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 96001494/candidate.gltf
+    modelPath: models/washington/whatcom/96001494/candidate.gltf
+    bytes: 322306
+    sha256: b288a8a36e86f43a02bbbb311ca5ec6c6399e9c66afa9332609b48dbb74a7f3a
+    web:
+    - ref: '96001494'
+      name: Washington Grocery Company Warehouse
+      city: Bellingham
+      county: Whatcom
+      address: 1125 Railroad Ave.
+      lon: -122.4802082
+      lat: 48.7480661
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fbdd53de-efa5-48ec-baaa-18ad7a5689df
+      confidence: medium
+      provisional: true
+      bytes: 322306
+      path: models/washington/whatcom/96001494/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id200
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id198
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001494.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001494.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001494
+      matchEvidence: &id197
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id199
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '96001494'
@@ -4137,9 +6210,7 @@ models:
         distanceM: 967.9
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id197
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4156,27 +6227,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001494.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001494.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001494
+      materials: *id198
+      model:
+        slug: '96001494'
+        name: Washington Grocery Company Warehouse
+        nrhpRef: '96001494'
+        buildingId: fbdd53de-efa5-48ec-baaa-18ad7a5689df
+        eaveHeightM: 12.6
+        totalHeightM: 13.4
+        lon: -122.4802082
+        lat: 48.7480661
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/96001494/sculpt.py
+        quality:
+          scores: *id199
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id200
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/96001494/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   a0fe2315-ffd7-4c7e-bf3e-a9e917c4fae4:
     gersId: a0fe2315-ffd7-4c7e-bf3e-a9e917c4fae4
-    nrhpRefs:
+    nrhpRefs: &id201
     - '70000648'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id201
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 70000648/candidate.gltf
+    modelPath: models/washington/whatcom/70000648/candidate.gltf
+    bytes: 362404
+    sha256: 42e9392be65d2524e85268aacb5f86334b68fac34033b92f637d4d414126d066
+    web:
+    - ref: '70000648'
+      name: Whatcom Museum of History and Art
+      city: Bellingham
+      county: Whatcom
+      address: 121 Prospect St.
+      lon: -122.4813733
+      lat: 48.7526454
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a0fe2315-ffd7-4c7e-bf3e-a9e917c4fae4
+      confidence: high
+      provisional: false
+      bytes: 362404
+      path: models/washington/whatcom/70000648/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id205
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id203
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000648.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000648.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000648
+      matchEvidence: &id202
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id204
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '70000648'
@@ -4200,10 +6326,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id202
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -4219,27 +6342,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000648.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000648.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000648
+      materials: *id203
+      model:
+        slug: '70000648'
+        name: Whatcom Museum of History and Art
+        nrhpRef: '70000648'
+        buildingId: a0fe2315-ffd7-4c7e-bf3e-a9e917c4fae4
+        eaveHeightM: 9.0
+        totalHeightM: 13.0
+        lon: -122.4813733
+        lat: 48.7526454
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/70000648/sculpt.py
+        quality:
+          scores: *id204
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id205
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/70000648/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   a7400d60-9744-461e-b568-dd19993cc5f9:
     gersId: a7400d60-9744-461e-b568-dd19993cc5f9
-    nrhpRefs:
+    nrhpRefs: &id206
     - '87001188'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id206
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87001188/candidate.gltf
+    modelPath: models/washington/whatcom/87001188/candidate.gltf
+    bytes: 50260
+    sha256: ba8fcdca87638678642bacd009ca0c600f7001f618781f2d3f09d35eaca53fc4
+    web:
+    - ref: '87001188'
+      name: Winchester Mountain Lookout
+      city: Sedro Wooley
+      county: Whatcom
+      address: Mt. Baker Wilderness Area overlooking the N fork of Nooksack River and W fork of Silesia Creek
+      lon: -121.6430571
+      lat: 48.9565348
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a7400d60-9744-461e-b568-dd19993cc5f9
+      confidence: medium
+      provisional: false
+      bytes: 50260
+      path: models/washington/whatcom/87001188/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id210
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id208
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001188.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001188.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001188
+      matchEvidence: &id207
+      - NRHP point 12.2 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id209
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87001188'
@@ -4263,9 +6440,7 @@ models:
         distanceM: 12.2
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 12.2 m from footprint
-        - name similarity 1.00
+        evidence: *id207
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -4281,10 +6456,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001188.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001188.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001188
+      materials: *id208
+      model:
+        slug: '87001188'
+        name: Winchester Mountain Lookout
+        nrhpRef: '87001188'
+        buildingId: a7400d60-9744-461e-b568-dd19993cc5f9
+        eaveHeightM: 2.9
+        totalHeightM: 4.6
+        lon: -121.6430571
+        lat: 48.9565348
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/87001188/sculpt.py
+        quality:
+          scores: *id209
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id210
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/87001188/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-100006806:
     gersId: null
     nrhpRefs:
@@ -4403,21 +6597,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001297
   a0780904-d5d3-4bbe-b729-cc4a47ce4774:
     gersId: a0780904-d5d3-4bbe-b729-cc4a47ce4774
-    nrhpRefs:
+    nrhpRefs: &id211
     - '77001367'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id211
     county: Whatcom
     countySlug: whatcom
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 77001367/candidate.gltf
+    modelPath: models/washington/whatcom/77001367/candidate.gltf
+    bytes: 186744
+    sha256: aa905c1f4be426a5ff31e47520e88ce1914187c863232e1598b287619080ebe6
+    web:
+    - ref: '77001367'
+      name: Young Women's Christian Association
+      city: Bellingham
+      county: Whatcom
+      address: 1026 N. Forest St.
+      lon: -122.4789538
+      lat: 48.7452485
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a0780904-d5d3-4bbe-b729-cc4a47ce4774
+      confidence: medium
+      provisional: false
+      bytes: 186744
+      path: models/washington/whatcom/77001367/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id215
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id213
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001367.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001367.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001367
+      matchEvidence: &id212
+      - NRHP point 14.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id214
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '77001367'
@@ -4441,9 +6670,7 @@ models:
         distanceM: 14.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 14.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id212
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4460,7 +6687,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001367.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001367.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001367
+      materials: *id213
+      model:
+        slug: '77001367'
+        name: Young Women's Christian Association
+        nrhpRef: '77001367'
+        buildingId: a0780904-d5d3-4bbe-b729-cc4a47ce4774
+        eaveHeightM: 7.6
+        totalHeightM: 10.0
+        lon: -122.4789538
+        lat: 48.7452485
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/whatcom/77001367/sculpt.py
+        quality:
+          scores: *id214
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id215
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/whatcom/77001367/sculpt.py
+          review: same-agent critical judge; independent review not claimed

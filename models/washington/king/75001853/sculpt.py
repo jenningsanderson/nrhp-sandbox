@@ -55,4 +55,4 @@ a,bb=b.edges()[2]; nn,L=b.outward(a,bb)
 for h0 in (9.45,13.65):
     b.quad("trim",b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0+0.5),b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0+0.5))
 n=sys.argv[1] if len(sys.argv)>1 else '1'
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)

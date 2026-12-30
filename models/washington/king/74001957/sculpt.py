@@ -60,4 +60,5 @@ b.box("accent",sx+nn[0]*.3,sy+nn[1]*.3,18.6,21.2,1.1,0.5)
 a,bb=b.edges()[5]; nn,L=b.outward(a,bb)
 for h0 in (9.65,13.85):
     b.quad("trim",b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0),b.P([bb[0]+nn[0]*.13,bb[1]+nn[1]*.13],h0+0.45),b.P([a[0]+nn[0]*.13,a[1]+nn[1]*.13],h0+0.45))
-finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf")
+n=sys.argv[1] if len(sys.argv)>1 else '1'
+finish(b,ROOT/f"models/washington/king/models-by-gers/{record(REF)['gers']}.gltf",f'{REF}-render{n}.png',az=AZ)

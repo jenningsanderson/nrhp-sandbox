@@ -5,29 +5,66 @@ countySlug: walla_walla
 overtureRelease: 2026-12-16.0
 counts:
   entries: 32
-  finished: 0
-  held: 0
-  queued: 18
+  finished: 7
+  held: 11
+  queued: 0
   unmatched: 14
-  publishableRefs: 0
+  publishableRefs: 7
 models:
   476ac859-7cc4-437b-bd4e-ae168b9c4f34:
     gersId: 476ac859-7cc4-437b-bd4e-ae168b9c4f34
     nrhpRefs:
     - '100004346'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100004346/candidate.gltf
+    modelPath: models/washington/walla_walla/100004346/candidate.gltf
+    bytes: 118735
+    sha256: 20abea9cb1531eb18a154d2beab9e54da3cc0b628e93995daa3ae541b109ba0f
+    web:
+    - ref: '100004346'
+      name: Bachtold Building-Interurban Depot
+      city: Walla Walla
+      county: Walla Walla
+      address: 330 W. Main St.
+      lon: -118.3445356
+      lat: 46.064982
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 476ac859-7cc4-437b-bd4e-ae168b9c4f34
+      confidence: medium
+      provisional: false
+      bytes: 118735
+      path: models/washington/walla_walla/100004346/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Photos not digitized
+      - North gable addition as main mass
+      - Checkerboard corbel simplified band
+      footprintMismatch: Photos not digitized; North gable addition as main mass; Checkerboard corbel simplified
+        band
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004346.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004346.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004346
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '100004346'
@@ -72,23 +109,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004346.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004346.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004346
+      model:
+        slug: '100004346'
+        name: Bachtold Building-Interurban Depot
+        nrhpRef: '100004346'
+        buildingId: 476ac859-7cc4-437b-bd4e-ae168b9c4f34
+        eaveHeightM: 10.5
+        totalHeightM: 11.2
+        lon: -118.3445356
+        lat: 46.064982
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/100004346/candidate.gltf
+        bytes: 118735
+        sha256: 20abea9cb1531eb18a154d2beab9e54da3cc0b628e93995daa3ae541b109ba0f
+        triangles: 767
+        boundsM:
+        - 28.01
+        - 10.95
+        - 33.2
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/100004346/sculpt.py
+          review: models/washington/walla_walla/100004346/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Sullivanesque brick depot/commercial, basement 48x97 ft, retail/train/freight rooms tall ceilings,
+        one-story gable north addition, corbeled brick checkerboard/modillion parapet, second windows grouped 1/1
+        patterns, storefront brick columns/entablature.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 29.7 x 15.1 m, fill 1.00, area 446 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Photos not digitized; North gable addition as main mass; Checkerboard corbel simplified
+        band
+      anchor:
+        lon: -118.3445356
+        lat: 46.064982
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id002
+        largestFix: storefront pilasters missing; added bay pilasters, corbel band rhythm unchanged.
+        regressionCheck: Stage 3 647 tris bounds [28.01, 10.95, 33.2]; stage 5 767 tris bounds [28.01, 10.95, 33.2];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   1cd19ce1-e1d3-4ac2-804f-dbed78fce70f:
     gersId: 1cd19ce1-e1d3-4ac2-804f-dbed78fce70f
     nrhpRefs:
     - 00001448
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: narrow footprint strip; ships held, quality noted.'
+    heldRefs:
+    - 00001448
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 00001448/candidate.gltf
+    modelPath: models/washington/walla_walla/00001448/candidate.gltf
+    bytes: 223571
+    sha256: 24f592a3b9a6531f85a9a295f874b28e1602bae6e7f83781dd6d5ae0abc51df6
+    web:
+    - ref: 00001448
+      name: Baumeister, Max, Building
+      city: Walla Walla
+      county: Walla Walla
+      address: 27 W. Main
+      lon: -118.3399991
+      lat: 46.0661425
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 1cd19ce1-e1d3-4ac2-804f-dbed78fce70f
+      confidence: medium
+      provisional: false
+      bytes: 223571
+      path: models/washington/walla_walla/00001448/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Footprint narrow strip vs building depth
+      - Pressed tin ornament simplified
+      footprintMismatch: Footprint narrow strip vs building depth; Pressed tin ornament simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001448.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001448.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001448
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id004
+        massing: 2.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: narrow footprint strip; ships held, quality noted.'
     metadata:
       nrhp:
         ref: 00001448
@@ -133,6 +268,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001448.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001448.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001448
+      model:
+        slug: 00001448
+        name: Baumeister, Max, Building
+        nrhpRef: 00001448
+        buildingId: 1cd19ce1-e1d3-4ac2-804f-dbed78fce70f
+        eaveHeightM: 12.5
+        totalHeightM: 13.2
+        lon: -118.3399991
+        lat: 46.0661425
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/00001448/candidate.gltf
+        bytes: 223571
+        sha256: 24f592a3b9a6531f85a9a295f874b28e1602bae6e7f83781dd6d5ae0abc51df6
+        triangles: 1514
+        boundsM:
+        - 25.14
+        - 12.95
+        - 34.91
+        held: true
+        heldReason: 'Footprint fit 2.5: narrow footprint strip; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/00001448/sculpt.py
+          review: models/washington/walla_walla/00001448/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Italianate commercial, stone/brick foundation, brick party walls, Main facade wood stud decorative
+        pressed tin/iron columns, upstairs offices five windows framing door; photo south: ornate 3-story tin facade,
+        bay windows, storefront, parapet. Footprint narrow strip.'
+      - 'Photos p.1 viewed: south facade, pressed tin, bays, storefront.'
+      - Overture 2026-12-16.0 footprint 37.0 x 6.9 m, fill 0.98, area 252 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: Footprint narrow strip vs building depth; Pressed tin ornament simplified
+      anchor:
+        lon: -118.3399991
+        lat: 46.0661425
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id004
+        largestFix: tin facade pilasters missing; added bay pilasters, arch rhythm unchanged.
+        regressionCheck: Stage 3 1370 tris bounds [25.14, 12.95, 34.91]; stage 5 1514 tris bounds [25.14, 12.95,
+          34.91]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-80004011:
     gersId: null
     nrhpRefs:
@@ -311,19 +507,56 @@ models:
     gersId: 8553fd4e-1975-4df5-b2b8-b1fbec5cb490
     nrhpRefs:
     - '74001984'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '74001984'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001984/candidate.gltf
+    modelPath: models/washington/walla_walla/74001984/candidate.gltf
+    bytes: 359547
+    sha256: 1bd1452238b928eb3680dcc92956011d21665c19b411954ec1f4a4f5a13b66aa
+    web:
+    - ref: '74001984'
+      name: Dacres Hotel
+      city: Walla Walla
+      county: Walla Walla
+      address: 4th and Main Sts.
+      lon: -118.3419583
+      lat: 46.0653187
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 8553fd4e-1975-4df5-b2b8-b1fbec5cb490
+      confidence: low
+      provisional: true
+      bytes: 359547
+      path: models/washington/walla_walla/74001984/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Low-confidence match
+      - Beveled corner in footprint if present
+      - Rear balconies simplified
+      footprintMismatch: Low-confidence match; Beveled corner in footprint if present; Rear balconies simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001984.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001984.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001984
+      matchEvidence:
+      - NRHP point 1.2 m from footprint
+      judgeSelfCheck: &id006
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '74001984'
@@ -369,23 +602,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001984.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001984.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001984
+      model:
+        slug: '74001984'
+        name: Dacres Hotel
+        nrhpRef: '74001984'
+        buildingId: 8553fd4e-1975-4df5-b2b8-b1fbec5cb490
+        eaveHeightM: 13.5
+        totalHeightM: 14.2
+        lon: -118.3419583
+        lat: 46.0653187
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/74001984/candidate.gltf
+        bytes: 359547
+        sha256: 1bd1452238b928eb3680dcc92956011d21665c19b411954ec1f4a4f5a13b66aa
+        triangles: 2434
+        boundsM:
+        - 33.04
+        - 13.95
+        - 40.98
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/74001984/sculpt.py
+          review: models/washington/walla_walla/74001984/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Hotel beveled corner 4th/Main diagonal wall two windows wide foundation to parapet, balconies back
+        second/third, partial basement brick/stone; photo NE/NW facades: 3-story corner hotel, arched windows, storefronts,
+        cornice/parapet.'
+      - 'Photos p.1 viewed: NE/NW front facades, corner hotel, arched grid.'
+      - Overture 2026-12-16.0 footprint 37.8 x 14.8 m, fill 1.00, area 558 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Low-confidence match; Beveled corner in footprint if present; Rear balconies simplified
+      anchor:
+        lon: -118.3419583
+        lat: 46.0653187
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id006
+        largestFix: bay pilasters missing; added pilasters, hotel arch grid unchanged.
+        regressionCheck: Stage 3 2266 tris bounds [33.04, 13.95, 40.98]; stage 5 2434 tris bounds [33.04, 13.95,
+          40.98]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   282c1c45-897f-4e6f-805d-c97264536c53:
     gersId: 282c1c45-897f-4e6f-805d-c97264536c53
     nrhpRefs:
     - '81000593'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '81000593'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 81000593/candidate.gltf
+    modelPath: models/washington/walla_walla/81000593/candidate.gltf
+    bytes: 319402
+    sha256: c6bc83fc005b4733d3b8b3951bb8dc9b71b748d729161239d4c0c467b822bebb
+    web:
+    - ref: '81000593'
+      name: Dixie High School
+      city: Dixie
+      county: Walla Walla
+      address: Off U.S. 410
+      lon: -118.1496941
+      lat: 46.1418425
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 282c1c45-897f-4e6f-805d-c97264536c53
+      confidence: medium
+      provisional: false
+      bytes: 319402
+      path: models/washington/walla_walla/81000593/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Footprint fill 0.76 wings
+      - Dark brick detailing simplified bands
+      footprintMismatch: Footprint fill 0.76 wings; Dark brick detailing simplified bands
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000593.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000593.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000593
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '81000593'
@@ -431,6 +764,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000593.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000593.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000593
+      model:
+        slug: '81000593'
+        name: Dixie High School
+        nrhpRef: '81000593'
+        buildingId: 282c1c45-897f-4e6f-805d-c97264536c53
+        eaveHeightM: 9.5
+        totalHeightM: 12.5
+        lon: -118.1496941
+        lat: 46.1418425
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/81000593/candidate.gltf
+        bytes: 319402
+        sha256: c6bc83fc005b4733d3b8b3951bb8dc9b71b748d729161239d4c0c467b822bebb
+        triangles: 2156
+        boundsM:
+        - 40.91
+        - 13.4
+        - 37.82
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/81000593/sculpt.py
+          review: models/washington/walla_walla/81000593/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: School partial daylight concrete basement, two stories buff brick dark brown detailing, stucco/dark
+        brick arch entrance surround; photo south view: 2.5-story brick school hip roof, central gable/entry, regular
+        windows, chimneys.'
+      - 'Photos p.1 viewed: south view, brick school, hip roof.'
+      - Overture 2026-12-16.0 footprint 32.1 x 25.0 m, fill 0.76, area 615 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Footprint fill 0.76 wings; Dark brick detailing simplified bands
+      anchor:
+        lon: -118.1496941
+        lat: 46.1418425
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id008
+        largestFix: entrance arch band emphasis added; classroom grid unchanged.
+        regressionCheck: Stage 3 2154 tris bounds [40.91, 13.4, 37.82]; stage 5 2156 tris bounds [40.91, 13.4, 37.82];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-11001013:
     gersId: null
     nrhpRefs:
@@ -551,19 +946,57 @@ models:
     gersId: 6a652a63-61d8-4924-b355-aea36f8b797e
     nrhpRefs:
     - '90001604'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: campus-scale footprint; ships held pending historic-block rematch.'
+    heldRefs:
+    - '90001604'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001604/candidate.gltf
+    modelPath: models/washington/walla_walla/90001604/candidate.gltf
+    bytes: 537760
+    sha256: 4fee249ebb99bdcd2d3851d6567fa5ca63cc8f75cb278ed3642ac48b760d921d
+    web:
+    - ref: '90001604'
+      name: Green Park School
+      city: Walla Walla
+      county: Walla Walla
+      address: 1105 Isaacs Ave.
+      lon: -118.3225962
+      lat: 46.0742721
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 6a652a63-61d8-4924-b355-aea36f8b797e
+      confidence: high
+      provisional: false
+      bytes: 537760
+      path: models/washington/walla_walla/90001604/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Campus footprint 4192 m2 includes additions/grounds
+      - Cross-gable/H plan simplified
+      footprintMismatch: Campus footprint 4192 m2 includes additions/grounds; Cross-gable/H plan simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001604.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001604.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001604
+      matchEvidence:
+      - NRHP point 3.2 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.75
+      judgeSelfCheck: &id010
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: campus-scale footprint; ships held pending historic-block rematch.'
     metadata:
       nrhp:
         ref: '90001604'
@@ -611,6 +1044,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001604.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001604.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001604
+      model:
+        slug: '90001604'
+        name: Green Park School
+        nrhpRef: '90001604'
+        buildingId: 6a652a63-61d8-4924-b355-aea36f8b797e
+        eaveHeightM: 11.5
+        totalHeightM: 15.5
+        lon: -118.3225962
+        lat: 46.0742721
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/90001604/candidate.gltf
+        bytes: 537760
+        sha256: 4fee249ebb99bdcd2d3851d6567fa5ca63cc8f75cb278ed3642ac48b760d921d
+        triangles: 3674
+        boundsM:
+        - 170.57
+        - 16.4
+        - 84.57
+        held: true
+        heldReason: 'Footprint fit 2.0: campus-scale footprint; ships held pending historic-block rematch.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/90001604/sculpt.py
+          review: models/washington/walla_walla/90001604/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Renaissance Revival school 2.5-story 1905 H plan, sandstone/brick, steep double cross-gable roof shaped/stepped
+        parapets, four chimneys, bay setbacks central entrance graduated recession arched alcove, later single-story
+        addition/outbuildings/fire escapes.'
+      - 'Photos p.1 viewed: main facade south, cross gables, arched windows/entry, stone/brick.'
+      - Overture 2026-12-16.0 footprint 112.6 x 53.4 m, fill 0.70, area 4192 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: Campus footprint 4192 m2 includes additions/grounds; Cross-gable/H plan simplified
+      anchor:
+        lon: -118.3225962
+        lat: 46.0742721
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.1
+        finalScores: *id010
+        largestFix: central bay pilasters missing; added pilasters, H-plan grid unchanged.
+        regressionCheck: Stage 3 3434 tris bounds [170.57, 16.4, 84.57]; stage 5 3674 tris bounds [170.57, 16.4,
+          84.57]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004302:
     gersId: null
     nrhpRefs:
@@ -731,19 +1225,59 @@ models:
     gersId: 3a6ca225-814c-45a2-a4de-91fad98485b0
     nrhpRefs:
     - '93000358'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '93000358'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 93000358/candidate.gltf
+    modelPath: models/washington/walla_walla/93000358/candidate.gltf
+    bytes: 431771
+    sha256: 73cad40e8cf459f1a3cfcb00975e4e9a7dd41b8b2cc7cb4c401b3c668de0e221
+    web:
+    - ref: '93000358'
+      name: Liberty Theater
+      city: Walla Walla
+      county: Walla Walla
+      address: 50 E. Main St.
+      lon: -118.3370033
+      lat: 46.0675174
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 3a6ca225-814c-45a2-a4de-91fad98485b0
+      confidence: medium
+      provisional: false
+      bytes: 431771
+      path: models/washington/walla_walla/93000358/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Large footprint includes auditorium block
+      - Fanciful terra cotta simplified
+      - Marquee lettering not fabricated
+      footprintMismatch: Large footprint includes auditorium block; Fanciful terra cotta simplified; Marquee lettering
+        not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000358.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000358.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000358
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id012
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '93000358'
@@ -788,23 +1322,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000358.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000358.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000358
+      model:
+        slug: '93000358'
+        name: Liberty Theater
+        nrhpRef: '93000358'
+        buildingId: 3a6ca225-814c-45a2-a4de-91fad98485b0
+        eaveHeightM: 13.5
+        totalHeightM: 17.0
+        lon: -118.3370033
+        lat: 46.0675174
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/93000358/candidate.gltf
+        bytes: 431771
+        sha256: 73cad40e8cf459f1a3cfcb00975e4e9a7dd41b8b2cc7cb4c401b3c668de0e221
+        triangles: 2936
+        boundsM:
+        - 67.12
+        - 17.0
+        - 64.18
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/93000358/sculpt.py
+          review: models/washington/walla_walla/93000358/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Craftsman/Moderne theater three-story brick/terra cotta, irregular upper planes fanciful facade, lobby/auditorium/mezzanine/balcony;
+        photo facade east: steep central gable, oriel/balcony windows, storefront/marquee, tile roof accents.'
+      - 'Photos p.1 viewed: facade looking east, gabled theater front, marquee.'
+      - Overture 2026-12-16.0 footprint 53.5 x 38.9 m, fill 0.93, area 1937 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: Large footprint includes auditorium block; Fanciful terra cotta simplified; Marquee lettering
+        not fabricated
+      anchor:
+        lon: -118.3370033
+        lat: 46.0675174
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id012
+        largestFix: facade pilasters missing; added bay pilasters, marquee/gable unchanged.
+        regressionCheck: Stage 3 2768 tris bounds [67.12, 17.0, 64.18]; stage 5 2936 tris bounds [67.12, 17.0, 64.18];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   47922da0-3612-4791-9242-8a7dc7c62790:
     gersId: 47922da0-3612-4791-9242-8a7dc7c62790
     nrhpRefs:
     - '82004303'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '82004303'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004303/candidate.gltf
+    modelPath: models/washington/walla_walla/82004303/candidate.gltf
+    bytes: 276994
+    sha256: af0ecffacdd13b004480d53cfa0deeadf7892318bf3c0a93b4f9a15f826e13e9
+    web:
+    - ref: '82004303'
+      name: Ludwigs, George, House
+      city: Walla Walla
+      county: Walla Walla
+      address: 125 Newell St.
+      lon: -118.3330759
+      lat: 46.0627841
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 47922da0-3612-4791-9242-8a7dc7c62790
+      confidence: low
+      provisional: true
+      bytes: 276994
+      path: models/washington/walla_walla/82004303/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Low-confidence match
+      - Bellcast hip simplified
+      - River rock approximated
+      footprintMismatch: Low-confidence match; Bellcast hip simplified; River rock approximated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004303.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004303.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004303
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '82004303'
@@ -852,23 +1485,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004303.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004303.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004303
+      model:
+        slug: '82004303'
+        name: Ludwigs, George, House
+        nrhpRef: '82004303'
+        buildingId: 47922da0-3612-4791-9242-8a7dc7c62790
+        eaveHeightM: 7.8
+        totalHeightM: 10.8
+        lon: -118.3330759
+        lat: 46.0627841
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/82004303/candidate.gltf
+        bytes: 276994
+        sha256: af0ecffacdd13b004480d53cfa0deeadf7892318bf3c0a93b4f9a15f826e13e9
+        triangles: 1870
+        boundsM:
+        - 23.83
+        - 11.7
+        - 26.98
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/82004303/sculpt.py
+          review: models/washington/walla_walla/82004303/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Square frame house first story river rock, broad slightly bellcast hip roof hipped dormers tripartite
+        Roman-arch windows, porch wood columns pedimented portico front steps, frieze/cornice consoles repeated
+        roof/dormers; photo main facade wraparound porch, dormers, chimneys, stone wall.'
+      - 'Photos p.1 viewed: SW main facade, porch, hip roof/dormers.'
+      - Overture 2026-12-16.0 footprint 22.1 x 13.9 m, fill 0.95, area 291 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Low-confidence match; Bellcast hip simplified; River rock approximated
+      anchor:
+        lon: -118.3330759
+        lat: 46.0627841
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id014
+        largestFix: porch rail missing; added rail, dormer rhythm unchanged.
+        regressionCheck: Stage 3 1712 tris bounds [23.83, 11.7, 26.98]; stage 5 1870 tris bounds [23.83, 11.7, 26.98];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   f9cb0732-6806-4379-ad37-2bf58db93960:
     gersId: f9cb0732-6806-4379-ad37-2bf58db93960
     nrhpRefs:
     - '99001461'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: merged low-confidence hotel complex footprint; ships held, quality noted.'
+    heldRefs:
+    - '99001461'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 99001461/candidate.gltf
+    modelPath: models/washington/walla_walla/99001461/candidate.gltf
+    bytes: 1468201
+    sha256: 7c4fe6fdc7d726107afc0ba3673da6e4f976e477b9d470d10af2e6d77606ecf2
+    web:
+    - ref: '99001461'
+      name: Marcus Whitman Hotel
+      city: Walla Walla
+      county: Walla Walla
+      address: 107 N. Second Ave.
+      lon: -118.341019
+      lat: 46.0677695
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: f9cb0732-6806-4379-ad37-2bf58db93960
+      confidence: low
+      provisional: true
+      bytes: 1468201
+      path: models/washington/walla_walla/99001461/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Low-confidence merged footprint fill 0.55 includes motel/parking
+      - Urns/cornice ornament simplified
+      footprintMismatch: Low-confidence merged footprint fill 0.55 includes motel/parking; Urns/cornice ornament
+        simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001461.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001461.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001461
+      matchEvidence:
+      - name similarity 1.00
+      judgeSelfCheck: &id016
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.1
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: merged low-confidence hotel complex footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '99001461'
@@ -915,23 +1646,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001461.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001461.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001461
+      model:
+        slug: '99001461'
+        name: Marcus Whitman Hotel
+        nrhpRef: '99001461'
+        buildingId: f9cb0732-6806-4379-ad37-2bf58db93960
+        eaveHeightM: 24.5
+        totalHeightM: 25.5
+        lon: -118.341019
+        lat: 46.0677695
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/99001461/candidate.gltf
+        bytes: 1468201
+        sha256: 7c4fe6fdc7d726107afc0ba3673da6e4f976e477b9d470d10af2e6d77606ecf2
+        triangles: 10133
+        boundsM:
+        - 111.56
+        - 42.0
+        - 87.16
+        held: true
+        heldReason: 'Footprint fit 2.0: merged low-confidence hotel complex footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/99001461/sculpt.py
+          review: models/washington/walla_walla/99001461/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Italian Renaissance hotel reinforced concrete buff tapestry brick cast stone, flat roof embellished
+        cornice urns, belt courses columns pilasters tile accents, eleven stories: seven-story base, tower floors
+        8-11, two-story penthouse pyramidal tile roof, one-story west dining wing, later restaurant/motel additions.'
+      - 'Photos p.1 viewed: aerial NW, tower hotel block, penthouse, wings/additions.'
+      - Overture 2026-12-16.0 footprint 88.7 x 88.7 m, fill 0.55, area 4367 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Low-confidence merged footprint fill 0.55 includes motel/parking; Urns/cornice ornament
+        simplified
+      anchor:
+        lon: -118.341019
+        lat: 46.0677695
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.1
+        finalScores: *id016
+        largestFix: tower windows missing; added tower windows, hotel grid unchanged.
+        regressionCheck: Stage 3 10061 tris bounds [111.56, 42.0, 87.16]; stage 5 10133 tris bounds [111.56, 42.0,
+          87.16]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   cabe1d52-a9a9-4b04-bc6f-ea636f755800:
     gersId: cabe1d52-a9a9-4b04-bc6f-ea636f755800
     nrhpRefs:
     - '74001987'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001987/candidate.gltf
+    modelPath: models/washington/walla_walla/74001987/candidate.gltf
+    bytes: 576058
+    sha256: 8c7f895ec51b460a80a6cf277e0837aacfb304623a84cba21dcc39ae17be3c85
+    web:
+    - ref: '74001987'
+      name: Memorial Building, Whitman College
+      city: Walla Walla
+      county: Walla Walla
+      address: 345 Boyer Ave.
+      lon: -118.3296022
+      lat: 46.0708582
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: cabe1d52-a9a9-4b04-bc6f-ea636f755800
+      confidence: high
+      provisional: false
+      bytes: 576058
+      path: models/washington/walla_walla/74001987/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Cornice elevations varied simplified
+      - Weathervane not fabricated
+      footprintMismatch: Cornice elevations varied simplified; Weathervane not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001987.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001987.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001987
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id018
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '74001987'
@@ -979,23 +1809,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001987.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001987.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001987
+      model:
+        slug: '74001987'
+        name: Memorial Building, Whitman College
+        nrhpRef: '74001987'
+        buildingId: cabe1d52-a9a9-4b04-bc6f-ea636f755800
+        eaveHeightM: 13.5
+        totalHeightM: 17.5
+        lon: -118.3296022
+        lat: 46.0708582
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/74001987/candidate.gltf
+        bytes: 576058
+        sha256: 8c7f895ec51b460a80a6cf277e0837aacfb304623a84cba21dcc39ae17be3c85
+        triangles: 3942
+        boundsM:
+        - 54.46
+        - 24.5
+        - 25.61
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/74001987/sculpt.py
+          review: models/washington/walla_walla/74001987/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Memorial hall brick, rock-faced stone foundation, red metal Spanish tile roof, flat entrance porch
+        quadrangle, hipped dormer, five-story street bell/clock tower sandstone base brick pyramidal metal tile
+        spire weathervane, massive stone arched portals, corbel table cornice, dormer arcades three round windows
+        stone parapets.'
+      - 'Photos p.1 viewed: tower detail south facade, clock tower, dormers, brick/stone.'
+      - Overture 2026-12-16.0 footprint 53.7 x 24.7 m, fill 0.79, area 1050 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Cornice elevations varied simplified; Weathervane not fabricated
+      anchor:
+        lon: -118.3296022
+        lat: 46.0708582
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id018
+        largestFix: clock tower openings missing; added tower windows, dormer/hall grid unchanged. Clock face simplified.
+        regressionCheck: Stage 3 3870 tris bounds [54.46, 24.5, 25.61]; stage 5 3942 tris bounds [54.46, 24.5, 25.61];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   2fa75b9f-5371-4e01-bc78-a02c671ef334:
     gersId: 2fa75b9f-5371-4e01-bc78-a02c671ef334
     nrhpRefs:
     - '89001949'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '89001949'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 89001949/candidate.gltf
+    modelPath: models/washington/walla_walla/89001949/candidate.gltf
+    bytes: 246276
+    sha256: eb95794eb566cf95bffffac2d3a02b808e597d505fdbeba1dee227d89580319b
+    web:
+    - ref: '89001949'
+      name: Moore, Miles C., House
+      city: Walla Walla
+      county: Walla Walla
+      address: 720 Bryant
+      lon: -118.3193226
+      lat: 46.0561372
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 2fa75b9f-5371-4e01-bc78-a02c671ef334
+      confidence: medium
+      provisional: false
+      bytes: 246276
+      path: models/washington/walla_walla/89001949/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Footprint larger fill 0.72 additions
+      - Stick/spindle ornament simplified brackets
+      footprintMismatch: Footprint larger fill 0.72 additions; Stick/spindle ornament simplified brackets
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001949.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001949.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001949
+      matchEvidence:
+      - NRHP point 26.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id020
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '89001949'
@@ -1042,6 +1973,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001949.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001949.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001949
+      model:
+        slug: '89001949'
+        name: Moore, Miles C., House
+        nrhpRef: '89001949'
+        buildingId: 2fa75b9f-5371-4e01-bc78-a02c671ef334
+        eaveHeightM: 8.2
+        totalHeightM: 11.8
+        lon: -118.3193226
+        lat: 46.0561372
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/89001949/candidate.gltf
+        bytes: 246276
+        sha256: eb95794eb566cf95bffffac2d3a02b808e597d505fdbeba1dee227d89580319b
+        triangles: 1648
+        boundsM:
+        - 21.96
+        - 12.7
+        - 28.46
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/89001949/sculpt.py
+          review: models/washington/walla_walla/89001949/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Eastlake wood frame 2.5-story ~30x30 ft, projecting gabled bays stick/spindle ornament, cut stone foundation
+        lattice skirt, drop siding corner boards fishscale upper gables, east porch screened sleeping porch/balcony
+        spindle railing; photo south view ornate gables, wraparound porch, chimneys.'
+      - 'Photos p.1 viewed: looking south, Eastlake house, porches/gables.'
+      - Overture 2026-12-16.0 footprint 27.4 x 20.3 m, fill 0.72, area 398 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: Footprint larger fill 0.72 additions; Stick/spindle ornament simplified brackets
+      anchor:
+        lon: -118.3193226
+        lat: 46.0561372
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id020
+        largestFix: porch/balcony rail missing; added rail, Eastlake rhythm unchanged.
+        regressionCheck: Stage 3 1490 tris bounds [21.96, 12.7, 28.46]; stage 5 1648 tris bounds [21.96, 12.7, 28.46];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-90001862:
     gersId: null
     nrhpRefs:
@@ -1104,19 +2097,55 @@ models:
     gersId: 88c45b09-9ade-41f1-8afa-0e026f784252
     nrhpRefs:
     - '83004274'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83004274/candidate.gltf
+    modelPath: models/washington/walla_walla/83004274/candidate.gltf
+    bytes: 268634
+    sha256: 1f4367f834a8b13fc12b7b08119dab80eaf15490cdb5b83f35e311ad32ebce8b
+    web:
+    - ref: '83004274'
+      name: Osterman House
+      city: Walla Walla
+      county: Walla Walla
+      address: 508 Lincoln St.
+      lon: -118.3265413
+      lat: 46.0655718
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 88c45b09-9ade-41f1-8afa-0e026f784252
+      confidence: medium
+      provisional: false
+      bytes: 268634
+      path: models/washington/walla_walla/83004274/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Turned ornament simplified
+      - Second porch/bay simplified
+      footprintMismatch: Turned ornament simplified; Second porch/bay simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004274.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004274.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004274
+      matchEvidence:
+      - NRHP point 7.9 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id022
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '83004274'
@@ -1163,23 +2192,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004274.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004274.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004274
+      model:
+        slug: '83004274'
+        name: Osterman House
+        nrhpRef: '83004274'
+        buildingId: 88c45b09-9ade-41f1-8afa-0e026f784252
+        eaveHeightM: 7.6
+        totalHeightM: 10.8
+        lon: -118.3265413
+        lat: 46.0655718
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/83004274/candidate.gltf
+        bytes: 268634
+        sha256: 1f4367f834a8b13fc12b7b08119dab80eaf15490cdb5b83f35e311ad32ebce8b
+        triangles: 1804
+        boundsM:
+        - 15.1
+        - 11.7
+        - 15.49
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/83004274/sculpt.py
+          review: models/washington/walla_walla/83004274/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: House one-story front porch fan brackets turned pendants rail newels finials lattice spindle rail,
+        second small porch recessed round arch, three-sided bay over porch; photo south/east facades 2.5-story wood
+        house hip/gable roof, bay windows, porch, dormer.'
+      - 'Photos p.1 viewed: south/east facades NW, porch/bays, roof.'
+      - Overture 2026-12-16.0 footprint 14.3 x 14.0 m, fill 1.00, area 199 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Turned ornament simplified; Second porch/bay simplified
+      anchor:
+        lon: -118.3265413
+        lat: 46.0655718
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id022
+        largestFix: porch rail missing; added rail, bay rhythm unchanged.
+        regressionCheck: Stage 3 1646 tris bounds [15.1, 11.7, 15.49]; stage 5 1804 tris bounds [15.1, 11.7, 15.49];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   effc285c-8f6c-4392-8535-7e3a368f799f:
     gersId: effc285c-8f6c-4392-8535-7e3a368f799f
     nrhpRefs:
     - '92001590'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92001590/candidate.gltf
+    modelPath: models/washington/walla_walla/92001590/candidate.gltf
+    bytes: 365104
+    sha256: 75d0a966db828cae2d1edeb53a2ddde85be8fec6fb1ef867f73443a28ce5bc48
+    web:
+    - ref: '92001590'
+      name: Preston Hall
+      city: Waitsburg
+      county: Walla Walla
+      address: 600 Main St.
+      lon: -118.154597
+      lat: 46.266257
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: effc285c-8f6c-4392-8535-7e3a368f799f
+      confidence: medium
+      provisional: false
+      bytes: 365104
+      path: models/washington/walla_walla/92001590/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Truncated hip simplified
+      - Gym interior not modelled
+      footprintMismatch: Truncated hip simplified; Gym interior not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001590.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001590.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001590
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id024
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '92001590'
@@ -1226,6 +2352,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001590.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001590.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001590
+      model:
+        slug: '92001590'
+        name: Preston Hall
+        nrhpRef: '92001590'
+        buildingId: effc285c-8f6c-4392-8535-7e3a368f799f
+        eaveHeightM: 11.5
+        totalHeightM: 14.5
+        lon: -118.154597
+        lat: 46.266257
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/92001590/candidate.gltf
+        bytes: 365104
+        sha256: 75d0a966db828cae2d1edeb53a2ddde85be8fec6fb1ef867f73443a28ce5bc48
+        triangles: 2478
+        boundsM:
+        - 28.54
+        - 15.4
+        - 28.24
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/92001590/sculpt.py
+          review: models/washington/walla_walla/92001590/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Classical Revival brick hall/gym rectangular 84x70 ft extended portico/entry, concrete foundation walls
+        5 ft belt course, truncated hip roof paired chimneys, cast stone trim, gym balcony track interior; photo
+        portico columns, hip roof, arched windows, raised basement.'
+      - 'Photos p.1 viewed: Preston Hall portico, hip roof, brick facade.'
+      - Overture 2026-12-16.0 footprint 27.5 x 27.1 m, fill 0.92, area 685 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: Truncated hip simplified; Gym interior not modelled
+      anchor:
+        lon: -118.154597
+        lat: 46.266257
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id024
+        largestFix: portico pilasters missing; added bay pilasters, hall grid unchanged.
+        regressionCheck: Stage 3 2358 tris bounds [28.54, 15.4, 28.24]; stage 5 2478 tris bounds [28.54, 15.4, 28.24];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004301:
     gersId: null
     nrhpRefs:
@@ -1288,19 +2475,55 @@ models:
     gersId: 148d41a3-e117-4837-aa08-a8467734f2b6
     nrhpRefs:
     - '82004304'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '82004304'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004304/candidate.gltf
+    modelPath: models/washington/walla_walla/82004304/candidate.gltf
+    bytes: 178616
+    sha256: b17de022ed236e242194f347a0d67d5ad5abaf34cb7e04b01a73d1842240e663
+    web:
+    - ref: '82004304'
+      name: Small-Elliott House
+      city: Walla Walla
+      county: Walla Walla
+      address: 314 E. Poplar St.
+      lon: -118.3316336
+      lat: 46.0673389
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 148d41a3-e117-4837-aa08-a8467734f2b6
+      confidence: low
+      provisional: true
+      bytes: 178616
+      path: models/washington/walla_walla/82004304/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Low-confidence match
+      - Original Mansard not modelled, current hip used
+      footprintMismatch: Low-confidence match; Original Mansard not modelled, current hip used
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004304.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004304.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004304
+      matchEvidence:
+      - NRHP point 1.5 m from footprint
+      judgeSelfCheck: &id026
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '82004304'
@@ -1347,23 +2570,119 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004304.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004304.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004304
+      model:
+        slug: '82004304'
+        name: Small-Elliott House
+        nrhpRef: '82004304'
+        buildingId: 148d41a3-e117-4837-aa08-a8467734f2b6
+        eaveHeightM: 8.8
+        totalHeightM: 11.8
+        lon: -118.3316336
+        lat: 46.0673389
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/82004304/candidate.gltf
+        bytes: 178616
+        sha256: b17de022ed236e242194f347a0d67d5ad5abaf34cb7e04b01a73d1842240e663
+        triangles: 1178
+        boundsM:
+        - 16.78
+        - 12.7
+        - 20.11
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/82004304/sculpt.py
+          review: models/washington/walla_walla/82004304/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Frame three-story shiplap house originally crested Mansard roof removed replaced single hip roof shed
+        dormers attic; photo NE/NW elevations broad hip roof, wraparound porch, chimney, regular windows.'
+      - 'Photos p.1 viewed: NE/NW elevations, hip roof, porch.'
+      - Overture 2026-12-16.0 footprint 17.2 x 8.6 m, fill 0.99, area 147 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Low-confidence match; Original Mansard not modelled, current hip used
+      anchor:
+        lon: -118.3316336
+        lat: 46.0673389
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id026
+        largestFix: porch rail missing; added rail, hip/dormer rhythm unchanged.
+        regressionCheck: Stage 3 1020 tris bounds [16.78, 12.7, 20.11]; stage 5 1178 tris bounds [16.78, 12.7, 20.11];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   21421a25-acfb-46b0-88a2-1a2bba53c8d4:
     gersId: 21421a25-acfb-46b0-88a2-1a2bba53c8d4
     nrhpRefs:
     - '91000660'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000660/candidate.gltf
+    modelPath: models/washington/walla_walla/91000660/candidate.gltf
+    bytes: 379930
+    sha256: cf8b46cd362f0682e03099a72e054bc4bbc344faf49b91c8be820db848dff3a5
+    web:
+    - ref: '91000660'
+      name: US Post Office--Walla Walla Main
+      city: Walla Walla
+      county: Walla Walla
+      address: 128 N. Second St.
+      lon: -118.3400377
+      lat: 46.0682601
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 21421a25-acfb-46b0-88a2-1a2bba53c8d4
+      confidence: medium
+      provisional: false
+      bytes: 379930
+      path: models/washington/walla_walla/91000660/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Rear addition in footprint
+      - Balconets/marble simplified
+      footprintMismatch: Rear addition in footprint; Balconets/marble simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000660.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000660.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000660
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id028
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91000660'
@@ -1410,23 +2729,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000660.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000660.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000660
+      model:
+        slug: '91000660'
+        name: US Post Office--Walla Walla Main
+        nrhpRef: '91000660'
+        buildingId: 21421a25-acfb-46b0-88a2-1a2bba53c8d4
+        eaveHeightM: 10.5
+        totalHeightM: 12.8
+        lon: -118.3400377
+        lat: 46.0682601
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/91000660/candidate.gltf
+        bytes: 379930
+        sha256: cf8b46cd362f0682e03099a72e054bc4bbc344faf49b91c8be820db848dff3a5
+        triangles: 2578
+        boundsM:
+        - 49.55
+        - 12.8
+        - 47.52
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/91000660/sculpt.py
+          review: models/washington/walla_walla/91000660/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story brick post office raised basement sandstone basement gray brick upper, symmetrical seven
+        bays semicircular first/flat arch second, ribbed low hip roof, marble circles/brick stretchers soldier course,
+        cast concrete cornice, rear five-bay addition/loading platform marquee, balconets/corbel table/brackets
+        eaves.'
+      - 'Photos p.1 viewed: facade, arched bays, hip roof, cornice.'
+      - Overture 2026-12-16.0 footprint 38.0 x 30.7 m, fill 0.99, area 1160 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Rear addition in footprint; Balconets/marble simplified
+      anchor:
+        lon: -118.3400377
+        lat: 46.0682601
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id028
+        largestFix: bay pilasters missing; added pilasters, seven-bay rhythm redistributed unchanged.
+        regressionCheck: Stage 3 2434 tris bounds [49.55, 12.8, 47.52]; stage 5 2578 tris bounds [49.55, 12.8, 47.52];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   b7dd69fb-3b4a-459f-ac3f-6f345bbca1a0:
     gersId: b7dd69fb-3b4a-459f-ac3f-6f345bbca1a0
     nrhpRefs:
     - '01000431'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence complex school match; ships held, quality noted.'
+    heldRefs:
+    - '01000431'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 01000431/candidate.gltf
+    modelPath: models/washington/walla_walla/01000431/candidate.gltf
+    bytes: 488743
+    sha256: f176be03a4c98dcaa0fe481683777bb472885d65fcc1104b020b1be59d9e39c2
+    web:
+    - ref: '01000431'
+      name: Waitsburg High School
+      city: Waitsburg
+      county: Walla Walla
+      address: 421 Coopei St.
+      lon: -118.152755
+      lat: 46.2672528
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: b7dd69fb-3b4a-459f-ac3f-6f345bbca1a0
+      confidence: low
+      provisional: true
+      bytes: 488743
+      path: models/washington/walla_walla/01000431/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Low-confidence match
+      - Auditorium/addition complex footprint
+      footprintMismatch: Low-confidence match; Auditorium/addition complex footprint
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000431.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000431.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000431
+      matchEvidence:
+      - NRHP point 33.3 m from footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id030
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence complex school match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '01000431'
@@ -1474,6 +2892,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000431.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000431.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000431
+      model:
+        slug: '01000431'
+        name: Waitsburg High School
+        nrhpRef: '01000431'
+        buildingId: b7dd69fb-3b4a-459f-ac3f-6f345bbca1a0
+        eaveHeightM: 12.5
+        totalHeightM: 13.3
+        lon: -118.152755
+        lat: 46.2672528
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/01000431/candidate.gltf
+        bytes: 488743
+        sha256: f176be03a4c98dcaa0fe481683777bb472885d65fcc1104b020b1be59d9e39c2
+        triangles: 3336
+        boundsM:
+        - 44.78
+        - 12.95
+        - 41.08
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence complex school match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/01000431/sculpt.py
+          review: models/washington/walla_walla/01000431/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Renaissance Revival brick high school white terra cotta door/window/cornice Beaux-Arts trim, white
+        concrete foundation basement windows, frieze/projecting cornice door crown, terra cotta belt course/parapet
+        coping, wings/auditorium/1964 addition; photo long brick school arched windows, parapet, entries.'
+      - 'Photos p.1 viewed: school facade, arched grid, parapet.'
+      - Overture 2026-12-16.0 footprint 44.5 x 39.9 m, fill 0.81, area 1436 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Low-confidence match; Auditorium/addition complex footprint
+      anchor:
+        lon: -118.152755
+        lat: 46.2672528
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id030
+        largestFix: bay pilasters missing; added pilasters, school grid unchanged.
+        regressionCheck: Stage 3 3144 tris bounds [44.78, 12.95, 41.08]; stage 5 3336 tris bounds [44.78, 12.95,
+          41.08]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-78002784:
     gersId: null
     nrhpRefs:
@@ -1652,19 +3131,57 @@ models:
     gersId: e2b2dab1-b810-46ca-813e-e96cd682e079
     nrhpRefs:
     - '89002097'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '89002097'
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 89002097/candidate.gltf
+    modelPath: models/washington/walla_walla/89002097/candidate.gltf
+    bytes: 135848
+    sha256: f10c3183ac73dc7c88c8d13341a7700af9bb8f8bff6062085db348306573e8a8
+    web:
+    - ref: '89002097'
+      name: Walla Walla Valley Traction Company Car Barn
+      city: Walla Walla
+      county: Walla Walla
+      address: 1102 W. Cherry
+      lon: -118.3575408
+      lat: 46.0677642
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e2b2dab1-b810-46ca-813e-e96cd682e079
+      confidence: medium
+      provisional: false
+      bytes: 135848
+      path: models/washington/walla_walla/89002097/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Footprint wider than 60 ft facade, additions merged
+      - Tracks not modelled
+      footprintMismatch: Footprint wider than 60 ft facade, additions merged; Tracks not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002097.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002097.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002097
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id032
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '89002097'
@@ -1710,23 +3227,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002097.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002097.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002097
+      model:
+        slug: '89002097'
+        name: Walla Walla Valley Traction Company Car Barn
+        nrhpRef: '89002097'
+        buildingId: e2b2dab1-b810-46ca-813e-e96cd682e079
+        eaveHeightM: 6.8
+        totalHeightM: 8.8
+        lon: -118.3575408
+        lat: 46.0677642
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/89002097/candidate.gltf
+        bytes: 135848
+        sha256: f10c3183ac73dc7c88c8d13341a7700af9bb8f8bff6062085db348306573e8a8
+        triangles: 882
+        boundsM:
+        - 49.24
+        - 8.8
+        - 40.56
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/89002097/sculpt.py
+          review: models/washington/walla_walla/89002097/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Utilitarian car barn rectangular one-story ~60 ft south entry facade, nearly 150 ft side walls, tan
+        brick common bond concrete foundation composition roof; photo south/west: long low brick barn, shallow gable
+        roof, large entry doors/windows, tracks foreground.'
+      - 'Photos p.1 viewed: front south/west side, car barn doors, tracks.'
+      - Overture 2026-12-16.0 footprint 48.5 x 39.1 m, fill 0.99, area 1880 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Footprint wider than 60 ft facade, additions merged; Tracks not modelled
+      anchor:
+        lon: -118.3575408
+        lat: 46.0677642
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id032
+        largestFix: car-barn sign band missing; added band (lettering not fabricated), door rhythm unchanged.
+        regressionCheck: Stage 3 880 tris bounds [49.24, 8.8, 40.56]; stage 5 882 tris bounds [49.24, 8.8, 40.56];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   356e1c9c-4e29-48fd-a171-defb9574232c:
     gersId: 356e1c9c-4e29-48fd-a171-defb9574232c
     nrhpRefs:
     - '91001737'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91001737/candidate.gltf
+    modelPath: models/washington/walla_walla/91001737/candidate.gltf
+    bytes: 375620
+    sha256: 70352a7a2ca7b1bf03a0337541e400e922bbebfc739154ae855ea0e1feef51e1
+    web:
+    - ref: '91001737'
+      name: Washington School
+      city: Walla Walla
+      county: Walla Walla
+      address: 501 N. Cayuse
+      lon: -118.3517098
+      lat: 46.0680987
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 356e1c9c-4e29-48fd-a171-defb9574232c
+      confidence: high
+      provisional: false
+      bytes: 375620
+      path: models/washington/walla_walla/91001737/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id033
+      - Annex in footprint
+      - Modillions simplified
+      footprintMismatch: Annex in footprint; Modillions simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001737.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001737.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001737
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '91001737'
@@ -1771,6 +3386,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001737.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001737.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001737
+      model:
+        slug: '91001737'
+        name: Washington School
+        nrhpRef: '91001737'
+        buildingId: 356e1c9c-4e29-48fd-a171-defb9574232c
+        eaveHeightM: 11.5
+        totalHeightM: 14.5
+        lon: -118.3517098
+        lat: 46.0680987
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/91001737/candidate.gltf
+        bytes: 375620
+        sha256: 70352a7a2ca7b1bf03a0337541e400e922bbebfc739154ae855ea0e1feef51e1
+        triangles: 2550
+        boundsM:
+        - 36.78
+        - 19.5
+        - 27.91
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/91001737/sculpt.py
+          review: models/washington/walla_walla/91001737/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Romanesque Revival two-story brick school daylight basement stone foundation, rectangular central side
+        pavilions, engaged monumental front tower full story above block steep pyramidal roof belfry round-arch
+        louvers, medium hip roof boxed eaves modillions, brown brick sandstone trim frieze/cornice, arched portals
+        voussoirs, dormer/chimneys corbelled caps, annex south.'
+      - 'Photos p.1 viewed: east facade/north side SE, tower, hip roof, chimneys.'
+      - Overture 2026-12-16.0 footprint 27.2 x 32.0 m, fill 0.92, area 797 m2; anchor footprint vertex-mean.
+      gaps: *id033
+      iterations: 5
+      judgeSelfCheck: *id034
+      footprintMismatch: Annex in footprint; Modillions simplified
+      anchor:
+        lon: -118.3517098
+        lat: 46.0680987
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.5
+        finalScores: *id034
+        largestFix: belfry tower windows missing; added tower windows, school grid unchanged.
+        regressionCheck: Stage 3 2478 tris bounds [36.78, 19.5, 27.91]; stage 5 2550 tris bounds [36.78, 19.5, 27.91];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-00000189:
     gersId: null
     nrhpRefs:
@@ -1891,19 +3568,55 @@ models:
     gersId: 96a044f2-4b33-432f-8f62-108da05b0eb7
     nrhpRefs:
     - '14001245'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Walla Walla
     countySlug: walla_walla
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14001245/candidate.gltf
+    modelPath: models/washington/walla_walla/14001245/candidate.gltf
+    bytes: 442553
+    sha256: 8bd95d461a66368d9f5fa4e7df95348dcb7733e642e7eef5ebfe98d06072bb56
+    web:
+    - ref: '14001245'
+      name: YMCA Building-Walla Walla
+      city: Walla Walla
+      county: Walla Walla
+      address: 28 S. Spokane St.
+      lon: -118.335616
+      lat: 46.0679764
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 96a044f2-4b33-432f-8f62-108da05b0eb7
+      confidence: medium
+      provisional: false
+      bytes: 442553
+      path: models/washington/walla_walla/14001245/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Photos not digitized
+      - South additions in footprint
+      - Medallions/date plaque not fabricated
+      footprintMismatch: Photos not digitized; South additions in footprint; Medallions/date plaque not fabricated
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001245.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001245.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001245
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id036
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '14001245'
@@ -1948,3 +3661,64 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001245.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001245.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001245
+      model:
+        slug: '14001245'
+        name: YMCA Building-Walla Walla
+        nrhpRef: '14001245'
+        buildingId: 96a044f2-4b33-432f-8f62-108da05b0eb7
+        eaveHeightM: 14.5
+        totalHeightM: 15.2
+        lon: -118.335616
+        lat: 46.0679764
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/walla_walla/14001245/candidate.gltf
+        bytes: 442553
+        sha256: 8bd95d461a66368d9f5fa4e7df95348dcb7733e642e7eef5ebfe98d06072bb56
+        triangles: 3015
+        boundsM:
+        - 43.63
+        - 14.95
+        - 39.57
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/walla_walla/14001245/sculpt.py
+          review: models/washington/walla_walla/14001245/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Beaux Arts YMCA three stories daylight basement concrete foundation steel/timber, rusticated sandstone
+        base Flemish bond red/dark brick, segmented sandstone lintels belt coursing, wood windows central paired
+        bays, pressed metal cornice removed/stucco entablature medallions quoin caps date plaque, south additions.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 36.9 x 23.1 m, fill 1.00, area 848 m2; anchor footprint vertex-mean.
+      gaps: *id035
+      iterations: 5
+      judgeSelfCheck: *id036
+      footprintMismatch: Photos not digitized; South additions in footprint; Medallions/date plaque not fabricated
+      anchor:
+        lon: -118.335616
+        lat: 46.0679764
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id036
+        largestFix: bay pilasters/quoins emphasis added; Beaux Arts grid unchanged.
+        regressionCheck: Stage 3 2871 tris bounds [43.63, 14.95, 39.57]; stage 5 3015 tris bounds [43.63, 14.95,
+          39.57]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.

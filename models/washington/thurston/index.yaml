@@ -6,8 +6,8 @@ overtureRelease: 2026-12-16.0
 counts:
   entries: 68
   finished: 0
-  held: 0
-  queued: 34
+  held: 34
+  queued: 0
   unmatched: 34
   publishableRefs: 0
 models:
@@ -71,21 +71,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000872
   bf2c0fa4-6eaa-4efe-aeb0-dfdd3d9d875d:
     gersId: bf2c0fa4-6eaa-4efe-aeb0-dfdd3d9d875d
-    nrhpRefs:
+    nrhpRefs: &id001
     - '87000871'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id001
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000871/candidate.gltf
+    modelPath: models/washington/thurston/87000871/candidate.gltf
+    bytes: 277554
+    sha256: 463ad97b667b7b986ccb06181c2ffeca45af4b6bdb3b5ff6637394bc7fb338ce
+    web:
+    - ref: '87000871'
+      name: American Legion Hall
+      city: Olympia
+      county: Thurston
+      address: 219 W. Legion Way
+      lon: -122.9034633
+      lat: 47.0427965
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bf2c0fa4-6eaa-4efe-aeb0-dfdd3d9d875d
+      confidence: medium
+      provisional: false
+      bytes: 277554
+      path: models/washington/thurston/87000871/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id005
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id003
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000871.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000871.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000871
+      matchEvidence: &id002
+      - NRHP point inside footprint
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000871'
@@ -109,8 +143,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id002
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -127,27 +160,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000871.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000871.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000871
+      materials: *id003
+      model:
+        slug: '87000871'
+        name: American Legion Hall
+        nrhpRef: '87000871'
+        buildingId: bf2c0fa4-6eaa-4efe-aeb0-dfdd3d9d875d
+        eaveHeightM: 7.6
+        totalHeightM: 10.4
+        lon: -122.9034633
+        lat: 47.0427965
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/87000871/sculpt.py
+        quality:
+          scores: *id004
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id005
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/87000871/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   cb97a3f5-0c41-4df3-97de-fca39c4f1944:
     gersId: cb97a3f5-0c41-4df3-97de-fca39c4f1944
-    nrhpRefs:
+    nrhpRefs: &id006
     - '79002562'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.14; shipped quality noted
+    heldRefs: *id006
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002562/candidate.gltf
+    modelPath: models/washington/thurston/79002562/candidate.gltf
+    bytes: 130823
+    sha256: c92cc0ade414a4cf942920986ed886e9fa1eb9bfb4a7767a8352b29cd93fb5fe
+    web:
+    - ref: '79002562'
+      name: Bigelow, Daniel R., House
+      city: Olympia
+      county: Thurston
+      address: 918 Glass St
+      lon: -122.8910286
+      lat: 47.0498739
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cb97a3f5-0c41-4df3-97de-fca39c4f1944
+      confidence: low
+      provisional: true
+      bytes: 130823
+      path: models/washington/thurston/79002562/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id010
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id008
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002562.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002562.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002562
+      matchEvidence: &id007
+      - NRHP point 9.6 m from footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id009
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.2
+      judgeMean: 3.14
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '79002562'
@@ -172,9 +259,7 @@ models:
         distanceM: 9.6
         addressDistanceM: null
         nameSimilarity: 0.25
-        evidence:
-        - NRHP point 9.6 m from footprint
-        - name similarity 0.25
+        evidence: *id007
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -191,10 +276,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002562.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002562.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002562
+      materials: *id008
+      model:
+        slug: '79002562'
+        name: Bigelow, Daniel R., House
+        nrhpRef: '79002562'
+        buildingId: cb97a3f5-0c41-4df3-97de-fca39c4f1944
+        eaveHeightM: 6.6
+        totalHeightM: 10.0
+        lon: -122.8910286
+        lat: 47.0498739
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/79002562/sculpt.py
+        quality:
+          scores: *id009
+          mean: 3.14
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id010
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/79002562/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-90000709:
     gersId: null
     nrhpRefs:
@@ -313,21 +417,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004300
   dc21a50b-22db-45cc-b9f3-f5f2b3e629ef:
     gersId: dc21a50b-22db-45cc-b9f3-f5f2b3e629ef
-    nrhpRefs:
+    nrhpRefs: &id011
     - '100002706'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id011
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100002706/candidate.gltf
+    modelPath: models/washington/thurston/100002706/candidate.gltf
+    bytes: 208780
+    sha256: 1e47d1f534cdbf9b8afc9b506065fc89215414bf163fad829bc5c0b4ba8b5bf7
+    web:
+    - ref: '100002706'
+      name: Capital Savings and Loan Association
+      city: Olympia
+      county: Thurston
+      address: 425 Franklin St.
+      lon: -122.8995186
+      lat: 47.0444687
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: dc21a50b-22db-45cc-b9f3-f5f2b3e629ef
+      confidence: medium
+      provisional: false
+      bytes: 208780
+      path: models/washington/thurston/100002706/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id015
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002706.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002706.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002706
+      matchEvidence: &id012
+      - NRHP point inside footprint
+      judgeSelfCheck: &id014
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100002706'
@@ -351,8 +490,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id012
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -369,10 +507,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002706.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002706.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002706
+      materials: *id013
+      model:
+        slug: '100002706'
+        name: Capital Savings and Loan Association
+        nrhpRef: '100002706'
+        buildingId: dc21a50b-22db-45cc-b9f3-f5f2b3e629ef
+        eaveHeightM: 7.4
+        totalHeightM: 8.0
+        lon: -122.8995186
+        lat: 47.0444687
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/100002706/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id015
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/100002706/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-95000803:
     gersId: null
     nrhpRefs:
@@ -433,21 +590,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000803
   f9010173-bba9-454d-93a7-3853814fe9f2:
     gersId: f9010173-bba9-454d-93a7-3853814fe9f2
-    nrhpRefs:
+    nrhpRefs: &id016
     - '78002779'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id016
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002779/candidate.gltf
+    modelPath: models/washington/thurston/78002779/candidate.gltf
+    bytes: 222198
+    sha256: 8b9da301f911744219e239cd6981e434d7fc3eeca8635c8df05b8a85089c917f
+    web:
+    - ref: '78002779'
+      name: Cloverfields
+      city: Olympia
+      county: Thurston
+      address: 1100 Carlyon Ave., SE
+      lon: -122.8870591
+      lat: 47.0197597
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f9010173-bba9-454d-93a7-3853814fe9f2
+      confidence: low
+      provisional: true
+      bytes: 222198
+      path: models/washington/thurston/78002779/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id020
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002779.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002779.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002779
+      matchEvidence: &id017
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id019
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '78002779'
@@ -473,8 +664,7 @@ models:
         distanceM: 94.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id017
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -490,27 +680,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002779.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002779.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002779
+      materials: *id018
+      model:
+        slug: '78002779'
+        name: Cloverfields
+        nrhpRef: '78002779'
+        buildingId: f9010173-bba9-454d-93a7-3853814fe9f2
+        eaveHeightM: 8.6
+        totalHeightM: 11.4
+        lon: -122.8870591
+        lat: 47.0197597
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/78002779/sculpt.py
+        quality:
+          scores: *id019
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id020
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/78002779/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   39a25d0a-b277-445c-9b9d-4b1a456ec3b4:
     gersId: 39a25d0a-b277-445c-9b9d-4b1a456ec3b4
-    nrhpRefs:
+    nrhpRefs: &id021
     - '88000693'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint rect0.57 long/merged farmstead; inset house.
+    heldRefs: *id021
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000693/candidate.gltf
+    modelPath: models/washington/thurston/88000693/candidate.gltf
+    bytes: 99497
+    sha256: c758c67363e39953dce668d60c67ca6ed01b363982991da481176caf9d5fdf97
+    web:
+    - ref: '88000693'
+      name: Colvin House
+      city: Tenino
+      county: Thurston
+      address: 16828 Old Hwy. 99
+      lon: -122.8911644
+      lat: 46.8314782
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 39a25d0a-b277-445c-9b9d-4b1a456ec3b4
+      confidence: low
+      provisional: true
+      bytes: 99497
+      path: models/washington/thurston/88000693/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id025
+      - Footprint rect0.57 long/merged farmstead; inset house.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint rect0.57 long/merged farmstead; inset house.
+      materials: &id023
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000693.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000693.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000693
+      matchEvidence: &id022
+      - NRHP point 1.7 m from footprint
+      judgeSelfCheck: &id024
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.8
+      judgeMean: 3.06
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88000693'
@@ -535,8 +779,7 @@ models:
         distanceM: 1.7
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 1.7 m from footprint
+        evidence: *id022
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -553,27 +796,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000693.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000693.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000693
+      materials: *id023
+      model:
+        slug: '88000693'
+        name: Colvin House
+        nrhpRef: '88000693'
+        buildingId: 39a25d0a-b277-445c-9b9d-4b1a456ec3b4
+        eaveHeightM: 4.6
+        totalHeightM: 7.4
+        lon: -122.8911644
+        lat: 46.8314782
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/88000693/sculpt.py
+        quality:
+          scores: *id024
+          mean: 3.06
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id025
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/88000693/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   120e8a5f-3d38-4b53-b76c-a7d95a09ee64:
     gersId: 120e8a5f-3d38-4b53-b76c-a7d95a09ee64
-    nrhpRefs:
+    nrhpRefs: &id026
     - '90001075'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id026
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001075/candidate.gltf
+    modelPath: models/washington/thurston/90001075/candidate.gltf
+    bytes: 96941
+    sha256: f59b749016518ad87393f2e35b6380c53fcd6db9a948535920f4859776a26d5f
+    web:
+    - ref: '90001075'
+      name: Delphi School
+      city: Olympia
+      county: Thurston
+      address: 7601 SW. Delphi Rd.
+      lon: -123.0198345
+      lat: 46.9793011
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 120e8a5f-3d38-4b53-b76c-a7d95a09ee64
+      confidence: medium
+      provisional: false
+      bytes: 96941
+      path: models/washington/thurston/90001075/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id030
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id028
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001075.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001075.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001075
+      matchEvidence: &id027
+      - NRHP point 7.9 m from footprint
+      - name similarity 0.67
+      judgeSelfCheck: &id029
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001075'
@@ -597,9 +894,7 @@ models:
         distanceM: 7.9
         addressDistanceM: null
         nameSimilarity: 0.67
-        evidence:
-        - NRHP point 7.9 m from footprint
-        - name similarity 0.67
+        evidence: *id027
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -616,10 +911,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001075.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001075.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001075
+      materials: *id028
+      model:
+        slug: '90001075'
+        name: Delphi School
+        nrhpRef: '90001075'
+        buildingId: 120e8a5f-3d38-4b53-b76c-a7d95a09ee64
+        eaveHeightM: 3.8
+        totalHeightM: 6.2
+        lon: -123.0198345
+        lat: 46.9793011
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/90001075/sculpt.py
+        quality:
+          scores: *id029
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id030
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/90001075/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-93001339:
     gersId: null
     nrhpRefs:
@@ -680,21 +994,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001339
   10f066de-2ac3-4c95-bea9-31298b744376:
     gersId: 10f066de-2ac3-4c95-bea9-31298b744376
-    nrhpRefs:
+    nrhpRefs: &id031
     - '88000690'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id031
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000690/candidate.gltf
+    modelPath: models/washington/thurston/88000690/candidate.gltf
+    bytes: 262720
+    sha256: 37f17884297ccfc65ef52a119292be1c8f198faf4ba78ff152589d1ff1cbcede
+    web:
+    - ref: '88000690'
+      name: Elks Building
+      city: Olympia
+      county: Thurston
+      address: 607--613 S. Capitol Way
+      lon: -122.9018315
+      lat: 47.0425248
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 10f066de-2ac3-4c95-bea9-31298b744376
+      confidence: medium
+      provisional: false
+      bytes: 262720
+      path: models/washington/thurston/88000690/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id035
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id033
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000690.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000690.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000690
+      matchEvidence: &id032
+      - NRHP point inside footprint
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88000690'
@@ -718,8 +1066,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id032
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -736,27 +1083,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000690.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000690.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000690
+      materials: *id033
+      model:
+        slug: '88000690'
+        name: Elks Building
+        nrhpRef: '88000690'
+        buildingId: 10f066de-2ac3-4c95-bea9-31298b744376
+        eaveHeightM: 11.0
+        totalHeightM: 11.8
+        lon: -122.9018315
+        lat: 47.0425248
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/88000690/sculpt.py
+        quality:
+          scores: *id034
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id035
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/88000690/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   989a9b5e-1032-46a9-bbd7-ea008d76c61f:
     gersId: 989a9b5e-1032-46a9-bbd7-ea008d76c61f
-    nrhpRefs:
+    nrhpRefs: &id036
     - '02000251'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.1; shipped quality noted
+    heldRefs: *id036
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 02000251/candidate.gltf
+    modelPath: models/washington/thurston/02000251/candidate.gltf
+    bytes: 78856
+    sha256: 5bcb04d33e3ad9e5f9a9f0e605fc21e294ceb194b1854ce6710db2e7ecb8d9c5
+    web:
+    - ref: '02000251'
+      name: Erickson, Jonas and Maria Lovisa, Farmstead
+      city: Rochester
+      county: Thurston
+      address: 13121 Independence Rd.
+      lon: -123.1544024
+      lat: 46.795193
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 989a9b5e-1032-46a9-bbd7-ea008d76c61f
+      confidence: medium
+      provisional: false
+      bytes: 78856
+      path: models/washington/thurston/02000251/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id040
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000251.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000251.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000251
+      matchEvidence: &id037
+      - NRHP point 58.9 m from footprint
+      - NRHP polygon overlap 1.00
+      judgeSelfCheck: &id039
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '02000251'
@@ -780,9 +1181,7 @@ models:
         distanceM: 58.9
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 58.9 m from footprint
-        - NRHP polygon overlap 1.00
+        evidence: *id037
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -799,10 +1198,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000251.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000251.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000251
+      materials: *id038
+      model:
+        slug: '02000251'
+        name: Erickson, Jonas and Maria Lovisa, Farmstead
+        nrhpRef: '02000251'
+        buildingId: 989a9b5e-1032-46a9-bbd7-ea008d76c61f
+        eaveHeightM: 4.6
+        totalHeightM: 7.6
+        lon: -123.1544024
+        lat: 46.795193
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/02000251/sculpt.py
+        quality:
+          scores: *id039
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id040
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/02000251/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-87000691:
     gersId: null
     nrhpRefs:
@@ -863,21 +1281,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000691
   a5d92591-3b76-4afa-a665-b97bbf8199f7:
     gersId: a5d92591-3b76-4afa-a665-b97bbf8199f7
-    nrhpRefs:
+    nrhpRefs: &id041
     - '90001094'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id041
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001094/candidate.gltf
+    modelPath: models/washington/thurston/90001094/candidate.gltf
+    bytes: 62620
+    sha256: a377bee088aa955d507df8934035f73d6ba2810b20af35278d70ad9bff579ba1
+    web:
+    - ref: '90001094'
+      name: Gate School
+      city: Rochester
+      county: Thurston
+      address: 16925 Moon Rd. SW.
+      lon: -123.1397956
+      lat: 46.8414193
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a5d92591-3b76-4afa-a665-b97bbf8199f7
+      confidence: medium
+      provisional: true
+      bytes: 62620
+      path: models/washington/thurston/90001094/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id045
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id043
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001094.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001094.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001094
+      matchEvidence: &id042
+      - exact Overture address inside/on footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id044
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001094'
@@ -902,9 +1355,7 @@ models:
         distanceM: 324.8
         addressDistanceM: 0.0
         nameSimilarity: 0.33
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.33
+        evidence: *id042
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -921,27 +1372,83 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001094.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001094.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001094
+      materials: *id043
+      model:
+        slug: '90001094'
+        name: Gate School
+        nrhpRef: '90001094'
+        buildingId: a5d92591-3b76-4afa-a665-b97bbf8199f7
+        eaveHeightM: 3.8
+        totalHeightM: 6.4
+        lon: -123.1397956
+        lat: 46.8414193
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/90001094/sculpt.py
+        quality:
+          scores: *id044
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id045
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/90001094/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   88c3dfea-cd07-4ee2-ae92-03f1a5a39e41:
     gersId: 88c3dfea-cd07-4ee2-ae92-03f1a5a39e41
-    nrhpRefs:
+    nrhpRefs: &id046
     - '07000134'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id046
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 07000134/candidate.gltf
+    modelPath: models/washington/thurston/07000134/candidate.gltf
+    bytes: 552003
+    sha256: cdcc7990bc7b4be842e2efea790f78ebc1b26b14279b6f4d29af6de54d458128
+    web:
+    - ref: '07000134'
+      name: General Administration Building
+      city: Olympia
+      county: Thurston
+      address: 210 11th Ave. SW
+      lon: -122.9026544
+      lat: 47.0383687
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 88c3dfea-cd07-4ee2-ae92-03f1a5a39e41
+      confidence: high
+      provisional: false
+      bytes: 552003
+      path: models/washington/thurston/07000134/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id050
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id048
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000134.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000134.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000134
+      matchEvidence: &id047
+      - NRHP point inside footprint
+      - NRHP polygon overlap 0.88
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id049
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '07000134'
@@ -965,11 +1472,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - NRHP polygon overlap 0.88
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id047
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -986,27 +1489,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000134.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000134.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000134
+      materials: *id048
+      model:
+        slug: '07000134'
+        name: General Administration Building
+        nrhpRef: '07000134'
+        buildingId: 88c3dfea-cd07-4ee2-ae92-03f1a5a39e41
+        eaveHeightM: 14.5
+        totalHeightM: 15.2
+        lon: -122.9026544
+        lat: 47.0383687
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/07000134/sculpt.py
+        quality:
+          scores: *id049
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id050
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/07000134/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   b7b1de95-925b-4198-ac13-1aac22efc32c:
     gersId: b7b1de95-925b-4198-ac13-1aac22efc32c
-    nrhpRefs:
+    nrhpRefs: &id051
     - '07000135'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint rect0.55 irregular.
+    heldRefs: *id051
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 07000135/candidate.gltf
+    modelPath: models/washington/thurston/07000135/candidate.gltf
+    bytes: 223345
+    sha256: 6c000998bd5d751b38fbb9f3e8bbcd8c759108360afb42576324b418c4448fdf
+    web:
+    - ref: '07000135'
+      name: Georgia--Pacific Plywood Company Office
+      city: Olympia
+      county: Thurston
+      address: 600 Capitol Way N.
+      lon: -122.9018947
+      lat: 47.0494322
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b7b1de95-925b-4198-ac13-1aac22efc32c
+      confidence: low
+      provisional: true
+      bytes: 223345
+      path: models/washington/thurston/07000135/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id055
+      - Footprint rect0.55 irregular.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint rect0.55 irregular.
+      materials: &id053
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000135.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000135.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000135
+      matchEvidence: &id052
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id054
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.8
+      judgeMean: 3.06
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '07000135'
@@ -1032,8 +1589,7 @@ models:
         distanceM: 77.8
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id052
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1050,27 +1606,80 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000135.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000135.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000135
+      materials: *id053
+      model:
+        slug: '07000135'
+        name: Georgia--Pacific Plywood Company Office
+        nrhpRef: '07000135'
+        buildingId: b7b1de95-925b-4198-ac13-1aac22efc32c
+        eaveHeightM: 7.0
+        totalHeightM: 7.6
+        lon: -122.9018947
+        lat: 47.0494322
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/07000135/sculpt.py
+        quality:
+          scores: *id054
+          mean: 3.06
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id055
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/07000135/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   1de5742d-70a3-4c12-aeb4-71c591dcd14b:
     gersId: 1de5742d-70a3-4c12-aeb4-71c591dcd14b
-    nrhpRefs:
+    nrhpRefs: &id056
     - '84003632'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id056
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84003632/candidate.gltf
+    modelPath: models/washington/thurston/84003632/candidate.gltf
+    bytes: 92667
+    sha256: 3a449a2845d6119312128dfe30b319c4d650dbe0c76860e27f9e43ce13c1740a
+    web:
+    - ref: '84003632'
+      name: Hale, Calvin and Pamela, House
+      city: Olympia
+      county: Thurston
+      address: 902 Tullis St., NE
+      lon: -122.8859156
+      lat: 47.0518367
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1de5742d-70a3-4c12-aeb4-71c591dcd14b
+      confidence: low
+      provisional: true
+      bytes: 92667
+      path: models/washington/thurston/84003632/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id060
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003632.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003632.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003632
+      matchEvidence: &id057
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id059
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '84003632'
@@ -1096,8 +1705,7 @@ models:
         distanceM: 93.6
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id057
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1114,10 +1722,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003632.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003632.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003632
+      materials: *id058
+      model:
+        slug: '84003632'
+        name: Hale, Calvin and Pamela, House
+        nrhpRef: '84003632'
+        buildingId: 1de5742d-70a3-4c12-aeb4-71c591dcd14b
+        eaveHeightM: 4.6
+        totalHeightM: 7.6
+        lon: -122.8859156
+        lat: 47.0518367
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/84003632/sculpt.py
+        quality:
+          scores: *id059
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id060
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/84003632/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88000702:
     gersId: null
     nrhpRefs:
@@ -1178,21 +1805,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000702
   0f6c9193-1981-4073-b71c-7f03f2f22f7a:
     gersId: 0f6c9193-1981-4073-b71c-7f03f2f22f7a
-    nrhpRefs:
+    nrhpRefs: &id061
     - '87000870'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id061
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000870/candidate.gltf
+    modelPath: models/washington/thurston/87000870/candidate.gltf
+    bytes: 85433
+    sha256: 956ccae8bab0e718e37ac54c4a49291b157bda05573422cd4490bc7ff1fe6acc
+    web:
+    - ref: '87000870'
+      name: Jeffers Studio
+      city: Olympia
+      county: Thurston
+      address: 500 and 502 S. Washington
+      lon: -122.9001195
+      lat: 47.0440347
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0f6c9193-1981-4073-b71c-7f03f2f22f7a
+      confidence: medium
+      provisional: false
+      bytes: 85433
+      path: models/washington/thurston/87000870/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id065
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id063
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000870.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000870.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000870
+      matchEvidence: &id062
+      - NRHP point 10.8 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id064
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000870'
@@ -1216,9 +1878,7 @@ models:
         distanceM: 10.8
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 10.8 m from footprint
-        - name similarity 1.00
+        evidence: *id062
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1234,10 +1894,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000870.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000870.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000870
+      materials: *id063
+      model:
+        slug: '87000870'
+        name: Jeffers Studio
+        nrhpRef: '87000870'
+        buildingId: 0f6c9193-1981-4073-b71c-7f03f2f22f7a
+        eaveHeightM: 7.4
+        totalHeightM: 8.1
+        lon: -122.9001195
+        lat: 47.0440347
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/87000870/sculpt.py
+        quality:
+          scores: *id064
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id065
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/87000870/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88000695:
     gersId: null
     nrhpRefs:
@@ -1356,21 +2035,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000715
   378cd079-2fde-4fe1-a18b-9537cd8c0b76:
     gersId: 378cd079-2fde-4fe1-a18b-9537cd8c0b76
-    nrhpRefs:
+    nrhpRefs: &id066
     - '90000707'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id066
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000707/candidate.gltf
+    modelPath: models/washington/thurston/90000707/candidate.gltf
+    bytes: 105563
+    sha256: 86020552778850fb0c1ce20c6fde26644b5030eb449d317bddc365ada9f37201
+    web:
+    - ref: '90000707'
+      name: Lackamas School
+      city: Yelm
+      county: Thurston
+      address: 16240, 16312 Bald Hill Rd. SE.
+      lon: -122.486959
+      lat: 46.850907
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 378cd079-2fde-4fe1-a18b-9537cd8c0b76
+      confidence: medium
+      provisional: false
+      bytes: 105563
+      path: models/washington/thurston/90000707/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id070
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id068
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000707.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000707.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000707
+      matchEvidence: &id067
+      - NRHP point inside footprint
+      judgeSelfCheck: &id069
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90000707'
@@ -1394,8 +2107,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id067
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1412,27 +2124,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000707.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000707.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000707
+      materials: *id068
+      model:
+        slug: '90000707'
+        name: Lackamas School
+        nrhpRef: '90000707'
+        buildingId: 378cd079-2fde-4fe1-a18b-9537cd8c0b76
+        eaveHeightM: 4.2
+        totalHeightM: 7.2
+        lon: -122.486959
+        lat: 46.850907
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/90000707/sculpt.py
+        quality:
+          scores: *id069
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id070
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/90000707/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   d9a43bec-8d48-413a-97a7-1467fb94d483:
     gersId: d9a43bec-8d48-413a-97a7-1467fb94d483
-    nrhpRefs:
+    nrhpRefs: &id071
     - '88000697'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id071
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000697/candidate.gltf
+    modelPath: models/washington/thurston/88000697/candidate.gltf
+    bytes: 176737
+    sha256: 91c75119a6687e8bf5983faab0cfd4ed85caa5ba07314d6d985f8014b706b54d
+    web:
+    - ref: '88000697'
+      name: Long Lake Recreation Hall
+      city: Lacey
+      county: Thurston
+      address: 3054 Carpenter Rd., SE
+      lon: -122.7857893
+      lat: 47.0200163
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d9a43bec-8d48-413a-97a7-1467fb94d483
+      confidence: high
+      provisional: false
+      bytes: 176737
+      path: models/washington/thurston/88000697/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id075
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id073
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000697.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000697.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000697
+      matchEvidence: &id072
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id074
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88000697'
@@ -1456,9 +2222,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.2
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id072
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1474,10 +2238,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000697.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000697.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000697
+      materials: *id073
+      model:
+        slug: '88000697'
+        name: Long Lake Recreation Hall
+        nrhpRef: '88000697'
+        buildingId: d9a43bec-8d48-413a-97a7-1467fb94d483
+        eaveHeightM: 5.2
+        totalHeightM: 9.6
+        lon: -122.7857893
+        lat: 47.0200163
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/88000697/sculpt.py
+        quality:
+          scores: *id074
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id075
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/88000697/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-81000591:
     gersId: null
     nrhpRefs:
@@ -1538,21 +2321,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000591
   7acf0f03-f1d8-4d55-8d97-9ca9ca4f07aa:
     gersId: 7acf0f03-f1d8-4d55-8d97-9ca9ca4f07aa
-    nrhpRefs:
+    nrhpRefs: &id076
     - '78002780'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.1; shipped quality noted
+    heldRefs: *id076
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002780/candidate.gltf
+    modelPath: models/washington/thurston/78002780/candidate.gltf
+    bytes: 170002
+    sha256: 1cfe2a6aa31ba8aedcbcc3c3f4f6ad6439f60161433f9ca68231f48136d0cab8
+    web:
+    - ref: '78002780'
+      name: McCleary, Henry, House
+      city: Olympia
+      county: Thurston
+      address: 111 W. 21st Ave.
+      lon: -122.9015323
+      lat: 47.029649
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7acf0f03-f1d8-4d55-8d97-9ca9ca4f07aa
+      confidence: low
+      provisional: true
+      bytes: 170002
+      path: models/washington/thurston/78002780/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id080
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id078
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002780.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002780.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002780
+      matchEvidence: &id077
+      - NRHP point 5.1 m from footprint
+      - name similarity 0.33
+      judgeSelfCheck: &id079
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '78002780'
@@ -1577,9 +2395,7 @@ models:
         distanceM: 5.1
         addressDistanceM: null
         nameSimilarity: 0.33
-        evidence:
-        - NRHP point 5.1 m from footprint
-        - name similarity 0.33
+        evidence: *id077
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1596,27 +2412,80 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002780.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002780.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002780
+      materials: *id078
+      model:
+        slug: '78002780'
+        name: McCleary, Henry, House
+        nrhpRef: '78002780'
+        buildingId: 7acf0f03-f1d8-4d55-8d97-9ca9ca4f07aa
+        eaveHeightM: 7.2
+        totalHeightM: 10.0
+        lon: -122.9015323
+        lat: 47.029649
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/78002780/sculpt.py
+        quality:
+          scores: *id079
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id080
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/78002780/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   bbac7a19-f266-4d70-8b2a-f3b48a3db5d4:
     gersId: bbac7a19-f266-4d70-8b2a-f3b48a3db5d4
-    nrhpRefs:
+    nrhpRefs: &id081
     - '85000351'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id081
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85000351/candidate.gltf
+    modelPath: models/washington/thurston/85000351/candidate.gltf
+    bytes: 127545
+    sha256: 073d42568b7996a80243d0e7a766c29435ded4362a12ec67fe9f1e13330df2de
+    web:
+    - ref: '85000351'
+      name: Meyer House
+      city: Olympia
+      county: Thurston
+      address: 1136 E. Bay Dr.
+      lon: -122.893083
+      lat: 47.0545396
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bbac7a19-f266-4d70-8b2a-f3b48a3db5d4
+      confidence: medium
+      provisional: false
+      bytes: 127545
+      path: models/washington/thurston/85000351/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id085
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id083
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000351.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000351.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000351
+      matchEvidence: &id082
+      - NRHP point inside footprint
+      judgeSelfCheck: &id084
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85000351'
@@ -1640,8 +2509,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id082
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1658,10 +2526,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000351.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000351.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000351
+      materials: *id083
+      model:
+        slug: '85000351'
+        name: Meyer House
+        nrhpRef: '85000351'
+        buildingId: bbac7a19-f266-4d70-8b2a-f3b48a3db5d4
+        eaveHeightM: 6.8
+        totalHeightM: 9.4
+        lon: -122.893083
+        lat: 47.0545396
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/85000351/sculpt.py
+        quality:
+          scores: *id084
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id085
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/85000351/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-88000694:
     gersId: null
     nrhpRefs:
@@ -1838,21 +2725,61 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003354
   1ba7fa17-5e07-4d5d-8a83-b12ade59a132:
     gersId: 1ba7fa17-5e07-4d5d-8a83-b12ade59a132
-    nrhpRefs:
+    nrhpRefs: &id086
     - '100011856'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Nomination text not digitized.
+    heldRefs: *id086
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100011856/candidate.gltf
+    modelPath: models/washington/thurston/100011856/candidate.gltf
+    bytes: 373627
+    sha256: c18783e516ece99a50665cd65005201a36087c1399c8c8663cedf0bcb8aa74bd
+    web:
+    - ref: '100011856'
+      name: National Guard Armory - Olympia
+      city: Olympia
+      county: Thurston
+      address: 515 Eastside Street SE
+      lon: -122.8890041
+      lat: 47.0445083
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1ba7fa17-5e07-4d5d-8a83-b12ade59a132
+      confidence: high
+      provisional: false
+      bytes: 373627
+      path: models/washington/thurston/100011856/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id090
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Nomination Text PDF not digitized; form inferred from footprint/photo/name
+      - Nomination text not digitized.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Nomination text not digitized.
+      materials: &id088
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011856.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011856.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011856
+      matchEvidence: &id087
+      - NRHP point inside footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id089
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.6
+      judgeMean: 2.92
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100011856'
@@ -1876,11 +2803,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point inside footprint
-        - NRHP polygon overlap 1.00
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id087
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1897,27 +2820,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011856.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011856.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011856
+      materials: *id088
+      model:
+        slug: '100011856'
+        name: National Guard Armory - Olympia
+        nrhpRef: '100011856'
+        buildingId: 1ba7fa17-5e07-4d5d-8a83-b12ade59a132
+        eaveHeightM: 8.6
+        totalHeightM: 11.0
+        lon: -122.8890041
+        lat: 47.0445083
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/100011856/sculpt.py
+        quality:
+          scores: *id089
+          mean: 2.92
+          verdict: HELD
+        evidence: text+photos not digitized; footprint/name only
+        gaps: *id090
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/100011856/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   bdad14d5-a129-48f7-851f-d9308a83bedc:
     gersId: bdad14d5-a129-48f7-851f-d9308a83bedc
-    nrhpRefs:
+    nrhpRefs: &id091
     - '90001248'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id091
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001248/candidate.gltf
+    modelPath: models/washington/thurston/90001248/candidate.gltf
+    bytes: 126303
+    sha256: c4f38fec2d2989bf17e4db93e0ba0fcbf0f95bb4e9d44596226c32a0fda26def
+    web:
+    - ref: '90001248'
+      name: Nisqually School
+      city: Olympia
+      county: Thurston
+      address: 341 Nisqually Cut-Off Rd. SE
+      lon: -122.7110715
+      lat: 47.0615969
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bdad14d5-a129-48f7-851f-d9308a83bedc
+      confidence: high
+      provisional: false
+      bytes: 126303
+      path: models/washington/thurston/90001248/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id095
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id093
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001248.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001248.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001248
+      matchEvidence: &id092
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id094
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001248'
@@ -1941,9 +2918,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id092
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1960,27 +2935,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001248.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001248.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001248
+      materials: *id093
+      model:
+        slug: '90001248'
+        name: Nisqually School
+        nrhpRef: '90001248'
+        buildingId: bdad14d5-a129-48f7-851f-d9308a83bedc
+        eaveHeightM: 4.0
+        totalHeightM: 6.8
+        lon: -122.7110715
+        lat: 47.0615969
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/90001248/sculpt.py
+        quality:
+          scores: *id094
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id095
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/90001248/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   d5b31086-080f-4f5b-a05a-67592e01262a:
     gersId: d5b31086-080f-4f5b-a05a-67592e01262a
-    nrhpRefs:
+    nrhpRefs: &id096
     - '75001877'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.1; shipped quality noted
+    heldRefs: *id096
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 75001877/candidate.gltf
+    modelPath: models/washington/thurston/75001877/candidate.gltf
+    bytes: 660109
+    sha256: d893fec800ad662884e06cea6e8e3606cddf8e0a78c52107143ef48bd6ea9a64
+    web:
+    - ref: '75001877'
+      name: Old Capitol Building
+      city: Olympia
+      county: Thurston
+      address: 600 block Washington St.
+      lon: -122.8995193
+      lat: 47.0428789
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d5b31086-080f-4f5b-a05a-67592e01262a
+      confidence: high
+      provisional: false
+      bytes: 660109
+      path: models/washington/thurston/75001877/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id100
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id098
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001877.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001877.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001877
+      matchEvidence: &id097
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id099
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '75001877'
@@ -2004,9 +3033,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id097
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2023,10 +3050,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001877.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001877.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001877
+      materials: *id098
+      model:
+        slug: '75001877'
+        name: Old Capitol Building
+        nrhpRef: '75001877'
+        buildingId: d5b31086-080f-4f5b-a05a-67592e01262a
+        eaveHeightM: 11.0
+        totalHeightM: 15.0
+        lon: -122.8995193
+        lat: 47.0428789
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/75001877/sculpt.py
+        quality:
+          scores: *id099
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id100
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/75001877/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-04001008:
     gersId: null
     nrhpRefs:
@@ -2087,21 +3133,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001008
   b9686dec-1bc6-4395-bd81-31618a8a406c:
     gersId: b9686dec-1bc6-4395-bd81-31618a8a406c
-    nrhpRefs:
+    nrhpRefs: &id101
     - '87000869'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 2263m2 oversize/merged; inset bank block.
+    heldRefs: *id101
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000869/candidate.gltf
+    modelPath: models/washington/thurston/87000869/candidate.gltf
+    bytes: 188072
+    sha256: c652ca257253f751ba7afffdd0ce64168701e965e20cd356b39802000b539963
+    web:
+    - ref: '87000869'
+      name: Olympia National Bank
+      city: Olympia
+      county: Thurston
+      address: 422 S. Capitol Way
+      lon: -122.900938
+      lat: 47.044395
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b9686dec-1bc6-4395-bd81-31618a8a406c
+      confidence: high
+      provisional: false
+      bytes: 188072
+      path: models/washington/thurston/87000869/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id105
+      - Footprint 2263m2 oversize/merged; inset bank block.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 2263m2 oversize/merged; inset bank block.
+      materials: &id103
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000869.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000869.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000869
+      matchEvidence: &id102
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id104
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.6
+      judgeMean: 3.02
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000869'
@@ -2125,9 +3207,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 1.00
+        evidence: *id102
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2144,27 +3224,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000869.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000869.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000869
+      materials: *id103
+      model:
+        slug: '87000869'
+        name: Olympia National Bank
+        nrhpRef: '87000869'
+        buildingId: b9686dec-1bc6-4395-bd81-31618a8a406c
+        eaveHeightM: 9.6
+        totalHeightM: 10.4
+        lon: -122.900938
+        lat: 47.044395
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/87000869/sculpt.py
+        quality:
+          scores: *id104
+          mean: 3.02
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id105
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/87000869/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   e02d2c14-f70c-4b18-b89f-0a42d66ea024:
     gersId: e02d2c14-f70c-4b18-b89f-0a42d66ea024
-    nrhpRefs:
+    nrhpRefs: &id106
     - '82004299'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id106
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 82004299/candidate.gltf
+    modelPath: models/washington/thurston/82004299/candidate.gltf
+    bytes: 148807
+    sha256: b8fc2bd1bb1dc6d06f125a038dd5d25ed6eca548f1f0453005e91fbf4c4485bb
+    web:
+    - ref: '82004299'
+      name: Olympia Public Library
+      city: Olympia
+      county: Thurston
+      address: S. Franklin and E. 7th
+      lon: -122.8985163
+      lat: 47.0427646
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e02d2c14-f70c-4b18-b89f-0a42d66ea024
+      confidence: medium
+      provisional: false
+      bytes: 148807
+      path: models/washington/thurston/82004299/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id110
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id108
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004299.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004299.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004299
+      matchEvidence: &id107
+      - NRHP point 12.8 m from footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id109
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '82004299'
@@ -2188,9 +3322,7 @@ models:
         distanceM: 12.8
         addressDistanceM: null
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point 12.8 m from footprint
-        - name similarity 0.50
+        evidence: *id107
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2207,10 +3339,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004299.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004299.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004299
+      materials: *id108
+      model:
+        slug: '82004299'
+        name: Olympia Public Library
+        nrhpRef: '82004299'
+        buildingId: e02d2c14-f70c-4b18-b89f-0a42d66ea024
+        eaveHeightM: 7.6
+        totalHeightM: 8.4
+        lon: -122.8985163
+        lat: 47.0427646
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/82004299/sculpt.py
+        quality:
+          scores: *id109
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id110
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/82004299/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-78002781:
     gersId: null
     nrhpRefs:
@@ -2271,21 +3422,59 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002781
   96ce3017-febb-4d2a-88bd-a611be4a225c:
     gersId: 96ce3017-febb-4d2a-88bd-a611be4a225c
-    nrhpRefs:
+    nrhpRefs: &id111
     - '100010925'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Nomination text not digitized.
+    heldRefs: *id111
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100010925/candidate.gltf
+    modelPath: models/washington/thurston/100010925/candidate.gltf
+    bytes: 78223
+    sha256: ae155de8fd0f7ea8fe0b4fa3b5947616a3857d7b914fd0047519121ccb1c2a40
+    web:
+    - ref: '100010925'
+      name: Radio Station KGY
+      city: Olympia
+      county: Thurston
+      address: 1700 Marine Drive NE
+      lon: -122.9037396
+      lat: 47.0588175
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 96ce3017-febb-4d2a-88bd-a611be4a225c
+      confidence: high
+      provisional: false
+      bytes: 78223
+      path: models/washington/thurston/100010925/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id115
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Nomination Text PDF not digitized; form inferred from footprint/photo/name
+      - Nomination text not digitized.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Nomination text not digitized.
+      materials: &id113
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010925.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010925.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010925
+      matchEvidence: &id112
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id114
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.6
+      judgeMean: 2.92
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100010925'
@@ -2309,9 +3498,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.08
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id112
         sources:
         - Microsoft ML Buildings
         osmSourced: false
@@ -2326,10 +3513,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010925.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010925.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010925
+      materials: *id113
+      model:
+        slug: '100010925'
+        name: Radio Station KGY
+        nrhpRef: '100010925'
+        buildingId: 96ce3017-febb-4d2a-88bd-a611be4a225c
+        eaveHeightM: 4.2
+        totalHeightM: 6.4
+        lon: -122.9037396
+        lat: 47.0588175
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/100010925/sculpt.py
+        quality:
+          scores: *id114
+          mean: 2.92
+          verdict: HELD
+        evidence: text+photos not digitized; footprint/name only
+        gaps: *id115
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/100010925/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-04000159:
     gersId: null
     nrhpRefs:
@@ -2448,21 +3654,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000712
   29fa44fe-1687-4513-b1cb-7c382a67eba5:
     gersId: 29fa44fe-1687-4513-b1cb-7c382a67eba5
-    nrhpRefs:
+    nrhpRefs: &id116
     - '88000700'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint oversize incl outbuildings; inset house.
+    heldRefs: *id116
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000700/candidate.gltf
+    modelPath: models/washington/thurston/88000700/candidate.gltf
+    bytes: 162621
+    sha256: 32664212258f88eba3e80eb7f3dc1ef4933ef3e0958e28b67c58a8c9965bdeb5
+    web:
+    - ref: '88000700'
+      name: Rice, L. N., House
+      city: Yelm
+      county: Thurston
+      address: 12247 Vail Rd., SE
+      lon: -122.5737258
+      lat: 46.9092813
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 29fa44fe-1687-4513-b1cb-7c382a67eba5
+      confidence: medium
+      provisional: false
+      bytes: 162621
+      path: models/washington/thurston/88000700/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id120
+      - Footprint oversize incl outbuildings; inset house.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint oversize incl outbuildings; inset house.
+      materials: &id118
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000700.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000700.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000700
+      matchEvidence: &id117
+      - NRHP point 7.1 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id119
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.8
+      judgeMean: 3.06
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88000700'
@@ -2486,9 +3728,7 @@ models:
         distanceM: 7.1
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 7.1 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id117
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2505,27 +3745,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000700.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000700.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000700
+      materials: *id118
+      model:
+        slug: '88000700'
+        name: Rice, L. N., House
+        nrhpRef: '88000700'
+        buildingId: 29fa44fe-1687-4513-b1cb-7c382a67eba5
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -122.5737258
+        lat: 46.9092813
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/88000700/sculpt.py
+        quality:
+          scores: *id119
+          mean: 3.06
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id120
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/88000700/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   c75e2bd3-45c4-4861-a97f-41a678014ee4:
     gersId: c75e2bd3-45c4-4861-a97f-41a678014ee4
-    nrhpRefs:
+    nrhpRefs: &id121
     - '90000784'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 2419m2 campus/U+gym; inset main block.
+    heldRefs: *id121
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000784/candidate.gltf
+    modelPath: models/washington/thurston/90000784/candidate.gltf
+    bytes: 195338
+    sha256: a2ec562b086807e5d3026f86aa67d050571a7214fe65699d875421ba8bcdb945
+    web:
+    - ref: '90000784'
+      name: Rochester Elementary School
+      city: Rochester
+      county: Thurston
+      address: 10140 US 12 SW.
+      lon: -123.0963831
+      lat: 46.8224003
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c75e2bd3-45c4-4861-a97f-41a678014ee4
+      confidence: medium
+      provisional: false
+      bytes: 195338
+      path: models/washington/thurston/90000784/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id125
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Footprint 2419m2 campus/U+gym; inset main block.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 2419m2 campus/U+gym; inset main block.
+      materials: &id123
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000784.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000784.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000784
+      matchEvidence: &id122
+      - NRHP point inside footprint
+      judgeSelfCheck: &id124
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.6
+      judgeMean: 2.92
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90000784'
@@ -2549,8 +3844,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id122
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2567,10 +3861,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000784.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000784.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000784
+      materials: *id123
+      model:
+        slug: '90000784'
+        name: Rochester Elementary School
+        nrhpRef: '90000784'
+        buildingId: c75e2bd3-45c4-4861-a97f-41a678014ee4
+        eaveHeightM: 4.8
+        totalHeightM: 7.4
+        lon: -123.0963831
+        lat: 46.8224003
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/90000784/sculpt.py
+        quality:
+          scores: *id124
+          mean: 2.92
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id125
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/90000784/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-87000713:
     gersId: null
     nrhpRefs:
@@ -2805,21 +4118,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000801
   d0c30505-f426-40c7-afaa-26421ddd6b1d:
     gersId: d0c30505-f426-40c7-afaa-26421ddd6b1d
-    nrhpRefs:
+    nrhpRefs: &id126
     - '15000500'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id126
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 15000500/candidate.gltf
+    modelPath: models/washington/thurston/15000500/candidate.gltf
+    bytes: 187970
+    sha256: 1035c31647f6859512a3deede51feaaf84d588e292fb3bb2371595035ffafe49
+    web:
+    - ref: '15000500'
+      name: Schmidt, Trueman and Virginia, House
+      city: Olympia
+      county: Thurston
+      address: 2832 Maringo Rd. SE.
+      lon: -122.8939264
+      lat: 47.0222909
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d0c30505-f426-40c7-afaa-26421ddd6b1d
+      confidence: medium
+      provisional: false
+      bytes: 187970
+      path: models/washington/thurston/15000500/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id130
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id128
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000500.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000500.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000500
+      matchEvidence: &id127
+      - NRHP point inside footprint
+      judgeSelfCheck: &id129
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '15000500'
@@ -2843,8 +4191,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id127
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2860,10 +4207,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000500.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000500.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000500
+      materials: *id128
+      model:
+        slug: '15000500'
+        name: Schmidt, Trueman and Virginia, House
+        nrhpRef: '15000500'
+        buildingId: d0c30505-f426-40c7-afaa-26421ddd6b1d
+        eaveHeightM: 6.2
+        totalHeightM: 8.0
+        lon: -122.8939264
+        lat: 47.0222909
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/15000500/sculpt.py
+        quality:
+          scores: *id129
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id130
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/15000500/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-75001876:
     gersId: null
     nrhpRefs:
@@ -3040,21 +4406,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000701
   68ec43f9-b352-41cf-a03b-413f93585505:
     gersId: 68ec43f9-b352-41cf-a03b-413f93585505
-    nrhpRefs:
+    nrhpRefs: &id131
     - '92000783'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 2617m2 commercial merged; inset house scale.
+    heldRefs: *id131
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92000783/candidate.gltf
+    modelPath: models/washington/thurston/92000783/candidate.gltf
+    bytes: 119410
+    sha256: ee355845a6e3299e6a95208c80f8eaecae67039e19adc50e31889ff4a2ee0add
+    web:
+    - ref: '92000783'
+      name: Steele, Alden Hatch, House
+      city: Olympia
+      county: Thurston
+      address: 1010 S. Franklin St.
+      lon: -122.8978292
+      lat: 47.0394982
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 68ec43f9-b352-41cf-a03b-413f93585505
+      confidence: medium
+      provisional: false
+      bytes: 119410
+      path: models/washington/thurston/92000783/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id135
+      - Footprint 2617m2 commercial merged; inset house scale.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 2617m2 commercial merged; inset house scale.
+      materials: &id133
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000783.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000783.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000783
+      matchEvidence: &id132
+      - NRHP point inside footprint
+      judgeSelfCheck: &id134
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 1.6
+      judgeMean: 2.82
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '92000783'
@@ -3078,8 +4479,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id132
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3095,27 +4495,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000783.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000783.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000783
+      materials: *id133
+      model:
+        slug: '92000783'
+        name: Steele, Alden Hatch, House
+        nrhpRef: '92000783'
+        buildingId: 68ec43f9-b352-41cf-a03b-413f93585505
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -122.8978292
+        lat: 47.0394982
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/92000783/sculpt.py
+        quality:
+          scores: *id134
+          mean: 2.82
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id135
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/92000783/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   32177acf-52d4-45e2-87ac-28d85f39443f:
     gersId: 32177acf-52d4-45e2-87ac-28d85f39443f
-    nrhpRefs:
+    nrhpRefs: &id136
     - '15000910'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id136
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 15000910/candidate.gltf
+    modelPath: models/washington/thurston/15000910/candidate.gltf
+    bytes: 91493
+    sha256: 524a715725e0ce9b490b16e3a081e2ce66b026f1f25f25e90b888f31943cea7b
+    web:
+    - ref: '15000910'
+      name: Stoecker, Richard & Lydia
+      city: Olympia
+      county: Thurston
+      address: 1701 4th Ave., E.
+      lon: -122.8788691
+      lat: 47.0458052
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 32177acf-52d4-45e2-87ac-28d85f39443f
+      confidence: medium
+      provisional: false
+      bytes: 91493
+      path: models/washington/thurston/15000910/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id140
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id138
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000910.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000910.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000910
+      matchEvidence: &id137
+      - NRHP point 18.1 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id139
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '15000910'
@@ -3139,9 +4594,7 @@ models:
         distanceM: 18.1
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 18.1 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id137
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3157,27 +4610,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000910.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000910.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000910
+      materials: *id138
+      model:
+        slug: '15000910'
+        name: Stoecker, Richard & Lydia
+        nrhpRef: '15000910'
+        buildingId: 32177acf-52d4-45e2-87ac-28d85f39443f
+        eaveHeightM: 4.8
+        totalHeightM: 7.8
+        lon: -122.8788691
+        lat: 47.0458052
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/15000910/sculpt.py
+        quality:
+          scores: *id139
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id140
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/15000910/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   eac6b020-7bdd-4637-8e4b-c3f81890e339:
     gersId: eac6b020-7bdd-4637-8e4b-c3f81890e339
-    nrhpRefs:
+    nrhpRefs: &id141
     - '74001982'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id141
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001982/candidate.gltf
+    modelPath: models/washington/thurston/74001982/candidate.gltf
+    bytes: 94842
+    sha256: 1faf10f47bda3e120d5a06b2801433a186d00f302de256ead802eb7e6a1fe292
+    web:
+    - ref: '74001982'
+      name: Tenino Depot
+      city: Tenino
+      county: Thurston
+      address: Off WA 507
+      lon: -122.8603969
+      lat: 46.8530214
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: eac6b020-7bdd-4637-8e4b-c3f81890e339
+      confidence: medium
+      provisional: false
+      bytes: 94842
+      path: models/washington/thurston/74001982/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id145
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id143
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001982.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001982.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001982
+      matchEvidence: &id142
+      - NRHP point inside footprint
+      judgeSelfCheck: &id144
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '74001982'
@@ -3201,8 +4707,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id142
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3219,10 +4724,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001982.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001982.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001982
+      materials: *id143
+      model:
+        slug: '74001982'
+        name: Tenino Depot
+        nrhpRef: '74001982'
+        buildingId: eac6b020-7bdd-4637-8e4b-c3f81890e339
+        eaveHeightM: 4.2
+        totalHeightM: 7.2
+        lon: -122.8603969
+        lat: 46.8530214
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/74001982/sculpt.py
+        quality:
+          scores: *id144
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id145
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/74001982/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-02001616:
     gersId: null
     nrhpRefs:
@@ -3341,21 +4865,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003355
   4cc1c09c-af86-4657-8107-0243b12ca530:
     gersId: 4cc1c09c-af86-4657-8107-0243b12ca530
-    nrhpRefs:
+    nrhpRefs: &id146
     - '81000592'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Low match score 34.5; identity from form/photo.
+    heldRefs: *id146
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 81000592/candidate.gltf
+    modelPath: models/washington/thurston/81000592/candidate.gltf
+    bytes: 348786
+    sha256: 06726b3b0807204ce56a33e265d1ab1fe9fa37966a52bb57c5b27524a015797d
+    web:
+    - ref: '81000592'
+      name: Thurston County Courthouse
+      city: Olympia
+      county: Thurston
+      address: Capitol Way
+      lon: -122.9001739
+      lat: 47.0376342
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4cc1c09c-af86-4657-8107-0243b12ca530
+      confidence: low
+      provisional: true
+      bytes: 348786
+      path: models/washington/thurston/81000592/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id150
+      - Low match score 34.5; identity from form/photo.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Low match score 34.5; identity from form/photo.
+      materials: &id148
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000592.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000592.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000592
+      matchEvidence: &id147
+      - NRHP point 1.5 m from footprint
+      judgeSelfCheck: &id149
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '81000592'
@@ -3380,8 +4939,7 @@ models:
         distanceM: 1.5
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 1.5 m from footprint
+        evidence: *id147
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3398,10 +4956,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000592.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000592.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000592
+      materials: *id148
+      model:
+        slug: '81000592'
+        name: Thurston County Courthouse
+        nrhpRef: '81000592'
+        buildingId: 4cc1c09c-af86-4657-8107-0243b12ca530
+        eaveHeightM: 14.0
+        totalHeightM: 15.0
+        lon: -122.9001739
+        lat: 47.0376342
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/81000592/sculpt.py
+        quality:
+          scores: *id149
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id150
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/81000592/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-90000708:
     gersId: null
     nrhpRefs:
@@ -3636,21 +5213,55 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002782
   695adf3d-c3ac-4569-b1f2-efd8382d3ad0:
     gersId: 695adf3d-c3ac-4569-b1f2-efd8382d3ad0
-    nrhpRefs:
+    nrhpRefs: &id151
     - '84003636'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id151
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84003636/candidate.gltf
+    modelPath: models/washington/thurston/84003636/candidate.gltf
+    bytes: 69839
+    sha256: 3504872f5c6ae6fdc2e95cddbff8c2bd1e375363807baecf29114d3886b9bd0c
+    web:
+    - ref: '84003636'
+      name: Tumwater Methodist Church
+      city: Tumwater
+      county: Thurston
+      address: 219 W. B St.
+      lon: -122.9070639
+      lat: 47.0141623
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 695adf3d-c3ac-4569-b1f2-efd8382d3ad0
+      confidence: medium
+      provisional: false
+      bytes: 69839
+      path: models/washington/thurston/84003636/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id155
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id153
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003636.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003636.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003636
+      matchEvidence: &id152
+      - NRHP point inside footprint
+      judgeSelfCheck: &id154
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '84003636'
@@ -3674,8 +5285,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id152
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3692,10 +5302,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003636.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003636.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003636
+      materials: *id153
+      model:
+        slug: '84003636'
+        name: Tumwater Methodist Church
+        nrhpRef: '84003636'
+        buildingId: 695adf3d-c3ac-4569-b1f2-efd8382d3ad0
+        eaveHeightM: 4.4
+        totalHeightM: 8.2
+        lon: -122.9070639
+        lat: 47.0141623
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/84003636/sculpt.py
+        quality:
+          scores: *id154
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id155
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/84003636/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-79002563:
     gersId: null
     nrhpRefs:
@@ -3814,21 +5443,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000323
   1447cdad-7feb-4ab8-9240-152f8449fa78:
     gersId: 1447cdad-7feb-4ab8-9240-152f8449fa78
-    nrhpRefs:
+    nrhpRefs: &id156
     - '88000699'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 47m2 11x4m too small/narrow for house.
+    heldRefs: *id156
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000699/candidate.gltf
+    modelPath: models/washington/thurston/88000699/candidate.gltf
+    bytes: 80536
+    sha256: 149b0ae93947b3b081211d11c0ca602a91983264750a877c90dd5133a3053b62
+    web:
+    - ref: '88000699'
+      name: Union Mills Superintendent's House
+      city: Olympia
+      county: Thurston
+      address: 7716 Union Mills Rd.
+      lon: -122.7748474
+      lat: 47.0329117
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 1447cdad-7feb-4ab8-9240-152f8449fa78
+      confidence: medium
+      provisional: false
+      bytes: 80536
+      path: models/washington/thurston/88000699/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id160
+      - Footprint 47m2 11x4m too small/narrow for house.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 47m2 11x4m too small/narrow for house.
+      materials: &id158
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000699.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000699.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000699
+      matchEvidence: &id157
+      - NRHP point inside footprint
+      judgeSelfCheck: &id159
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.6
+      judgeMean: 3.02
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88000699'
@@ -3852,8 +5516,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id157
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3869,10 +5532,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000699.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000699.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000699
+      materials: *id158
+      model:
+        slug: '88000699'
+        name: Union Mills Superintendent's House
+        nrhpRef: '88000699'
+        buildingId: 1447cdad-7feb-4ab8-9240-152f8449fa78
+        eaveHeightM: 4.6
+        totalHeightM: 7.6
+        lon: -122.7748474
+        lat: 47.0329117
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/88000699/sculpt.py
+        quality:
+          scores: *id159
+          mean: 3.02
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id160
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/88000699/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-79002564:
     gersId: null
     nrhpRefs:
@@ -3933,21 +5615,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002564
   ea534170-3c1b-4250-9deb-24f3a85632b8:
     gersId: ea534170-3c1b-4250-9deb-24f3a85632b8
-    nrhpRefs:
+    nrhpRefs: &id161
     - '15000501'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id161
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 15000501/candidate.gltf
+    modelPath: models/washington/thurston/15000501/candidate.gltf
+    bytes: 380181
+    sha256: c1c478fd6d285f1cf2e601ace8c6de61e3cd1d608a1052aa71296b710d91ebb9
+    web:
+    - ref: '15000501'
+      name: Washington State Library
+      city: Olympia
+      county: Thurston
+      address: 415 15th Ave. SE.
+      lon: -122.9049112
+      lat: 47.0344767
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ea534170-3c1b-4250-9deb-24f3a85632b8
+      confidence: medium
+      provisional: false
+      bytes: 380181
+      path: models/washington/thurston/15000501/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id165
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id163
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000501.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000501.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000501
+      matchEvidence: &id162
+      - NRHP point inside footprint
+      judgeSelfCheck: &id164
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '15000501'
@@ -3971,8 +5688,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 1221.4
         nameSimilarity: 0.17
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id162
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3989,10 +5705,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000501.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000501.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000501
+      materials: *id163
+      model:
+        slug: '15000501'
+        name: Washington State Library
+        nrhpRef: '15000501'
+        buildingId: ea534170-3c1b-4250-9deb-24f3a85632b8
+        eaveHeightM: 11.5
+        totalHeightM: 12.3
+        lon: -122.9049112
+        lat: 47.0344767
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/15000501/sculpt.py
+        quality:
+          scores: *id164
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id165
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/15000501/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-91001441:
     gersId: null
     nrhpRefs:
@@ -4053,21 +5788,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001441
   a196fe96-3af1-47b9-b88f-2391f8684a90:
     gersId: a196fe96-3af1-47b9-b88f-2391f8684a90
-    nrhpRefs:
+    nrhpRefs: &id166
     - '79002565'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.14; shipped quality noted
+    heldRefs: *id166
     county: Thurston
     countySlug: thurston
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002565/candidate.gltf
+    modelPath: models/washington/thurston/79002565/candidate.gltf
+    bytes: 186263
+    sha256: b4ece15a1357b70a541948c53be84f99b77914998fd1294d2b2b2e15b21fce73
+    web:
+    - ref: '79002565'
+      name: Women's Club
+      city: Olympia
+      county: Thurston
+      address: 1002 Washington St.
+      lon: -122.899417
+      lat: 47.0397721
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a196fe96-3af1-47b9-b88f-2391f8684a90
+      confidence: low
+      provisional: true
+      bytes: 186263
+      path: models/washington/thurston/79002565/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id170
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id168
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002565.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002565.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002565
+      matchEvidence: &id167
+      - NRHP point 1.2 m from footprint
+      - name similarity 0.29
+      judgeSelfCheck: &id169
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.2
+      judgeMean: 3.14
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '79002565'
@@ -4092,9 +5862,7 @@ models:
         distanceM: 1.2
         addressDistanceM: null
         nameSimilarity: 0.29
-        evidence:
-        - NRHP point 1.2 m from footprint
-        - name similarity 0.29
+        evidence: *id167
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4111,7 +5879,26 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002565.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002565.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002565
+      materials: *id168
+      model:
+        slug: '79002565'
+        name: Women's Club
+        nrhpRef: '79002565'
+        buildingId: a196fe96-3af1-47b9-b88f-2391f8684a90
+        eaveHeightM: 9.4
+        totalHeightM: 12.2
+        lon: -122.899417
+        lat: 47.0397721
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/thurston/79002565/sculpt.py
+        quality:
+          scores: *id169
+          mean: 3.14
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id170
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/thurston/79002565/sculpt.py
+          review: same-agent critical judge; independent review not claimed

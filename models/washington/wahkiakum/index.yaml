@@ -5,11 +5,11 @@ countySlug: wahkiakum
 overtureRelease: 2026-12-16.0
 counts:
   entries: 6
-  finished: 0
+  finished: 3
   held: 0
-  queued: 3
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 3
 models:
   unmatched-78002783:
     gersId: null
@@ -73,19 +73,56 @@ models:
     gersId: c5345629-22d6-4f5f-a684-e4d965160b51
     nrhpRefs:
     - '74001983'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Wahkiakum
     countySlug: wahkiakum
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001983/candidate.gltf
+    modelPath: models/washington/wahkiakum/74001983/candidate.gltf
+    bytes: 83152
+    sha256: b04b444058e75612cf871030576715a7c119c31af44fa0996986a41aa803b8b1
+    web:
+    - ref: '74001983'
+      name: Deep River Pioneer Lutheran Church
+      city: Deep River
+      county: Wahkiakum
+      address: N of Deep River
+      lon: -123.6832117
+      lat: 46.3596048
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: c5345629-22d6-4f5f-a684-e4d965160b51
+      confidence: high
+      provisional: false
+      bytes: 83152
+      path: models/washington/wahkiakum/74001983/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Footprint fill 0.47 irregular; nave modelled centred
+      - Round window/ornate doors simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001983.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001983.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001983
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+      judgeMean: 3.3
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '74001983'
@@ -127,10 +164,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001983.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001983.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001983
+      materials: *id001
+      model:
+        slug: '74001983'
+        name: Deep River Pioneer Lutheran Church
+        nrhpRef: '74001983'
+        buildingId: c5345629-22d6-4f5f-a684-e4d965160b51
+        eaveHeightM: 4.4
+        totalHeightM: 7.2
+        lon: -123.6832117
+        lat: 46.3596048
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/wahkiakum/74001983/sculpt.py
+        quality:
+          scores: *id002
+          mean: 3.3
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: three arched windows high each side, double ornate doors front, porch identical original,
+          steeple ornamental cedar shingles. Photo: white gable church, tall dark spire tower front, round window,
+          side arched windows.'
+        gaps: *id003
   unmatched-71000880:
     gersId: null
     nrhpRefs:
@@ -193,19 +246,57 @@ models:
     gersId: caf10cd9-21c1-485d-8898-a5d8ed4e3887
     nrhpRefs:
     - '100010342'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Wahkiakum
     countySlug: wahkiakum
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100010342/candidate.gltf
+    modelPath: models/washington/wahkiakum/100010342/candidate.gltf
+    bytes: 123296
+    sha256: badcb81e23d376c90b4f665dcba7508af2600282a017f31c07d5c0c320e98b02
+    web:
+    - ref: '100010342'
+      name: Hansen, Julia Butler, House
+      city: Cathlamet
+      county: Wahkiakum
+      address: 35 Butler Street
+      lon: -123.3845703
+      lat: 46.2031572
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: caf10cd9-21c1-485d-8898-a5d8ed4e3887
+      confidence: high
+      provisional: false
+      bytes: 123296
+      path: models/washington/wahkiakum/100010342/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - No sources digitized; inferred form
+      - Queued re-sculpt
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010342.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010342.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010342
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id005
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.0
+      judgeMean: 2.6
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '100010342'
@@ -249,27 +340,77 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010342.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010342.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010342
+      materials: *id004
+      model:
+        slug: '100010342'
+        name: Hansen, Julia Butler, House
+        nrhpRef: '100010342'
+        buildingId: caf10cd9-21c1-485d-8898-a5d8ed4e3887
+        eaveHeightM: 5.4
+        totalHeightM: 8.0
+        lon: -123.3845703
+        lat: 46.2031572
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/wahkiakum/100010342/sculpt.py
+        quality:
+          scores: *id005
+          mean: 2.6
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: NOT DIGITIZED text/photos. Footprint-rooted 2-story house form from name/type, labelled inference.
+        gaps: *id006
   854a2d38-3578-4500-a762-47223388695b:
     gersId: 854a2d38-3578-4500-a762-47223388695b
     nrhpRefs:
     - '73001893'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Wahkiakum
     countySlug: wahkiakum
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001893/candidate.gltf
+    modelPath: models/washington/wahkiakum/73001893/candidate.gltf
+    bytes: 92338
+    sha256: 80f7c41f30bbf58a27faeaa4559924b34d33993fc7e58d7cb1741b990a792049
+    web:
+    - ref: '73001893'
+      name: Pioneer Church
+      city: Cathlamet
+      county: Wahkiakum
+      address: Alley St.
+      lon: -123.3837087
+      lat: 46.2013982
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 854a2d38-3578-4500-a762-47223388695b
+      confidence: medium
+      provisional: false
+      bytes: 92338
+      path: models/washington/wahkiakum/73001893/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Stained glass plain accent; basement slope simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001893.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001893.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001893
+      matchEvidence:
+      - NRHP point 3.7 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.4
+      verdict: HELD-QUALITY (shipped, noted)
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate\
+        \ re-review."
     metadata:
       nrhp:
         ref: '73001893'
@@ -312,10 +453,26 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001893.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001893.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001893
+      materials: *id007
+      model:
+        slug: '73001893'
+        name: Pioneer Church
+        nrhpRef: '73001893'
+        buildingId: 854a2d38-3578-4500-a762-47223388695b
+        eaveHeightM: 5.0
+        totalHeightM: 8.4
+        lon: -123.3837087
+        lat: 46.2013982
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/wahkiakum/73001893/sculpt.py
+        quality:
+          scores: *id008
+          mean: 3.4
+          verdict: HELD-QUALITY (shipped, noted)
+        evidence: 'S7: shingled roof full of pitches/angles, tower fish-scale shingles louvered+stained glass, large
+          stained windows, nave stairs+peaked porch, basement door street level. Photo: white church steep spire,
+          pointed windows, entry porch.'
+        gaps: *id009
   unmatched-76001923:
     gersId: null
     nrhpRefs:

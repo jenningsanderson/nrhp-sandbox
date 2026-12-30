@@ -6,28 +6,64 @@ overtureRelease: 2026-12-16.0
 counts:
   entries: 70
   finished: 0
-  held: 0
-  queued: 54
+  held: 54
+  queued: 0
   unmatched: 16
   publishableRefs: 0
 models:
   0ed19f19-920e-4bc3-af02-c7d7fc78a39f:
     gersId: 0ed19f19-920e-4bc3-af02-c7d7fc78a39f
-    nrhpRefs:
+    nrhpRefs: &id001
     - '90001605'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id001
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001605/candidate.gltf
+    modelPath: models/washington/yakima/90001605/candidate.gltf
+    bytes: 175287
+    sha256: 34f13e1ed89654425e0fe0065bb3621931451cfad6296f22e4fc4d51848a5672
+    web:
+    - ref: '90001605'
+      name: Brackett, E. William, House
+      city: Yakima
+      county: Yakima
+      address: 2606 Tieton Dr.
+      lon: -120.5441675
+      lat: 46.5923625
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0ed19f19-920e-4bc3-af02-c7d7fc78a39f
+      confidence: high
+      provisional: false
+      bytes: 175287
+      path: models/washington/yakima/90001605/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id005
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id003
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001605.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001605.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001605
+      matchEvidence: &id002
+      - NRHP point 14.8 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id004
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001605'
@@ -51,10 +87,7 @@ models:
         distanceM: 14.8
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 14.8 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id002
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -71,27 +104,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001605.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001605.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001605
+      materials: *id003
+      model:
+        slug: '90001605'
+        name: Brackett, E. William, House
+        nrhpRef: '90001605'
+        buildingId: 0ed19f19-920e-4bc3-af02-c7d7fc78a39f
+        eaveHeightM: 7.0
+        totalHeightM: 9.6
+        lon: -120.5441675
+        lat: 46.5923625
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/90001605/sculpt.py
+        quality:
+          scores: *id004
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id005
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/90001605/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   5df246a7-95c5-49f0-b2b8-44b4f3e4bba4:
     gersId: 5df246a7-95c5-49f0-b2b8-44b4f3e4bba4
-    nrhpRefs:
+    nrhpRefs: &id006
     - '87000061'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id006
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000061/candidate.gltf
+    modelPath: models/washington/yakima/87000061/candidate.gltf
+    bytes: 119735
+    sha256: 395fad82ebbd113a584490ecea2269a8ee3ccb71e87e8ce24ab522621d52f744
+    web:
+    - ref: '87000061'
+      name: Brooker--Taylor House
+      city: Yakima
+      county: Yakima
+      address: 203 S. Naches Ave.
+      lon: -120.498128
+      lat: 46.6009139
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5df246a7-95c5-49f0-b2b8-44b4f3e4bba4
+      confidence: medium
+      provisional: false
+      bytes: 119735
+      path: models/washington/yakima/87000061/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id010
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id008
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000061.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000061.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000061
+      matchEvidence: &id007
+      - NRHP point 7.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id009
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000061'
@@ -115,9 +202,7 @@ models:
         distanceM: 7.6
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 7.6 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id007
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -134,27 +219,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000061.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000061.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000061
+      materials: *id008
+      model:
+        slug: '87000061'
+        name: Brooker--Taylor House
+        nrhpRef: '87000061'
+        buildingId: 5df246a7-95c5-49f0-b2b8-44b4f3e4bba4
+        eaveHeightM: 4.7
+        totalHeightM: 7.4
+        lon: -120.498128
+        lat: 46.6009139
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000061/sculpt.py
+        quality:
+          scores: *id009
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id010
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000061/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   0ed1459a-3181-4040-a6af-51ca618f43e9:
     gersId: 0ed1459a-3181-4040-a6af-51ca618f43e9
-    nrhpRefs:
+    nrhpRefs: &id011
     - '90001735'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Low match score; footprint larger than 30x30ft house+veranda.
+    heldRefs: *id011
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001735/candidate.gltf
+    modelPath: models/washington/yakima/90001735/candidate.gltf
+    bytes: 148263
+    sha256: 830472d9c9ade1c07d280142ec0064785557e22aa25f882929e915c2a17905b6
+    web:
+    - ref: '90001735'
+      name: Buckeye Ranch House
+      city: Naches
+      county: Yakima
+      address: 10881 WA 410
+      lon: -120.8897728
+      lat: 46.7986136
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0ed1459a-3181-4040-a6af-51ca618f43e9
+      confidence: low
+      provisional: true
+      bytes: 148263
+      path: models/washington/yakima/90001735/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id015
+      - Low match score; footprint larger than 30x30ft house+veranda.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Low match score; footprint larger than 30x30ft house+veranda.
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001735.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001735.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001735
+      matchEvidence: &id012
+      - NRHP point 2.4 m from footprint
+      judgeSelfCheck: &id014
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001735'
@@ -180,8 +319,7 @@ models:
         distanceM: 2.4
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 2.4 m from footprint
+        evidence: *id012
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -198,27 +336,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001735.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001735.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001735
+      materials: *id013
+      model:
+        slug: '90001735'
+        name: Buckeye Ranch House
+        nrhpRef: '90001735'
+        buildingId: 0ed1459a-3181-4040-a6af-51ca618f43e9
+        eaveHeightM: 6.2
+        totalHeightM: 8.8
+        lon: -120.8897728
+        lat: 46.7986136
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/90001735/sculpt.py
+        quality:
+          scores: *id014
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id015
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/90001735/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   0b382440-c86e-4d45-b1ba-c68063ddd1e7:
     gersId: 0b382440-c86e-4d45-b1ba-c68063ddd1e7
-    nrhpRefs:
+    nrhpRefs: &id016
     - '12001223'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 316m2 far larger than cabin; inset to cabin scale.
+    heldRefs: *id016
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 12001223/candidate.gltf
+    modelPath: models/washington/yakima/12001223/candidate.gltf
+    bytes: 86449
+    sha256: c4576fa2d970f3cd50860c990b4b48149a4628c88bb6d0963bccdc2e28238cfb
+    web:
+    - ref: '12001223'
+      name: Bumping Lake Cabin No. 16
+      city: Naches
+      county: Yakima
+      address: 1920 Bumping Lake Rd.
+      lon: -121.3124852
+      lat: 46.8614067
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0b382440-c86e-4d45-b1ba-c68063ddd1e7
+      confidence: low
+      provisional: true
+      bytes: 86449
+      path: models/washington/yakima/12001223/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id020
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Footprint 316m2 far larger than cabin; inset to cabin scale.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 316m2 far larger than cabin; inset to cabin scale.
+      materials: &id018
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001223.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001223.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001223
+      matchEvidence: &id017
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id019
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.0
+      judgeMean: 2.8
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '12001223'
@@ -245,8 +438,7 @@ models:
         distanceM: 194.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id017
         sources:
         - Esri Community Maps
         osmSourced: false
@@ -261,27 +453,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001223.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001223.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001223
+      materials: *id018
+      model:
+        slug: '12001223'
+        name: Bumping Lake Cabin No. 16
+        nrhpRef: '12001223'
+        buildingId: 0b382440-c86e-4d45-b1ba-c68063ddd1e7
+        eaveHeightM: 5.4
+        totalHeightM: 7.6
+        lon: -121.3124852
+        lat: 46.8614067
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/12001223/sculpt.py
+        quality:
+          scores: *id019
+          mean: 2.8
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id020
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/12001223/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   a21a2a93-7fa1-4450-8d2e-75ea1a6ea023:
     gersId: a21a2a93-7fa1-4450-8d2e-75ea1a6ea023
-    nrhpRefs:
+    nrhpRefs: &id021
     - '13000211'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 48m2 far smaller than 2040sqft lodge; likely outbuilding polygon.
+    heldRefs: *id021
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 13000211/candidate.gltf
+    modelPath: models/washington/yakima/13000211/candidate.gltf
+    bytes: 78183
+    sha256: 615622471fb383478cd2123695c26ac8f63b358e22183c07b14e98022a5301a2
+    web:
+    - ref: '13000211'
+      name: Bumping Lake Resort
+      city: Naches
+      county: Yakima
+      address: 781 Bumping Lake Rd.
+      lon: -121.3004299
+      lat: 46.8744557
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a21a2a93-7fa1-4450-8d2e-75ea1a6ea023
+      confidence: low
+      provisional: true
+      bytes: 78183
+      path: models/washington/yakima/13000211/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id025
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Footprint 48m2 far smaller than 2040sqft lodge; likely outbuilding polygon.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 48m2 far smaller than 2040sqft lodge; likely outbuilding polygon.
+      materials: &id023
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000211.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000211.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000211
+      matchEvidence: &id022
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id024
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.0
+      judgeMean: 2.8
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '13000211'
@@ -307,8 +554,7 @@ models:
         distanceM: 247.3
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id022
         sources:
         - Esri Community Maps
         osmSourced: false
@@ -323,27 +569,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000211.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000211.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000211
+      materials: *id023
+      model:
+        slug: '13000211'
+        name: Bumping Lake Resort
+        nrhpRef: '13000211'
+        buildingId: a21a2a93-7fa1-4450-8d2e-75ea1a6ea023
+        eaveHeightM: 4.2
+        totalHeightM: 6.4
+        lon: -121.3004299
+        lat: 46.8744557
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/13000211/sculpt.py
+        quality:
+          scores: *id024
+          mean: 2.8
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id025
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/13000211/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   35079d23-830b-4a86-8e45-e71e55a0baa9:
     gersId: 35079d23-830b-4a86-8e45-e71e55a0baa9
-    nrhpRefs:
+    nrhpRefs: &id026
     - '73001895'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id026
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001895/candidate.gltf
+    modelPath: models/washington/yakima/73001895/candidate.gltf
+    bytes: 565837
+    sha256: c49fb0431380c8d6ed111cb67826e96dae6f928a108d10f3e346b5a5cd904ac3
+    web:
+    - ref: '73001895'
+      name: Capitol Theatre
+      city: Yakima
+      county: Yakima
+      address: 19 S. 3rd St.
+      lon: -120.5021283
+      lat: 46.6024302
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 35079d23-830b-4a86-8e45-e71e55a0baa9
+      confidence: high
+      provisional: false
+      bytes: 565837
+      path: models/washington/yakima/73001895/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id030
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id028
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001895.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001895.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001895
+      matchEvidence: &id027
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id029
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '73001895'
@@ -367,10 +668,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id027
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -387,27 +685,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001895.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001895.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001895
+      materials: *id028
+      model:
+        slug: '73001895'
+        name: Capitol Theatre
+        nrhpRef: '73001895'
+        buildingId: 35079d23-830b-4a86-8e45-e71e55a0baa9
+        eaveHeightM: 15.5
+        totalHeightM: 16.4
+        lon: -120.5021283
+        lat: 46.6024302
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/73001895/sculpt.py
+        quality:
+          scores: *id029
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id030
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/73001895/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   331f3bae-f19d-438d-abe6-7122ca5d096a:
     gersId: 331f3bae-f19d-438d-abe6-7122ca5d096a
-    nrhpRefs:
+    nrhpRefs: &id031
     - '76001927'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id031
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001927/candidate.gltf
+    modelPath: models/washington/yakima/76001927/candidate.gltf
+    bytes: 126106
+    sha256: 48be9924a4515bfd50e95e423845f920783756130024b2475bd2a33eca06993c
+    web:
+    - ref: '76001927'
+      name: Carbonneau Mansion
+      city: Yakima
+      county: Yakima
+      address: 620 S. 48th Ave.
+      lon: -120.5728036
+      lat: 46.5914212
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 331f3bae-f19d-438d-abe6-7122ca5d096a
+      confidence: medium
+      provisional: false
+      bytes: 126106
+      path: models/washington/yakima/76001927/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id035
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id033
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001927.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001927.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001927
+      matchEvidence: &id032
+      - NRHP point 10.5 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '76001927'
@@ -431,9 +783,7 @@ models:
         distanceM: 10.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 10.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id032
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -450,27 +800,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001927.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001927.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001927
+      materials: *id033
+      model:
+        slug: '76001927'
+        name: Carbonneau Mansion
+        nrhpRef: '76001927'
+        buildingId: 331f3bae-f19d-438d-abe6-7122ca5d096a
+        eaveHeightM: 7.2
+        totalHeightM: 10.0
+        lon: -120.5728036
+        lat: 46.5914212
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/76001927/sculpt.py
+        quality:
+          scores: *id034
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id035
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/76001927/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   4986d239-0f04-4904-8641-0f21bd6e10c5:
     gersId: 4986d239-0f04-4904-8641-0f21bd6e10c5
-    nrhpRefs:
+    nrhpRefs: &id036
     - '87000063'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id036
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000063/candidate.gltf
+    modelPath: models/washington/yakima/87000063/candidate.gltf
+    bytes: 130368
+    sha256: 77828cd442eb0a0f273856c1a1e8f770e82b99709258e1c5e8b66289e259c689
+    web:
+    - ref: '87000063'
+      name: Card, Rupert, House
+      city: Yakima
+      county: Yakima
+      address: 1105 W. A St.
+      lon: -120.52557
+      lat: 46.5995112
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4986d239-0f04-4904-8641-0f21bd6e10c5
+      confidence: medium
+      provisional: false
+      bytes: 130368
+      path: models/washington/yakima/87000063/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id040
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id038
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000063.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000063.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000063
+      matchEvidence: &id037
+      - NRHP point 5.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id039
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000063'
@@ -494,9 +898,7 @@ models:
         distanceM: 5.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 5.0 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id037
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -513,27 +915,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000063.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000063.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000063
+      materials: *id038
+      model:
+        slug: '87000063'
+        name: Card, Rupert, House
+        nrhpRef: '87000063'
+        buildingId: 4986d239-0f04-4904-8641-0f21bd6e10c5
+        eaveHeightM: 7.0
+        totalHeightM: 9.8
+        lon: -120.52557
+        lat: 46.5995112
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000063/sculpt.py
+        quality:
+          scores: *id039
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id040
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000063/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   af70f111-787c-4ad9-a22f-5284077c0cbb:
     gersId: af70f111-787c-4ad9-a22f-5284077c0cbb
-    nrhpRefs:
+    nrhpRefs: &id041
     - '91000538'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id041
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000538/candidate.gltf
+    modelPath: models/washington/yakima/91000538/candidate.gltf
+    bytes: 232158
+    sha256: 5db466ff854ab8cfa6d3ef508d53a4373460c8081d6ac8e316ad5a6cfecfaaf8
+    web:
+    - ref: '91000538'
+      name: Carmichael, Elizabeth Loudon, House
+      city: Union Gap
+      county: Yakima
+      address: 108 W. Pine St.
+      lon: -120.4774487
+      lat: 46.5516535
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: af70f111-787c-4ad9-a22f-5284077c0cbb
+      confidence: medium
+      provisional: false
+      bytes: 232158
+      path: models/washington/yakima/91000538/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id045
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id043
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000538.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000538.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000538
+      matchEvidence: &id042
+      - NRHP point 6.1 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id044
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '91000538'
@@ -557,9 +1013,7 @@ models:
         distanceM: 6.1
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 6.1 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id042
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -576,27 +1030,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000538.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000538.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000538
+      materials: *id043
+      model:
+        slug: '91000538'
+        name: Carmichael, Elizabeth Loudon, House
+        nrhpRef: '91000538'
+        buildingId: af70f111-787c-4ad9-a22f-5284077c0cbb
+        eaveHeightM: 7.4
+        totalHeightM: 10.6
+        lon: -120.4774487
+        lat: 46.5516535
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/91000538/sculpt.py
+        quality:
+          scores: *id044
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id045
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/91000538/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   448852f0-a336-487f-9daf-cacd0de4c9e3:
     gersId: 448852f0-a336-487f-9daf-cacd0de4c9e3
-    nrhpRefs:
+    nrhpRefs: &id046
     - '87000065'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id046
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000065/candidate.gltf
+    modelPath: models/washington/yakima/87000065/candidate.gltf
+    bytes: 105632
+    sha256: 55cb55a2b2f68302d80cb462d52bd11f98855872f6db4289a47398c2bf816c98
+    web:
+    - ref: '87000065'
+      name: Carmichael--Loudon House
+      city: Yakima
+      county: Yakima
+      address: 2 Chicago Ave.
+      lon: -120.5277414
+      lat: 46.5974308
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 448852f0-a336-487f-9daf-cacd0de4c9e3
+      confidence: medium
+      provisional: false
+      bytes: 105632
+      path: models/washington/yakima/87000065/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id050
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id048
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000065.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000065.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000065
+      matchEvidence: &id047
+      - NRHP point 5.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id049
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000065'
@@ -620,9 +1128,7 @@ models:
         distanceM: 5.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 5.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id047
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -639,27 +1145,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000065.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000065.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000065
+      materials: *id048
+      model:
+        slug: '87000065'
+        name: Carmichael--Loudon House
+        nrhpRef: '87000065'
+        buildingId: 448852f0-a336-487f-9daf-cacd0de4c9e3
+        eaveHeightM: 6.4
+        totalHeightM: 9.2
+        lon: -120.5277414
+        lat: 46.5974308
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000065/sculpt.py
+        quality:
+          scores: *id049
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id050
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000065/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   7d4f9873-2e60-4283-8524-d840d693b766:
     gersId: 7d4f9873-2e60-4283-8524-d840d693b766
-    nrhpRefs:
+    nrhpRefs: &id051
     - '87000055'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.1; shipped quality noted
+    heldRefs: *id051
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000055/candidate.gltf
+    modelPath: models/washington/yakima/87000055/candidate.gltf
+    bytes: 89710
+    sha256: 5360a58355bf6c791d28a7bac2cf402e0e791e7aaca2417ccea834eb87473b42
+    web:
+    - ref: '87000055'
+      name: Cornell Farmstead
+      city: Grandview
+      county: Yakima
+      address: Pleasant Rd. and Old Prosser Rd.
+      lon: -119.8956684
+      lat: 46.242953
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7d4f9873-2e60-4283-8524-d840d693b766
+      confidence: medium
+      provisional: true
+      bytes: 89710
+      path: models/washington/yakima/87000055/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id055
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id053
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000055.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000055.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000055
+      matchEvidence: &id052
+      - NRHP point 17.4 m from footprint
+      - NRHP polygon overlap 1.00
+      judgeSelfCheck: &id054
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.0
+      judgeMean: 3.1
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000055'
@@ -684,9 +1244,7 @@ models:
         distanceM: 17.4
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 17.4 m from footprint
-        - NRHP polygon overlap 1.00
+        evidence: *id052
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -703,27 +1261,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000055.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000055.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000055
+      materials: *id053
+      model:
+        slug: '87000055'
+        name: Cornell Farmstead
+        nrhpRef: '87000055'
+        buildingId: 7d4f9873-2e60-4283-8524-d840d693b766
+        eaveHeightM: 4.4
+        totalHeightM: 7.0
+        lon: -119.8956684
+        lat: 46.242953
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000055/sculpt.py
+        quality:
+          scores: *id054
+          mean: 3.1
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id055
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000055/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   00fb8362-8bd0-4e40-a38d-0c9def8baabc:
     gersId: 00fb8362-8bd0-4e40-a38d-0c9def8baabc
-    nrhpRefs:
+    nrhpRefs: &id056
     - '87000066'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id056
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000066/candidate.gltf
+    modelPath: models/washington/yakima/87000066/candidate.gltf
+    bytes: 160615
+    sha256: 33ab5a0bae41fd9e17670918ee2f99d195da4749c1e98650bbba16344adcaed6
+    web:
+    - ref: '87000066'
+      name: Dills, Harrison, House
+      city: Yakima
+      county: Yakima
+      address: 4 N. Sixteenth Ave.
+      lon: -120.5309177
+      lat: 46.5974361
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 00fb8362-8bd0-4e40-a38d-0c9def8baabc
+      confidence: medium
+      provisional: false
+      bytes: 160615
+      path: models/washington/yakima/87000066/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id060
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id058
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000066.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000066.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000066
+      matchEvidence: &id057
+      - NRHP point 4.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id059
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000066'
@@ -747,9 +1359,7 @@ models:
         distanceM: 4.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 4.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id057
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -766,27 +1376,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000066.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000066.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000066
+      materials: *id058
+      model:
+        slug: '87000066'
+        name: Dills, Harrison, House
+        nrhpRef: '87000066'
+        buildingId: 00fb8362-8bd0-4e40-a38d-0c9def8baabc
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -120.5309177
+        lat: 46.5974361
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000066/sculpt.py
+        quality:
+          scores: *id059
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id060
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000066/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   fe9dfb2e-b22b-44b9-b58e-b4cfe528fce2:
     gersId: fe9dfb2e-b22b-44b9-b58e-b4cfe528fce2
-    nrhpRefs:
+    nrhpRefs: &id061
     - '76001928'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id061
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001928/candidate.gltf
+    modelPath: models/washington/yakima/76001928/candidate.gltf
+    bytes: 185177
+    sha256: d92829a4effe2d0e4d6047d0d845534060be29740c64cb122b7695677663f21e
+    web:
+    - ref: '76001928'
+      name: Donald House
+      city: Yakima
+      county: Yakima
+      address: 304 N. 2nd St.
+      lon: -120.5070008
+      lat: 46.6065758
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fe9dfb2e-b22b-44b9-b58e-b4cfe528fce2
+      confidence: high
+      provisional: false
+      bytes: 185177
+      path: models/washington/yakima/76001928/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id065
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id063
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001928.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001928.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001928
+      matchEvidence: &id062
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id064
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '76001928'
@@ -810,9 +1474,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id062
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -829,10 +1491,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001928.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001928.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001928
+      materials: *id063
+      model:
+        slug: '76001928'
+        name: Donald House
+        nrhpRef: '76001928'
+        buildingId: fe9dfb2e-b22b-44b9-b58e-b4cfe528fce2
+        eaveHeightM: 7.4
+        totalHeightM: 10.2
+        lon: -120.5070008
+        lat: 46.6065758
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/76001928/sculpt.py
+        quality:
+          scores: *id064
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id065
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/76001928/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-95000629:
     gersId: null
     nrhpRefs:
@@ -951,21 +1632,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000843
   d8ad6d82-f59f-452d-84bf-6401fc2af72e:
     gersId: d8ad6d82-f59f-452d-84bf-6401fc2af72e
-    nrhpRefs:
+    nrhpRefs: &id066
     - '16000147'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.3; shipped quality noted
+    heldRefs: *id066
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 16000147/candidate.gltf
+    modelPath: models/washington/yakima/16000147/candidate.gltf
+    bytes: 281382
+    sha256: 83e25b8557d30bebd63e2e2b126abf93cd11981601d346aefe5ce4d1f89cff09
+    web:
+    - ref: '16000147'
+      name: First Baptist Church
+      city: Yakima
+      county: Yakima
+      address: 515 East Yakima Ave.
+      lon: -120.4989324
+      lat: 46.604168
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: d8ad6d82-f59f-452d-84bf-6401fc2af72e
+      confidence: high
+      provisional: false
+      bytes: 281382
+      path: models/washington/yakima/16000147/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id070
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id068
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000147.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000147.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000147
+      matchEvidence: &id067
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id069
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 4.0
+      judgeMean: 3.3
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '16000147'
@@ -989,9 +1706,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id067
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1008,10 +1723,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000147.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000147.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000147
+      materials: *id068
+      model:
+        slug: '16000147'
+        name: First Baptist Church
+        nrhpRef: '16000147'
+        buildingId: d8ad6d82-f59f-452d-84bf-6401fc2af72e
+        eaveHeightM: 8.6
+        totalHeightM: 12.4
+        lon: -120.4989324
+        lat: 46.604168
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/16000147/sculpt.py
+        quality:
+          scores: *id069
+          mean: 3.3
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id070
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/16000147/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-74001994:
     gersId: null
     nrhpRefs:
@@ -1188,21 +1922,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001062
   f2955ebc-0a50-45be-8c2d-8a1ffc69efb8:
     gersId: f2955ebc-0a50-45be-8c2d-8a1ffc69efb8
-    nrhpRefs:
+    nrhpRefs: &id071
     - '85001812'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id071
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85001812/candidate.gltf
+    modelPath: models/washington/yakima/85001812/candidate.gltf
+    bytes: 172177
+    sha256: 2ca1a67e0b3c3a02d51fe0dba7bae25064114a5b401c9054532f25ed8e032f16
+    web:
+    - ref: '85001812'
+      name: Gilbert, H. M., House
+      city: Yakima
+      county: Yakima
+      address: 2109 W. Yakima Ave.
+      lon: -120.5376174
+      lat: 46.5974996
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f2955ebc-0a50-45be-8c2d-8a1ffc69efb8
+      confidence: medium
+      provisional: false
+      bytes: 172177
+      path: models/washington/yakima/85001812/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id075
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id073
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001812.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001812.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001812
+      matchEvidence: &id072
+      - NRHP point 6.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id074
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85001812'
@@ -1226,9 +1995,7 @@ models:
         distanceM: 6.6
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 6.6 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id072
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1245,27 +2012,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001812.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001812.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001812
+      materials: *id073
+      model:
+        slug: '85001812'
+        name: Gilbert, H. M., House
+        nrhpRef: '85001812'
+        buildingId: f2955ebc-0a50-45be-8c2d-8a1ffc69efb8
+        eaveHeightM: 6.6
+        totalHeightM: 9.8
+        lon: -120.5376174
+        lat: 46.5974996
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/85001812/sculpt.py
+        quality:
+          scores: *id074
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id075
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/85001812/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   4b22e54f-631a-4118-a11a-04c85780413c:
     gersId: 4b22e54f-631a-4118-a11a-04c85780413c
-    nrhpRefs:
+    nrhpRefs: &id076
     - '90000672'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id076
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90000672/candidate.gltf
+    modelPath: models/washington/yakima/90000672/candidate.gltf
+    bytes: 113687
+    sha256: f5e80c20d67eb23475ad97c52b9818160f90185e717a38ccea1ddbfb206460bf
+    web:
+    - ref: '90000672'
+      name: Gleed, James, Barn
+      city: Naches
+      county: Yakima
+      address: 1960 Old Naches Hwy.
+      lon: -120.6049399
+      lat: 46.6621894
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4b22e54f-631a-4118-a11a-04c85780413c
+      confidence: low
+      provisional: true
+      bytes: 113687
+      path: models/washington/yakima/90000672/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id080
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id078
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000672.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000672.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000672
+      matchEvidence: &id077
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id079
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90000672'
@@ -1291,8 +2111,7 @@ models:
         distanceM: 65.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id077
         sources:
         - Esri Community Maps
         osmSourced: false
@@ -1307,27 +2126,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000672.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000672.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000672
+      materials: *id078
+      model:
+        slug: '90000672'
+        name: Gleed, James, Barn
+        nrhpRef: '90000672'
+        buildingId: 4b22e54f-631a-4118-a11a-04c85780413c
+        eaveHeightM: 6.8
+        totalHeightM: 10.4
+        lon: -120.6049399
+        lat: 46.6621894
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/90000672/sculpt.py
+        quality:
+          scores: *id079
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id080
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/90000672/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   5dddded5-68a5-4ee0-a400-254f2c2bb0e3:
     gersId: 5dddded5-68a5-4ee0-a400-254f2c2bb0e3
-    nrhpRefs:
+    nrhpRefs: &id081
     - '92001286'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 1262m2 church-subtype merged; inset house model.
+    heldRefs: *id081
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92001286/candidate.gltf
+    modelPath: models/washington/yakima/92001286/candidate.gltf
+    bytes: 267553
+    sha256: 85972a2ab33bc94ad5a20e3b6cd5b60467c65c4b5ccede40a8366bfb650fbe1d
+    web:
+    - ref: '92001286'
+      name: Goodman, Daniel, House
+      city: Yakima
+      county: Yakima
+      address: 701 S. 3rd Ave.
+      lon: -120.5090692
+      lat: 46.5906052
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 5dddded5-68a5-4ee0-a400-254f2c2bb0e3
+      confidence: medium
+      provisional: false
+      bytes: 267553
+      path: models/washington/yakima/92001286/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id085
+      - Footprint 1262m2 church-subtype merged; inset house model.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 1262m2 church-subtype merged; inset house model.
+      materials: &id083
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001286.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001286.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001286
+      matchEvidence: &id082
+      - NRHP point 27.6 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id084
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.2
+      judgeMean: 2.94
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '92001286'
@@ -1351,9 +2225,7 @@ models:
         distanceM: 27.6
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 27.6 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id082
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1370,10 +2242,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001286.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001286.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001286
+      materials: *id083
+      model:
+        slug: '92001286'
+        name: Goodman, Daniel, House
+        nrhpRef: '92001286'
+        buildingId: 5dddded5-68a5-4ee0-a400-254f2c2bb0e3
+        eaveHeightM: 6.8
+        totalHeightM: 9.6
+        lon: -120.5090692
+        lat: 46.5906052
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/92001286/sculpt.py
+        quality:
+          scores: *id084
+          mean: 2.94
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id085
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/92001286/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-07000369:
     gersId: null
     nrhpRefs:
@@ -1434,21 +2325,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000369
   806b77ea-6d35-4ba7-8544-20e72d9842f6:
     gersId: 806b77ea-6d35-4ba7-8544-20e72d9842f6
-    nrhpRefs:
+    nrhpRefs: &id086
     - '87000056'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id086
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000056/candidate.gltf
+    modelPath: models/washington/yakima/87000056/candidate.gltf
+    bytes: 77272
+    sha256: 60999280dd9b3308f88a8e4056564e92d04e975e9ebe52b275769fc10ab6c716
+    web:
+    - ref: '87000056'
+      name: Grandview Herald Building
+      city: Grandview
+      county: Yakima
+      address: 107 Division St.
+      lon: -119.9016891
+      lat: 46.2557208
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 806b77ea-6d35-4ba7-8544-20e72d9842f6
+      confidence: high
+      provisional: false
+      bytes: 77272
+      path: models/washington/yakima/87000056/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id090
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id088
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000056.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000056.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000056
+      matchEvidence: &id087
+      - NRHP point 5.6 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id089
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000056'
@@ -1472,10 +2399,7 @@ models:
         distanceM: 5.6
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 5.6 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id087
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1491,27 +2415,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000056.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000056.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000056
+      materials: *id088
+      model:
+        slug: '87000056'
+        name: Grandview Herald Building
+        nrhpRef: '87000056'
+        buildingId: 806b77ea-6d35-4ba7-8544-20e72d9842f6
+        eaveHeightM: 4.6
+        totalHeightM: 5.0
+        lon: -119.9016891
+        lat: 46.2557208
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000056/sculpt.py
+        quality:
+          scores: *id089
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id090
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000056/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   07808a84-66dc-4a86-b178-c12385a7ed7f:
     gersId: 07808a84-66dc-4a86-b178-c12385a7ed7f
-    nrhpRefs:
+    nrhpRefs: &id091
     - '87000058'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Campus-scale footprint 2607m2; inset main block.
+    heldRefs: *id091
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000058/candidate.gltf
+    modelPath: models/washington/yakima/87000058/candidate.gltf
+    bytes: 247085
+    sha256: 2eb225f313e0bf6a0ac2bc78d7c6f21f203c87bd4928c657911be6388b8d2ef7
+    web:
+    - ref: '87000058'
+      name: Grandview High School
+      city: Grandview
+      county: Yakima
+      address: 913 W. Second St.
+      lon: -119.9149393
+      lat: 46.2552446
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 07808a84-66dc-4a86-b178-c12385a7ed7f
+      confidence: medium
+      provisional: true
+      bytes: 247085
+      path: models/washington/yakima/87000058/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id095
+      - Campus-scale footprint 2607m2; inset main block.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Campus-scale footprint 2607m2; inset main block.
+      materials: &id093
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000058.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000058.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000058
+      matchEvidence: &id092
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id094
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.6
+      judgeMean: 3.02
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000058'
@@ -1536,9 +2515,7 @@ models:
         distanceM: 133.5
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id092
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1555,27 +2532,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000058.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000058.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000058
+      materials: *id093
+      model:
+        slug: '87000058'
+        name: Grandview High School
+        nrhpRef: '87000058'
+        buildingId: 07808a84-66dc-4a86-b178-c12385a7ed7f
+        eaveHeightM: 8.0
+        totalHeightM: 8.7
+        lon: -119.9149393
+        lat: 46.2552446
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000058/sculpt.py
+        quality:
+          scores: *id094
+          mean: 3.02
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id095
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000058/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   39f517a6-cba9-4e51-a4d9-3d5ca7322480:
     gersId: 39f517a6-cba9-4e51-a4d9-3d5ca7322480
-    nrhpRefs:
+    nrhpRefs: &id096
     - '95001446'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Road not building; no defensible building footprint.
+    heldRefs: *id096
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 95001446/candidate.gltf
+    modelPath: models/washington/yakima/95001446/candidate.gltf
+    bytes: 8042
+    sha256: 2966a59b688d9a6f1d53f94242aab177a4f667be6c05efe3e7e9d0c804ec2257
+    web:
+    - ref: '95001446'
+      name: Grandview Road--Yellowstone Trail
+      city: Grandview
+      county: Yakima
+      address: Grandview Pavement Rd. between Mabton--Sunnyside Rd. and Apple Way
+      lon: -119.9427145
+      lat: 46.2518152
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 39f517a6-cba9-4e51-a4d9-3d5ca7322480
+      confidence: medium
+      provisional: false
+      bytes: 8042
+      path: models/washington/yakima/95001446/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id100
+      - Road not building; no defensible building footprint.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Road not building; no defensible building footprint.
+      materials: &id098
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001446.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001446.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001446
+      matchEvidence: &id097
+      - NRHP point 13.1 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id099
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 1.0
+      judgeMean: 2.7
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '95001446'
@@ -1599,9 +2631,7 @@ models:
         distanceM: 13.1
         addressDistanceM: null
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 13.1 m from footprint
-        - name similarity 1.00
+        evidence: *id097
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1618,27 +2648,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001446.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001446.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001446
+      materials: *id098
+      model:
+        slug: '95001446'
+        name: Grandview Road--Yellowstone Trail
+        nrhpRef: '95001446'
+        buildingId: 39f517a6-cba9-4e51-a4d9-3d5ca7322480
+        eaveHeightM: 0.35
+        totalHeightM: 0.5
+        lon: -119.9427145
+        lat: 46.2518152
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/95001446/sculpt.py
+        quality:
+          scores: *id099
+          mean: 2.7
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id100
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/95001446/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   cb4b8181-869c-44be-ae86-dd342e8e48dc:
     gersId: cb4b8181-869c-44be-ae86-dd342e8e48dc
-    nrhpRefs:
+    nrhpRefs: &id101
     - '87000060'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint oversize for 1st bank; inset.
+    heldRefs: *id101
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000060/candidate.gltf
+    modelPath: models/washington/yakima/87000060/candidate.gltf
+    bytes: 96460
+    sha256: 0b34cacfd14214bcebe0a4d9a29bbd43b0891236855f821c2b31ae6943f32e16
+    web:
+    - ref: '87000060'
+      name: Grandview State Bank
+      city: Grandview
+      county: Yakima
+      address: 100 W. Second St.
+      lon: -119.9024708
+      lat: 46.2546046
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cb4b8181-869c-44be-ae86-dd342e8e48dc
+      confidence: medium
+      provisional: false
+      bytes: 96460
+      path: models/washington/yakima/87000060/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id105
+      - Footprint oversize for 1st bank; inset.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint oversize for 1st bank; inset.
+      materials: &id103
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000060.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000060.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000060
+      matchEvidence: &id102
+      - NRHP point inside footprint
+      judgeSelfCheck: &id104
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.8
+      judgeMean: 3.06
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000060'
@@ -1662,8 +2746,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id102
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1680,27 +2763,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000060.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000060.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000060
+      materials: *id103
+      model:
+        slug: '87000060'
+        name: Grandview State Bank
+        nrhpRef: '87000060'
+        buildingId: cb4b8181-869c-44be-ae86-dd342e8e48dc
+        eaveHeightM: 5.6
+        totalHeightM: 6.1
+        lon: -119.9024708
+        lat: 46.2546046
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000060/sculpt.py
+        quality:
+          scores: *id104
+          mean: 3.06
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id105
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000060/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   fe98c679-2294-4184-b2d5-7336f0da69e6:
     gersId: fe98c679-2294-4184-b2d5-7336f0da69e6
-    nrhpRefs:
+    nrhpRefs: &id106
     - '87000059'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.14; shipped quality noted
+    heldRefs: *id106
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000059/candidate.gltf
+    modelPath: models/washington/yakima/87000059/candidate.gltf
+    bytes: 92092
+    sha256: a9917ca334e498c366f76655d6712f68e0c773dbb7c24825fb60af132e6702b9
+    web:
+    - ref: '87000059'
+      name: Greene, James, House
+      city: Yakima
+      county: Yakima
+      address: 203 N. Ninth St.
+      lon: -120.494941
+      lat: 46.6087685
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fe98c679-2294-4184-b2d5-7336f0da69e6
+      confidence: medium
+      provisional: false
+      bytes: 92092
+      path: models/washington/yakima/87000059/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id110
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id108
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000059.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000059.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000059
+      matchEvidence: &id107
+      - NRHP point inside footprint
+      judgeSelfCheck: &id109
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.2
+      judgeMean: 3.14
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000059'
@@ -1724,8 +2860,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 99.1
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id107
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1741,27 +2876,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000059.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000059.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000059
+      materials: *id108
+      model:
+        slug: '87000059'
+        name: Greene, James, House
+        nrhpRef: '87000059'
+        buildingId: fe98c679-2294-4184-b2d5-7336f0da69e6
+        eaveHeightM: 4.6
+        totalHeightM: 7.6
+        lon: -120.494941
+        lat: 46.6087685
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000059/sculpt.py
+        quality:
+          scores: *id109
+          mean: 3.14
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id110
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000059/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   30429acf-3989-489c-b565-caf96b0be244:
     gersId: 30429acf-3989-489c-b565-caf96b0be244
-    nrhpRefs:
+    nrhpRefs: &id111
     - '87000067'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id111
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000067/candidate.gltf
+    modelPath: models/washington/yakima/87000067/candidate.gltf
+    bytes: 143316
+    sha256: 8407904be372266617d1d36f871c8443373ef1175325688ad383c3fc206fad54
+    web:
+    - ref: '87000067'
+      name: Howard, A. E., House
+      city: Yakima
+      county: Yakima
+      address: 602 N. First St.
+      lon: -120.5102439
+      lat: 46.6098112
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 30429acf-3989-489c-b565-caf96b0be244
+      confidence: medium
+      provisional: false
+      bytes: 143316
+      path: models/washington/yakima/87000067/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id115
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id113
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000067.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000067.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000067
+      matchEvidence: &id112
+      - NRHP point 2.5 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id114
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000067'
@@ -1785,9 +2974,7 @@ models:
         distanceM: 2.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 2.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id112
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1804,27 +2991,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000067.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000067.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000067
+      materials: *id113
+      model:
+        slug: '87000067'
+        name: Howard, A. E., House
+        nrhpRef: '87000067'
+        buildingId: 30429acf-3989-489c-b565-caf96b0be244
+        eaveHeightM: 6.6
+        totalHeightM: 9.6
+        lon: -120.5102439
+        lat: 46.6098112
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000067/sculpt.py
+        quality:
+          scores: *id114
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id115
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000067/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   0644149f-0d14-483b-b6bd-974a2a2fb059:
     gersId: 0644149f-0d14-483b-b6bd-974a2a2fb059
-    nrhpRefs:
+    nrhpRefs: &id116
     - '87000062'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id116
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000062/candidate.gltf
+    modelPath: models/washington/yakima/87000062/candidate.gltf
+    bytes: 128935
+    sha256: 5d9d1956125b146e10859ea4b9fb57eb84e419e5adb280fd3e62042cd1129514
+    web:
+    - ref: '87000062'
+      name: Howay--Dykstra House
+      city: Grandview
+      county: Yakima
+      address: 114 Birch St.
+      lon: -119.8993364
+      lat: 46.2550162
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0644149f-0d14-483b-b6bd-974a2a2fb059
+      confidence: medium
+      provisional: false
+      bytes: 128935
+      path: models/washington/yakima/87000062/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id120
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id118
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000062.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000062.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000062
+      matchEvidence: &id117
+      - NRHP point 9.8 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id119
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000062'
@@ -1848,9 +3089,7 @@ models:
         distanceM: 9.8
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 9.8 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id117
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -1866,27 +3105,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000062.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000062.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000062
+      materials: *id118
+      model:
+        slug: '87000062'
+        name: Howay--Dykstra House
+        nrhpRef: '87000062'
+        buildingId: 0644149f-0d14-483b-b6bd-974a2a2fb059
+        eaveHeightM: 6.4
+        totalHeightM: 8.6
+        lon: -119.8993364
+        lat: 46.2550162
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000062/sculpt.py
+        quality:
+          scores: *id119
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id120
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000062/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   3ba9d4b6-2db1-47f4-a263-d39ddbe47be1:
     gersId: 3ba9d4b6-2db1-47f4-a263-d39ddbe47be1
-    nrhpRefs:
+    nrhpRefs: &id121
     - '92000280'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id121
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 92000280/candidate.gltf
+    modelPath: models/washington/yakima/92000280/candidate.gltf
+    bytes: 119271
+    sha256: 8a6db569348bd3bac2b33851e10c313ccdaaf9657557c510acae1c50f4e4be8a
+    web:
+    - ref: '92000280'
+      name: Irish, William N., House
+      city: Yakima
+      county: Yakima
+      address: 210 S. 28th Ave.
+      lon: -120.5464501
+      lat: 46.5955239
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3ba9d4b6-2db1-47f4-a263-d39ddbe47be1
+      confidence: low
+      provisional: true
+      bytes: 119271
+      path: models/washington/yakima/92000280/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id125
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id123
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000280.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000280.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000280
+      matchEvidence: &id122
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id124
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '92000280'
@@ -1912,8 +3204,7 @@ models:
         distanceM: 109.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id122
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -1930,10 +3221,29 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000280.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000280.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000280
+      materials: *id123
+      model:
+        slug: '92000280'
+        name: Irish, William N., House
+        nrhpRef: '92000280'
+        buildingId: 3ba9d4b6-2db1-47f4-a263-d39ddbe47be1
+        eaveHeightM: 7.2
+        totalHeightM: 10.4
+        lon: -120.5464501
+        lat: 46.5955239
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/92000280/sculpt.py
+        quality:
+          scores: *id124
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id125
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/92000280/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-76001926:
     gersId: null
     nrhpRefs:
@@ -2052,21 +3362,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000070
   cb3be06d-9bbe-4d02-a975-d94e85b79874:
     gersId: cb3be06d-9bbe-4d02-a975-d94e85b79874
-    nrhpRefs:
+    nrhpRefs: &id126
     - '85000400'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id126
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85000400/candidate.gltf
+    modelPath: models/washington/yakima/85000400/candidate.gltf
+    bytes: 145667
+    sha256: 15f8d51f0d68f0c4e6e8dc40130a1f8c18ec3af0cd6763fcc751594d3454bc97
+    web:
+    - ref: '85000400'
+      name: LaFramboise Farmstead
+      city: Yakima
+      county: Yakima
+      address: 5204 Mieras Rd.
+      lon: -120.4309739
+      lat: 46.5767772
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: cb3be06d-9bbe-4d02-a975-d94e85b79874
+      confidence: medium
+      provisional: true
+      bytes: 145667
+      path: models/washington/yakima/85000400/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id130
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id128
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000400.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000400.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000400
+      matchEvidence: &id127
+      - NRHP point 54.4 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id129
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85000400'
@@ -2091,9 +3436,7 @@ models:
         distanceM: 54.4
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 54.4 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id127
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2110,27 +3453,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000400.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000400.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000400
+      materials: *id128
+      model:
+        slug: '85000400'
+        name: LaFramboise Farmstead
+        nrhpRef: '85000400'
+        buildingId: cb3be06d-9bbe-4d02-a975-d94e85b79874
+        eaveHeightM: 6.4
+        totalHeightM: 9.4
+        lon: -120.4309739
+        lat: 46.5767772
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/85000400/sculpt.py
+        quality:
+          scores: *id129
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id130
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/85000400/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   7ae8dad0-0d4e-452f-81ce-8caa68e0f6d5:
     gersId: 7ae8dad0-0d4e-452f-81ce-8caa68e0f6d5
-    nrhpRefs:
+    nrhpRefs: &id131
     - '84003647'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id131
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 84003647/candidate.gltf
+    modelPath: models/washington/yakima/84003647/candidate.gltf
+    bytes: 790735
+    sha256: 85a3382b2f59288f8b96f78297885a0996e713d6f9009e41cc726658440670d0
+    web:
+    - ref: '84003647'
+      name: Larson, A. E., Building
+      city: Yakima
+      county: Yakima
+      address: 6 S. 2nd St.
+      lon: -120.5049814
+      lat: 46.6021599
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 7ae8dad0-0d4e-452f-81ce-8caa68e0f6d5
+      confidence: high
+      provisional: true
+      bytes: 790735
+      path: models/washington/yakima/84003647/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id135
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id133
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003647.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003647.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003647
+      matchEvidence: &id132
+      - NRHP point inside footprint
+      - exact address 4.2 m from footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id134
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '84003647'
@@ -2155,10 +3553,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 4.2
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point inside footprint
-        - exact address 4.2 m from footprint
-        - name similarity 1.00
+        evidence: *id132
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2174,28 +3569,82 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003647.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003647.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003647
+      materials: *id133
+      model:
+        slug: '84003647'
+        name: Larson, A. E., Building
+        nrhpRef: '84003647'
+        buildingId: 7ae8dad0-0d4e-452f-81ce-8caa68e0f6d5
+        eaveHeightM: 40.0
+        totalHeightM: 43.0
+        lon: -120.5049814
+        lat: 46.6021599
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/84003647/sculpt.py
+        quality:
+          scores: *id134
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id135
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/84003647/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   8e9948bf-d2b6-4747-a536-7cbde1bd87be:
     gersId: 8e9948bf-d2b6-4747-a536-7cbde1bd87be
-    nrhpRefs:
+    nrhpRefs: &id136
     - '87000073'
     - '87000087'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 1239m2 merged; inset house. Shared-GERS refs.
+    heldRefs: *id136
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000073/candidate.gltf
+    modelPath: models/washington/yakima/87000073/candidate.gltf
+    bytes: 160015
+    sha256: 5ca9b6a91816e0a02feefc72a5f31d0d2286e09ffa36490e63a0fa768bfc14a3
+    web:
+    - ref: '87000073'
+      name: Larson--Hellieson House
+      city: Yakima
+      county: Yakima
+      address: 208 N. Naches Ave.
+      lon: -120.5028958
+      lat: 46.6082393
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8e9948bf-d2b6-4747-a536-7cbde1bd87be
+      confidence: low
+      provisional: true
+      bytes: 160015
+      path: models/washington/yakima/87000073/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id140
+      - Footprint 1239m2 merged; inset house. Shared-GERS refs.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 1239m2 merged; inset house. Shared-GERS refs.
+      materials: &id138
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000073.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000073.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000073
+      matchEvidence: &id137
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id139
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.0
+      judgeMean: 2.9
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000073'
@@ -2221,8 +3670,7 @@ models:
         distanceM: 141.4
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id137
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2239,10 +3687,7 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000073.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000073.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000073
+      materials: *id138
       sharedRefs:
       - ref: '87000087'
         name: Richey, James, House
@@ -2288,23 +3733,80 @@ models:
         lat: 46.6082346
         addressKeys:
         - 206 n naches
+      model:
+        slug: '87000073'
+        name: Larson--Hellieson House
+        nrhpRef: '87000073'
+        buildingId: 8e9948bf-d2b6-4747-a536-7cbde1bd87be
+        eaveHeightM: 6.8
+        totalHeightM: 9.8
+        lon: -120.5028958
+        lat: 46.6082393
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000073/sculpt.py
+        quality:
+          scores: *id139
+          mean: 2.9
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id140
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000073/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   e3a5b799-aa2a-4a08-97df-8d784251bd3c:
     gersId: e3a5b799-aa2a-4a08-97df-8d784251bd3c
-    nrhpRefs:
+    nrhpRefs: &id141
     - '87000075'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id141
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000075/candidate.gltf
+    modelPath: models/washington/yakima/87000075/candidate.gltf
+    bytes: 160327
+    sha256: ccdeef8f960754543047545b7e3965b142fc626faf41f869a0bb5bdef3ea6b26
+    web:
+    - ref: '87000075'
+      name: Lindsey, William, House
+      city: Yakima
+      county: Yakima
+      address: 301 N. Eighth St.
+      lon: -120.497108
+      lat: 46.608714
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e3a5b799-aa2a-4a08-97df-8d784251bd3c
+      confidence: medium
+      provisional: false
+      bytes: 160327
+      path: models/washington/yakima/87000075/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id145
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id143
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000075.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000075.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000075
+      matchEvidence: &id142
+      - NRHP point 14.4 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id144
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000075'
@@ -2328,9 +3830,7 @@ models:
         distanceM: 14.4
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 14.4 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id142
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2347,27 +3847,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000075.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000075.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000075
+      materials: *id143
+      model:
+        slug: '87000075'
+        name: Lindsey, William, House
+        nrhpRef: '87000075'
+        buildingId: e3a5b799-aa2a-4a08-97df-8d784251bd3c
+        eaveHeightM: 6.4
+        totalHeightM: 9.4
+        lon: -120.497108
+        lat: 46.608714
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000075/sculpt.py
+        quality:
+          scores: *id144
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id145
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000075/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   24dbb52d-a6f4-46b1-9632-8a1bd6ab1366:
     gersId: 24dbb52d-a6f4-46b1-9632-8a1bd6ab1366
-    nrhpRefs:
+    nrhpRefs: &id146
     - '83004276'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id146
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 83004276/candidate.gltf
+    modelPath: models/washington/yakima/83004276/candidate.gltf
+    bytes: 155224
+    sha256: 6986ac8ce60459d1f011e3e59c9a1b6c90f87b992f47b8cfc4d8ac20486ddaed
+    web:
+    - ref: '83004276'
+      name: Lund Building
+      city: Yakima
+      county: Yakima
+      address: 5 N. Front St.
+      lon: -120.5075109
+      lat: 46.6023013
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 24dbb52d-a6f4-46b1-9632-8a1bd6ab1366
+      confidence: high
+      provisional: false
+      bytes: 155224
+      path: models/washington/yakima/83004276/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id150
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id148
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004276.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004276.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004276
+      matchEvidence: &id147
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id149
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '83004276'
@@ -2391,9 +3945,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id147
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2410,27 +3962,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004276.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004276.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004276
+      materials: *id148
+      model:
+        slug: '83004276'
+        name: Lund Building
+        nrhpRef: '83004276'
+        buildingId: 24dbb52d-a6f4-46b1-9632-8a1bd6ab1366
+        eaveHeightM: 7.6
+        totalHeightM: 8.1
+        lon: -120.5075109
+        lat: 46.6023013
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/83004276/sculpt.py
+        quality:
+          scores: *id149
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id150
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/83004276/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   fe7617a0-6bd8-49ea-9869-7dc5a43fb7bc:
     gersId: fe7617a0-6bd8-49ea-9869-7dc5a43fb7bc
-    nrhpRefs:
+    nrhpRefs: &id151
     - '85002917'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id151
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 85002917/candidate.gltf
+    modelPath: models/washington/yakima/85002917/candidate.gltf
+    bytes: 434789
+    sha256: 43b4ec4b7d0e50438e3922d83e3ff5a5307e36d9d9152354ab7fa9fd32cd20d0
+    web:
+    - ref: '85002917'
+      name: Mabton High School
+      city: Mabton
+      county: Yakima
+      address: High School Rd.
+      lon: -119.9914008
+      lat: 46.2121396
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: fe7617a0-6bd8-49ea-9869-7dc5a43fb7bc
+      confidence: high
+      provisional: false
+      bytes: 434789
+      path: models/washington/yakima/85002917/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id155
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id153
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002917.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002917.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002917
+      matchEvidence: &id152
+      - NRHP point inside footprint
+      - name similarity 0.75
+      judgeSelfCheck: &id154
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '85002917'
@@ -2454,9 +4060,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.75
-        evidence:
-        - NRHP point inside footprint
-        - name similarity 0.75
+        evidence: *id152
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2473,27 +4077,83 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002917.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002917.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002917
+      materials: *id153
+      model:
+        slug: '85002917'
+        name: Mabton High School
+        nrhpRef: '85002917'
+        buildingId: fe7617a0-6bd8-49ea-9869-7dc5a43fb7bc
+        eaveHeightM: 8.2
+        totalHeightM: 11.2
+        lon: -119.9914008
+        lat: 46.2121396
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/85002917/sculpt.py
+        quality:
+          scores: *id154
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id155
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/85002917/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   8ebc05aa-f2ae-4722-aae3-1bbda9fb5088:
     gersId: 8ebc05aa-f2ae-4722-aae3-1bbda9fb5088
-    nrhpRefs:
+    nrhpRefs: &id156
     - '96000051'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 22796m2 city-block merged; inset tower only.
+    heldRefs: *id156
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 96000051/candidate.gltf
+    modelPath: models/washington/yakima/96000051/candidate.gltf
+    bytes: 775648
+    sha256: d0dd699c2bb1ab16460b8a1f3cfbacab44fa2a9b6e12242996bb8b365a51bfa3
+    web:
+    - ref: '96000051'
+      name: Masonic Temple
+      city: Yakima
+      county: Yakima
+      address: 321 E. Yakima Ave.
+      lon: -120.5021094
+      lat: 46.6038349
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 8ebc05aa-f2ae-4722-aae3-1bbda9fb5088
+      confidence: high
+      provisional: false
+      bytes: 775648
+      path: models/washington/yakima/96000051/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id160
+      - Footprint 22796m2 city-block merged; inset tower only.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 22796m2 city-block merged; inset tower only.
+      materials: &id158
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000051.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000051.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000051
+      matchEvidence: &id157
+      - NRHP point 6.2 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id159
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 1.2
+      judgeMean: 2.74
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '96000051'
@@ -2517,10 +4177,7 @@ models:
         distanceM: 6.2
         addressDistanceM: 0.0
         nameSimilarity: 1.0
-        evidence:
-        - NRHP point 6.2 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 1.00
+        evidence: *id157
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -2536,10 +4193,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000051.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000051.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000051
+      materials: *id158
+      model:
+        slug: '96000051'
+        name: Masonic Temple
+        nrhpRef: '96000051'
+        buildingId: 8ebc05aa-f2ae-4722-aae3-1bbda9fb5088
+        eaveHeightM: 30.0
+        totalHeightM: 31.0
+        lon: -120.5021094
+        lat: 46.6038349
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/96000051/sculpt.py
+        quality:
+          scores: *id159
+          mean: 2.74
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id160
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/96000051/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-77001371:
     gersId: null
     nrhpRefs:
@@ -2600,21 +4276,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001371
   828c9ec5-fe01-43d1-bb7a-8e2865361a56:
     gersId: 828c9ec5-fe01-43d1-bb7a-8e2865361a56
-    nrhpRefs:
+    nrhpRefs: &id161
     - '90001603'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id161
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001603/candidate.gltf
+    modelPath: models/washington/yakima/90001603/candidate.gltf
+    bytes: 135259
+    sha256: 5e685a8d0e6717a7e6ab43e3815d7735eb38a8fedb83cc8e5a76428243dc5e1d
+    web:
+    - ref: '90001603'
+      name: McAllister, Alexander, House
+      city: Union Gap
+      county: Yakima
+      address: 402 W. White St.
+      lon: -120.48102
+      lat: 46.5497551
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 828c9ec5-fe01-43d1-bb7a-8e2865361a56
+      confidence: medium
+      provisional: false
+      bytes: 135259
+      path: models/washington/yakima/90001603/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id165
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id163
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001603.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001603.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001603
+      matchEvidence: &id162
+      - NRHP point 0.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id164
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001603'
@@ -2638,9 +4349,7 @@ models:
         distanceM: 0.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id162
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2657,27 +4366,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001603.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001603.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001603
+      materials: *id163
+      model:
+        slug: '90001603'
+        name: McAllister, Alexander, House
+        nrhpRef: '90001603'
+        buildingId: 828c9ec5-fe01-43d1-bb7a-8e2865361a56
+        eaveHeightM: 6.6
+        totalHeightM: 9.8
+        lon: -120.48102
+        lat: 46.5497551
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/90001603/sculpt.py
+        quality:
+          scores: *id164
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id165
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/90001603/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   b6dd2ad2-6781-43ad-854d-85ecc5ff64a0:
     gersId: b6dd2ad2-6781-43ad-854d-85ecc5ff64a0
-    nrhpRefs:
+    nrhpRefs: &id166
     - '87000076'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id166
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000076/candidate.gltf
+    modelPath: models/washington/yakima/87000076/candidate.gltf
+    bytes: 148552
+    sha256: 49499801f03dfca971f68c63da9ef016eab9dde7a8db1c603ee0a4bf3032b72c
+    web:
+    - ref: '87000076'
+      name: Miller, Alexander, House
+      city: Yakima
+      county: Yakima
+      address: 314 N. Second St.
+      lon: -120.507369
+      lat: 46.6072249
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b6dd2ad2-6781-43ad-854d-85ecc5ff64a0
+      confidence: medium
+      provisional: false
+      bytes: 148552
+      path: models/washington/yakima/87000076/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id170
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id168
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000076.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000076.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000076
+      matchEvidence: &id167
+      - NRHP point 9.5 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id169
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000076'
@@ -2701,9 +4464,7 @@ models:
         distanceM: 9.5
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 9.5 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id167
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2720,27 +4481,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000076.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000076.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000076
+      materials: *id168
+      model:
+        slug: '87000076'
+        name: Miller, Alexander, House
+        nrhpRef: '87000076'
+        buildingId: b6dd2ad2-6781-43ad-854d-85ecc5ff64a0
+        eaveHeightM: 6.8
+        totalHeightM: 9.8
+        lon: -120.507369
+        lat: 46.6072249
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000076/sculpt.py
+        quality:
+          scores: *id169
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id170
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000076/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   691ba104-a0f0-4045-a688-e8be12dd4159:
     gersId: 691ba104-a0f0-4045-a688-e8be12dd4159
-    nrhpRefs:
+    nrhpRefs: &id171
     - '87000078'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id171
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000078/candidate.gltf
+    modelPath: models/washington/yakima/87000078/candidate.gltf
+    bytes: 145032
+    sha256: 88c35d68f3f085a180a14aef8e891e84df2d0003ce48e9c94f56b13000d58350
+    web:
+    - ref: '87000078'
+      name: Miller, John J., House
+      city: Yakima
+      county: Yakima
+      address: 9 S. Tenth Ave.
+      lon: -120.522146
+      lat: 46.5976388
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 691ba104-a0f0-4045-a688-e8be12dd4159
+      confidence: high
+      provisional: false
+      bytes: 145032
+      path: models/washington/yakima/87000078/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id175
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id173
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000078.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000078.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000078
+      matchEvidence: &id172
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id174
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000078'
@@ -2764,9 +4579,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id172
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2783,27 +4596,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000078.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000078.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000078
+      materials: *id173
+      model:
+        slug: '87000078'
+        name: Miller, John J., House
+        nrhpRef: '87000078'
+        buildingId: 691ba104-a0f0-4045-a688-e8be12dd4159
+        eaveHeightM: 6.6
+        totalHeightM: 9.4
+        lon: -120.522146
+        lat: 46.5976388
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000078/sculpt.py
+        quality:
+          scores: *id174
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id175
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000078/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   ddafd96a-f24b-4378-a53f-f0c74754ca2f:
     gersId: ddafd96a-f24b-4378-a53f-f0c74754ca2f
-    nrhpRefs:
+    nrhpRefs: &id176
     - '87000079'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id176
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000079/candidate.gltf
+    modelPath: models/washington/yakima/87000079/candidate.gltf
+    bytes: 123780
+    sha256: 590ea4d3272e6fd16c235f6b6a6d91c73cb8ecd273475d05f0835d92488d44b6
+    web:
+    - ref: '87000079'
+      name: Mineau, Francis, House
+      city: Yakima
+      county: Yakima
+      address: 216 N. Seventh St.
+      lon: -120.499093
+      lat: 46.6078385
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ddafd96a-f24b-4378-a53f-f0c74754ca2f
+      confidence: medium
+      provisional: false
+      bytes: 123780
+      path: models/washington/yakima/87000079/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id180
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id178
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000079.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000079.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000079
+      matchEvidence: &id177
+      - NRHP point 17.4 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id179
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000079'
@@ -2827,9 +4694,7 @@ models:
         distanceM: 17.4
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 17.4 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id177
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2846,27 +4711,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000079.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000079.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000079
+      materials: *id178
+      model:
+        slug: '87000079'
+        name: Mineau, Francis, House
+        nrhpRef: '87000079'
+        buildingId: ddafd96a-f24b-4378-a53f-f0c74754ca2f
+        eaveHeightM: 6.2
+        totalHeightM: 9.2
+        lon: -120.499093
+        lat: 46.6078385
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000079/sculpt.py
+        quality:
+          scores: *id179
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id180
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000079/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   243c92bf-3136-4316-9067-abbda6e82c7f:
     gersId: 243c92bf-3136-4316-9067-abbda6e82c7f
-    nrhpRefs:
+    nrhpRefs: &id181
     - '87000081'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint 19642m2 merged city-block; inset house.
+    heldRefs: *id181
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000081/candidate.gltf
+    modelPath: models/washington/yakima/87000081/candidate.gltf
+    bytes: 188519
+    sha256: 0b6afa1990f61120507ba4fbdd2381d1e189eee18f623fb8e3b71910cd0c9709
+    web:
+    - ref: '87000081'
+      name: Moore, Edward B., House
+      city: Yakima
+      county: Yakima
+      address: 222 N. Second St.
+      lon: -120.507505
+      lat: 46.5975202
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 243c92bf-3136-4316-9067-abbda6e82c7f
+      confidence: medium
+      provisional: false
+      bytes: 188519
+      path: models/washington/yakima/87000081/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id185
+      - Footprint 19642m2 merged city-block; inset house.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint 19642m2 merged city-block; inset house.
+      materials: &id183
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000081.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000081.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000081
+      matchEvidence: &id182
+      - NRHP point inside footprint
+      judgeSelfCheck: &id184
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 1.2
+      judgeMean: 2.74
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000081'
@@ -2890,8 +4809,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 797.8
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
+        evidence: *id182
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -2908,10 +4826,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000081.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000081.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000081
+      materials: *id183
+      model:
+        slug: '87000081'
+        name: Moore, Edward B., House
+        nrhpRef: '87000081'
+        buildingId: 243c92bf-3136-4316-9067-abbda6e82c7f
+        eaveHeightM: 7.4
+        totalHeightM: 10.4
+        lon: -120.507505
+        lat: 46.5975202
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000081/sculpt.py
+        quality:
+          scores: *id184
+          mean: 2.74
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id185
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000081/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-87000064:
     gersId: null
     nrhpRefs:
@@ -3030,21 +4967,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000960
   3eeedf57-e5f1-461a-8402-8a48aeeb891c:
     gersId: 3eeedf57-e5f1-461a-8402-8a48aeeb891c
-    nrhpRefs:
+    nrhpRefs: &id186
     - '87000083'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Footprint only 34m2 far smaller than 2st duplex.
+    heldRefs: *id186
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000083/candidate.gltf
+    modelPath: models/washington/yakima/87000083/candidate.gltf
+    bytes: 105614
+    sha256: 0bb2cf402a5a91b4770ac830805e62acecad3df5d53daf364612916def7c2b28
+    web:
+    - ref: '87000083'
+      name: Perrin, Winfield, House
+      city: Yakima
+      county: Yakima
+      address: 12 S. Eleventh Ave.
+      lon: -120.5504727
+      lat: 46.5977312
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3eeedf57-e5f1-461a-8402-8a48aeeb891c
+      confidence: low
+      provisional: true
+      bytes: 105614
+      path: models/washington/yakima/87000083/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id190
+      - Footprint only 34m2 far smaller than 2st duplex.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Footprint only 34m2 far smaller than 2st duplex.
+      materials: &id188
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000083.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000083.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000083
+      matchEvidence: &id187
+      - NRHP point 0.5 m from footprint
+      judgeSelfCheck: &id189
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.6
+      judgeMean: 3.02
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000083'
@@ -3069,8 +5041,7 @@ models:
         distanceM: 0.5
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.5 m from footprint
+        evidence: *id187
         sources:
         - Esri Community Maps
         osmSourced: false
@@ -3085,27 +5056,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000083.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000083.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000083
+      materials: *id188
+      model:
+        slug: '87000083'
+        name: Perrin, Winfield, House
+        nrhpRef: '87000083'
+        buildingId: 3eeedf57-e5f1-461a-8402-8a48aeeb891c
+        eaveHeightM: 6.8
+        totalHeightM: 9.6
+        lon: -120.5504727
+        lat: 46.5977312
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000083/sculpt.py
+        quality:
+          scores: *id189
+          mean: 3.02
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id190
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000083/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   24f0684a-ef34-4783-ad4c-e21e62da2c3c:
     gersId: 24f0684a-ef34-4783-ad4c-e21e62da2c3c
-    nrhpRefs:
+    nrhpRefs: &id191
     - '87000084'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id191
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000084/candidate.gltf
+    modelPath: models/washington/yakima/87000084/candidate.gltf
+    bytes: 138154
+    sha256: abca96d89bc0e805bf35510b8a8c9b9945c1d89271f3a1a3346d9f8a0d054b80
+    web:
+    - ref: '87000084'
+      name: Potter, H. W., House
+      city: Yakima
+      county: Yakima
+      address: 305 S. Fourth St.
+      lon: -120.4990368
+      lat: 46.5991908
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 24f0684a-ef34-4783-ad4c-e21e62da2c3c
+      confidence: medium
+      provisional: false
+      bytes: 138154
+      path: models/washington/yakima/87000084/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id195
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id193
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000084.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000084.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000084
+      matchEvidence: &id192
+      - NRHP point 29.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id194
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000084'
@@ -3129,9 +5154,7 @@ models:
         distanceM: 29.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 29.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id192
         sources:
         - OpenStreetMap
         osmSourced: true
@@ -3147,10 +5170,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000084.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000084.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000084
+      materials: *id193
+      model:
+        slug: '87000084'
+        name: Potter, H. W., House
+        nrhpRef: '87000084'
+        buildingId: 24f0684a-ef34-4783-ad4c-e21e62da2c3c
+        eaveHeightM: 6.4
+        totalHeightM: 9.6
+        lon: -120.4990368
+        lat: 46.5991908
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000084/sculpt.py
+        quality:
+          scores: *id194
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id195
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000084/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-87000085:
     gersId: null
     nrhpRefs:
@@ -3211,21 +5253,57 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000085
   27c8716d-f2e0-480d-8414-46d78273f45a:
     gersId: 27c8716d-f2e0-480d-8414-46d78273f45a
-    nrhpRefs:
+    nrhpRefs: &id196
     - '90001074'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id196
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 90001074/candidate.gltf
+    modelPath: models/washington/yakima/90001074/candidate.gltf
+    bytes: 166284
+    sha256: 74a1aa895e30dc6f51ba38f368615e01da8c96954fcaa0984b46a494cb4325fb
+    web:
+    - ref: '90001074'
+      name: Rosedell
+      city: Yakima
+      county: Yakima
+      address: 1811 W. Yakima Ave.
+      lon: -120.533591
+      lat: 46.5973846
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 27c8716d-f2e0-480d-8414-46d78273f45a
+      confidence: high
+      provisional: false
+      bytes: 166284
+      path: models/washington/yakima/90001074/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id200
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id198
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001074.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001074.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001074
+      matchEvidence: &id197
+      - NRHP point 22.2 m from footprint
+      - NRHP polygon overlap 1.00
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id199
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '90001074'
@@ -3249,10 +5327,7 @@ models:
         distanceM: 22.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 22.2 m from footprint
-        - NRHP polygon overlap 1.00
-        - exact Overture address inside/on footprint
+        evidence: *id197
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3269,10 +5344,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001074.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001074.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001074
+      materials: *id198
+      model:
+        slug: '90001074'
+        name: Rosedell
+        nrhpRef: '90001074'
+        buildingId: 27c8716d-f2e0-480d-8414-46d78273f45a
+        eaveHeightM: 7.6
+        totalHeightM: 11.0
+        lon: -120.533591
+        lat: 46.5973846
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/90001074/sculpt.py
+        quality:
+          scores: *id199
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id200
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/90001074/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-77001370:
     gersId: null
     nrhpRefs:
@@ -3333,21 +5427,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001370
   67f635f4-ffbf-4924-8116-a7b46203a8a3:
     gersId: 67f635f4-ffbf-4924-8116-a7b46203a8a3
-    nrhpRefs:
+    nrhpRefs: &id201
     - '87000088'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id201
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000088/candidate.gltf
+    modelPath: models/washington/yakima/87000088/candidate.gltf
+    bytes: 93487
+    sha256: 12f0d6e39420c5be9e927e4f306c24294b2ce1c4c1cc9f0dd64d727299a428c9
+    web:
+    - ref: '87000088'
+      name: Sharp, James, House
+      city: Yakima
+      county: Yakima
+      address: 111 N. Ninth St.
+      lon: -120.4947456
+      lat: 46.6071101
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 67f635f4-ffbf-4924-8116-a7b46203a8a3
+      confidence: medium
+      provisional: false
+      bytes: 93487
+      path: models/washington/yakima/87000088/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id205
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id203
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000088.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000088.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000088
+      matchEvidence: &id202
+      - NRHP point 13.7 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id204
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000088'
@@ -3371,9 +5500,7 @@ models:
         distanceM: 13.7
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 13.7 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id202
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3390,27 +5517,80 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000088.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000088.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000088
+      materials: *id203
+      model:
+        slug: '87000088'
+        name: Sharp, James, House
+        nrhpRef: '87000088'
+        buildingId: 67f635f4-ffbf-4924-8116-a7b46203a8a3
+        eaveHeightM: 4.8
+        totalHeightM: 8.2
+        lon: -120.4947456
+        lat: 46.6071101
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000088/sculpt.py
+        quality:
+          scores: *id204
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id205
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000088/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   ab4d4747-1ba2-442a-94dd-7a930ee24baf:
     gersId: ab4d4747-1ba2-442a-94dd-7a930ee24baf
-    nrhpRefs:
+    nrhpRefs: &id206
     - '76001925'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.14; shipped quality noted
+    heldRefs: *id206
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 76001925/candidate.gltf
+    modelPath: models/washington/yakima/76001925/candidate.gltf
+    bytes: 48743
+    sha256: 5deb9272963c83c8ef0e8e5ae9728da4218e46e0b5c05dbef1bc7c62f0ddc6c4
+    web:
+    - ref: '76001925'
+      name: St. Joseph's Mission
+      city: Tampico
+      county: Yakima
+      address: E of Tampico on Tampico Rd.
+      lon: -120.759676
+      lat: 46.5315468
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ab4d4747-1ba2-442a-94dd-7a930ee24baf
+      confidence: low
+      provisional: true
+      bytes: 48743
+      path: models/washington/yakima/76001925/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id210
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id208
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001925.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001925.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001925
+      matchEvidence: &id207
+      - NRHP point 0.0 m from footprint
+      judgeSelfCheck: &id209
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 3.2
+      judgeMean: 3.14
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '76001925'
@@ -3435,8 +5615,7 @@ models:
         distanceM: 0.0
         addressDistanceM: null
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 0.0 m from footprint
+        evidence: *id207
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3453,27 +5632,81 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001925.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001925.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001925
+      materials: *id208
+      model:
+        slug: '76001925'
+        name: St. Joseph's Mission
+        nrhpRef: '76001925'
+        buildingId: ab4d4747-1ba2-442a-94dd-7a930ee24baf
+        eaveHeightM: 3.2
+        totalHeightM: 5.4
+        lon: -120.759676
+        lat: 46.5315468
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/76001925/sculpt.py
+        quality:
+          scores: *id209
+          mean: 3.14
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id210
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/76001925/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   3657ee1d-0e9f-4eeb-81f4-a92845e613e3:
     gersId: 3657ee1d-0e9f-4eeb-81f4-a92845e613e3
-    nrhpRefs:
+    nrhpRefs: &id211
     - '87000089'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id211
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000089/candidate.gltf
+    modelPath: models/washington/yakima/87000089/candidate.gltf
+    bytes: 109064
+    sha256: 86668fb4610f79b10eeb899d919d1c2a6f420a4d3de86f0e4209f437431e5a13
+    web:
+    - ref: '87000089'
+      name: Sweet, Reuben, House
+      city: Yakima
+      county: Yakima
+      address: 6 Chicago Ave.
+      lon: -120.5277514
+      lat: 46.5976033
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3657ee1d-0e9f-4eeb-81f4-a92845e613e3
+      confidence: medium
+      provisional: false
+      bytes: 109064
+      path: models/washington/yakima/87000089/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id215
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id213
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000089.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000089.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000089
+      matchEvidence: &id212
+      - NRHP point 15.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id214
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000089'
@@ -3497,9 +5730,7 @@ models:
         distanceM: 15.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 15.0 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id212
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3516,10 +5747,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000089.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000089.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000089
+      materials: *id213
+      model:
+        slug: '87000089'
+        name: Sweet, Reuben, House
+        nrhpRef: '87000089'
+        buildingId: 3657ee1d-0e9f-4eeb-81f4-a92845e613e3
+        eaveHeightM: 4.8
+        totalHeightM: 7.6
+        lon: -120.5277514
+        lat: 46.5976033
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000089/sculpt.py
+        quality:
+          scores: *id214
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id215
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000089/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-85001943:
     gersId: null
     nrhpRefs:
@@ -3638,21 +5888,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000630
   32b67746-2d42-4ae5-b791-77ca3d7908e9:
     gersId: 32b67746-2d42-4ae5-b791-77ca3d7908e9
-    nrhpRefs:
+    nrhpRefs: &id216
     - '79002568'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id216
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002568/candidate.gltf
+    modelPath: models/washington/yakima/79002568/candidate.gltf
+    bytes: 564786
+    sha256: 1d4f00483affef736739115ced8cc60aeb9434b0bd67904ca00721fae6c15319
+    web:
+    - ref: '79002568'
+      name: U. S. Post Office and Courthouse
+      city: Yakima
+      county: Yakima
+      address: 25 S. 3rd St
+      lon: -120.502146
+      lat: 46.602033
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 32b67746-2d42-4ae5-b791-77ca3d7908e9
+      confidence: high
+      provisional: false
+      bytes: 564786
+      path: models/washington/yakima/79002568/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id220
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id218
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002568.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002568.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002568
+      matchEvidence: &id217
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id219
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '79002568'
@@ -3676,9 +5961,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id217
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3695,27 +5978,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002568.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002568.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002568
+      materials: *id218
+      model:
+        slug: '79002568'
+        name: U. S. Post Office and Courthouse
+        nrhpRef: '79002568'
+        buildingId: 32b67746-2d42-4ae5-b791-77ca3d7908e9
+        eaveHeightM: 12.4
+        totalHeightM: 13.2
+        lon: -120.502146
+        lat: 46.602033
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/79002568/sculpt.py
+        quality:
+          scores: *id219
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id220
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/79002568/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   88ed6b9b-ebf0-4cc0-9c6c-41d8e02f63fc:
     gersId: 88ed6b9b-ebf0-4cc0-9c6c-41d8e02f63fc
-    nrhpRefs:
+    nrhpRefs: &id221
     - '91000656'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id221
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000656/candidate.gltf
+    modelPath: models/washington/yakima/91000656/candidate.gltf
+    bytes: 165387
+    sha256: f25a834760be89dd752520856a95779dc3c3aefcf0fd23303e8a49d3c217aa18
+    web:
+    - ref: '91000656'
+      name: US Post Office--Sunnyside Main
+      city: Sunnyside
+      county: Yakima
+      address: 713 E. Edison Ave.
+      lon: -120.0111433
+      lat: 46.3235313
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 88ed6b9b-ebf0-4cc0-9c6c-41d8e02f63fc
+      confidence: high
+      provisional: false
+      bytes: 165387
+      path: models/washington/yakima/91000656/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id225
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id223
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000656.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000656.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000656
+      matchEvidence: &id222
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id224
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '91000656'
@@ -3739,9 +6076,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.17
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id222
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3758,27 +6093,82 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000656.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000656.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000656
+      materials: *id223
+      model:
+        slug: '91000656'
+        name: US Post Office--Sunnyside Main
+        nrhpRef: '91000656'
+        buildingId: 88ed6b9b-ebf0-4cc0-9c6c-41d8e02f63fc
+        eaveHeightM: 7.8
+        totalHeightM: 8.6
+        lon: -120.0111433
+        lat: 46.3235313
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/91000656/sculpt.py
+        quality:
+          scores: *id224
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id225
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/91000656/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   a528932f-84e0-43d7-9dce-337dc665c018:
     gersId: a528932f-84e0-43d7-9dce-337dc665c018
-    nrhpRefs:
+    nrhpRefs: &id226
     - '91000658'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id226
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000658/candidate.gltf
+    modelPath: models/washington/yakima/91000658/candidate.gltf
+    bytes: 93063
+    sha256: 5ee8ca8817b561f17b49dc53dc3b2794c85da43aee0eac3fb2d2a4614dfd99ca
+    web:
+    - ref: '91000658'
+      name: US Post Office--Toppenish Main
+      city: Toppenish
+      county: Yakima
+      address: 14 Jefferson Ave.
+      lon: -120.3119876
+      lat: 46.3756681
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: a528932f-84e0-43d7-9dce-337dc665c018
+      confidence: high
+      provisional: false
+      bytes: 93063
+      path: models/washington/yakima/91000658/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id230
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id228
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000658.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000658.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000658
+      matchEvidence: &id227
+      - NRHP point 3.5 m from footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.60
+      judgeSelfCheck: &id229
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '91000658'
@@ -3802,10 +6192,7 @@ models:
         distanceM: 3.5
         addressDistanceM: 0.0
         nameSimilarity: 0.6
-        evidence:
-        - NRHP point 3.5 m from footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.60
+        evidence: *id227
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3822,27 +6209,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000658.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000658.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000658
+      materials: *id228
+      model:
+        slug: '91000658'
+        name: US Post Office--Toppenish Main
+        nrhpRef: '91000658'
+        buildingId: a528932f-84e0-43d7-9dce-337dc665c018
+        eaveHeightM: 5.2
+        totalHeightM: 7.4
+        lon: -120.3119876
+        lat: 46.3756681
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/91000658/sculpt.py
+        quality:
+          scores: *id229
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id230
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/91000658/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   b3e443e9-d302-4613-bc3d-921d8a220bb8:
     gersId: b3e443e9-d302-4613-bc3d-921d8a220bb8
-    nrhpRefs:
+    nrhpRefs: &id231
     - '88001519'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id231
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88001519/candidate.gltf
+    modelPath: models/washington/yakima/88001519/candidate.gltf
+    bytes: 169420
+    sha256: effa601aaaaf0fa78a601ea798e649e99a5354beeaff7e5f3f73907218cb5596
+    web:
+    - ref: '88001519'
+      name: Union Pacific Freight Building
+      city: Yakima
+      county: Yakima
+      address: 104 W. Yakima Ave.
+      lon: -120.5098342
+      lat: 46.6010087
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: b3e443e9-d302-4613-bc3d-921d8a220bb8
+      confidence: high
+      provisional: false
+      bytes: 169420
+      path: models/washington/yakima/88001519/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id235
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id233
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001519.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001519.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001519
+      matchEvidence: &id232
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id234
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88001519'
@@ -3866,9 +6307,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
+        evidence: *id232
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3885,27 +6324,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001519.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001519.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001519
+      materials: *id233
+      model:
+        slug: '88001519'
+        name: Union Pacific Freight Building
+        nrhpRef: '88001519'
+        buildingId: b3e443e9-d302-4613-bc3d-921d8a220bb8
+        eaveHeightM: 8.2
+        totalHeightM: 9.0
+        lon: -120.5098342
+        lat: 46.6010087
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/88001519/sculpt.py
+        quality:
+          scores: *id234
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id235
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/88001519/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   11beffcb-42f3-4902-9a3d-6f6aa41697b0:
     gersId: 11beffcb-42f3-4902-9a3d-6f6aa41697b0
-    nrhpRefs:
+    nrhpRefs: &id236
     - '87000091'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id236
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000091/candidate.gltf
+    modelPath: models/washington/yakima/87000091/candidate.gltf
+    bytes: 147085
+    sha256: c9c476f6f5ff2801b99b58945705b38609719a41eab296f4f1a8d9ab4daa5f8f
+    web:
+    - ref: '87000091'
+      name: Watt, William, House
+      city: Yakima
+      county: Yakima
+      address: 1511 W. Chestnut Ave.
+      lon: -120.5300934
+      lat: 46.5964647
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 11beffcb-42f3-4902-9a3d-6f6aa41697b0
+      confidence: medium
+      provisional: false
+      bytes: 147085
+      path: models/washington/yakima/87000091/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id240
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id238
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000091.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000091.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000091
+      matchEvidence: &id237
+      - NRHP point 5.9 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id239
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000091'
@@ -3929,9 +6422,7 @@ models:
         distanceM: 5.9
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 5.9 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id237
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -3948,27 +6439,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000091.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000091.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000091
+      materials: *id238
+      model:
+        slug: '87000091'
+        name: Watt, William, House
+        nrhpRef: '87000091'
+        buildingId: 11beffcb-42f3-4902-9a3d-6f6aa41697b0
+        eaveHeightM: 6.8
+        totalHeightM: 9.8
+        lon: -120.5300934
+        lat: 46.5964647
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000091/sculpt.py
+        quality:
+          scores: *id239
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id240
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000091/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   ddf415ee-a41e-4981-a2d1-d44f4258fa5a:
     gersId: ddf415ee-a41e-4981-a2d1-d44f4258fa5a
-    nrhpRefs:
+    nrhpRefs: &id241
     - '87000092'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id241
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000092/candidate.gltf
+    modelPath: models/washington/yakima/87000092/candidate.gltf
+    bytes: 137822
+    sha256: a57ae23d083e3b663b95164d7a20f8d2b6bb3740f0a0e8e933bd59d400a6b732
+    web:
+    - ref: '87000092'
+      name: West, Dr. Edmond, House
+      city: Yakima
+      county: Yakima
+      address: 202 S. Sixteenth Ave.
+      lon: -120.5307444
+      lat: 46.5960662
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: ddf415ee-a41e-4981-a2d1-d44f4258fa5a
+      confidence: medium
+      provisional: false
+      bytes: 137822
+      path: models/washington/yakima/87000092/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id245
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id243
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000092.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000092.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000092
+      matchEvidence: &id242
+      - NRHP point 3.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id244
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000092'
@@ -3992,9 +6537,7 @@ models:
         distanceM: 3.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 3.0 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id242
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4011,27 +6554,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000092.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000092.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000092
+      materials: *id243
+      model:
+        slug: '87000092'
+        name: West, Dr. Edmond, House
+        nrhpRef: '87000092'
+        buildingId: ddf415ee-a41e-4981-a2d1-d44f4258fa5a
+        eaveHeightM: 6.8
+        totalHeightM: 9.6
+        lon: -120.5307444
+        lat: 46.5960662
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000092/sculpt.py
+        quality:
+          scores: *id244
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id245
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000092/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   4c55c915-0d40-4899-af19-221f225d4672:
     gersId: 4c55c915-0d40-4899-af19-221f225d4672
-    nrhpRefs:
+    nrhpRefs: &id246
     - '87000093'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id246
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000093/candidate.gltf
+    modelPath: models/washington/yakima/87000093/candidate.gltf
+    bytes: 141602
+    sha256: 05c0b96d02cf9801a0193ede3ecbfac0dc1303369949f122fcc9d7f1f595c8a0
+    web:
+    - ref: '87000093'
+      name: Wilcox, Charles, House
+      city: Yakima
+      county: Yakima
+      address: 220 N. Sixteenth Ave.
+      lon: -120.5309855
+      lat: 46.6013495
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 4c55c915-0d40-4899-af19-221f225d4672
+      confidence: medium
+      provisional: false
+      bytes: 141602
+      path: models/washington/yakima/87000093/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id250
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id248
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000093.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000093.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000093
+      matchEvidence: &id247
+      - NRHP point 3.2 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id249
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '87000093'
@@ -4055,9 +6652,7 @@ models:
         distanceM: 3.2
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 3.2 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id247
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4074,27 +6669,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000093.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000093.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000093
+      materials: *id248
+      model:
+        slug: '87000093'
+        name: Wilcox, Charles, House
+        nrhpRef: '87000093'
+        buildingId: 4c55c915-0d40-4899-af19-221f225d4672
+        eaveHeightM: 6.6
+        totalHeightM: 9.8
+        lon: -120.5309855
+        lat: 46.6013495
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/87000093/sculpt.py
+        quality:
+          scores: *id249
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id250
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/87000093/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   f9d48944-1ffd-401a-af6c-90c418d3124e:
     gersId: f9d48944-1ffd-401a-af6c-90c418d3124e
-    nrhpRefs:
+    nrhpRefs: &id251
     - '88000605'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id251
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88000605/candidate.gltf
+    modelPath: models/washington/yakima/88000605/candidate.gltf
+    bytes: 306810
+    sha256: fa00fd728ee219da7035f6387e0e6bee10d03f7d7aa72fd3ad3e3afd1f321212
+    web:
+    - ref: '88000605'
+      name: Yakima Indian Agency Building
+      city: Toppenish
+      county: Yakima
+      address: 1 S. Elm
+      lon: -120.315456
+      lat: 46.379031
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: f9d48944-1ffd-401a-af6c-90c418d3124e
+      confidence: medium
+      provisional: false
+      bytes: 306810
+      path: models/washington/yakima/88000605/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id255
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id253
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000605.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000605.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000605
+      matchEvidence: &id252
+      - NRHP point 23.0 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id254
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '88000605'
@@ -4118,9 +6767,7 @@ models:
         distanceM: 23.0
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - NRHP point 23.0 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id252
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4137,27 +6784,85 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000605.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000605.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000605
+      materials: *id253
+      model:
+        slug: '88000605'
+        name: Yakima Indian Agency Building
+        nrhpRef: '88000605'
+        buildingId: f9d48944-1ffd-401a-af6c-90c418d3124e
+        eaveHeightM: 7.6
+        totalHeightM: 8.8
+        lon: -120.315456
+        lat: 46.379031
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/88000605/sculpt.py
+        quality:
+          scores: *id254
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id255
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/88000605/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   6a8d9fec-1f7e-4d12-bd64-9db48438c32b:
     gersId: 6a8d9fec-1f7e-4d12-bd64-9db48438c32b
-    nrhpRefs:
+    nrhpRefs: &id256
     - '100009632'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Nomination text not digitized.
+    heldRefs: *id256
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100009632/candidate.gltf
+    modelPath: models/washington/yakima/100009632/candidate.gltf
+    bytes: 99600
+    sha256: 2e12bd140af8b030dfb655f1a10cff75023d8f2bbb78c2f08aac1625ba9ccd2d
+    web:
+    - ref: '100009632'
+      name: Yakima Valley Filipino Community Hall
+      city: Wapato
+      county: Yakima
+      address: 211 W 2nd Street
+      lon: -120.4217325
+      lat: 46.4466393
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 6a8d9fec-1f7e-4d12-bd64-9db48438c32b
+      confidence: high
+      provisional: false
+      bytes: 99600
+      path: models/washington/yakima/100009632/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id260
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Nomination Text PDF not digitized; form inferred from footprint/photo/name
+      - Nomination text not digitized.
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: Nomination text not digitized.
+      materials: &id258
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009632.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009632.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009632
+      matchEvidence: &id257
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id259
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 2.8
+      judgeMean: 2.96
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '100009632'
@@ -4181,10 +6886,7 @@ models:
         distanceM: 0.0
         addressDistanceM: 0.0
         nameSimilarity: 0.5
-        evidence:
-        - NRHP point inside footprint
-        - exact Overture address inside/on footprint
-        - name similarity 0.50
+        evidence: *id257
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4201,10 +6903,29 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009632.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009632.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009632
+      materials: *id258
+      model:
+        slug: '100009632'
+        name: Yakima Valley Filipino Community Hall
+        nrhpRef: '100009632'
+        buildingId: 6a8d9fec-1f7e-4d12-bd64-9db48438c32b
+        eaveHeightM: 4.6
+        totalHeightM: 6.8
+        lon: -120.4217325
+        lat: 46.4466393
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/100009632/sculpt.py
+        quality:
+          scores: *id259
+          mean: 2.96
+          verdict: HELD
+        evidence: text+photos not digitized; footprint/name only
+        gaps: *id260
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/100009632/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   unmatched-84004012:
     gersId: null
     nrhpRefs:
@@ -4265,21 +6986,56 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84004012
   3f59d539-8319-4652-b9db-7b2b2d922015:
     gersId: 3f59d539-8319-4652-b9db-7b2b2d922015
-    nrhpRefs:
+    nrhpRefs: &id261
     - '93000361'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.4; shipped quality noted
+    heldRefs: *id261
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 93000361/candidate.gltf
+    modelPath: models/washington/yakima/93000361/candidate.gltf
+    bytes: 229957
+    sha256: 39ae83b55dfba17f68fa5f972c20351b101ebfe44c90aa50866ac8412f98501e
+    web:
+    - ref: '93000361'
+      name: Young Women's Christian Association Building
+      city: Yakima
+      county: Yakima
+      address: 15 N. Naches Ave.
+      lon: -120.4999857
+      lat: 46.6047979
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 3f59d539-8319-4652-b9db-7b2b2d922015
+      confidence: medium
+      provisional: false
+      bytes: 229957
+      path: models/washington/yakima/93000361/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id265
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id263
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000361.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000361.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000361
+      matchEvidence: &id262
+      - NRHP point 4.8 m from footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id264
+        massing: 3.5
+        openings: 3.0
+        features: 3.0
+        materials: 3.5
+        footprint: 4.0
+      judgeMean: 3.4
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '93000361'
@@ -4303,9 +7059,7 @@ models:
         distanceM: 4.8
         addressDistanceM: 0.0
         nameSimilarity: 0.11
-        evidence:
-        - NRHP point 4.8 m from footprint
-        - exact Overture address inside/on footprint
+        evidence: *id262
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4322,27 +7076,81 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000361.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000361.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000361
+      materials: *id263
+      model:
+        slug: '93000361'
+        name: Young Women's Christian Association Building
+        nrhpRef: '93000361'
+        buildingId: 3f59d539-8319-4652-b9db-7b2b2d922015
+        eaveHeightM: 7.4
+        totalHeightM: 10.0
+        lon: -120.4999857
+        lat: 46.6047979
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/93000361/sculpt.py
+        quality:
+          scores: *id264
+          mean: 3.4
+          verdict: HELD
+        evidence: S7+photos
+        gaps: *id265
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/93000361/sculpt.py
+          review: same-agent critical judge; independent review not claimed
   071e8a15-8b3e-4716-8764-683cdcad0219:
     gersId: 071e8a15-8b3e-4716-8764-683cdcad0219
-    nrhpRefs:
+    nrhpRefs: &id266
     - '11000150'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Below judge pass bar mean 3.0; shipped quality noted
+    heldRefs: *id266
     county: Yakima
     countySlug: yakima
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 11000150/candidate.gltf
+    modelPath: models/washington/yakima/11000150/candidate.gltf
+    bytes: 111974
+    sha256: c5e3bc38ec6b48085c10706bb330e9e552337ba293448a8244b6fa58bcb39564
+    web:
+    - ref: '11000150'
+      name: Young, Fred and Elizabeth, House
+      city: Yakima
+      county: Yakima
+      address: 804 S 22nd Ave
+      lon: -120.5385617
+      lat: 46.5894101
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 071e8a15-8b3e-4716-8764-683cdcad0219
+      confidence: low
+      provisional: true
+      bytes: 111974
+      path: models/washington/yakima/11000150/candidate.gltf
+      manual: true
+      iterations: 4
+      gaps: &id270
+      - Nomination Photos PDF not digitized; not photo-reviewed, detail from S7/footprint
+      - Unseen elevations inferred plain; ornament simplified to bands/panels
+      footprintMismatch: null
+      materials: &id268
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000150.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000150.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000150
+      matchEvidence: &id267
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id269
+        massing: 3.0
+        openings: 3.0
+        features: 3.0
+        materials: 3.0
+        footprint: 3.0
+      judgeMean: 3.0
+      verdict: HELD
+      independentReview: false
+      reviewNote: "Same-agent critical judge (depth limit; no separate reviewer) \u2014 labelled, queued for separate re-review."
     metadata:
       nrhp:
         ref: '11000150'
@@ -4368,8 +7176,7 @@ models:
         distanceM: 209.3
         addressDistanceM: 0.0
         nameSimilarity: 0.0
-        evidence:
-        - exact Overture address inside/on footprint
+        evidence: *id267
         sources:
         - OpenStreetMap
         - Microsoft ML Buildings
@@ -4386,7 +7193,26 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000150.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000150.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000150
+      materials: *id268
+      model:
+        slug: '11000150'
+        name: Young, Fred and Elizabeth, House
+        nrhpRef: '11000150'
+        buildingId: 071e8a15-8b3e-4716-8764-683cdcad0219
+        eaveHeightM: 4.2
+        totalHeightM: 6.0
+        lon: -120.5385617
+        lat: 46.5894101
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        script: models/washington/yakima/11000150/sculpt.py
+        quality:
+          scores: *id269
+          mean: 3.0
+          verdict: HELD
+        evidence: S7 only; photos not digitized
+        gaps: *id270
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/yakima/11000150/sculpt.py
+          review: same-agent critical judge; independent review not claimed

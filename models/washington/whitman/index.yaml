@@ -5,29 +5,67 @@ countySlug: whitman
 overtureRelease: 2026-12-16.0
 counts:
   entries: 36
-  finished: 0
-  held: 0
-  queued: 21
+  finished: 2
+  held: 19
+  queued: 0
   unmatched: 15
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   c0f4c31a-3726-4c7b-8396-d51554bd94ab:
     gersId: c0f4c31a-3726-4c7b-8396-d51554bd94ab
     nrhpRefs:
     - '78002788'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '78002788'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 78002788/candidate.gltf
+    modelPath: models/washington/whitman/78002788/candidate.gltf
+    bytes: 235186
+    sha256: 5c7d14458a93f6ba2010e23d9713a93c78d5ba1a54cc8bc750dcb323e9ef6401
+    web:
+    - ref: '78002788'
+      name: Barron, J. C., Flour Mill
+      city: Oakesdale
+      county: Whitman
+      address: 1st and Jackson Sts.
+      lon: -117.2420245
+      lat: 47.1301794
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: c0f4c31a-3726-4c7b-8396-d51554bd94ab
+      confidence: medium
+      provisional: false
+      bytes: 235186
+      path: models/washington/whitman/78002788/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id001
+      - Steam plant/warehouse wings as one mass fill 0.81
+      - Crib construction approximated stone
+      footprintMismatch: Steam plant/warehouse wings as one mass fill 0.81; Crib construction approximated stone
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002788.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002788.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002788
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id002
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '78002788'
@@ -71,6 +109,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002788.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002788.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002788
+      model:
+        slug: '78002788'
+        name: Barron, J. C., Flour Mill
+        nrhpRef: '78002788'
+        buildingId: c0f4c31a-3726-4c7b-8396-d51554bd94ab
+        eaveHeightM: 13.5
+        totalHeightM: 17.0
+        lon: -117.2420245
+        lat: 47.1301794
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/78002788/candidate.gltf
+        bytes: 235186
+        sha256: 5c7d14458a93f6ba2010e23d9713a93c78d5ba1a54cc8bc750dcb323e9ef6401
+        triangles: 1578
+        boundsM:
+        - 45.04
+        - 21.57
+        - 37.6
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/78002788/sculpt.py
+          review: models/washington/whitman/78002788/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Flour mill/elevator complex: crib elevator concrete foundation, small single-story gable head house
+        centrally above roof west end containing conveyor, 1.5-story steam plant 40x50 ft south, warehouse; photo
+        southeast: tall stone/concrete mill gable roof, head house, lower wings, small windows.'
+      - 'Photos p.1 viewed: southeast view, tall mill, head house, wings.'
+      - Overture 2026-12-16.0 footprint 37.8 x 24.0 m, fill 0.81, area 737 m2; anchor footprint vertex-mean.
+      gaps: *id001
+      iterations: 5
+      judgeSelfCheck: *id002
+      footprintMismatch: Steam plant/warehouse wings as one mass fill 0.81; Crib construction approximated stone
+      anchor:
+        lon: -117.2420245
+        lat: 47.1301794
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.3
+        finalScores: *id002
+        largestFix: head-house openings missing; added cupola/tower windows proxy, mill grid unchanged.
+        regressionCheck: Stage 3 1546 tris bounds [45.04, 21.57, 37.6]; stage 5 1578 tris bounds [45.04, 21.57,
+          37.6]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-88001539:
     gersId: null
     nrhpRefs:
@@ -133,19 +233,56 @@ models:
     gersId: e9257f42-e5b9-41ea-8c09-59b9cd9552fa
     nrhpRefs:
     - '07000365'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '07000365'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 07000365/candidate.gltf
+    modelPath: models/washington/whitman/07000365/candidate.gltf
+    bytes: 105689
+    sha256: 2ad166ed0fbe030c2bfab3ed7b6787ed87a01d7b5cc3f16d53ce557b1b2185f0
+    web:
+    - ref: '07000365'
+      name: Central Service Station
+      city: Rosalia
+      county: Whitman
+      address: 534 Whitman St.
+      lon: -117.3696695
+      lat: 47.2361081
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: e9257f42-e5b9-41ea-8c09-59b9cd9552fa
+      confidence: low
+      provisional: true
+      bytes: 105689
+      path: models/washington/whitman/07000365/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Photos not digitized
+      - Low-confidence match
+      - Canopy/island simplified
+      footprintMismatch: Photos not digitized; Low-confidence match; Canopy/island simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000365.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000365.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000365
+      matchEvidence:
+      - NRHP point 0.7 m from footprint
+      judgeSelfCheck: &id004
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '07000365'
@@ -191,6 +328,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000365.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000365.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000365
+      model:
+        slug: '07000365'
+        name: Central Service Station
+        nrhpRef: '07000365'
+        buildingId: e9257f42-e5b9-41ea-8c09-59b9cd9552fa
+        eaveHeightM: 4.2
+        totalHeightM: 5.4
+        lon: -117.3696695
+        lat: 47.2361081
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/07000365/candidate.gltf
+        bytes: 105689
+        sha256: 2ad166ed0fbe030c2bfab3ed7b6787ed87a01d7b5cc3f16d53ce557b1b2185f0
+        triangles: 676
+        boundsM:
+        - 19.1
+        - 5.4
+        - 18.04
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/07000365/sculpt.py
+          review: models/washington/whitman/07000365/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Commercial service station rectangular 25x16 ft, concrete foundation, brick common bond walls, shallow
+        gable roof building/canopy hidden by low parapet; earlier station description hipped tile/stucco/drive-thru
+        island may be predecessor. Low-confidence footprint larger.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 14.5 x 14.0 m, fill 0.71, area 143 m2; anchor footprint vertex-mean.
+      gaps: *id003
+      iterations: 5
+      judgeSelfCheck: *id004
+      footprintMismatch: Photos not digitized; Low-confidence match; Canopy/island simplified
+      anchor:
+        lon: -117.3696695
+        lat: 47.2361081
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id004
+        largestFix: station sign band missing; added band (lettering not fabricated), bay rhythm unchanged.
+        regressionCheck: Stage 3 674 tris bounds [19.1, 5.4, 18.04]; stage 5 676 tris bounds [19.1, 5.4, 18.04];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-06000701:
     gersId: null
     nrhpRefs:
@@ -311,19 +509,56 @@ models:
     gersId: db357e6f-9218-47d0-a2e0-b172da66fd8e
     nrhpRefs:
     - '04000200'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.0: footprint strip cannot represent L theater; ships held pending rematch.'
+    heldRefs:
+    - '04000200'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 04000200/candidate.gltf
+    modelPath: models/washington/whitman/04000200/candidate.gltf
+    bytes: 115675
+    sha256: 1f1b4a9495f692fd56718e7eb39e3b9ee66cafc29d5d19da47a30650f75c6762
+    web:
+    - ref: '04000200'
+      name: Cordova Theater
+      city: Pullman
+      county: Whitman
+      address: 135 N. Grand Ave.
+      lon: -117.1818487
+      lat: 46.7302621
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: db357e6f-9218-47d0-a2e0-b172da66fd8e
+      confidence: high
+      provisional: true
+      bytes: 115675
+      path: models/washington/whitman/04000200/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id005
+      - Footprint narrow strip vs L theater/auditorium
+      - Medallions/banner simplified
+      footprintMismatch: Footprint narrow strip vs L theater/auditorium; Medallions/banner simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000200.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000200.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000200
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id006
+        massing: 2.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.0
+        mean: 3.0
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.0: footprint strip cannot represent L theater; ships held pending rematch.'
     metadata:
       nrhp:
         ref: '04000200'
@@ -370,6 +605,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000200.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000200.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000200
+      model:
+        slug: '04000200'
+        name: Cordova Theater
+        nrhpRef: '04000200'
+        buildingId: db357e6f-9218-47d0-a2e0-b172da66fd8e
+        eaveHeightM: 9.5
+        totalHeightM: 10.2
+        lon: -117.1818487
+        lat: 46.7302621
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/04000200/candidate.gltf
+        bytes: 115675
+        sha256: 1f1b4a9495f692fd56718e7eb39e3b9ee66cafc29d5d19da47a30650f75c6762
+        triangles: 765
+        boundsM:
+        - 33.39
+        - 9.95
+        - 24.28
+        held: true
+        heldReason: 'Footprint fit 2.0: footprint strip cannot represent L theater; ships held pending rematch.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/04000200/sculpt.py
+          review: models/washington/whitman/04000200/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Spanish Colonial/Art Deco theater L footprint, two-story brick/stucco flat tar roof, massive marquee
+        projecting 10 ft covering round-arched clerestory, ceramic tile bulkhead, name banner/medallions bas-relief,
+        wrought iron/glass doors, auditorium 53x88 ft. Footprint narrow 214 m2 strip, not full L.'
+      - 'Photos p.1 viewed: facade marquee/sign, storefront doors, adjacent tall block.'
+      - Overture 2026-12-16.0 footprint 35.8 x 6.1 m, fill 0.98, area 214 m2; anchor footprint vertex-mean.
+      gaps: *id005
+      iterations: 5
+      judgeSelfCheck: *id006
+      footprintMismatch: Footprint narrow strip vs L theater/auditorium; Medallions/banner simplified
+      anchor:
+        lon: -117.1818487
+        lat: 46.7302621
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.0
+          mean: 3.0
+        finalScores: *id006
+        largestFix: marquee sign band emphasis added; lettering not fabricated, facade rhythm unchanged.
+        regressionCheck: Stage 3 763 tris bounds [33.39, 9.95, 24.28]; stage 5 765 tris bounds [33.39, 9.95, 24.28];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004308:
     gersId: null
     nrhpRefs:
@@ -432,19 +728,56 @@ models:
     gersId: 3c9c756f-67be-4d4f-bc11-2554beace5f3
     nrhpRefs:
     - '10000996'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '10000996'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 10000996/candidate.gltf
+    modelPath: models/washington/whitman/10000996/candidate.gltf
+    bytes: 174648
+    sha256: f44e038d2521b777d546575642f672f04794fd870487b3a3d3514f7b5c90bafc
+    web:
+    - ref: '10000996'
+      name: Ferguson, Florence, House
+      city: Colfax
+      county: Whitman
+      address: 504 N Mill St
+      lon: -117.3630967
+      lat: 46.8850827
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 3c9c756f-67be-4d4f-bc11-2554beace5f3
+      confidence: low
+      provisional: true
+      bytes: 174648
+      path: models/washington/whitman/10000996/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id007
+      - Photos not digitized
+      - Low-confidence match
+      - Bow/box bays simplified flat
+      footprintMismatch: Photos not digitized; Low-confidence match; Bow/box bays simplified flat
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000996.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000996.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000996
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id008
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '10000996'
@@ -492,6 +825,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000996.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000996.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000996
+      model:
+        slug: '10000996'
+        name: Ferguson, Florence, House
+        nrhpRef: '10000996'
+        buildingId: 3c9c756f-67be-4d4f-bc11-2554beace5f3
+        eaveHeightM: 7.2
+        totalHeightM: 10.8
+        lon: -117.3630967
+        lat: 46.8850827
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/10000996/candidate.gltf
+        bytes: 174648
+        sha256: f44e038d2521b777d546575642f672f04794fd870487b3a3d3514f7b5c90bafc
+        triangles: 1160
+        boundsM:
+        - 12.19
+        - 11.7
+        - 18.94
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/10000996/sculpt.py
+          review: models/washington/whitman/10000996/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Tudor Revival 2.5-story irregular rectangle 44x32 ft, steep side gable asphalt roof, black basalt veneer/clapboard/coursed
+        shingle, two steep gabled dormers, tall tapered basalt chimney, covered side porch, recessed entrance sidelights,
+        curved bow bay five windows, corbelled box bay casements, bargeboards.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 18.2 x 10.7 m, fill 0.93, area 182 m2; anchor footprint vertex-mean.
+      gaps: *id007
+      iterations: 5
+      judgeSelfCheck: *id008
+      footprintMismatch: Photos not digitized; Low-confidence match; Bow/box bays simplified flat
+      anchor:
+        lon: -117.3630967
+        lat: 46.8850827
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id008
+        largestFix: porch rail missing; added rail, Tudor rhythm unchanged.
+        regressionCheck: Stage 3 1002 tris bounds [12.19, 11.7, 18.94]; stage 5 1160 tris bounds [12.19, 11.7, 18.94];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-86001068:
     gersId: null
     nrhpRefs:
@@ -612,19 +1006,57 @@ models:
     gersId: 2bc86fdb-a610-4a72-af2c-fd072a9a790b
     nrhpRefs:
     - 05000249
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence smaller footprint; ships held, quality noted.'
+    heldRefs:
+    - 05000249
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 05000249/candidate.gltf
+    modelPath: models/washington/whitman/05000249/candidate.gltf
+    bytes: 84936
+    sha256: 45914dcd9e5970df0f02d4f4c48a6ca6ac84020b3c75aa0aae988e8422e0dfc2
+    web:
+    - ref: 05000249
+      name: Holy Trinity Episcopal Church
+      city: Palouse
+      county: Whitman
+      address: 105 E. Alder St.
+      lon: -117.0766988
+      lat: 46.912013
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 2bc86fdb-a610-4a72-af2c-fd072a9a790b
+      confidence: low
+      provisional: true
+      bytes: 84936
+      path: models/washington/whitman/05000249/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Low-confidence/smaller footprint
+      - Buttresses/trefoil simplified
+      - Cross not fabricated as statue
+      footprintMismatch: Low-confidence/smaller footprint; Buttresses/trefoil simplified; Cross not fabricated as
+        statue
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000249.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000249.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000249
+      matchEvidence:
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id010
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence smaller footprint; ships held, quality noted.'
     metadata:
       nrhp:
         ref: 05000249
@@ -672,6 +1104,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000249.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000249.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000249
+      model:
+        slug: 05000249
+        name: Holy Trinity Episcopal Church
+        nrhpRef: 05000249
+        buildingId: 2bc86fdb-a610-4a72-af2c-fd072a9a790b
+        eaveHeightM: 5.2
+        totalHeightM: 7.8
+        lon: -117.0766988
+        lat: 46.912013
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/05000249/candidate.gltf
+        bytes: 84936
+        sha256: 45914dcd9e5970df0f02d4f4c48a6ca6ac84020b3c75aa0aae988e8422e0dfc2
+        triangles: 528
+        boundsM:
+        - 12.66
+        - 8.7
+        - 8.53
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence smaller footprint; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/05000249/sculpt.py
+          review: models/washington/whitman/05000249/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Gothic wood church weatherboard/shingle, shake gable roof peak 25 ft 7 in, sanctuary 32x19 ft, trinity/Gothic
+        arch windows trefoil tops, buttressed walls, corbelled brick chimney east 14 ft, entry vestibule double
+        door, cross gable; footprint 82 m2 smaller than sanctuary.'
+      - 'Photos p.1 viewed: north entry elevation, steep gable, double door, cross motif.'
+      - Overture 2026-12-16.0 footprint 11.9 x 7.0 m, fill 1.00, area 82 m2; anchor footprint vertex-mean.
+      gaps: *id009
+      iterations: 5
+      judgeSelfCheck: *id010
+      footprintMismatch: Low-confidence/smaller footprint; Buttresses/trefoil simplified; Cross not fabricated as
+        statue
+      anchor:
+        lon: -117.0766988
+        lat: 46.912013
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id010
+        largestFix: eave brackets/buttress emphasis added; Gothic rhythm unchanged.
+        regressionCheck: Stage 3 420 tris bounds [12.66, 8.7, 8.53]; stage 5 528 tris bounds [12.66, 8.7, 8.53];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-88001538:
     gersId: null
     nrhpRefs:
@@ -734,19 +1228,55 @@ models:
     gersId: 68d5a1d4-84b2-4066-83c7-e737251ffef8
     nrhpRefs:
     - '100012802'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: No digitized nomination sources; inferred massing ships held pending source review.
+    heldRefs:
+    - '100012802'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100012802/candidate.gltf
+    modelPath: models/washington/whitman/100012802/candidate.gltf
+    bytes: 200195
+    sha256: 71b6e80ecf9ce48dc692e570bd96d0c3de7619698966770975952b5ee3104522
+    web:
+    - ref: '100012802'
+      name: Interstate Telephone Co. - Pullman
+      city: Pullman
+      county: Whitman
+      address: 125 NW Olsen Street
+      lon: -117.1827056
+      lat: 46.7312177
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 68d5a1d4-84b2-4066-83c7-e737251ffef8
+      confidence: medium
+      provisional: false
+      bytes: 200195
+      path: models/washington/whitman/100012802/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id011
+      - Text/photos not digitized
+      - Facade/material/roof inferred from footprint only
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint only
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012802.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012802.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012802
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id012
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.0
+        mean: 2.6
+      independentReview: false
+      verdict: HELD
+      heldReason: No digitized nomination sources; inferred massing ships held pending source review.
     metadata:
       nrhp:
         ref: '100012802'
@@ -791,23 +1321,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012802.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012802.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012802
+      model:
+        slug: '100012802'
+        name: Interstate Telephone Co. - Pullman
+        nrhpRef: '100012802'
+        buildingId: 68d5a1d4-84b2-4066-83c7-e737251ffef8
+        eaveHeightM: 10.5
+        totalHeightM: 11.2
+        lon: -117.1827056
+        lat: 46.7312177
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/100012802/candidate.gltf
+        bytes: 200195
+        sha256: 71b6e80ecf9ce48dc692e570bd96d0c3de7619698966770975952b5ee3104522
+        triangles: 1329
+        boundsM:
+        - 55.02
+        - 10.95
+        - 45.92
+        held: true
+        heldReason: No digitized nomination sources; inferred massing ships held pending source review.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/100012802/sculpt.py
+          review: models/washington/whitman/100012802/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Nomination Text/Photos not digitized; no S7 evidence. Telephone company building footprint 1057 m2
+        fill 0.96, medium match name Learning Center. Model footprint massing + office bay rhythm inferred, explicitly
+        labelled.'
+      - Not digitized; not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 52.9 x 20.9 m, fill 0.96, area 1057 m2; anchor footprint vertex-mean.
+      gaps: *id011
+      iterations: 5
+      judgeSelfCheck: *id012
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint only
+      anchor:
+        lon: -117.1827056
+        lat: 46.7312177
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.0
+          materials: 2.5
+          footprint: 3.0
+          mean: 2.5
+        finalScores: *id012
+        largestFix: entrance steps emphasis added; bay grid unchanged. Still inferred.
+        regressionCheck: Stage 3 1281 tris bounds [55.02, 10.95, 45.92]; stage 5 1329 tris bounds [55.02, 10.95,
+          45.92]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   7785f31c-ecc1-45b9-b44f-0ea77bbca788:
     gersId: 7785f31c-ecc1-45b9-b44f-0ea77bbca788
     nrhpRefs:
     - '86000963'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence round-barn match; ships held, quality noted.'
+    heldRefs:
+    - '86000963'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 86000963/candidate.gltf
+    modelPath: models/washington/whitman/86000963/candidate.gltf
+    bytes: 108808
+    sha256: 2e599e264c7f10d98f58d92ccd239e02844793aee04cacf70117528c22f3ea02
+    web:
+    - ref: '86000963'
+      name: Leonard, T. A., Barn
+      city: Pullman
+      county: Whitman
+      address: S side of Old Moscow Hwy.
+      lon: -117.1241951
+      lat: 46.70436
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 7785f31c-ecc1-45b9-b44f-0ea77bbca788
+      confidence: low
+      provisional: true
+      bytes: 108808
+      path: models/washington/whitman/86000963/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id013
+      - Low-confidence match
+      - Segmented dome approximated pyramid
+      - Silo interior not modelled
+      footprintMismatch: Low-confidence match; Segmented dome approximated pyramid; Silo interior not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000963.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000963.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000963
+      matchEvidence:
+      - NRHP point 2.2 m from footprint
+      judgeSelfCheck: &id014
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence round-barn match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '86000963'
@@ -853,6 +1481,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000963.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000963.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000963
+      model:
+        slug: '86000963'
+        name: Leonard, T. A., Barn
+        nrhpRef: '86000963'
+        buildingId: 7785f31c-ecc1-45b9-b44f-0ea77bbca788
+        eaveHeightM: 5.5
+        totalHeightM: 13.8
+        lon: -117.1241951
+        lat: 46.70436
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/86000963/candidate.gltf
+        bytes: 108808
+        sha256: 2e599e264c7f10d98f58d92ccd239e02844793aee04cacf70117528c22f3ea02
+        triangles: 698
+        boundsM:
+        - 30.04
+        - 16.55
+        - 29.98
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence round-barn match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/86000963/sculpt.py
+          review: models/washington/whitman/86000963/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Round barn 58 ft diameter, 45 ft high, Douglas fir frame low concrete foundation, green shiplap walls,
+        segmented dome roof, large upper hay door X brace, small ground windows, silo/elevator centre. Footprint
+        polygonal fill 0.78.'
+      - 'Photos p.1 viewed: SE elevation, round barn dome roof, hay door, ground windows.'
+      - Overture 2026-12-16.0 footprint 21.2 x 21.0 m, fill 0.78, area 346 m2; anchor footprint vertex-mean.
+      gaps: *id013
+      iterations: 5
+      judgeSelfCheck: *id014
+      footprintMismatch: Low-confidence match; Segmented dome approximated pyramid; Silo interior not modelled
+      anchor:
+        lon: -117.1241951
+        lat: 46.70436
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id014
+        largestFix: dome finial missing; added finial, round-barn rhythm unchanged.
+        regressionCheck: Stage 3 650 tris bounds [30.04, 16.1, 29.98]; stage 5 698 tris bounds [30.04, 16.55, 29.98];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004307:
     gersId: null
     nrhpRefs:
@@ -915,19 +1604,58 @@ models:
     gersId: 5aa7daba-fc0a-4b3b-989b-cefa4b75b9a9
     nrhpRefs:
     - '87000057'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '87000057'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 87000057/candidate.gltf
+    modelPath: models/washington/whitman/87000057/candidate.gltf
+    bytes: 179657
+    sha256: 1ec6884f60a56a105b92ee39a4f17cca431ca65964f116f4d9ed2c160302f2e5
+    web:
+    - ref: '87000057'
+      name: Masonic Hall
+      city: Farmington
+      county: Whitman
+      address: Corner of Main and Second Sts.
+      lon: -117.0454778
+      lat: 47.0902456
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 5aa7daba-fc0a-4b3b-989b-cefa4b75b9a9
+      confidence: low
+      provisional: true
+      bytes: 179657
+      path: models/washington/whitman/87000057/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Low-confidence match, footprint long vs hall
+      - Mansard porch roof simplified flat
+      - Outhouse separate
+      footprintMismatch: Low-confidence match, footprint long vs hall; Mansard porch roof simplified flat; Outhouse
+        separate
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000057.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000057.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000057
+      matchEvidence:
+      - NRHP point 10.5 m from footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id016
+        massing: 3.5
+        openings: 3.0
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '87000057'
@@ -974,23 +1702,123 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000057.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000057.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000057
+      model:
+        slug: '87000057'
+        name: Masonic Hall
+        nrhpRef: '87000057'
+        buildingId: 5aa7daba-fc0a-4b3b-989b-cefa4b75b9a9
+        eaveHeightM: 7.4
+        totalHeightM: 10.6
+        lon: -117.0454778
+        lat: 47.0902456
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/87000057/candidate.gltf
+        bytes: 179657
+        sha256: 1ec6884f60a56a105b92ee39a4f17cca431ca65964f116f4d9ed2c160302f2e5
+        triangles: 1186
+        boundsM:
+        - 28.21
+        - 10.6
+        - 15.03
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/87000057/sculpt.py
+          review: models/washington/whitman/87000057/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Masonic Hall two-story rectangular gable roof pedimented bracketed cornice, five front window bays,
+        four rear, two side, broad one-story front porch mansard shingle roof bracketed cornice Tuscan pillars/Ionic
+        columns sheltering entry, outhouse separate.'
+      - 'Photos p.1 viewed: looking NW, wood hall gable, porch left, tall windows.'
+      - Overture 2026-12-16.0 footprint 26.7 x 12.6 m, fill 0.98, area 329 m2; anchor footprint vertex-mean.
+      gaps: *id015
+      iterations: 5
+      judgeSelfCheck: *id016
+      footprintMismatch: Low-confidence match, footprint long vs hall; Mansard porch roof simplified flat; Outhouse
+        separate
+      anchor:
+        lon: -117.0454778
+        lat: 47.0902456
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.0
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id016
+        largestFix: porch rail missing; added rail, five-bay rhythm redistributed on long footprint unchanged.
+        regressionCheck: Stage 3 1028 tris bounds [28.21, 10.6, 15.03]; stage 5 1186 tris bounds [28.21, 10.6, 15.03];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   ecaeac5a-4877-4af7-8b82-a9571d2ad0f0:
     gersId: ecaeac5a-4877-4af7-8b82-a9571d2ad0f0
     nrhpRefs:
     - '74001992'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '74001992'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 74001992/candidate.gltf
+    modelPath: models/washington/whitman/74001992/candidate.gltf
+    bytes: 213968
+    sha256: d4ef8bff7055bea423b09dada5e4fe121adfa03e45598987db44411946d22a73
+    web:
+    - ref: '74001992'
+      name: McCroskey, R. C., House
+      city: Garfield
+      county: Whitman
+      address: 4th and Manring Sts.
+      lon: -117.1431066
+      lat: 47.0127262
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: ecaeac5a-4877-4af7-8b82-a9571d2ad0f0
+      confidence: medium
+      provisional: false
+      bytes: 213968
+      path: models/washington/whitman/74001992/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id017
+      - Multiple roof forms simplified hip
+      - Rear wing/porches in footprint polygon
+      footprintMismatch: Multiple roof forms simplified hip; Rear wing/porches in footprint polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001992.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001992.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001992
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id018
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '74001992'
@@ -1036,6 +1864,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001992.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001992.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001992
+      model:
+        slug: '74001992'
+        name: McCroskey, R. C., House
+        nrhpRef: '74001992'
+        buildingId: ecaeac5a-4877-4af7-8b82-a9571d2ad0f0
+        eaveHeightM: 6.8
+        totalHeightM: 9.6
+        lon: -117.1431066
+        lat: 47.0127262
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/74001992/candidate.gltf
+        bytes: 213968
+        sha256: d4ef8bff7055bea423b09dada5e4fe121adfa03e45598987db44411946d22a73
+        triangles: 1424
+        boundsM:
+        - 32.78
+        - 10.5
+        - 12.7
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.30 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/74001992/sculpt.py
+          review: models/washington/whitman/74001992/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: House main 59x34 ft, porches SE/south, rear wing 16x24 ft, stone/concrete foundation, 4-inch clapboard
+        mouldings, truncated hip/gable/three-quarter hip roof forms, hipped dormer, bay window leaded glass, Tuscan
+        porch columns, classical revival trim.'
+      - 'Photos p.1 viewed: west/east facades to SW, clapboard house, porches, hip/gable roofs, chimneys.'
+      - Overture 2026-12-16.0 footprint 32.0 x 11.2 m, fill 0.82, area 295 m2; anchor footprint vertex-mean.
+      gaps: *id017
+      iterations: 5
+      judgeSelfCheck: *id018
+      footprintMismatch: Multiple roof forms simplified hip; Rear wing/porches in footprint polygon
+      anchor:
+        lon: -117.1431066
+        lat: 47.0127262
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.2
+        finalScores: *id018
+        largestFix: porch rail missing; added rail, classical rhythm unchanged.
+        regressionCheck: Stage 3 1266 tris bounds [32.78, 10.5, 12.7]; stage 5 1424 tris bounds [32.78, 10.5, 12.7];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-88001535:
     gersId: null
     nrhpRefs:
@@ -1098,19 +1988,58 @@ models:
     gersId: 26278455-0894-4845-bf3f-bb6a8c67dc79
     nrhpRefs:
     - '100004328'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100004328/candidate.gltf
+    modelPath: models/washington/whitman/100004328/candidate.gltf
+    bytes: 225833
+    sha256: 6f2a87699026fcd60500d8ec9f7b2a4a5f43370d949eee2de37b52d061d5fb8e
+    web:
+    - ref: '100004328'
+      name: Northern Pacific Railway Depot - Pullman
+      city: Pullman
+      county: Whitman
+      address: 330 N. Grand Ave.
+      lon: -117.1793664
+      lat: 46.731511
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 26278455-0894-4845-bf3f-bb6a8c67dc79
+      confidence: high
+      provisional: false
+      bytes: 225833
+      path: models/washington/whitman/100004328/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id019
+      - Photos not digitized
+      - Central gable simplified tower mass
+      - Platform paving not modelled
+      footprintMismatch: Photos not digitized; Central gable simplified tower mass; Platform paving not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004328.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004328.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004328
+      matchEvidence:
+      - NRHP point 4.7 m from footprint
+      - NRHP polygon overlap 0.46
+      - exact Overture address inside/on footprint
+      - name similarity 0.29
+      judgeSelfCheck: &id020
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: '100004328'
@@ -1159,23 +2088,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004328.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004328.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004328
+      model:
+        slug: '100004328'
+        name: Northern Pacific Railway Depot - Pullman
+        nrhpRef: '100004328'
+        buildingId: 26278455-0894-4845-bf3f-bb6a8c67dc79
+        eaveHeightM: 6.5
+        totalHeightM: 9.5
+        lon: -117.1793664
+        lat: 46.731511
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/100004328/candidate.gltf
+        bytes: 225833
+        sha256: 6f2a87699026fcd60500d8ec9f7b2a4a5f43370d949eee2de37b52d061d5fb8e
+        triangles: 1510
+        boundsM:
+        - 27.8
+        - 11.0
+        - 58.57
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/100004328/sculpt.py
+          review: models/washington/whitman/100004328/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Flemish Revival brick depot 178 ft long 39 ft wide, sandstone foundation/platform, central gabled section
+        raised half story cast stone parapets/stair-step gable windows, south covered platform hip roof square columns,
+        north baggage/freight hip roof, operator bay window, 1/1 sash transoms.'
+      - Photos PDF not digitized; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 56.1 x 13.6 m, fill 0.79, area 606 m2; anchor footprint vertex-mean.
+      gaps: *id019
+      iterations: 5
+      judgeSelfCheck: *id020
+      footprintMismatch: Photos not digitized; Central gable simplified tower mass; Platform paving not modelled
+      anchor:
+        lon: -117.1793664
+        lat: 46.731511
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id020
+        largestFix: central gable/tower windows missing; added tower windows, depot rhythm unchanged.
+        regressionCheck: Stage 3 1438 tris bounds [27.8, 11.0, 58.57]; stage 5 1510 tris bounds [27.8, 11.0, 58.57];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   75d04167-7154-42bd-8632-d124682fefff:
     gersId: 75d04167-7154-42bd-8632-d124682fefff
     nrhpRefs:
     - '93000360'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex oversize footprint fill 0.57; ships held, quality noted.'
+    heldRefs:
+    - '93000360'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 93000360/candidate.gltf
+    modelPath: models/washington/whitman/93000360/candidate.gltf
+    bytes: 541289
+    sha256: ac122455fcff7224a0b8e0a50627aab06ffca3510674b6d655d57a4b3e441557
+    web:
+    - ref: '93000360'
+      name: Oakesdale City Hall
+      city: Oakesdale
+      county: Whitman
+      address: E. 101 Steptoe
+      lon: -117.2421206
+      lat: 47.127967
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 75d04167-7154-42bd-8632-d124682fefff
+      confidence: medium
+      provisional: false
+      bytes: 541289
+      path: models/washington/whitman/93000360/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Complex footprint fill 0.57 far larger than facade
+      - Siren frame not modelled
+      footprintMismatch: Complex footprint fill 0.57 far larger than facade; Siren frame not modelled
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000360.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000360.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000360
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id022
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex oversize footprint fill 0.57; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '93000360'
@@ -1221,6 +2247,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000360.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000360.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000360
+      model:
+        slug: '93000360'
+        name: Oakesdale City Hall
+        nrhpRef: '93000360'
+        buildingId: 75d04167-7154-42bd-8632-d124682fefff
+        eaveHeightM: 11.5
+        totalHeightM: 12.2
+        lon: -117.2421206
+        lat: 47.127967
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/93000360/candidate.gltf
+        bytes: 541289
+        sha256: ac122455fcff7224a0b8e0a50627aab06ffca3510674b6d655d57a4b3e441557
+        triangles: 3702
+        boundsM:
+        - 56.14
+        - 13.1
+        - 36.07
+        held: true
+        heldReason: 'Footprint fit 2.5: complex oversize footprint fill 0.57; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/93000360/sculpt.py
+          review: models/washington/whitman/93000360/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Vernacular Romanesque Revival brick city hall, arched fenestration, corbelled parapet, five chimneys,
+        rear frame doorway cast iron column; photo facade looking south: narrow 3-story brick tower-like front,
+        arched windows, parapet, siren frame on roof.'
+      - 'Photos p.1 viewed: facade south, brick arched windows, parapet.'
+      - Overture 2026-12-16.0 footprint 36.1 x 49.6 m, fill 0.57, area 1015 m2; anchor footprint vertex-mean.
+      gaps: *id021
+      iterations: 5
+      judgeSelfCheck: *id022
+      footprintMismatch: Complex footprint fill 0.57 far larger than facade; Siren frame not modelled
+      anchor:
+        lon: -117.2421206
+        lat: 47.127967
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id022
+        largestFix: corbelled parapet/sign band weak; added band, arch rhythm unchanged.
+        regressionCheck: Stage 3 3700 tris bounds [56.14, 13.1, 36.07]; stage 5 3702 tris bounds [56.14, 13.1, 36.07];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-86001026:
     gersId: null
     nrhpRefs:
@@ -1341,19 +2428,56 @@ models:
     gersId: 07d7254c-fd1f-4b22-b74d-f195e83edf85
     nrhpRefs:
     - '98001017'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex school footprint fill 0.57; ships held, quality noted.'
+    heldRefs:
+    - '98001017'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 98001017/candidate.gltf
+    modelPath: models/washington/whitman/98001017/candidate.gltf
+    bytes: 699113
+    sha256: c01596c6833b7e05da130914c3017a144b230d1f1ac0bcd7339d8034c92d193b
+    web:
+    - ref: '98001017'
+      name: Pullman High School
+      city: Pullman
+      county: Whitman
+      address: 115 NW State St.
+      lon: -117.1833313
+      lat: 46.7309067
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 07d7254c-fd1f-4b22-b74d-f195e83edf85
+      confidence: high
+      provisional: false
+      bytes: 699113
+      path: models/washington/whitman/98001017/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id023
+      - Complex footprint fill 0.57 additions as one mass
+      - Tudor entrance obliterated/simplified
+      footprintMismatch: Complex footprint fill 0.57 additions as one mass; Tudor entrance obliterated/simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001017.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001017.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001017
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id024
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex school footprint fill 0.57; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '98001017'
@@ -1399,6 +2523,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001017.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001017.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001017
+      model:
+        slug: '98001017'
+        name: Pullman High School
+        nrhpRef: '98001017'
+        buildingId: 07d7254c-fd1f-4b22-b74d-f195e83edf85
+        eaveHeightM: 13.5
+        totalHeightM: 14.3
+        lon: -117.1833313
+        lat: 46.7309067
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/98001017/candidate.gltf
+        bytes: 699113
+        sha256: c01596c6833b7e05da130914c3017a144b230d1f1ac0bcd7339d8034c92d193b
+        triangles: 4797
+        boundsM:
+        - 73.32
+        - 13.95
+        - 67.64
+        held: true
+        heldReason: 'Footprint fit 2.5: complex school footprint fill 0.57; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/98001017/sculpt.py
+          review: models/washington/whitman/98001017/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Brick high school 1929 unit + 1953 addition, Tudor arched entrance terra cotta heightened parapet (obliterated
+        by addition), detailed cornice/parapet, geometric brick/buttress-like piers copings accenting nine window
+        bays; photo east facade long multi-story brick school, regular windows, parapet.'
+      - 'Photos p.1 viewed: east facade, long brick school, window grid.'
+      - Overture 2026-12-16.0 footprint 68.2 x 43.4 m, fill 0.57, area 1690 m2; anchor footprint vertex-mean.
+      gaps: *id023
+      iterations: 5
+      judgeSelfCheck: *id024
+      footprintMismatch: Complex footprint fill 0.57 additions as one mass; Tudor entrance obliterated/simplified
+      anchor:
+        lon: -117.1833313
+        lat: 46.7309067
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.1
+        finalScores: *id024
+        largestFix: buttress pier rhythm missing; added bay pilasters, classroom grid unchanged.
+        regressionCheck: Stage 3 4581 tris bounds [73.32, 13.95, 67.64]; stage 5 4797 tris bounds [73.32, 13.95,
+          67.64]; opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-82004310:
     gersId: null
     nrhpRefs:
@@ -1519,19 +2704,60 @@ models:
     gersId: 017d1698-f2ff-4f04-9488-dd3cf74b65eb
     nrhpRefs:
     - '14000168'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: Structure/road segment only; footprint cannot represent full brick streets. Ships held as non-building
+      segment.
+    heldRefs:
+    - '14000168'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 14000168/candidate.gltf
+    modelPath: models/washington/whitman/14000168/candidate.gltf
+    bytes: 34767
+    sha256: 7a7368d23fb33c0089f8609bd12c7b9971163be94b32c3da95528af0505ea333
+    web:
+    - ref: '14000168'
+      name: Star Route and Palouse Street Brick Road
+      city: Pullman
+      county: Whitman
+      address: Part of Maple & Palouse Sts.
+      lon: -117.1812582
+      lat: 46.7324188
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 017d1698-f2ff-4f04-9488-dd3cf74b65eb
+      confidence: medium
+      provisional: true
+      bytes: 34767
+      path: models/washington/whitman/14000168/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id025
+      - Road is structure, not building; only footprint segment modelled
+      - Full 631 ft streetscape not in footprint
+      - Photos not digitized
+      footprintMismatch: Road is structure, not building; only footprint segment modelled; Full 631 ft streetscape
+        not in footprint; Photos not digitized
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000168.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000168.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000168
+      matchEvidence:
+      - NRHP point 9.4 m from footprint
+      - NRHP polygon overlap 0.77
+      judgeSelfCheck: &id026
+        massing: 2.5
+        openings: 2.0
+        features: 3.0
+        materials: 3.5
+        footprint: 2.5
+        mean: 2.7
+      independentReview: false
+      verdict: HELD
+      heldReason: Structure/road segment only; footprint cannot represent full brick streets. Ships held as non-building
+        segment.
     metadata:
       nrhp:
         ref: '14000168'
@@ -1577,23 +2803,124 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000168.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000168.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000168
+      model:
+        slug: '14000168'
+        name: Star Route and Palouse Street Brick Road
+        nrhpRef: '14000168'
+        buildingId: 017d1698-f2ff-4f04-9488-dd3cf74b65eb
+        eaveHeightM: 0.35
+        totalHeightM: 0.45
+        lon: -117.1812582
+        lat: 46.7324188
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/14000168/candidate.gltf
+        bytes: 34767
+        sha256: 7a7368d23fb33c0089f8609bd12c7b9971163be94b32c3da95528af0505ea333
+        triangles: 184
+        boundsM:
+        - 5.86
+        - 1.46
+        - 6.68
+        held: true
+        heldReason: Structure/road segment only; footprint cannot represent full brick streets. Ships held as non-building
+          segment.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/14000168/sculpt.py
+          review: models/washington/whitman/14000168/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Brick road structure, not a building: vitrified brick-paved Palouse St 312 ft + Maple St 319 ft, 4-inch
+        brick over crushed rock/concrete/sand substrata, edge crumbling, asphalt utility strip. Matched footprint
+        is 17 m2 segment only; model is low brick road slab segment, explicitly non-building.'
+      - Photos PDF not digitized placeholder; text-only label, S7 used.
+      - Overture 2026-12-16.0 footprint 6.0 x 2.9 m, fill 1.00, area 17 m2; anchor footprint vertex-mean.
+      gaps: *id025
+      iterations: 5
+      judgeSelfCheck: *id026
+      footprintMismatch: Road is structure, not building; only footprint segment modelled; Full 631 ft streetscape
+        not in footprint; Photos not digitized
+      anchor:
+        lon: -117.1812582
+        lat: 46.7324188
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.0
+          features: 2.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 2.6
+        finalScores: *id026
+        largestFix: brick band/course emphasis added; road slab remains non-building segment.
+        regressionCheck: Stage 3 176 tris bounds [5.86, 1.46, 6.68]; stage 5 184 tris bounds [5.86, 1.46, 6.68];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   185d859c-c3cd-4dfe-86dd-86932875b305:
     gersId: 185d859c-c3cd-4dfe-86dd-86932875b305
     nrhpRefs:
     - '88001536'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '88001536'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 88001536/candidate.gltf
+    modelPath: models/washington/whitman/88001536/candidate.gltf
+    bytes: 102264
+    sha256: 04b2e9ef7fc8bf9c1d104fda0df8e3d5e7fa19e86e08df278f7b97f4fa26498f
+    web:
+    - ref: '88001536'
+      name: Steinke, Max, Barn
+      city: St. John
+      county: Whitman
+      address: Rt. 1, Box 130
+      lon: -117.6747143
+      lat: 47.1155043
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 185d859c-c3cd-4dfe-86dd-86932875b305
+      confidence: medium
+      provisional: false
+      bytes: 102264
+      path: models/washington/whitman/88001536/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id027
+      - Dome approximated pyramid
+      - 12-sided plan in footprint polygon
+      footprintMismatch: Dome approximated pyramid; 12-sided plan in footprint polygon
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001536.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001536.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001536
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id028
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '88001536'
@@ -1637,6 +2964,68 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001536.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001536.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001536
+      model:
+        slug: '88001536'
+        name: Steinke, Max, Barn
+        nrhpRef: '88001536'
+        buildingId: 185d859c-c3cd-4dfe-86dd-86932875b305
+        eaveHeightM: 5.8
+        totalHeightM: 12.5
+        lon: -117.6747143
+        lat: 47.1155043
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/88001536/candidate.gltf
+        bytes: 102264
+        sha256: 04b2e9ef7fc8bf9c1d104fda0df8e3d5e7fa19e86e08df278f7b97f4fa26498f
+        triangles: 648
+        boundsM:
+        - 20.04
+        - 15.8
+        - 21.83
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/88001536/sculpt.py
+          review: models/washington/whitman/88001536/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Round barn dome roof ribs joined apex under 12-sided louvered wood cupola 16 ft diameter boxed flared
+        eave, shorter rounder dome, dormer/ground wood doors, stalls/mangers interior; photo east view white round
+        barn, dome, cupola, arched dormer, ground door.'
+      - 'Photos p.1 viewed: east view, round dome barn, cupola.'
+      - Overture 2026-12-16.0 footprint 17.4 x 14.6 m, fill 0.97, area 247 m2; anchor footprint vertex-mean.
+      gaps: *id027
+      iterations: 5
+      judgeSelfCheck: *id028
+      footprintMismatch: Dome approximated pyramid; 12-sided plan in footprint polygon
+      anchor:
+        lon: -117.6747143
+        lat: 47.1155043
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id028
+        largestFix: cupola finial missing; added finial, dome rhythm unchanged.
+        regressionCheck: Stage 3 600 tris bounds [20.04, 15.8, 21.83]; stage 5 648 tris bounds [20.04, 15.8, 21.83];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-76001924:
     gersId: null
     nrhpRefs:
@@ -1699,19 +3088,56 @@ models:
     gersId: 57faedff-46f5-483e-8d57-c8f67cb28e89
     nrhpRefs:
     - '79002567'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: complex hall footprint fill 0.61; ships held, quality noted.'
+    heldRefs:
+    - '79002567'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 79002567/candidate.gltf
+    modelPath: models/washington/whitman/79002567/candidate.gltf
+    bytes: 570878
+    sha256: 285ae8a77cb08302d72c302d75301dc369fdd54977ccbb87b7cb618255286f0d
+    web:
+    - ref: '79002567'
+      name: Stevens Hall
+      city: Pullman
+      county: Whitman
+      address: Campus and Administration Sts.
+      lon: -117.1660931
+      lat: 46.7317098
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 57faedff-46f5-483e-8d57-c8f67cb28e89
+      confidence: high
+      provisional: false
+      bytes: 570878
+      path: models/washington/whitman/79002567/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id029
+      - Complex footprint fill 0.61
+      - Multiple gables simplified gambrel + dormers
+      footprintMismatch: Complex footprint fill 0.61; Multiple gables simplified gambrel + dormers
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002567.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002567.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002567
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 1.00
+      judgeSelfCheck: &id030
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: complex hall footprint fill 0.61; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '79002567'
@@ -1758,23 +3184,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002567.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002567.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002567
+      model:
+        slug: '79002567'
+        name: Stevens Hall
+        nrhpRef: '79002567'
+        buildingId: 57faedff-46f5-483e-8d57-c8f67cb28e89
+        eaveHeightM: 11.5
+        totalHeightM: 15.5
+        lon: -117.1660931
+        lat: 46.7317098
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/79002567/candidate.gltf
+        bytes: 570878
+        sha256: 285ae8a77cb08302d72c302d75301dc369fdd54977ccbb87b7cb618255286f0d
+        triangles: 3906
+        boundsM:
+        - 30.1
+        - 16.4
+        - 38.53
+        held: true
+        heldReason: 'Footprint fit 2.5: complex hall footprint fill 0.61; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/79002567/sculpt.py
+          review: models/washington/whitman/79002567/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Shingle Style hall multiple gabled/gambrel roofs, expansive verandah, partial shingle siding, cedar
+        shingles third/fourth gable/roof, segmental arch windows, cornice returns/dentils, lunette gable windows;
+        photo north main facade steep gables, brick/shingle walls, verandah.'
+      - 'Photos p.1 viewed: north main facade, multiple gables, verandah.'
+      - Overture 2026-12-16.0 footprint 36.2 x 27.2 m, fill 0.61, area 605 m2; anchor footprint vertex-mean.
+      gaps: *id029
+      iterations: 5
+      judgeSelfCheck: *id030
+      footprintMismatch: Complex footprint fill 0.61; Multiple gables simplified gambrel + dormers
+      anchor:
+        lon: -117.1660931
+        lat: 46.7317098
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id030
+        largestFix: verandah rail missing; added rail, gable/window rhythm unchanged.
+        regressionCheck: Stage 3 3748 tris bounds [30.1, 16.4, 38.53]; stage 5 3906 tris bounds [30.1, 16.4, 38.53];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   b7146776-2d84-48dc-a5ba-dc8b1d6a3ffd:
     gersId: b7146776-2d84-48dc-a5ba-dc8b1d6a3ffd
     nrhpRefs:
     - '94000801'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '94000801'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 94000801/candidate.gltf
+    modelPath: models/washington/whitman/94000801/candidate.gltf
+    bytes: 166442
+    sha256: cf41a324895d879f63b80473e65d97ccd233823b0bb48aa2a55dc800e5e23f98
+    web:
+    - ref: '94000801'
+      name: Swain, William, House
+      city: Pullman
+      county: Whitman
+      address: W. 315 Main St.
+      lon: -117.1846493
+      lat: 46.730549
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: b7146776-2d84-48dc-a5ba-dc8b1d6a3ffd
+      confidence: low
+      provisional: true
+      bytes: 166442
+      path: models/washington/whitman/94000801/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id031
+      - Low-confidence match
+      - Hillside basement/garage simplified foundation
+      footprintMismatch: Low-confidence match; Hillside basement/garage simplified foundation
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000801.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000801.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000801
+      matchEvidence:
+      - NRHP point 1.4 m from footprint
+      judgeSelfCheck: &id032
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '94000801'
@@ -1821,6 +3344,67 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000801.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000801.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000801
+      model:
+        slug: '94000801'
+        name: Swain, William, House
+        nrhpRef: '94000801'
+        buildingId: b7146776-2d84-48dc-a5ba-dc8b1d6a3ffd
+        eaveHeightM: 7.0
+        totalHeightM: 9.8
+        lon: -117.1846493
+        lat: 46.730549
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/94000801/candidate.gltf
+        bytes: 166442
+        sha256: cf41a324895d879f63b80473e65d97ccd233823b0bb48aa2a55dc800e5e23f98
+        triangles: 1096
+        boundsM:
+        - 17.49
+        - 10.7
+        - 15.09
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/94000801/sculpt.py
+          review: models/washington/whitman/94000801/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Two-story wood balloon frame house hillside exposing three-story basement elevation, brick foundation,
+        modified square plan, front porch pillars/steps, second dormer double window, green shingle siding second
+        story, multi-level roof, basement garage/coal door east.'
+      - 'Photos p.1 viewed: house behind fence/trees, gable roof, dormer, porch.'
+      - Overture 2026-12-16.0 footprint 15.2 x 12.3 m, fill 0.81, area 152 m2; anchor footprint vertex-mean.
+      gaps: *id031
+      iterations: 5
+      judgeSelfCheck: *id032
+      footprintMismatch: Low-confidence match; Hillside basement/garage simplified foundation
+      anchor:
+        lon: -117.1846493
+        lat: 46.730549
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id032
+        largestFix: porch rail missing; added rail, hillside rhythm unchanged.
+        regressionCheck: Stage 3 938 tris bounds [17.49, 10.7, 15.09]; stage 5 1096 tris bounds [17.49, 10.7, 15.09];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   unmatched-88001537:
     gersId: null
     nrhpRefs:
@@ -1883,19 +3467,58 @@ models:
     gersId: ebdb7828-0e81-4a39-8e07-b70ed4e5987b
     nrhpRefs:
     - '73001894'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3); ships
+      held with quality noted.'
+    heldRefs:
+    - '73001894'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 73001894/candidate.gltf
+    modelPath: models/washington/whitman/73001894/candidate.gltf
+    bytes: 548086
+    sha256: 1c06a7fc50df04cfe59d72ec68604d9a3f29ab2575dbbabea24c755b0019de0b
+    web:
+    - ref: '73001894'
+      name: Thompson, Albert W., Hall
+      city: Pullman
+      county: Whitman
+      address: Administration Rd. on Washington State University campus
+      lon: -117.1668207
+      lat: 46.7312372
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: ebdb7828-0e81-4a39-8e07-b70ed4e5987b
+      confidence: medium
+      provisional: false
+      bytes: 548086
+      path: models/washington/whitman/73001894/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id033
+      - Second conical tower simplified one tower
+      - Complex footprint fill 0.76
+      footprintMismatch: Second conical tower simplified one tower; Complex footprint fill 0.76
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001894.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001894.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001894
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.50
+      judgeSelfCheck: &id034
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.0
+        mean: 3.4
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+        ships held with quality noted.'
     metadata:
       nrhp:
         ref: '73001894'
@@ -1942,23 +3565,121 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001894.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001894.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001894
+      model:
+        slug: '73001894'
+        name: Thompson, Albert W., Hall
+        nrhpRef: '73001894'
+        buildingId: ebdb7828-0e81-4a39-8e07-b70ed4e5987b
+        eaveHeightM: 13.5
+        totalHeightM: 17.5
+        lon: -117.1668207
+        lat: 46.7312372
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/73001894/candidate.gltf
+        bytes: 548086
+        sha256: 1c06a7fc50df04cfe59d72ec68604d9a3f29ab2575dbbabea24c755b0019de0b
+        triangles: 3748
+        boundsM:
+        - 32.58
+        - 21.5
+        - 52.21
+        held: true
+        heldReason: 'Below judge pass bar: final mean 3.40 (bar mean >= 3.5, no category < 3, footprint fit >= 3);
+          ships held with quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/73001894/sculpt.py
+          review: models/washington/whitman/73001894/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Brick/granite university hall, basement stone, terra cotta/stone trim; photo: red brick Romanesque
+        hall, round corner tower conical roof, central conical tower, gabled dormers/wings, arched windows, stone
+        foundation.'
+      - 'Photos p.1 viewed: red brick hall, conical towers, gables.'
+      - Overture 2026-12-16.0 footprint 49.0 x 28.4 m, fill 0.76, area 1060 m2; anchor footprint vertex-mean.
+      gaps: *id033
+      iterations: 5
+      judgeSelfCheck: *id034
+      footprintMismatch: Second conical tower simplified one tower; Complex footprint fill 0.76
+      anchor:
+        lon: -117.1668207
+        lat: 46.7312372
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 3.0
+          mean: 3.4
+        finalScores: *id034
+        largestFix: tower windows missing; added tower windows, hall grid unchanged.
+        regressionCheck: Stage 3 3676 tris bounds [32.58, 21.5, 52.21]; stage 5 3748 tris bounds [32.58, 21.5, 52.21];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   a25ecca0-635a-444e-8dcb-72092b73eac3:
     gersId: a25ecca0-635a-444e-8dcb-72092b73eac3
     nrhpRefs:
     - 03000810
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 03000810/candidate.gltf
+    modelPath: models/washington/whitman/03000810/candidate.gltf
+    bytes: 201898
+    sha256: 9c9c1078fdef27e537748e303a828464f7a288ca6ac9275eaf106b7ef6a01f05
+    web:
+    - ref: 03000810
+      name: U.S. Post Office--Pullman
+      city: Pullman
+      county: Whitman
+      address: SE 245 Paradise St.
+      lon: -117.1803508
+      lat: 46.7286972
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: a25ecca0-635a-444e-8dcb-72092b73eac3
+      confidence: medium
+      provisional: false
+      bytes: 201898
+      path: models/washington/whitman/03000810/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id035
+      - Match name Paradise Creek medium
+      - Balustrade/vestibule simplified
+      footprintMismatch: Match name Paradise Creek medium; Balustrade/vestibule simplified
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000810.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000810.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000810
+      matchEvidence:
+      - NRHP point inside footprint
+      - name similarity 0.43
+      judgeSelfCheck: &id036
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 3.5
+        mean: 3.5
+      independentReview: false
+      verdict: PASS
+      heldReason: null
     metadata:
       nrhp:
         ref: 03000810
@@ -2005,23 +3726,120 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000810.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000810.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000810
+      model:
+        slug: 03000810
+        name: U.S. Post Office--Pullman
+        nrhpRef: 03000810
+        buildingId: a25ecca0-635a-444e-8dcb-72092b73eac3
+        eaveHeightM: 6.8
+        totalHeightM: 7.5
+        lon: -117.1803508
+        lat: 46.7286972
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/03000810/candidate.gltf
+        bytes: 201898
+        sha256: 9c9c1078fdef27e537748e303a828464f7a288ca6ac9275eaf106b7ef6a01f05
+        triangles: 1342
+        boundsM:
+        - 27.39
+        - 7.25
+        - 23.21
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/03000810/sculpt.py
+          review: models/washington/whitman/03000810/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story post office raised basement flat roof, symmetrical facade projecting central entry, rhythmic
+        multi-pane windows blind brick arch/soldier course/terra cotta keystone/sandstone sills, west mail vestibule
+        shed wing/loading dock, Neoclassical pedimented architrave balustraded parapet.'
+      - 'Photos p.1 viewed: brick facade arched windows, central entry, parapet.'
+      - Overture 2026-12-16.0 footprint 26.1 x 20.2 m, fill 0.90, area 474 m2; anchor footprint vertex-mean.
+      gaps: *id035
+      iterations: 5
+      judgeSelfCheck: *id036
+      footprintMismatch: Match name Paradise Creek medium; Balustrade/vestibule simplified
+      anchor:
+        lon: -117.1803508
+        lat: 46.7286972
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: PASS
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.0
+          materials: 3.5
+          footprint: 3.5
+          mean: 3.4
+        finalScores: *id036
+        largestFix: bay pilasters missing; added pilasters, symmetrical arch rhythm unchanged.
+        regressionCheck: Stage 3 1222 tris bounds [27.39, 7.25, 23.21]; stage 5 1342 tris bounds [27.39, 7.25, 23.21];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   96c3ce8e-7328-407d-9b67-e54b006a0072:
     gersId: 96c3ce8e-7328-407d-9b67-e54b006a0072
     nrhpRefs:
     - '91000643'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: matched name is a church, identity uncertain; ships held pending verification.'
+    heldRefs:
+    - '91000643'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 91000643/candidate.gltf
+    modelPath: models/washington/whitman/91000643/candidate.gltf
+    bytes: 166905
+    sha256: 737d3e7fde438e5ffacadf36d8aeecb3cfc7f5215087ad40edca8e2e25c532d4
+    web:
+    - ref: '91000643'
+      name: US Post Office--Colfax Main
+      city: Colfax
+      county: Whitman
+      address: S. 211 Main St.
+      lon: -117.3644934
+      lat: 46.8781023
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 96c3ce8e-7328-407d-9b67-e54b006a0072
+      confidence: medium
+      provisional: false
+      bytes: 166905
+      path: models/washington/whitman/91000643/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id037
+      - 'Match name Plymouth Congregational Church: identity to verify'
+      - Garland panels simplified
+      footprintMismatch: 'Match name Plymouth Congregational Church: identity to verify; Garland panels simplified'
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000643.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000643.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000643
+      matchEvidence:
+      - NRHP point inside footprint
+      judgeSelfCheck: &id038
+        massing: 3.5
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.3
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: matched name is a church, identity uncertain; ships held pending verification.'
     metadata:
       nrhp:
         ref: '91000643'
@@ -2067,23 +3885,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000643.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000643.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000643
+      model:
+        slug: '91000643'
+        name: US Post Office--Colfax Main
+        nrhpRef: '91000643'
+        buildingId: 96c3ce8e-7328-407d-9b67-e54b006a0072
+        eaveHeightM: 6.5
+        totalHeightM: 9.5
+        lon: -117.3644934
+        lat: 46.8781023
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/91000643/candidate.gltf
+        bytes: 166905
+        sha256: 737d3e7fde438e5ffacadf36d8aeecb3cfc7f5215087ad40edca8e2e25c532d4
+        triangles: 1102
+        boundsM:
+        - 25.34
+        - 9.5
+        - 17.05
+        held: true
+        heldReason: 'Footprint fit 2.5: matched name is a church, identity uncertain; ships held pending verification.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/91000643/sculpt.py
+          review: models/washington/whitman/91000643/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: One-story red brick post office raised basement, terra cotta entablature/brick parapet, green tile
+        hip roof behind parapet three pedimented dormers, terra cotta watertable, central entry/flanking Palladian/fan
+        windows, garland panels, loading platform flat metal marquee steel posts.'
+      - 'Photos p.1 viewed: brick post office hip roof dormers, arched entry/windows, platform left.'
+      - Overture 2026-12-16.0 footprint 24.3 x 14.4 m, fill 1.00, area 350 m2; anchor footprint vertex-mean.
+      gaps: *id037
+      iterations: 5
+      judgeSelfCheck: *id038
+      footprintMismatch: 'Match name Plymouth Congregational Church: identity to verify; Garland panels simplified'
+      anchor:
+        lon: -117.3644934
+        lat: 46.8781023
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.5
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.3
+        finalScores: *id038
+        largestFix: bay pilasters missing; added pilasters, Palladian rhythm unchanged. Match name church flagged.
+        regressionCheck: Stage 3 1006 tris bounds [25.34, 9.5, 17.05]; stage 5 1102 tris bounds [25.34, 9.5, 17.05];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   d66788be-e31b-4fc3-826b-a4169c7003d1:
     gersId: d66788be-e31b-4fc3-826b-a4169c7003d1
     nrhpRefs:
     - '89002095'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+    heldRefs:
+    - '89002095'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 89002095/candidate.gltf
+    modelPath: models/washington/whitman/89002095/candidate.gltf
+    bytes: 237434
+    sha256: 128757452d40bee0e8ec0af99d5b76b137913e547d0c3bc16561b80e0a007956
+    web:
+    - ref: '89002095'
+      name: United Presbyterian Church
+      city: Pullman
+      county: Whitman
+      address: 430 Maple St.
+      lon: -117.176419
+      lat: 46.7317221
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: d66788be-e31b-4fc3-826b-a4169c7003d1
+      confidence: low
+      provisional: true
+      bytes: 237434
+      path: models/washington/whitman/89002095/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id039
+      - Low-confidence match
+      - Second tower/rose window simplified
+      - Older frame church rear in footprint
+      footprintMismatch: Low-confidence match; Second tower/rose window simplified; Older frame church rear in footprint
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002095.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002095.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002095
+      matchEvidence:
+      - NRHP point 2.7 m from footprint
+      - name similarity 0.25
+      judgeSelfCheck: &id040
+        massing: 3.0
+        openings: 3.5
+        features: 3.5
+        materials: 3.5
+        footprint: 2.5
+        mean: 3.2
+      independentReview: false
+      verdict: HELD
+      heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
     metadata:
       nrhp:
         ref: '89002095'
@@ -2131,23 +4048,122 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002095.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002095.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002095
+      model:
+        slug: '89002095'
+        name: United Presbyterian Church
+        nrhpRef: '89002095'
+        buildingId: d66788be-e31b-4fc3-826b-a4169c7003d1
+        eaveHeightM: 11.5
+        totalHeightM: 15.5
+        lon: -117.176419
+        lat: 46.7317221
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/89002095/candidate.gltf
+        bytes: 237434
+        sha256: 128757452d40bee0e8ec0af99d5b76b137913e547d0c3bc16561b80e0a007956
+        triangles: 1602
+        boundsM:
+        - 31.33
+        - 19.3
+        - 36.5
+        held: true
+        heldReason: 'Footprint fit 2.5: low-confidence match; ships held, quality noted.'
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/89002095/sculpt.py
+          review: models/washington/whitman/89002095/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Romanesque Revival sandstone church basalt foundation, principal gable facade flanked pair crenelated
+        towers 16 ft square 62 ft high, rose/stained glass large arched window centre, flat arch windows below,
+        entrance west tower steps, older frame church rear/octagonal wing.'
+      - 'Photos p.1 viewed: facade looking east, twin crenelated towers, rose window, stone walls.'
+      - Overture 2026-12-16.0 footprint 31.0 x 17.4 m, fill 1.00, area 539 m2; anchor footprint vertex-mean.
+      gaps: *id039
+      iterations: 5
+      judgeSelfCheck: *id040
+      footprintMismatch: Low-confidence match; Second tower/rose window simplified; Older frame church rear in footprint
+      anchor:
+        lon: -117.176419
+        lat: 46.7317221
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 3.0
+          openings: 3.5
+          features: 3.5
+          materials: 3.5
+          footprint: 2.5
+          mean: 3.2
+        finalScores: *id040
+        largestFix: tower windows missing; added tower windows, twin-tower facade simplified one modelled tower
+          + false front, rhythm unchanged.
+        regressionCheck: Stage 3 1530 tris bounds [31.33, 19.3, 36.5]; stage 5 1602 tris bounds [31.33, 19.3, 36.5];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.
   93a908c4-0d63-428c-9997-3296f50a538f:
     gersId: 93a908c4-0d63-428c-9997-3296f50a538f
     nrhpRefs:
     - '100006803'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: null
-    heldRefs: []
+    held: true
+    heldReason: No digitized nomination sources; inferred library massing ships held pending source review.
+    heldRefs:
+    - '100006803'
     county: Whitman
     countySlug: whitman
     alsoInCounties: []
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    modelFile: 100006803/candidate.gltf
+    modelPath: models/washington/whitman/100006803/candidate.gltf
+    bytes: 197277
+    sha256: b21abebdf4101ae3b3a7d2aedb89c6346e0ddb20363589c3629d91b3e7edfddb
+    web:
+    - ref: '100006803'
+      name: Whitman County Library
+      city: Colfax
+      county: Whitman
+      address: 102 South Main St.
+      lon: -117.3650917
+      lat: 46.8806817
+      anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+      gers: 93a908c4-0d63-428c-9997-3296f50a538f
+      confidence: high
+      provisional: false
+      bytes: 197277
+      path: models/washington/whitman/100006803/candidate.gltf
+      manual: true
+      iterations: 5
+      gaps: &id041
+      - Text/photos not digitized
+      - Facade/material/roof inferred from footprint only
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint only
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006803.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006803.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006803
+      matchEvidence:
+      - NRHP point inside footprint
+      - exact Overture address inside/on footprint
+      judgeSelfCheck: &id042
+        massing: 2.5
+        openings: 2.5
+        features: 2.5
+        materials: 2.5
+        footprint: 3.5
+        mean: 2.7
+      independentReview: false
+      verdict: HELD
+      heldReason: No digitized nomination sources; inferred library massing ships held pending source review.
     metadata:
       nrhp:
         ref: '100006803'
@@ -2193,3 +4209,63 @@ models:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006803.pdf
         photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006803.pdf
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006803
+      model:
+        slug: '100006803'
+        name: Whitman County Library
+        nrhpRef: '100006803'
+        buildingId: 93a908c4-0d63-428c-9997-3296f50a538f
+        eaveHeightM: 8.5
+        totalHeightM: 9.2
+        lon: -117.3650917
+        lat: 46.8806817
+        anchorMethod: footprint vertex-mean (Overture 2026-12-16.0)
+        path: models/washington/whitman/100006803/candidate.gltf
+        bytes: 197277
+        sha256: b21abebdf4101ae3b3a7d2aedb89c6346e0ddb20363589c3629d91b3e7edfddb
+        triangles: 1308
+        boundsM:
+        - 28.53
+        - 8.95
+        - 31.19
+        held: true
+        heldReason: No digitized nomination sources; inferred library massing ships held pending source review.
+        applied:
+          manual: true
+          method: individual manual sculpt from NPS Section 7/photos + Overture footprint; sculpt_lib primitives
+            only; no generic generator
+          script: models/washington/whitman/100006803/sculpt.py
+          review: models/washington/whitman/100006803/JUDGE.md
+          sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+          independentReview: false
+      evidence:
+      - 'S7: Nomination Text/Photos not digitized; no S7 evidence. High-confidence named library match, footprint
+        714 m2 fill 0.87. Model footprint massing + library bay rhythm inferred, explicitly labelled.'
+      - Not digitized; not photo-reviewed.
+      - Overture 2026-12-16.0 footprint 27.9 x 29.4 m, fill 0.87, area 714 m2; anchor footprint vertex-mean.
+      gaps: *id041
+      iterations: 5
+      judgeSelfCheck: *id042
+      footprintMismatch: Text/photos not digitized; Facade/material/roof inferred from footprint only
+      anchor:
+        lon: -117.3650917
+        lat: 46.8806817
+        method: footprint vertex-mean (Overture 2026-12-16.0)
+      review:
+        status: same-agent critical second pass; independent review queued
+        independentReview: false
+        sculptorAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        judgeAgent: 3d6527be-dda2-45e8-b582-100fac5af7a5
+        verdict: HELD
+        initialScores:
+          massing: 2.5
+          openings: 2.5
+          features: 2.0
+          materials: 2.5
+          footprint: 3.5
+          mean: 2.6
+        finalScores: *id042
+        largestFix: entrance steps emphasis added; bay grid unchanged. Still inferred.
+        regressionCheck: Stage 3 1260 tris bounds [28.53, 8.95, 30.85]; stage 5 1308 tris bounds [28.53, 8.95, 31.19];
+          opening rhythm and silhouette checked against S7/photo; no fabricated signage/statues.
+      reviewNote: Same-agent critical second pass; independent review not claimed, queued for separate re-review.

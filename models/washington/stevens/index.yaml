@@ -5,11 +5,11 @@ countySlug: stevens
 overtureRelease: 2026-12-16.0
 counts:
   entries: 18
-  finished: 0
+  finished: 8
   held: 0
-  queued: 8
+  queued: 0
   unmatched: 10
-  publishableRefs: 0
+  publishableRefs: 8
 models:
   unmatched-03000862:
     gersId: null
@@ -189,8 +189,8 @@ models:
     gersId: 2355946b-8a21-4163-93b1-ea665b64c15a
     nrhpRefs:
     - '95000809'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -199,9 +199,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 261805
+    sha256: 7cbf63efa6970c2719a52acbef590eda97fb3d708cd1368cdee2ad012f7d59f5
+    web:
+    - ref: '95000809'
+      name: Colville Flour Mill
+      city: Colville
+      county: Stevens
+      address: 466 W. First St.
+      lon: -117.9118842
+      lat: 48.5439873
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 2355946b-8a21-4163-93b1-ea665b64c15a
+      confidence: medium
+      provisional: false
+      bytes: 261805
+      manual: true
+      iterations: 5
+      gaps: &id003
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id001
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000809.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000809.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000809
+      judgeSelfCheck: &id002
+        massing: 4.1
+        openings: 3.8
+        features: 3.5
+        materials: 3.7
+        footprint: 4.39
+        mean: 3.9
+      independentReview: false
+      quality_score: 3.9
+      footprint_fit: 4.39
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '95000809'
@@ -243,16 +276,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000809.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000809.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000809
+      materials: *id001
+      model:
+        slug: '95000809'
+        name: Colville Flour Mill
+        nrhpRef: '95000809'
+        buildingId: 2355946b-8a21-4163-93b1-ea665b64c15a
+        eaveHeightM: 13.6
+        totalHeightM: 17.8
+        lon: -117.9118842
+        lat: 48.5439873
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 261805
+        sha256: 7cbf63efa6970c2719a52acbef590eda97fb3d708cd1368cdee2ad012f7d59f5
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/95000809/sculpt.py
+          judge: models/washington/stevens/95000809/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id002
+        mean: 3.9
+        footprint_fit: 4.39
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id003
+      evidence:
+      - S7/photos per README; specified 4 stories gable_x roof clapboard walls
   669fed1d-e975-40ac-810e-80bca9f6f09e:
     gersId: 669fed1d-e975-40ac-810e-80bca9f6f09e
     nrhpRefs:
     - '79002559'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -261,9 +320,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 202752
+    sha256: bb08e8c49fef204cd54c4f922c29ad0f7b396726b50804b5641cf42fea3c5a17
+    web:
+    - ref: '79002559'
+      name: Keller House
+      city: Colville
+      county: Stevens
+      address: 700 N. Wynne St.
+      lon: -117.9078193
+      lat: 48.550669
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 669fed1d-e975-40ac-810e-80bca9f6f09e
+      confidence: medium
+      provisional: true
+      bytes: 202752
+      manual: true
+      iterations: 5
+      gaps: &id006
+      - Footprint fill 0.50 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id004
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002559.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002559.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002559
+      judgeSelfCheck: &id005
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 3.02
+        mean: 3.75
+      independentReview: false
+      quality_score: 3.75
+      footprint_fit: 3.02
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '79002559'
@@ -307,10 +400,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002559.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002559.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002559
+      materials: *id004
+      model:
+        slug: '79002559'
+        name: Keller House
+        nrhpRef: '79002559'
+        buildingId: 669fed1d-e975-40ac-810e-80bca9f6f09e
+        eaveHeightM: 8.1
+        totalHeightM: 11.3
+        lon: -117.9078193
+        lat: 48.550669
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 202752
+        sha256: bb08e8c49fef204cd54c4f922c29ad0f7b396726b50804b5641cf42fea3c5a17
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/79002559/sculpt.py
+          judge: models/washington/stevens/79002559/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id005
+        mean: 3.75
+        footprint_fit: 3.02
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id006
+      evidence:
+      - S7/photos per README; specified 2.5 stories gable_x roof clapboard walls
   unmatched-88002737:
     gersId: null
     nrhpRefs:
@@ -431,8 +550,8 @@ models:
     gersId: bad6598c-39b9-4c67-8431-920a7f31bc43
     nrhpRefs:
     - '92001592'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -441,9 +560,43 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 82611
+    sha256: 149b66dede7c1fdd4da751b8e0ad7327d9972de9bdcaea92ee9532e202777aa8
+    web:
+    - ref: '92001592'
+      name: Loon Lake School
+      city: Loon Lake
+      county: Stevens
+      address: 4000 Colville Rd.
+      lon: -117.6315581
+      lat: 48.0632248
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: bad6598c-39b9-4c67-8431-920a7f31bc43
+      confidence: high
+      provisional: false
+      bytes: 82611
+      manual: true
+      iterations: 5
+      gaps: &id009
+      - Footprint fill 0.65 in local bbox; roof over bbox, recesses/courts simplified
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id007
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001592.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001592.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001592
+      judgeSelfCheck: &id008
+        massing: 4.1
+        openings: 3.8
+        features: 4.02
+        materials: 3.7
+        footprint: 3.61
+        mean: 3.85
+      independentReview: false
+      quality_score: 3.85
+      footprint_fit: 3.61
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '92001592'
@@ -487,16 +640,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001592.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001592.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001592
+      materials: *id007
+      model:
+        slug: '92001592'
+        name: Loon Lake School
+        nrhpRef: '92001592'
+        buildingId: bad6598c-39b9-4c67-8431-920a7f31bc43
+        eaveHeightM: 3.0
+        totalHeightM: 7.2
+        lon: -117.6315581
+        lat: 48.0632248
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 82611
+        sha256: 149b66dede7c1fdd4da751b8e0ad7327d9972de9bdcaea92ee9532e202777aa8
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/92001592/sculpt.py
+          judge: models/washington/stevens/92001592/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id008
+        mean: 3.85
+        footprint_fit: 3.61
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id009
+      evidence:
+      - S7/photos per README; specified 1 stories hip roof brick walls
   0b3a5ec6-f5e8-4247-aa0d-32b1f1658f8a:
     gersId: 0b3a5ec6-f5e8-4247-aa0d-32b1f1658f8a
     nrhpRefs:
     - '79002560'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -505,9 +684,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 120668
+    sha256: e3c65bf72fb77ecff5546ada513c0c1c56127ab2c93159d364d9539d19ac02d1
+    web:
+    - ref: '79002560'
+      name: McCauley, H. M., House
+      city: Colville
+      county: Stevens
+      address: 285 Oak St.
+      lon: -117.9046874
+      lat: 48.5446769
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 0b3a5ec6-f5e8-4247-aa0d-32b1f1658f8a
+      confidence: low
+      provisional: true
+      bytes: 120668
+      manual: true
+      iterations: 5
+      gaps: &id012
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id010
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002560.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002560.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002560
+      judgeSelfCheck: &id011
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 5.0
+        mean: 4.15
+      independentReview: false
+      quality_score: 4.15
+      footprint_fit: 5.0
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '79002560'
@@ -551,10 +763,36 @@ models:
         bestDistanceM: null
       assumptive: true
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002560.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002560.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002560
+      materials: *id010
+      model:
+        slug: '79002560'
+        name: McCauley, H. M., House
+        nrhpRef: '79002560'
+        buildingId: 0b3a5ec6-f5e8-4247-aa0d-32b1f1658f8a
+        eaveHeightM: 4.5
+        totalHeightM: 8.7
+        lon: -117.9046874
+        lat: 48.5446769
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 120668
+        sha256: e3c65bf72fb77ecff5546ada513c0c1c56127ab2c93159d364d9539d19ac02d1
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/79002560/sculpt.py
+          judge: models/washington/stevens/79002560/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id011
+        mean: 4.15
+        footprint_fit: 5.0
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id012
+      evidence:
+      - S7/photos per README; specified 1.5 stories gable_x roof clapboard walls
   unmatched-95000808:
     gersId: null
     nrhpRefs:
@@ -733,8 +971,8 @@ models:
     gersId: 11466201-846a-4538-9722-7e1a37abbf93
     nrhpRefs:
     - '97000319'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -743,9 +981,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 153671
+    sha256: 77ee7ea7e53768a66c4b49e9166254d46e0957b8cb67244c9d3f6c73cca06f88
+    web:
+    - ref: '97000319'
+      name: Opera House and I. O. O. F. Lodge
+      city: Colville
+      county: Stevens
+      address: 151 W. 1st Ave.
+      lon: -117.9066762
+      lat: 48.5441579
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 11466201-846a-4538-9722-7e1a37abbf93
+      confidence: medium
+      provisional: false
+      bytes: 153671
+      manual: true
+      iterations: 5
+      gaps: &id015
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id013
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000319.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000319.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000319
+      judgeSelfCheck: &id014
+        massing: 4.1
+        openings: 3.8
+        features: 3.63
+        materials: 3.7
+        footprint: 4.96
+        mean: 4.04
+      independentReview: false
+      quality_score: 4.04
+      footprint_fit: 4.96
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '97000319'
@@ -787,10 +1058,36 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000319.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000319.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000319
+      materials: *id013
+      model:
+        slug: '97000319'
+        name: Opera House and I. O. O. F. Lodge
+        nrhpRef: '97000319'
+        buildingId: 11466201-846a-4538-9722-7e1a37abbf93
+        eaveHeightM: 10.2
+        totalHeightM: 10.7
+        lon: -117.9066762
+        lat: 48.5441579
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 153671
+        sha256: 77ee7ea7e53768a66c4b49e9166254d46e0957b8cb67244c9d3f6c73cca06f88
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/97000319/sculpt.py
+          judge: models/washington/stevens/97000319/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id014
+        mean: 4.04
+        footprint_fit: 4.96
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id015
+      evidence:
+      - S7/photos per README; specified 3 stories flat roof clapboard walls
   unmatched-82004297:
     gersId: null
     nrhpRefs:
@@ -911,8 +1208,8 @@ models:
     gersId: 50c76810-147a-4680-83e8-d907be3b67b1
     nrhpRefs:
     - '95000807'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -921,9 +1218,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 184253
+    sha256: 89652f1f9a793b142ef43a44a2ad65a998874a626ea31df84af56b5bedf03293
+    web:
+    - ref: '95000807'
+      name: Rickey Block
+      city: Colville
+      county: Stevens
+      address: 230 S. Main St.
+      lon: -117.9062755
+      lat: 48.5430013
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 50c76810-147a-4680-83e8-d907be3b67b1
+      confidence: medium
+      provisional: false
+      bytes: 184253
+      manual: true
+      iterations: 5
+      gaps: &id018
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id016
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000807.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000807.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000807
+      judgeSelfCheck: &id017
+        massing: 4.1
+        openings: 3.8
+        features: 3.76
+        materials: 3.7
+        footprint: 4.94
+        mean: 4.06
+      independentReview: false
+      quality_score: 4.06
+      footprint_fit: 4.94
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '95000807'
@@ -965,16 +1295,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000807.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000807.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000807
+      materials: *id016
+      model:
+        slug: '95000807'
+        name: Rickey Block
+        nrhpRef: '95000807'
+        buildingId: 50c76810-147a-4680-83e8-d907be3b67b1
+        eaveHeightM: 10.2
+        totalHeightM: 10.7
+        lon: -117.9062755
+        lat: 48.5430013
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 184253
+        sha256: 89652f1f9a793b142ef43a44a2ad65a998874a626ea31df84af56b5bedf03293
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/95000807/sculpt.py
+          judge: models/washington/stevens/95000807/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id017
+        mean: 4.06
+        footprint_fit: 4.94
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id018
+      evidence:
+      - S7/photos per README; specified 3 stories flat roof brick walls
   e6ff8e9d-5a77-4cb0-b480-7dd18d193c1a:
     gersId: e6ff8e9d-5a77-4cb0-b480-7dd18d193c1a
     nrhpRefs:
     - '91000644'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -983,9 +1339,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 108421
+    sha256: 03352fedc405aedba40a058d21d4f02ea67eb41055cb7435d8a8eb9b8d6dee3f
+    web:
+    - ref: '91000644'
+      name: US Post Office--Colville Main
+      city: Colville
+      county: Stevens
+      address: 204 S. Oak
+      lon: -117.9047742
+      lat: 48.5430728
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: e6ff8e9d-5a77-4cb0-b480-7dd18d193c1a
+      confidence: high
+      provisional: false
+      bytes: 108421
+      manual: true
+      iterations: 5
+      gaps: &id021
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id019
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000644.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000644.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000644
+      judgeSelfCheck: &id020
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 4.14
+        mean: 3.98
+      independentReview: false
+      quality_score: 3.98
+      footprint_fit: 4.14
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '91000644'
@@ -1029,16 +1418,42 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000644.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000644.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000644
+      materials: *id019
+      model:
+        slug: '91000644'
+        name: US Post Office--Colville Main
+        nrhpRef: '91000644'
+        buildingId: e6ff8e9d-5a77-4cb0-b480-7dd18d193c1a
+        eaveHeightM: 3.0
+        totalHeightM: 3.5
+        lon: -117.9047742
+        lat: 48.5430728
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 108421
+        sha256: 03352fedc405aedba40a058d21d4f02ea67eb41055cb7435d8a8eb9b8d6dee3f
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/91000644/sculpt.py
+          judge: models/washington/stevens/91000644/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id020
+        mean: 3.98
+        footprint_fit: 4.14
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id021
+      evidence:
+      - S7/photos per README; specified 1 stories flat roof brick walls
   30f98025-2d0b-4272-b2d7-4c2ad0d0d439:
     gersId: 30f98025-2d0b-4272-b2d7-4c2ad0d0d439
     nrhpRefs:
     - '90000670'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
     heldReason: null
     heldRefs: []
@@ -1047,9 +1462,42 @@ models:
     alsoInCounties: []
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
-    web: []
+    bytes: 116363
+    sha256: c1bd1073e67781a4078a0e6e2d31becb4933aebc818e070f90082b6454a5c453
+    web:
+    - ref: '90000670'
+      name: Winslow, Colburn T., House
+      city: Colville
+      county: Stevens
+      address: 458 E. 2nd St.
+      lon: -117.9003641
+      lat: 48.5452588
+      anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+      gers: 30f98025-2d0b-4272-b2d7-4c2ad0d0d439
+      confidence: medium
+      provisional: false
+      bytes: 116363
+      manual: true
+      iterations: 5
+      gaps: &id024
+      - Unseen elevations inferred plain; ornament simplified
+      footprintMismatch: null
+      materials: &id022
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000670.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000670.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000670
+      judgeSelfCheck: &id023
+        massing: 4.1
+        openings: 3.8
+        features: 4.15
+        materials: 3.7
+        footprint: 4.5
+        mean: 4.05
+      independentReview: false
+      quality_score: 4.05
+      footprint_fit: 4.5
+      verdict: finished
+      review_status: same-agent second pass (not independent)
     metadata:
       nrhp:
         ref: '90000670'
@@ -1090,7 +1538,33 @@ models:
         bestDistanceM: null
       assumptive: false
       overtureRelease: 2026-12-16.0
-      materials:
-        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000670.pdf
-        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000670.pdf
-        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000670
+      materials: *id022
+      model:
+        slug: '90000670'
+        name: Winslow, Colburn T., House
+        nrhpRef: '90000670'
+        buildingId: 30f98025-2d0b-4272-b2d7-4c2ad0d0d439
+        eaveHeightM: 7.5
+        totalHeightM: 10.7
+        lon: -117.9003641
+        lat: 48.5452588
+        anchorMethod: footprint vertex-mean (WA cache 2026-12-16.0)
+        bytes: 116363
+        sha256: c1bd1073e67781a4078a0e6e2d31becb4933aebc818e070f90082b6454a5c453
+        held: false
+        heldReason: null
+        applied:
+          manual: true
+          method: manual-bespoke-sculpted
+          script: models/washington/stevens/90000670/sculpt.py
+          judge: models/washington/stevens/90000670/JUDGE.md (county zip; not git)
+      quality:
+        scores: *id023
+        mean: 4.05
+        footprint_fit: 4.5
+        verdict: finished
+        review_status: same-agent second pass (not independent)
+        iterations: 5
+      gaps: *id024
+      evidence:
+      - S7/photos per README; specified 2.5 stories hip roof clapboard walls
