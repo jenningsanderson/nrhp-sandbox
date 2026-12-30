@@ -3,8 +3,8 @@
 
 Montana and Washington scripts root their model in a footprint read from
 .cache-nrhp-match/, which isn't in git. ensure() fills in whatever is
-missing: first from models/model-anchors.json (in git, the footprints the
-models were sculpted from), then from Overture's public S3 bucket. Oregon
+missing: first from the county index.yaml `anchor:` records (in git, the
+footprints the models were sculpted from), then Overture's public S3 bucket. Oregon
 needs no cache; its footprints are in conflation/oregon/queue.json.
 
 build-state-parquet and the shared helpers in manual/ call this. To fill a
@@ -65,11 +65,15 @@ def _fetch(gers, points, pinned):
              "num_floors": r["num_floors"]} for r in table.to_pylist()]
 
 
-def _archived(gers):
-    path = ROOT / "models/model-anchors.json"
-    anchors = json.loads(path.read_text())["anchors"] if path.exists() else {}
-    return [{"id": g, "geometry_wkb_hex": anchors[g]["footprintWkbHex"]}
-            for g in sorted(gers) if (anchors.get(g) or {}).get("footprintWkbHex")]
+def _archived(state, gers):
+    """Footprint WKB from county index.yaml anchor records."""
+    out = []
+    for index in sorted((ROOT / "models" / state).glob("*/index.yaml")):
+        models = (yaml.load(index.read_text(), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}).get("models") or {}
+        for g in sorted(set(gers) & set(models)):
+            wkb = (models[g].get("anchor") or {}).get("footprintWkbHex")
+            if wkb: out.append({"id": g, "geometry_wkb_hex": wkb})
+    return out
 
 
 def ensure(state, gers=None):
@@ -86,7 +90,7 @@ def ensure(state, gers=None):
     missing = ({gers} if gers else set(wanted)) - have
     if not missing:
         return
-    found = _archived(missing)
+    found = _archived(state, missing)
     left = missing - {b["id"] for b in found}
     if left:
         near = [wanted.get(g) for g in left]

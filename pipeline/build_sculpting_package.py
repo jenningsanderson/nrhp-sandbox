@@ -237,19 +237,38 @@ def parse_largest_fix(judge: str) -> str:
     m = re.search(r"Largest discrepancy:\s*(.+?)(?:\n- |\n\n|\Z)", judge, re.S)
     return re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
 
-def footprint_local(gers: str):
-    """Footprint ring in local metres about sculpt origin, from anchor registry."""
-    reg_path = REPO / "models" / "model-anchors.json"
-    if not gers or not reg_path.exists():
-        return None, None
-    entry = json.loads(reg_path.read_text()).get("anchors", {}).get(gers)
-    if not entry or not entry.get("footprintWkbHex"):
+def footprint_local(gers: str, sculpt_dir=None):
+    """Footprint ring in local metres about sculpt origin, from the building
+    README front matter `anchor:` (fallback: county index.yaml anchor)."""
+    entry = None
+    if sculpt_dir is not None:
+        readme = Path(sculpt_dir) / "README.md"
+        if readme.exists():
+            m = re.match(r"---\n(.*?)\n---\n", readme.read_text(errors="ignore"), re.S)
+            if m:
+                try:
+                    import yaml as _yaml
+                    fm = _yaml.safe_load(m.group(1)) or {}
+                    a = fm.get("anchor") or {}
+                    if a.get("footprint_wkb_hex"):
+                        entry = {"lon": a["lon"], "lat": a["lat"], "verified": a.get("verified"),
+                                 "footprintWkbHex": a["footprint_wkb_hex"]}
+                except Exception: pass
+        if entry is None:
+            idx = Path(sculpt_dir).parent / "index.yaml"
+            if idx.exists():
+                try:
+                    import yaml as _yaml
+                    models = (_yaml.safe_load(idx.read_text()) or {}).get("models") or {}
+                    entry = (models.get(gers) or {}).get("anchor")
+                except Exception: pass
+    if not gers or not entry or not entry.get("footprintWkbHex"):
         return None, entry
     raw = bytes.fromhex(entry["footprintWkbHex"])
     endian = "<" if raw[0] == 1 else ">"
     gtype = struct.unpack_from(endian + "I", raw, 1)[0] % 1000
     off = 5
-    if gtype == 6:  # MultiPolygon: take first polygon
+    if gtype == 6:
         off += 4 + 5
     nrings = struct.unpack_from(endian + "I", raw, off)[0]; off += 4
     rings = []
@@ -521,7 +540,7 @@ def build_package(sculpt_dir: Path) -> dict:
                        "nativeStage": native_no,
                        "geometryNote": (f"{'saved round' if rounds else 'sculpt.py stage'} {native_no}" if native_no == stage_no
                                         else f"same geometry as stage {native_no} (see note)")})
-    footprint, anchor_entry = footprint_local(gers)
+    footprint, anchor_entry = footprint_local(gers, sculpt_dir)
     anchor = ({"lon": anchor_entry["lon"], "lat": anchor_entry["lat"],
                "verified": anchor_entry.get("verified")} if anchor_entry else None)
     evidence = [f"https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/{ref}.pdf",

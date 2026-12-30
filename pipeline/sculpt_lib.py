@@ -33,47 +33,26 @@ from manual_lib import Builder, plain_texture, P
 __all__ = ["Builder", "plain_texture", "P", "Frame", "install_panelization",
            "UVSculptor", "FaceSculptor", "RectHelpers", "rect_helpers",
            "polygon_walls", "polygon_cap", "rect_pts", "onion_dome",
-           "footprint_anchor", "footprint_cached_or_anchor", "uv_transform",
+           "footprint_from_wkb", "uv_transform",
            "ModelSpec", "write_model", "cli_main", "run_frame_stages",
            "run_uv_stages", "run_rect_stages", "face_transform", "face_e", "face_w", "face_n",
            "face_s"]
 
 # ---------------------------------------------------------------- footprint
-def footprint_anchor(repo, gers, anchor=None):
-    """Overture footprint ring (m, x=east/y=north) about the sculpt origin:
-    WKB + anchor from models/model-anchors.json (in-repo, reproducible)."""
-    e = json.loads((repo / "models/model-anchors.json").read_text())["anchors"][gers]
-    raw = bytes.fromhex(e["footprintWkbHex"]); n = struct.unpack_from("<I", raw, 9)[0]
-    ll = [struct.unpack_from("<dd", raw, 13 + i * 16) for i in range(n)][:-1]
-    lon0, lat0 = e["lon"], e["lat"]
-    if anchor is not None:
-        assert abs(lon0 - anchor[0]) < 1e-9 and abs(lat0 - anchor[1]) < 1e-9
-    return [[(lon - lon0) * 111320 * math.cos(math.radians(lat0)), (lat - lat0) * 110540]
-            for lon, lat in ll]
-
-def footprint_cached_or_anchor(root, gers):
-    """manual_lib.footprint (Overture cache) if present, else the anchor
-    registry WKB; either way re-rooted at the ring vertex-mean anchor."""
-    try:
-        pts, _b = ml.footprint(gers)
-        pts = [[float(x), float(y)] for x, y in pts]
-        n = len(pts)
-        mx = (sum(p[0] for p in pts) + pts[0][0]) / (n + 1)
-        my = (sum(p[1] for p in pts) + pts[0][1]) / (n + 1)
-        return [[p[0] - mx, p[1] - my] for p in pts]
-    except Exception:
-        anchors = json.loads((root / "models/model-anchors.json").read_text())["anchors"]
-        e = anchors[gers]; raw = bytes.fromhex(e["footprintWkbHex"])
-        en = "<" if raw[0] == 1 else ">"
-        nr = struct.unpack_from(en + "I", raw, 5)[0]; off = 9; ring = []
-        for _ in range(nr):
-            n = struct.unpack_from(en + "I", raw, off)[0]; off += 4
-            ring = [struct.unpack_from(en + "dd", raw, off + i * 16) for i in range(n)]
-            off += n * 16
-        ring = ring[:-1]; lon0, lat0 = e["lon"], e["lat"]
-        kx = 111320 * math.cos(math.radians(lat0))
-        pts = [[(lon - lon0) * kx, (lat - lat0) * 110540] for lon, lat in ring]
-    return pts
+def footprint_from_wkb(wkb_hex, lon0, lat0):
+    """Footprint ring (m, x=east/y=north) about the sculpt-origin anchor.
+    WKB + anchor are embedded in each sculpt.py (self-contained; canonical
+    record is the county index.yaml `anchor:` / building README front matter)."""
+    raw = bytes.fromhex(wkb_hex); en = "<" if raw[0] == 1 else ">"
+    gtype = struct.unpack_from(en + "I", raw, 1)[0] % 1000; off = 5
+    if gtype == 6: off += 4 + 5
+    nr = struct.unpack_from(en + "I", raw, off)[0]; off += 4; ring = []
+    for _ in range(nr):
+        n = struct.unpack_from(en + "I", raw, off)[0]; off += 4
+        ring = [struct.unpack_from(en + "dd", raw, off + i * 16) for i in range(n)]
+        off += n * 16
+    kx = 111320 * math.cos(math.radians(lat0))
+    return [[(lon - lon0) * kx, (lat - lat0) * 110540] for lon, lat in ring[:-1]]
 
 def uv_transform(angle_deg):
     """Return (T, theta): T(u, v) -> plan [x, y], u at angle_deg from east."""
