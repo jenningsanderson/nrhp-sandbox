@@ -30,9 +30,8 @@ quality:
   provisional: false
   footprint_mismatch: footprint-mismatch
   gaps_count: 4
-  judge_summary: 'Review verdicts: Verdict: Held for rematch | Verdict: held'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/87000408.py
 model_file: models/oregon/yamhill/models-by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3.gltf
 index: models/oregon/yamhill/index.yaml
 ---
@@ -43,7 +42,7 @@ index: models/oregon/yamhill/index.yaml
 
 Status **held** — held: Latest Overture ML footprint 9c27efbc 179m2 vs 25x34ft L-plan house (79m2) merges additions/outbuildings; footprint-fit 1.5/5, held pending split/redraw.. GERS `9c27efbc-2ff9-427e-8c2d-5f0d40835cb3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000408.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -58,44 +57,27 @@ footprint-mismatch
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Held for rematch | Verdict: held
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**87000408 — Stuart, Dr., House (Dayton)**
+County: Yamhill | 103 Ferry St., Dayton
+Match: GERS 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3 (previous 9c27efbc-2ff9-427e-8c2d-5f0d40835cb3) distanceM 11.5 areaM2 178.6 19.1x17.9m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 9c27efbc ML irregular 179m2 vs 79m2 L-plan house, exact 103 Ferry St 6m outside; merges additions/outbuildings no delineated lobe 1df2abeb/eb61596f exact-address-near rejected neighbours larger
 
-Verdict: Held for rematch
-Held reason: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs rematch
+Evidence: L-plan 2st shiplap gable boxed eaves 1/1 sash shed porch chamfered posts 25x34ft
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000408.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000408.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/87000408-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
-Nomination Section 7 text read and photos viewed before sculpting.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-Evidence: L-plan 2st shiplap, gable roof boxed eaves, 1/1 sash, shed-roof front porch chamfered posts, 25x34ft; photo gable front
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3, 3, 3, 3.5, 1.5) mean 2.8. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/87000408.py` rooted on the Overture footprint from
-`conflation/oregon/tranche25-queue.json` (area 179 m2, GERS `9c27efbc-2ff9-427e-8c2d-5f0d40835cb3`).
-Eave 6.0 m, total 8.6 m. Per-edge opening panels and feature geometry are
-written literally in the script from the nomination description/photo evidence
-above; no generic generator, no photo textures. Unseen elevations use the
-documented bay rhythm and are undocumented inference.
+### Gaps
+- HELD footprint-fit 1.5/5 ML oversize merged
 
-
-Iterations: render1 viewed against nomination photos/text; render2 after fix:
-porch was on long side; moved to gable front, held flag retained. Renders: render1,
-render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Colours inferred where
-nomination photos are B&W. Separate reviewer follows; render3/independent
-review not done by sculptor.
-
-Files: script `pipeline/manual/87000408.py`; packet `models/oregon/by-gers/9c27efbc-2ff9-427e-8c2d-5f0d40835cb3/model.gltf` +
-`metadata.json` (94073 bytes, sha256 31a7c6ce4622…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/87000408-Text.pdf`), nomination photos viewed (`87000408-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: held confirmed; porch narrowed to gable-front shed porch, azimuth to NW front. Regenerated bespoke script (no procedural generator), render3 saved: render3.
-Held confirmed: Footprint 179m2 bbox19x18m vs nomination 25x34ft (79m2) L-plan house; merges additions/outbuildings, needs rematch
+Result: held — Latest Overture ML footprint 9c27efbc 179m2 vs 25x34ft L-plan house (79m2) merges additions/outbuildings; footprint-fit 1.5/5, held pending split/redraw.

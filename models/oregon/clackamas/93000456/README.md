@@ -31,11 +31,8 @@ quality:
   provisional: false
   footprint_mismatch: footprint-oversize-merged
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: HELD — Footprint 401m2/25x32m oversize vs 38x32ft house +30x24
-    rear wing +30x24 garage (247m2 total); merges extra mass, needs rematch | Verdict: HELD after independent
-    review.'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/93000456.py
 model_file: models/oregon/clackamas/models-by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd.gltf
 index: models/oregon/clackamas/index.yaml
 ---
@@ -46,7 +43,7 @@ index: models/oregon/clackamas/index.yaml
 
 Status **held** — held: Latest Overture footprint 64beee76 401m2 vs house+wing+garage 247m2, hexagon merges extra mass with no delineated historic lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.. GERS `64beee76-7046-44c8-acd5-9fe041ede3fd`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93000456.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -59,52 +56,27 @@ footprint-oversize-merged
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges extra mass, needs rematch | Verdict: HELD after independent review.
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**93000456 — Vaughan, William Hatchette, House (Molalla)**
+County: Clackamas | 14900 S. Macksburg Rd., Molalla
+Match: GERS 64beee76-7046-44c8-acd5-9fe041ede3fd (previous 64beee76-7046-44c8-acd5-9fe041ede3fd) distanceM 0.0 areaM2 401.3 25.0x32.6m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 64beee76 contains exact 14900 S Macksburg Rd point inside, but 401m2 hexagon no delineated lobe vs 247m2 house+wing+garage total c0188260 200m2 25.7m rejected unaddressed outbuilding/other
 
-Verdict: HELD — Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges extra mass, needs rematch
+Evidence: 2.5st Italianate 38x32ft + rear wing 30x24 + garage 30x24 weatherboard ornate porch/balcony polygonal bays paired chimneys
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000456.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000456.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/93000456-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/). Nomination text read and photos viewed before sculpting.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-Evidence: Nomination: 2.5st Italianate L-plan 38x32ft +1st rear wing, weatherboard, gabled boxed eaves, ornate 1-bay porch+balcony, polygonal bays flanking, paired chimneys; photos front NE + NW
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3, 3, 3, 3, 2) mean 2.8. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/93000456.py` rooted on the Overture footprint from
-`conflation/oregon/queue.json` (area 401 m2, GERS `64beee76-7046-44c8-acd5-9fe041ede3fd`).
-Eave 6.6 m, total 9.0 m, roof `hip_prism`.
-Per-edge opening panels and feature geometry are written literally in the script
-from the nomination description/photo evidence above; no generic generator,
-no photo textures. Unseen elevations use the documented bay rhythm and are
-undocumented inference.
+### Gaps
+- HELD footprint-fit 2/5 merged oversize no lobe articulation
 
-Iterations: render1 viewed against nomination photos/text; render2 after
-per-building fixes (roof form/centering, feature placement, chimney/dormer
-seating, band/porch proportions as applicable). Renders:
-render1, render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Separate reviewer follows;
-render3/independent review not done by sculptor.
-Footprint mismatch: footprint-oversize-merged — held, do not publish as sited; needs rematch.
-
-Files: script `pipeline/manual/93000456.py`; packet `models/oregon/by-gers/64beee76-7046-44c8-acd5-9fe041ede3fd/model.gltf` +
-`metadata.json` (145344 bytes, sha256 fdd7610cf37953a7…).
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: HELD after independent review.
-Held reason: Footprint 401m2/25x32m oversize vs 38x32ft house +30x24 rear wing +30x24 garage (247m2 total); merges extra mass, needs rematch.
-
-Re-read Section 7 nomination text and viewed nomination photos/substitute
-and render2 before fixing. Largest discrepancy / fix: gabled Italianate roof was a mis-yawed hip slab overshooting the merged footprint; rebuilt footprint-following gable. Still held for rematch.
-
-Regenerated from bespoke `pipeline/manual/93000456.py`; render3:
-render3 (z-buffer preview; render2's
-painter-sort artifacts — far walls/openings painting over roofs — are not
-model geometry). No procedural/generator output. Unseen elevations remain
-undocumented inference as noted above.
+Result: held — Latest Overture footprint 64beee76 401m2 vs house+wing+garage 247m2, hexagon merges extra mass with no delineated historic lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.

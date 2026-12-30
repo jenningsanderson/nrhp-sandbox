@@ -5,37 +5,29 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys,math
-from pathlib import Path
-sys.path.insert(0,str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B,record,ROOT
-from _oregon_tranche1_helpers import *
-from _t10_helpers import openings,porch_front,columns_front,pediment_front,tower_corner,chimneys,dormers_front,crests,crenellate,balconies_front,awning_front,bay_front,flat_roof2
-from _oregon_finish import finish
-REF='81000509'; AZ=145
-# Minto, John and Douglas, Houses, Salem — bespoke manual sculpt, tranche20
-# Evidence read/viewed: Nomination: ensemble three Minto houses; John Minto 841 2st frame vernacular farmhouse L-plan gable roof inner angle to street hip-roofed front porch square posts solid railing lapped weatherboards tall 1-over-1 sash; Douglas houses 835 Colonial Bungalow hip jerkinhead gables Doric porch and 821 English Cottage stucco rolled eaves eyebrow dormer; photos ensemble + John Minto gable/porch
-b=B(REF,wall=(0.86, 0.83, 0.74),roof=(0.36, 0.33, 0.3),trim=(0.94, 0.92, 0.86),accent=(0.5, 0.43, 0.35))
-EAVE=6.4; TOTAL=8.8; FRONT=0  # front edge outward azimuth ~90deg per nomination/photo
-b.walls(EAVE,mat='wall')
-band(b,0,0.55,'stone',0.10)  # foundation/basement plinth
-b.gable_roof(EAVE,TOTAL,hip=False,axis=[0.050,0.999])  # footprint-following gable, ridge parallel front
-openings(b,FRONT,2,EAVE,spacing=3.2,w=0.95,arch=False,storefront=False,win_h=1.55)
-porch_front(b,FRONT,width_frac=0.5,depth=1.9,h=2.75,cols=4)
-chimneys(b,1,TOTAL+0.55)
-# Independent review fix (separate reviewer, did not sculpt): held confirmed (three-house ensemble, single footprint); John Minto hip-roofed porch with solid railing emphasised, held flag retained
-from _oregon_review_helpers import gablet as _gablet, arch_front as _arch, bay as _bay2
-def _edge_az(_target):
- _best=None
- for _i,(_a,_c) in enumerate(b.edges()):
-  _nn,_L=b.outward(_a,_c); _eaz=math.degrees(math.atan2(_nn[0],_nn[1]))%360
-  _d=min(abs(_eaz-_target),360-abs(_eaz-_target))
-  if _best is None or _d<_best[0]: _best=(_d,_i)
- return _best[1]
-_a,_c=b.edges()[FRONT]; _n,_L=b.outward(_a,_c); _yaw=math.atan2(_c[1]-_a[1],_c[0]-_a[0])
-def _front_pt(_t,_off=0):
- return (_a[0]+(_c[0]-_a[0])*_t+_n[0]*_off,_a[1]+(_c[1]-_a[1])*_t+_n[1]*_off)
-_x,_y=_front_pt(0.5,1.9); b.box('trim',_x,_y,0.15,0.95,3.4,0.14,yaw=_yaw)
-AZ=52  # render3 azimuth: principal front elevation (render2 azimuth showed rear/side)
-
-finish(b,EAVE,TOTAL,['Nomination: ensemble three Minto houses; John Minto 841 2st frame vernacular farmhouse L-plan gable roof inner angle to street hip-roofed front porch square posts solid railing lapped weatherboards tall 1-over-1 sash; Douglas houses 835 Colonial Bungalow hip jerkinhead gables Doric porch and 821 English Cottage stucco rolled eaves eyebrow dormer; photos ensemble + John Minto gable/porch', 'Queue footprint 198m2 height 7.038941383361816 score 72.4 front edge 0 (az 90)'],['Only one footprint modelled; other two houses absent', 'Render iteration in REVIEW'],materials=None,held=True,held_reason='Listing is ensemble of three houses (841/835/821 Saginaw); single 198m2 footprint is only one house fragment of ensemble, needs rematch/multi-packet',mismatch='footprint-ensemble-fragment',az=AZ,height_note='Eave/total from nomination stories/form + Overture height check; see evidence')
+# 81000509 Minto Houses, Salem -- MANUAL bespoke re-sculpt, Oregon Jackson/Marion held rematch 2026-12-28.
+# Evidence read/viewed 2026-12-28: nomination Text PDF (Section 7) + Photos PDF
+# pages viewed (cache conflation/oregon-jackson-marion/cache/81000509-*.pdf).
+# Ensemble: 841 John Minto 2st frame vernacular L-plan gable hip front porch; 835 Colonial Bungalow hip; 821 Douglas house; photos ensemble/841 S+E
+# Match: ENSEMBLE: old 4be71a67 contains 821 + da5b30ee contains 835 + 868f89dc contains 841, all exact Saginaw addresses; 74248fd4 830 opposite rejected. GERS=821, other GERS recorded
+# Latest Overture 2026-12-16.0 via STAC, per-target +1km envelope (phase1.json).
+from _oregon_rematch_builder import *
+REF='81000509'; EAVE=6.0; TOTAL=9.4
+NAME='Minto, John and Douglas, Houses'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'4be71a67-b3c1-4545-93d3-ba33db0fbe83','version':2,
+  'outline':[[-123.0455998,44.933148],[-123.0455959,44.9332034],[-123.0456231,44.9332043],[-123.0456215,44.9332264],[-123.0457061,44.9332295],[-123.0457077,44.9332074],[-123.0457246,44.933208],[-123.0457281,44.9331591],[-123.0457412,44.9331596],[-123.0457484,44.9330587],[-123.0456623,44.9330556],[-123.0456618,44.9330629],[-123.0456107,44.933061],[-123.045607,44.9331122],[-123.0455829,44.9331113],[-123.0455803,44.9331473],[-123.0455998,44.933148]]},
+ {'gersId':'da5b30ee-641c-4137-8c69-366febb53b98','version':2,
+  'outline':[[-123.0457495,44.9327737],[-123.0455669,44.932767],[-123.0455648,44.932795],[-123.0455487,44.9327944],[-123.0455459,44.9328325],[-123.045561,44.932833],[-123.0455586,44.9328658],[-123.0457423,44.9328726],[-123.0457495,44.9327737]]},
+ {'gersId':'868f89dc-b823-4168-bba6-66ad6c708332','version':2,
+  'outline':[[-123.0455524,44.9326172],[-123.0455477,44.9327102],[-123.0458006,44.9327158],[-123.0458038,44.9326329],[-123.045701,44.9326306],[-123.0457017,44.9326152],[-123.0455526,44.9326119],[-123.0455524,44.9326172]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.84,0.80,0.72),roof=(0.37,0.34,0.31),trim=(0.94,0.91,0.85))
+# 821 (poly0)
+volume(b,5.4,'gable',8.6); panels(b,8,3,0.9,2.7,w=0.95,doors={1}); panels(b,8,3,3.7,5.2,w=0.9); porch_cols(b,8,width_frac=0.7,h=2.9,depth=1.8,ncols=3)
+# 835 bungalow (poly1)
+b.set_poly(1); volume(b,4.2,'hip',7.0); panels(b,7,3,0.9,2.7,w=0.95,doors={1}); porch_cols(b,7,width_frac=0.8,h=2.9,depth=1.9,ncols=4); dormer(b,b.cx,b.cy,4.8,w=1.6,d=1.3,h=1.0,yaw=3.14)
+# 841 John Minto (poly2)
+b.set_poly(2); volume(b,6.0,'gable',9.4); panels(b,2,4,0.9,2.8,w=0.95,doors={1}); panels(b,2,4,3.9,5.7,w=0.95); porch_cols(b,2,width_frac=0.75,h=3.0,depth=1.9,ncols=4); b.chimney(3,0,h=10.0)  # JUDGE r1: chimney was floating (absolute coords)
+finish(b,'marion')

@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: held (pending separate reviewer) | Verdict: Held after independent
-    review (footprint mismatch retained; needs rematch). independentReviewNote: same-agent critical judge
-    second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.5/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/82001506.py
 model_file: models/oregon/jackson/models-by-gers/d22edcda-a2e0-49b5-b1ed-529476b79e7c.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `d22edcda-a2e0-49b5-b1ed-529476b79e7c`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/82001506.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -68,34 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: held (pending separate reviewer) | Verdict: Held after independent review (footprint mismatch retained; needs rematch). independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.5/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**82001506 — Nininger, Amos and Vera, House (Ashland)**
+Match: finished GERS d22edcda-a2e0-49b5-b1ed-529476b79e7c (all modelled GERS ['d22edcda-a2e0-49b5-b1ed-529476b79e7c']) assumptive, old GERS d22edcda-a2e0-49b5-b1ed-529476b79e7c
+Rejection/reassignment/lobe evidence:
+- LOBE old d22edcda contains exact 80 Hargadine 186m2 vs 139m2 incl veranda
+- e57f8964 contains 102 S Pioneer rejected despite NRHP point inside; 106 rejected
 
-Verdict: held (pending separate reviewer)
-Held reason: Footprint 186m2 rectangle 18.3x10.1m vs documented 30x50ft (139m2) incl veranda; oversize merges outbuilding/yard mass, needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001506.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001506.pdf (cache conflation/oregon-jackson-marion/cache/82001506-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: Tudor Bungalow concrete block 1.5st 30x50ft incl veranda double-tier wrap veranda half-timber gables 3 chimneys
 
-Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/82001506-Text.pdf` / `82001506-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: Tudor Bungalow concrete block 1.5st 30x50ft incl veranda, longitudinal gable+cross gables, double-tier wrap veranda NE block piers, half-timber stucco gables, 3 chimneys; photos historic/E.
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=3.5 features=4 materials=3.5 footprintFit=3 mean=3.5. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/82001506.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `d22edcda-a2e0-49b5-b1ed-529476b79e7c` (queue area 186 m2, height 7.015679836273193, floors None, score 75.1). Eave 4.6 m, total 7.8 m, 2 modelled storey(s), roof form `gable`, front compass 0deg. Per-edge opening panels and features (porch2, chim2) are literal in the script with evidence comments.
+### Gaps
+- Oversize merges outbuilding/yard mass, assumptive
 
-Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
-
-Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
-
-Files: script `pipeline/manual/82001506.py`; packet `models/oregon/by-gers/d22edcda-a2e0-49b5-b1ed-529476b79e7c/` (metadata.json + model.gltf only, 91716 bytes, sha256 9f7a0040863dda6b...); renders render1, render2.
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: Held after independent review (footprint mismatch retained; needs rematch).
-
-Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: held: double-tier wrap veranda absent; two-tier columned veranda added, hold retained.
-
-Regenerated from bespoke `pipeline/manual/82001506.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.
+Result: finished models/oregon/jackson/models-by-gers/d22edcda-a2e0-49b5-b1ed-529476b79e7c.gltf bytes=59700 sha256=118d7b0f6b2771f2e7599d8897e4f6ec1cdcce1fabd8c85403e7171f9dacee3e

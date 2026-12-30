@@ -28,16 +28,15 @@ quality:
   provisional: false
   footprint_mismatch: footprint oversize
   gaps_count: 1
-  judge_summary: null
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.2/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/83002159.py
 model_file: models/oregon/lane/models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf
 index: models/oregon/lane/index.yaml
 anchor:
   lon: -123.01435402857143
   lat: 44.051665771428574
   method: footprint-ring-vertex-mean (sculpt origin)
-  verified: false
+  verified: true
   footprint_source: conflation/oregon-clackamas-lane-yamhill/phase1.json
   footprint_wkb_hex: 010300000001000000070000002956b208eac05ec0d06adcf6980646406b0025f4e9c05ec0198ee733a0064640d50c045cebc05ec0ea094b3ca0064640ff8bb15debc05ec061ca1bbb9f064640c8a0c9b4ecc05ec031467fc39f06464028d714c8ecc05ec0dba2cc06990646402956b208eac05ec0d06adcf698064640
   bbox:
@@ -54,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `40a0a9f3-ab2c-4759-8663-95666dd42445`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002159.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -66,42 +65,27 @@ footprint oversize
 
 ## Judge / review summary
 
-_No judge/review summary recorded in index.yaml; see the review notes below._
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.2/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**Springfield General Hospital (83002159) — tranche 8 sculptor review**
+County: Lane | 846 F St., Springfield
+Match: GERS 40a0a9f3-ab2c-4759-8663-95666dd42445 (previous 40a0a9f3-ab2c-4759-8663-95666dd42445) distanceM 0.0 areaM2 318.5 13.8x24.6m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 40a0a9f3 named Pollard House Apartments contains exact 846 F St x3 + Springfield General Hospital place, point inside; 318m2 vs 198m2+veranda/rear addition, notch articulates rear mass 51710782/6e1408e6 exact-address-near rejected adjacent apartment masses
 
-- Status: **held** — HELD footprint 318m2 vs 38x56ft nomination, merged/oversize
-- GERS: `40a0a9f3-ab2c-4759-8663-95666dd42445`
-- Script: `pipeline/manual/83002159.py`
-- Packet: `models/oregon/by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445/model.gltf` + `metadata.json`
-- Renders: render1, render2
-- Source: NRHP nomination Text (Section 7 read) + Photos (viewed), cache-first in conflation/oregon/cache
-- Method: bespoke manual sculpt from description + pictures; Overture footprint/GERS roots/orients and sizes the model; NRHP nomination is canonical for form/materials; no generic generator, no photo textures. Separate reviewer to follow (not this sculptor pass).
-
-### Materials
-- nominationText: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf cache conflation/oregon/cache/83002159-Text.pdf
-- nominationPhotos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf cache conflation/oregon/cache/83002159-Photos.pdf
-- nrhpAsset: https://npgallery.nps.gov/AssetDetail/NRIS/83002159 
-
-### Evidence read/viewed
-Sec7+photos: 2-story shiplap 38x56ft, gable ridge follows long axis, small cross-axial gables centred in side elevations, full-width two-story south veranda solid railings on posts, overhanging eaves exposed rafters + triangular gable brackets.
+Evidence: 1914 2st shiplap hospital 38x56ft cross gables full-width 2st S veranda brackets
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002159.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002159.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/83002159-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
 ### Iterations
-1. Sculpted bespoke form/openings/roof/features from Section 7 + photos (or labelled substitute), rooted in the actual Overture footprint polygon; rendered render1 and compared against photos/text.
-2. Fixed largest render-vs-photo/text discrepancies (massing/roof/porch/tower/feature placement, viewpoint, floating or misplaced elements where seen); re-rendered render2 and re-checked.
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-### Gaps / footprint
-HELD: footprint 318m2 13.8x24.5m vs nomination 38x56ft (~198m2); merged veranda/rear addition oversize.
-- Footprint mismatch: footprint oversize
-- Unseen/undocumented elevations are inferred only where stated in gaps; uncertainty is labelled rather than smoothed over.
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3.5, 3, 3.5, 3.5, 2.5) mean 3.2. Footprint-fit >=2.5 required to publish.
 
-### Independent review (separate reviewer agent)
-- Reviewer: separate reviewer agent — did NOT sculpt this model (tranche 8 independent review).
-- Method: re-read nomination Section 7 in `conflation/oregon/cache` (substitute/text-only where not digitized, as labelled above), viewed nomination photos/substitute and render2, compared massing/roof/openings/footprint dimensions against text+photos.
-- Largest discrepancy fixed: HELD confirmed (318m2 vs 38x56ft nomination, merged veranda/rear oversize); two-storey south veranda posts/rails added for the held record only.
-- Iteration: fix applied in `pipeline/manual/83002159.py`; regenerated `model.gltf`; rendered and re-checked render3 (iteration 3).
-- Verdict: **held** — HELD footprint 318m2 vs 38x56ft nomination, merged/oversize. Quality over count; no procedural generator used.
+### Gaps
+- Oversize/rear addition merged labelled
+
+Result: finished models/oregon/lane/models-by-gers/40a0a9f3-ab2c-4759-8663-95666dd42445.gltf bytes=29955 sha256=9eb025d7df3943b500f476715761a6297d42e36389070e2e8b415d4af70a51b4

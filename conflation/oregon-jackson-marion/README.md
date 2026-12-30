@@ -10,7 +10,7 @@ Candidate rejection/reassignment/lobe per building below + index metadata.
 Nomination Text+Photos PDFs for the 22 attempted: cache-first sequential
 2 s pauses in `cache/` (all 200, no 429), Section 7 text read
 (`text/`), photo pages viewed (`pages/photosheet*.png`).
-Bespoke re-sculpts `scripts/<ref>.py` (+`_builder.py`/`_helpers.py`),
+Bespoke re-sculpts (now `models/oregon/<county>/<ref>/sculpt.py`),
 renders x3 in `renders/`, same-agent critical judge (depth 2/2, NOT
 independent review), footprint-fit <2.5 => held. Only Jackson/Marion
 indexes + their models-by-gers + this directory touched.

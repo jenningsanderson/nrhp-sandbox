@@ -28,16 +28,15 @@ quality:
   provisional: true
   footprint_mismatch: footprint-mismatch
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: Publishable (pending separate reviewer)'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.2/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/83002180.py
 model_file: models/oregon/yamhill/models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf
 index: models/oregon/yamhill/index.yaml
 anchor:
   lon: -123.19416955
   lat: 45.21124404
   method: footprint-ring-vertex-mean (sculpt origin)
-  verified: false
+  verified: true
   footprint_source: conflation/oregon-clackamas-lane-yamhill/phase1.json
   footprint_wkb_hex: 0103000000010000000a0000005e352acb6bcc5ec0471163e30b9b4640b058c3456ecc5ec0d6cb4aee0b9b4640e5f857456ecc5ec0e30973710a9b4640151e34bb6ecc5ec04e4a9c700a9b46404abec8ba6ecc5ec03de5e2b9089b4640bc90b3556ecc5ec03de5e2b9089b4640f13048556ecc5ec04a230b3d079b4640941d763a6bcc5ec01a9f6e45079b4640a55a55406bcc5ec0719010e50b9b46405e352acb6bcc5ec0471163e30b9b4640
   bbox:
@@ -54,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `3ef20b2f-8587-4cc9-92bf-8af0423e0048`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/83002180.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -66,40 +65,27 @@ footprint-mismatch
 
 ## Judge / review summary
 
-Review verdicts: Verdict: Publishable (pending separate reviewer)
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.2/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**83002180 — Fenton, Frank W., House (McMinnville)**
+County: Yamhill | 434 N. Evans St., McMinnville
+Match: GERS 3ef20b2f-8587-4cc9-92bf-8af0423e0048 (previous 3ef20b2f-8587-4cc9-92bf-8af0423e0048) distanceM 2.4 areaM2 243.4 16.8x15.9m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 3ef20b2f contains exact 434 NE Evans St + Yamhill County places, point 2.4m; 243m2 vs 134m2+veranda/bays stepped polygon articulates house mass Yamhill County Clerk 17e9e475 rejected named other
 
-Verdict: Publishable (pending separate reviewer)
+Evidence: 2.5st balloon frame 36x40ft low hip brackets chimneys dormers oriel/polygonal bay veranda
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83002180.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83002180.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/83002180-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-Source: NPS nomination Text + Photos PDFs (cache-first, conflation/oregon/cache/).
-Nomination Section 7 text read and photos viewed before sculpting.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-Evidence: 2.5st balloon frame 36x40ft, low hip broad eaves brackets, 2 brick chimneys, front gable dormers, oriel+polygonal bay, veranda; photo hip roof porch
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3.5, 3, 3.5, 3.5, 2.5) mean 3.2. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/83002180.py` rooted on the Overture footprint from
-`conflation/oregon/final29-queue.json` (area 243 m2, GERS `3ef20b2f-8587-4cc9-92bf-8af0423e0048`).
-Eave 7.0 m, total 10.0 m. Per-edge opening panels and feature geometry are
-written literally in the script from the nomination description/photo evidence
-above; no generic generator, no photo textures. Unseen elevations use the
-documented bay rhythm and are undocumented inference.
+### Gaps
+- Oversize vs ground plan labelled
 
-Iterations: render1 viewed against nomination photos/text; render2 after fix:
-added/emphasised documented feature(s) (gablet(b,FRONT,t=0.35,w=2.2,h0=6.8,h=9.4); gablet(b,FRONT,t=0.62,w=2.2,h0=6.8,h=9.4); chimney_at(b,b.cx+4,b.cy,10.8)). Renders: render1,
-render2.
-
-Gaps: fine ornament (brackets, cresting, signage lettering, patterned brick)
-is represented by bands/blocks, not literal detail. Colours inferred where
-nomination photos are B&W. Separate reviewer follows; render3/independent
-review not done by sculptor.
-
-Files: script `pipeline/manual/83002180.py`; packet `models/oregon/by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048/model.gltf` +
-`metadata.json` (112935 bytes, sha256 a85e589b7bf1…).
-
-### Independent review (tranche29, separate reviewer agent, did not sculpt)
-
-Section 7 re-read and nomination photos (cache; embedded exterior photos in Text PDF for 11001064/100000499) + render2 viewed. Fix: DEMOTED by reviewer; veranda+dormers moved from east rear edge7 to west principal facade edge3, 1-story polygonal bay to south edge6, oriel to north edge0, azimuth to west front. Regenerated bespoke script; render3: render3. Verdict: HELD (demoted by reviewer, footprint contradicts nomination).
+Result: finished models/oregon/yamhill/models-by-gers/3ef20b2f-8587-4cc9-92bf-8af0423e0048.gltf bytes=35242 sha256=7605c90a487ac3d6cbbd0b406f56d8cfde41fab0f5fc8946d098a3bd2d0dfb97

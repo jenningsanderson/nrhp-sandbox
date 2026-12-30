@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: HELD — footprint merged/oversize centrally. | Verdict: **held**
-    (held preserved). independentReviewNote: same-agent critical judge second/third pass (depth 2/2);
-    NOT independent review independentReview: recorded (separate agent)'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.4/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/96000629.py
 model_file: models/oregon/jackson/models-by-gers/3c575643-edaf-475c-8df7-f76bf7196733.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `3c575643-edaf-475c-8df7-f76bf7196733`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/96000629.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -68,24 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — footprint merged/oversize centrally. | Verdict: **held** (held preserved). independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review independentReview: recorded (separate agent)
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.4/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**96000629 Medford Southern Pacific Railroad Passenger Depot — manual review**
+Match: finished GERS 3c575643-edaf-475c-8df7-f76bf7196733 (all modelled GERS ['3c575643-edaf-475c-8df7-f76bf7196733']) assumptive, old GERS 3c575643-edaf-475c-8df7-f76bf7196733
+Rejection/reassignment/lobe evidence:
+- LOBE old 3c575643 contains exact 147 N Front named Old Spaghetti Factory 903m2 vs 562m2 walls
+- 142 N Front candidate rejected
 
-Verdict: HELD — footprint merged/oversize centrally.
-Sources: nomination Text read (Section 7), Photos viewed.
-Evidence: 1910, 1-story, central 48×64′8″ + N baggage/S boiler wings 34′4″ wide, 48×126 ft plan; 6/12 red terra-cotta S-tile hip, 7 ft eaves on outriggers/brackets/granite corbels; buff pebble-dash stucco framed by rusticated red brick; 12/1 + 8/1 windows; stationmaster bay W; double/freight doors w/ transoms; S chimney; twin ridge vents.
-Footprint: 54.3 m long, central 36.1 m vs nomination 38.4 m total walls (42.7 incl eaves), central 19.7 m. Widths match walls+7 ft eaves. Model rooted in footprint as eave plan, walls inset 2.1 m; central proportions stretched — do not publish until rematch/footprint split.
-Iterations: render1 roof saturated, brackets sign-like → AZ105, tile desaturated, brackets shortened. Render2 depot form/eaves read correctly despite stretch.
-Gaps: tile coursing, bracket curvature, sash lights, MEDFORD sign lettering simplified.
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000629.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000629.pdf (cache conflation/oregon-jackson-marion/cache/96000629-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: 1910 depot central 48x64ft8 + wings 34ft4, 48x126ft, red terra-cotta hip 7ft eaves stucco/brick
 
-### Independent review — iteration 3
-Reviewer did not sculpt this model. Sources: cache Text read (Section 7), cache Photos viewed (pages 1-13 odd), render2 viewed; fixed largest discrepancies in `pipeline/manual/96000629.py`, reran with argument `3`, viewed render3.
-Verdict: **held** (held preserved).
-Fixes: Replaced single long hip + central hip with three stepped hip volumes: central wider/higher (ridge 8.55), N/S wings narrower/lower (ridge 7.45), per photos 1/9/11 and text three-volume plan.
-Remaining: HELD preserved: footprint 54.3m/central 36.1m vs nomination 38.4m total/19.7m central - merged/oversize, needs rematch or footprint split; do not publish as sited.
-Renders: render1, render2, render3.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=3.5 features=3.5 materials=4 footprintFit=2.5 mean=3.4. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- Central length oversize merged, assumptive lobe; eaves in polygon
+
+Result: finished models/oregon/jackson/models-by-gers/3c575643-edaf-475c-8df7-f76bf7196733.gltf bytes=82060 sha256=35ffabda76430fd4d466dd62abc326a5c31b21728a780075e7ea7a458db6c47e

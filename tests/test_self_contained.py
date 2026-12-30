@@ -21,7 +21,7 @@ OLD_BUILDERS = {
     "_carbon_builder": 2,
     "_flathead_churn_builder": 4,
     "_missoula_singles_builder": 11,
-    "_oregon_builder": 1384,
+    "_oregon_builder": 1351,
     "_oregon_multnomah_builder": 20,
     "_rosebud_chouteau_builder": 6,
     "_tierc_batchc_builder": 8,
@@ -33,14 +33,8 @@ OLD_BUILDERS = {
 }
 
 # Scripts that don't yet say which version of their Overture footprint they were built on.
-WITHOUT_VERSION = 3199
+WITHOUT_VERSION = 3166
 
-# Newer versions of scripts that never made it into models/.
-STUCK = set("""
-06000662 100002598 14000180 72001083 75001580 79002087 79002088 79002122 80003319 81000492 81000509
-82001506 82003722 82003736 83002158 83002159 83002180 87000333 87000334 87000335 87000344 87000408
-90000832 91000043 91000168 91001558 92001328 92001331 93000456 93001502 96000629 98000206 98000626
-""".split())
 
 
 @cache
@@ -60,8 +54,7 @@ class SelfContained(unittest.TestCase):
         skip = {"models", ".venv", "node_modules", ".git"}
         stuck = {p.stem for top in ROOT.iterdir() if top.is_dir() and top.name not in skip
                  for p in top.rglob("*.py") if REF.fullmatch(p.stem)}
-        self.assertEqual(stuck - STUCK, set(), "move these scripts to models/<state>/<county>/<ref>/sculpt.py")
-        self.assertEqual(STUCK - stuck, set(), "no longer stuck: delete these from STUCK")
+        self.assertEqual(stuck, set(), "move these scripts to models/<state>/<county>/<ref>/sculpt.py")
 
     def test_scripts_do_not_read_conflation(self):
         direct, used = [], Counter()

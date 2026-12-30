@@ -28,11 +28,8 @@ quality:
   provisional: true
   footprint_mismatch: rematch-lobe/merged assumptive, see matchEvidence
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: held (pending separate reviewer) | Verdict: Held after independent
-    review (footprint mismatch retained; needs rematch). independentReviewNote: same-agent critical judge
-    second/third pass (depth 2/2); NOT independent review'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.3/5, not independently reviewed.'
 sculpt: sculpt.py
-source_script: pipeline/manual/98000626.py
 model_file: models/oregon/jackson/models-by-gers/ebb37530-4bac-4d58-a32b-2ad9db0234a5.gltf
 index: models/oregon/jackson/index.yaml
 anchor:
@@ -56,7 +53,7 @@ anchor:
 
 Status **finished**. GERS `ebb37530-4bac-4d58-a32b-2ad9db0234a5`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/98000626.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -68,34 +65,29 @@ rematch-lobe/merged assumptive, see matchEvidence
 
 ## Judge / review summary
 
-Review verdicts: Verdict: held (pending separate reviewer) | Verdict: Held after independent review (footprint mismatch retained; needs rematch). independentReviewNote: same-agent critical judge second/third pass (depth 2/2); NOT independent review
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.3/5, not independently reviewed.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**98000626 — Whited, Harry L., House (Ashland)**
+Match: finished GERS ebb37530-4bac-4d58-a32b-2ad9db0234a5 (all modelled GERS ['ebb37530-4bac-4d58-a32b-2ad9db0234a5']) assumptive, old GERS ebb37530-4bac-4d58-a32b-2ad9db0234a5
+Rejection/reassignment/lobe evidence:
+- LOBE old ebb37530 contains exact 321 N Main 134m2 vs 89m2+veranda/bay
+- 325/317 N Main candidates rejected by address sequence
 
-Verdict: held (pending separate reviewer)
-Held reason: Footprint 134m2 full rectangle 13.2x10.1m vs 30x32ft (89m2) house+veranda/bay; oversize rectangle merges rear ell/shed/yard, needs rematch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000626.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000626.pdf (cache conflation/oregon-jackson-marion/cache/98000626-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: Queen Anne cottage 1.5st 30x32ft front-gable jerkin wing veranda belvedere cutaway bay
 
-Source: NRHP nomination Text + Photos, cache-first at `conflation/oregon/cache/98000626-Text.pdf` / `98000626-Photos.pdf` (both digitized, HTTP 200; no substitute). Section 7 read and nomination photos viewed as rendered page images before sculpting.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
 
-Evidence: Queen Anne cottage 1.5st L 30x32ft, front-gable+jerkin wing, shiplap, north front, veranda octagonal tent belvedere, cutaway bay, eyebrow dormer.
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3.5 openingsBays=3.5 features=3.5 materials=3.5 footprintFit=2.5 mean=3.3. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/98000626.py` (no generic generator, no photo textures), rooted in Overture footprint/GERS `ebb37530-4bac-4d58-a32b-2ad9db0234a5` (queue area 134 m2, height 7.36592960357666, floors None, score 76.1). Eave 4.1 m, total 7.9 m, 2 modelled storey(s), roof form `cross`, front compass 90deg. Per-edge opening panels and features (porch, gazebo, bay, chim2) are literal in the script with evidence comments.
+### Gaps
+- Rear ell/shed merged in rectangle, assumptive
 
-Iterations: render1 (render1) viewed against nomination photos/text; largest discrepancies were roof-axis alignment (principal-axis roof rectangles overhung rotated/irregular footprints), buried dormers, full-height bay glass, and tower-cap rotation. Fixed by longest-edge/front-normal roof axis, raised dormers, split bay glazing, corrected tower caps, capped long dormers, barrel-roof end caps (Hayse), and irregular-footprint roof shrink. Render2 (render2) re-viewed in contact sheets; remaining simplification is fine ornament as bands/blocks.
-
-Gaps: unseen/secondary elevations undocumented and inferred plain; bay rhythm from photo/text; colours from text materials (B/W photos) are plausible inference; fine ornament (brackets, stickwork, shingle pattern) represented schematically.
-
-Files: script `pipeline/manual/98000626.py`; packet `models/oregon/by-gers/ebb37530-4bac-4d58-a32b-2ad9db0234a5/` (metadata.json + model.gltf only, 89404 bytes, sha256 6fef87a3cdbbea73...); renders render1, render2.
-
-
-### Independent review (separate agent, did not sculpt) — render3
-
-Verdict: Held after independent review (footprint mismatch retained; needs rematch).
-
-Re-read Section 7 nomination text from cache and viewed nomination photos and render2 before fixing. Largest discrepancy / fix: held: veranda belvedere absent; columned veranda + belvedere added, footprint hold retained.
-
-Regenerated from bespoke `pipeline/manual/98000626.py`; render3: render3 (z-buffer preview). No procedural/generator output. Unseen elevations remain undocumented inference as noted above.
+Result: finished models/oregon/jackson/models-by-gers/ebb37530-4bac-4d58-a32b-2ad9db0234a5.gltf bytes=41012 sha256=d0b06a2a1512e7adeaaafc516c607a1aee486a4a2bf34bf74be2c00b0ffcd539

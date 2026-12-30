@@ -5,66 +5,33 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys, math
-from pathlib import Path
-sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record
-from _oregon_helpers import T
-from _oregon_finish import finish
-REF="90000832"; AZ=120
-# Evidence: Text Sec.7 read + Photos viewed (north/street, east/lake, interiors).
-# 1954 Wade Pipes Arts&Crafts/Modern house: square main volume, rooms around
-# enclosed central courtyard, white unornamented stucco, dark-stained vertical
-# boards on flat gables N/E/S, cedar-shingle roof laced at junctures, open
-# front porch hipped hood on slender iron rods, recessed door, 2-story
-# 3-sided bay east with oversized windows, metal casements irregular,
-# daylight basement, brick chimney. FOOTPRINT: 705m2 two angled lobes joined
-# by a neck (south lobe ~19x20m, north lobe ~14x15m) - far larger than the
-# square main volume described; north lobe is not the described house
-# (garage/other merged). Model south lobe only; HELD for rematch.
-b=B(REF, wall=(0.93,0.92,0.88), roof=(0.36,0.30,0.24), trim=(0.25,0.20,0.16),
-    accent=(0.45,0.32,0.24))
-b.colors.update({"darkboard":(0.30,0.24,0.18),"brick":(0.52,0.34,0.27),
-                 "stone":(0.55,0.52,0.47),"glass":(0.35,0.45,0.48)})
-# u=19deg toward lake/east bay, v=north-west; origin centre of south lobe
-t=T(b,-1.5,-15.0,19)
-SU,SV=18.6,19.4; EAVE,RIDGE=3.6,7.0
-t.walls(0,0,SU,SV,1.15,mat="stone")          # daylight basement
-t.walls(0,0,SU,SV,EAVE,1.15,mat="wall")
-t.hip(0,0,SU,SV,EAVE,RIDGE,over=0.7)         # broad cedar hip, deep eaves
-# dark vertical-board flat gables on east(+u), north(+v), south(-v)
-for face in ("+u","+v","-v"):
-    if face=="+u": b.tri("darkboard",t.P(SU/2,-4.5,EAVE),t.P(SU/2,4.5,EAVE),t.P(SU/2,0,RIDGE-0.5))
-    elif face=="+v": b.tri("darkboard",t.P(-4.5,SV/2,EAVE),t.P(4.5,SV/2,EAVE),t.P(0,SV/2,RIDGE-0.5))
-    else: b.tri("darkboard",t.P(-4.5,-SV/2,EAVE),t.P(4.5,-SV/2,EAVE),t.P(0,-SV/2,RIDGE-0.5))
-# central courtyard hint: recessed paved court + part roof at centre top
-t.box(0,0,RIDGE-1.15,RIDGE-0.95,4.6,4.6,"stone")
-# east 2-story 3-sided bay, oversized windows both levels
-t.box(SU/2+0.8,0,-0.2,3.15,1.9,6.4,"wall")
-for h0,h1 in [(0.25,1.05),(1.55,3.0)]:
-    t.panel(SU/2+1.76,0,1,0,h0,h1,w=4.6)
-    t.panel(SU/2+0.8,3.2,0,1,h0,h1,w=1.5)
-    t.panel(SU/2+0.8,-3.2,0,-1,h0,h1,w=1.5)
-t.slab(SU/2+0.8,0,2.5,7.0,3.35,mat="roof")
-# irregular metal casements: north, south, west(street)
-for u in (-6.5,-2.5,3.5,7.0): t.panel(u,SV/2,0,1,1.6,3.0,w=1.3)
-for u in (-7.0,-3.0,2.0,6.5): t.panel(u,-SV/2,0,-1,1.6,3.0,w=1.3)
-for v in (-6.0,5.5): t.panel(-SU/2,v,-1,0,1.6,3.0,w=1.2)
-for u in (-5.0,5.0): t.panel(u,-SV/2,0,-1,0.25,1.0,w=1.6)  # basement lights
-# front porch west: floating hipped hood on slender iron rods, recessed door
-t.panel(-SU/2,0,-1,0,0.05,2.55,w=1.25,mat="door")
-t.hip(-SU/2-1.5,0,3.2,5.2,2.95,3.75,over=0.25)
-for dv in (-2.3,2.3): t.box(-SU/2-2.85,dv,0,2.9,0.09,0.09,"trim")
-t.slab(-SU/2-1.5,0,3.4,5.4,0.14,mat="stone")
-# brick chimney through ridge, bull-nosed top (text plans)
-t.box(2.8,1.8,4.6,7.6,0.85,0.85,"brick")
-finish(b,EAVE,7.6,
- ["Text Sec.7: 1954 Wade Pipes house, square main volume around enclosed central courtyard, white stucco, dark-stained vertical-board flat gables N/E/S, cedar-shingle roof, open front porch hipped hood on slender iron rods + recessed door, 2-story 3-sided east bay oversized windows, irregular metal casements, daylight basement, 2-bay garage in plan",
-  "Photos viewed: low white stucco house under broad dark cedar hip/gable roof, wide eaves, east bay band windows, brick chimney, rubblestone street wall"],
- ["HELD: footprint 705m2 is two angled lobes joined by a neck; south lobe modelled as the square main volume, north lobe (garage/other merged) not modelled - needs rematch",
-  "Courtyard shown only as recessed roof court; interior court walls not visible from outside in photos",
-  "Render1->2 iteration recorded in README.md"],
- held=True,
- held_reason="Footprint merges described square main house (south lobe) with a second angled north lobe (705m2 total); modelled south lobe only, needs rematch",
- mismatch={"footprintAreaM2":705,"note":"south lobe ~19x20m modelled; north lobe ~14x15m at a different angle joined by neck, not modelled"},
- az=AZ,height_note="Eave 3.4m/ridge 6.4m from 1-story+daylight basement text and photo proportions; Overture heightM 6.9 close to ridge+chimney")
+# 90000832 bespoke re-sculpt, Oregon Clackamas/Lane/Yamhill held rematch 2026-12-28.
+# Evidence read/viewed: 1954 Wade Pipes square main volume around courtyard, white stucco, dark vertical-board flat gables, cedar shingle hip, open front porch iron rods, 2st 3-sided bay east, daylight basement, brick chimney; photos N/E
+# Latest Overture 2026-12-16.0 phase1 (+1km); lobe/footprint per phase1 candidate map.
+from _oregon_rematch_builder import *
+REF="90000832"
+NAME='Bates, John M. and Elizabeth, House No. 4'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'45e2adea-1920-40f9-938b-aac72e6f3c52','version':1,
+  'outline':[[-122.7181243,45.4043883],[-122.7181374,45.4044142],[-122.7182475,45.4043868],[-122.7181482,45.4041901],[-122.7180336,45.4042186],[-122.7180441,45.4042392],[-122.7179353,45.4042663],[-122.7179587,45.4043128],[-122.7179154,45.4043235],[-122.7179449,45.4043821],[-122.7179874,45.4043716],[-122.7180094,45.4044151],[-122.718019,45.4044128],[-122.7180421,45.4044586],[-122.7180391,45.404471],[-122.7180082,45.4044672],[-122.7179924,45.4045314],[-122.7180068,45.4045332],[-122.7179965,45.4045748],[-122.7180749,45.4045842],[-122.7180771,45.4045749],[-122.7181174,45.4045798],[-122.7181143,45.4045926],[-122.7182183,45.4046052],[-122.7182499,45.4044766],[-122.718142,45.4044635],[-122.7181376,45.4044813],[-122.7181298,45.4044803],[-122.7181371,45.4044507],[-122.7181442,45.404449],[-122.7181297,45.4044203],[-122.718121,45.4044225],[-122.718106,45.4043928],[-122.7181243,45.4043883]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.93, 0.92, 0.88),roof=(0.36, 0.3, 0.24),trim=(0.92,0.89,0.82),accent=(0.32,0.28,0.24))
+# The listed building is only part of this footprint: centre x, y, width, depth in metres.
+b.set_pts(rect(-0.024,-13.422,18.6,19.4,math.radians(19)))
+b.colors.update({"brick":(0.52,0.32,0.24),"stone":(0.58,0.56,0.52)})
+def front_edge(az):
+    best=None
+    for i,(a,c) in enumerate(b.edges()):
+        n,L=b.outward(a,c); eaz=math.degrees(math.atan2(n[0],n[1]))%360
+        d=min(abs(eaz-az),360-abs(eaz-az))
+        if best is None or d<best[0]: best=(d,i)
+    return best[1]
+FRONT=front_edge(19)
+b.walls(3.6,mat="wall")
+b.gable_roof(3.6,7.0,hip=True)
+b.openings_all(stories=1,front_edge=FRONT,front_bays=5,arch=False)
+b.porch(FRONT,width_frac=0.5,h=2.9,depth=2.0); b.box('wall',b.cx+8,b.cy,0,6.2,3.0,5.0); b.chimney(2,2,8.2)
+# same-agent critical judge (depth 2/2, NOT independent): largest discrepancy fix
+b.box('accent',b.cx+8,b.cy,6.2,6.5,3.4,5.4)  # JUDGE r1: east bay cap/dark board gable read missing
+finish(b,'clackamas')

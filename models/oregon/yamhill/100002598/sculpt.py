@@ -5,24 +5,33 @@ _REPO = next(q for q in _Path(__file__).resolve().parents if (q / 'pipeline/scul
 for _p in (_REPO / 'pipeline/manual', _REPO / 'pipeline'):
     if str(_p) not in _sys.path:
         _sys.path.insert(0, str(_p))
-import sys, math
-from pathlib import Path
-sys.path.insert(0, str((_REPO / 'pipeline/manual')))
-from _oregon_builder import B, record, ROOT
-from _oregon_tranche1_helpers import *
-from _t10_helpers import openings, porch_front, columns_front, pediment_front, tower_corner, chimneys, dormers_front, crests, crenellate, balconies_front, awning_front, bay_front, flat_roof2, front_edge, barrel, dome
-from _oregon_finish import finish
-REF='100002598'; AZ=324; EAVE=5.4; TOTAL=11.0; FLOORS=2
-# Wennerberg, John B., Barn, Carlton -- bespoke manual sculpt, tranche24. Front outward az 181deg per nomination/photo; render az 324.
-# Evidence: Sec7+embedded photos: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level; photos red steep barn rusty metal roof
-b=B(REF, wall=(0.6, 0.28, 0.22), roof=(0.68, 0.64, 0.58), trim=(0.88, 0.84, 0.76), accent=(0.5, 0.42, 0.36))
-FRONT=front_edge(b,181)
-b.walls(EAVE); band(b,0,0.8,'stone'); b.gable_roof(EAVE,TOTAL,hip=False,axis=[1,0]); panels(b,FRONT,3,0.2,3.6,w=2.2); panels(b,FRONT,1,6.2,8.4,w=1.6); openings(b,FRONT,1,EAVE,spacing=5.0,w=0.8,win_h=1.0,door=False)
-# render2 fix after render1-vs-photo review:
-band(b,5.15,5.4,'trim',off=0.22)
-# independent review fix (render3): doors on long side vs end-opening Dutch barn; added gable-end sliding/hayloft door panels on front gable reading, boxed eave band. Held merged outbuilding/breezeway confirmed
-_a,_c=b.edges()[FRONT]; _n,_L=b.outward(_a,_c); _yaw=math.atan2(_c[1]-_a[1],_c[0]-_a[0])
-def _fp(_t,_off=0): return (_a[0]+(_c[0]-_a[0])*_t+_n[0]*_off,_a[1]+(_c[1]-_a[1])*_t+_n[1]*_off)
-panels(b,FRONT,1,0.15,3.8,w=2.8,mat='accent'); panels(b,FRONT,1,5.9,8.3,w=1.7,mat='accent'); band(b,EAVE-0.4,EAVE-0.05,'trim',off=0.3)
-
-finish(b,EAVE,TOTAL,['Sec7+embedded photos: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level; photos red steep barn rusty metal roof','Queue footprint 387m2 GERS e9de7ae2-7cde-48f4-af5f-996bfaa2c59b front az 181deg'],['Unseen/secondary elevations inferred plain from footprint; bay rhythm from nomination Sec7/photos on principal facade', 'Render iteration x2 in REVIEW; fine ornament as bands/blocks, no photo textures', 'Sculptor pass only; separate reviewer follows (no render3/independent review by sculptor)', 'Photos embedded in nomination Text PDF (separate Photos PDF absent/stub); exterior photo pages viewed'],materials=None,held=True,held_reason='Footprint 387m2 vs 54x52ft barn (261m2); merges former outbuilding/breezeway mass, needs rematch',mismatch='footprint-oversize-merged',az=AZ,height_note='Eave/total from nomination stories/dimensions + photos, checked vs Overture height 4.774007320404053; see evidence')
+# 100002598 bespoke re-sculpt, Oregon Clackamas/Lane/Yamhill held rematch 2026-12-28.
+# Evidence read/viewed: Dutch/New England barn c1895 54x52ft steep metal gable, red drop siding/shiplap shingle lower fieldstone foundation boxed eaves, end sliding doors hayloft doors peak/second level, 501 doors; embedded colour photos (Photos PDF stub)
+# Latest Overture 2026-12-16.0 phase1 (+1km); lobe/footprint per phase1 candidate map.
+from _oregon_rematch_builder import *
+REF="100002598"
+NAME='Wennerberg, John B., Barn'
+# Overture footprints the model is built on; county index.yaml lists the same versions.
+FOOTPRINTS=[
+ {'gersId':'e9de7ae2-7cde-48f4-af5f-996bfaa2c59b','version':2,
+  'outline':[[-123.178309,45.290948],[-123.17831,45.290925],[-123.178087,45.290923],[-123.178084,45.291076],[-123.178306,45.291078],[-123.178307,45.29104],[-123.17842,45.291041],[-123.178422,45.290949],[-123.178309,45.290948]]},
+]
+b=B(REF,NAME,FOOTPRINTS,wall=(0.6, 0.28, 0.22),roof=(0.68, 0.64, 0.58),trim=(0.92,0.89,0.82),accent=(0.32,0.28,0.24))
+# The listed building is only part of this footprint: centre x, y, width, depth in metres.
+b.set_pts(rect(6.93,0.979,17.4,17.1))
+b.colors.update({"brick":(0.52,0.32,0.24),"stone":(0.58,0.56,0.52)})
+def front_edge(az):
+    best=None
+    for i,(a,c) in enumerate(b.edges()):
+        n,L=b.outward(a,c); eaz=math.degrees(math.atan2(n[0],n[1]))%360
+        d=min(abs(eaz-az),360-abs(eaz-az))
+        if best is None or d<best[0]: best=(d,i)
+    return best[1]
+FRONT=front_edge(180)
+b.walls(5.4,mat="wall")
+b.gable_roof(5.4,11.0,axis=[1,0])
+b.openings_all(stories=1,front_edge=FRONT,front_bays=5,arch=False)
+b.face_openings(0,3,0.2,3.8,w=2.4); b.face_openings(0,1,5.9,8.3,w=1.7)
+# same-agent critical judge (depth 2/2, NOT independent): largest discrepancy fix
+b.box('stone',b.cx,b.cy,0,0.8,17.4,17.1)  # JUDGE r1: fieldstone foundation under-read
+finish(b,'yamhill')

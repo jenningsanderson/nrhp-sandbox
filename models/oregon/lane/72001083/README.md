@@ -33,9 +33,8 @@ quality:
   provisional: false
   footprint_mismatch: Footprint merged/oversize + duplicate GERS; see heldReason
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: **HELD**.'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.1/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/72001083.py
 model_file: models/oregon/lane/models-by-gers/9edd8339-ccb2-4241-a01b-77e80563aee3.gltf
 index: models/oregon/lane/index.yaml
 ---
@@ -46,7 +45,7 @@ University of Oregon, Eugene, Lane County, Oregon.
 
 Status **held** — held: Latest Overture footprint 9edd8339 2740m2 merges Villard Hall (115x69ft) with University Theatre west, duplicate GERS for 72001083/72001082 combined listing; east block not delineated to Villard depth, footprint-fit 2/5, held pending split/rematch.. GERS `9edd8339-ccb2-4241-a01b-77e80563aee3`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/72001083.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -59,33 +58,27 @@ Footprint merged/oversize + duplicate GERS; see heldReason
 
 ## Judge / review summary
 
-Review verdicts: Verdict: **HELD**.
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 3.1/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**72001083 Villard Hall — REVIEW**
+County: Lane | University of Oregon, Eugene
+Match: GERS 9edd8339-ccb2-4241-a01b-77e80563aee3 (previous 9edd8339-ccb2-4241-a01b-77e80563aee3) distanceM 0.0 areaM2 2740.2 78.8x44.8m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 9edd8339 named Villard Hall contains Villard/Robinson Theater places point inside, but 2740m2/78.8x44.8m merges Villard+University Theatre W; east block depth ~41m vs Villard 21m, no delineated 115x69ft lobe University Hall b576f140 rejected Deady/other hall; duplicate refs 72001083+72001082 combined listing retained
 
-Status: **HELD**
+Evidence: Villard Hall 115x69ft brick/concrete corner pale mansard towers arched windows 1-3-1 salient cornice; Deady Hall separate
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001083.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001083.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/72001083-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-Evidence: Text+Photos read/viewed. 115x69ft brick/concrete, 2 stories+basement, corner mansard towers, 1-3-1 windows, central salient/porches. Sculpted at east envelope.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-Iteration (render1 -> render2, vs photo): Render1 mansard read as hip/towers squat; steepened mansard, raised caps, enlarged porch.
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3.5, 3.5, 3.5, 3, 2) mean 3.1. Footprint-fit >=2.5 required to publish.
 
-Gaps/held: HELD: duplicate GERS with 72001082 + merged footprint 78.7x44.6m vs 35x21m (University Theatre joined west). Not publishable as sited; needs rematch/split.
+### Gaps
+- HELD footprint-fit 2/5 duplicate/shared merged theatre
 
-Script: `pipeline/manual/72001083.py` · Renders: render1, render2
-
-### Independent review (render3, 2026-12-27)
-
-Reviewer did not sculpt the original. Cache nomination text read and
-photos viewed (substitute sources labelled where NPS not digitized);
-render2 compared against photos.
-
-Largest defect: Dark pointed pyramid tower caps and dark hip vs photo pale truncated mansard troncs over dark stone walls.
-
-Fix: Truncated pale mansard frustums with flat caps, oeil-de-boeuf in mansard, pale main mansard, darkened walls; HELD unchanged (duplicate GERS + merged footprint). Reran `python3 pipeline/manual/72001083.py 3` -> render3,
-viewed render3. Metadata iterations=3 with `independentReview` record.
-
-Verdict: **HELD**.
+Result: held — Latest Overture footprint 9edd8339 2740m2 merges Villard Hall (115x69ft) with University Theatre west, duplicate GERS for 72001083/72001082 combined listing; east block not delineated to Villard depth, footprint-fit 2/5, held pending split/rematch.

@@ -34,10 +34,8 @@ quality:
     several houses) vs 8-lot Corning Court Ensemble; sculpted ensemble held, footprint-fit 2/5, needs
     per-house split/rematch in latest Overture 2026-12-16.0.'
   gaps_count: 1
-  judge_summary: 'Review verdicts: Verdict: HELD — HELD ensemble footprint 486m2/20x36m merges multiple
-    of 5 houses; one volume cannot represent ensemble, needs split/rematch | Verdict: held'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.7/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/91000043.py
 model_file: models/oregon/jackson/models-by-gers/24cb05d4-1b20-43ef-9039-c8deaad4fa8d.gltf
 index: models/oregon/jackson/index.yaml
 ---
@@ -48,7 +46,7 @@ index: models/oregon/jackson/index.yaml
 
 Status **held** — held: Ensemble footprint identity unestablished: 5 Overture polygons (old 24cb05d4 merges several houses) vs 8-lot Corning Court Ensemble; sculpted ensemble held, footprint-fit 2/5, needs per-house split/rematch in latest Overture 2026-12-16.0.. GERS `24cb05d4-1b20-43ef-9039-c8deaad4fa8d`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/91000043.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -60,23 +58,29 @@ Ensemble footprint identity unestablished: 5 Overture polygons (old 24cb05d4 mer
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — HELD ensemble footprint 486m2/20x36m merges multiple of 5 houses; one volume cannot represent ensemble, needs split/rematch | Verdict: held
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.7/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**91000043 — Corning Court Ensemble, Medford**
+Match: held GERS 24cb05d4-1b20-43ef-9039-c8deaad4fa8d (all modelled GERS ['24cb05d4-1b20-43ef-9039-c8deaad4fa8d', '59837076-1ee8-4c63-96d6-53f9c721e687', 'ae5528f4-7cb2-452b-99d0-25863e21534c', '08ee4d3c-05cf-4e4e-bb53-2202a3eeb473', '893c3005-5344-4abd-97f6-c1720535e113']) assumptive, old GERS 24cb05d4-1b20-43ef-9039-c8deaad4fa8d
+Rejection/reassignment/lobe evidence:
+- ENSEMBLE attempt old 24cb05d4 + 11/6/15/16 Corning polygons
+- 8-lot/house identity vs 5 polygons; old polygon merges several houses, per-house identity unestablished
 
-Verdict: HELD — HELD ensemble footprint 486m2/20x36m merges multiple of 5 houses; one volume cannot represent ensemble, needs split/rematch
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: Corning Court ensemble 5 houses 1906-26 Colonial/Mission; modelled one gabled house with dormers/porch from photos
-Model: eave 5.2 m, total 8.2 m, floors 2, roof gable, front azimuth 180, GERS 24cb05d4-1b20-43ef-9039-c8deaad4fa8d, footprint area 486 m2, queue height None, queue floors None, score 78.5. Bespoke features: porch_front(b,FRONT,0.8,2.0,3.2,5); dormers_front(b,FRONT,2,EAVE,TOTAL); chimneys(b,1,TOTAL)
-Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
-Files: pipeline/manual/91000043.py; models/oregon/by-gers/24cb05d4-1b20-43ef-9039-c8deaad4fa8d/model.gltf + metadata.json; render1, render2, 91000043-REVIEW.md
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000043.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000043.pdf (cache conflation/oregon-jackson-marion/cache/91000043-*.pdf; Section 7 text read, photo pages viewed 2026-12-28)
+Evidence: Planned ensemble 8 lots Colonial Revival/Bungalow/English Cottage/Mission weatherboard/shingle/stucco
 
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
-Largest discrepancy fix: held confirmed (5-house ensemble merged footprint); gable pediment added to held model. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+### Iterations
+- render1 initial bespoke re-sculpt rooted in latest-Overture footprint/lobe, from text/photos
+- render2 JUDGE same-agent: largest discrepancy fixed (azimuth/front, tower/pavilion/belvedere/monitor/chimney/porch-edge fixes where applicable, see script JUDGE r1 comments)
+- render3 JUDGE same-agent: re-render vs photo viewpoint, scores below
+
+### Critical judge (same-agent second/third pass, depth 2/2 — NOT independent review)
+Scores /5: massingRoof=3 openingsBays=3 features=2.5 materials=3 footprintFit=2 mean=2.7. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- HELD footprint-fit 2/5: ensemble polygons do not delineate 8 houses
+
+Result: held models/oregon/jackson/models-by-gers/24cb05d4-1b20-43ef-9039-c8deaad4fa8d.gltf bytes=210837 sha256=3c8573f8bfb71f5c2dec7e005891afa56bd54acde291cb59ba3ba5ac5cfaad90 — Ensemble footprint identity unestablished: 5 Overture polygons (old 24cb05d4 merges several houses) vs 8-lot Corning Court Ensemble; sculpted ensemble held, footprint-fit 2/5, needs per-house split/rematch in latest Overture 2026-12-16.0.

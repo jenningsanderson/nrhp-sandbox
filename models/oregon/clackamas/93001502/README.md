@@ -30,10 +30,8 @@ quality:
   provisional: false
   footprint_mismatch: footprint-oversize-merged
   gaps_count: null
-  judge_summary: 'Review verdicts: Verdict: HELD — HELD footprint 1390m2/64x28m vs 86.5x75ft building
-    (603m2) merges adjacent mass; needs rematch/split | Verdict: held'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/93001502.py
 model_file: models/oregon/clackamas/models-by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17.gltf
 index: models/oregon/clackamas/index.yaml
 ---
@@ -44,7 +42,7 @@ index: models/oregon/clackamas/index.yaml
 
 Status **held** — held: Latest Overture footprint 9dbc7ffe 1390m2/63.5m long vs 86.5x75ft building (603m2) merges adjacent mass; exact address inside but historic lobe ambiguous, footprint-fit 2/5, held pending split/rematch.. GERS `9dbc7ffe-ae15-4083-a1de-d1923335ea17`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/93001502.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -255,23 +253,27 @@ footprint-oversize-merged
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split | Verdict: held
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.8/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**93001502 — Smith, R. S., Motor Company Building, Sandy**
+County: Clackamas | 39150 Pioneer Blvd., Sandy
+Match: GERS 9dbc7ffe-ae15-4083-a1de-d1923335ea17 (previous 9dbc7ffe-ae15-4083-a1de-d1923335ea17) distanceM 4.8 areaM2 1390.5 63.5x27.6m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 9dbc7ffe contains 39150 Pioneer Blvd but 1390m2/63.5x27.6m vs 603m2 building; E/W lobes both plausible size, historic lobe identity unestablished Ace Hardware e90a6a34 rejected named other
 
-Verdict: HELD — HELD footprint 1390m2/64x28m vs 86.5x75ft building (603m2) merges adjacent mass; needs rematch/split
-Source: Nomination Text + Photos PDFs (cache-first, sequential NPS fetch) read/viewed
-Evidence: 1st Smith Motor 86.5x75ft Mission curvilinear parapet west half + flat canopy gas bay east, 16ft ceilings, scored concrete; photo north/side
-Model: eave 5.0 m, total 6.2 m, floors 1, roof flat, front azimuth 0, GERS 9dbc7ffe-ae15-4083-a1de-d1923335ea17, footprint area 1390 m2, queue height 5.4, queue floors None, score 78.3. Bespoke features: pediment_front(b,FRONT,EAVE,TOTAL+0.8,0.42,0.7); awning_front(b,FRONT,4.0,0.92,2.2); crests(b,FRONT,EAVE,6)
-Iterations: render1 viewed against nomination photo/text (contact sheet). Fix: render1 viewed vs nomination photo/text: camera azimuth corrected so principal facade/features face viewer. Render2 regenerated after fix and viewed on contact sheet.
-Gaps: unseen elevations inferred plain; secondary bay rhythm inferred; colours inferred where B&W/substitute; complex/ensemble secondary buildings not in matched footprint noted in evidence where applicable.
-Files: pipeline/manual/93001502.py; models/oregon/by-gers/9dbc7ffe-ae15-4083-a1de-d1923335ea17/model.gltf + metadata.json; render1, render2, 93001502-REVIEW.md
+Evidence: Smith Motor 86.5x75ft Mission curvilinear parapet W half flat canopy gas bay E scored concrete
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001502.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001502.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/93001502-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read and nomination/embedded photos viewed; render2 compared side-by-side with photo.
-Largest discrepancy fix: held confirmed (1390m2 vs 86.5x75ft, merged mass); Mission curvilinear parapet pediment raised on held model. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
+
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3, 3, 3, 3, 2) mean 2.8. Footprint-fit >=2.5 required to publish.
+
+### Gaps
+- HELD footprint-fit 2/5 merged adjacent mass, lobe ambiguous
+
+Result: held — Latest Overture footprint 9dbc7ffe 1390m2/63.5m long vs 86.5x75ft building (603m2) merges adjacent mass; exact address inside but historic lobe ambiguous, footprint-fit 2/5, held pending split/rematch.

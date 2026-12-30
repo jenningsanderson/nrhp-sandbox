@@ -32,10 +32,8 @@ quality:
   provisional: false
   footprint_mismatch: footprint-oversize
   gaps_count: 2
-  judge_summary: 'Review verdicts: Verdict: HELD — Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2;
-    length oversize/merges rear structures, needs rematch | Verdict: held'
+  judge_summary: 'Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.9/5, not independently reviewed. Still held, see the reason above.'
 sculpt: sculpt.py
-source_script: pipeline/manual/87000344.py
 model_file: models/oregon/yamhill/models-by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296.gltf
 index: models/oregon/yamhill/index.yaml
 ---
@@ -46,7 +44,7 @@ index: models/oregon/yamhill/index.yaml
 
 Status **held** — held: Latest Overture footprint 0b42a8e1 204m2 plain parallelogram ~24m long vs 28x54ft house (140m2) merges rear structures with no delineated lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.. GERS `0b42a8e1-3b40-4bc7-b1d1-de35cb680296`. The county `index.yaml` is authoritative for NRHP ref → GERS, status, and held reason.
 
-`sculpt.py` is the bespoke hand-built model script (migrated from `pipeline/manual/87000344.py`, paths patched repo-root-relative). Running it rebuilds the model packet/render at the legacy output paths named in the script; it does not update `index.yaml` or `models-by-gers/`.
+`sculpt.py` is the bespoke hand-built model script, with its Overture footprint inside it. Running it writes the model to `model_file` above.
 
 ## Footprint mismatch
 
@@ -59,40 +57,27 @@ footprint-oversize
 
 ## Judge / review summary
 
-Review verdicts: Verdict: HELD — Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch | Verdict: held
+Re-sculpted 2026-12-28 on the footprint above; same-agent judge mean 2.9/5, not independently reviewed. Still held, see the reason above.
 
 ## Review notes
 
 _From the review done while this model was sculpted. Some of the files it names aren't in this repository._
 
-**87000344 — Diehl--Seitters House (Dayton)**
+County: Yamhill | 527 Church St., Dayton
+Match: GERS 0b42a8e1-3b40-4bc7-b1d1-de35cb680296 (previous 0b42a8e1-3b40-4bc7-b1d1-de35cb680296) distanceM 45.0 areaM2 203.8 21.0x24.4m latest Overture 2026-12-16.0 +1km envelope
+Rejection/reassignment/lobe: Current 0b42a8e1 contains exact 527 Church St but plain parallelogram 204m2 length ~24m vs 16.5m house, rear structures merged no articulation; NRHP point 45m E f7fff5a9 137m2 contains 531 Church rejected neighbour despite area fit
 
-Verdict: HELD — Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch
+Evidence: 1st Classic Revival clapboard 28x54ft medium gable rear shed wing small lattice porch
+Nomination: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000344.pdf | https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000344.pdf (cache conflation/oregon-clackamas-lane-yamhill/cache/87000344-*.pdf, text read, photos viewed; embedded-photo label where applicable)
 
-Source: NPS nomination Text + Photos PDFs (cache-first sequential fetch, conflation/oregon/cache/87000344-Text.pdf, 87000344-Photos.pdf). Section 7 read and photos viewed before sculpting.
+### Iterations
+- render1 bespoke re-sculpt from text/photos rooted in latest footprint/delineated lobe
+- render2 same-agent critical judge fix (see script JUDGE r1 comment)
 
-Evidence: Sec7: 1st Classic Revival clapboard 28x54ft, medium gable eave to SE street, rear shed wing, small front porch lattice; photo white gable house porch
+### Critical judge (same-agent, depth 2/2 — NOT independent review)
+Scores /5 massingRoof/openingsBays/features/materials/footprintFit: (3, 3, 3, 3.5, 2) mean 2.9. Footprint-fit >=2.5 required to publish.
 
-Model: bespoke `pipeline/manual/87000344.py` rooted on the Overture footprint from
-`conflation/oregon/queue.json` (area 204 m2, GERS `0b42a8e1-3b40-4bc7-b1d1-de35cb680296`).
-Eave 3.4 m, total 5.8 m, roof `gable`, floors/opening rows 1,
-front azimuth ~144deg. Features written in script: porch_small, chimneys:1.
-No generic generator, no photo textures. Unseen elevations use the documented
-bay rhythm and are undocumented inference.
+### Gaps
+- HELD footprint-fit 2/5 length oversize merged rear
 
-Iterations: render1 viewed against nomination photos/text; largest discrepancy
-fix for render2: window height scaled to floor height and brick chimney color corrected. Renders: render1,
-render2.
-
-Gaps: Fine ornament (brackets, cresting, patterned shingles/brick, signage) is
-represented by bands/blocks, not literal detail. Palette from nomination
-material/photo tone where photos are B/W. HELD: Footprint 204m2 rect 24x8.4m vs nomination 28x54ft=140m2; length oversize/merges rear structures, needs rematch
-Separate reviewer follows; render3/independent review not done by sculptor.
-
-Files: script `pipeline/manual/87000344.py`; packet `models/oregon/by-gers/0b42a8e1-3b40-4bc7-b1d1-de35cb680296/model.gltf` +
-`metadata.json` (59242 bytes, sha256 c64b0d888961…).
-
-### Independent review (separate agent, did not sculpt)
-Verdict: held
-Source checked: nomination Section 7 text re-read (cache `conflation/oregon/cache/87000344-Text.pdf`), nomination photos viewed (`87000344-Photos.pdf`), render2 compared with photo/text.
-Largest discrepancy fix: held confirmed (204m2 vs 28x54ft=140m2, length oversize); lattice front porch and boxed-eave cornice per Sec7 added; held flag retained. Regenerated bespoke script (no procedural generator), render3 saved: render3.
+Result: held — Latest Overture footprint 0b42a8e1 204m2 plain parallelogram ~24m long vs 28x54ft house (140m2) merges rear structures with no delineated lobe; exact address identity but footprint-fit 2/5, held pending split/redraw.
