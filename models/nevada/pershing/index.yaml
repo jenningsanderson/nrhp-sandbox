@@ -1,0 +1,633 @@
+schema: nrhp-county-index/v1
+state: nevada
+county: Pershing
+countySlug: pershing
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEVADA, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -118.563247
+- 40.132901
+- -118.460864
+- 40.255889
+counts:
+  entries: 5
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  9f78bc83-4251-4196-a0ff-f5c9f982df74:
+    gersId: 9f78bc83-4251-4196-a0ff-f5c9f982df74
+    nrhpRefs:
+    - '04000300'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '04000300'
+    county: Pershing
+    countySlug: pershing
+    alsoInCounties: []
+    overture:
+    - gersId: 9f78bc83-4251-4196-a0ff-f5c9f982df74
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 04000300/candidate.gltf
+    modelPath: models/nevada/pershing/04000300/candidate.gltf
+    bytes: 427896
+    sha256: 01a6c2a74e152b4267b886272bc3655a1a55cbf8c25726b92d1a91dad4cca4df
+    web:
+    - ref: '04000300'
+      name: Central Pacific Railroad Depot
+      city: Lovelock
+      county: Pershing
+      address: 1005 W. Broadway Ave.
+      lon: -118.47366525
+      lat: 40.17987765
+      gers: 9f78bc83-4251-4196-a0ff-f5c9f982df74
+      eave: 6.4
+      total: 9.4
+    anchor:
+      lon: -118.47366525
+      lat: 40.17987765
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c5008926509e5dc0d1cc936b0a174440b804e09f529e5dc0db03087a0317444065deaaeb509e5dc0353b9c0a021744408a1c226e4e9e5dc02b0428fc08174440c5008926509e5dc0d1cc936b0a174440
+      bbox:
+      - -118.473793
+      - 40.1797498
+      - -118.473537
+      - 40.1800055
+    metadata:
+      nrhp:
+        ref: '04000300'
+        name: Central Pacific Railroad Depot
+        resourceType: building
+        address: 1005 W. Broadway Ave.
+        city: Lovelock
+        county: Pershing
+        state: NEVADA
+        certDate: 2004-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -118.473863602
+        - 40.17977026800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000300.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000300.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000300
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9f78bc83-4251-4196-a0ff-f5c9f982df74
+          version: 2
+          score: 33.5
+          distM: 6.5
+          areaM2: 272.1
+          height: 2.5815374851226807
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 6.5m
+          centroid: &id003
+          - -118.4736651
+          - 40.1798778
+        topCandidates:
+        - gers: 88028739-921e-46bd-b866-8b630cd3cbf9
+          version: 1
+          score: 35.0
+          distM: 5.0
+          areaM2: 163.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.0m
+          centroid:
+          - -118.4738174
+          - 40.179889
+        - gers: 9f78bc83-4251-4196-a0ff-f5c9f982df74
+          version: 2
+          score: 33.5
+          distM: 6.5
+          areaM2: 272.1
+          height: 2.5815374851226807
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: fcb2af29-d922-4867-aa86-cd34141d52fe
+          version: 4
+          score: 0.0
+          distM: 534.5
+          areaM2: 85.3
+          height: 2.1385836601257324
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4773618
+          - 40.1757277
+        - gers: aeca10ae-8a38-4958-834b-94c8cebb57c4
+          version: 4
+          score: 0.0
+          distM: 518.8
+          areaM2: 157.0
+          height: 2.0281176567077637
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4771543
+          - 40.1757291
+        - gers: 4fdcc39c-ebed-4ae8-9e39-a0951f97511d
+          version: 4
+          score: 0.0
+          distM: 533.6
+          areaM2: 119.7
+          height: 4.416919708251953
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4775214
+          - 40.1758022
+      review:
+        sculptorAgent: 1bb13eab-f84f-4a83-a59f-444a8412e250
+        judgeAgent: 5f5da2fd-9eb2-4a0a-80d8-1c8511e0adf9
+        fixAgent: 2ef486dc-d918-4bbf-886d-27f1dee7cb58
+        rejudgeAgent: 49ca8180-eeb6-420e-8b70-31c6d226e2e4
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Northern transverse gable and roof mass still oversized/dominant vs the baggage wing in Photos
+          1-3, with SP yellow/green-roof colours missing; duplicate-trace footprint (chosen 272.1 m2, 6.5 m, score 33.5) unresolved.
+        judgeRounds: 2
+  82fa3191-1429-4f20-8da5-5e78fa630c49:
+    gersId: 82fa3191-1429-4f20-8da5-5e78fa630c49
+    nrhpRefs:
+    - '81000384'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '81000384'
+    county: Pershing
+    countySlug: pershing
+    alsoInCounties: []
+    overture:
+    - gersId: 82fa3191-1429-4f20-8da5-5e78fa630c49
+      version: 1
+    footprintProblem: too-big
+    modelFile: 81000384/candidate.gltf
+    modelPath: models/nevada/pershing/81000384/candidate.gltf
+    bytes: 284678
+    sha256: e470af99d04e4dce9d03758b9c47621623eeb06a54da61a4d7e5677f461fd70c
+    web:
+    - ref: '81000384'
+      name: Marzen House
+      city: Lovelock
+      county: Pershing
+      address: S of Lovelock
+      lon: -118.4823597
+      lat: 40.170448225
+      gers: 82fa3191-1429-4f20-8da5-5e78fa630c49
+      eave: 6.9
+      total: 8.7
+    anchor:
+      lon: -118.4823597
+      lat: 40.170448225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000008dcaf21ae09e5dc0123f106ad015444010d72082e09e5dc025c4a6dfcf154440b278fbbdde9e5dc0209d15accc15444054d856fddb9e5dc0b997eab8d0154440593332c8dd9e5dc029756e7fd315444047dcad76de9e5dc08e9c3bb0d2154440bd512b4cdf9e5dc06417563bd4154440167d4ff6e09e5dc0f4c308e1d11544408dcaf21ae09e5dc0123f106ad0154440
+      bbox:
+      - -118.4824806
+      - 40.1703086
+      - -118.4821771
+      - 40.1705393
+    metadata:
+      nrhp:
+        ref: '81000384'
+        name: Marzen House
+        resourceType: building
+        address: S of Lovelock
+        city: Lovelock
+        county: Pershing
+        state: NEVADA
+        certDate: 1981-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -118.48247413899998
+        - 40.170651243000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000384.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000384.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000384
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 82fa3191-1429-4f20-8da5-5e78fa630c49
+          version: 1
+          score: 44.5
+          distM: 14.8
+          areaM2: 344.7
+          height: null
+          name: Marzen House Museum
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 14.8m
+          - name-sim 0.77 'Marzen House Museum'
+          centroid: &id006
+          - -118.4823361
+          - 40.1704302
+        topCandidates:
+        - gers: 82fa3191-1429-4f20-8da5-5e78fa630c49
+          version: 1
+          score: 44.5
+          distM: 14.8
+          areaM2: 344.7
+          height: null
+          name: Marzen House Museum
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: c59b7cff-e21d-442a-8556-d0a08fe3ba6f
+          version: 4
+          score: 38.3
+          distM: 1.7
+          areaM2: 184.1
+          height: 4.063469886779785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.7m
+          centroid:
+          - -118.4825871
+          - 40.1706183
+        - gers: ac98abac-d3c2-42e9-ac73-e013fea38eb3
+          version: 4
+          score: 8.6
+          distM: 31.4
+          areaM2: 73.3
+          height: 2.4900708198547363
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4827694
+          - 40.1709016
+        - gers: d167bb89-57db-48a9-addf-91f23ce47b15
+          version: 4
+          score: 7.9
+          distM: 32.1
+          areaM2: 35.2
+          height: 1.861764669418335
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.482844
+          - 40.1707998
+        - gers: 15a18cbe-713e-40a6-a3c0-353ad947c778
+          version: 4
+          score: 2.1
+          distM: 37.9
+          areaM2: 191.0
+          height: 3.302881956100464
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4830012
+          - 40.1705866
+      review:
+        sculptorAgent: 1bb13eab-f84f-4a83-a59f-444a8412e250
+        judgeAgent: 5f5da2fd-9eb2-4a0a-80d8-1c8511e0adf9
+        fixAgent: 2ef486dc-d918-4bbf-886d-27f1dee7cb58
+        rejudgeAgent: 49ca8180-eeb6-420e-8b70-31c6d226e2e4
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Chosen named footprint 344.7 m2 remains merged/oversize vs documented house+addition+porch (~190
+          m2), so the documented-size model does not root in/fill the polygon and the anchor is unverified; pointed window
+          arches also regress from segmental.
+        judgeRounds: 2
+  unmatched-86001077:
+    gersId: null
+    nrhpRefs:
+    - '86001077'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Pershing
+    countySlug: pershing
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001077'
+      name: Pershing County Courthouse
+      city: Lovelock
+      county: Pershing
+      address: 400 Main St.
+      lon: -118.50358781999995
+      lat: 40.14290120000004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001077'
+        name: Pershing County Courthouse
+        resourceType: building
+        address: 400 Main St.
+        city: Lovelock
+        county: Pershing
+        state: NEVADA
+        certDate: 1986-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -118.50358781999995
+        - 40.14290120000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001077.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001077.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001077
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  9af5637e-0438-4f54-a96a-bfbda28a03de:
+    gersId: 9af5637e-0438-4f54-a96a-bfbda28a03de
+    nrhpRefs:
+    - '90000134'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Pershing
+    countySlug: pershing
+    alsoInCounties: []
+    overture:
+    - gersId: 9af5637e-0438-4f54-a96a-bfbda28a03de
+      version: 2
+    footprintProblem: none
+    modelFile: 90000134/candidate.gltf
+    modelPath: models/nevada/pershing/90000134/candidate.gltf
+    bytes: 109841
+    sha256: 2c2a84535f6da6f6f0e20790c71c7018d247fca00047296714b2b1f8689ededf
+    web:
+    - ref: '90000134'
+      name: US Post Office--Lovelock Main
+      city: Lovelock
+      county: Pershing
+      address: 390 Main St.
+      lon: -118.475306175
+      lat: 40.1805794
+      gers: 9af5637e-0438-4f54-a96a-bfbda28a03de
+      eave: 6.0
+      total: 6.4
+    anchor:
+      lon: -118.475306175
+      lat: 40.1805794
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002afd29fa689e5dc0eb40310d1e174440feb627486c9e5dc0dda0acce20174440da4d3adb6d9e5dc0e61368661c1744403b34d18c6a9e5dc0f3b3eca4191744402afd29fa689e5dc0eb40310d1e174440
+      bbox:
+      - -118.4754551
+      - 40.1804701
+      - -118.4751573
+      - 40.1806887
+    metadata:
+      nrhp:
+        ref: '90000134'
+        name: US Post Office--Lovelock Main
+        resourceType: building
+        address: 390 Main St.
+        city: Lovelock
+        county: Pershing
+        state: NEVADA
+        certDate: 1990-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -118.47529216599997
+        - 40.18065298300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000134.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000134.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000134
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9af5637e-0438-4f54-a96a-bfbda28a03de
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 332.9
+          height: 7.0266571044921875
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -118.4753062
+          - 40.1805794
+        topCandidates:
+        - gers: 9af5637e-0438-4f54-a96a-bfbda28a03de
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 332.9
+          height: 7.0266571044921875
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: fd512c18-8644-429c-b13d-f039c215a2ff
+          version: 2
+          score: 19.4
+          distM: 20.6
+          areaM2: 462.8
+          height: 7.060184001922607
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -118.475038
+          - 40.180505
+        - gers: 35b75424-c9a9-41b8-9844-2b931a592bfc
+          version: 1
+          score: 6.8
+          distM: 33.2
+          areaM2: 520.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -118.4746802
+          - 40.1805758
+        - gers: 3ef2bced-d365-4876-9c39-738f0a313adc
+          version: 4
+          score: 4.4
+          distM: 35.6
+          areaM2: 1080.4
+          height: 5.420049667358398
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4757674
+          - 40.1810592
+        - gers: 376db6db-dff3-44ac-8858-bc3e02fe33d7
+          version: 2
+          score: 0.0
+          distM: 450.3
+          areaM2: 614.4
+          height: 3.0319318771362305
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -118.4764754
+          - 40.1765797
+      review:
+        sculptorAgent: 1bb13eab-f84f-4a83-a59f-444a8412e250
+        judgeAgent: 5f5da2fd-9eb2-4a0a-80d8-1c8511e0adf9
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 5.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: Recessed entry/flanking bays read as dark slabs; inward-stepping brick courses and soldier-course
+          arches are simplified, sign lettering absent.
+        judgeRounds: 1
+  unmatched-91001528:
+    gersId: null
+    nrhpRefs:
+    - '91001528'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Pershing
+    countySlug: pershing
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '91001528'
+      name: Vocational--Agriculture Building
+      city: Lovelock
+      county: Pershing
+      address: 1170 Elmhurst St.
+      lon: -118.55024650999997
+      lat: 40.24588947500007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '91001528'
+        name: Vocational--Agriculture Building
+        resourceType: building
+        address: 1170 Elmhurst St.
+        city: Lovelock
+        county: Pershing
+        state: NEVADA
+        certDate: 1991-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -118.55024650999997
+        - 40.24588947500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001528.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001528.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001528
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
