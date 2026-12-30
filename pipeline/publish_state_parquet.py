@@ -32,13 +32,15 @@ MIN_COVERAGE = 0.9  # share of the state's publishable buildings that must be in
 
 
 def expected_rows(state_dir):
-    """Buildings with a sculpt script, minus those the index holds back for a better match."""
-    n = 0
+    """Buildings with a sculpt script. The build ships held ones too, but only if they have a location."""
+    scripts = set()  # a listing with several buildings has one script
     for index in state_dir.glob("*/index.yaml"):
         for e in ((yaml.safe_load(index.read_text()) or {}).get("models") or {}).values():
-            if e.get("status") != "held":
-                n += sum((index.parent / str(r) / "sculpt.py").exists() for r in e.get("nrhpRefs") or [])
-    return n
+            located = {str(w.get("ref")) for w in e.get("web") or [] if w.get("lon") is not None}
+            for ref in map(str, e.get("nrhpRefs") or []):
+                if e.get("status") != "held" or ref in located or (e.get("anchor") or {}).get("verified"):
+                    scripts.add(index.parent / ref / "sculpt.py")
+    return sum(s.exists() for s in scripts)
 
 
 def check(path, state, sculpted, allow_partial=False):
@@ -52,7 +54,7 @@ def check(path, state, sculpted, allow_partial=False):
     if set(states) != {state}:
         sys.exit(f"{path} holds {sorted(set(map(str, states))) or 'no rows'}, expected only {state}")
     if len(states) < MIN_COVERAGE * sculpted and not allow_partial:
-        sys.exit(f"{path} has {len(states)} of {state}'s {sculpted} sculpted buildings (not counting held ones). "
+        sys.exit(f"{path} has {len(states)} of {state}'s {sculpted} sculpted buildings. "
                  "Check the build's skipped list, or pass --allow-partial to publish it anyway.")
     return len(states)
 
@@ -122,7 +124,7 @@ def main():
     rows = check(path, a.state, sculpted, a.allow_partial)
     meta = release(path, a.state, rows, datetime.datetime.now(datetime.timezone.utc))
     print(json.dumps(meta, indent=2))
-    print(f"{rows} of {sculpted} sculpted buildings (not counting held ones), {meta['bytes'] / 1e6:.1f} MB")
+    print(f"{rows} of {sculpted} sculpted buildings, {meta['bytes'] / 1e6:.1f} MB")
     if not a.execute:
         print(f"Dry run: would upload to s3://{BUCKET}/{a.state}/. Add --execute to publish.")
         return
