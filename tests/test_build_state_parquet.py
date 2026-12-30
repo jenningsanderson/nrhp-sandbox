@@ -65,6 +65,9 @@ class BuildStateParquet(unittest.TestCase):
         self.assertLessEqual(MAP_COLUMNS, set(row))
         self.assertEqual(row["nrhp_refs"], ["1", "9"])   # the map labels a building by its first ref
         self.assertEqual(json.loads(row["materials_json"]), MATERIALS)
+        provenance = json.loads(row["provenance_json"])
+        self.assertEqual((provenance["index"], provenance["sculpt"]),
+                         ("models/oregon/lane/index.yaml", "models/oregon/lane/1/sculpt.py"))
         self.assertEqual(row["model_sha256"], hashlib.sha256(row["model_blob"]).hexdigest())
 
 

@@ -105,7 +105,8 @@ def finish(b,evidence,gaps,mismatch,eave,total,photo_pages,az=35,notes=""):
     out=ROOT/f"models/montana/by-gers/{gers}"; out.mkdir(parents=True,exist_ok=True)
     info=b.write(out/"model.gltf")
     it=int(os.environ.get("ITER","2"))
-    rev=ROOT/"pipeline/manual-review"; rev.mkdir(exist_ok=True)
+    rev=ROOT/"pipeline/manual-review"
+    if not os.environ.get("NRHP_NO_RENDER"): rev.mkdir(exist_ok=True)
     render(out/"model.gltf",rev/f"{b.ref}-render{it}.png",az=az)
     meta={
      "gersId":gers,"state":"montana",

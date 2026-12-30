@@ -12,6 +12,7 @@ sys.path.insert(0,str((_REPO / 'pipeline/manual')))
 from _batch2_builder import B,record,render,ROOT
 
 def render_z(path,out,az=20):
+ if __import__("os").environ.get("NRHP_NO_RENDER"): return  # the parquet build discards previews
  import base64,struct
  import numpy as np
  from PIL import Image
