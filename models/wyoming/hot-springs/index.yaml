@@ -31,7 +31,7 @@ models:
     county: Hot Springs
     countySlug: hot-springs
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: e32315bf-33bc-4874-8a9f-d91ffe26b953
       version: 2
     modelFile: 100007161/candidate.gltf
@@ -86,6 +86,7 @@ models:
         overtureRelease: 2026-12-16.0
         identity: 'see README match decision; detail provisional: nomination not digitized, substitute photo; stepped footprint
           annex unverified'
+        footprints: *id001
         chosen:
           gers: e32315bf-33bc-4874-8a9f-d91ffe26b953
           version: 2
@@ -94,13 +95,13 @@ models:
           areaM2: 526.5
           height: 6.212827205657959
           name: null
-          sources: &id001
+          sources: &id002
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id002
+          evidence: &id003
           - point-in-footprint
           - dist 0.0m
-          centroid: &id003
+          centroid: &id004
           - -108.2109361
           - 43.6470604
         topCandidates:
@@ -111,9 +112,9 @@ models:
           areaM2: 526.5
           height: 6.212827205657959
           name: null
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
         - gers: 48a673f9-ba90-44c5-a73a-d5e30650a7c0
           version: 1
           score: 12.4
@@ -181,6 +182,7 @@ models:
           openings are gone. But the unverified stepped middle/east annex, even lowered and plain, still dominates the footprint
           area as a vast dark-roofed brick mass whose identity, height and m
         judgeRounds: 2
+    footprintProblem: wrong-shape
   unmatched-11000875:
     gersId: null
     nrhpRefs:
@@ -234,6 +236,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier B
+        footprints: []
         chosen: null
         topCandidates:
         - gers: cf545c8a-5cba-4379-8a9c-3059468d9a5d
@@ -358,6 +361,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: b41a8269-cda1-44a2-bd04-699cbfb16f54
@@ -479,6 +483,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates: []
       review: null
@@ -536,6 +541,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: e32315bf-33bc-4874-8a9f-d91ffe26b953
@@ -664,6 +670,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: c9cfa2dc-3810-4503-8d5f-8de03c2c4d93
@@ -785,6 +792,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: c4d33c41-53e9-4eb7-acbc-88cb80925d35
@@ -826,7 +834,7 @@ models:
     county: Hot Springs
     countySlug: hot-springs
     alsoInCounties: []
-    overture:
+    overture: &id005
     - gersId: ca2fb6fd-3084-41f9-a7eb-69367f09b227
       version: 2
     modelFile: 87000784/candidate.gltf
@@ -880,6 +888,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id005
         chosen:
           gers: ca2fb6fd-3084-41f9-a7eb-69367f09b227
           version: 2
@@ -888,12 +897,12 @@ models:
           areaM2: 537.3
           height: 5.50839900970459
           name: Thermopolis Post Office
-          sources: &id004
+          sources: &id006
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id005
+          evidence: &id007
           - dist 1.6m
-          centroid: &id006
+          centroid: &id008
           - -108.2097791
           - 43.6475248
         topCandidates:
@@ -904,9 +913,9 @@ models:
           areaM2: 537.3
           height: 5.50839900970459
           name: Thermopolis Post Office
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
         - gers: ae1a7f54-f319-400d-9cd6-231cda4b2535
           version: 1
           score: 13.8
@@ -978,6 +987,7 @@ models:
           the limestone centre with solid brick parapet over the wings, and the broken pediment with urn sits above the entry
           arch clear of the fanlight. It only just passes because the red tile roof st'
         judgeRounds: 2
+    footprintProblem: none
   unmatched-93000231:
     gersId: null
     nrhpRefs:
@@ -1031,6 +1041,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier B
+        footprints: []
         chosen: null
         topCandidates:
         - gers: d0172619-219c-4387-95b5-faadc4364a1c
@@ -1116,7 +1127,7 @@ models:
     county: Hot Springs
     countySlug: hot-springs
     alsoInCounties: []
-    overture:
+    overture: &id009
     - gersId: ad926c50-f704-452a-a78b-d2da3a496c55
       version: 2
     modelFile: 93001473/candidate.gltf
@@ -1170,6 +1181,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: 'see README match decision; complex: contributing garage/barn/sauna outside matched footprint, not modelled'
+        footprints: *id009
         chosen:
           gers: ad926c50-f704-452a-a78b-d2da3a496c55
           version: 2
@@ -1178,12 +1190,12 @@ models:
           areaM2: 164.3
           height: 5.862683296203613
           name: Alex Halone House
-          sources: &id007
+          sources: &id010
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id008
+          evidence: &id011
           - name-sim 0.71 'Alex Halone House'
-          centroid: &id009
+          centroid: &id012
           - -108.2053585
           - 43.6417837
         topCandidates:
@@ -1224,9 +1236,9 @@ models:
           areaM2: 164.3
           height: 5.862683296203613
           name: Alex Halone House
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: ec5d7587-d39d-452d-b386-8c6c0b641b94
           version: 2
           score: 1.5
@@ -1270,3 +1282,4 @@ models:
           an open balcony under a broad hipped cover, topped by a tall, thick tapered pink-granite flue towering over the
           roof, whereas the model has a blank tan base box, a small flat pyramid cover, '
         judgeRounds: 2
+    footprintProblem: one-of-several

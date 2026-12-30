@@ -70,6 +70,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier B
+        footprints: []
         chosen: null
         topCandidates: []
       review: null
@@ -85,7 +86,7 @@ models:
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: 1013b721-ce99-441d-92c4-f0a4d6e8310e
       version: 1
     modelFile: 13000919/candidate.gltf
@@ -139,6 +140,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id001
         chosen:
           gers: 1013b721-ce99-441d-92c4-f0a4d6e8310e
           version: 1
@@ -147,12 +149,12 @@ models:
           areaM2: 252.2
           height: null
           name: Fossil Oregon Short Line Depot
-          sources: &id001
+          sources: &id002
           - OpenStreetMap
-          evidence: &id002
+          evidence: &id003
           - dist 6.5m
           - name-sim 1.00 'Fossil Oregon Short Line Depot'
-          centroid: &id003
+          centroid: &id004
           - -110.7265588
           - 41.8167997
         topCandidates:
@@ -163,9 +165,9 @@ models:
           areaM2: 252.2
           height: null
           name: Fossil Oregon Short Line Depot
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
         - gers: 05906201-8535-4a9e-a6c8-b35abbea8300
           version: 4
           score: 0.0
@@ -233,6 +235,7 @@ models:
           the excess (model extents nearly reach the outline), the anchor is unverified and the explanation is asserted in
           code/README rather than verified against the outline. That is enough to pass at '
         judgeRounds: 1
+    footprintProblem: none
   unmatched-69000193:
     gersId: null
     nrhpRefs:
@@ -286,6 +289,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 0f446ab2-4258-4c63-b6b1-6b5f19bc611b
@@ -370,7 +374,7 @@ models:
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    overture:
+    overture: &id005
     - gersId: 1590425e-0770-4789-9ebd-7b9bf330a677
       version: 2
     modelFile: 76001958/candidate.gltf
@@ -424,6 +428,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision; orientation provisional (front assumed SW)
+        footprints: *id005
         chosen:
           gers: 1590425e-0770-4789-9ebd-7b9bf330a677
           version: 2
@@ -432,11 +437,11 @@ models:
           areaM2: 86.7
           height: null
           name: J.C. Penney House
-          sources: &id004
+          sources: &id006
           - OpenStreetMap
-          evidence: &id005
+          evidence: &id007
           - name-sim 0.75 'J.C. Penney House'
-          centroid: &id006
+          centroid: &id008
           - -110.5367544
           - 41.7949917
         topCandidates:
@@ -447,9 +452,9 @@ models:
           areaM2: 86.7
           height: null
           name: J.C. Penney House
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
         - gers: 51d44d25-3cbd-4f73-abfe-e972583b2255
           version: 2
           score: 10.8
@@ -521,6 +526,7 @@ models:
           than its width, so it neither fills nor sits inside its matched footprint, with orientation and anchor unverified.
           Correctly not stretched to fit — but until the footprintProblem is formally'
         judgeRounds: 1
+    footprintProblem: wrong-shape
   unmatched-78002830:
     gersId: null
     nrhpRefs:
@@ -575,6 +581,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 51d44d25-3cbd-4f73-abfe-e972583b2255
@@ -666,7 +673,7 @@ models:
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    overture:
+    overture: &id009
     - gersId: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
       version: 2
     modelFile: 84000385/candidate.gltf
@@ -720,6 +727,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id009
         chosen:
           gers: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
           version: 2
@@ -728,13 +736,13 @@ models:
           areaM2: 1185.0
           height: 5.386048316955566
           name: Lincoln County Courthouse
-          sources: &id007
+          sources: &id010
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id008
+          evidence: &id011
           - dist 19.8m
           - name-sim 1.00 'Lincoln County Courthouse'
-          centroid: &id009
+          centroid: &id012
           - -110.5402335
           - 41.7925373
         topCandidates:
@@ -745,9 +753,9 @@ models:
           areaM2: 1185.0
           height: 5.386048316955566
           name: Lincoln County Courthouse
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: 8dab90a8-1152-4dc5-a71e-fc68e5123849
           version: 2
           score: 39.1
@@ -820,6 +828,7 @@ models:
           and less stepped than in the photos, where it rises well above the portico entablature around the seal — here the
           seal panel is a blank cream plaque on a low band and the triglyph/anthemion friez'
         judgeRounds: 1
+    footprintProblem: none
   e3ec77a7-bfe3-43d3-86a9-523e5c8245b0:
     gersId: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
     nrhpRefs:
@@ -834,7 +843,7 @@ models:
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    overture:
+    overture: &id013
     - gersId: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
       version: 1
     modelFile: 85003222/candidate.gltf
@@ -888,6 +897,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: 'see README match decision; provisional: outline 3.5x documented area, likely merged footprint'
+        footprints: *id013
         chosen:
           gers: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
           version: 1
@@ -896,11 +906,11 @@ models:
           areaM2: 146.9
           height: null
           name: null
-          sources: &id010
+          sources: &id014
           - OpenStreetMap
-          evidence: &id011
+          evidence: &id015
           - dist 1.3m
-          centroid: &id012
+          centroid: &id016
           - -111.0016676
           - 42.7915966
         topCandidates:
@@ -911,9 +921,9 @@ models:
           areaM2: 146.9
           height: null
           name: null
-          sources: *id010
-          evidence: *id011
-          centroid: *id012
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
         - gers: dd4cd5c1-a325-458a-a0e1-f6eecf305b89
           version: 1
           score: 36.1
@@ -984,6 +994,7 @@ models:
           record — geometry cannot fix this. Within the model, the Auburn Ward arch is now an oversized tall lancet-like black
           niche (the photos show a small semicircular niche high in the gable'
         judgeRounds: 1
+    footprintProblem: too-big
   42de4bad-b862-4fbe-bbdc-aa09ea15ac42:
     gersId: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
     nrhpRefs:
@@ -996,7 +1007,7 @@ models:
     county: Lincoln
     countySlug: lincoln
     alsoInCounties: []
-    overture:
+    overture: &id017
     - gersId: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
       version: 2
     modelFile: 87000786/candidate.gltf
@@ -1050,6 +1061,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id017
         chosen:
           gers: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
           version: 2
@@ -1058,13 +1070,13 @@ models:
           areaM2: 372.2
           height: 6.330479145050049
           name: United States Post Office
-          sources: &id013
+          sources: &id018
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id014
+          evidence: &id019
           - dist 0.8m
           - name-sim 0.53 'United States Post Office'
-          centroid: &id015
+          centroid: &id020
           - -110.5391939
           - 41.7943554
         topCandidates:
@@ -1075,9 +1087,9 @@ models:
           areaM2: 372.2
           height: 6.330479145050049
           name: United States Post Office
-          sources: *id013
-          evidence: *id014
-          centroid: *id015
+          sources: *id018
+          evidence: *id019
+          centroid: *id020
         - gers: bd98d52e-f350-40d7-afd9-0829a36bc5cc
           version: 2
           score: 13.5
@@ -1149,6 +1161,7 @@ models:
           blank cream plaques and the inscription frieze as a dotted band, and the Gibbs surround is a plain oversized cream
           frame with chunky black-and-white door panels and no clearly reading bal'
         judgeRounds: 2
+    footprintProblem: none
   unmatched-93000889:
     gersId: null
     nrhpRefs:
@@ -1203,6 +1216,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates: []
       review: null

@@ -29,7 +29,7 @@ models:
     county: Weston
     countySlug: weston
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: fd827add-04d5-4d84-bb7c-b1bfdf573f59
       version: 2
     modelFile: 01000930/candidate.gltf
@@ -83,6 +83,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id001
         chosen:
           gers: fd827add-04d5-4d84-bb7c-b1bfdf573f59
           version: 2
@@ -91,12 +92,12 @@ models:
           areaM2: 533.8
           height: 6.505372524261475
           name: Weston County Courthouse
-          sources: &id001
+          sources: &id002
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id002
+          evidence: &id003
           - name-sim 1.00 'Weston County Courthouse'
-          centroid: &id003
+          centroid: &id004
           - -104.2025572
           - 43.85592
         topCandidates:
@@ -137,9 +138,9 @@ models:
           areaM2: 533.8
           height: 6.505372524261475
           name: Weston County Courthouse
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
         - gers: 621d25e5-1e94-4d9a-9f65-0560b3199017
           version: 3
           score: 23.2
@@ -184,6 +185,7 @@ models:
           of round-arched openings alternating with blind panels as Section 7 describes. The east secondary entrance also
           overlaps an east-side window bay, and the memorial wing at 8.9 m is barely s
         judgeRounds: 1
+    footprintProblem: none
   unmatched-08001061:
     gersId: null
     nrhpRefs:
@@ -238,6 +240,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: fd827add-04d5-4d84-bb7c-b1bfdf573f59
@@ -366,6 +369,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: c0e61d8c-f9ae-4948-81fb-7d60e2708445
@@ -449,7 +453,7 @@ models:
     county: Weston
     countySlug: weston
     alsoInCounties: []
-    overture:
+    overture: &id005
     - gersId: 58843799-0766-483b-8b27-9dd7d4ce4b00
       version: 1
     modelFile: 80004058/candidate.gltf
@@ -503,6 +507,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id005
         chosen:
           gers: 58843799-0766-483b-8b27-9dd7d4ce4b00
           version: 1
@@ -511,12 +516,12 @@ models:
           areaM2: 976.5
           height: null
           name: Cambria Casino
-          sources: &id004
+          sources: &id006
           - OpenStreetMap
-          evidence: &id005
+          evidence: &id007
           - dist 1.9m
           - name-sim 1.00 'Cambria Casino'
-          centroid: &id006
+          centroid: &id008
           - -104.1931033
           - 43.9555778
         topCandidates:
@@ -527,9 +532,9 @@ models:
           areaM2: 976.5
           height: null
           name: Cambria Casino
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
         - gers: ce4aa63a-7964-4dc6-b659-5ad6d25caca7
           version: 4
           score: 18.7
@@ -598,6 +603,7 @@ models:
           stairwell of Section 7 and the tower photo, wing contact is still about 8 m rather than the documented 16 ft, and
           a continuous stucco-and-stud half-timber band is invented across the w
         judgeRounds: 1
+    footprintProblem: too-big
   70296b10-bc21-4a37-8fdc-1c44c72900cf:
     gersId: 70296b10-bc21-4a37-8fdc-1c44c72900cf
     nrhpRefs:
@@ -610,7 +616,7 @@ models:
     county: Weston
     countySlug: weston
     alsoInCounties: []
-    overture:
+    overture: &id009
     - gersId: 70296b10-bc21-4a37-8fdc-1c44c72900cf
       version: 1
     modelFile: 87000791/candidate.gltf
@@ -664,6 +670,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id009
         chosen:
           gers: 70296b10-bc21-4a37-8fdc-1c44c72900cf
           version: 1
@@ -672,13 +679,13 @@ models:
           areaM2: 300.3
           height: null
           name: Newcastle Post Office
-          sources: &id007
+          sources: &id010
           - OpenStreetMap
-          evidence: &id008
+          evidence: &id011
           - point-in-footprint
           - dist 0.0m
           - name-sim 0.52 'Newcastle Post Office'
-          centroid: &id009
+          centroid: &id012
           - -104.2027064
           - 43.8551467
         topCandidates:
@@ -689,9 +696,9 @@ models:
           areaM2: 300.3
           height: null
           name: Newcastle Post Office
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: 3f99826d-d43a-4f0f-8c95-6b3a95150931
           version: 3
           score: 10.2
@@ -762,6 +769,7 @@ models:
           the brick-filled east side bay is not shown, and the rear loading vestibule remains a comparatively blank box. The
           alternating brick battlements and limestone balustrades are, however,'
         judgeRounds: 1
+    footprintProblem: none
   2d8fd9dd-dc30-468b-9531-72cbb610ad81:
     gersId: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
     nrhpRefs:
@@ -775,7 +783,7 @@ models:
     county: Weston
     countySlug: weston
     alsoInCounties: []
-    overture:
+    overture: &id013
     - gersId: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
       version: 2
     modelFile: 94000680/candidate.gltf
@@ -829,6 +837,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id013
         chosen:
           gers: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
           version: 2
@@ -837,11 +846,11 @@ models:
           areaM2: 610.6
           height: 4.760091304779053
           name: Anna Miller Museum
-          sources: &id010
+          sources: &id014
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id011 []
-          centroid: &id012
+          evidence: &id015 []
+          centroid: &id016
           - -104.1929305
           - 43.8497014
         topCandidates:
@@ -866,9 +875,9 @@ models:
           areaM2: 610.6
           height: 4.760091304779053
           name: Anna Miller Museum
-          sources: *id010
-          evidence: *id011
-          centroid: *id012
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
         - gers: 8bfb5486-ecff-4e8e-80cd-4f9aa6e36404
           version: 3
           score: 0.0
@@ -925,3 +934,4 @@ models:
           the documented green exposed eaves on the stable are modelled with the brown accent material, not green. The stepped
           south parapet is now present but its raised centre (7.4 m vs 6.55 m sides) e'
         judgeRounds: 1
+    footprintProblem: none

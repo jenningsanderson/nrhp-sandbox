@@ -71,6 +71,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 318f5648-14bb-41b9-b24b-1d25e3959589
@@ -154,7 +155,7 @@ models:
     county: Crook
     countySlug: crook
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: a9c63ecd-0892-46f4-8f45-617a169a3b15
       version: 2
     modelFile: 00000853/candidate.gltf
@@ -208,6 +209,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id001
         chosen:
           gers: a9c63ecd-0892-46f4-8f45-617a169a3b15
           version: 2
@@ -216,12 +218,12 @@ models:
           areaM2: 92.9
           height: 3.2770607471466064
           name: Entrance Station
-          sources: &id001
+          sources: &id002
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id002
+          evidence: &id003
           - name-sim 0.51 'Entrance Station'
-          centroid: &id003
+          centroid: &id004
           - -104.700481
           - 44.5893783
         topCandidates:
@@ -232,9 +234,9 @@ models:
           areaM2: 92.9
           height: 3.2770607471466064
           name: Entrance Station
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
         - gers: 6409fa66-a85b-4715-92c5-c26240e0ad84
           version: 4
           score: 4.5
@@ -303,6 +305,7 @@ models:
           band rather than sandstone. The recessed SE porch is a near-black void with the Z-braced door hard to read at its
           corner and a pale flagstone walk slab floating in front; the wood-shing
         judgeRounds: 2
+    footprintProblem: none
   unmatched-00000854:
     gersId: null
     nrhpRefs:
@@ -356,6 +359,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: bf090f3a-7c92-4f16-aca5-7e2b352a1570
@@ -442,6 +446,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates: []
       review: null
@@ -499,6 +504,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates: []
       review: null
@@ -516,7 +522,7 @@ models:
     county: Crook
     countySlug: crook
     alsoInCounties: []
-    overture:
+    overture: &id005
     - gersId: 60c4db55-cfa4-4664-b2de-d17e35105bdb
       version: 2
     modelFile: 84003660/candidate.gltf
@@ -571,6 +577,7 @@ models:
         overtureRelease: 2026-12-16.0
         identity: see README match decision; merged skewed footprint (main block + NE wing); split estimated from photos,
           unverified
+        footprints: *id005
         chosen:
           gers: 60c4db55-cfa4-4664-b2de-d17e35105bdb
           version: 2
@@ -579,13 +586,13 @@ models:
           areaM2: 314.6
           height: 4.74428653717041
           name: Sundance State Bank Building
-          sources: &id004
+          sources: &id006
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id005
+          evidence: &id007
           - dist 14.7m
           - name-sim 0.81 'Sundance State Bank Building'
-          centroid: &id006
+          centroid: &id008
           - -104.3797812
           - 44.4060425
         topCandidates:
@@ -596,9 +603,9 @@ models:
           areaM2: 314.6
           height: 4.74428653717041
           name: Sundance State Bank Building
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
         - gers: 8a7ace07-6333-4f1e-a3b7-dd28f36a9302
           version: 1
           score: 23.8
@@ -670,6 +677,7 @@ models:
           1914 date stone is a blank disc with ticks, and the SUNDANCE STATE BANK sign is a dotted relief band rather than
           lettering in stone. Quarry-faced coursed sandstone is uniform tan with regul'
         judgeRounds: 2
+    footprintProblem: wrong-shape
   unmatched-85000419:
     gersId: null
     nrhpRefs:
@@ -723,6 +731,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates: []
       review: null
@@ -739,7 +748,7 @@ models:
     county: Crook
     countySlug: crook
     alsoInCounties: []
-    overture:
+    overture: &id009
     - gersId: 321ab27e-afd3-404e-8332-27eb32503c67
       version: 2
     modelFile: 85003099/candidate.gltf
@@ -793,6 +802,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id009
         chosen:
           gers: 321ab27e-afd3-404e-8332-27eb32503c67
           version: 2
@@ -801,13 +811,13 @@ models:
           areaM2: 596.8
           height: 10.073074340820312
           name: Sundance School
-          sources: &id007
+          sources: &id010
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id008
+          evidence: &id011
           - dist 10.9m
           - name-sim 1.00 'Sundance School'
-          centroid: &id009
+          centroid: &id012
           - -104.3779412
           - 44.4061227
         topCandidates:
@@ -818,9 +828,9 @@ models:
           areaM2: 596.8
           height: 10.073074340820312
           name: Sundance School
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: 080fb7f7-189b-4fa0-b1e2-3a50f334d4e6
           version: 1
           score: 24.3
@@ -894,6 +904,7 @@ models:
           gable rises well above the eave as a dominant vertical bay with a tall brick side-wall chimney beside it, whereas
           the model shows a small shallow triangle barely breaking a still-oversize'
         judgeRounds: 2
+    footprintProblem: none
   54aba1f1-e3c2-4d2e-b4f3-4345d169cf2d:
     gersId: 54aba1f1-e3c2-4d2e-b4f3-4345d169cf2d
     nrhpRefs:
@@ -908,7 +919,7 @@ models:
     county: Crook
     countySlug: crook
     alsoInCounties: []
-    overture:
+    overture: &id013
     - gersId: 54aba1f1-e3c2-4d2e-b4f3-4345d169cf2d
       version: 1
     modelFile: 91000435/candidate.gltf
@@ -962,6 +973,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision; provisional/reassigned footprint 105.9m east; depth exceeds documented
+        footprints: *id013
         chosen:
           gers: 54aba1f1-e3c2-4d2e-b4f3-4345d169cf2d
           version: 1
@@ -970,11 +982,11 @@ models:
           areaM2: 379.8
           height: null
           name: Wyoming Mercantile
-          sources: &id010
+          sources: &id014
           - OpenStreetMap
-          evidence: &id011
+          evidence: &id015
           - name-sim 1.00 'Wyoming Mercantile'
-          centroid: &id012
+          centroid: &id016
           - -104.1826255
           - 44.6401216
         topCandidates:
@@ -999,9 +1011,9 @@ models:
           areaM2: 379.8
           height: null
           name: Wyoming Mercantile
-          sources: *id010
-          evidence: *id011
-          centroid: *id012
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
         - gers: bc1ab40d-b041-490e-84ce-73c3e5415b17
           version: 4
           score: 0.0
@@ -1056,6 +1068,7 @@ models:
           doors, grey shed roofs separated from the brown main roof, and sign/antler mounts present if small and glyph-blocked
           rather than lettered. What still fails is footprint fit: the doc'
         judgeRounds: 2
+    footprintProblem: too-big
   unmatched-97000227:
     gersId: null
     nrhpRefs:
@@ -1110,6 +1123,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: e5d1c894-ec1b-4f48-a2eb-fab22fd0b787

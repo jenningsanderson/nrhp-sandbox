@@ -29,7 +29,7 @@ models:
     county: Campbell
     countySlug: campbell
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: c1ff7104-595c-4b58-9c43-38106a1af79f
       version: 2
     modelFile: 08001002/candidate.gltf
@@ -83,6 +83,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id001
         chosen:
           gers: c1ff7104-595c-4b58-9c43-38106a1af79f
           version: 2
@@ -103,6 +104,7 @@ models:
           back over the vestibule to the main east wall, whereas Section 7 / the rear photo show a cantilevered roof over
           the 45 x 10 ft dock. The open dock, six posts, vestibule doors/6/6s, six 8/8s'
         judgeRounds: 2
+    footprintProblem: none
   944738ce-4abe-453d-b5a2-52f36385935a:
     gersId: 944738ce-4abe-453d-b5a2-52f36385935a
     nrhpRefs:
@@ -115,7 +117,7 @@ models:
     county: Campbell
     countySlug: campbell
     alsoInCounties: []
-    overture:
+    overture: &id002
     - gersId: 944738ce-4abe-453d-b5a2-52f36385935a
       version: 2
     modelFile: 100004422/candidate.gltf
@@ -169,6 +171,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id002
         chosen:
           gers: 944738ce-4abe-453d-b5a2-52f36385935a
           version: 2
@@ -177,15 +180,15 @@ models:
           areaM2: 617.8
           height: 5.05317497253418
           name: City Hall Mall
-          sources: &id001
+          sources: &id003
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id002
+          evidence: &id004
           - point-in-footprint
           - dist 0.0m
           - polygon-overlap 0.64 of footprint
           - name-sim 0.54 'City Hall Mall'
-          centroid: &id003
+          centroid: &id005
           - -105.5045204
           - 44.2910333
         topCandidates:
@@ -196,9 +199,9 @@ models:
           areaM2: 617.8
           height: 5.05317497253418
           name: City Hall Mall
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id003
+          evidence: *id004
+          centroid: *id005
         - gers: 9651eebb-5bb2-4209-9b13-c65893fe714f
           version: 1
           score: 29.6
@@ -270,6 +273,7 @@ models:
           by five regular 8/8 windows. The east (principal) facade is substantially right, so this does not sink the model,
           but the north face is invented-regular where the nomination is specif'
         judgeRounds: 1
+    footprintProblem: none
   unmatched-100008517:
     gersId: null
     nrhpRefs:
@@ -326,6 +330,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 54ae070d-a9d4-4416-ad0a-78a0bbd7b9aa
@@ -418,7 +423,7 @@ models:
     county: Campbell
     countySlug: campbell
     alsoInCounties: []
-    overture:
+    overture: &id006
     - gersId: 9c56cffc-7397-44bf-a1e6-f7361035ea77
       version: 2
     modelFile: 100010677/candidate.gltf
@@ -472,6 +477,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: 'see README match decision; detail provisional: nomination not digitized, substitute photo only'
+        footprints: *id006
         chosen:
           gers: 9c56cffc-7397-44bf-a1e6-f7361035ea77
           version: 2
@@ -480,12 +486,12 @@ models:
           areaM2: 172.5
           height: 6.118678569793701
           name: WPA Building
-          sources: &id004
+          sources: &id007
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id005
+          evidence: &id008
           - polygon-overlap 1.00 of footprint
-          centroid: &id006
+          centroid: &id009
           - -105.4579306
           - 44.2881189
         topCandidates:
@@ -496,9 +502,9 @@ models:
           areaM2: 172.5
           height: 6.118678569793701
           name: WPA Building
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
         - gers: 70e35fc8-68fa-4dfc-8cff-3a291bdbd1ed
           version: 2
           score: 0.0
@@ -567,6 +573,7 @@ models:
           now honestly labelled provisional in sculpt.py/README but not thereby evidenced. Compounding this, raising the ridge
           5.25 -> 5.9 m to chase Overture''s 6.12 m height makes the hip steep'
         judgeRounds: 2
+    footprintProblem: none
   383c2efc-ddbe-4857-9fad-c7d9aebd709e:
     gersId: 383c2efc-ddbe-4857-9fad-c7d9aebd709e
     nrhpRefs:
@@ -579,7 +586,7 @@ models:
     county: Campbell
     countySlug: campbell
     alsoInCounties: []
-    overture:
+    overture: &id010
     - gersId: 383c2efc-ddbe-4857-9fad-c7d9aebd709e
       version: 4
     modelFile: 100012462/candidate.gltf
@@ -633,6 +640,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id010
         chosen:
           gers: 383c2efc-ddbe-4857-9fad-c7d9aebd709e
           version: 4
@@ -641,11 +649,11 @@ models:
           areaM2: 99.5
           height: 3.7347421646118164
           name: null
-          sources: &id007
+          sources: &id011
           - Microsoft ML Buildings
-          evidence: &id008
+          evidence: &id012
           - dist 13.6m
-          centroid: &id009
+          centroid: &id013
           - -105.4935297
           - 44.7995582
         topCandidates:
@@ -656,9 +664,9 @@ models:
           areaM2: 99.5
           height: 3.7347421646118164
           name: null
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources: *id011
+          evidence: *id012
+          centroid: *id013
         - gers: bacb4d44-df72-42b5-8519-5e7d8ba84f94
           version: 2
           score: 15.0
@@ -729,3 +737,4 @@ models:
           and set low (0.85 x 1.0 m at 3.35-4.35 m) versus the smaller, higher upper windows in Figure 3, and the dormer box/roof
           intersection with the main slope reads clumsily in the ren
         judgeRounds: 2
+    footprintProblem: none

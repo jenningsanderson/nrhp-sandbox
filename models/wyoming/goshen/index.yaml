@@ -71,6 +71,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: d05c6e0f-a637-4b2f-b311-cc9bf95790c1
@@ -199,6 +200,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: eeda42f3-ed19-4a68-a8eb-7a50206db807
@@ -268,7 +270,7 @@ models:
     county: Goshen
     countySlug: goshen
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: f29ecd03-ab93-4c8d-a39a-0919c99c1757
       version: 1
     modelFile: 74002025/candidate.gltf
@@ -323,6 +325,7 @@ models:
         overtureRelease: 2026-12-16.0
         identity: 'see README match decision; footprint wrong/provisional: GERS is Homesteaders Museum grounds, not depot
           footprint; model placed from NRHP point + documented plan'
+        footprints: *id001
         chosen:
           gers: f29ecd03-ab93-4c8d-a39a-0919c99c1757
           version: 1
@@ -331,11 +334,11 @@ models:
           areaM2: 4637.3
           height: null
           name: Homesteaders Museum
-          sources: &id001
+          sources: &id002
           - OpenStreetMap
-          evidence: &id002
+          evidence: &id003
           - dist 4.7m
-          centroid: &id003
+          centroid: &id004
           - -104.1838216
           - 42.047637
         topCandidates:
@@ -346,9 +349,9 @@ models:
           areaM2: 4637.3
           height: null
           name: Homesteaders Museum
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
         - gers: a7b15df5-29f5-4499-bb92-a2718758cd53
           version: 1
           score: 13.3
@@ -416,6 +419,7 @@ models:
           no defensible depot outline among the candidates, so the model remains placed from the NRHP point at the documented
           115 x 23 ft plan, offset from the grounds-polygon anchor. That documentation '
         judgeRounds: 2
+    footprintProblem: too-big
   unmatched-75001901:
     gersId: null
     nrhpRefs:
@@ -470,6 +474,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier B
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 89674b35-f4d5-4d59-9d40-dd17233aa34d
@@ -566,6 +571,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 774922f4-aafc-4e5f-ac13-fc06e49e5e52
@@ -648,7 +654,7 @@ models:
     county: Goshen
     countySlug: goshen
     alsoInCounties: []
-    overture:
+    overture: &id005
     - gersId: 3dd47ebe-994c-4e88-85c3-0a1c38531636
       version: 1
     modelFile: 87000783/candidate.gltf
@@ -702,6 +708,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id005
         chosen:
           gers: 3dd47ebe-994c-4e88-85c3-0a1c38531636
           version: 1
@@ -710,13 +717,13 @@ models:
           areaM2: 429.4
           height: null
           name: United States Post Office
-          sources: &id004
+          sources: &id006
           - OpenStreetMap
-          evidence: &id005
+          evidence: &id007
           - point-in-footprint
           - dist 0.0m
           - name-sim 0.51 'United States Post Office'
-          centroid: &id006
+          centroid: &id008
           - -104.1839869
           - 42.0658268
         topCandidates:
@@ -727,9 +734,9 @@ models:
           areaM2: 429.4
           height: null
           name: United States Post Office
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
         - gers: 009311aa-e3bf-4cdc-94bf-72d2de0269bf
           version: 2
           score: 9.2
@@ -798,3 +805,4 @@ models:
           m parapet and the red hip still dominates the aerial render, whereas the front/south photos and Section 7 show dormers
           barely visible behind the parapet with the frieze/eagle facade dominant'
         judgeRounds: 2
+    footprintProblem: none

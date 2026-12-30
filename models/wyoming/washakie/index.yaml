@@ -31,7 +31,7 @@ models:
     county: Washakie
     countySlug: washakie
     alsoInCounties: []
-    overture:
+    overture: &id001
     - gersId: 6c5f14ac-7371-45c2-b535-80d2d9010a62
       version: 4
     modelFile: 100007002/candidate.gltf
@@ -85,6 +85,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: 'see README match decision; provisional: nomination not digitized; identity from point-in footprint + Mapillary'
+        footprints: *id001
         chosen:
           gers: 6c5f14ac-7371-45c2-b535-80d2d9010a62
           version: 4
@@ -93,12 +94,12 @@ models:
           areaM2: 220.7
           height: 3.380964517593384
           name: null
-          sources: &id001
+          sources: &id002
           - Microsoft ML Buildings
-          evidence: &id002
+          evidence: &id003
           - point-in-footprint
           - dist 0.0m
-          centroid: &id003
+          centroid: &id004
           - -107.9655148
           - 44.0165271
         topCandidates:
@@ -109,9 +110,9 @@ models:
           areaM2: 220.7
           height: 3.380964517593384
           name: null
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
         - gers: 25243159-9a3e-40ac-8dfa-b64c9fdd0a46
           version: 4
           score: 10.5
@@ -182,6 +183,7 @@ models:
           openings are inferred/invented from a single panorama description and secondary sources, and the stepped parapet/entrance
           tower are still largely hidden behind the main block in the NE '
         judgeRounds: 1
+    footprintProblem: unsure-match
   0a021bbf-5e26-4cde-9f42-7df62024ceb0:
     gersId: 0a021bbf-5e26-4cde-9f42-7df62024ceb0
     nrhpRefs:
@@ -196,7 +198,7 @@ models:
     county: Washakie
     countySlug: washakie
     alsoInCounties: []
-    overture:
+    overture: &id005
     - gersId: 0a021bbf-5e26-4cde-9f42-7df62024ceb0
       version: 2
     modelFile: 16000265/candidate.gltf
@@ -250,6 +252,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision; oversize L footprint vs documented house; placement provisional
+        footprints: *id005
         chosen:
           gers: 0a021bbf-5e26-4cde-9f42-7df62024ceb0
           version: 2
@@ -258,14 +261,14 @@ models:
           areaM2: 199.8
           height: 3.4123077392578125
           name: Emerson Parks House
-          sources: &id004
+          sources: &id006
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id005
+          evidence: &id007
           - point-in-footprint
           - dist 0.0m
           - name-sim 0.68 'Emerson Parks House'
-          centroid: &id006
+          centroid: &id008
           - -107.4439394
           - 44.0336321
         topCandidates:
@@ -276,9 +279,9 @@ models:
           areaM2: 199.8
           height: 3.4123077392578125
           name: Emerson Parks House
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
         - gers: 65a59263-036e-4246-b22b-6865b985f4e6
           version: 1
           score: 0.0
@@ -349,6 +352,7 @@ models:
           empty, so on the map the house will occupy only about half its matched footprint with an unverified anchor. Until
           a corrected/split footprint is found in latest Overture (or the placement '
         judgeRounds: 1
+    footprintProblem: too-big
   unmatched-16000781:
     gersId: null
     nrhpRefs:
@@ -402,6 +406,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier S
+        footprints: []
         chosen: null
         topCandidates:
         - gers: aaf93099-e109-484b-89db-4a92ed4a9e46
@@ -435,7 +440,7 @@ models:
     county: Washakie
     countySlug: washakie
     alsoInCounties: []
-    overture:
+    overture: &id009
     - gersId: 4ea03f9c-8ad9-402b-bbbd-40fd2ccc98d4
       version: 4
     modelFile: 86000310/candidate.gltf
@@ -489,6 +494,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision; provisional/assumptive reassignment; anchor unverified
+        footprints: *id009
         chosen:
           gers: 4ea03f9c-8ad9-402b-bbbd-40fd2ccc98d4
           version: 4
@@ -497,12 +503,12 @@ models:
           areaM2: 195.8
           height: 4.8498053550720215
           name: null
-          sources: &id007
+          sources: &id010
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id008
+          evidence: &id011
           - dist 13.5m
-          centroid: &id009
+          centroid: &id012
           - -107.9620566
           - 44.0145129
         topCandidates:
@@ -558,9 +564,9 @@ models:
           areaM2: 195.8
           height: 4.8498053550720215
           name: null
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: 8b768a9b-170d-4ec1-996e-c725b8401ed0
           version: 4
           score: 25.9
@@ -590,6 +596,7 @@ models:
           the footprint outline while the rear leg is an invented projection — so footprint fit (2.5) and provisional identity
           together keep it below the bar. Next round: shrink/lower the main roof'
         judgeRounds: 1
+    footprintProblem: unsure-match
   86176a84-dd3c-41cc-8c6e-64c6b07b2a4b:
     gersId: 86176a84-dd3c-41cc-8c6e-64c6b07b2a4b
     nrhpRefs:
@@ -604,7 +611,7 @@ models:
     county: Washakie
     countySlug: washakie
     alsoInCounties: []
-    overture:
+    overture: &id013
     - gersId: 86176a84-dd3c-41cc-8c6e-64c6b07b2a4b
       version: 4
     modelFile: 86002321/candidate.gltf
@@ -659,6 +666,7 @@ models:
         overtureRelease: 2026-12-16.0
         identity: see README match decision; footprint covers log house only; 1886 frame portion absent from Overture, not
           modelled, survival unverified
+        footprints: *id013
         chosen:
           gers: 86176a84-dd3c-41cc-8c6e-64c6b07b2a4b
           version: 4
@@ -667,10 +675,10 @@ models:
           areaM2: 47.0
           height: 4.514514446258545
           name: null
-          sources: &id010
+          sources: &id014
           - Microsoft ML Buildings
-          evidence: &id011 []
-          centroid: &id012
+          evidence: &id015 []
+          centroid: &id016
           - -107.3137545
           - 43.796859
         topCandidates:
@@ -681,9 +689,9 @@ models:
           areaM2: 47.0
           height: 4.514514446258545
           name: null
-          sources: *id010
-          evidence: *id011
-          centroid: *id012
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
       review:
         independent: true
         scores:
@@ -699,6 +707,7 @@ models:
           in Section 7 and shown in Photos 5/7, however correctly the absence is flagged. Within the log component, the south
           gable boarded door/window and small offset dormers remain only partly '
         judgeRounds: 2
+    footprintProblem: too-small
   8304e790-9da4-4f27-a09e-10f1d8df09ed:
     gersId: 8304e790-9da4-4f27-a09e-10f1d8df09ed
     nrhpRefs:
@@ -711,7 +720,7 @@ models:
     county: Washakie
     countySlug: washakie
     alsoInCounties: []
-    overture:
+    overture: &id017
     - gersId: 8304e790-9da4-4f27-a09e-10f1d8df09ed
       version: 2
     modelFile: 86002324/candidate.gltf
@@ -765,6 +774,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: see README match decision
+        footprints: *id017
         chosen:
           gers: 8304e790-9da4-4f27-a09e-10f1d8df09ed
           version: 2
@@ -773,12 +783,12 @@ models:
           areaM2: 206.4
           height: 4.088467597961426
           name: Ten Sleep Mercantile
-          sources: &id013
+          sources: &id018
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id014
+          evidence: &id019
           - name-sim 1.00 'Ten Sleep Mercantile'
-          centroid: &id015
+          centroid: &id020
           - -107.449668
           - 44.0342601
         topCandidates:
@@ -803,9 +813,9 @@ models:
           areaM2: 206.4
           height: 4.088467597961426
           name: Ten Sleep Mercantile
-          sources: *id013
-          evidence: *id014
-          centroid: *id015
+          sources: *id018
+          evidence: *id019
+          centroid: *id020
         - gers: 40298cc5-21a4-40da-8784-adf598712a28
           version: 1
           score: 19.1
@@ -861,6 +871,7 @@ models:
           its excellent narrow-deep footprint fit. Softening the hood pitch/colour, articulating the cheek wall, and confirming
           whether the stair belongs inside the Overture outline would lift feat
         judgeRounds: 1
+    footprintProblem: none
   unmatched-92000123:
     gersId: null
     nrhpRefs:
@@ -915,6 +926,7 @@ models:
       match:
         overtureRelease: 2026-12-16.0
         identity: unmatched tier district
+        footprints: []
         chosen: null
         topCandidates:
         - gers: 64744c31-cc60-4e94-ab24-987ed44739b0
