@@ -96,7 +96,7 @@ def main():
     ap.add_argument("--parquet", type=Path, help="default: <state>.parquet")
     ap.add_argument("--execute", action="store_true", help="actually upload")
     ap.add_argument("--allow-partial", action="store_true",
-                    help=f"publish even if under {MIN_COVERAGE:.0%} of the sculpted buildings are in the file")
+                    help=f"publish even if under {MIN_COVERAGE:.0%}% of the sculpted buildings are in the file")
     a = ap.parse_args()
     known = sorted(p.name for p in (ROOT / "models").iterdir() if p.is_dir())
     if a.state not in known:
