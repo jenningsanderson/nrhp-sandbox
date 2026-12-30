@@ -64,6 +64,14 @@ class PublishStateParquet(unittest.TestCase):
         self.assertIn("immutable", calls[0][2]["CacheControl"])
         self.assertEqual(json.loads(calls[2][2]["Body"])["url"], f"https://nrhp.yetigeolabs.com/{versioned}")
 
+    def test_clears_only_the_states_latest_files(self):
+        cloudfront = mock.Mock(); cloudfront.create_invalidation.return_value = {"Invalidation": {"Id": "I1"}}
+        with contextlib.redirect_stdout(io.StringIO()):
+            pub.clear_cache(cloudfront, "montana", {"version": "v1", "publishedAt": "now"})
+        batch = cloudfront.create_invalidation.call_args.kwargs["InvalidationBatch"]
+        self.assertEqual(batch["Paths"], {"Quantity": 2, "Items": ["/montana/latest.parquet", "/montana/latest.json"]})
+        self.assertEqual(cloudfront.get_waiter.return_value.wait.call_args.kwargs["Id"], "I1")
+
     def test_help_prints(self):
         # An unescaped % in a help string breaks --help, and on Python 3.14 every run.
         out = io.StringIO()
