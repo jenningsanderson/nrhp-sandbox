@@ -1,0 +1,368 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Meade
+countySlug: meade
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.349987
+- 37.270711
+- -100.179342
+- 37.395102
+counts:
+  entries: 3
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-09000030:
+    gersId: null
+    nrhpRefs:
+    - 09000030
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: bathhouse footprint absent; nearest 34.4m size/shape mismatch
+    heldRefs: []
+    county: Meade
+    countySlug: meade
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000030
+      name: Fowler Swimming Pool and Bathhouse
+      city: Fowler
+      county: Meade
+      address: 308 E. 6th
+      lon: -100.19234159899997
+      lat: 37.38510153800007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000030
+        name: Fowler Swimming Pool and Bathhouse
+        resourceType: building
+        address: 308 E. 6th
+        city: Fowler
+        county: Meade
+        state: KANSAS
+        certDate: 2009-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.19234159899997
+        - 37.38510153800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000030.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000030.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000030
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 3497acbd-93ef-48b4-85b4-b69f155cebe7
+          version: 4
+          score: 5.6
+          distM: 34.4
+          areaM2: 71.6
+          height: 2.6084911823272705
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1921755
+          - 37.3847675
+        - gers: 3dd1d23c-0905-49d3-8219-a1d73caf053a
+          version: 4
+          score: 0.0
+          distM: 166.5
+          areaM2: 130.6
+          height: 3.226788282394409
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1930508
+          - 37.3836458
+        - gers: 6d1437a5-a1c3-4109-8095-21abd57d54b2
+          version: 4
+          score: 0.0
+          distM: 175.2
+          areaM2: 66.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1932779
+          - 37.3836576
+        - gers: c03466d0-edf0-4ce1-8592-ceb968bc547b
+          version: 4
+          score: 0.0
+          distM: 167.5
+          areaM2: 168.8
+          height: 3.083207368850708
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.193817
+          - 37.3840569
+        - gers: d174bb99-6efb-48cf-b9a7-62f0ed8ac5b6
+          version: 4
+          score: 0.0
+          distM: 109.7
+          areaM2: 166.8
+          height: 3.885647773742676
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1924517
+          - 37.3840674
+      review: null
+  950c069d-3604-4337-b464-56a38a165d3e:
+    gersId: 950c069d-3604-4337-b464-56a38a165d3e
+    nrhpRefs:
+    - '100012120'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; nomination not
+      digitized; form inference flagged, re-sculpt when digitized
+    heldRefs:
+    - '100012120'
+    county: Meade
+    countySlug: meade
+    alsoInCounties: []
+    overture:
+    - gersId: 950c069d-3604-4337-b464-56a38a165d3e
+      version: 4
+    footprintProblem: none
+    modelFile: 100012120/candidate.gltf
+    modelPath: models/kansas/meade/100012120/candidate.gltf
+    bytes: 238273
+    sha256: 2641518c3594c6b6a6f8f230d0291570637d7ec5803839fd30edb74dc14aa0a7
+    web:
+    - ref: '100012120'
+      name: Hotel Bunyan
+      city: Fowler
+      county: Meade
+      address: 211 Main Street
+      lon: -100.19585343
+      lat: 37.37964198
+      gers: 950c069d-3604-4337-b464-56a38a165d3e
+      eave: 6.9
+      total: 9.3
+    anchor:
+      lon: -100.19585343
+      lat: 37.37964198
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000000ea9fd31880c59c03416a8209ab042401acae42f880c59c029f85c5c99b042403c212a438b0c59c0a042644799b0424018a76b378b0c59c0313d06d094b042401a715c21870c59c0cc2fdeea94b0424032ca332f870c59c0db125e279ab042400ea9fd31880c59c03416a8209ab04240
+      bbox:
+      - -100.1959999
+      - 37.3795414
+      - -100.1957477
+      - 37.3797044
+    metadata:
+      nrhp:
+        ref: '100012120'
+        name: Hotel Bunyan
+        resourceType: building
+        address: 211 Main Street
+        city: Fowler
+        county: Meade
+        state: KANSAS
+        certDate: 2025-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -100.19584599999996
+        - 37.37961700000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012120.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012120.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012120
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; nomination not digitized; form inference flagged, re-sculpt when digitized
+        chosen:
+          gers: 950c069d-3604-4337-b464-56a38a165d3e
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 348.4
+          height: 5.946659564971924
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -100.19587
+          - 37.3796145
+        topCandidates:
+        - gers: 950c069d-3604-4337-b464-56a38a165d3e
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 348.4
+          height: 5.946659564971924
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 1b9b3b93-1e63-444e-b302-c84348b8cced
+          version: 2
+          score: 13.0
+          distM: 131.4
+          areaM2: 480.1
+          height: 4.157020568847656
+          name: Fowler Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Fowler Bank'
+          centroid:
+          - -100.1958264
+          - 37.3809402
+        - gers: 231bff38-b3c2-40df-a30c-84936ba20841
+          version: 4
+          score: 8.5
+          distM: 31.5
+          areaM2: 71.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1957813
+          - 37.3799497
+        - gers: d3383a78-841b-4e59-8340-3315a78c7c74
+          version: 2
+          score: 0.0
+          distM: 159.4
+          areaM2: 1731.5
+          height: 6.229816436767578
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1964233
+          - 37.37794
+        - gers: b1bb3080-9997-4a45-8e9e-f9709952c7b8
+          version: 4
+          score: 0.0
+          distM: 149.1
+          areaM2: 266.4
+          height: 3.932161331176758
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1965842
+          - 37.3782976
+      review:
+        sculptorAgent: 06a96b1a-5fc6-4cf2-8952-8ab3995a5478
+        judgeAgent: 720ef408-ccf7-4751-ab30-250230a175cb
+        fixAgent: 76c236b9-0b45-455f-90d6-1c51a6a038bd
+        rejudgeAgent: eaa83a2a-5d5a-4113-9574-86edc5d6f978
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Roof form, bay rhythm and porch orientation remain inference without nomination evidence (Text/Photos
+          not digitized), so identifying form is unverified.
+        judgeRounds: 2
+  unmatched-14001121:
+    gersId: null
+    nrhpRefs:
+    - '14001121'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Meade
+    countySlug: meade
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14001121'
+      name: Dalton Gang Hideout and Museum
+      city: Meade
+      county: Meade
+      address: 502 S. Pearlette St.
+      lon: -100.33698737922205
+      lat: 37.2807114563183
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14001121'
+        name: Dalton Gang Hideout and Museum
+        resourceType: district
+        address: 502 S. Pearlette St.
+        city: Meade
+        county: Meade
+        state: KANSAS
+        certDate: 2015-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 3
+        point:
+        - -100.33698737922205
+        - 37.2807114563183
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001121.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001121.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001121
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null

@@ -1,0 +1,190 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Seward
+countySlug: seward
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.935643
+- 37.029841
+- -100.909643
+- 37.049841
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  a7b3fa91-b331-43df-8572-a3d88d1e0a83:
+    gersId: a7b3fa91-b331-43df-8572-a3d88d1e0a83
+    nrhpRefs:
+    - '100012146'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues; nomination not
+      digitized; facade inference flagged
+    heldRefs:
+    - '100012146'
+    county: Seward
+    countySlug: seward
+    alsoInCounties: []
+    overture:
+    - gersId: a7b3fa91-b331-43df-8572-a3d88d1e0a83
+      version: 2
+    footprintProblem: none
+    modelFile: 100012146/candidate.gltf
+    modelPath: models/kansas/seward/100012146/candidate.gltf
+    bytes: 91975
+    sha256: f4e2a10bbc8b1528460d3cc404800dc082481c109af4aaa3d73e71a180bd2a60
+    web:
+    - ref: '100012146'
+      name: J E George Building
+      city: Liberal
+      county: Seward
+      address: 202 and 204 North Kansas Avenue
+      lon: -100.922641725
+      lat: 37.03983915
+      gers: a7b3fa91-b331-43df-8572-a3d88d1e0a83
+      eave: 6.3
+      total: 6.9
+    anchor:
+      lon: -100.922641725
+      lat: 37.03983915
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000078149d1b093b59c0f2930fe61b8542406fdd280d103b59c0b0a481c41b8542400aa2ee03103b59c0c5c5f6ff16854240de38ce12093b59c006b584211785424078149d1b093b59c0f2930fe61b854240
+      bbox:
+      - -100.9228547
+      - 37.0397644
+      - -100.9224288
+      - 37.0399139
+    metadata:
+      nrhp:
+        ref: '100012146'
+        name: J E George Building
+        resourceType: building
+        address: 202 and 204 North Kansas Avenue
+        city: Liberal
+        county: Seward
+        state: KANSAS
+        certDate: 2025-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -100.92264299999994
+        - 37.039841000000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012146.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012146.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012146
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; nomination not digitized; facade inference flagged
+        chosen:
+          gers: a7b3fa91-b331-43df-8572-a3d88d1e0a83
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 608.8
+          height: 6.273232936859131
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -100.9226417
+          - 37.0398392
+        topCandidates:
+        - gers: a7b3fa91-b331-43df-8572-a3d88d1e0a83
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 608.8
+          height: 6.273232936859131
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 889b322c-68d2-4bee-bdc8-730e189c494d
+          version: 2
+          score: 27.5
+          distM: 12.5
+          areaM2: 2598.9
+          height: 6.322957992553711
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -100.9226327
+          - 37.0402755
+        - gers: fce918ec-91ba-4caf-93d9-9cadfd8656e6
+          version: 2
+          score: 13.1
+          distM: 26.9
+          areaM2: 333.2
+          height: 5.180424213409424
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9226466
+          - 37.0395595
+        - gers: 161bb995-78d5-4a9a-8732-4cb8701d3260
+          version: 2
+          score: 0.0
+          distM: 149.4
+          areaM2: 629.2
+          height: 6.307040691375732
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9219007
+          - 37.0385081
+        - gers: 8919bb8d-3529-4d22-aa6b-ccae179a0edd
+          version: 4
+          score: 0.0
+          distM: 130.7
+          areaM2: 221.4
+          height: 3.640303134918213
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9226188
+          - 37.0385875
+      review:
+        sculptorAgent: 80b655de-7ee1-4fe1-b6f0-89ac61886bfc
+        judgeAgent: 070a3a21-6d33-4451-ae3c-0c96046edb16
+        fixAgent: 76c236b9-0b45-455f-90d6-1c51a6a038bd
+        rejudgeAgent: eaa83a2a-5d5a-4113-9574-86edc5d6f978
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.0
+        - 2.5
+        - 4.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: 'Entire facade rhythm/material remains invented inference: nomination not digitized and no Mapillary
+          coverage, so there is no evidence to verify it against.'
+        judgeRounds: 2
