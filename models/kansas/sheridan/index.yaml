@@ -1,0 +1,214 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Sheridan
+countySlug: sheridan
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.301749
+- 39.284496
+- -100.160946
+- 39.365675
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  e145101c-63ae-4877-9cfc-33d91098e841:
+    gersId: e145101c-63ae-4877-9cfc-33d91098e841
+    nrhpRefs:
+    - 09000195
+    status: held
+    publishable: false
+    held: true
+    heldReason: assumptive nearest, text-only evidence
+    heldRefs:
+    - 09000195
+    county: Sheridan
+    countySlug: sheridan
+    alsoInCounties: []
+    overture:
+    - gersId: e145101c-63ae-4877-9cfc-33d91098e841
+      version: 4
+    footprintProblem: none
+    modelFile: 09000195/candidate.gltf
+    modelPath: models/kansas/sheridan/09000195/candidate.gltf
+    bytes: 114891
+    sha256: 9a12e0c1c501f93f8cb53d685f64d2068cc3bde2112cb521d2e3a96e38bdb9c6
+    web:
+    - ref: 09000195
+      name: Shafer Barn
+      city: Hoxie
+      county: Sheridan
+      address: Co. Rd. 50S, 1.5 mi. W. of Co. Rd. 80E
+      lon: -100.28837667
+      lat: 39.2945415
+      gers: e145101c-63ae-4877-9cfc-33d91098e841
+      eave: 4.4
+      total: 9.2
+    anchor:
+      lon: -100.28837667
+      lat: 39.2945415
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000004abeae5771259c0c7bb2363b5a54340a5a2b1f6771259c016c1ff56b2a5434053ca6b25741259c034daaa24b2a543406b0c3a21741259c06fd8b628b3a543401fbde13e721259c0fe648c0fb3a5434066834c32721259c044dd0720b5a5434004abeae5771259c0c7bb2363b5a54340
+      bbox:
+      - -100.288572
+      - 39.294499
+      - -100.28822
+      - 39.294598
+    metadata:
+      nrhp:
+        ref: 09000195
+        name: Shafer Barn
+        resourceType: building
+        address: Co. Rd. 50S, 1.5 mi. W. of Co. Rd. 80E
+        city: Hoxie
+        county: Sheridan
+        state: KANSAS
+        certDate: 2009-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.28874933999998
+        - 39.29449628700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000195.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000195.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000195
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest, text-only evidence
+        chosen:
+          gers: e145101c-63ae-4877-9cfc-33d91098e841
+          version: 4
+          score: 24.7
+          distM: 15.3
+          areaM2: 277.5
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 15.3m
+          centroid: &id003
+          - -100.2884099
+          - 39.2945515
+        topCandidates:
+        - gers: e145101c-63ae-4877-9cfc-33d91098e841
+          version: 4
+          score: 24.7
+          distM: 15.3
+          areaM2: 277.5
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 571d6203-fbcc-4c63-9d8c-8ee4d2db51df
+          version: 4
+          score: 0.0
+          distM: 192.6
+          areaM2: 492.3
+          height: 3.11110258102417
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.2874429
+          - 39.2928872
+        - gers: ba36da3b-378e-4cce-b1d9-e20b478e1bec
+          version: 4
+          score: 0.0
+          distM: 54.8
+          areaM2: 43.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.2891372
+          - 39.2949394
+      review:
+        sculptorAgent: d25f214a-7771-4765-8e16-73aa24455f7c
+        judgeAgent: 8aeb3918-cebe-450b-83a8-64b4b02f9ec3
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: fc733223-fb15-443a-82ec-89ee56b0bb63
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: proportions/heights remain inferred with Photos PDF not digitized, and identity is assumptive
+          nearest (score 24.7, 15.3 m)
+        judgeRounds: 2
+  unmatched-83000442:
+    gersId: null
+    nrhpRefs:
+    - '83000442'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: zero candidates, 7-building ranch polygon
+    heldRefs: []
+    county: Sheridan
+    countySlug: sheridan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83000442'
+      name: Pratt, John Fenton, Ranch
+      city: Studley
+      county: Sheridan
+      address: W of Studley on U.S. 24
+      lon: -100.17394569416204
+      lat: 39.35567517098864
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83000442'
+        name: Pratt, John Fenton, Ranch
+        resourceType: building
+        address: W of Studley on U.S. 24
+        city: Studley
+        county: Sheridan
+        state: KANSAS
+        certDate: 1983-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -100.17394569416204
+        - 39.35567517098864
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000442.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000442.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000442
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
