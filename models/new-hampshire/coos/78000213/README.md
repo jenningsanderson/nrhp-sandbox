@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality 
   iteration continues; held (coos-0): identity confident (named Omni Mount Washington
   Resort, 7721m2 Y-plan); complex wing/junction roofs overlap as merged hip planes,
   verandas token slabs, towers overshoot footprint bumps (JUDGE)'
-footprint_problem: complex
+footprint_problem: none
 quality:
   verdict: HELD
   score: 3.2

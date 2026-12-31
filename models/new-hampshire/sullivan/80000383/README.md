@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   iteration continues; held (sullivan-2): identity re-root credible to GERS cc397e97-8417-4746-a58d-8a11fba57270
   ''Newport Opera House'' resolving duplicate ab7f5d08 (73000178); reoriented 37.6m
   depth overflows cc397e97 outline, footprint fit 2 (JUDGE)'
-footprint_problem: merged
+footprint_problem: too-big
 quality:
   verdict: HELD
   score: 3.4

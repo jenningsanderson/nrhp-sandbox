@@ -31,7 +31,7 @@ anchor:
   - 43.0784294
 publishable: true
 held_reason: null
-footprint_problem: fragment
+footprint_problem: none
 quality:
   verdict: PASS
   score: 3.6

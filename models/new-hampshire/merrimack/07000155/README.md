@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality 
   iteration continues; identity_held (merrimack-1 assumptive): merged house/shed/barn
   complex footprint; pavilion shallow and east angular bay occludes front bay, footprint
   fit 3 but mean below pass bar (JUDGE stage-5 re-judge)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.0

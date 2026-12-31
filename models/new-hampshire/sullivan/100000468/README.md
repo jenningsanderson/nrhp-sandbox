@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality 
   iteration continues; identity_held (sullivan-0): only contributing office modelled
   inside fragment footprint; actual 4-storey 142x116ft mill + 5-storey Romanesque
   SW tower unrooted in any footprint, footprint fit 1 (JUDGE)'
-footprint_problem: fragment
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.0

@@ -33,7 +33,7 @@ publishable: false
 held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
   iteration continues; identity_held (carroll-1): reassigned fragmented ML footprint
   over water, documented 80x37ft body overhangs footprint ~1.9m at each end (JUDGE)'
-footprint_problem: fragment
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.2

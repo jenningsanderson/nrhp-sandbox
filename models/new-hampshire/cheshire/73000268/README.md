@@ -32,7 +32,7 @@ anchor:
 publishable: false
 held_reason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted,
   iteration continues
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.6

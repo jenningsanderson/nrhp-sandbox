@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   iteration continues; identity_held (rockingham-9): assumptive reassigned north lobe
   of merged/shared GERS ae97f47a-3830-4488-8eb8-75f43574bc44 with Porter 85003359,
   north-lobe strip unmodelled (JUDGE, mean 3.40 HELD)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

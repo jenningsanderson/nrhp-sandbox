@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.6, verdict HELD); ships with quality 
   iteration continues; identity_held (coos-1): assumptive 37.2m SW-corner candidate,
   no name/address confirmation, merged protrusions may include neighbouring building;
   verify footprint identity (JUDGE)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.6

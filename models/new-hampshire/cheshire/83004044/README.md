@@ -36,7 +36,7 @@ held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality 
   near point (next 77.5m 91.7m2 = described small southern outbuilding, rejected as
   main house; 287m candidate rejected), size/complexity... footprint fit 2 (JUDGE,
   mean 2.80 HELD)'
-footprint_problem: complex
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 2.8

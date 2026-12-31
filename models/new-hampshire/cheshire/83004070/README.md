@@ -36,7 +36,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   Assumptive identity_held (no road/name evidence in tranche). Anchor = footprint
   ring vertex-mean (-72.0015312, 42.9130068), never... footprint fit 3 (JUDGE, mean
   3.40 HELD)'
-footprint_problem: complex
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

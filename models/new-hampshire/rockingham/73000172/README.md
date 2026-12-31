@@ -33,7 +33,7 @@ publishable: false
 held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
   iteration continues; shared merged complex with 73000168 Benedict House modelled
   once here
-footprint_problem: complex
+footprint_problem: none
 quality:
   verdict: HELD
   score: 3.4

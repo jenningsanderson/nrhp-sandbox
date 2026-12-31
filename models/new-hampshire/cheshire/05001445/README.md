@@ -36,7 +36,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   is the English barn behind house, rejected. identity_held per <34 rule though convergence
   strong. Identity: assumptive identity_held (nearest... footprint fit 3 (JUDGE, mean
   3.40 HELD)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

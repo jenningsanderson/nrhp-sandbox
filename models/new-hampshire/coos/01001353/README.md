@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality 
   iteration continues; identity_held (coos-0): assumptive northmost connected-farmstead
   outline inside NRHP polygon, candidates 216-269m from point, merged 492m2 outline;
   verify which outline is the farmstead (JUDGE)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.2

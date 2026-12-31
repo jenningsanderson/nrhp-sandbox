@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   iteration continues; identity_held (strafford-1 reassigned): only Woodman House
   modelled from complex; Woodman-vs-Hale identity assumptive, Hale/Damme/Keefe unaccounted
   (JUDGE largest discrepancy)'
-footprint_problem: complex
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

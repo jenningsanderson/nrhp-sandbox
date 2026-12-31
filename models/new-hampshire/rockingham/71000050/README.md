@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality 
   iteration continues; identity_held (rockingham-2): assumptive fragment main-block
   footprint 152.9m2 matching 49x35ft house, wing/barn/porch modelled beyond footprint;
   rematch to merged complex (JUDGE, mean 3.20 HELD)'
-footprint_problem: fragment
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.2

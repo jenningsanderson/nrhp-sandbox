@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality 
   iteration continues; identity_held (merrimack-2 complex merged outline barn only):
   only barn modelled from merged complex footprint, 1846 residence and other contributing
   buildings omitted, footprint fit 2 (JUDGE stage-5 re-judge)'
-footprint_problem: complex
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 2.8

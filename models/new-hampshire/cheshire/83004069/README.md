@@ -36,7 +36,7 @@ held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality 
   point and large elongated footprint fits single-story studio plus rear flat-roof
   wing. Assumptive identity_held. Anchor = footprint ring... footprint fit 2 (JUDGE,
   mean 3.00 HELD)'
-footprint_problem: complex
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.0

@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   iteration continues; identity_held (sullivan-0): assumptive nearest-footprint identity
   in merged L outline unproven; documented dormers (four south lower gambrel, one
   north) not restored (JUDGE)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

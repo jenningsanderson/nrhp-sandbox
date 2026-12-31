@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality 
   iteration continues; identity_held (rockingham-4): assumptive Hill-cluster identity
   in 228m2 likely-merged footprint on generic shared NRHP point, east half unmodelled;
   verify identity (JUDGE, mean 3.20 HELD)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.2

@@ -31,7 +31,7 @@ anchor:
   - -71.6316803
   - 43.6965236
 publishable: true
-footprint_problem: complex
+footprint_problem: none
 quality:
   verdict: PASS
   score: 3.6

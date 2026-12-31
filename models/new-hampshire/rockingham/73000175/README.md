@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   iteration continues; identity_held (rockingham-5): assumptive merged 1872.1m2 house+1927
   nursing-home complex footprint, historic block vs nursing-home sub-footprint unverified
   (JUDGE, mean 3.40 HELD)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

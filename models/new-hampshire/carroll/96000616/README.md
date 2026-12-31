@@ -33,7 +33,7 @@ publishable: false
 held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
   iteration continues; identity_held (carroll-3): merged house+wagon-shed/barn footprint,
   identity assumptive, footprint fit below bar (JUDGE)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

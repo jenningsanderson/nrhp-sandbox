@@ -34,7 +34,7 @@ anchor:
   - -72.3432401
   - 43.3758581
 publishable: false
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality 
   iteration continues; held (sullivan-0): identity confident (named Claremont City
   Hall, point-in-footprint); merged 1678m2 complex inflates siting, 25m main block
   + 12x26m north wing not footprint-true, footprint fit 2 (JUDGE)'
-footprint_problem: merged
+footprint_problem: too-big
 quality:
   verdict: HELD
   score: 3.0

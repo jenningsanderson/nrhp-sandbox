@@ -35,7 +35,7 @@ held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality 
   area179.2m2; nearest defensible <=25m, stepped footprint fits house plus north addition/garage
   range. Assumptive identity_held. Anchor = footprint ring vertex-mean (-72.0010924,
   42.9171324), never the NRHP point... footprint fit 3 (JUDGE, mean 3.40 HELD)'
-footprint_problem: complex
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.4

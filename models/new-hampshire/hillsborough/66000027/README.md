@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality 
   iteration continues; identity_held (hillsborough-2): assumptive merged house+wing+barn
   complex footprint, polygon-overlap 1.00 but NRHP point 77.1m NE; subdivision assumed,
   footprint fit 3 (JUDGE stage-5 re-judge)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.2

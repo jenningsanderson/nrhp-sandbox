@@ -36,7 +36,7 @@ held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality 
   south rejected as farther/larger-or-split neighbours, but OSM split of main/wings
   unresolved - identity_held. Model compressed into... footprint fit 2 (JUDGE, mean
   3.00 HELD)'
-footprint_problem: fragment
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.0

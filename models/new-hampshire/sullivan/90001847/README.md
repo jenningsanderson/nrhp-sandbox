@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.6, verdict HELD); ships with quality 
   iteration continues; identity_held (sullivan-4): merged school footprint; historic
   east block modelled inside it, later block correctly not absorbed, footprint fit
   2 (JUDGE)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.6

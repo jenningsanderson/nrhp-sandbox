@@ -34,7 +34,7 @@ held_reason: 'below judge pass bar (mean 3.6, verdict HELD); ships with quality 
   iteration continues; identity_held (coos-0): assumptive merged house+ell+barn identity
   unverified, footprint fit 2; turret octagon/pointed cap vs documented three-sided
   turret with flat cap (JUDGE)'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.6
