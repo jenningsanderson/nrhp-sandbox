@@ -1,0 +1,1643 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Holmes
+countySlug: holmes
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -90.19789
+- 32.874738
+- -89.766977
+- 33.278205
+counts:
+  entries: 11
+  finished: 2
+  held: 5
+  queued: 0
+  unmatched: 4
+  publishableRefs: 2
+models:
+  unmatched-01000754:
+    gersId: null
+    nrhpRefs:
+    - '01000754'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01000754'
+      name: Lexington Historic District
+      city: Lexington
+      county: Holmes
+      address: Roughly Courthouse Sq., along Yazoo, Vine, Tchula, Boulevard, Springs, Race Sts., and Old Tchula Rd.
+      lon: -90.04983169264494
+      lat: 33.11487548066263
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '01000754'
+        name: Lexington Historic District
+        resourceType: district
+        address: Roughly Courthouse Sq., along Yazoo, Vine, Tchula, Boulevard, Springs, Race Sts., and Old Tchula Rd.
+        city: Lexington
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 2001-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 225
+        point:
+        - -90.04983169264494
+        - 33.11487548066263
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000754.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000754.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000754
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: dc3a97b2-4e35-49b4-afc7-5860f9a0678b
+          version: 4
+          score: 52.6
+          distM: 17.4
+          areaM2: 212.0
+          height: 6.584124565124512
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.0501406
+          - 33.1149124
+        - gers: 303878e0-0af2-40cc-90ea-de5ae0339425
+          version: 4
+          score: 37.9
+          distM: 32.1
+          areaM2: 141.9
+          height: 8.740849494934082
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.0501819
+          - 33.1146625
+        - gers: e92d1e96-2f8c-4a7e-8286-52df2e68c36a
+          version: 1
+          score: 30.0
+          distM: 330.2
+          areaM2: 217.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.0520344
+          - 33.1124325
+        - gers: 275a9060-ccd3-4c74-81be-8349286c021a
+          version: 4
+          score: 30.0
+          distM: 317.2
+          areaM2: 118.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.0518106
+          - 33.1124629
+        - gers: d632e8c6-82f4-40d2-be53-212aa40d572f
+          version: 4
+          score: 30.0
+          distM: 297.4
+          areaM2: 165.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.0514848
+          - 33.1125062
+      review: null
+  9a972115-614c-4cc9-85cb-1f0123ecb180:
+    gersId: 9a972115-614c-4cc9-85cb-1f0123ecb180
+    nrhpRefs:
+    - '02000210'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; school/identity
+      flagged by judge and fixer; identity not fully resolved
+    heldRefs:
+    - '02000210'
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: 9a972115-614c-4cc9-85cb-1f0123ecb180
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 02000210/candidate.gltf
+    modelPath: models/mississippi/holmes/02000210/candidate.gltf
+    bytes: 147489
+    sha256: 1a3bc630ef01e76657c516f0fb84abaa598e0168b3d468841a9f26287fe1d200
+    web:
+    - ref: '02000210'
+      name: Acona Church, Cemetery, and School
+      city: Lexington
+      county: Holmes
+      address: MS 17
+      lon: -90.01971345
+      lat: 33.26855432
+      gers: 9a972115-614c-4cc9-85cb-1f0123ecb180
+      eave: 6.8
+      total: 9.4
+    anchor:
+      lon: -90.01971345
+      lat: 33.26855432
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b5c93c4d418156c0bc48579f61a24040b3ebde8a448156c0b69f8cf161a2404095bb2aab448156c0826a285a5ea240409799886d418156c01dd3c9085ea24040b5c93c4d418156c0bc48579f61a24040
+      bbox:
+      - -90.0198162
+      - 33.2684947
+      - -90.0196107
+      - 33.268614
+    metadata:
+      nrhp:
+        ref: '02000210'
+        name: Acona Church, Cemetery, and School
+        resourceType: building
+        address: MS 17
+        city: Lexington
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 2002-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.01896441599996
+        - 33.26820496500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000210
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; school/identity flagged by judge and fixer; identity not fully resolved
+        chosen:
+          gers: 9a972115-614c-4cc9-85cb-1f0123ecb180
+          version: 4
+          score: 0.0
+          distM: 68.6
+          areaM2: 224.7
+          height: 2.888303756713867
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -90.0197135
+          - 33.2685543
+        topCandidates:
+        - gers: 00ae7ce3-eda3-49f6-bbe2-28ffba51c12b
+          version: 4
+          score: 0.0
+          distM: 279.7
+          areaM2: 136.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0210977
+          - 33.2662917
+        - gers: 9a972115-614c-4cc9-85cb-1f0123ecb180
+          version: 4
+          score: 0.0
+          distM: 68.6
+          areaM2: 224.7
+          height: 2.888303756713867
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c63ab8be-27fa-45d8-bec9-5718d7dd9b1a
+          version: 4
+          score: 0.0
+          distM: 218.5
+          areaM2: 150.6
+          height: 6.548022747039795
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0211692
+          - 33.2691144
+        - gers: d5c3f39d-bb9b-4d80-a8d6-709fe88a8946
+          version: 4
+          score: 0.0
+          distM: 154.2
+          areaM2: 584.6
+          height: 3.9756760597229004
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0187879
+          - 33.2697473
+        - gers: 26af0e3b-5de5-46b5-999b-add76eb3b238
+          version: 4
+          score: 0.0
+          distM: 263.7
+          areaM2: 18.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0184466
+          - 33.2705612
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Assumptive identity (68.6 m, score 0) and the contributing L-shaped school/cemetery remain unmodelled.
+        judgeRounds: 2
+  ce7c7118-86fa-4a80-874e-7060f2373a10:
+    gersId: ce7c7118-86fa-4a80-874e-7060f2373a10
+    nrhpRefs:
+    - '15000988'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '15000988'
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: ce7c7118-86fa-4a80-874e-7060f2373a10
+      version: 4
+    footprintProblem: too-big
+    modelFile: 15000988/candidate.gltf
+    modelPath: models/mississippi/holmes/15000988/candidate.gltf
+    bytes: 270749
+    sha256: 81a90bd21da029668d11a3293f4331a25f116e59160e598eb8c27bea0dfb554b
+    web:
+    - ref: '15000988'
+      name: Durant Illinois Central Railroad Depot
+      city: Durant
+      county: Holmes
+      address: 436 E. Mulberry St.
+      lon: -89.8532154
+      lat: 33.0737108
+      gers: ce7c7118-86fa-4a80-874e-7060f2373a10
+      eave: 4.4
+      total: 6.8
+    anchor:
+      lon: -89.8532154
+      lat: 33.0737108
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f4609c09977656c07aa702ee79894040c97cf612997656c06864eb747b894040d257eb1f9f7656c032b500c864894040fd3b91169d7656c044f8174163894040f4609c09977656c07aa702ee79894040
+      bbox:
+      - -89.8534622
+      - 33.0733415
+      - -89.8529686
+      - 33.0740801
+    metadata:
+      nrhp:
+        ref: '15000988'
+        name: Durant Illinois Central Railroad Depot
+        resourceType: building
+        address: 436 E. Mulberry St.
+        city: Durant
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 2016-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -89.85321419899998
+        - 33.07374482600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000988.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000988.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000988
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ce7c7118-86fa-4a80-874e-7060f2373a10
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1069.0
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -89.8532154
+          - 33.0737108
+        topCandidates:
+        - gers: ce7c7118-86fa-4a80-874e-7060f2373a10
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1069.0
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 62bd6ee6-265e-4646-9f88-e2a31028bb75
+          version: 4
+          score: 0.0
+          distM: 299.7
+          areaM2: 197.8
+          height: 3.467808961868286
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8506275
+          - 33.0719866
+        - gers: 85e0be50-a847-4e8f-bfa8-3582e78da3f5
+          version: 4
+          score: 0.0
+          distM: 259.9
+          areaM2: 34.5
+          height: 5.7417707443237305
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8551654
+          - 33.0720214
+        - gers: c45d43d5-5e78-4e7c-bf3a-ad9e0081da58
+          version: 4
+          score: 0.0
+          distM: 263.0
+          areaM2: 138.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8553329
+          - 33.072032
+        - gers: dea5c324-e496-4a13-8840-e16198e480a1
+          version: 4
+          score: 0.0
+          distM: 277.9
+          areaM2: 141.2
+          height: 3.1257872581481934
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8508933
+          - 33.0720666
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The two depot buildings still read largely as one long bar inside the merged footprint.
+        judgeRounds: 2
+  d64e170b-66ec-4d4d-95a2-57c6e00e34ca:
+    gersId: d64e170b-66ec-4d4d-95a2-57c6e00e34ca
+    nrhpRefs:
+    - '70000318'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; footprint is
+      22.4x4.7 m sliver, model deliberately not shrunk to it; rematch required
+    heldRefs:
+    - '70000318'
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: d64e170b-66ec-4d4d-95a2-57c6e00e34ca
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 70000318/candidate.gltf
+    modelPath: models/mississippi/holmes/70000318/candidate.gltf
+    bytes: 176387
+    sha256: 24870cf9ef19724f936dd786e3c8a19e16898ec9472112807d3df1e9346f75d1
+    web:
+    - ref: '70000318'
+      name: Eureka Masonic College
+      city: Richland
+      county: Holmes
+      address: On MS 17
+      lon: -89.98603372
+      lat: 32.9733949
+      gers: d64e170b-66ec-4d4d-95a2-57c6e00e34ca
+      eave: 6.6
+      total: 9.2
+    anchor:
+      lon: -89.98603372
+      lat: 32.9733949
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000758f6cae1a7f56c0fe2ac0779b7c4040ec04ea831b7f56c0e0e302869b7c40400a91c2ab1b7f56c0dd6cbdf0947c40405d7bb0d61a7f56c0fbb37ae2947c4040758f6cae1a7f56c0fe2ac0779b7c4040
+      bbox:
+      - -89.9860639
+      - 32.9732936
+      - -89.9860035
+      - 32.9734962
+    metadata:
+      nrhp:
+        ref: '70000318'
+        name: Eureka Masonic College
+        resourceType: building
+        address: On MS 17
+        city: Richland
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1970-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.98648360499999
+        - 32.97373642800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000318.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000318.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000318
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; footprint is 22.4x4.7 m sliver, model deliberately not shrunk to it; rematch
+          required
+        chosen:
+          gers: d64e170b-66ec-4d4d-95a2-57c6e00e34ca
+          version: 4
+          score: 0.0
+          distM: 48.0
+          areaM2: 106.1
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008 []
+          centroid: &id009
+          - -89.9860337
+          - 32.9733949
+        topCandidates:
+        - gers: 2338a4fa-0f07-476e-a6a1-155995080ac6
+          version: 4
+          score: 0.0
+          distM: 262.0
+          areaM2: 187.8
+          height: 4.925221920013428
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9868977
+          - 32.9713584
+        - gers: c2577868-d66d-4076-9926-a50e24086eee
+          version: 4
+          score: 0.0
+          distM: 191.8
+          areaM2: 123.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9860543
+          - 32.971947
+        - gers: ecf0403f-3001-436d-a16c-5eae8e896f8a
+          version: 4
+          score: 0.0
+          distM: 148.8
+          areaM2: 174.4
+          height: 3.161561965942383
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9866444
+          - 32.9723343
+        - gers: d64e170b-66ec-4d4d-95a2-57c6e00e34ca
+          version: 4
+          score: 0.0
+          distM: 48.0
+          areaM2: 106.1
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: c9bf86cb-05ce-477d-a285-e72c5d058778
+          version: 4
+          score: 0.0
+          distM: 225.5
+          areaM2: 171.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.983997
+          - 32.973544
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Overture footprint is a 22.4x4.7 m sliver that does not cover the documented 60x30 ft building;
+          rematch required.
+        judgeRounds: 2
+  79685cc5-bc57-4d97-ae19-6d902cb14eb6:
+    gersId: 79685cc5-bc57-4d97-ae19-6d902cb14eb6
+    nrhpRefs:
+    - '79001315'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: 79685cc5-bc57-4d97-ae19-6d902cb14eb6
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 79001315/candidate.gltf
+    modelPath: models/mississippi/holmes/79001315/candidate.gltf
+    bytes: 272754
+    sha256: 932026bfe2aa65cb8d0be3fc0dddbed99b381c9941041d9e6368f69fe8320deb
+    web:
+    - ref: '79001315'
+      name: Tye House
+      city: Pickens
+      county: Holmes
+      address: 2440 N. 1st St.
+      lon: -89.97778227
+      lat: 32.88725418
+      gers: 79685cc5-bc57-4d97-ae19-6d902cb14eb6
+      eave: 6.9
+      total: 10.6
+    anchor:
+      lon: -89.97778227
+      lat: 32.88725418
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000676d09af937e56c05519219793714040efeb1bf3957e56c03dbdad4f947140407d303a6a967e56c01b0de02d9071404044f98216927e56c058fdb6cc8e714040fdd6f3da917e56c0333509de90714040ae8f98ea937e56c07ae1ce8591714040676d09af937e56c05519219793714040
+      bbox:
+      - -89.9779306
+      - 32.8871704
+      - -89.9776523
+      - 32.8873386
+    metadata:
+      nrhp:
+        ref: '79001315'
+        name: Tye House
+        resourceType: building
+        address: 2440 N. 1st St.
+        city: Pickens
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1979-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.97841937199996
+        - 32.88737058000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001315.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001315.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001315
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 79685cc5-bc57-4d97-ae19-6d902cb14eb6
+          note: reassigned; see README
+        topCandidates:
+        - gers: addb0e0f-d0cb-486a-86eb-faa7ac9f664f
+          version: 4
+          score: 0.0
+          distM: 291.4
+          areaM2: 218.9
+          height: 4.5991106033325195
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9767323
+          - 32.8850575
+        - gers: b3bc9c6a-8d75-4a8d-82df-a6d2ed5a61fd
+          version: 4
+          score: 0.0
+          distM: 256.5
+          areaM2: 203.9
+          height: 7.328500270843506
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9776205
+          - 32.8850841
+        - gers: a1227fa6-5623-4886-925d-86ab5b2387f7
+          version: 4
+          score: 0.0
+          distM: 267.0
+          areaM2: 90.0
+          height: 6.287743091583252
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9771931
+          - 32.8851469
+        - gers: 65e4cb0a-882e-47e0-a01a-609168b4a831
+          version: 4
+          score: 0.0
+          distM: 240.5
+          areaM2: 225.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.978971
+          - 32.8851781
+        - gers: 9efb39ee-90f3-480a-a7b6-a532d37fcd0e
+          version: 4
+          score: 0.0
+          distM: 263.7
+          areaM2: 38.3
+          height: 6.855391979217529
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9771736
+          - 32.8852103
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Identity remains assumptive (nearest footprint 47.9 m), though size/position are consistent.
+        judgeRounds: 2
+  3d960bbe-89c1-48db-955d-bfb020788711:
+    gersId: 3d960bbe-89c1-48db-955d-bfb020788711
+    nrhpRefs:
+    - '80002249'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: 3d960bbe-89c1-48db-955d-bfb020788711
+      version: 4
+    footprintProblem: too-big
+    modelFile: 80002249/candidate.gltf
+    modelPath: models/mississippi/holmes/80002249/candidate.gltf
+    bytes: 361972
+    sha256: be7bc910846cf93ce006e175ddc82f84618d2b387ef9dd8353648b84e06e9d86
+    web:
+    - ref: '80002249'
+      name: Clark, Mollie, House
+      city: Pickens
+      county: Holmes
+      address: 2221 Yazoo St.
+      lon: -89.97568557
+      lat: 32.884677
+      gers: 3d960bbe-89c1-48db-955d-bfb020788711
+      eave: 7.4
+      total: 10.8
+    anchor:
+      lon: -89.97568557
+      lat: 32.884677
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000037a38bf2717e56c0e8c479933a71404061fa5e43707e56c0adf47fb33971404020e05a376f7e56c0f71dc3633f7140402b0f779a717e56c0bbffd9a040714040aed689cb717e56c06ec4ee963f714040d14dac9d727e56c0030efc0340714040cb733392737e56c0ac6411d43a7140407276210c727e56c08f09e7093a71404037a38bf2717e56c0e8c479933a714040
+      bbox:
+      - -89.9758039
+      - 32.8845734
+      - -89.9755381
+      - 32.8847848
+    metadata:
+      nrhp:
+        ref: '80002249'
+        name: Clark, Mollie, House
+        resourceType: building
+        address: 2221 Yazoo St.
+        city: Pickens
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.97539287299998
+        - 32.88473798700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002249.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002249.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002249
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3d960bbe-89c1-48db-955d-bfb020788711
+          version: 4
+          score: 26.5
+          distM: 13.5
+          areaM2: 385.8
+          height: 6.736232757568359
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 13.5m
+          centroid: &id012
+          - -89.9756697
+          - 32.8846777
+        topCandidates:
+        - gers: 3d960bbe-89c1-48db-955d-bfb020788711
+          version: 4
+          score: 26.5
+          distM: 13.5
+          areaM2: 385.8
+          height: 6.736232757568359
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 88bf0583-dac9-460a-bb90-fe2d837d4944
+          version: 4
+          score: 4.0
+          distM: 36.0
+          areaM2: 135.7
+          height: 5.365589141845703
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9751598
+          - 32.8843917
+        - gers: 9395bf13-a0b0-4546-9859-ffa803a34e1b
+          version: 4
+          score: 1.8
+          distM: 38.2
+          areaM2: 274.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9752788
+          - 32.8851857
+        - gers: abeb4250-438e-4ea7-bfa2-74ea066054d3
+          version: 4
+          score: 0.0
+          distM: 279.1
+          areaM2: 243.2
+          height: 6.355532169342041
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9735236
+          - 32.8826554
+        - gers: 1c512825-fa64-4452-b5ab-bba3a91dbd76
+          version: 4
+          score: 0.0
+          distM: 279.4
+          areaM2: 96.6
+          height: 6.9193434715271
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9733867
+          - 32.8827943
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Footprint is gallery/ell-inclusive and identity assumptive (score 26.5), though size fits.
+        judgeRounds: 2
+  50d385a1-4bc4-4094-9f08-c085675a6f5e:
+    gersId: 50d385a1-4bc4-4094-9f08-c085675a6f5e
+    nrhpRefs:
+    - '85002721'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85002721'
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: 50d385a1-4bc4-4094-9f08-c085675a6f5e
+      version: 4
+    footprintProblem: too-big
+    modelFile: 85002721/candidate.gltf
+    modelPath: models/mississippi/holmes/85002721/candidate.gltf
+    bytes: 171805
+    sha256: c131ee7f8c6a80ec20446b493489be208a437045a38cf221bced8af518f68d7f
+    web:
+    - ref: '85002721'
+      name: Clifton Plantation House
+      city: Howard
+      county: Holmes
+      address: Off MS 12
+      lon: -90.18412672
+      lat: 33.13222927
+      gers: 50d385a1-4bc4-4094-9f08-c085675a6f5e
+      eave: 4.9
+      total: 8.6
+    anchor:
+      lon: -90.18412672
+      lat: 33.13222927
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000005f86ef3c68b56c08c208436ef9040403f77ddb6ca8b56c084e11236f2904040afcdc64acc8b56c07ba75da7ec904040db300a82c78b56c0534ec5d7e89040409ab745f4c68b56c06a1492ccea9040406a7528f9c78b56c099ac9b9ceb90404005f86ef3c68b56c08c208436ef904040
+      bbox:
+      - -90.184344
+      - 33.1321058
+      - -90.184018
+      - 33.1323917
+    metadata:
+      nrhp:
+        ref: '85002721'
+        name: Clifton Plantation House
+        resourceType: building
+        address: Off MS 12
+        city: Howard
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1985-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.18488997499998
+        - 33.13219517700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002721.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002721.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002721
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 50d385a1-4bc4-4094-9f08-c085675a6f5e
+          note: reassigned; see README
+        topCandidates:
+        - gers: 784a229e-e65c-4c87-ad21-1e68bfed00c9
+          version: 4
+          score: 0.0
+          distM: 85.7
+          areaM2: 143.2
+          height: 4.315595626831055
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.1844933
+          - 33.1314161
+        - gers: 7958003a-fade-479e-b902-1552e163eb92
+          version: 4
+          score: 0.0
+          distM: 67.9
+          areaM2: 384.1
+          height: 4.348927021026611
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.1843565
+          - 33.1316296
+        - gers: 1917aeb9-b373-47f8-aad0-573964af9590
+          version: 4
+          score: 0.0
+          distM: 110.9
+          areaM2: 142.3
+          height: 5.84849739074707
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.18466
+          - 33.1311469
+        - gers: aac13680-9965-42b1-a5f0-9950212a2232
+          version: 4
+          score: 0.0
+          distM: 256.7
+          areaM2: 119.5
+          height: 4.058302879333496
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.1872535
+          - 33.1334855
+        - gers: 29b0a77f-cb97-41a0-9527-ae3b835443aa
+          version: 4
+          score: 0.0
+          distM: 217.6
+          areaM2: 184.7
+          height: 4.521786689758301
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.1846446
+          - 33.1342058
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Oversize merged footprint (541.5 m2, gallery/additions) and assumptive identity (50.7 m).
+        judgeRounds: 2
+  unmatched-93000646:
+    gersId: null
+    nrhpRefs:
+    - '93000646'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000646'
+      name: West Historic District
+      city: West
+      county: Holmes
+      address: Roughly bounded by Emory St., Anderson Ave. and Cross Sts. and the Illinois Central Gulf RR tracks
+      lon: -89.77997660795745
+      lat: 33.198765797866265
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000646'
+        name: West Historic District
+        resourceType: district
+        address: Roughly bounded by Emory St., Anderson Ave. and Cross Sts. and the Illinois Central Gulf RR tracks
+        city: West
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1993-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 61
+        point:
+        - -89.77997660795745
+        - 33.198765797866265
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000646.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000646.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000646
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 07a46d68-ac79-4467-ac4a-ec6356386c67
+          version: 4
+          score: 30.0
+          distM: 307.2
+          areaM2: 607.0
+          height: 4.841246604919434
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.7783773
+          - 33.1961771
+        - gers: ebce3887-4dd2-48a9-a62d-93e853c0e656
+          version: 4
+          score: 30.0
+          distM: 254.3
+          areaM2: 215.8
+          height: 4.1372809410095215
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.7793051
+          - 33.1964666
+        - gers: ab3b4c0f-1e6e-4e4d-bb8b-380450043c7e
+          version: 4
+          score: 30.0
+          distM: 284.6
+          areaM2: 1030.3
+          height: 4.853609085083008
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.7781717
+          - 33.1965019
+        - gers: 9f27e66f-bfe1-4f30-bb31-f5686f17445c
+          version: 4
+          score: 30.0
+          distM: 271.3
+          areaM2: 267.3
+          height: 3.682056188583374
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.7785106
+          - 33.1965353
+        - gers: f30d10a1-96ee-491b-8b76-d13aa35c0773
+          version: 4
+          score: 30.0
+          distM: 230.3
+          areaM2: 264.0
+          height: 4.784716606140137
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.7804407
+          - 33.1966235
+      review: null
+  unmatched-94001301:
+    gersId: null
+    nrhpRefs:
+    - '94001301'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94001301'
+      name: Holmes County Courthouse Complex
+      city: Lexington
+      county: Holmes
+      address: Court Sq.
+      lon: -90.05272527599999
+      lat: 33.112773695000044
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94001301'
+        name: Holmes County Courthouse Complex
+        resourceType: district
+        address: Court Sq.
+        city: Lexington
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1994-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.05272527599999
+        - 33.112773695000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001301.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001301.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001301
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 7abe9424-d400-4989-89df-810c2536a2eb
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1018.1
+          height: 8.185742378234863
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -90.0527703
+          - 33.1128527
+        - gers: a56f06d1-e43e-40fe-b187-64d47c04d04a
+          version: 4
+          score: 0.0
+          distM: 245.5
+          areaM2: 151.9
+          height: 4.458991050720215
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0535563
+          - 33.1106165
+        - gers: 4b47c4b7-3810-44de-b8a4-b8fe130c1bf6
+          version: 4
+          score: 0.0
+          distM: 293.0
+          areaM2: 102.7
+          height: 3.303147077560425
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0546818
+          - 33.1106312
+        - gers: f40b8be5-939d-4c41-95c6-ce2589c20da7
+          version: 4
+          score: 0.0
+          distM: 252.8
+          areaM2: 235.0
+          height: 3.632798671722412
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0513551
+          - 33.1106956
+        - gers: 2ea3b57a-f637-4b66-b645-632627b0cda9
+          version: 4
+          score: 0.0
+          distM: 271.1
+          areaM2: 161.4
+          height: 2.564002752304077
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0544335
+          - 33.1107026
+      review: null
+  unmatched-97000769:
+    gersId: null
+    nrhpRefs:
+    - '97000769'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000769'
+      name: Holmes County State Park
+      city: Durrant
+      county: Holmes
+      address: Between I-55 and MS 51.  1 mi. S of Durrant
+      lon: -89.92430236220376
+      lat: 33.030315528702296
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000769'
+        name: Holmes County State Park
+        resourceType: district
+        address: Between I-55 and MS 51.  1 mi. S of Durrant
+        city: Durrant
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -89.92430236220376
+        - 33.030315528702296
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000769.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000769.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000769
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 6b5ebfe5-d003-416e-a4b9-512e5fbe897d
+          version: 4
+          score: 0.0
+          distM: 243.6
+          areaM2: 41.0
+          height: 2.510362148284912
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9236007
+          - 33.0281718
+        - gers: dbe701ef-ba73-40a9-81fd-cda307ce9d8f
+          version: 4
+          score: 0.0
+          distM: 270.1
+          areaM2: 160.8
+          height: 2.509507417678833
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9223459
+          - 33.0284155
+        - gers: d057f9a5-4852-40f4-aa0b-72572fd727f4
+          version: 4
+          score: 0.0
+          distM: 199.3
+          areaM2: 38.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9236267
+          - 33.0285799
+        - gers: 940729db-04f3-4f84-8228-37256010c29e
+          version: 4
+          score: 0.0
+          distM: 181.1
+          areaM2: 220.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9225095
+          - 33.0294535
+        - gers: ee5c3c9e-8c98-4946-a603-3857af0e9a8b
+          version: 2
+          score: 0.0
+          distM: 233.9
+          areaM2: 612.0
+          height: 4.812002182006836
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.9268506
+          - 33.0295754
+      review: null
+  eebf3e93-28b9-4bb2-b334-a7f7ff14f464:
+    gersId: eebf3e93-28b9-4bb2-b334-a7f7ff14f464
+    nrhpRefs:
+    - '99001360'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '99001360'
+    county: Holmes
+    countySlug: holmes
+    alsoInCounties: []
+    overture:
+    - gersId: eebf3e93-28b9-4bb2-b334-a7f7ff14f464
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 99001360/candidate.gltf
+    modelPath: models/mississippi/holmes/99001360/candidate.gltf
+    bytes: 230389
+    sha256: 1fc6fd6cc9612993866525d999a7dce810b9ee0e21e7cb078645570fbf644eb5
+    web:
+    - ref: '99001360'
+      name: Noel, Gov. Edmund F., House
+      city: Lexington
+      county: Holmes
+      address: 315 North St.
+      lon: -90.05025485
+      lat: 33.11583387
+      gers: eebf3e93-28b9-4bb2-b334-a7f7ff14f464
+      eave: 7.2
+      total: 10.4
+    anchor:
+      lon: -90.05025485
+      lat: 33.11583387
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e4a08499368356c03978cb7ad68e40408a9466f3388356c02d6eed8ed68e40404eefe2fd388356c094597336d38e4040ae9e93de378356c09a5e622cd38e4040f57b07e4378356c03c003d68d18e4040a327c00b368356c030c84c58d18e4040fc2a0a05368356c0acf7657ad38e404049dcbea2368356c0bd344580d38e4040e4a08499368356c03978cb7ad68e4040
+      bbox:
+      - -90.0503535
+      - 33.1157637
+      - -90.0501721
+      - 33.1159228
+    metadata:
+      nrhp:
+        ref: '99001360'
+        name: Noel, Gov. Edmund F., House
+        resourceType: building
+        address: 315 North St.
+        city: Lexington
+        county: Holmes
+        state: MISSISSIPPI
+        certDate: 1999-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.05020535499995
+        - 33.11604975200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001360.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001360.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001360
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eebf3e93-28b9-4bb2-b334-a7f7ff14f464
+          version: 4
+          score: 25.6
+          distM: 14.4
+          areaM2: 219.0
+          height: 5.863086700439453
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 14.4m
+          centroid: &id015
+          - -90.050264
+          - 33.1158469
+        topCandidates:
+        - gers: eebf3e93-28b9-4bb2-b334-a7f7ff14f464
+          version: 4
+          score: 25.6
+          distM: 14.4
+          areaM2: 219.0
+          height: 5.863086700439453
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: da690054-2eb9-4380-810a-708f90129055
+          version: 4
+          score: 0.0
+          distM: 287.6
+          areaM2: 584.5
+          height: 3.3070852756500244
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0515514
+          - 33.1135261
+        - gers: da2a9cc5-0c2a-411f-9a55-6fafbc694c2d
+          version: 4
+          score: 0.0
+          distM: 252.5
+          areaM2: 190.5
+          height: 4.196086406707764
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0508408
+          - 33.1137566
+        - gers: 206dae9f-33ea-443f-98b2-c7b6c96ebed8
+          version: 4
+          score: 0.0
+          distM: 262.4
+          areaM2: 236.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0513395
+          - 33.1138089
+        - gers: 702d30e1-69ea-49c9-922a-e2344593fc28
+          version: 1
+          score: 0.0
+          distM: 284.7
+          areaM2: 381.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.0520047
+          - 33.1138375
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Irregular ell/porch massing remains muddled in render and identity is assumptive (score 25.6).
+        judgeRounds: 2

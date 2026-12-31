@@ -1,0 +1,353 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Lamar
+countySlug: lamar
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -89.557869
+- 30.990619
+- -89.440234
+- 31.425712
+counts:
+  entries: 2
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  0e04ab3e-baa4-45d0-843c-9a5086641a9a:
+    gersId: 0e04ab3e-baa4-45d0-843c-9a5086641a9a
+    nrhpRefs:
+    - 00000379
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lamar
+    countySlug: lamar
+    alsoInCounties: []
+    overture:
+    - gersId: 0e04ab3e-baa4-45d0-843c-9a5086641a9a
+      version: 2
+    footprintProblem: none
+    modelFile: 00000379/candidate.gltf
+    modelPath: models/mississippi/lamar/00000379/candidate.gltf
+    bytes: 107990
+    sha256: 08a5398dae73a175364ad0e0c5a7f990fa493cb99af7e4790941f6f3dd07d4ec
+    web:
+    - ref: 00000379
+      name: Municipal Courtroon and Jail, Old
+      city: Sumrall
+      county: Lamar
+      address: 405 Pine St. at Railroad Ave.
+      lon: -89.54489
+      lat: 31.4157212
+      gers: 0e04ab3e-baa4-45d0-843c-9a5086641a9a
+      eave: 6.8
+      total: 8.2
+    anchor:
+      lon: -89.54489
+      lat: 31.4157212
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000588cbad6de6256c01805662a696a3f40cf04d4e5de6256c0d26d895c706a3f401669e21de06256c0e47c563e706a3f40d5905d0ee06256c02a14330c696a3f40588cbad6de6256c01805662a696a3f40
+      bbox:
+      - -89.544929
+      - 31.4156654
+      - -89.544851
+      - 31.415777
+    metadata:
+      nrhp:
+        ref: 00000379
+        name: Municipal Courtroon and Jail, Old
+        resourceType: building
+        address: 405 Pine St. at Railroad Ave.
+        city: Sumrall
+        county: Lamar
+        state: MISSISSIPPI
+        certDate: 2000-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.54486899999995
+        - 31.415712000000042
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000379.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000379.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000379
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0e04ab3e-baa4-45d0-843c-9a5086641a9a
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 86.1
+          height: 3.6133737564086914
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -89.54489
+          - 31.4157212
+        topCandidates:
+        - gers: 0e04ab3e-baa4-45d0-843c-9a5086641a9a
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 86.1
+          height: 3.6133737564086914
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 625bd97c-ef21-4ff2-a1db-edbf6310c61e
+          version: 1
+          score: 45.9
+          distM: 7.8
+          areaM2: 150.4
+          height: null
+          name: Sumrall Municipal Court
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.8m
+          - name-sim 0.55 'Sumrall Municipal Court'
+          centroid:
+          - -89.5450069
+          - 31.4157608
+        - gers: f137b552-b79b-499f-a440-0d4a954aeac2
+          version: 1
+          score: 30.4
+          distM: 9.6
+          areaM2: 112.0
+          height: null
+          name: Sumrall Police Department
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.6m
+          centroid:
+          - -89.544854
+          - 31.4158354
+        - gers: 569b7207-1a70-4089-8c56-e5893ac53148
+          version: 4
+          score: 12.9
+          distM: 27.1
+          areaM2: 89.0
+          height: 4.02400016784668
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.5445164
+          - 31.4156296
+        - gers: 4c0e6aff-81a8-4fd1-9413-4b6ad1fc23b1
+          version: 4
+          score: 7.5
+          distM: 32.5
+          areaM2: 46.0
+          height: 6.908192157745361
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.5445197
+          - 31.415855
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: External double stair is modelled as two solid black stepped wedges filling the front, where photos
+          show an open metal stair with railings over a recessed lower jail door.
+        judgeRounds: 1
+  8d9abde8-127a-4cf5-960d-bbd7bccd1d17:
+    gersId: 8d9abde8-127a-4cf5-960d-bbd7bccd1d17
+    nrhpRefs:
+    - '81000328'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '81000328'
+    county: Lamar
+    countySlug: lamar
+    alsoInCounties: []
+    overture:
+    - gersId: 8d9abde8-127a-4cf5-960d-bbd7bccd1d17
+      version: 5
+    footprintProblem: unsure-match
+    modelFile: 81000328/candidate.gltf
+    modelPath: models/mississippi/lamar/81000328/candidate.gltf
+    bytes: 319381
+    sha256: 899e439b6fe4478e3065d2bef262209706cc8e712dad516c55f4d52a41af427d
+    web:
+    - ref: '81000328'
+      name: U.S. Post Office
+      city: Lumberton
+      county: Lamar
+      address: 104 Heber Ladner Dr.
+      lon: -89.4530602
+      lat: 31.0006635
+      gers: 8d9abde8-127a-4cf5-960d-bbd7bccd1d17
+      eave: 6.2
+      total: 9.2
+    anchor:
+      lon: -89.4530602
+      lat: 31.0006635
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a000000265bb807fc5c56c07eb559ab2c003f407248b42eff5c56c06a66d24b31003f407ddcc886ff5c56c00cc62d8b2e003f4095771f91005d56c0f982161230003f40940156fd005d56c0a83407ad2c003f40e8a628f2ff5c56c091f870242b003f404750a15f005d56c098adabb827003f405b82e739fd5c56c0d67be01923003f40bad2d798fc5c56c0daf85d2228003f40265bb807fc5c56c07eb559ab2c003f40
+      bbox:
+      - -89.4531854
+      - 31.0005356
+      - -89.4528827
+      - 31.0007522
+    metadata:
+      nrhp:
+        ref: '81000328'
+        name: U.S. Post Office
+        resourceType: building
+        address: 104 Heber Ladner Dr.
+        city: Lumberton
+        county: Lamar
+        state: MISSISSIPPI
+        certDate: 1981-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.45323359799994
+        - 31.000619375000042
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000328.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000328.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000328
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8d9abde8-127a-4cf5-960d-bbd7bccd1d17
+          version: 5
+          score: 31.7
+          distM: 8.3
+          areaM2: 393.0
+          height: 5.103122711181641
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 8.3m
+          centroid: &id006
+          - -89.4530285
+          - 31.0006494
+        topCandidates:
+        - gers: 3ebe8d63-fda1-4fc4-8db6-259bb3329632
+          version: 4
+          score: 32.9
+          distM: 7.1
+          areaM2: 157.0
+          height: 1.965474247932434
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.1m
+          centroid:
+          - -89.4532589
+          - 31.0007923
+        - gers: 8d9abde8-127a-4cf5-960d-bbd7bccd1d17
+          version: 5
+          score: 31.7
+          distM: 8.3
+          areaM2: 393.0
+          height: 5.103122711181641
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 8266c263-a3d2-4ef8-99a8-4dc9e66e0655
+          version: 4
+          score: 12.3
+          distM: 27.7
+          areaM2: 208.1
+          height: 4.248667240142822
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.4535027
+          - 31.0008583
+        - gers: c2279642-626e-4aa0-99c4-df34545c12dd
+          version: 4
+          score: 0.8
+          distM: 39.2
+          areaM2: 213.1
+          height: 5.68606424331665
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.4528342
+          - 31.0008967
+        - gers: 92c7fdaa-2878-4e27-988c-99b45262ce3a
+          version: 5
+          score: 0.0
+          distM: 280.8
+          areaM2: 2660.6
+          height: 4.587200164794922
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.4523073
+          - 30.9978609
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Reassigned footprint identity remains unverified against the rejected sliver (score 31.7); mansard/parapet/dormer/pediment
+          fixes read, but the flat roof field and dormer rows still dominate the shallow mansard in the photos.
+        judgeRounds: 2

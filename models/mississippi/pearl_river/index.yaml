@@ -1,0 +1,307 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Pearl River
+countySlug: pearl_river
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -89.706077
+- 30.532389
+- -89.33795
+- 30.70385
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-100003345:
+    gersId: null
+    nrhpRefs:
+    - '100003345'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no footprint within 94.6 m of NRHP point (Shaw Homestead, 1214 Barth Rd)
+    heldRefs: []
+    county: Pearl River
+    countySlug: pearl_river
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100003345'
+      name: Shaw Homestead
+      city: Poplarville
+      county: Pearl River
+      address: 1214 Barth Rd.
+      lon: -89.35094999999995
+      lat: 30.693850000000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100003345'
+        name: Shaw Homestead
+        resourceType: building
+        address: 1214 Barth Rd.
+        city: Poplarville
+        county: Pearl River
+        state: MISSISSIPPI
+        certDate: 2019-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -89.35094999999995
+        - 30.693850000000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003345.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003345.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003345
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 9585aa57-ee80-43c1-b1dc-580678c470b1
+          version: 4
+          score: 0.0
+          distM: 202.9
+          areaM2: 110.2
+          height: 2.5131263732910156
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.3521419
+          - 30.6922723
+        - gers: 5e914cd6-0505-44f8-84f9-7726517058fa
+          version: 4
+          score: 0.0
+          distM: 223.6
+          areaM2: 85.4
+          height: 3.312596082687378
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.3526449
+          - 30.6923712
+        - gers: 0d9dabb8-61e0-48d9-96e0-4ea11e0d7ba5
+          version: 4
+          score: 0.0
+          distM: 94.6
+          areaM2: 89.2
+          height: 2.400294303894043
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.3515982
+          - 30.6945708
+        - gers: 4ad86465-0055-4db3-bf0a-9b3874307017
+          version: 4
+          score: 0.0
+          distM: 151.5
+          areaM2: 150.9
+          height: 2.516087055206299
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.3517372
+          - 30.6951343
+        - gers: 1a0a956e-dc68-4673-b95f-d6af4e7c4e39
+          version: 4
+          score: 0.0
+          distM: 207.2
+          areaM2: 140.4
+          height: 2.524789571762085
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.3504014
+          - 30.695726
+      review: null
+  5d9ae317-2aa9-4f7a-939b-a02710a212cb:
+    gersId: 5d9ae317-2aa9-4f7a-939b-a02710a212cb
+    nrhpRefs:
+    - '16000616'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '16000616'
+    county: Pearl River
+    countySlug: pearl_river
+    alsoInCounties: []
+    overture:
+    - gersId: 5d9ae317-2aa9-4f7a-939b-a02710a212cb
+      version: 4
+    footprintProblem: none
+    modelFile: 16000616/candidate.gltf
+    modelPath: models/mississippi/pearl_river/16000616/candidate.gltf
+    bytes: 174783
+    sha256: 44762661cf757e7bca988203d26b70e2901e13158f52aca382c645302323dfdf
+    web:
+    - ref: '16000616'
+      name: Hermitage, The
+      city: Picayune
+      county: Pearl River
+      address: 1 River Rd.
+      lon: -89.6931011
+      lat: 30.5427429
+      gers: 5d9ae317-2aa9-4f7a-939b-a02710a212cb
+      eave: 4.4
+      total: 7.0
+    anchor:
+      lon: -89.6931011
+      lat: 30.5427429
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000ae2358665b6c56c09306126ff88a3e40d5f2b9c95e6c56c00ed4ced5fb8a3e40b7d672c25f6c56c061116855f08a3e4071ba1bfa5d6c56c0f175638bee8a3e4065822bea5d6c56c0a995534cef8a3e40d740a9ac5c6c56c0bc348f0dee8a3e40d69ccdf45c6c56c08e603eb4ea8a3e40613024cc596c56c0c5f53988e78a3e40a99a6a77596c56c0c9022670eb8a3e40786cba545b6c56c05713fa4fed8a3e40e3f49ac35a6c56c0b3bb9b02f48a3e40c7b6b17e586c56c00ddfc2baf18a3e40eba6391e586c56c0e7244a31f68a3e40256e5f515b6c56c0d4090d69f98a3e40ae2358665b6c56c09306126ff88a3e40
+      bbox:
+      - -89.6933447
+      - 30.5425954
+      - -89.6928783
+      - 30.5429052
+    metadata:
+      nrhp:
+        ref: '16000616'
+        name: Hermitage, The
+        resourceType: building
+        address: 1 River Rd.
+        city: Picayune
+        county: Pearl River
+        state: MISSISSIPPI
+        certDate: 2016-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 2
+        point:
+        - -89.69307684089306
+        - 30.542389081465426
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000616.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000616.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000616
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5d9ae317-2aa9-4f7a-939b-a02710a212cb
+          version: 4
+          score: 45.4
+          distM: 24.6
+          areaM2: 756.8
+          height: 4.21407413482666
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 24.6m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id003
+          - -89.6931303
+          - 30.5427678
+        topCandidates:
+        - gers: 5d9ae317-2aa9-4f7a-939b-a02710a212cb
+          version: 4
+          score: 45.4
+          distM: 24.6
+          areaM2: 756.8
+          height: 4.21407413482666
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: f6657d82-84d5-4892-bc1a-70f1f759c0c5
+          version: 4
+          score: 2.4
+          distM: 57.6
+          areaM2: 196.6
+          height: 6.38732385635376
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.08 of footprint
+          centroid:
+          - -89.6935978
+          - 30.5419968
+        - gers: 094dc24e-68f4-460c-819b-d7eb3996c413
+          version: 4
+          score: 0.0
+          distM: 275.3
+          areaM2: 371.9
+          height: 6.51010274887085
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.6938503
+          - 30.5398928
+        - gers: 7c2a671a-7de9-4f2f-b33c-d0ef241a01e7
+          version: 4
+          score: 0.0
+          distM: 293.1
+          areaM2: 480.4
+          height: 4.000548839569092
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.6915079
+          - 30.5399529
+        - gers: 61879bdd-570f-4953-983b-53c2fa7556d3
+          version: 4
+          score: 0.0
+          distM: 275.8
+          areaM2: 305.5
+          height: 7.082794189453125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.694671
+          - 30.5401949
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: U wings remain roof-dominated bars and octagonal junction rooms/conical roofs are not legible
+          at the courtyard junctions, though the compact U, undercut west gallery and pedimented courtyard gallery now read.
+        judgeRounds: 2

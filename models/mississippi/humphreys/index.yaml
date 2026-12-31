@@ -1,0 +1,185 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Humphreys
+countySlug: humphreys
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -90.500888
+- 33.16741
+- -90.474888
+- 33.18741
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  ef455179-1a9c-44e1-94d4-03e1049d1d2d:
+    gersId: ef455179-1a9c-44e1-94d4-03e1049d1d2d
+    nrhpRefs:
+    - '13001082'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '13001082'
+    county: Humphreys
+    countySlug: humphreys
+    alsoInCounties: []
+    overture:
+    - gersId: ef455179-1a9c-44e1-94d4-03e1049d1d2d
+      version: 4
+    footprintProblem: too-big
+    modelFile: 13001082/candidate.gltf
+    modelPath: models/mississippi/humphreys/13001082/candidate.gltf
+    bytes: 334217
+    sha256: 2fce8da2527830acc114f800f54cd50a8ba87108422e7a67b725fe6288404807
+    web:
+    - ref: '13001082'
+      name: Humphreys County Courthouse
+      city: Belzoni
+      county: Humphreys
+      address: 102 Castleman St.
+      lon: -90.487947
+      lat: 33.1772833
+      gers: ef455179-1a9c-44e1-94d4-03e1049d1d2d
+      eave: 14.0
+      total: 14.6
+    anchor:
+      lon: -90.487947
+      lat: 33.1772833
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000947e67203b9f56c06be56f8cae964040e837a7ed3a9f56c0f2e1a30fa79640400edeb29e359f56c04b6f2475a7964040555c6622369f56c0d6ccb5c3ba964040d4a304583f9f56c053646314ba9640406f23af183f9f56c0b18bfdc0b0964040acebab063c9f56c064eeb5fbb0964040e7a7380e3c9f56c0bd619115b2964040fa2f6bbd3a9f56c02ed5bb2eb2964040534abec83a9f56c0983dbfdeb396404084a91c49389f56c0bce58f0eb4964040847b0a25389f56c0f4c87ac5ae964040947e67203b9f56c06be56f8cae964040
+      bbox:
+      - -90.4882412
+      - 33.1769733
+      - -90.4876477
+      - 33.1775746
+    metadata:
+      nrhp:
+        ref: '13001082'
+        name: Humphreys County Courthouse
+        resourceType: building
+        address: 102 Castleman St.
+        city: Belzoni
+        county: Humphreys
+        state: MISSISSIPPI
+        certDate: 2014-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -90.48788808099994
+        - 33.17740986800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13001082.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13001082.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13001082
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ef455179-1a9c-44e1-94d4-03e1049d1d2d
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 2374.6
+          height: 4.36621618270874
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -90.4879013
+          - 33.1773147
+        topCandidates:
+        - gers: ef455179-1a9c-44e1-94d4-03e1049d1d2d
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 2374.6
+          height: 4.36621618270874
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 2bbd48bf-3c0f-459f-9fc2-28822ae26908
+          version: 4
+          score: 3.4
+          distM: 36.6
+          areaM2: 1275.8
+          height: 5.205283164978027
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4872776
+          - 33.1774492
+        - gers: 4818fc74-dca8-42bf-915e-574d547db8c0
+          version: 4
+          score: 3.0
+          distM: 37.0
+          areaM2: 1559.5
+          height: 4.795582294464111
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4879757
+          - 33.1778919
+        - gers: bc79d74d-31ab-4f9e-9be4-fdc3af677a16
+          version: 4
+          score: 1.9
+          distM: 38.1
+          areaM2: 3185.2
+          height: 4.382730960845947
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.488631
+          - 33.1771606
+        - gers: 4d0d5f89-83bd-4428-9ad8-74a8f956e8f0
+          version: 4
+          score: 0.0
+          distM: 268.4
+          areaM2: 675.8
+          height: 3.917531728744507
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4885184
+          - 33.174938
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Oversize merged ML outline (2,374.6 m2) still roots the model; rescaled T, eight columns across
+          seven bays, raised floor and stair now read, but recessed third floor/entablature and eagle panels remain weak against
+          plans/photos.
+        judgeRounds: 2
