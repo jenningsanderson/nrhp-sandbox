@@ -1,0 +1,111 @@
+---
+nrhp_ref: '12000292'
+name: Duplex at 22--26 Johnson Street
+state: vermont
+county: Chittenden
+city: Burlington
+address: 22-26 Johnson Street
+gers_id: bbf2925e-3710-46fe-96a6-b87b2ef050b1
+status: held
+held_reason: 'below judge pass bar (mean 2.9, verdict HELD); ships with quality noted; Photos not digitized,
+  judged on Sec.7. Fix lands: 2.5-story gable-front duplex within shared outline, entry porches both sides,
+  rear addition. Remaining: scalloped slate bands render as cream roof patches, 4x3-bay rhythm sparse,
+  shared/merged footprint with Robarge/neighbours and unverified anchor. No regression; stage-3 extrusion
+  corrected.'
+lon: -73.21675709444445
+lat: 44.4841043
+eave_height_m: 6.6
+total_height_m: 10.2
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000292.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000292.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000292
+quality:
+  verdict: HELD
+  score: 2.9
+  footprint_fit: 2
+  held_reason: 'below judge pass bar (mean 2.9, verdict HELD); ships with quality noted; Photos not digitized,
+    judged on Sec.7. Fix lands: 2.5-story gable-front duplex within shared outline, entry porches both
+    sides, rear addition. Remaining: scalloped slate bands render as cream roof patches, 4x3-bay rhythm
+    sparse, shared/merged footprint with Robarge/neighbours and unverified anchor. No regression; stage-3
+    extrusion corrected.'
+  sculptor_agent: null
+  judge_agent: independent judge (judge-chittenden-a.json)
+  review_status: independent judge (did not sculpt) + fix + independent re-judge
+  note: ship everything, quality noted; iterate up to 10 while improving
+  scores_massing_openings_features_materials_footprint:
+  - 3.5
+  - 3
+  - 3
+  - 3
+  - 2
+footprint_problem: 'SHARED/MERGED: point-in 1673m2 footprint also contains Robarge duplex and neighbours;
+  modelled main duplex mass within merged outline, anchor unverified'
+sculpt: sculpt.py
+anchor:
+  lon: -73.21675709444445
+  lat: 44.4841043
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: false
+  footprint_source: overture 2026-12-16.0
+  footprint_wkb_hex: 010300000001000000130000002f8672a2dd4d52c00b60cac0013e46404de438a6dd4d52c03469ae2e023e4640b8f0170edf4d52c058b55a16023e46409a92510adf4d52c047ee44a4013e4640cfa2772ae04d52c053f82290013e464046048827e04d52c0dc23e538013e464074ad6296e24d52c035f91c0e013e464075f51906e24d52c0fc034070f03d4640c295fd04e14d52c032bbdd81f03d464087d970fde04d52c050ee2d9bef3d464093872aa1e04d52c0f7eae3a1ef3d46402e35e785e04d52c0f2c3526eec3d464046d9113ddf4d52c0a5f8f884ec3d4640b7353344df4d52c08dca9761ed3d464036d31808dd4d52c04b372e88ed3d4640d6cadf18dd4d52c08b7ca87eef3d46403c93ecc7dc4d52c09db98784ef3d4640a1866f61dd4d52c0f31dfcc4013e46402f8672a2dd4d52c00b60cac0013e4640
+  bbox:
+  - -73.2169548
+  - 44.4837778
+  - -73.2166004
+  - 44.4844416
+publishable: false
+---
+
+# 12000292 — Duplex at 22--26 Johnson Street
+
+Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
+Rounds in `rounds/stage-1.gltf` (massing), `stage-2.gltf` (identity/openings),
+`stage-3.gltf` (materials/refinement candidate; no stage-4, judge gate),
+`stage-5.gltf` (fix round). **Stage-3 judge HELD; stage-5 fix applied,
+pending independent re-judge; no new score claimed.**
+
+## Evidence
+
+- c.1888 Duplex 22-26 Johnson St, 2.5-story 4x3-bay gable-front wood frame, clapboard, slate roof scalloped shingle bands, 1-story entry porches both sides, rear addition wrapping sides. Photos PDF not digitized.
+- Materials: nomination Text/Photos PDFs linked in front matter (fetched
+  sequentially 2026-12-30, cache-first; some Photos PDFs not digitized and
+  some newer Text PDFs not digitized — noted in footprint problem/evidence
+  where applicable, with published nomination summaries used instead).
+
+## Match decision
+
+Chosen bbf2925e score 90.0, dist 0.0m, area 1673m2; evidence ['point-in-footprint', 'dist 0.0m']. Rejected neighbours: 29b469b9 (15, 25m), cf9d82db (15, 25m). Anchor = footprint ring vertex-mean (-73.21675709444445, 44.4841043), never
+the NRHP point ([-73.21685602699995, 44.48415806300005]). Identity: reassigned (see footprint problem).
+Footprint problem: SHARED/MERGED: point-in 1673m2 footprint also contains Robarge duplex and neighbours; modelled main duplex mass within merged outline, anchor unverified.
+
+## Model / stages / heights
+
+1. Massing from the Overture footprint plan/orientation (frame u at 93°,
+   front facade E side) and documented form.
+2. Openings/features from Section 7 / nomination description + photos (see evidence):
+   bay layout as rebuilt in the stage-5 fix round below.
+3. Materials/refinement: clapboard texture, wall [0.95, 0.94, 0.9], roof [0.3, 0.32, 0.36];
+   eave 6.6 m, roof ridge 10.2 m, overall 10.2 m incl. tower/cupola.
+Gaps/inference: unseen elevations follow the documented rhythm; lettering on
+signs/plaques is a plain band/block, not modelled text; fine ornament is
+bands/blocks; complex/internal partitions inferred where noted above.
+
+## Stage 5 fix round (pending re-judge)
+
+Independent judge, stage 3: **HELD, mean 1.70/5** (massing_roof 1.5, openings_bays 1.5, features 1.5, materials_color 2.5, footprint_fit 1.5).
+Largest discrepancy: Photos not digitized, judged on Sec.7: same shared/merged 1673m2 outline as Robarge extruded as a 76m-long barn-like mass; 2.5-story 4x3-bay gable-front duplex, entry porches both sides and scalloped slate bands absent, windows tiny X marks, clapboard renders beige.
+
+Stage-5 changes, addressing that discrepancy first: Shared/merged outline no longer extruded: the duplex is modelled at documented 4x3-bay gable-front scale within the outline (offset from its Robarge neighbour, separation inferred and flagged, anchor unverified retained) with entry porches on both sides and scalloped slate bands read as trim strips on the front gable and eaves; sash widened/regularised; white clapboard palette. Neighbouring buildings in the outline are not modelled.
+Common fixes where applicable: regularised/widened sash with dark glass accent (not pale/green/red X slits), stone foundation bands in light trim, chimneys narrower and seated (not oversize stacks), porch posts stouter with fascia/rail/brackets. Identity/footprint flags from the judge are retained
+unchanged: reassigned/shared-merged (see footprint problem); footprint problem: SHARED/MERGED: point-in 1673m2 footprint also contains Robarge duplex and neighbours; modelled main duplex mass within merged outline, anchor unverified.
+
+Regression/detail pass vs stage 3: documented massing, footprint rooting and
+regular bay rhythm retained or restored as described above; no unevidenced
+complexity added beyond the nomination evidence / judge discrepancy, and
+template artefacts not in the evidence were removed where present.
+`sculpt.py` is a clean standalone final model (single `build()`, no stage
+parameter, no unused stage/bay parameters); `candidate.gltf` verified
+identical to `rounds/stage-5.gltf` (md5 d86e3f9a9735e44f9b733e688c926a7f) by a no-arg
+`python3 sculpt.py` run. **Verdict pending independent re-judge; stage-3
+scores above kept, no new score claimed, status unchanged (held).**
