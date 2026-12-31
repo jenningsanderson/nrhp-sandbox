@@ -1,0 +1,858 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: Lea
+countySlug: lea
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -103.367093
+- 32.936286
+- -103.33451
+- 32.963427
+counts:
+  entries: 5
+  finished: 0
+  held: 5
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  2c8c51b5-979e-4ec9-aeb3-8800dca609bd:
+    gersId: 2c8c51b5-979e-4ec9-aeb3-8800dca609bd
+    nrhpRefs:
+    - '06000634'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06000634'
+    county: Lea
+    countySlug: lea
+    alsoInCounties: []
+    overture:
+    - gersId: 2c8c51b5-979e-4ec9-aeb3-8800dca609bd
+      version: 4
+    footprintProblem: merged
+    modelFile: 06000634/candidate.gltf
+    modelPath: models/new-mexico/lea/06000634/candidate.gltf
+    bytes: 173101
+    sha256: e5913be709369ec40084168ec27300a7fd51b9b46f28597e34a96c82acea9841
+    web:
+    - ref: '06000634'
+      name: Sewalt, Mathew Elmore, House
+      city: Lovington
+      county: Lea
+      address: 121 E. Jefferson Ave.
+      lon: -103.34839506666667
+      lat: 32.953142416666665
+      gers: 2c8c51b5-979e-4ec9-aeb3-8800dca609bd
+      eave: 3.6
+      total: 7.2
+    anchor:
+      lon: -103.34839506666667
+      lat: 32.953142416666665
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000bba992124cd659c0a538fd8f027a4040736ac2514dd659c06a7c7088027a4040859098454dd659c031ec3026fd794040091c64ed4ad659c0a8644a35fd79404098d64bf84ad659c0a680b4ff017a40405c8a50114cd659c0ff83fef8017a4040bba992124cd659c0a538fd8f027a4040
+      bbox:
+      - -103.3484692
+      - 32.953038
+      - -103.3483232
+      - 32.9532032
+    metadata:
+      nrhp:
+        ref: '06000634'
+        name: Sewalt, Mathew Elmore, House
+        resourceType: building
+        address: 121 E. Jefferson Ave.
+        city: Lovington
+        county: Lea
+        state: NEW MEXICO
+        certDate: 2006-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.34840678499995
+        - 32.95342706900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000634.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000634.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000634
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2c8c51b5-979e-4ec9-aeb3-8800dca609bd
+          version: 4
+          score: 17.6
+          distM: 22.4
+          areaM2: 227.7
+          height: 3.181837558746338
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 22.4m
+          centroid: &id003
+          - -103.3483982
+          - 32.953117
+        topCandidates:
+        - gers: 2c8c51b5-979e-4ec9-aeb3-8800dca609bd
+          version: 4
+          score: 17.6
+          distM: 22.4
+          areaM2: 227.7
+          height: 3.181837558746338
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 2367c228-de73-4024-9833-87dc827a5b26
+          version: 4
+          score: 4.5
+          distM: 35.5
+          areaM2: 101.5
+          height: 2.7081596851348877
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.3481711
+          - 32.9530788
+        - gers: 9e8b9c22-bbb0-4ddd-b996-0e6935da59cb
+          version: 2
+          score: 0.0
+          distM: 296.1
+          areaM2: 827.3
+          height: 6.091960430145264
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.3489667
+          - 32.950388
+        - gers: e24a4b4d-53ec-42eb-8d7f-9b00993202e5
+          version: 2
+          score: 0.0
+          distM: 284.0
+          areaM2: 466.4
+          height: 3.8352997303009033
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.3481693
+          - 32.9504396
+        - gers: 96851c94-471a-489b-9920-6fd692aa8758
+          version: 2
+          score: 0.0
+          distM: 299.1
+          areaM2: 1049.1
+          height: 5.012117385864258
+          name: Western Commerce Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.3495635
+          - 32.9504638
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Steep roof and merged garage still overwhelm the house
+        judgeRounds: 3
+  4e9b0ade-e581-41fd-a5e9-aabf596fd8c1:
+    gersId: 4e9b0ade-e581-41fd-a5e9-aabf596fd8c1
+    nrhpRefs:
+    - '06001251'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06001251'
+    county: Lea
+    countySlug: lea
+    alsoInCounties: []
+    overture:
+    - gersId: 4e9b0ade-e581-41fd-a5e9-aabf596fd8c1
+      version: 1
+    footprintProblem: merged
+    modelFile: 06001251/candidate.gltf
+    modelPath: models/new-mexico/lea/06001251/candidate.gltf
+    bytes: 168129
+    sha256: 92066f3ddc26bd8092fc414cf78e73e6f5a1eec945442e1dea847bc9365c7e12
+    web:
+    - ref: '06001251'
+      name: Lea Theater
+      city: Lovington
+      county: Lea
+      address: 106 E. Central St.
+      lon: -103.3488755
+      lat: 32.9497477875
+      gers: 4e9b0ade-e581-41fd-a5e9-aabf596fd8c1
+      eave: 7.4
+      total: 9.2
+    anchor:
+      lon: -103.3488755
+      lat: 32.9497477875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000007da7131a52d659c05c3eed4b91794040be688f1752d659c0c0594a9693794040bdbbdfb254d659c091d5ad9e937940402db6a4fe55d659c0f610e8a793794040fe31080756d659c040170d198f7940401691178854d659c0045b80118f794040821c943053d659c0c99ef3098f7940409a5e622c53d659c06e7bcc51917940407da7131a52d659c05c3eed4b91794040
+      bbox:
+      - -103.3490007
+      - 32.9496777
+      - -103.3487605
+      - 32.9498186
+    metadata:
+      nrhp:
+        ref: '06001251'
+        name: Lea Theater
+        resourceType: building
+        address: 106 E. Central St.
+        city: Lovington
+        county: Lea
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.34884972099997
+        - 32.94973509600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001251.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001251.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001251
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4e9b0ade-e581-41fd-a5e9-aabf596fd8c1
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 292.3
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -103.3488941
+          - 32.9497535
+        topCandidates:
+        - gers: 4e9b0ade-e581-41fd-a5e9-aabf596fd8c1
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 292.3
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f11668db-459c-44f4-a6aa-9a562e531689
+          version: 1
+          score: 31.8
+          distM: 8.2
+          areaM2: 48.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.2m
+          centroid:
+          - -103.3489664
+          - 32.949658
+        - gers: fdb37d95-4ef1-446c-9238-4fe78fe54fc1
+          version: 1
+          score: 31.8
+          distM: 8.2
+          areaM2: 115.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.2m
+          centroid:
+          - -103.34884
+          - 32.9498527
+        - gers: 5c6fdd7c-58bb-48fc-81a1-54976ebc3fba
+          version: 2
+          score: 29.1
+          distM: 10.9
+          areaM2: 1580.0
+          height: 5.2838945388793945
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.9m
+          centroid:
+          - -103.3489783
+          - 32.9494535
+        - gers: b49838a6-3b31-4d7f-b95a-82e519c63cab
+          version: 1
+          score: 24.7
+          distM: 15.3
+          areaM2: 185.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.3m
+          centroid:
+          - -103.3488812
+          - 32.9499265
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Square merged footprint cannot hold 50x100ft auditorium depth
+        judgeRounds: 3
+  404152f9-0c10-4c75-aa4c-f270aa014303:
+    gersId: 404152f9-0c10-4c75-aa4c-f270aa014303
+    nrhpRefs:
+    - 08000574
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 08000574
+    county: Lea
+    countySlug: lea
+    alsoInCounties: []
+    overture:
+    - gersId: 404152f9-0c10-4c75-aa4c-f270aa014303
+      version: 4
+    footprintProblem: split
+    modelFile: 08000574/candidate.gltf
+    modelPath: models/new-mexico/lea/08000574/candidate.gltf
+    bytes: 147222
+    sha256: 831023279fbaed9c5aaadb5d67d82094d3d2e883c177b35c0df26eca86006db3
+    web:
+    - ref: 08000574
+      name: Lovington Fire Department Building
+      city: Lovington
+      county: Lea
+      address: 209 S Love St
+      lon: -103.3475726
+      lat: 32.94688535
+      gers: 404152f9-0c10-4c75-aa4c-f270aa014303
+      eave: 4.6
+      total: 5.1
+    anchor:
+      lon: -103.3475726
+      lat: 32.94688535
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000bc783f6e3fd659c06d2b07c43579404098158a743fd659c0f920ba56317940406f850bd43dd659c0522404503179404093e8c0cd3dd659c0c72e51bd35794040bc783f6e3fd659c06d2b07c435794040
+      bbox:
+      - -103.347623
+      - 32.9468174
+      - -103.3475222
+      - 32.9469533
+    metadata:
+      nrhp:
+        ref: 08000574
+        name: Lovington Fire Department Building
+        resourceType: building
+        address: 209 S Love St
+        city: Lovington
+        county: Lea
+        state: NEW MEXICO
+        certDate: 2008-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.34750987599995
+        - 32.94700258800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000574.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000574.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000574
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 404152f9-0c10-4c75-aa4c-f270aa014303
+          version: 4
+          score: 34.8
+          distM: 5.2
+          areaM2: 137.0
+          height: 2.8417046070098877
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 5.2m
+          centroid: &id009
+          - -103.3475726
+          - 32.9468854
+        topCandidates:
+        - gers: 404152f9-0c10-4c75-aa4c-f270aa014303
+          version: 4
+          score: 34.8
+          distM: 5.2
+          areaM2: 137.0
+          height: 2.8417046070098877
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 18c5fc69-d1f7-4fe3-b8cb-23295cf2f0e8
+          version: 2
+          score: 33.7
+          distM: 27.5
+          areaM2: 1739.4
+          height: 5.020195960998535
+          name: Lovington Fire Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.85 'Lovington Fire Department'
+          centroid:
+          - -103.3470979
+          - 32.9466235
+        - gers: 37e87e0e-df4f-4219-a117-3cba07c6be98
+          version: 2
+          score: 14.0
+          distM: 188.1
+          areaM2: 565.4
+          height: 3.7592575550079346
+          name: Lovington Leader
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Lovington Leader'
+          centroid:
+          - -103.3494075
+          - 32.9462515
+        - gers: 4bfeaab4-da9f-4b73-80d3-bca85abfc2c9
+          version: 1
+          score: 13.3
+          distM: 69.4
+          areaM2: 660.7
+          height: null
+          name: Lister Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Lister Building'
+          centroid:
+          - -103.3479249
+          - 32.9478053
+        - gers: 2d321740-5f44-470b-b195-6b9fd3786858
+          version: 2
+          score: 13.2
+          distM: 47.3
+          areaM2: 962.2
+          height: 4.458800315856934
+          name: Lovington City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.53 'Lovington City Hall'
+          centroid:
+          - -103.3477205
+          - 32.9463113
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 'Split footprint: remainder merged into modern station footprint'
+        judgeRounds: 3
+  2d321740-5f44-470b-b195-6b9fd3786858:
+    gersId: 2d321740-5f44-470b-b195-6b9fd3786858
+    nrhpRefs:
+    - '87000880'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87000880'
+    county: Lea
+    countySlug: lea
+    alsoInCounties: []
+    overture:
+    - gersId: 2d321740-5f44-470b-b195-6b9fd3786858
+      version: 2
+    footprintProblem: merged
+    modelFile: 87000880/candidate.gltf
+    modelPath: models/new-mexico/lea/87000880/candidate.gltf
+    bytes: 255172
+    sha256: 59cd3b3bd86230916c26b7035c6b7e7030248a3a58a90d1f9faab9e377e852b6
+    web:
+    - ref: '87000880'
+      name: Lea County Courthouse
+      city: Lovington
+      county: Lea
+      address: 100 blk. Main St.
+      lon: -103.3477698625
+      lat: 32.9463451125
+      gers: 2d321740-5f44-470b-b195-6b9fd3786858
+      eave: 10.8
+      total: 12.2
+    anchor:
+      lon: -103.3477698625
+      lat: 32.9463451125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000006d14a3f842d659c0cc7d721420794040e3cb9fca44d659c01f7ccd17207940406c6a8fcd44d659c0fecbfff51b794040dad9a1ab3ed659c045926ae91b7940403ffed2a23ed659c03f068607287940407fcd830541d659c0bc838e0c28794040d3cbde0841d659c03be52c472379404079358af642d659c08fe3874a237940406d14a3f842d659c0cc7d721420794040
+      bbox:
+      - -103.3479494
+      - 32.9461643
+      - -103.347573
+      - 32.9465347
+    metadata:
+      nrhp:
+        ref: '87000880'
+        name: Lea County Courthouse
+        resourceType: building
+        address: 100 blk. Main St.
+        city: Lovington
+        county: Lea
+        state: NEW MEXICO
+        certDate: 1987-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.34789755799994
+        - 32.946286196000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000880.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000880.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000880
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2d321740-5f44-470b-b195-6b9fd3786858
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 962.2
+          height: 4.458800315856934
+          name: Lovington City Hall
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -103.3477205
+          - 32.9463113
+        topCandidates:
+        - gers: 2d321740-5f44-470b-b195-6b9fd3786858
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 962.2
+          height: 4.458800315856934
+          name: Lovington City Hall
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: a07d8b43-1c96-4058-95cb-8a55ee1ea497
+          version: 4
+          score: 25.2
+          distM: 14.8
+          areaM2: 628.7
+          height: 3.9178619384765625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          centroid:
+          - -103.3482672
+          - 32.9462003
+        - gers: f29f91ce-76fa-4c53-9cbe-145600105987
+          version: 2
+          score: 25.0
+          distM: 294.0
+          areaM2: 1615.6
+          height: 3.9757180213928223
+          name: Lea County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Lea County Courthouse'
+          centroid:
+          - -103.3457298
+          - 32.9486342
+        - gers: bb6b3c80-d16b-4560-bba6-d692d08c7582
+          version: 1
+          score: 19.8
+          distM: 127.3
+          areaM2: 976.5
+          height: null
+          name: Lea County Magistrate Courthouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.79 'Lea County Magistrate Courthouse'
+          centroid:
+          - -103.3489958
+          - 32.9473075
+        - gers: 27ab5535-f704-4edb-bcf4-08c2d952e34e
+          version: 2
+          score: 19.0
+          distM: 21.0
+          areaM2: 907.6
+          height: 4.8026604652404785
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.0m
+          centroid:
+          - -103.3481813
+          - 32.9466083
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Three-story stepped facade still collapses into low slabs
+        judgeRounds: 3
+  27fc1667-fde7-42da-93e1-0617306bde98:
+    gersId: 27fc1667-fde7-42da-93e1-0617306bde98
+    nrhpRefs:
+    - '95001429'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95001429'
+    county: Lea
+    countySlug: lea
+    alsoInCounties: []
+    overture:
+    - gersId: 27fc1667-fde7-42da-93e1-0617306bde98
+      version: 4
+    footprintProblem: merged
+    modelFile: 95001429/candidate.gltf
+    modelPath: models/new-mexico/lea/95001429/candidate.gltf
+    bytes: 301611
+    sha256: 1233e7223b168f0297cdc2b97eb72773f5b4800d4cac4bd695d9cad622ded31f
+    web:
+    - ref: '95001429'
+      name: Pyburn House
+      city: Lovington
+      county: Lea
+      address: 203 Fourth St.
+      lon: -103.35393224166667
+      lat: 32.94939605
+      gers: 27fc1667-fde7-42da-93e1-0617306bde98
+      eave: 6.4
+      total: 9.0
+    anchor:
+      lon: -103.35393224166667
+      lat: 32.94939605
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000017dbff5ba4d659c03e303663877940407bc84a82a6d659c014df9a8587794040289cdd5aa6d659c08d2a1e728e7940402db29defa7d659c0ff9d488b8e7940408c16fb26a8d659c039c1edbf84794040b5c01e13a9d659c0b03907cf847940407a1b9b1da9d659c0f3a496f7827940403f654689a7d659c082316cde82794040c803368ca7d659c0a5f3e15982794040f3d0d270a5d659c064045438827940400b13a16ca5d659c0346612f58279404053ae9575a4d659c0282e22e58279404017dbff5ba4d659c03e30366387794040
+      bbox:
+      - -103.354072
+      - 32.9492865
+      - -103.3537817
+      - 32.9496626
+    metadata:
+      nrhp:
+        ref: '95001429'
+        name: Pyburn House
+        resourceType: building
+        address: 203 Fourth St.
+        city: Lovington
+        county: Lea
+        state: NEW MEXICO
+        certDate: 1995-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.35409343199996
+        - 32.949615032000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001429.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001429.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001429
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 27fc1667-fde7-42da-93e1-0617306bde98
+          version: 4
+          score: 30.9
+          distM: 9.1
+          areaM2: 592.1
+          height: 3.521045207977295
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 9.1m
+          centroid: &id015
+          - -103.3539279
+          - 32.9494346
+        topCandidates:
+        - gers: eb2c1a20-c3f8-4f23-828f-394768741669
+          version: 4
+          score: 30.9
+          distM: 9.1
+          areaM2: 95.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.1m
+          centroid:
+          - -103.3541438
+          - 32.9494586
+        - gers: 27fc1667-fde7-42da-93e1-0617306bde98
+          version: 4
+          score: 30.9
+          distM: 9.1
+          areaM2: 592.1
+          height: 3.521045207977295
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 06dbb7b0-9f9f-461c-ae5f-aa4c7f2afbe0
+          version: 4
+          score: 27.8
+          distM: 12.2
+          areaM2: 71.4
+          height: 2.7888615131378174
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.2m
+          centroid:
+          - -103.3541204
+          - 32.9497712
+        - gers: 89b948f0-0ff9-4e0a-aaed-a4b125c196e7
+          version: 4
+          score: 24.2
+          distM: 15.8
+          areaM2: 141.2
+          height: 3.0557751655578613
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -103.3538783
+          - 32.9497397
+        - gers: 6b11e8d8-1646-4245-aa88-79c11fae291b
+          version: 4
+          score: 15.4
+          distM: 24.6
+          areaM2: 206.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.6m
+          centroid:
+          - -103.3538796
+          - 32.9498835
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Patterned stone walls remain sparse patches; merged footprint
+        judgeRounds: 3
