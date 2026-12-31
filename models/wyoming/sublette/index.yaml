@@ -1,0 +1,2134 @@
+schema: nrhp-county-index/v1
+state: wyoming
+county: Sublette
+countySlug: sublette
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-30 (State=WYOMING, deduped by ref)
+boundsEnvelopePlus1km:
+- -110.418722
+- 42.512846
+- -109.275773
+- 43.249461
+counts:
+  entries: 20
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 18
+  publishableRefs: 0
+models:
+  d4d8f76a-949d-4d9a-8973-9f1179464572:
+    gersId: d4d8f76a-949d-4d9a-8973-9f1179464572
+    nrhpRefs:
+    - '01001525'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; complex incomplete:
+      contributing library unmodelled; footprint smaller than documented, anchor unverified'
+    heldRefs:
+    - '01001525'
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: &id001
+    - gersId: d4d8f76a-949d-4d9a-8973-9f1179464572
+      version: 1
+    modelFile: 01001525/candidate.gltf
+    modelPath: models/wyoming/sublette/01001525/candidate.gltf
+    bytes: 360365
+    sha256: a08365f8946cda33958106d3eceb4a31378db5225c18428bf4555bc5d18473fb
+    web:
+    - ref: '01001525'
+      name: Church of St. Hubert the Hunter and Library
+      city: Bondurant
+      county: Sublette
+      address: US 191/189
+      lon: -110.406556325
+      lat: 43.201459837499996
+      gers: d4d8f76a-949d-4d9a-8973-9f1179464572
+      eave: 3.6
+      total: 10.3
+    anchor:
+      lon: -110.406556325
+      lat: 43.201459837499996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e6948098049a5bc0fe42345fca9945406fd4af19059a5bc0eb47d455cb99454014aeec27089a5bc0286cf58bc89945407fac962a079a5bc0593e8166c6994540878c47a9049a5bc05247c7d5c89945404b8b9f6b049a5bc0abc0da62c89945403a26e6b4029a5bc0c82f7205ca994540cfb40e58039a5bc044a74297cb994540e6948098049a5bc0fe42345fca994540
+      bbox:
+      - -110.4067478
+      - 43.2013672
+      - -110.4064152
+      - 43.2015256
+    metadata:
+      nrhp:
+        ref: '01001525'
+        name: Church of St. Hubert the Hunter and Library
+        resourceType: building
+        address: US 191/189
+        city: Bondurant
+        county: Sublette
+        state: WYOMING
+        certDate: 2002-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -110.40672207999995
+        - 43.20145862100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001525.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001525.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001525
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; complex incomplete: contributing library unmodelled; footprint smaller than
+          documented, anchor unverified'
+        footprints: *id001
+        chosen:
+          gers: d4d8f76a-949d-4d9a-8973-9f1179464572
+          version: 1
+          score: 59.5
+          distM: 1.3
+          areaM2: 205.3
+          height: null
+          name: Church of St. Hubert the Hunter
+          sources: &id002
+          - OpenStreetMap
+          evidence: &id003
+          - dist 1.3m
+          - name-sim 0.83 'Church of St. Hubert the Hunter'
+          centroid: &id004
+          - -110.4065883
+          - 43.2014522
+        topCandidates:
+        - gers: d4d8f76a-949d-4d9a-8973-9f1179464572
+          version: 1
+          score: 59.5
+          distM: 1.3
+          areaM2: 205.3
+          height: null
+          name: Church of St. Hubert the Hunter
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
+        - gers: eda54d39-5e4d-4904-a726-8e699dbb0ce2
+          version: 4
+          score: 20.4
+          distM: 19.6
+          areaM2: 73.4
+          height: 2.561027765274048
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.6m
+          centroid:
+          - -110.4064512
+          - 43.2013455
+        - gers: 3ce60400-d608-45a4-bfc0-ff3b9657cb92
+          version: 4
+          score: 15.4
+          distM: 24.6
+          areaM2: 79.2
+          height: 3.2475697994232178
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.6m
+          centroid:
+          - -110.4063425
+          - 43.2014012
+        - gers: 0e6bb557-462b-46aa-9d12-b43f86240ef4
+          version: 4
+          score: 5.4
+          distM: 34.6
+          areaM2: 24.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.406263
+          - 43.2014999
+        - gers: 7bd373dc-adb5-4b64-957f-d3d33773f1d9
+          version: 4
+          score: 0.0
+          distM: 201.0
+          areaM2: 317.7
+          height: 4.265397071838379
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.4083859
+          - 43.1999837
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 'Completeness and footprint: a principal named resource — the contributing library — is absent,
+          and the church model overruns an undersized, unverified-anchor footprint. Within the church itself, the oversized
+          tower with glazed bell windows is now the largest form error against the photos.'
+        judgeRounds: 2
+    footprintProblem: too-small
+  unmatched-09000454:
+    gersId: null
+    nrhpRefs:
+    - 09000454
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000454
+      name: Sommers Ranch Headquarters Historic District
+      city: Pinedale
+      county: Sublette
+      address: 734 Co. Rd. 23-110
+      lon: -109.96410084654123
+      lat: 42.780412072471684
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000454
+        name: Sommers Ranch Headquarters Historic District
+        resourceType: district
+        address: 734 Co. Rd. 23-110
+        city: Pinedale
+        county: Sublette
+        state: WYOMING
+        certDate: 2009-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 13
+        point:
+        - -109.96410084654123
+        - 42.780412072471684
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000454.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000454.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000454
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: f2a188a0-378f-4f7e-879c-512c58adf211
+          version: 1
+          score: 10.8
+          distM: 111.6
+          areaM2: 122.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.36 of footprint
+          centroid:
+          - -109.9636071
+          - 42.7794152
+        - gers: a9fd524d-f12e-4ef2-bad4-fe8910c5e8f3
+          version: 4
+          score: 0.0
+          distM: 296.4
+          areaM2: 116.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9621493
+          - 42.778101
+        - gers: a1b70407-926c-47f9-9946-69e583716fcb
+          version: 4
+          score: 0.0
+          distM: 261.4
+          areaM2: 95.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.962076
+          - 42.7785175
+        - gers: 5b78c04b-618c-441f-91db-88b774f549f6
+          version: 4
+          score: 0.0
+          distM: 222.0
+          areaM2: 87.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.962823
+          - 42.7785805
+        - gers: 2b147100-46c0-4d0b-9a9b-d35c8671f1b8
+          version: 4
+          score: 0.0
+          distM: 217.1
+          areaM2: 10.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9628327
+          - 42.778676
+      review: null
+  unmatched-100000525:
+    gersId: null
+    nrhpRefs:
+    - '100000525'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100000525'
+      name: Lander Road-New Fork River Crossing
+      city: Boulder
+      county: Sublette
+      address: 1371 Paradise Rd., 23-136 (West Side of New Fork River)
+      lon: -109.85272915773743
+      lat: 42.61360194777888
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100000525'
+        name: Lander Road-New Fork River Crossing
+        resourceType: site
+        address: 1371 Paradise Rd., 23-136 (West Side of New Fork River)
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 2017-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -109.85272915773743
+        - 42.61360194777888
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000525.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000525.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000525
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 297d3789-f83a-4abf-8db4-7008bb061d88
+          version: 4
+          score: 30.0
+          distM: 369.4
+          areaM2: 53.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.8490213
+          - 42.6155604
+      review: null
+  unmatched-100000925:
+    gersId: null
+    nrhpRefs:
+    - '100000925'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100000925'
+      name: Cora Townsite
+      city: Cora
+      county: Sublette
+      address: 5 Noble Rd.
+      lon: -109.97880632199997
+      lat: 42.93914564100004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100000925'
+        name: Cora Townsite
+        resourceType: district
+        address: 5 Noble Rd.
+        city: Cora
+        county: Sublette
+        state: WYOMING
+        certDate: 2017-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -109.97880632199997
+        - 42.93914564100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000925.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000925.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000925
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 81950b0a-6e91-4fd6-bd0d-55c7e2752038
+          version: 4
+          score: 4.0
+          distM: 36.0
+          areaM2: 127.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9784565
+          - 42.9394656
+        - gers: b8b9da91-2bc5-4805-8bb4-b9e7807c6d8a
+          version: 4
+          score: 0.0
+          distM: 49.6
+          areaM2: 436.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9781299
+          - 42.9394715
+        - gers: 617658bb-1e22-4136-811a-a3f4c8241e25
+          version: 4
+          score: 0.0
+          distM: 98.0
+          areaM2: 81.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9776221
+          - 42.9394696
+        - gers: 365e918f-7ec1-43d5-ac1d-cb6dcc295b9c
+          version: 4
+          score: 0.0
+          distM: 264.2
+          areaM2: 265.6
+          height: 3.609393358230591
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9755154
+          - 42.9396453
+        - gers: 4ef2e42f-26ed-40cd-b7f9-9a365a6da3d5
+          version: 4
+          score: 0.0
+          distM: 237.2
+          areaM2: 205.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.9759349
+          - 42.9398748
+      review: null
+  unmatched-100009516:
+    gersId: null
+    nrhpRefs:
+    - '100009516'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100009516'
+      name: Big Sandy Lodge
+      city: Boulder
+      county: Sublette
+      address: 1050 Mud Lake Road
+      lon: -109.28777304451614
+      lat: 42.677971089099486
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100009516'
+        name: Big Sandy Lodge
+        resourceType: district
+        address: 1050 Mud Lake Road
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 2023-11-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 19
+        point:
+        - -109.28777304451614
+        - 42.677971089099486
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009516.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009516.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009516
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  6b798ae0-33a7-4d81-9598-db3561beeaa9:
+    gersId: 6b798ae0-33a7-4d81-9598-db3561beeaa9
+    nrhpRefs:
+    - '100012057'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; detail provisional:
+      nomination not digitized, roof/openings inferred'
+    heldRefs:
+    - '100012057'
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: &id005
+    - gersId: 6b798ae0-33a7-4d81-9598-db3561beeaa9
+      version: 4
+    modelFile: 100012057/candidate.gltf
+    modelPath: models/wyoming/sublette/100012057/candidate.gltf
+    bytes: 115777
+    sha256: c16e2ef46bd7cb5a7bcdb6b342088050199dee776c2a1a40bd1042dcda24b788
+    web:
+    - ref: '100012057'
+      name: Emerson School
+      city: Boulder
+      county: Sublette
+      address: 342 East Fork Big Sandy Road
+      lon: -109.50563149999999
+      lat: 42.618111999999996
+      gers: 6b798ae0-33a7-4d81-9598-db3561beeaa9
+      eave: 3.0
+      total: 5.5
+    anchor:
+      lon: -109.50563149999999
+      lat: 42.618111999999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006bb8c83d5d605bc06806f1811d4f45400150c58d5b605bc00341800c1d4f45407e71a94a5b605bc0793d98141f4f4540e8d9acfa5c605bc0de02098a1f4f45406bb8c83d5d605bc06806f1811d4f4540
+      bbox:
+      - -109.505691
+      - 42.618074
+      - -109.505572
+      - 42.61815
+    metadata:
+      nrhp:
+        ref: '100012057'
+        name: Emerson School
+        resourceType: building
+        address: 342 East Fork Big Sandy Road
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 2025-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -109.50569131943274
+        - 42.61811954020371
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012057.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012057.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012057
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; detail provisional: nomination not digitized, roof/openings inferred'
+        footprints: *id005
+        chosen:
+          gers: 6b798ae0-33a7-4d81-9598-db3561beeaa9
+          version: 4
+          score: 69.3
+          distM: 0.7
+          areaM2: 60.4
+          height: null
+          name: null
+          sources: &id006
+          - Microsoft ML Buildings
+          evidence: &id007
+          - dist 0.7m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id008
+          - -109.5056315
+          - 42.618112
+        topCandidates:
+        - gers: 6b798ae0-33a7-4d81-9598-db3561beeaa9
+          version: 4
+          score: 69.3
+          distM: 0.7
+          areaM2: 60.4
+          height: null
+          name: null
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.5
+        - 4.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: 'The entire identity layer remains conjectural: roof form/pitch, door elevation, window count/placement,
+          chimney, stoop, heights and roof covering have no Section 7 or photographic source. A plausible log box on the right
+          footprint is still not a verifiable model of this school, and even the documented log material is not legible in
+          the render.'
+        judgeRounds: 2
+    footprintProblem: unsure-match
+  unmatched-12001224:
+    gersId: null
+    nrhpRefs:
+    - '12001224'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '12001224'
+      name: Green River Drift Trail Traditional Cultural Property
+      city: Cora
+      county: Sublette
+      address: Generally Follows upper Green R.
+      lon: -109.91985724822351
+      lat: 42.90040885176537
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '12001224'
+        name: Green River Drift Trail Traditional Cultural Property
+        resourceType: district
+        address: Generally Follows upper Green R.
+        city: Cora
+        county: Sublette
+        state: WYOMING
+        certDate: 2013-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -109.91985724822351
+        - 42.90040885176537
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001224.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001224.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001224
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 9ee8f19a-85cf-42c3-9c28-7e7ea6cf73ac
+          version: 4
+          score: 30.0
+          distM: 582.0
+          areaM2: 85.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.9162335
+          - 42.8958425
+        - gers: eb594c26-2dd4-4407-9cfd-1479e7599659
+          version: 4
+          score: 30.0
+          distM: 482.9
+          areaM2: 189.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.9166275
+          - 42.8966685
+        - gers: 85ab57a7-828b-4605-b5fb-a9d9fb08c567
+          version: 4
+          score: 30.0
+          distM: 436.4
+          areaM2: 206.2
+          height: 4.092178821563721
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.9166225
+          - 42.8971625
+        - gers: 59d79bb8-3893-41f9-aeae-c851f3585a12
+          version: 4
+          score: 30.0
+          distM: 417.6
+          areaM2: 112.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.9169005
+          - 42.897284
+        - gers: ce463311-c4b2-46e2-b7e2-b369362881df
+          version: 4
+          score: 30.0
+          distM: 425.2
+          areaM2: 34.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.916727
+          - 42.8973145
+      review: null
+  unmatched-16000648:
+    gersId: null
+    nrhpRefs:
+    - '16000648'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000648'
+      name: Craig Cabin
+      city: Bondurant
+      county: Sublette
+      address: Approx. 4 mi. E. of Dell & Jack Creeks
+      lon: -110.27020451499999
+      lat: 43.24046138800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000648'
+        name: Craig Cabin
+        resourceType: district
+        address: Approx. 4 mi. E. of Dell & Jack Creeks
+        city: Bondurant
+        county: Sublette
+        state: WYOMING
+        certDate: 2016-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -110.27020451499999
+        - 43.24046138800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000648.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000648.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000648
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: aeea2fea-3ce3-40c9-8c8e-42339a517410
+          version: 1
+          score: 59.1
+          distM: 5.9
+          areaM2: 79.4
+          height: null
+          name: Craig Cabin
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.9m
+          - name-sim 1.00 'Craig Cabin'
+          centroid:
+          - -110.2702957
+          - 43.2405503
+      review: null
+  unmatched-66000763:
+    gersId: null
+    nrhpRefs:
+    - '66000763'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '66000763'
+      name: Upper Green River Rendezvous Site
+      city: Daniel
+      county: Sublette
+      address: On Green River above and below Daniel
+      lon: -110.03787200432002
+      lat: 42.87358769294339
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '66000763'
+        name: Upper Green River Rendezvous Site
+        resourceType: site
+        address: On Green River above and below Daniel
+        city: Daniel
+        county: Sublette
+        state: WYOMING
+        certDate: 1966-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -110.03787200432002
+        - 42.87358769294339
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000763.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000763.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000763
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 58aa684f-5279-4ca2-8ad4-13f1b6ccbc77
+          version: 4
+          score: 30.0
+          distM: 428.4
+          areaM2: 294.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.0368925
+          - 42.869711
+        - gers: c2ae3b01-c689-43cd-ae6b-9d429da1e6cc
+          version: 4
+          score: 30.0
+          distM: 383.8
+          areaM2: 169.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.0384575
+          - 42.870073
+        - gers: ba8f91a0-b667-42ff-9a22-81bd7bfd8b6e
+          version: 4
+          score: 30.0
+          distM: 382.6
+          areaM2: 80.4
+          height: 3.1708037853240967
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.037566
+          - 42.870109
+        - gers: b1ff2d22-6367-4cd4-a9d6-ba87fb8dffa4
+          version: 4
+          score: 30.0
+          distM: 374.6
+          areaM2: 115.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.0374375
+          - 42.870154
+        - gers: dac5bd01-e890-4313-9a28-38010bc0a573
+          version: 4
+          score: 30.0
+          distM: 366.8
+          areaM2: 162.9
+          height: 3.729522705078125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.0369515
+          - 42.8702854
+      review: null
+  unmatched-70000676:
+    gersId: null
+    nrhpRefs:
+    - '70000676'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000676'
+      name: Father DeSmet's Prairie Mass Site
+      city: Daniel
+      county: Sublette
+      address: Off US 187
+      lon: -110.04213452799996
+      lat: 42.86940542200006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '70000676'
+        name: Father DeSmet's Prairie Mass Site
+        resourceType: site
+        address: Off US 187
+        city: Daniel
+        county: Sublette
+        state: WYOMING
+        certDate: 1970-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -110.04213452799996
+        - 42.86940542200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000676.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000676.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000676
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: b67738e3-1d48-462b-a2f0-90e02898a436
+          version: 4
+          score: 0.0
+          distM: 283.3
+          areaM2: 14.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.0412705
+          - 42.8669155
+        - gers: 6cefc657-8838-45f5-bb07-4e36649ff616
+          version: 4
+          score: 0.0
+          distM: 266.2
+          areaM2: 138.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.041151
+          - 42.8670399
+        - gers: 9e64225e-58c5-4131-9708-fa47a14d2eac
+          version: 4
+          score: 0.0
+          distM: 168.1
+          areaM2: 132.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.0415191
+          - 42.8678868
+        - gers: a7164b51-9fda-4f7b-82ec-6be69cc90c88
+          version: 4
+          score: 0.0
+          distM: 123.8
+          areaM2: 151.7
+          height: 3.1221518516540527
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.042013
+          - 42.868219
+        - gers: 6a8dbf7d-6e1b-4db8-8148-dad6af03a738
+          version: 4
+          score: 0.0
+          distM: 106.3
+          areaM2: 116.9
+          height: 3.0390143394470215
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.0421653
+          - 42.868386
+      review: null
+  unmatched-70000677:
+    gersId: null
+    nrhpRefs:
+    - '70000677'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000677'
+      name: Fort Bonneville
+      city: Pinedale
+      county: Sublette
+      address: Off US 189
+      lon: -110.13482995299995
+      lat: 42.89445718700006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '70000677'
+        name: Fort Bonneville
+        resourceType: site
+        address: Off US 189
+        city: Pinedale
+        county: Sublette
+        state: WYOMING
+        certDate: 1970-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -110.13482995299995
+        - 42.89445718700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000677.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000677.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000677
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-83003364:
+    gersId: null
+    nrhpRefs:
+    - '83003364'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83003364'
+      name: Redick Lodge
+      city: Pinedale
+      county: Sublette
+      address: N of Pinedale
+      lon: -109.80262013221538
+      lat: 42.99286081856256
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83003364'
+        name: Redick Lodge
+        resourceType: district
+        address: N of Pinedale
+        city: Pinedale
+        county: Sublette
+        state: WYOMING
+        certDate: 1983-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -109.80262013221538
+        - 42.99286081856256
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003364.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003364.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003364
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 48715dfa-259a-4755-85c6-e52b5f646b42
+          version: 4
+          score: 30.0
+          distM: 83.7
+          areaM2: 63.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.8031023
+          - 42.9921383
+      review: null
+  unmatched-85000437:
+    gersId: null
+    nrhpRefs:
+    - '85000437'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000437'
+      name: DDZ Bridge over New Fork River
+      city: Boulder
+      county: Sublette
+      address: Cty. Rd. 136
+      lon: -109.726632199
+      lat: 42.75052322200003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000437'
+        name: DDZ Bridge over New Fork River
+        resourceType: structure
+        address: Cty. Rd. 136
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -109.726632199
+        - 42.75052322200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000437.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000437.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000437
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-85000438:
+    gersId: null
+    nrhpRefs:
+    - '85000438'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000438'
+      name: ENP Bridge over Green River
+      city: Daniel
+      county: Sublette
+      address: Cty. Rd. CN23-145
+      lon: -109.96943487399994
+      lat: 42.77966639500005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000438'
+        name: ENP Bridge over Green River
+        resourceType: structure
+        address: Cty. Rd. CN23-145
+        city: Daniel
+        county: Sublette
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -109.96943487399994
+        - 42.77966639500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000438.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000438.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000438
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-85000870:
+    gersId: null
+    nrhpRefs:
+    - '85000870'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'held-unmatched: 14 contributing buildings, no site plan, multiple plausible house footprints'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000870'
+      name: Steele Homestead
+      city: Boulder
+      county: Sublette
+      address: WY 191
+      lon: -109.62087677573088
+      lat: 42.75516514403861
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000870'
+        name: Steele Homestead
+        resourceType: building
+        address: WY 191
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 1985-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 14
+        point:
+        - -109.62087677573088
+        - 42.75516514403861
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000870.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000870.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000870
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 97ab4e9d-1dfe-4f45-9451-2c57131d57a2
+          version: 4
+          score: 30.0
+          distM: 80.7
+          areaM2: 264.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.6199051
+          - 42.7556235
+        - gers: 71214626-6360-42ae-8291-78b3d17e1b33
+          version: 4
+          score: 30.0
+          distM: 60.9
+          areaM2: 27.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.6204673
+          - 42.7556629
+        - gers: 2fe8aa4b-3079-4e0c-b562-ac0c7eff4f12
+          version: 4
+          score: 30.0
+          distM: 134.8
+          areaM2: 184.1
+          height: 3.08455491065979
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.6192516
+          - 42.7556717
+        - gers: 8eaec059-ca75-440c-85b8-3a968e15d1ab
+          version: 4
+          score: 30.0
+          distM: 75.2
+          areaM2: 280.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.6202808
+          - 42.7558329
+        - gers: de0efd30-eb7e-4daf-9d97-43a3b12df5f4
+          version: 4
+          score: 30.0
+          distM: 161.7
+          areaM2: 143.9
+          height: 3.746403455734253
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.619143
+          - 42.755933
+      review: null
+  unmatched-87000773:
+    gersId: null
+    nrhpRefs:
+    - '87000773'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87000773'
+      name: New Fork
+      city: Boulder
+      county: Sublette
+      address: 3 mi. S of Boulder on US 187
+      lon: -109.715990455137
+      lat: 42.7036664287571
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87000773'
+        name: New Fork
+        resourceType: district
+        address: 3 mi. S of Boulder on US 187
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -109.715990455137
+        - 42.7036664287571
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000773.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000773.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000773
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 84ac55a2-3eaa-4782-bf22-e09e666e7e24
+          version: 4
+          score: 30.0
+          distM: 83.8
+          areaM2: 116.1
+          height: 3.5891666412353516
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.7153605
+          - 42.7029915
+        - gers: cd40ecd5-a55e-498d-ada1-3da87c4c992f
+          version: 4
+          score: 30.0
+          distM: 73.0
+          areaM2: 89.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.715406
+          - 42.7030965
+        - gers: 31e626c8-4fed-4d8d-baf8-e29c1f01eb2c
+          version: 4
+          score: 30.0
+          distM: 50.2
+          areaM2: 208.6
+          height: 4.547297477722168
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.715382
+          - 42.7033376
+        - gers: df3d9aca-9823-4fde-b4e6-1ecdf11c49a6
+          version: 4
+          score: 30.0
+          distM: 63.0
+          areaM2: 77.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.716733
+          - 42.7033835
+        - gers: 87e24303-8795-4eac-98de-2de4a4641f77
+          version: 4
+          score: 30.0
+          distM: 64.5
+          areaM2: 291.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.715312
+          - 42.7041615
+      review: null
+  unmatched-87000778:
+    gersId: null
+    nrhpRefs:
+    - '87000778'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87000778'
+      name: Circle Ranch
+      city: Big Piney
+      county: Sublette
+      address: 4 mi. SW of Big Piney off WY 350
+      lon: -110.18114881453454
+      lat: 42.52184633374931
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87000778'
+        name: Circle Ranch
+        resourceType: district
+        address: 4 mi. SW of Big Piney off WY 350
+        city: Big Piney
+        county: Sublette
+        state: WYOMING
+        certDate: 1987-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -110.18114881453454
+        - 42.52184633374931
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000778.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000778.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000778
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 9ec7c4a6-a064-4018-a5d9-b8e87465cc1a
+          version: 4
+          score: 64.6
+          distM: 5.4
+          areaM2: 498.5
+          height: 3.0993661880493164
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.180951
+          - 42.5220023
+        - gers: 1abf17a4-0c10-4b4c-81e2-ee0f17fbea0d
+          version: 4
+          score: 40.6
+          distM: 29.4
+          areaM2: 199.9
+          height: 3.230189561843872
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.1809016
+          - 42.5221558
+        - gers: 6289676e-9061-4373-b0e6-cf08dd27a409
+          version: 4
+          score: 30.0
+          distM: 80.8
+          areaM2: 45.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.1820435
+          - 42.521467
+        - gers: 695c9652-6337-4a2f-9874-f27747cca109
+          version: 4
+          score: 30.0
+          distM: 40.5
+          areaM2: 222.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.1807071
+          - 42.5215402
+        - gers: 29ea73df-7358-4ecd-921d-70105521afd9
+          version: 4
+          score: 30.0
+          distM: 77.2
+          areaM2: 121.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.1821197
+          - 42.5215702
+      review: null
+  unmatched-88000552:
+    gersId: null
+    nrhpRefs:
+    - '88000552'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88000552'
+      name: Jensen Ranch
+      city: Boulder
+      county: Sublette
+      address: Martin Jensen County Rd.
+      lon: -109.52520271533328
+      lat: 42.63944203900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88000552'
+        name: Jensen Ranch
+        resourceType: district
+        address: Martin Jensen County Rd.
+        city: Boulder
+        county: Sublette
+        state: WYOMING
+        certDate: 1988-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -109.52520271533328
+        - 42.63944203900006
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000552.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000552.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000552
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 35e9bc0d-d4bb-4f42-9d28-7c5319d6b2da
+          version: 4
+          score: 53.9
+          distM: 16.1
+          areaM2: 29.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.524977
+          - 42.639394
+        - gers: 1a9597d8-38c6-48d1-9214-177b7a722bf9
+          version: 4
+          score: 53.1
+          distM: 15.9
+          areaM2: 15.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.9m
+          - polygon-overlap 0.97 of footprint
+          centroid:
+          - -109.525056
+          - 42.6395745
+        - gers: cc3a8810-36bc-4a8d-a563-dc5f95bd870a
+          version: 4
+          score: 25.8
+          distM: 28.0
+          areaM2: 218.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.46 of footprint
+          centroid:
+          - -109.5257085
+          - 42.639322
+        - gers: f0746977-47ae-46e7-a5b8-ee6655d3d3cf
+          version: 4
+          score: 18.1
+          distM: 40.1
+          areaM2: 209.8
+          height: 4.218369483947754
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.60 of footprint
+          centroid:
+          - -109.524627
+          - 42.639475
+        - gers: 676ce400-2492-43a9-87c8-99ace183eb41
+          version: 4
+          score: 1.1
+          distM: 38.9
+          areaM2: 95.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5249085
+          - 42.639801
+      review: null
+  unmatched-90001387:
+    gersId: null
+    nrhpRefs:
+    - '90001387'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90001387'
+      name: Daniel School
+      city: Daniel
+      county: Sublette
+      address: US 189
+      lon: -110.07532478511692
+      lat: 42.86463347768155
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90001387'
+        name: Daniel School
+        resourceType: district
+        address: US 189
+        city: Daniel
+        county: Sublette
+        state: WYOMING
+        certDate: 1990-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -110.07532478511692
+        - 42.86463347768155
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001387.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001387.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001387
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 16596339-da57-48be-bd93-829547cf736e
+          version: 4
+          score: 47.7
+          distM: 22.3
+          areaM2: 184.1
+          height: 3.779869318008423
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.0756575
+          - 42.8646815
+        - gers: 6f2a0b98-945d-4f42-bf02-5344448588b9
+          version: 4
+          score: 2.6
+          distM: 37.4
+          areaM2: 100.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.075457
+          - 42.864249
+        - gers: 75f8a67f-6e64-480a-b0b5-295dab07d685
+          version: 4
+          score: 0.0
+          distM: 288.7
+          areaM2: 61.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.073151
+          - 42.8625285
+        - gers: d90dff89-efb4-462b-bffd-116e7e3ec445
+          version: 4
+          score: 0.0
+          distM: 189.3
+          areaM2: 104.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.0739365
+          - 42.863188
+        - gers: 5d05877e-8218-42b7-a20b-1192149cde5a
+          version: 4
+          score: 0.0
+          distM: 264.9
+          areaM2: 189.1
+          height: 5.946717262268066
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.0725395
+          - 42.86326
+      review: null
+  unmatched-93000230:
+    gersId: null
+    nrhpRefs:
+    - '93000230'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Sublette
+    countySlug: sublette
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000230'
+      name: Log Cabin Motel
+      city: Pinedale
+      county: Sublette
+      address: 49 E. Magnolia St.
+      lon: -109.86017532299996
+      lat: 42.867829553000036
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000230'
+        name: Log Cabin Motel
+        resourceType: district
+        address: 49 E. Magnolia St.
+        city: Pinedale
+        county: Sublette
+        state: WYOMING
+        certDate: 1993-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -109.86017532299996
+        - 42.867829553000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000230.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000230.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000230
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: c4334a04-d510-4e99-aa11-fea6df9e1875
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 197.7
+          height: 3.9094510078430176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -109.860226
+          - 42.8677712
+        - gers: 9105b6c5-61e7-4c8f-a4b4-fa28ff70bfab
+          version: 2
+          score: 34.4
+          distM: 5.6
+          areaM2: 54.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.6m
+          centroid:
+          - -109.8600593
+          - 42.8678269
+        - gers: 9bb539d9-5e5c-4279-bb90-04c3076d0ac4
+          version: 1
+          score: 30.8
+          distM: 9.2
+          areaM2: 61.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.2m
+          centroid:
+          - -109.8600866
+          - 42.8679332
+        - gers: b557e7aa-c2d2-468d-aaee-fc317997cfe2
+          version: 1
+          score: 28.5
+          distM: 11.5
+          areaM2: 53.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.5m
+          centroid:
+          - -109.8602334
+          - 42.8679661
+        - gers: 2c8dad90-ec5e-43e9-89d4-825397e96768
+          version: 2
+          score: 27.7
+          distM: 12.3
+          areaM2: 54.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.3m
+          centroid:
+          - -109.8600642
+          - 42.8676974
+      review: null

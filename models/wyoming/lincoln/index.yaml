@@ -1,0 +1,1222 @@
+schema: nrhp-county-index/v1
+state: wyoming
+county: Lincoln
+countySlug: lincoln
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-30 (State=WYOMING, deduped by ref)
+boundsEnvelopePlus1km:
+- -111.051058
+- 41.783427
+- -110.173168
+- 43.114827
+counts:
+  entries: 9
+  finished: 2
+  held: 3
+  queued: 0
+  unmatched: 4
+  publishableRefs: 2
+models:
+  unmatched-03001339:
+    gersId: null
+    nrhpRefs:
+    - 03001339
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'held-unmatched: extant 3.7x2.4m trail cabin, no Overture footprint (nearest 312m, wrong size)'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 03001339
+      name: Haddenham Cabin
+      city: Kemmerer
+      county: Lincoln
+      address: Fossil Butte National Monument
+      lon: -110.73182542899997
+      lat: 41.83009555500007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 03001339
+        name: Haddenham Cabin
+        resourceType: building
+        address: Fossil Butte National Monument
+        city: Kemmerer
+        county: Lincoln
+        state: WYOMING
+        certDate: 2003-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -110.73182542899997
+        - 41.83009555500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001339.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001339.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001339
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  1013b721-ce99-441d-92c4-f0a4d6e8310e:
+    gersId: 1013b721-ce99-441d-92c4-f0a4d6e8310e
+    nrhpRefs:
+    - '13000919'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: &id001
+    - gersId: 1013b721-ce99-441d-92c4-f0a4d6e8310e
+      version: 1
+    modelFile: 13000919/candidate.gltf
+    modelPath: models/wyoming/lincoln/13000919/candidate.gltf
+    bytes: 140248
+    sha256: 5c06d25b8d3f96053a873b97b156df36e45a231515b99f20e74c023a4b402be9
+    web:
+    - ref: '13000919'
+      name: Fossil Oregon Short Line Depot
+      city: Kemmerer
+      county: Lincoln
+      address: Approx. .4 mi. WNW. of the Jct. of US 30 & Cty. Rd. 300
+      lon: -110.72655792500001
+      lat: 41.81679965
+      gers: 1013b721-ce99-441d-92c4-f0a4d6e8310e
+      eave: 3.5
+      total: 6.4
+    anchor:
+      lon: -110.72655792500001
+      lat: 41.81679965
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e420d73c7dae5bc05ec026c68de844404602b27c82ae5bc03483f8c08ee84440056f48a382ae5bc00667f0f78be844401ff46c567dae5bc0249a40118be84440e420d73c7dae5bc05ec026c68de84440
+      bbox:
+      - -110.7267235
+      - 41.816744
+      - -110.7263939
+      - 41.8168565
+    metadata:
+      nrhp:
+        ref: '13000919'
+        name: Fossil Oregon Short Line Depot
+        resourceType: building
+        address: Approx. .4 mi. WNW. of the Jct. of US 30 & Cty. Rd. 300
+        city: Kemmerer
+        county: Lincoln
+        state: WYOMING
+        certDate: 2013-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -110.72652313799995
+        - 41.81669610000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000919.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000919.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000919
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id001
+        chosen:
+          gers: 1013b721-ce99-441d-92c4-f0a4d6e8310e
+          version: 1
+          score: 58.5
+          distM: 6.5
+          areaM2: 252.2
+          height: null
+          name: Fossil Oregon Short Line Depot
+          sources: &id002
+          - OpenStreetMap
+          evidence: &id003
+          - dist 6.5m
+          - name-sim 1.00 'Fossil Oregon Short Line Depot'
+          centroid: &id004
+          - -110.7265588
+          - 41.8167997
+        topCandidates:
+        - gers: 1013b721-ce99-441d-92c4-f0a4d6e8310e
+          version: 1
+          score: 58.5
+          distM: 6.5
+          areaM2: 252.2
+          height: null
+          name: Fossil Oregon Short Line Depot
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
+        - gers: 05906201-8535-4a9e-a6c8-b35abbea8300
+          version: 4
+          score: 0.0
+          distM: 283.3
+          areaM2: 47.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.7231145
+          - 41.816213
+        - gers: 32e6b773-ba11-48fd-aca9-77dfe6828d35
+          version: 4
+          score: 0.0
+          distM: 243.0
+          areaM2: 95.2
+          height: 5.092901706695557
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.7235705
+          - 41.816407
+        - gers: 4f39b679-6ba5-4839-bbca-ff62dc0e6921
+          version: 4
+          score: 0.0
+          distM: 77.7
+          areaM2: 64.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.727048
+          - 41.817332
+        - gers: b67c67b1-3876-478c-a9a9-4f760e50941f
+          version: 4
+          score: 0.0
+          distM: 69.5
+          areaM2: 121.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.726867
+          - 41.817348
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: 'Footprint fit (3.0) is the weak point: the documented 24.4x7.3 m plan is centred in a 26.8x9.4
+          m / +42%-area footprint, and while pavilion projection, west deck and broad eaves now plausibly explain most of
+          the excess (model extents nearly reach the outline), the anchor is unverified and the explanation is asserted in
+          code/README rather than verified against the outline. That is enough to pass at '
+        judgeRounds: 1
+    footprintProblem: none
+  unmatched-69000193:
+    gersId: null
+    nrhpRefs:
+    - '69000193'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '69000193'
+      name: Names Hill
+      city: La Barge
+      county: Lincoln
+      address: On the Green River, 5 mi. S of LaBarge and W of U.S. 189
+      lon: -110.18516834099995
+      lat: 42.15077426000005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '69000193'
+        name: Names Hill
+        resourceType: site
+        address: On the Green River, 5 mi. S of LaBarge and W of U.S. 189
+        city: La Barge
+        county: Lincoln
+        state: WYOMING
+        certDate: 1969-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -110.18516834099995
+        - 42.15077426000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/69000193.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/69000193.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/69000193
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 0f446ab2-4258-4c63-b6b1-6b5f19bc611b
+          version: 1
+          score: 0.0
+          distM: 182.0
+          areaM2: 101.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -110.1874022
+          - 42.1511365
+        - gers: 54c993c2-4253-488b-b03c-84dd458def22
+          version: 1
+          score: 0.0
+          distM: 149.3
+          areaM2: 178.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -110.1869937
+          - 42.1511859
+        - gers: 58ba17db-72eb-4785-a605-b5ff82be853c
+          version: 1
+          score: 0.0
+          distM: 186.5
+          areaM2: 120.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -110.1874184
+          - 42.1512674
+        - gers: 19beeff9-64a4-4731-9826-e4974aa9f935
+          version: 2
+          score: 0.0
+          distM: 280.6
+          areaM2: 234.5
+          height: 4.962961673736572
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.1886212
+          - 42.1513075
+        - gers: 3dcfa52a-8905-4fc8-86ec-c14ce874442e
+          version: 2
+          score: 0.0
+          distM: 268.9
+          areaM2: 130.9
+          height: 5.842759132385254
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.1884186
+          - 42.1513331
+      review: null
+  1590425e-0770-4789-9ebd-7b9bf330a677:
+    gersId: 1590425e-0770-4789-9ebd-7b9bf330a677
+    nrhpRefs:
+    - '76001958'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; orientation
+      provisional (front assumed SW)
+    heldRefs:
+    - '76001958'
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: &id005
+    - gersId: 1590425e-0770-4789-9ebd-7b9bf330a677
+      version: 2
+    modelFile: 76001958/candidate.gltf
+    modelPath: models/wyoming/lincoln/76001958/candidate.gltf
+    bytes: 218541
+    sha256: c78d2b4c77810a7d8dab1bc79c9c9c2d85c15c0079a4d62f23c2f10293d1142d
+    web:
+    - ref: '76001958'
+      name: Penney, J. C., House
+      city: Kemmerer
+      county: Lincoln
+      address: Railroad Park
+      lon: -110.536754425
+      lat: 41.79499175
+      gers: 1590425e-0770-4789-9ebd-7b9bf330a677
+      eave: 4.3
+      total: 6.1
+    anchor:
+      lon: -110.536754425
+      lat: 41.79499175
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000008196dfa58a25bc090018f5ec3e54440b4a1ac295aa25bc060bf7163c4e54440b9443f645ba25bc06ed5bf35c1e54440435c94345aa25bc09e17dd30c0e5444008196dfa58a25bc090018f5ec3e54440
+      bbox:
+      - -110.5368281
+      - 41.7949277
+      - -110.5366808
+      - 41.7950558
+    metadata:
+      nrhp:
+        ref: '76001958'
+        name: Penney, J. C., House
+        resourceType: building
+        address: Railroad Park
+        city: Kemmerer
+        county: Lincoln
+        state: WYOMING
+        certDate: 1976-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -110.53628437399999
+        - 41.79521968700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001958.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001958.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001958
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; orientation provisional (front assumed SW)
+        footprints: *id005
+        chosen:
+          gers: 1590425e-0770-4789-9ebd-7b9bf330a677
+          version: 2
+          score: 19.2
+          distM: 39.5
+          areaM2: 86.7
+          height: null
+          name: J.C. Penney House
+          sources: &id006
+          - OpenStreetMap
+          evidence: &id007
+          - name-sim 0.75 'J.C. Penney House'
+          centroid: &id008
+          - -110.5367544
+          - 41.7949917
+        topCandidates:
+        - gers: 1590425e-0770-4789-9ebd-7b9bf330a677
+          version: 2
+          score: 19.2
+          distM: 39.5
+          areaM2: 86.7
+          height: null
+          name: J.C. Penney House
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
+        - gers: 51d44d25-3cbd-4f73-abfe-e972583b2255
+          version: 2
+          score: 10.8
+          distM: 29.2
+          areaM2: 665.7
+          height: 6.431999206542969
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5364743
+          - 41.7948419
+        - gers: cf32776b-592d-4a51-85df-2667061b2974
+          version: 2
+          score: 0.0
+          distM: 287.4
+          areaM2: 603.3
+          height: 5.172560691833496
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5363257
+          - 41.7924983
+        - gers: 7d840b4b-df6b-4505-a2e9-e58e1ab775c0
+          version: 3
+          score: 0.0
+          distM: 298.0
+          areaM2: 172.9
+          height: 4.42018985748291
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5370594
+          - 41.7925176
+        - gers: e6a100a6-8aa5-4b81-82c0-21c096a617ea
+          version: 3
+          score: 0.0
+          distM: 282.5
+          areaM2: 140.0
+          height: 6.040910720825195
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5359639
+          - 41.7926293
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'Footprint fit (2.5) alone holds it below the bar: the documented-size 9.1x7.6 m model centred
+          in the longer/narrower 12.4x6.9 m footprint is simultaneously ~3.3 m short of the outline''s length and ~0.7 m wider
+          than its width, so it neither fills nor sits inside its matched footprint, with orientation and anchor unverified.
+          Correctly not stretched to fit — but until the footprintProblem is formally'
+        judgeRounds: 1
+    footprintProblem: wrong-shape
+  unmatched-78002830:
+    gersId: null
+    nrhpRefs:
+    - '78002830'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78002830'
+      name: Penney, J. C., Historic District
+      city: Kemmerer
+      county: Lincoln
+      address: J. C. Penney Ave. and S. Main St.
+      lon: -110.53667693851409
+      lat: 41.794752353979746
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78002830'
+        name: Penney, J. C., Historic District
+        resourceType: district
+        address: J. C. Penney Ave. and S. Main St.
+        city: Kemmerer
+        county: Lincoln
+        state: WYOMING
+        certDate: 1978-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -110.53667693851409
+        - 41.794752353979746
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002830.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002830.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002830
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 51d44d25-3cbd-4f73-abfe-e972583b2255
+          version: 2
+          score: 64.3
+          distM: 5.7
+          areaM2: 665.7
+          height: 6.431999206542969
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.5364743
+          - 41.7948419
+        - gers: 1590425e-0770-4789-9ebd-7b9bf330a677
+          version: 2
+          score: 49.4
+          distM: 20.6
+          areaM2: 86.7
+          height: null
+          name: J.C. Penney House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.5367544
+          - 41.7949917
+        - gers: 240b798c-fb12-48e6-8218-1b500ff3715a
+          version: 1
+          score: 48.4
+          distM: 21.6
+          areaM2: 265.9
+          height: null
+          name: Opera House Store
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.5368559
+          - 41.7945727
+        - gers: ddf5af59-f742-481a-a4ec-5e2f454dccae
+          version: 3
+          score: 41.8
+          distM: 28.2
+          areaM2: 362.7
+          height: 6.61599588394165
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.5369947
+          - 41.7945321
+        - gers: 73a503bb-114e-463e-bea8-338698d3018c
+          version: 4
+          score: 40.1
+          distM: 29.9
+          areaM2: 141.9
+          height: 3.685814380645752
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -110.5362629
+          - 41.7946274
+      review: null
+  e30f567a-dc53-4e63-a95c-fb455bcd6fd7:
+    gersId: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
+    nrhpRefs:
+    - '84000385'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000385'
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: &id009
+    - gersId: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
+      version: 2
+    modelFile: 84000385/candidate.gltf
+    modelPath: models/wyoming/lincoln/84000385/candidate.gltf
+    bytes: 727864
+    sha256: 985a15f212b1f09ce24757ebe46cf0155fda6174b7a87e75d9e2ca4b227dc5de
+    web:
+    - ref: '84000385'
+      name: Lincoln County Courthouse
+      city: Kemmerer
+      county: Lincoln
+      address: Sage and Garnet Sts.
+      lon: -110.54020751499999
+      lat: 41.79254679
+      gers: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
+      eave: 8.0
+      total: 15.4
+    anchor:
+      lon: -110.54020751499999
+      lat: 41.79254679
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001500000062e41bc091a25bc047448c3276e5444056d7a19a92a25bc01c0126ba78e54440a9bb575293a25bc02e86bc2f78e54440209095a993a25bc06984c83379e544409c919ca795a25bc04c4343b577e54440015aa95695a25bc0707b82c476e54440bf95911f96a25bc05e865a2e76e54440ba933e6395a25bc02a1dacff73e544406b4ce37297a25bc054a2917472e544403d16365e95a25bc02836d5496ce544409d83674293a25bc0f7ab00df6de5444062e17f8692a25bc0580229b16be544405cdf2cca91a25bc004bc163e6ce544402dff6b8a91a25bc0345a58816be544406304f97e8fa25bc04b96ee096de54440a52199c48fa25bc0e66e21d96de54440e613c31f8fa25bc05c7171546ee544400ab9f71590a25bc02b85402e71e544400413c9a18fa25bc0a2597e8571e54440a41b615191a25bc0d55a988576e5444062e41bc091a25bc047448c3276e54440
+      bbox:
+      - -110.5404937
+      - 41.7923433
+      - -110.5399856
+      - 41.7927613
+    metadata:
+      nrhp:
+        ref: '84000385'
+        name: Lincoln County Courthouse
+        resourceType: building
+        address: Sage and Garnet Sts.
+        city: Kemmerer
+        county: Lincoln
+        state: WYOMING
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -110.54067351899994
+        - 41.79242717300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000385.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000385.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000385
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id009
+        chosen:
+          gers: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
+          version: 2
+          score: 45.2
+          distM: 19.8
+          areaM2: 1185.0
+          height: 5.386048316955566
+          name: Lincoln County Courthouse
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 19.8m
+          - name-sim 1.00 'Lincoln County Courthouse'
+          centroid: &id012
+          - -110.5402335
+          - 41.7925373
+        topCandidates:
+        - gers: e30f567a-dc53-4e63-a95c-fb455bcd6fd7
+          version: 2
+          score: 45.2
+          distM: 19.8
+          areaM2: 1185.0
+          height: 5.386048316955566
+          name: Lincoln County Courthouse
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 8dab90a8-1152-4dc5-a71e-fc68e5123849
+          version: 2
+          score: 39.1
+          distM: 0.9
+          areaM2: 287.2
+          height: 6.016106605529785
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.9m
+          centroid:
+          - -110.5407908
+          - 41.7924956
+        - gers: c54a2370-2c3a-4d35-ac69-74f87dd56970
+          version: 4
+          score: 33.6
+          distM: 6.4
+          areaM2: 1685.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.4m
+          centroid:
+          - -110.5405569
+          - 41.792148
+        - gers: acd3ea33-2e9a-487c-a20f-79b10906580c
+          version: 2
+          score: 0.0
+          distM: 297.9
+          areaM2: 206.7
+          height: 5.266361713409424
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.539643
+          - 41.7898035
+        - gers: 5118404c-57db-4ef4-8820-867bc0b785ff
+          version: 2
+          score: 0.0
+          distM: 240.4
+          areaM2: 3964.2
+          height: 4.915727615356445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5414784
+          - 41.7898169
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'The roofs and parapet still flatten the silhouette: the three deck-on-hip roofs read as vast
+          flat dark slabs (skylights are black rectangles, no hip pitch reads), and the stepped east parapet is far lower
+          and less stepped than in the photos, where it rises well above the portico entablature around the seal — here the
+          seal panel is a blank cream plaque on a low band and the triglyph/anthemion friez'
+        judgeRounds: 1
+    footprintProblem: none
+  e3ec77a7-bfe3-43d3-86a9-523e5c8245b0:
+    gersId: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
+    nrhpRefs:
+    - '85003222'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues; provisional:
+      outline 3.5x documented area, likely merged footprint'
+    heldRefs:
+    - '85003222'
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: &id013
+    - gersId: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
+      version: 1
+    modelFile: 85003222/candidate.gltf
+    modelPath: models/wyoming/lincoln/85003222/candidate.gltf
+    bytes: 215058
+    sha256: 9a1574114c820cacaf750612fe9a7348aaf896a691df1faa50466f28bc8149a6
+    web:
+    - ref: '85003222'
+      name: Rock Church
+      city: Auburn
+      county: Lincoln
+      address: Second W and First S Sts.
+      lon: -111.00166755000001
+      lat: 42.791596600000005
+      gers: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
+      eave: 3.4
+      total: 7.3
+    anchor:
+      lon: -111.00166755000001
+      lat: 42.791596600000005
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000064100eac19c05bc0dba6785c546545402da924fc1cc05bc04cec9051546545400f4b5ef81cc05bc018f9abb65165454046b247a819c05bc0a7b393c15165454064100eac19c05bc0dba6785c54654540
+      bbox:
+      - -111.0017691
+      - 42.7915562
+      - -111.001566
+      - 42.791637
+    metadata:
+      nrhp:
+        ref: '85003222'
+        name: Rock Church
+        resourceType: building
+        address: Second W and First S Sts.
+        city: Auburn
+        county: Lincoln
+        state: WYOMING
+        certDate: 1985-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.00174287099998
+        - 42.79154465800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003222.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003222.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003222
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; provisional: outline 3.5x documented area, likely merged footprint'
+        footprints: *id013
+        chosen:
+          gers: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
+          version: 1
+          score: 38.7
+          distM: 1.3
+          areaM2: 146.9
+          height: null
+          name: null
+          sources: &id014
+          - OpenStreetMap
+          evidence: &id015
+          - dist 1.3m
+          centroid: &id016
+          - -111.0016676
+          - 42.7915966
+        topCandidates:
+        - gers: e3ec77a7-bfe3-43d3-86a9-523e5c8245b0
+          version: 1
+          score: 38.7
+          distM: 1.3
+          areaM2: 146.9
+          height: null
+          name: null
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
+        - gers: dd4cd5c1-a325-458a-a0e1-f6eecf305b89
+          version: 1
+          score: 36.1
+          distM: 3.9
+          areaM2: 70.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 3.9m
+          centroid:
+          - -111.0018277
+          - 42.7915013
+        - gers: 2b736851-c7a0-48ad-b679-3b2f0945c25c
+          version: 2
+          score: 18.6
+          distM: 21.4
+          areaM2: 200.3
+          height: 2.7513599395751953
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -111.001667
+          - 42.791296
+        - gers: 73cf19c8-7910-4cec-9961-bfd33d7ae15c
+          version: 1
+          score: 0.0
+          distM: 286.4
+          areaM2: 182.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.0023704
+          - 42.7889436
+        - gers: be7f98aa-8a44-453c-a9e9-ba7f4dda4196
+          version: 1
+          score: 0.0
+          distM: 289.9
+          areaM2: 52.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.0017225
+          - 42.7889239
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 2.5
+        - 2.5
+        - 1.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: 'Footprint fit remains unresolved by design: the documented 42 m2 church sits inside a 147 m2
+          Overture outline, so it will not root in its GERS footprint on the map until rematch/split or a prominent footprintProblem
+          record — geometry cannot fix this. Within the model, the Auburn Ward arch is now an oversized tall lancet-like black
+          niche (the photos show a small semicircular niche high in the gable'
+        judgeRounds: 1
+    footprintProblem: too-big
+  42de4bad-b862-4fbe-bbdc-aa09ea15ac42:
+    gersId: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
+    nrhpRefs:
+    - '87000786'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: &id017
+    - gersId: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
+      version: 2
+    modelFile: 87000786/candidate.gltf
+    modelPath: models/wyoming/lincoln/87000786/candidate.gltf
+    bytes: 605175
+    sha256: 0b6f55be1294dfe8dfd9b0e6b06373ddcc2fed4ba21a65623572debe1fe391b5
+    web:
+    - ref: '87000786'
+      name: US Post Office--Kemmerer Main
+      city: Kemmerer
+      county: Lincoln
+      address: Sapphire Ave. and Cedar St.
+      lon: -110.5391939
+      lat: 41.794355350000004
+      gers: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
+      eave: 9.5
+      total: 10.35
+    anchor:
+      lon: -110.5391939
+      lat: 41.794355350000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000547424977fa25bc0780f2b37ace54440d607ed3081a25bc0db94e12eb1e544409ee51eb784a25bc09b971ea8aee544401c52561d83a25bc0381268b0a9e54440547424977fa25bc0780f2b37ace54440
+      bbox:
+      - -110.5393503
+      - 41.794241
+      - -110.5390375
+      - 41.7944697
+    metadata:
+      nrhp:
+        ref: '87000786'
+        name: US Post Office--Kemmerer Main
+        resourceType: building
+        address: Sapphire Ave. and Cedar St.
+        city: Kemmerer
+        county: Lincoln
+        state: WYOMING
+        certDate: 1987-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -110.53915584799995
+        - 41.79426750500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000786.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000786.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000786
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id017
+        chosen:
+          gers: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
+          version: 2
+          score: 52.4
+          distM: 0.8
+          areaM2: 372.2
+          height: 6.330479145050049
+          name: United States Post Office
+          sources: &id018
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id019
+          - dist 0.8m
+          - name-sim 0.53 'United States Post Office'
+          centroid: &id020
+          - -110.5391939
+          - 41.7943554
+        topCandidates:
+        - gers: 42de4bad-b862-4fbe-bbdc-aa09ea15ac42
+          version: 2
+          score: 52.4
+          distM: 0.8
+          areaM2: 372.2
+          height: 6.330479145050049
+          name: United States Post Office
+          sources: *id018
+          evidence: *id019
+          centroid: *id020
+        - gers: bd98d52e-f350-40d7-afd9-0829a36bc5cc
+          version: 2
+          score: 13.5
+          distM: 146.7
+          areaM2: 80.2
+          height: null
+          name: The Kemmerer Gazette
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.54 'The Kemmerer Gazette'
+          centroid:
+          - -110.5375805
+          - 41.7949714
+        - gers: 2f7b7601-a1c5-430a-879d-a45b67f0e9cf
+          version: 3
+          score: 11.4
+          distM: 28.6
+          areaM2: 227.4
+          height: 5.216972827911377
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5389336
+          - 41.7940098
+        - gers: 4ce78656-a01f-4924-bd1f-45c70b8280fc
+          version: 3
+          score: 2.2
+          distM: 37.8
+          areaM2: 628.0
+          height: 5.257660865783691
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5397827
+          - 41.7940512
+        - gers: 6e2a41a7-fa27-4c3b-bdaf-d6f7762ec195
+          version: 3
+          score: 0.0
+          distM: 294.7
+          areaM2: 144.2
+          height: 4.75363302230835
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -110.5388168
+          - 41.7915688
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: 'Materials and fine detail remain crude: the raised basement is now an overly dark grey band (photos
+          show paler concrete/brick with a sandstone water table), brick is uniform saturated red, festoon reliefs read as
+          blank cream plaques and the inscription frieze as a dotted band, and the Gibbs surround is a plain oversized cream
+          frame with chunky black-and-white door panels and no clearly reading bal'
+        judgeRounds: 2
+    footprintProblem: none
+  unmatched-93000889:
+    gersId: null
+    nrhpRefs:
+    - '93000889'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000889'
+      name: Salt River Hydroelectric Powerplant
+      city: Etna
+      county: Lincoln
+      address: End of Co. Rd. 12-104, .7 mi W of US 89
+      lon: -111.03905769072067
+      lat: 43.10582686769528
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000889'
+        name: Salt River Hydroelectric Powerplant
+        resourceType: district
+        address: End of Co. Rd. 12-104, .7 mi W of US 89
+        city: Etna
+        county: Lincoln
+        state: WYOMING
+        certDate: 1993-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.03905769072067
+        - 43.10582686769528
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000889.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000889.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000889
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
