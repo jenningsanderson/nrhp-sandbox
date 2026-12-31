@@ -99,6 +99,11 @@ Don't use other words, such as `merged` or `complex`. `merged` with a neighbour 
 `too-big`; a building's own wing or addition isn't a problem. Pick the main problem if there are several. Details still go in `heldReason`
 or `footprintMismatch`, but nothing reads those to decide what's wrong.
 
+## Leaving a model off the map
+
+`leaveOffMap: "<why>"` keeps a building's model out of the published file. Use
+it when the judge says not to publish the model; delete it once that's settled.
+
 ## Tooling
 
 ```bash

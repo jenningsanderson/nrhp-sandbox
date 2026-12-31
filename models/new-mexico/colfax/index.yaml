@@ -1,0 +1,3735 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: Colfax
+countySlug: colfax
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -105.242559
+- 36.292713
+- -104.144246
+- 36.999353
+counts:
+  entries: 29
+  finished: 7
+  held: 9
+  queued: 0
+  unmatched: 13
+  publishableRefs: 7
+models:
+  eda1bba6-9679-42b3-857a-4b5bd10132ca:
+    gersId: eda1bba6-9679-42b3-857a-4b5bd10132ca
+    nrhpRefs:
+    - '06001250'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06001250'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: eda1bba6-9679-42b3-857a-4b5bd10132ca
+      version: 1
+    footprintProblem: none
+    modelFile: 06001250/candidate.gltf
+    modelPath: models/new-mexico/colfax/06001250/candidate.gltf
+    bytes: 185347
+    sha256: 115e9e6bdbd267f1451f04e9499fa0add350c722c08e4ca91ed3e70c02f31f83
+    web:
+    - ref: '06001250'
+      name: El Raton Theater
+      city: Raton
+      county: Colfax
+      address: 115 N. Second St.
+      lon: -104.4390644
+      lat: 36.90264337
+      gers: eda1bba6-9679-42b3-857a-4b5bd10132ca
+      eave: 9.0
+      total: 11.8
+    anchor:
+      lon: -104.4390644
+      lat: 36.90264337
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000000068debb171c5ac08f368e588b73424092cd55f31c1c5ac00b24287e8c7342401b834e081d1c5ac0a83c15cb88734240800640811c1c5ac08594449b887342408ac7eafb151c5ac00e2263ff8673424007bbbc94151c5ac0cb0cc0ab8a7342400068debb171c5ac08f368e588b734240
+      bbox:
+      - -104.439272
+      - 36.9025573
+      - -104.4388172
+      - 36.902725
+    metadata:
+      nrhp:
+        ref: '06001250'
+        name: El Raton Theater
+        resourceType: building
+        address: 115 N. Second St.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.43976183899997
+        - 36.90421636800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001250.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001250.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001250
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eda1bba6-9679-42b3-857a-4b5bd10132ca
+          version: 1
+          score: 23.4
+          distM: 157.1
+          areaM2: 527.4
+          height: null
+          name: El Raton Theatre
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - name-sim 0.94 'El Raton Theatre'
+          centroid: &id003
+          - -104.4390487
+          - 36.902642
+        topCandidates:
+        - gers: 9c194697-7c51-4b67-9d12-235ab6deee8f
+          version: 1
+          score: 31.9
+          distM: 8.1
+          areaM2: 246.5
+          height: null
+          name: R&D Honda
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.1m
+          centroid:
+          - -104.4395251
+          - 36.9041188
+        - gers: 2e18f83c-da6e-4f8f-a381-bedc33221b77
+          version: 1
+          score: 26.2
+          distM: 13.8
+          areaM2: 60.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.8m
+          centroid:
+          - -104.4399512
+          - 36.9042368
+        - gers: eda1bba6-9679-42b3-857a-4b5bd10132ca
+          version: 1
+          score: 23.4
+          distM: 157.1
+          areaM2: 527.4
+          height: null
+          name: El Raton Theatre
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 78a6f5c7-5eb0-4431-9ac4-e9b54f8dc974
+          version: 2
+          score: 22.8
+          distM: 17.2
+          areaM2: 284.9
+          height: 3.010657548904419
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -104.4400071
+          - 36.9040551
+        - gers: ee089ff8-5726-465f-91c5-f56c7862ca75
+          version: 2
+          score: 18.3
+          distM: 21.7
+          areaM2: 185.3
+          height: 3.4190382957458496
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          centroid:
+          - -104.4394297
+          - 36.9043124
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Facade openings/towers still small and slit-like vs ornate photo facade; auditorium side slits
+          sparse.
+        judgeRounds: 3
+  unmatched-08000230:
+    gersId: null
+    nrhpRefs:
+    - 08000230
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08000230
+      name: Original Townsite Historic District
+      city: Raton
+      county: Colfax
+      address: Roughly bounded by Clark & Cimmaron Aves., S. 2nd & S. 7th Sts.
+      lon: -104.44242197999996
+      lat: 36.898567723000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08000230
+        name: Original Townsite Historic District
+        resourceType: district
+        address: Roughly bounded by Clark & Cimmaron Aves., S. 2nd & S. 7th Sts.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2008-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 360
+        point:
+        - -104.44242197999996
+        - 36.898567723000056
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000230.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000230.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000230
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ca07b6e3-9d7f-4418-b617-2b72005f5aba
+          version: 4
+          score: 66.9
+          distM: 3.1
+          areaM2: 271.3
+          height: 4.032752513885498
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4425063
+          - 36.8984434
+        - gers: c5860ad8-6d56-4cdf-b75f-6cf5c338fd29
+          version: 4
+          score: 64.2
+          distM: 5.8
+          areaM2: 122.4
+          height: 3.2223775386810303
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4424742
+          - 36.8986736
+        - gers: 7bffb02f-1a3f-46a3-b506-3411d32ab248
+          version: 4
+          score: 55.8
+          distM: 14.2
+          areaM2: 121.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4423016
+          - 36.8983912
+        - gers: 25fc0264-3b6c-4157-a31c-e3e2ed2e8c5d
+          version: 4
+          score: 52.8
+          distM: 17.2
+          areaM2: 103.6
+          height: 2.7794387340545654
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4422585
+          - 36.8987495
+        - gers: 0722bc06-6421-4c14-8d3a-d9bb6d1e2a92
+          version: 4
+          score: 48.3
+          distM: 21.7
+          areaM2: 245.0
+          height: 3.923604726791382
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4427169
+          - 36.8986518
+      review: null
+  0d013877-075f-4df0-8d4c-e6b020c424f8:
+    gersId: 0d013877-075f-4df0-8d4c-e6b020c424f8
+    nrhpRefs:
+    - '100001882'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100001882'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 0d013877-075f-4df0-8d4c-e6b020c424f8
+      version: 1
+    - gersId: 87005c89-051f-4bb5-b993-ffe8565ead85
+      version: 2
+    footprintProblem: none
+    footprintMismatch: "merged"
+    modelFile: 100001882/candidate.gltf
+    modelPath: models/new-mexico/colfax/100001882/candidate.gltf
+    bytes: 446474
+    sha256: 02b8cfc12373907d0afb34a6f7301adef80c36debf0093652fb40ac58a8f0c05
+    web:
+    - ref: '100001882'
+      name: Casa del Gavilan
+      city: Cimmaron
+      county: Colfax
+      address: 570 NM 21 S, 5.7 mi. S of Cimmaron
+      lon: -104.97705635
+      lat: 36.43607352
+      gers: 0d013877-075f-4df0-8d4c-e6b020c424f8
+      eave: 4.8
+      total: 6.3
+    anchor:
+      lon: -104.97705635
+      lat: 36.43607352
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001b000000915ca38a873e5ac002e08e26cd37424056e8cdf2863e5ac002e08e26cd37424056e8cdf2863e5ac06df2a501cd3742408cd3b59b853e5ac06df2a501cd3742408cd3b59b853e5ac03c90ab47d0374240c24b70ea833e5ac03c90ab47d0374240c24b70ea833e5ac09a1ce32fd23742408cd3b59b853e5ac09a1ce32fd23742408cd3b59b853e5ac057f3d203d5374240d925aab7863e5ac057f3d203d537424056e8cdf2863e5ac057f3d203d53742401f115322893e5ac057f3d203d53742401f115322893e5ac00437f7fcd5374240cbf21a608b3e5ac00437f7fcd5374240cbf21a608b3e5ac00a28791ad53742408e194dd38c3e5ac00a28791ad53742408e194dd38c3e5ac0654ba0d2d23742408ff172228b3e5ac0654ba0d2d23742408ff172228b3e5ac0f9669b1bd337424056e8cdf2863e5ac0f9669b1bd337424056e8cdf2863e5ac02b114d45cf374240915ca38a873e5ac02b114d45cf374240915ca38a873e5ac013cf7e49cf374240b49f7bc5893e5ac013cf7e49cf374240b49f7bc5893e5ac07b64181cca374240915ca38a873e5ac07b64181cca374240915ca38a873e5ac002e08e26cd374240
+      bbox:
+      - -104.9773453
+      - 36.4358554
+      - -104.9768015
+      - 36.4362179
+    metadata:
+      nrhp:
+        ref: '100001882'
+        name: Casa del Gavilan
+        resourceType: building
+        address: 570 NM 21 S, 5.7 mi. S of Cimmaron
+        city: Cimmaron
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2017-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -104.97696817547885
+        - 36.43626028240328
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001882.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001882.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001882
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0d013877-075f-4df0-8d4c-e6b020c424f8
+          note: reassigned; see README
+        topCandidates: []
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Openings still tiny/dark and vigas/porte-cochere token at footprint scale.
+        judgeRounds: 3
+  12c70cfe-60e3-4616-9d75-b75480bfd3d7:
+    gersId: 12c70cfe-60e3-4616-9d75-b75480bfd3d7
+    nrhpRefs:
+    - '100003458'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100003458'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 12c70cfe-60e3-4616-9d75-b75480bfd3d7
+      version: 2
+    footprintProblem: unsure-match
+    footprintMismatch: "merged"
+    modelFile: 100003458/candidate.gltf
+    modelPath: models/new-mexico/colfax/100003458/candidate.gltf
+    bytes: 201098
+    sha256: d921fc610971cc80c084b3c37f76b1408da9d0840b1986a3bb02cb03494bb02b
+    web:
+    - ref: '100003458'
+      name: Cimarron Mercantile
+      city: Cimarron
+      county: Colfax
+      address: 709 S. Collison St.
+      lon: -104.92076667
+      lat: 36.50414353
+      gers: 12c70cfe-60e3-4616-9d75-b75480bfd3d7
+      eave: 3.8
+      total: 5.1
+    anchor:
+      lon: -104.92076667
+      lat: 36.50414353
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000ff8e4d97ea3a5ac06d10f7a2874042403bd8ac44ea3a5ac0d12b54ed89404240b0ce8cd9ed3a5ac03605323b8b404240b0b783c7ed3a5ac02a858abb8b4042401a4e999bef3a5ac02f70d4658c4042405b689da7f03a5ac05764cff984404240bb8d171cef3a5ac057ac866984404240504dee1cef3a5ac004ae2b6684404240e0dffb76ed3a5ac00afbd1cb83404240c813f70eed3a5ac014cb2dad864042406ec5596cee3a5ac0738baf2c8740424074852d2cee3a5ac067a9abf188404240ff8e4d97ea3a5ac06d10f7a287404240
+      bbox:
+      - -104.9209384
+      - 36.5040221
+      - -104.9205486
+      - 36.5042846
+    metadata:
+      nrhp:
+        ref: '100003458'
+        name: Cimarron Mercantile
+        resourceType: building
+        address: 709 S. Collison St.
+        city: Cimarron
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2019-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.92087699999996
+        - 36.503971000000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003458.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003458.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003458
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 12c70cfe-60e3-4616-9d75-b75480bfd3d7
+          version: 2
+          score: 32.5
+          distM: 7.5
+          areaM2: 514.0
+          height: 2.5974066257476807
+          name: Barlow, Sanderson, and Company Stage Office
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 7.5m
+          centroid: &id006
+          - -104.9207804
+          - 36.5041583
+        topCandidates:
+        - gers: 12c70cfe-60e3-4616-9d75-b75480bfd3d7
+          version: 2
+          score: 32.5
+          distM: 7.5
+          areaM2: 514.0
+          height: 2.5974066257476807
+          name: Barlow, Sanderson, and Company Stage Office
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: b8b24a47-f4dc-4817-9234-b0f4aabf4354
+          version: 2
+          score: 16.7
+          distM: 74.5
+          areaM2: 95.1
+          height: 2.5309503078460693
+          name: Old Cimarron Jail
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'Old Cimarron Jail'
+          centroid:
+          - -104.9206991
+          - 36.5031884
+        - gers: f190b705-173b-423d-985d-60564a1e7d5a
+          version: 2
+          score: 9.4
+          distM: 30.6
+          areaM2: 323.7
+          height: 2.7772371768951416
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.920425
+          - 36.5039345
+        - gers: 2cca72b3-4948-405f-8ee2-3424b0a46b32
+          version: 4
+          score: 8.1
+          distM: 31.9
+          areaM2: 11.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9211926
+          - 36.5040857
+        - gers: d637295a-c6a0-458f-982c-fe5a7b81c2e2
+          version: 1
+          score: 3.4
+          distM: 36.6
+          areaM2: 179.5
+          height: null
+          name: Schwenk's Hall
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9212822
+          - 36.5041301
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Merged east warehouse wing and oversized grey roofs still dominate historic U-plan fronts.
+        judgeRounds: 3
+  unmatched-14000897:
+    gersId: null
+    nrhpRefs:
+    - '14000897'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000897'
+      name: Raton Downtown Historic District (Boundary Increase)
+      city: Raton
+      county: Colfax
+      address: Roughly bounded by 3rd St., Apache & Parsons Aves.
+      lon: -104.43948907929966
+      lat: 36.90076181424754
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000897'
+        name: Raton Downtown Historic District (Boundary Increase)
+        resourceType: district
+        address: Roughly bounded by 3rd St., Apache & Parsons Aves.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2015-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 19
+        point:
+        - -104.43948907929966
+        - 36.90076181424754
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000897.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000897.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000897
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f94122e0-136c-473f-9f49-75c9630b3212
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 347.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.439533
+          - 36.9007455
+        - gers: 6dca4c18-e7bc-46e2-901b-6ecf7febc088
+          version: 2
+          score: 64.9
+          distM: 5.1
+          areaM2: 341.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4395444
+          - 36.9009236
+        - gers: dabb138c-cebf-4c78-86ac-58829c510a9a
+          version: 2
+          score: 61.5
+          distM: 8.5
+          areaM2: 693.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4394545
+          - 36.9005992
+        - gers: f890732f-fd9e-419c-9003-594f5995b390
+          version: 2
+          score: 59.0
+          distM: 11.0
+          areaM2: 123.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.439344
+          - 36.9009121
+        - gers: 7861e2aa-5c78-40a3-bbcd-d44181611221
+          version: 2
+          score: 58.2
+          distM: 11.8
+          areaM2: 120.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4394145
+          - 36.90094
+      review: null
+  95b37f71-edd6-470f-a0c7-545f33c7817f:
+    gersId: 95b37f71-edd6-470f-a0c7-545f33c7817f
+    nrhpRefs:
+    - '15000026'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 95b37f71-edd6-470f-a0c7-545f33c7817f
+      version: 3
+    footprintProblem: none
+    modelFile: 15000026/candidate.gltf
+    modelPath: models/new-mexico/colfax/15000026/candidate.gltf
+    bytes: 61778
+    sha256: 84e7eecfea51b8021497882f227ec47487d510fa4dd20a95574adce982212790
+    web:
+    - ref: '15000026'
+      name: Immanuel Lutheran Church
+      city: Springer
+      county: Colfax
+      address: 307 Summit Ave.
+      lon: -104.59186245
+      lat: 36.36011417
+      gers: 95b37f71-edd6-470f-a0c7-545f33c7817f
+      eave: 3.6
+      total: 9.2
+    anchor:
+      lon: -104.59186245
+      lat: 36.36011417
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ab6dd454e0255ac0e27c4512182e424075cd3f55e0255ac0bdce3c6f192e424092393bbee2255ac0ff8fb86c192e4240331af9bce2255ac0adb13a28172e4240e7e44526e0255ac06bf0be2a172e4240b144b126e0255ac0e27c4512182e4240ab6dd454e0255ac0e27c4512182e4240
+      bbox:
+      - -104.5919643
+      - 36.3600817
+      - -104.591806
+      - 36.3601512
+    metadata:
+      nrhp:
+        ref: '15000026'
+        name: Immanuel Lutheran Church
+        resourceType: building
+        address: 307 Summit Ave.
+        city: Springer
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2015-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.59187999999995
+        - 36.360123000000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000026.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000026.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000026
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 95b37f71-edd6-470f-a0c7-545f33c7817f
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 107.0
+          height: 2.782170534133911
+          name: Immanuel Lutheran Church
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Immanuel Lutheran Church'
+          centroid: &id009
+          - -104.5918883
+          - 36.3601159
+        topCandidates:
+        - gers: 95b37f71-edd6-470f-a0c7-545f33c7817f
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 107.0
+          height: 2.782170534133911
+          name: Immanuel Lutheran Church
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 54acfcd3-839f-459c-bdfc-3fe7f6ab0971
+          version: 2
+          score: 33.1
+          distM: 6.9
+          areaM2: 92.5
+          height: 2.500917911529541
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.9m
+          centroid:
+          - -104.5919063
+          - 36.360217
+        - gers: 00f0effc-e093-4be6-94ee-bc577b50b192
+          version: 2
+          score: 18.6
+          distM: 21.4
+          areaM2: 117.1
+          height: 4.148105621337891
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -104.5918692
+          - 36.3603842
+        - gers: 7710381a-d5e4-4645-a5c1-1ac2b12689b4
+          version: 1
+          score: 4.8
+          distM: 35.2
+          areaM2: 116.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.59187
+          - 36.3605223
+        - gers: 00679ca7-20db-4c51-bcf1-96acbd56efb7
+          version: 1
+          score: 0.0
+          distM: 247.1
+          areaM2: 39.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.5909562
+          - 36.3577816
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Stucco/roof still slightly beige-grey; stained glass flat blue.
+        judgeRounds: 2
+  unmatched-15000605:
+    gersId: null
+    nrhpRefs:
+    - '15000605'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '15000605'
+      name: Raton Pass Scenic Highway
+      city: Raton
+      county: Colfax
+      address: Roughly from .1 mi. from jct. of Hill St. & Moulton Ave. continuing approx. 1.5 mi. on Scenic Hwy.
+      lon: -104.46414327375356
+      lat: 36.904236314030236
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '15000605'
+        name: Raton Pass Scenic Highway
+        resourceType: district
+        address: Roughly from .1 mi. from jct. of Hill St. & Moulton Ave. continuing approx. 1.5 mi. on Scenic Hwy.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 2015-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -104.46414327375356
+        - 36.904236314030236
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000605.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000605.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000605
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-66000474:
+    gersId: null
+    nrhpRefs:
+    - '66000474'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '66000474'
+      name: Raton Pass
+      city: Raton
+      county: Colfax
+      address: U.S. 85-87, CO/NM border
+      lon: -104.4896116570181
+      lat: 36.98935293140218
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '66000474'
+        name: Raton Pass
+        resourceType: site
+        address: U.S. 85-87, CO/NM border
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1966-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -104.4896116570181
+        - 36.98935293140218
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000474.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000474.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000474
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  ccafb18b-ebc1-40bb-a3c8-13dac0d7d9a0:
+    gersId: ccafb18b-ebc1-40bb-a3c8-13dac0d7d9a0
+    nrhpRefs:
+    - '70000399'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; PROVISIONAL
+      identity unnamed ~185m from point; fallback unmatched if judge rejects
+    leaveOffMap: "the judge said not to publish this as Dorsey Mansion until someone confirms the building; it is 188 m from the listed point"
+    heldRefs:
+    - '70000399'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: ccafb18b-ebc1-40bb-a3c8-13dac0d7d9a0
+      version: 2
+    footprintProblem: unsure-match
+    footprintMismatch: "wrong-identity"
+    modelFile: 70000399/candidate.gltf
+    modelPath: models/new-mexico/colfax/70000399/candidate.gltf
+    bytes: 283958
+    sha256: 4d8541725c41948a894eb731c057463cdc6ae707829bacc4b12a944f96777dfe
+    web:
+    - ref: '70000399'
+      name: Dorsey Mansion
+      city: Abbott
+      county: Colfax
+      address: About 12 mi. NE of Abbott off U.S. 56.
+      lon: -104.19369203
+      lat: 36.48678421
+      gers: ccafb18b-ebc1-40bb-a3c8-13dac0d7d9a0
+      eave: 6.5
+      total: 13.6
+    anchor:
+      lon: -104.19369203
+      lat: 36.48678421
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000d09dbbb8680c5ac09cfddc2b4e3e4240472dded9680c5ac0f73aa92f4b3e424003c46ee9620c5ac05d9088844a3e42403f0dce96620c5ac071581af8513e42400839efff630c5ac059445e20523e4240bb9ba73a640c5ac0a96917d34c3e4240977a713d650c5ac06ddb9cef4c3e42403d1b03fc640c5ac0706c87d0523e42401f89f260660c5ac05958cbf8523e4240494dbb98660c5ac02b5ca0ee4d3e4240d09dbbb8680c5ac09cfddc2b4e3e4240
+      bbox:
+      - -104.1938996
+      - 36.4866491
+      - -104.1935174
+      - 36.4869071
+    metadata:
+      nrhp:
+        ref: '70000399'
+        name: Dorsey Mansion
+        resourceType: building
+        address: About 12 mi. NE of Abbott off U.S. 56.
+        city: Abbott
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1970-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -104.19164822099998
+        - 36.48669079600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000399.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000399.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000399
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; PROVISIONAL identity unnamed ~185m from point; fallback unmatched if judge rejects
+        chosen:
+          gers: ccafb18b-ebc1-40bb-a3c8-13dac0d7d9a0
+          version: 2
+          score: 0.0
+          distM: 187.8
+          areaM2: 577.3
+          height: 4.08758544921875
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011 []
+          centroid: &id012
+          - -104.193685
+          - 36.4867547
+        topCandidates:
+        - gers: e780a090-921d-4f0c-98cb-e4ecaac55a11
+          version: 4
+          score: 0.0
+          distM: 277.9
+          areaM2: 3433.9
+          height: 3.3493614196777344
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.18854
+          - 36.486791
+        - gers: b58df30f-5a4b-4219-8cae-1df68819c54f
+          version: 4
+          score: 0.0
+          distM: 58.0
+          areaM2: 56.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1922816
+          - 36.4867538
+        - gers: ccafb18b-ebc1-40bb-a3c8-13dac0d7d9a0
+          version: 2
+          score: 0.0
+          distM: 187.8
+          areaM2: 577.3
+          height: 4.08758544921875
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: f0f33f0b-6e52-4836-9429-ecb504e1d1f4
+          version: 4
+          score: 0.0
+          distM: 237.7
+          areaM2: 413.1
+          height: 3.1217644214630127
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1890973
+          - 36.4868564
+        - gers: fb2abea1-7716-48d8-b916-2b1301725e4b
+          version: 4
+          score: 0.0
+          distM: 133.3
+          areaM2: 370.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1902157
+          - 36.4870086
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Identity unverified (188m offset, 7 contributing buildings); do-not-publish flag stands regardless
+          of model score.
+        judgeRounds: 3
+  db5f1ad8-4979-41d5-8151-17696942f140:
+    gersId: db5f1ad8-4979-41d5-8151-17696942f140
+    nrhpRefs:
+    - '70000400'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '70000400'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: db5f1ad8-4979-41d5-8151-17696942f140
+      version: 3
+    footprintProblem: none
+    footprintMismatch: "merged"
+    modelFile: 70000400/candidate.gltf
+    modelPath: models/new-mexico/colfax/70000400/candidate.gltf
+    bytes: 511939
+    sha256: 35cf03b3b169b4f06d42c8c0fa91489297d6c60d608108183e6b20c29cfee54b
+    web:
+    - ref: '70000400'
+      name: Mills House
+      city: Springer
+      county: Colfax
+      address: 509 1st St.
+      lon: -104.59225992
+      lat: 36.35729414
+      gers: db5f1ad8-4979-41d5-8151-17696942f140
+      eave: 6.8
+      total: 10.4
+    anchor:
+      lon: -104.59225992
+      lat: 36.35729414
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000090fc1c7ae6255ac08ea4ee14bc2d4240fb3c4679e6255ac0edeea600bd2d42405ae322ade7255ac0166e5402bd2d4240c5234cace7255ac03425a314be2d42409a0b5c1eeb255ac0b1a2ab19be2d4240584ae020eb255ac0a177746db92d4240667d6f78e6255ac0fa7abe66b92d4240d2bd9877e6255ac041b1ba7aba2d4240fbe02131e6255ac041b1ba7aba2d424067214b30e6255ac08ea4ee14bc2d424090fc1c7ae6255ac08ea4ee14bc2d4240
+      bbox:
+      - -104.5924761
+      - 36.3572205
+      - -104.5921746
+      - 36.3573639
+    metadata:
+      nrhp:
+        ref: '70000400'
+        name: Mills House
+        resourceType: building
+        address: 509 1st St.
+        city: Springer
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1970-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.59221551999997
+        - 36.357248981000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000400.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000400.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000400
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: db5f1ad8-4979-41d5-8151-17696942f140
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 397.5
+          height: 5.315305709838867
+          name: Mills House
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Mills House'
+          centroid: &id015
+          - -104.5923371
+          - 36.3572885
+        topCandidates:
+        - gers: db5f1ad8-4979-41d5-8151-17696942f140
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 397.5
+          height: 5.315305709838867
+          name: Mills House
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: c12beba4-bd61-45b2-a353-8f7018dc2acc
+          version: 1
+          score: 15.5
+          distM: 24.5
+          areaM2: 87.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -104.5919292
+          - 36.3571427
+        - gers: a28fc965-e24c-4582-a105-8e0b01654157
+          version: 2
+          score: 0.0
+          distM: 262.7
+          areaM2: 155.9
+          height: 3.3048112392425537
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.594927
+          - 36.3573199
+        - gers: 0940fe59-3060-4405-a514-2c3377fec444
+          version: 1
+          score: 0.0
+          distM: 287.7
+          areaM2: 45.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.5951214
+          - 36.3573771
+        - gers: f1122a9a-7740-4c76-bc66-3bdaab35788a
+          version: 1
+          score: 0.0
+          distM: 111.1
+          areaM2: 43.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.5933406
+          - 36.3573996
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Mansard still reads as broad dark hip from above; porches merged into outline.
+        judgeRounds: 3
+  unmatched-73001140:
+    gersId: null
+    nrhpRefs:
+    - '73001140'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001140'
+      name: Cimmaron Historic District
+      city: Cimmaron
+      county: Colfax
+      address: S edge of city along NM 21
+      lon: -104.92195328415717
+      lat: 36.50447729927085
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001140'
+        name: Cimmaron Historic District
+        resourceType: district
+        address: S edge of city along NM 21
+        city: Cimmaron
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1973-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -104.92195328415717
+        - 36.50447729927085
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001140.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001140.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001140
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 5c866ccf-0663-4a27-9e25-7026050f0b39
+          version: 2
+          score: 51.0
+          distM: 19.0
+          areaM2: 135.3
+          height: 2.9937736988067627
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.9218079
+          - 36.5042476
+        - gers: 03102085-aaec-41af-80e1-98e662d8fa18
+          version: 2
+          score: 40.1
+          distM: 29.9
+          areaM2: 103.5
+          height: 2.987302780151367
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.9216566
+          - 36.5042707
+        - gers: 85d318e0-4b35-4be2-86ed-380b3d038db9
+          version: 2
+          score: 39.5
+          distM: 30.5
+          areaM2: 168.9
+          height: 3.030808925628662
+          name: Historic Colfax County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.921598
+          - 36.5046945
+        - gers: b9ae985c-9d7e-43c9-be4d-ae2c4dd9b2ed
+          version: 4
+          score: 30.0
+          distM: 293.5
+          areaM2: 62.1
+          height: 2.7173781394958496
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.9196311
+          - 36.5025951
+        - gers: 2239d220-eb83-4abb-a731-f7d964d99d54
+          version: 1
+          score: 30.0
+          distM: 259.5
+          areaM2: 28.5
+          height: null
+          name: Maxwell Land Grant and Railway Company Managers' House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.9201223
+          - 36.5026055
+      review: null
+  unmatched-77000923:
+    gersId: null
+    nrhpRefs:
+    - '77000923'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000923'
+      name: Raton Downtown Historic District
+      city: Raton
+      county: Colfax
+      address: Roughly bounded by Rio Grande, Clark, 1st and 3rd Sts.
+      lon: -104.4397039860038
+      lat: 36.89957834652458
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '77000923'
+        name: Raton Downtown Historic District
+        resourceType: district
+        address: Roughly bounded by Rio Grande, Clark, 1st and 3rd Sts.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1977-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 95
+        point:
+        - -104.4397039860038
+        - 36.89957834652458
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000923.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000923.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000923
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 1d34e6e8-0b4d-4c45-91be-95aab6b6ac09
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 1586.9
+          height: 4.740072727203369
+          name: Ford
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4396559
+          - 36.8997525
+        - gers: 308f0b92-41b0-49b2-be0d-6d0e140af399
+          version: 2
+          score: 55.0
+          distM: 15.0
+          areaM2: 256.9
+          height: 3.5097930431365967
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4396669
+          - 36.8993178
+        - gers: ca0e70d8-66ae-4006-a007-a89f3e338030
+          version: 2
+          score: 39.2
+          distM: 30.8
+          areaM2: 114.4
+          height: 4.191524505615234
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4398605
+          - 36.8992485
+        - gers: 989cf053-d48d-4060-9d79-4836d43f7304
+          version: 2
+          score: 34.9
+          distM: 35.1
+          areaM2: 151.0
+          height: 4.787479400634766
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4395741
+          - 36.8991629
+        - gers: 0affeb53-24a4-4d1d-ae9b-b848b6df07f7
+          version: 2
+          score: 34.7
+          distM: 35.3
+          areaM2: 394.7
+          height: 4.542974948883057
+          name: United Collision Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -104.4391269
+          - 36.8996282
+      review: null
+  unmatched-78001813:
+    gersId: null
+    nrhpRefs:
+    - '78001813'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78001813'
+      name: Catskill Charcoal Ovens
+      city: Raton
+      county: Colfax
+      address: 35 mi. (56 km) W of Raton
+      lon: -104.84666011299998
+      lat: 36.96035830500006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78001813'
+        name: Catskill Charcoal Ovens
+        resourceType: structure
+        address: 35 mi. (56 km) W of Raton
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1978-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.84666011299998
+        - 36.96035830500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001813.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001813.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001813
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: d4877f77-120f-4b13-baa8-48d25d83c9a5
+          version: 1
+          score: 35.4
+          distM: 4.6
+          areaM2: 45.7
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.6m
+          centroid:
+          - -104.8467068
+          - 36.9604254
+        - gers: 026482ce-0027-487f-b49d-15756b0bf0e6
+          version: 1
+          score: 34.6
+          distM: 5.4
+          areaM2: 45.7
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.4m
+          centroid:
+          - -104.8465996
+          - 36.9604265
+        - gers: 30b5124c-8f24-4301-bce0-d8124bac3042
+          version: 1
+          score: 27.0
+          distM: 13.0
+          areaM2: 45.7
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.0m
+          centroid:
+          - -104.8468168
+          - 36.9604264
+        - gers: 03b1fedf-f3b8-4159-8be0-b66f9515c57a
+          version: 1
+          score: 26.5
+          distM: 13.5
+          areaM2: 45.6
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.5m
+          centroid:
+          - -104.846495
+          - 36.9604222
+        - gers: 906def42-a44e-4c57-97af-260dfa3971e3
+          version: 1
+          score: 16.2
+          distM: 23.8
+          areaM2: 45.7
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.8m
+          centroid:
+          - -104.8469308
+          - 36.9604318
+      review: null
+  dd225ecd-617c-475f-90ca-5430597bc8a1:
+    gersId: dd225ecd-617c-475f-90ca-5430597bc8a1
+    nrhpRefs:
+    - '78001814'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: dd225ecd-617c-475f-90ca-5430597bc8a1
+      version: 4
+    footprintProblem: too-big
+    modelFile: 78001814/candidate.gltf
+    modelPath: models/new-mexico/colfax/78001814/candidate.gltf
+    bytes: 134189
+    sha256: ba37eaba506b3c57ebd8663ccb24a1876c6eb80ba12a5816de212c4b7a64e735
+    web:
+    - ref: '78001814'
+      name: St. John's Methodist Episcopal Church
+      city: Raton
+      county: Colfax
+      address: 17 mi. (27 km) E of Raton on NM 72
+      lon: -104.20546518
+      lat: 36.9144835
+      gers: dd225ecd-617c-475f-90ca-5430597bc8a1
+      eave: 4.0
+      total: 5.9
+    anchor:
+      lon: -104.20546518
+      lat: 36.9144835
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000dab6de25270d5ac0ca935ade0b754240edcbe37a250d5ac0d6cb4aee0b7542400525bb88250d5ac081a7dab80f754240bc6f2134270d5ac0756feaa80f754240dab6de25270d5ac0ca935ade0b754240
+      bbox:
+      - -104.2055178
+      - 36.9144247
+      - -104.2054126
+      - 36.9145423
+    metadata:
+      nrhp:
+        ref: '78001814'
+        name: St. John's Methodist Episcopal Church
+        resourceType: building
+        address: 17 mi. (27 km) E of Raton on NM 72
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1978-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -104.20550592099994
+        - 36.914525981000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001814.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001814.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001814
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: dd225ecd-617c-475f-90ca-5430597bc8a1
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 120.4
+          height: null
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -104.2054652
+          - 36.9144835
+        topCandidates:
+        - gers: dd225ecd-617c-475f-90ca-5430597bc8a1
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 120.4
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Concrete apron still fills inflated outline around correct-size church; green roof tone questionable
+          vs photo.
+        judgeRounds: 3
+  unmatched-79001537:
+    gersId: null
+    nrhpRefs:
+    - '79001537'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79001537'
+      name: Eagle Nest Dam
+      city: Eagle Nest
+      county: Colfax
+      address: 3 mi. SE of Eagle Nest off U.S. 64
+      lon: -105.22955905299995
+      lat: 36.531761119000066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79001537'
+        name: Eagle Nest Dam
+        resourceType: structure
+        address: 3 mi. SE of Eagle Nest off U.S. 64
+        city: Eagle Nest
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1979-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -105.22955905299995
+        - 36.531761119000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001537.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001537.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001537
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  c3346160-14a3-4439-ae5f-145d2524457f:
+    gersId: c3346160-14a3-4439-ae5f-145d2524457f
+    nrhpRefs:
+    - '79001538'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: c3346160-14a3-4439-ae5f-145d2524457f
+      version: 3
+    footprintProblem: none
+    modelFile: 79001538/candidate.gltf
+    modelPath: models/new-mexico/colfax/79001538/candidate.gltf
+    bytes: 103670
+    sha256: 920dd6ca64ed7886e213b24616e8804596dcfd82cd8b15197a1f9f4b87c55afd
+    web:
+    - ref: '79001538'
+      name: Cowan, R. H., Livery Stable
+      city: Springer
+      county: Colfax
+      address: 220 Maxwell Ave.
+      lon: -104.5954095
+      lat: 36.35967122
+      gers: c3346160-14a3-4439-ae5f-145d2524457f
+      eave: 5.0
+      total: 7.6
+    anchor:
+      lon: -104.5954095
+      lat: 36.35967122
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006717c2201f265ac02fcf94e70b2e42404fd5f3241f265ac0ea76f695072e4240bf05234017265ac08b40ab82072e4240d647f13b17265ac03bd972d30b2e42406717c2201f265ac02fcf94e70b2e4240
+      bbox:
+      - -104.5956509
+      - 36.3596042
+      - -104.5951681
+      - 36.3597383
+    metadata:
+      nrhp:
+        ref: '79001538'
+        name: Cowan, R. H., Livery Stable
+        resourceType: building
+        address: 220 Maxwell Ave.
+        city: Springer
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1979-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.59527988199994
+        - 36.35954940800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001538.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001538.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001538
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c3346160-14a3-4439-ae5f-145d2524457f
+          version: 3
+          score: 55.1
+          distM: 5.5
+          areaM2: 648.3
+          height: 3.71431040763855
+          name: R.H. Cowan Livery Stable
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 5.5m
+          - name-sim 0.83 'R.H. Cowan Livery Stable'
+          centroid: &id021
+          - -104.5954095
+          - 36.3596712
+        topCandidates:
+        - gers: c3346160-14a3-4439-ae5f-145d2524457f
+          version: 3
+          score: 55.1
+          distM: 5.5
+          areaM2: 648.3
+          height: 3.71431040763855
+          name: R.H. Cowan Livery Stable
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 10d8ef8a-941b-4605-839e-5268c8e48439
+          version: 2
+          score: 12.2
+          distM: 27.8
+          areaM2: 385.3
+          height: 3.2291314601898193
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.5955384
+          - 36.3592655
+        - gers: b3879c49-d38e-4398-92cb-b76f121c811a
+          version: 2
+          score: 11.0
+          distM: 29.0
+          areaM2: 304.7
+          height: 3.4614953994750977
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.5948774
+          - 36.3596629
+        - gers: a28fc965-e24c-4582-a105-8e0b01654157
+          version: 2
+          score: 0.0
+          distM: 220.0
+          areaM2: 155.9
+          height: 3.3048112392425537
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.594927
+          - 36.3573199
+        - gers: fac6184f-666e-4f30-9e4d-8d0b00a5553a
+          version: 2
+          score: 0.0
+          distM: 214.0
+          areaM2: 177.1
+          height: 3.137773036956787
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.5954341
+          - 36.3573332
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Sparse stall/hay-loft side windows.
+        judgeRounds: 2
+  5939ad1a-9bc2-4f6b-a011-7096e421588a:
+    gersId: 5939ad1a-9bc2-4f6b-a011-7096e421588a
+    nrhpRefs:
+    - '87000882'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 5939ad1a-9bc2-4f6b-a011-7096e421588a
+      version: 2
+    footprintProblem: none
+    modelFile: 87000882/candidate.gltf
+    modelPath: models/new-mexico/colfax/87000882/candidate.gltf
+    bytes: 370024
+    sha256: 889b5e95ea8a27039c80c12838d0aeab4cff156b157a0f296b8fb02450232f7c
+    web:
+    - ref: '87000882'
+      name: Colfax County Courthouse
+      city: Raton
+      county: Colfax
+      address: Third and Savage
+      lon: -104.44102745
+      lat: 36.90414017
+      gers: 5939ad1a-9bc2-4f6b-a011-7096e421588a
+      eave: 13.0
+      total: 16.9
+    anchor:
+      lon: -104.44102745
+      lat: 36.90414017
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000a83d80a0371c5ac0f8aa9509bf734240a118b4eb391c5ac0e55311b8bf734240b383a5153a1c5ac00ad40737be734240a7d5eb713a1c5ac0a5c6df51be734240a1fe0ea03a1c5ac0abd106bbbc73424005c47f153b1c5ac082806bddbc734240299a62693b1c5ac09525df11ba734240a6bb46263b1c5ac036ef93feb9734240591eff603b1c5ac0dd674b0cb87342407d0e87003b1c5ac019f6c5efb77342408e79782a3b1c5ac01a2a1087b67342403c6de8c1381c5ac05c0531d0b5734240fb7d5aa0381c5ac0e42abb05b773424096b8e92a381c5ac0a23b2de4b6734240c6562b6e371c5ac0048d9944bd7342408a24d5d2371c5ac05ebef561bd734240a83d80a0371c5ac0f8aa9509bf734240
+      bbox:
+      - -104.4411262
+      - 36.903986
+      - -104.4408832
+      - 36.9042883
+    metadata:
+      nrhp:
+        ref: '87000882'
+        name: Colfax County Courthouse
+        resourceType: building
+        address: Third and Savage
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1987-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.44099639599995
+        - 36.90424021900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000882.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000882.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000882
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5939ad1a-9bc2-4f6b-a011-7096e421588a
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 545.3
+          height: 10.429442405700684
+          name: Colfax County Courthouse
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Colfax County Courthouse'
+          centroid: &id024
+          - -104.4410046
+          - 36.9041355
+        topCandidates:
+        - gers: 5939ad1a-9bc2-4f6b-a011-7096e421588a
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 545.3
+          height: 10.429442405700684
+          name: Colfax County Courthouse
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 05672a42-7273-4bd2-94e9-cac2a6c1986d
+          version: 4
+          score: 9.5
+          distM: 30.5
+          areaM2: 59.8
+          height: 3.2097322940826416
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4413525
+          - 36.9042182
+        - gers: da187183-40d8-492a-be5d-acadced21c80
+          version: 4
+          score: 8.0
+          distM: 32.0
+          areaM2: 74.5
+          height: 3.5971784591674805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4413649
+          - 36.90414
+        - gers: 74256af9-a864-455e-bbb5-d3157b13b7ac
+          version: 1
+          score: 0.0
+          distM: 295.9
+          areaM2: 538.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.4392572
+          - 36.9016212
+        - gers: 7bdb3fbb-df75-45bf-b3d7-420601c3c5f8
+          version: 1
+          score: 0.0
+          distM: 285.3
+          areaM2: 663.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.4392288
+          - 36.9017483
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Truncated tile roof still slab-like and Art Deco relief remains shallow.
+        judgeRounds: 3
+  8b7de2b6-07e3-4dd9-9047-f2c2d50546db:
+    gersId: 8b7de2b6-07e3-4dd9-9047-f2c2d50546db
+    nrhpRefs:
+    - '87000883'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 8b7de2b6-07e3-4dd9-9047-f2c2d50546db
+      version: 3
+    footprintProblem: none
+    footprintMismatch: "merged"
+    modelFile: 87000883/candidate.gltf
+    modelPath: models/new-mexico/colfax/87000883/candidate.gltf
+    bytes: 261451
+    sha256: 8d4a4e080318653e1a74f93fd8e061765e39239d7f9cc658e1f14c7eeaa1c3e4
+    web:
+    - ref: '87000883'
+      name: Colfax County Courthouse in Springer
+      city: Springer
+      county: Colfax
+      address: 614 Maxwell Ave.
+      lon: -104.59524117
+      lat: 36.36392845
+      gers: 8b7de2b6-07e3-4dd9-9047-f2c2d50546db
+      eave: 7.0
+      total: 18.4
+    anchor:
+      lon: -104.59524117
+      lat: 36.36392845
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000007e0860b914265ac07fc6e0bc932e4240de27a2ba14265ac0a1aaf875962e4240c524b78116265ac0772b4b74962e42408f84228216265ac041b62c5f972e4240f2237ec51a265ac0eeb7d15b972e424028c412c51a265ac0ef192e17962e4240bc523b681b265ac05a5a5716962e4240f2f2cf671b265ac04f289f79942e4240fe4465c31a265ac0e4e7757a942e424034e5f9c21a265ac008967e1d932e4240b3d0ce6916265ac05b94d920932e42407d303a6a16265ac0554733bb932e42407e0860b914265ac07fc6e0bc932e4240
+      bbox:
+      - -104.5954228
+      - 36.3638646
+      - -104.5950149
+      - 36.3639945
+    metadata:
+      nrhp:
+        ref: '87000883'
+        name: Colfax County Courthouse in Springer
+        resourceType: building
+        address: 614 Maxwell Ave.
+        city: Springer
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1987-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.59126690499994
+        - 36.49814831500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000883.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000883.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000883
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8b7de2b6-07e3-4dd9-9047-f2c2d50546db
+          note: reassigned; see README
+        topCandidates: []
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Rear jail remains a plain merged/detached-looking box in outline.
+        judgeRounds: 3
+  unmatched-88001054:
+    gersId: null
+    nrhpRefs:
+    - '88001054'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88001054'
+      name: Ring Place, The
+      city: Cimarron
+      county: Colfax
+      address: Questa Ranger District, Carson National Forest, Forest Rds. 1950 and 1918A
+      lon: -105.12168760399999
+      lat: 36.77244238000003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88001054'
+        name: Ring Place, The
+        resourceType: district
+        address: Questa Ranger District, Carson National Forest, Forest Rds. 1950 and 1918A
+        city: Cimarron
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1988-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -105.12168760399999
+        - 36.77244238000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001054.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001054.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001054
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 0692d4b8-abe0-4bfe-96bb-1a76be7197ad
+          version: 1
+          score: 34.2
+          distM: 5.8
+          areaM2: 153.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.8m
+          centroid:
+          - -105.1216666
+          - 36.7723437
+        - gers: 2c3cf1cf-d5b2-4380-8862-0357b14ff5e9
+          version: 1
+          score: 26.2
+          distM: 13.8
+          areaM2: 23.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.8m
+          centroid:
+          - -105.1215192
+          - 36.7724363
+        - gers: c9a84459-bdab-4988-8ab4-0409035ca39e
+          version: 2
+          score: 5.3
+          distM: 34.7
+          areaM2: 240.3
+          height: 3.993412733078003
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.1212282
+          - 36.7724095
+        - gers: c7cfc219-641c-4c85-be56-6cd9ad8dcba5
+          version: 1
+          score: 0.0
+          distM: 132.5
+          areaM2: 31.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.1205848
+          - 36.7716359
+        - gers: 3c20a01c-c5f6-4e8e-819c-e7cdaf3c13e3
+          version: 1
+          score: 0.0
+          distM: 53.6
+          areaM2: 128.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.121592
+          - 36.7718509
+      review: null
+  unmatched-92000249:
+    gersId: null
+    nrhpRefs:
+    - '92000249'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000249'
+      name: Dawson Cemetery
+      city: Dawson
+      county: Colfax
+      address: Approximately 4 mi. NW of jct. of US 64 and the Dawson Rd.
+      lon: -104.76772049472166
+      lat: 36.655353329504955
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000249'
+        name: Dawson Cemetery
+        resourceType: site
+        address: Approximately 4 mi. NW of jct. of US 64 and the Dawson Rd.
+        city: Dawson
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1992-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.76772049472166
+        - 36.655353329504955
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000249.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000249.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000249
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  7c61aebf-42a1-4a40-8f54-bb81c396fac7:
+    gersId: 7c61aebf-42a1-4a40-8f54-bb81c396fac7
+    nrhpRefs:
+    - '93000253'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 7c61aebf-42a1-4a40-8f54-bb81c396fac7
+      version: 2
+    - gersId: 2345939e-9f1b-4c11-a25b-0d4f764cac6b
+      version: 2
+    footprintProblem: none
+    footprintMismatch: "merged"
+    modelFile: 93000253/candidate.gltf
+    modelPath: models/new-mexico/colfax/93000253/candidate.gltf
+    bytes: 311202
+    sha256: e270e96c2e0174e17dc4455ef10edb67badce79fa40667882e1624069cbabc59
+    web:
+    - ref: '93000253'
+      name: Maxwell--Abreu and North (Martinez) Houses
+      city: Cimarron
+      county: Colfax
+      address: Jct. of NM 121 and Rayado Creek Rd., NW corner
+      lon: -104.93086568
+      lat: 36.367363
+      gers: 7c61aebf-42a1-4a40-8f54-bb81c396fac7
+      eave: 3.6
+      total: 5.4
+    anchor:
+      lon: -104.93086568
+      lat: 36.367363
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000f0c34142943b5ac0738813f3072f42401d22c907983b5ac091cfd0e4072f42409483d904983b5ac08613e2db052f42400806103e943b5ac068cc24ea052f424055e87239943b5ac0589bb5ca022f4240c7bdf90d933b5ac04059e7ce022f424079db9612933b5ac0334399fc052f42402d301ae8903b5ac003bffc04062f42400fd253e4903b5ac01692825d032f42405dbaee528f3b5ac028cf6163032f424099767b5a8f3b5ac06d3b6d8d082f424085831843943b5ac0a2c4f87a082f4240f0c34142943b5ac0738813f3072f4240
+      bbox:
+      - -104.9311542
+      - 36.3672727
+      - -104.9306228
+      - 36.3674485
+    metadata:
+      nrhp:
+        ref: '93000253'
+        name: Maxwell--Abreu and North (Martinez) Houses
+        resourceType: building
+        address: Jct. of NM 121 and Rayado Creek Rd., NW corner
+        city: Cimarron
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1993-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.93088728499998
+        - 36.36770190800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000253.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000253.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000253
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7c61aebf-42a1-4a40-8f54-bb81c396fac7
+          version: 2
+          score: 14.5
+          distM: 25.5
+          areaM2: 530.3
+          height: 2.962982654571533
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026 []
+          centroid: &id027
+          - -104.9308466
+          - 36.3673828
+        topCandidates:
+        - gers: 2345939e-9f1b-4c11-a25b-0d4f764cac6b
+          version: 2
+          score: 17.5
+          distM: 22.5
+          areaM2: 71.4
+          height: 2.697392225265503
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -104.9309424
+          - 36.3679839
+        - gers: 7c61aebf-42a1-4a40-8f54-bb81c396fac7
+          version: 2
+          score: 14.5
+          distM: 25.5
+          areaM2: 530.3
+          height: 2.962982654571533
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 449f073a-ec69-422d-8b9a-d03428770289
+          version: 1
+          score: 0.0
+          distM: 179.0
+          areaM2: 625.0
+          height: null
+          name: Kit Carson Museum
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9304773
+          - 36.3657473
+        - gers: da857fc6-7fc6-4e28-86ea-7db940d9ce2e
+          version: 1
+          score: 0.0
+          distM: 79.9
+          areaM2: 508.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.930673
+          - 36.3667605
+        - gers: 2fcf90d4-a99a-44cd-b3cb-5e7756264a6f
+          version: 2
+          score: 0.0
+          distM: 103.1
+          areaM2: 256.1
+          height: 3.798983573913574
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9301637
+          - 36.3668119
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Martinez house L-plan simplified to rectangle and Maxwell-Abreu bay window/dentils/chimney count
+          (6 of 8) simplified; detail tiny at 180ft separation scale.
+        judgeRounds: 1
+  unmatched-94000327:
+    gersId: null
+    nrhpRefs:
+    - '94000327'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000327'
+      name: El Vado de las Piedras and the Santa Fe Trail--Colfax County Trail Segments
+      city: Springer
+      county: Colfax
+      address: 1.5 mi. S of US 56, at the Canadian R.
+      lon: -104.48961737993872
+      lat: 36.30271302796676
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000327'
+        name: El Vado de las Piedras and the Santa Fe Trail--Colfax County Trail Segments
+        resourceType: site
+        address: 1.5 mi. S of US 56, at the Canadian R.
+        city: Springer
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1994-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.48961737993872
+        - 36.30271302796676
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000327.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000327.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000327
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-94000328:
+    gersId: null
+    nrhpRefs:
+    - '94000328'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000328'
+      name: Point of Rocks Historic District
+      city: Springer
+      county: Colfax
+      address: Jones Well Rd., 1.5 mi. E of Point of Rocks Rd.
+      lon: -104.15724553186607
+      lat: 36.4240056031785
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000328'
+        name: Point of Rocks Historic District
+        resourceType: district
+        address: Jones Well Rd., 1.5 mi. E of Point of Rocks Rd.
+        city: Springer
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1994-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.15724553186607
+        - 36.4240056031785
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000328.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000328.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000328
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-95001018:
+    gersId: null
+    nrhpRefs:
+    - '95001018'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '95001018'
+      name: Villa Philmonte Historic District
+      city: Cimarron
+      county: Colfax
+      address: Philmont Scout Ranch
+      lon: -104.94944384899998
+      lat: 36.45921910100003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95001018'
+        name: Villa Philmonte Historic District
+        resourceType: district
+        address: Philmont Scout Ranch
+        city: Cimarron
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1995-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.94944384899998
+        - 36.45921910100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001018.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001018.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001018
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 90f974ce-b683-49d7-9cb6-76ecce21dfc9
+          version: 2
+          score: 105.6
+          distM: 0.0
+          areaM2: 1106.6
+          height: 4.752048015594482
+          name: Villa Philmonte
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.62 'Villa Philmonte'
+          centroid:
+          - -104.9495541
+          - 36.4592183
+        - gers: fa3373b3-edf8-4c0f-81e3-506c7afa7091
+          version: 2
+          score: 5.9
+          distM: 34.1
+          areaM2: 178.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9498513
+          - 36.4589255
+        - gers: 95fd2f91-fad4-4f4b-95a5-004a7cf47e43
+          version: 2
+          score: 0.0
+          distM: 223.5
+          areaM2: 369.7
+          height: 3.2525198459625244
+          name: Laundry Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9495709
+          - 36.456866
+        - gers: 492816b4-6c2c-488d-af27-324cae26e491
+          version: 2
+          score: 0.0
+          distM: 222.0
+          areaM2: 359.0
+          height: 3.7118923664093018
+          name: Small Fry
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9492672
+          - 36.456918
+        - gers: f5264f9b-8da4-4e67-9555-e493cfb2714b
+          version: 2
+          score: 0.0
+          distM: 227.4
+          areaM2: 525.6
+          height: 3.721587657928467
+          name: Buster Brown Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9501966
+          - 36.4569305
+      review: null
+  e35c4201-7e8e-44c4-9a42-efe55a33de3d:
+    gersId: e35c4201-7e8e-44c4-9a42-efe55a33de3d
+    nrhpRefs:
+    - '96000259'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000259'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: e35c4201-7e8e-44c4-9a42-efe55a33de3d
+      version: 2
+    footprintProblem: too-big
+    footprintMismatch: "merged"
+    modelFile: 96000259/candidate.gltf
+    modelPath: models/new-mexico/colfax/96000259/candidate.gltf
+    bytes: 229134
+    sha256: c8cc61617fc38e4a33de47ceafda495ff897c819c6ae567dca0599f1b8694349
+    web:
+    - ref: '96000259'
+      name: Kearny School
+      city: Raton
+      county: Colfax
+      address: 800 S. 3rd St.
+      lon: -104.44289457
+      lat: 36.89503751
+      gers: e35c4201-7e8e-44c4-9a42-efe55a33de3d
+      eave: 5.9
+      total: 8.1
+    anchor:
+      lon: -104.44289457
+      lat: 36.89503751
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000002a000000335cd372561c5ac063aeb1f09a7242406e855561581c5ac0e0e302869b724240022b8716591c5ac03656629e9572424043e966da591c5ac07e4adfb595724240730e43505a1c5ac0f7d4a01e917242404ebc5ef55b1c5ac021de848c91724240bf15e4c25c1c5ac0a48e8eab9172424048e2e5e95c1c5ac0e655421c90724240d63d0d735d1c5ac02d4abf339072424053bb15785d1c5ac0c8844ebe8f724240061eceb25d1c5ac0c8844ebe8f7242405f4f2ad05d1c5ac046eee9ea8e724240874f3a91601c5ac045d4449f8f7242400a5c68f8601c5ac0bf5e06088b724240caee13515d1c5ac0e99b340d8a7242407d0cb1555d1c5ac0d70231bf8972424048e2e5e95c1c5ac0900eb4a78972424095c448e55c1c5ac072231bfe89724240b381cf6a5c1c5ac066eb2aee897242403604c7655c1c5ac03caefce88a72424038a0a52b581c5ac013bfbdc68972424032569bff571c5ac0bf5e06088b7242407baf100c561c5ac02a15f99a8a724240ce9662fd551c5ac0dc2ffa658b72424016f0d709541c5ac0776a89f08a7242408e23d6e2531c5ac0ed94b31c8d724240c997ab7a541c5ac088b59d5b8d724240bd039722541c5ac0f28d322c907242403a3c84f1531c5ac0f28d322c907242408e23d6e2531c5ac0b0e02307917242403af768bb531c5ac0742497ff90724240dbc01da8531c5ac0cd97721992724240b7b98cf6531c5ac00954ff2092724240e10a28d4531c5ac05b66c7fc92724240e7543200541c5ac097225404937242405e4315a3531c5ac090e3e20396724240f93889f7521c5ac001fbe8d495724240c453d9c1521c5ac07725130198724240d5e6a49c541c5ac023df008e9872424028cef68d541c5ac02ffd4b52997242405df28986561c5ac0cf7e49cf99724240335cd372561c5ac063aeb1f09a724240
+      bbox:
+      - -104.4434186
+      - 36.8948259
+      - -104.4425511
+      - 36.8953712
+    metadata:
+      nrhp:
+        ref: '96000259'
+        name: Kearny School
+        resourceType: building
+        address: 800 S. 3rd St.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.44274734199996
+        - 36.89500857200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000259.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000259.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000259
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e35c4201-7e8e-44c4-9a42-efe55a33de3d
+          version: 2
+          score: 105.0
+          distM: 0.0
+          areaM2: 2475.7
+          height: 4.435986518859863
+          name: Kearney
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.60 'Kearney'
+          centroid: &id030
+          - -104.4429169
+          - 36.8950442
+        topCandidates:
+        - gers: e35c4201-7e8e-44c4-9a42-efe55a33de3d
+          version: 2
+          score: 105.0
+          distM: 0.0
+          areaM2: 2475.7
+          height: 4.435986518859863
+          name: Kearney
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 0a6305b0-a1f7-4b99-89ca-cfae09757bf7
+          version: 2
+          score: 22.4
+          distM: 17.6
+          areaM2: 87.2
+          height: 3.0544393062591553
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.6m
+          centroid:
+          - -104.4427036
+          - 36.8947816
+        - gers: b6161a37-cde7-47c8-8f0a-f4fbd2211b36
+          version: 2
+          score: 0.0
+          distM: 291.2
+          areaM2: 91.3
+          height: 2.8164572715759277
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4421582
+          - 36.8920912
+        - gers: fa06c9c2-cfa0-425a-bf0e-682fe0ec5922
+          version: 4
+          score: 0.0
+          distM: 273.2
+          areaM2: 48.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4425863
+          - 36.8922336
+        - gers: 3c3fddf8-52ad-4eb8-93a7-f4e8805c17b7
+          version: 2
+          score: 0.0
+          distM: 254.4
+          areaM2: 275.5
+          height: 3.9202845096588135
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4427913
+          - 36.8923539
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Merged rear/gym masses dominate; historic Art Deco facade is a thin strip at footprint scale.
+        judgeRounds: 3
+  bfda4198-9d81-4537-b552-b205ec5d64c9:
+    gersId: bfda4198-9d81-4537-b552-b205ec5d64c9
+    nrhpRefs:
+    - '96000260'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: bfda4198-9d81-4537-b552-b205ec5d64c9
+      version: 2
+    footprintProblem: none
+    modelFile: 96000260/candidate.gltf
+    modelPath: models/new-mexico/colfax/96000260/candidate.gltf
+    bytes: 178767
+    sha256: d73dd42e8c0e73fda298c20057ee00ee75132d0603c67b21c71a322aed854f4f
+    web:
+    - ref: '96000260'
+      name: Raton Armory
+      city: Raton
+      county: Colfax
+      address: 901 S. 3rd St.
+      lon: -104.4437072
+      lat: 36.89239422
+      gers: bfda4198-9d81-4537-b552-b205ec5d64c9
+      eave: 7.0
+      total: 8.9
+    anchor:
+      lon: -104.4437072
+      lat: 36.89239422
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000150000002064b4e9631c5ac026ca390c417242409df529c7641c5ac0a389c10d42724240af8e2d15651c5ac09799886d417242403d1867c2651c5ac00f46ec13407242404348cca2661c5ac063c0481e3e724240c6b656c5651c5ac034fa2c2a3d72424043797a00661c5ac0b1bfec9e3c72424002a4912a651c5ac0ac787eac3b724240844bc79c671c5ac09dc3109436724240bf7a81fe671c5ac0434afd06377242400c885ae4681c5ac091ed7c3f35724240bf32ca8e681c5ac0986835c934724240e897d244691c5ac0ec6cc83f33724240dc627e6e681c5ac099fedb1b32724240b3cf6394671c5ac0aa07718a33724240fbf72a43661c5ac0cfb5792d3272424003098a1f631c5ac07280aa1b397242401c6b35da601c5ac0794952883672424070896d9c5e1c5ac07160cd5c3b724240a3a190ae631c5ac02c877192417242402064b4e9631c5ac026ca390c41724240
+      bbox:
+      - -104.4439251
+      - 36.8921542
+      - -104.4432746
+      - 36.8926408
+    metadata:
+      nrhp:
+        ref: '96000260'
+        name: Raton Armory
+        resourceType: building
+        address: 901 S. 3rd St.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.44310141399995
+        - 36.89262138400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000260.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000260.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000260
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: bfda4198-9d81-4537-b552-b205ec5d64c9
+          version: 2
+          score: 14.7
+          distM: 25.3
+          areaM2: 1354.6
+          height: 5.128164291381836
+          name: Raton Convention Center
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032 []
+          centroid: &id033
+          - -104.4436009
+          - 36.892402
+        topCandidates:
+        - gers: abba046f-757f-4e0d-addc-43b6cb0f418f
+          version: 2
+          score: 15.5
+          distM: 24.5
+          areaM2: 742.2
+          height: 4.6849470138549805
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -104.4426217
+          - 36.8925004
+        - gers: bfda4198-9d81-4537-b552-b205ec5d64c9
+          version: 2
+          score: 14.7
+          distM: 25.3
+          areaM2: 1354.6
+          height: 5.128164291381836
+          name: Raton Convention Center
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 3c3fddf8-52ad-4eb8-93a7-f4e8805c17b7
+          version: 2
+          score: 14.5
+          distM: 25.5
+          areaM2: 275.5
+          height: 3.9202845096588135
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4427913
+          - 36.8923539
+        - gers: 9463c3bd-17de-48b0-b1c3-76c18f3cee9b
+          version: 1
+          score: 0.0
+          distM: 284.7
+          areaM2: 105.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.4429761
+          - 36.8896886
+        - gers: cac98eb8-9743-4cf8-8a4b-358d7f27ff90
+          version: 4
+          score: 0.0
+          distM: 269.6
+          areaM2: 192.5
+          height: 3.7474567890167236
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.442528
+          - 36.8899007
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Chimney/office detail still simplified vs photos.
+        judgeRounds: 3
+  2863cef4-e7fa-430b-a6cf-601cb0aba82a:
+    gersId: 2863cef4-e7fa-430b-a6cf-601cb0aba82a
+    nrhpRefs:
+    - '96000261'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000261'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: 2863cef4-e7fa-430b-a6cf-601cb0aba82a
+      version: 2
+    footprintProblem: too-big
+    footprintMismatch: "merged"
+    modelFile: 96000261/candidate.gltf
+    modelPath: models/new-mexico/colfax/96000261/candidate.gltf
+    bytes: 255312
+    sha256: b5f7c53567428f3652551a0babc5ef9890bcad5b8185488b17fca4d7bf685e57
+    web:
+    - ref: '96000261'
+      name: Columbian School
+      city: Raton
+      county: Colfax
+      address: 700 N. 2nd St.
+      lon: -104.43792378
+      lat: 36.90961783
+      gers: 2863cef4-e7fa-430b-a6cf-601cb0aba82a
+      eave: 5.7
+      total: 6.4
+    anchor:
+      lon: -104.43792378
+      lat: 36.90961783
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000170000002f0b372a011c5ac08440d3b771744240cad2985a001c5ac0ed88f9a875744240511d6107041c5ac0f211e79777744240a48ee964041c5ac0d6743dd175744240ba4e7ee6071c5ac09309aea8777442402073afdd071c5ac0cff34cd477744240bf8c182c0b1c5ac08655bc9179744240ad3594da0b1c5ac029fdce4076744240d3687231061c5ac042791f477374424026ee6767071c5ac0ece9d9626d7442408a37d7d5091c5ac0aac601aa6e7442403048fab40a1c5ac0c4a4ae6b6a744240975ef646081c5ac006c8862469744240072ba96e091c5ac0f155e185637442405996f9580b1c5ac06d156987647442405f8143030c1c5ac09972744b617442401a434afd061c5ac0ff4355a75e74424033182312051c5ac0cb9b68fc67744240741eba45051c5ac0c4aae6de68744240c21ac28c041c5ac099a9ff626c744240dabb500a041c5ac0519bddff6c7442409f8f32e2021c5ac0fbcc599f727442402f0b372a011c5ac08440d3b771744240
+      bbox:
+      - -104.4382332
+      - 36.9091386
+      - -104.4375216
+      - 36.90996
+    metadata:
+      nrhp:
+        ref: '96000261'
+        name: Columbian School
+        resourceType: building
+        address: 700 N. 2nd St.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.43736149199998
+        - 36.91008246900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000261.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000261.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000261
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2863cef4-e7fa-430b-a6cf-601cb0aba82a
+          note: reassigned; see README
+        topCandidates:
+        - gers: 52d77838-fd52-4dd6-b8e3-c6f1a192c7b3
+          version: 4
+          score: 35.8
+          distM: 4.2
+          areaM2: 191.6
+          height: 4.144152641296387
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 4.2m
+          centroid:
+          - -104.4374879
+          - 36.9100885
+        - gers: 5d99be8f-1b0a-4e9d-a001-a4adfc359f5c
+          version: 4
+          score: 25.4
+          distM: 14.6
+          areaM2: 123.8
+          height: 4.321979522705078
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.6m
+          centroid:
+          - -104.4374127
+          - 36.9102847
+        - gers: fd6e7684-33d4-4057-9519-b506ceba3f41
+          version: 4
+          score: 19.2
+          distM: 20.8
+          areaM2: 162.9
+          height: 3.767970085144043
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -104.4376129
+          - 36.910167
+        - gers: fa557da9-2768-4ad2-a516-319fe04ae4f5
+          version: 4
+          score: 16.7
+          distM: 23.3
+          areaM2: 205.0
+          height: 4.543948650360107
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -104.4370883
+          - 36.9099232
+        - gers: 0d93ab95-babb-4442-b9f1-8a0284187248
+          version: 4
+          score: 14.8
+          distM: 25.2
+          areaM2: 202.8
+          height: 4.906672954559326
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4369867
+          - 36.9101528
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Merged 1950/1970 additions dominate historic block.
+        judgeRounds: 3
+  cac235a4-894d-4aab-9afa-52e70299b22c:
+    gersId: cac235a4-894d-4aab-9afa-52e70299b22c
+    nrhpRefs:
+    - '96000262'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000262'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: cac235a4-894d-4aab-9afa-52e70299b22c
+      version: 2
+    footprintProblem: too-big
+    footprintMismatch: "merged"
+    modelFile: 96000262/candidate.gltf
+    modelPath: models/new-mexico/colfax/96000262/candidate.gltf
+    bytes: 259903
+    sha256: fb8c103f26ae638c1f769a4a9ece628c410b9d1a4dd0417dfa225f614118405c
+    web:
+    - ref: '96000262'
+      name: Longfellow School
+      city: Raton
+      county: Colfax
+      address: 700 E. 4th ST.
+      lon: -104.43290907
+      lat: 36.89723535
+      gers: cac235a4-894d-4aab-9afa-52e70299b22c
+      eave: 5.7
+      total: 7.2
+    anchor:
+      lon: -104.43290907
+      lat: 36.89723535
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000170000008bfcfa21b61b5ac037a5619dcf724240737275b6b61b5ac0639813b4c97242409885764eb31b5ac010864bd8c8724240d4ff8359b21b5ac0ac87d459d2724240d55e44dbb11b5ac0d921a3a8d8724240f8ef0bf9b11b5ac079758e01d97242408dddf41db21b5ac0af2c2c13d9724240d55e44dbb11b5ac06c312e0bdc7242403a3e5a9cb11b5ac0a1e8cb1cdc724240b75f3e59b11b5ac05f97e13fdd7242407026a60bb11b5ac09fc2b6eadf7242402f96d86bb01b5ac0619225cee572424021ae9cbdb31b5ac0e95b8bbbe672424026231dd4b41b5ac08311a04bdd7242405be8ef4ab71b5ac0a06cca15de7242400d349f73b71b5ac0f4fa93f8dc724240fb3bdba3b71b5ac02ab2310add724240193be125b81b5ac0bbc678ded7724240e98596d0b81b5ac0df6e490ed8724240cbc80f4bb91b5ac011058e5fd3724240d7ec9282b81b5ac0cae2fe23d37242403c6de8c1b81b5ac0663d6b6dd07242408bfcfa21b61b5ac037a5619dcf724240
+      bbox:
+      - -104.4331844
+      - 36.8967543
+      - -104.4326429
+      - 36.8976664
+    metadata:
+      nrhp:
+        ref: '96000262'
+        name: Longfellow School
+        resourceType: building
+        address: 700 E. 4th ST.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.43497979399996
+        - 36.89817199600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000262.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000262.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000262
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cac235a4-894d-4aab-9afa-52e70299b22c
+          version: 2
+          score: 18.9
+          distM: 205.9
+          areaM2: 2676.1
+          height: 6.240858554840088
+          name: LongFellow Elementary School
+          sources: &id034
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id035
+          - name-sim 0.76 'LongFellow Elementary School'
+          centroid: &id036
+          - -104.4328979
+          - 36.8971991
+        topCandidates:
+        - gers: cac235a4-894d-4aab-9afa-52e70299b22c
+          version: 2
+          score: 18.9
+          distM: 205.9
+          areaM2: 2676.1
+          height: 6.240858554840088
+          name: LongFellow Elementary School
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: 4fb77806-7cbb-4151-8eff-bf8c64c53b3d
+          version: 1
+          score: 0.0
+          distM: 286.1
+          areaM2: 106.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.434787
+          - 36.8952644
+        - gers: a034a1ff-b82d-4777-8715-43deab915d05
+          version: 1
+          score: 0.0
+          distM: 277.2
+          areaM2: 109.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.4347705
+          - 36.8953527
+        - gers: d4fb7f4b-e884-4871-bf2b-66164a6c596c
+          version: 1
+          score: 0.0
+          distM: 295.8
+          areaM2: 109.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.4338207
+          - 36.8953772
+        - gers: f18a2ef7-5285-4830-a138-1d89751dbeed
+          version: 5
+          score: 0.0
+          distM: 282.3
+          areaM2: 167.5
+          height: 2.971709728240967
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4340199
+          - 36.8954302
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged extension/library masses dominate; facade detail diluted.
+        judgeRounds: 3
+  bb01b1b2-46f8-4916-a32c-db827e6cbec5:
+    gersId: bb01b1b2-46f8-4916-a32c-db827e6cbec5
+    nrhpRefs:
+    - '96000263'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000263'
+    county: Colfax
+    countySlug: colfax
+    alsoInCounties: []
+    overture:
+    - gersId: bb01b1b2-46f8-4916-a32c-db827e6cbec5
+      version: 3
+    footprintProblem: too-big
+    footprintMismatch: "merged"
+    modelFile: 96000263/candidate.gltf
+    modelPath: models/new-mexico/colfax/96000263/candidate.gltf
+    bytes: 341184
+    sha256: 9354cf6ffc8412d89073d099608022fdeb21ef65434b39a901438f248c883cff
+    web:
+    - ref: '96000263'
+      name: Raton Junior--Senior High School
+      city: Raton
+      county: Colfax
+      address: 500 S. 3rd St.
+      lon: -104.4423785
+      lat: 36.89765595
+      gers: bb01b1b2-46f8-4916-a32c-db827e6cbec5
+      eave: 9.4
+      total: 11.1
+    anchor:
+      lon: -104.4423785
+      lat: 36.89765595
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000028000000dcdd5e2d521c5ac0d27e5afbf1724240040c8112551c5ac0256310b3f27242400ab2af86551c5ac0ebb82b05ee72424063e30ba4551c5ac092b5e10bee724240f2e20ee5551c5ac0e144f46beb7242405105ed1f551c5ac0941d763aeb7242408dbedded551c5ac0d33fd2f1e2724240744b6194561c5ac050ebec1ae3724240fd2e6ccd561c5ac05710b9cfe0724240170d198f521c5ac022179cc1df72424065c16966521c5ac0d4450a65e17242400d54c6bf4f1c5ac0f8d96dbce0724240e9071ad84f1c5ac0b7d672c2df724240e34ae2514f1c5ac076e7e4a0df7242401f076f594f1c5ac01150864fdf7242408a308f464f1c5ac094d27d4adf724240b9556bbc4f1c5ac00d2f2d8fda724240e94c350e501c5ac001254fa3da724240f5b23742501c5ac03e2fcb8dd8724240c10aa6504c1c5ac0686cf992d77242409e62d5204c1c5ac01af78b7ed972424009162c7a4c1c5ac0cc2b3295d97242401523a69f4b1c5ac0fd063763e27242409e65715a4b1c5ac05d0f7052e2724240981b672e4b1c5ac03f24d7a8e2724240693ba6ee4a1c5ac037cbc05ce67242406e85b01a4b1c5ac001704793e6724240f80f33454a1c5ac0f760ad35ef724240395e81e8491c5ac0af6c301eef7242400479d1b2491c5ac090d78349f17242404fa84cd64d1c5ac08a141450f27242406d4b2e104e1c5ac0973ecffaef724240321c74ae4d1c5ac0bb8a7be2ef7242405b6a73524e1c5ac0e897d244e9724240ee06d15a511c5ac0a0b7c205ea72424095a76219511c5ac07ba75da7ec7242409bf16c45511c5ac00a6245b2ec724240e877abf8501c5ac00856d5cbef7242400ba7165b521c5ac014eae923f0724240dcdd5e2d521c5ac0d27e5afbf1724240
+      bbox:
+      - -104.442798
+      - 36.8972038
+      - -104.4419982
+      - 36.8980316
+    metadata:
+      nrhp:
+        ref: '96000263'
+        name: Raton Junior--Senior High School
+        resourceType: building
+        address: 500 S. 3rd St.
+        city: Raton
+        county: Colfax
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.44261640299999
+        - 36.89757709700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000263.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000263.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000263
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: bb01b1b2-46f8-4916-a32c-db827e6cbec5
+          version: 3
+          score: 105.0
+          distM: 0.0
+          areaM2: 3658.9
+          height: 6.810537815093994
+          name: Raton Middle School
+          sources: &id037
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id038
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.60 'Raton Middle School'
+          centroid: &id039
+          - -104.4423813
+          - 36.8976622
+        topCandidates:
+        - gers: bb01b1b2-46f8-4916-a32c-db827e6cbec5
+          version: 3
+          score: 105.0
+          distM: 0.0
+          areaM2: 3658.9
+          height: 6.810537815093994
+          name: Raton Middle School
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: f1313259-0cc2-4957-b5e6-d7cfc7cb6720
+          version: 2
+          score: 26.5
+          distM: 13.5
+          areaM2: 35.6
+          height: 3.1721279621124268
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.5m
+          centroid:
+          - -104.4426016
+          - 36.8974155
+        - gers: 316b5571-00d0-4a21-a348-722d3953b97f
+          version: 4
+          score: 0.0
+          distM: 289.8
+          areaM2: 336.3
+          height: 3.376495838165283
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4422406
+          - 36.8945615
+        - gers: 0a6305b0-a1f7-4b99-89ca-cfae09757bf7
+          version: 2
+          score: 0.0
+          distM: 274.8
+          areaM2: 87.2
+          height: 3.0544393062591553
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4427036
+          - 36.8947816
+        - gers: 8f211e0c-ed17-4309-9ff6-fc6acb7f8fc1
+          version: 4
+          score: 0.0
+          distM: 298.8
+          areaM2: 205.4
+          height: 3.688812494277954
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.4440891
+          - 36.8948836
+      review:
+        sculptorAgent: 2a2812ba-3a6b-42e1-bfa2-c7b3bb585892
+        judgeAgent: f2198610-7019-42e6-9d14-ef06768bc307
+        fixAgent: 090e4848-102f-4907-8e46-3155c9a68ec1
+        rejudgeAgent: 6f7ec4dd-28ed-4c53-a4c1-787a5a17e4fb
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged gym/pool/music additions dominate H-plan.
+        judgeRounds: 3

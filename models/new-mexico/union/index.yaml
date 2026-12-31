@@ -1,0 +1,1417 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: Union
+countySlug: union
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -103.98404
+- 35.910036
+- -103.078556
+- 36.928548
+counts:
+  entries: 11
+  finished: 0
+  held: 5
+  queued: 0
+  unmatched: 6
+  publishableRefs: 0
+models:
+  a14adf3b-f399-42b3-9b9b-cac916d6af89:
+    gersId: a14adf3b-f399-42b3-9b9b-cac916d6af89
+    nrhpRefs:
+    - '01001470'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '01001470'
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture:
+    - gersId: a14adf3b-f399-42b3-9b9b-cac916d6af89
+      version: 1
+    footprintProblem: none
+    modelFile: 01001470/candidate.gltf
+    modelPath: models/new-mexico/union/01001470/candidate.gltf
+    bytes: 484863
+    sha256: 868bfb49647135dd9fbb4c54052d122d51c931a421c3d435cce2f8693981aae6
+    web:
+    - ref: '01001470'
+      name: Eklund Hotel
+      city: Clayton
+      county: Union
+      address: 15 Main St.
+      lon: -103.184842175
+      lat: 36.451789325
+      gers: a14adf3b-f399-42b3-9b9b-cac916d6af89
+      eave: 11.0
+      total: 12.6
+    anchor:
+      lon: -103.184842175
+      lat: 36.451789325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ee62f5a2d1cb59c072a36da1d039424040f9bb77d4cb59c0b4739a05da394240eb92cc45d7cb59c0568b3ed5d7394240cf9c9a70d4cb59c0a87ae871ce394240ee62f5a2d1cb59c072a36da1d0394240
+      bbox:
+      - -103.1850142
+      - 36.4516127
+      - -103.1846702
+      - 36.451966
+    metadata:
+      nrhp:
+        ref: '01001470'
+        name: Eklund Hotel
+        resourceType: building
+        address: 15 Main St.
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 2002-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.18458489899996
+        - 36.451750866000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001470.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001470.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001470
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a14adf3b-f399-42b3-9b9b-cac916d6af89
+          version: 1
+          score: 44.8
+          distM: 11.0
+          areaM2: 618.7
+          height: null
+          name: Eklund Hotel Historic Site
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 11.0m
+          - name-sim 0.63 'Eklund Hotel Historic Site'
+          centroid: &id003
+          - -103.1848422
+          - 36.4517893
+        topCandidates:
+        - gers: a14adf3b-f399-42b3-9b9b-cac916d6af89
+          version: 1
+          score: 44.8
+          distM: 11.0
+          areaM2: 618.7
+          height: null
+          name: Eklund Hotel Historic Site
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 989debc4-fbe0-4a98-ad57-e82e2cf67fd9
+          version: 2
+          score: 31.8
+          distM: 8.2
+          areaM2: 150.8
+          height: 6.056381702423096
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.2m
+          centroid:
+          - -103.184508
+          - 36.4518557
+        - gers: e3f9b264-1dc9-4c5d-827c-2de23686bde2
+          version: 1
+          score: 14.6
+          distM: 59.6
+          areaM2: 754.8
+          height: null
+          name: Luna Theatre
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Luna Theatre'
+          centroid:
+          - -103.1850088
+          - 36.4511283
+        - gers: 01c8810b-3b56-4601-b403-b0b44a3a60a3
+          version: 1
+          score: 13.4
+          distM: 26.6
+          areaM2: 233.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.1844143
+          - 36.4514056
+        - gers: 3edd793c-0fea-4843-8e9b-69247cb18009
+          version: 1
+          score: 13.2
+          distM: 26.8
+          areaM2: 164.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.1845052
+          - 36.4513877
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Roof sign/pediment still not legible as upright EKLUND sign.
+        judgeRounds: 3
+  e08d235b-befc-4a29-beb4-b1d4e12f7725:
+    gersId: e08d235b-befc-4a29-beb4-b1d4e12f7725
+    nrhpRefs:
+    - '02001550'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '02001550'
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture:
+    - gersId: e08d235b-befc-4a29-beb4-b1d4e12f7725
+      version: 2
+    footprintProblem: none
+    modelFile: 02001550/candidate.gltf
+    modelPath: models/new-mexico/union/02001550/candidate.gltf
+    bytes: 257955
+    sha256: a00f809ceb80b5f718ff07ff8c71b45d12da67d7fec33078ca924dcab494bc36
+    web:
+    - ref: '02001550'
+      name: Clayton Public Library
+      city: Clayton
+      county: Union
+      address: 116 Walnut St.
+      lon: -103.18296405000001
+      lat: 36.45092975
+      gers: e08d235b-befc-4a29-beb4-b1d4e12f7725
+      eave: 7.6
+      total: 8.4
+    anchor:
+      lon: -103.18296405000001
+      lat: 36.45092975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d93d1e9fb5cb59c0f75965a6b43942402726b90db4cb59c0d37d4adfb5394240264e93beb5cb59c029b16b7bbb394240d865f84fb7cb59c04d8d8642ba394240d93d1e9fb5cb59c0f75965a6b4394240
+      bbox:
+      - -103.1830635
+      - 36.4508255
+      - -103.1828646
+      - 36.451034
+    metadata:
+      nrhp:
+        ref: '02001550'
+        name: Clayton Public Library
+        resourceType: building
+        address: 116 Walnut St.
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 2002-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.18285286499997
+        - 36.45090424000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001550.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001550.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001550
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e08d235b-befc-4a29-beb4-b1d4e12f7725
+          version: 2
+          score: 61.9
+          distM: 3.1
+          areaM2: 206.6
+          height: 6.127521514892578
+          name: Clayton Public Library
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 3.1m
+          - name-sim 1.00 'Clayton Public Library'
+          centroid: &id006
+          - -103.1829641
+          - 36.4509298
+        topCandidates:
+        - gers: e08d235b-befc-4a29-beb4-b1d4e12f7725
+          version: 2
+          score: 61.9
+          distM: 3.1
+          areaM2: 206.6
+          height: 6.127521514892578
+          name: Clayton Public Library
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 515dee89-bad9-4384-85ef-912b2450fa82
+          version: 2
+          score: 27.9
+          distM: 12.1
+          areaM2: 111.8
+          height: 4.0459184646606445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.1m
+          centroid:
+          - -103.1828866
+          - 36.4510731
+        - gers: f1469e19-d858-4ea1-85e0-dbe3631539c2
+          version: 2
+          score: 24.1
+          distM: 15.9
+          areaM2: 241.7
+          height: 3.103719711303711
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.9m
+          centroid:
+          - -103.1826827
+          - 36.4510476
+        - gers: 49fe227a-754f-4730-aa71-835ec14c3769
+          version: 2
+          score: 22.8
+          distM: 17.2
+          areaM2: 771.7
+          height: 6.551053524017334
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -103.1831581
+          - 36.4508365
+        - gers: f840aa34-a999-448a-ab15-cd73833847b5
+          version: 4
+          score: 13.9
+          distM: 26.1
+          areaM2: 12.5
+          height: 2.9816858768463135
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1829678
+          - 36.450644
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Blue entry/window panels oversized; window fragments persist on sides.
+        judgeRounds: 3
+  unmatched-02001693:
+    gersId: null
+    nrhpRefs:
+    - 02001693
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: no candidate'
+    heldRefs: []
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 02001693
+      name: Goodson Memorial School
+      city: Seneca
+      county: Union
+      address: NM 456, approx. 4 mi. W of jct. with NM 406
+      lon: -103.09155598187485
+      lat: 36.91854763732444
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 02001693
+        name: Goodson Memorial School
+        resourceType: building
+        address: NM 456, approx. 4 mi. W of jct. with NM 406
+        city: Seneca
+        county: Union
+        state: NEW MEXICO
+        certDate: 2003-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.09155598187485
+        - 36.91854763732444
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001693.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001693.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001693
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  e3f9b264-1dc9-4c5d-827c-2de23686bde2:
+    gersId: e3f9b264-1dc9-4c5d-827c-2de23686bde2
+    nrhpRefs:
+    - '06001252'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06001252'
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture:
+    - gersId: e3f9b264-1dc9-4c5d-827c-2de23686bde2
+      version: 1
+    footprintProblem: too-big
+    footprintMismatch: "merged"
+    modelFile: 06001252/candidate.gltf
+    modelPath: models/new-mexico/union/06001252/candidate.gltf
+    bytes: 190100
+    sha256: 69bb7ff81b6f35a1d16047e4fb45fc527dc043b92f28e5bc7ea465ff6e3c5063
+    web:
+    - ref: '06001252'
+      name: Luna Theater
+      city: Clayton
+      county: Union
+      address: 2-6 Main St.
+      lon: -103.18497443999999
+      lat: 36.45111548
+      gers: e3f9b264-1dc9-4c5d-827c-2de23686bde2
+      eave: 8.8
+      total: 11.4
+    anchor:
+      lon: -103.18497443999999
+      lat: 36.45111548
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000d4afbecbd6cb59c04eb0a481c43942409c8df051dacb59c0f00f00c1c13942409e0c8e92d7cb59c019dc20a4b83942400bcff00bd4cb59c0767cc564bb39424099e5fc5ed4cb59c094331477bc394240d4afbecbd6cb59c04eb0a481c4394240
+      bbox:
+      - -103.1852002
+      - 36.4509473
+      - -103.1848173
+      - 36.4513094
+    metadata:
+      nrhp:
+        ref: '06001252'
+        name: Luna Theater
+        resourceType: building
+        address: 2-6 Main St.
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.18580516099996
+        - 36.45301334100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001252.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001252.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001252
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e3f9b264-1dc9-4c5d-827c-2de23686bde2
+          version: 1
+          score: 22.9
+          distM: 188.6
+          areaM2: 754.8
+          height: null
+          name: Luna Theatre
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - name-sim 0.92 'Luna Theatre'
+          centroid: &id009
+          - -103.1850088
+          - 36.4511283
+        topCandidates:
+        - gers: e3f9b264-1dc9-4c5d-827c-2de23686bde2
+          version: 1
+          score: 22.9
+          distM: 188.6
+          areaM2: 754.8
+          height: null
+          name: Luna Theatre
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 97518c70-8e71-4876-8c45-e22c7bce6f4a
+          version: 2
+          score: 21.1
+          distM: 18.9
+          areaM2: 826.6
+          height: 4.858393669128418
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.9m
+          centroid:
+          - -103.1860204
+          - 36.4527634
+        - gers: 0037da24-5179-4acd-a737-000e2375abd3
+          version: 2
+          score: 20.2
+          distM: 19.8
+          areaM2: 635.4
+          height: 4.940922737121582
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.8m
+          centroid:
+          - -103.1853956
+          - 36.4530324
+        - gers: 1a0ae027-8d2a-4f97-bf82-bd5379d69cc4
+          version: 4
+          score: 18.0
+          distM: 22.0
+          areaM2: 312.9
+          height: 4.3355913162231445
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.0m
+          centroid:
+          - -103.185542
+          - 36.4528325
+        - gers: 239cb924-271a-4c3c-9ee9-c8e6a466cd11
+          version: 3
+          score: 11.1
+          distM: 28.9
+          areaM2: 155.3
+          height: 3.934617757797241
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1859213
+          - 36.4533391
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.5
+        - 2.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: LUNA sign illegible; merged store footprint.
+        judgeRounds: 3
+  unmatched-08001138:
+    gersId: null
+    nrhpRefs:
+    - 08001138
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08001138
+      name: Gate, Fence and Hollow Tree Shelter Designed by Dionicio Rodriguez
+      city: Clayton
+      county: Union
+      address: 320 Oak St.
+      lon: -103.18071950399997
+      lat: 36.45195340600003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08001138
+        name: Gate, Fence and Hollow Tree Shelter Designed by Dionicio Rodriguez
+        resourceType: structure
+        address: 320 Oak St.
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 2008-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.18071950399997
+        - 36.45195340600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001138.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001138.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001138
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: f31ec5eb-d864-4a57-a1c6-0712174fb2ae
+          version: 3
+          score: 27.5
+          distM: 12.5
+          areaM2: 148.3
+          height: 3.99794864654541
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -103.1805112
+          - 36.4519269
+        - gers: b014badc-f595-4ca3-801b-f7919289560d
+          version: 4
+          score: 13.2
+          distM: 26.8
+          areaM2: 39.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1805171
+          - 36.4517235
+        - gers: bd36c296-7170-4fef-8605-aefb3a1fe1cd
+          version: 3
+          score: 10.0
+          distM: 30.0
+          areaM2: 172.2
+          height: 2.912214994430542
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1809021
+          - 36.4522889
+        - gers: 6d136ad8-c1d6-482d-a83f-ae5cd38157cd
+          version: 3
+          score: 7.4
+          distM: 32.6
+          areaM2: 102.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.1807183
+          - 36.4523413
+        - gers: 01ecc762-5ca6-4933-a41c-3fe2314d2f46
+          version: 3
+          score: 4.6
+          distM: 35.4
+          areaM2: 203.6
+          height: 3.9612417221069336
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1810626
+          - 36.45169
+      review: null
+  unmatched-100012378:
+    gersId: null
+    nrhpRefs:
+    - '100012378'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100012378'
+      name: Capulin Volcano National Monument Historic District
+      city: Capulin
+      county: Union
+      address: 46 Volcano Highway
+      lon: -103.97104013652219
+      lat: 36.781710355016344
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100012378'
+        name: Capulin Volcano National Monument Historic District
+        resourceType: district
+        address: 46 Volcano Highway
+        city: Capulin
+        county: Union
+        state: NEW MEXICO
+        certDate: 2025-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -103.97104013652219
+        - 36.781710355016344
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012378.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012378.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012378
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-66000499:
+    gersId: null
+    nrhpRefs:
+    - '66000499'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '66000499'
+      name: Rabbit Ears
+      city: Clayton
+      county: Union
+      address: NW of Clayton
+      lon: -103.22862870068704
+      lat: 36.61836092578525
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '66000499'
+        name: Rabbit Ears
+        resourceType: district
+        address: NW of Clayton
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 1966-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.22862870068704
+        - 36.61836092578525
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000499.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000499.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000499
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  5fbd04e9-8a72-4bd9-937d-adea92a70aa8:
+    gersId: 5fbd04e9-8a72-4bd9-937d-adea92a70aa8
+    nrhpRefs:
+    - '87000726'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87000726'
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture:
+    - gersId: 5fbd04e9-8a72-4bd9-937d-adea92a70aa8
+      version: 1
+    footprintProblem: too-big
+    modelFile: 87000726/candidate.gltf
+    modelPath: models/new-mexico/union/87000726/candidate.gltf
+    bytes: 203703
+    sha256: a93ddd2d0ddbba63b4c339f56b355d2f99ad54da15c925c79e8f139be210acce
+    web:
+    - ref: '87000726'
+      name: Folsom Hotel
+      city: Folsom
+      county: Union
+      address: SW Jct. of Grand Ave. and Wall St.
+      lon: -103.91926699999999
+      lat: 36.84463905
+      gers: 5fbd04e9-8a72-4bd9-937d-adea92a70aa8
+      eave: 7.2
+      total: 7.8
+    anchor:
+      lon: -103.91926699999999
+      lat: 36.84463905
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005e126745d4fa59c0fcd3fce71f6c42402195bd00d6fa59c09cf9d51c206c424003931b45d6fa59c0b1d8cb5b1a6c42404010c589d4fa59c010b3f2261a6c42405e126745d4fa59c0fcd3fce71f6c4240
+      bbox:
+      - -103.919328
+      - 36.8445481
+      - -103.919206
+      - 36.84473
+    metadata:
+      nrhp:
+        ref: '87000726'
+        name: Folsom Hotel
+        resourceType: building
+        address: SW Jct. of Grand Ave. and Wall St.
+        city: Folsom
+        county: Union
+        state: NEW MEXICO
+        certDate: 1987-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.91954968799996
+        - 36.84466002900007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000726.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000726.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000726
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5fbd04e9-8a72-4bd9-937d-adea92a70aa8
+          version: 1
+          score: 41.9
+          distM: 23.1
+          areaM2: 190.6
+          height: null
+          name: Folsom Hotel
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 23.1m
+          - name-sim 1.00 'Folsom Hotel'
+          centroid: &id012
+          - -103.919267
+          - 36.844639
+        topCandidates:
+        - gers: 5fbd04e9-8a72-4bd9-937d-adea92a70aa8
+          version: 1
+          score: 41.9
+          distM: 23.1
+          areaM2: 190.6
+          height: null
+          name: Folsom Hotel
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 109eff76-91c7-4d64-97eb-3624ca2c3040
+          version: 2
+          score: 16.7
+          distM: 109.4
+          areaM2: 90.7
+          height: null
+          name: Folsom Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.67 'Folsom Post Office'
+          centroid:
+          - -103.9184385
+          - 36.8450072
+        - gers: 9cdc780c-c9ce-4905-a334-c6ff6ed0e1e8
+          version: 3
+          score: 16.0
+          distM: 207.0
+          areaM2: 734.2
+          height: 3.921473979949951
+          name: Folsom Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.64 'Folsom Museum'
+          centroid:
+          - -103.9173656
+          - 36.8450465
+        - gers: a2fdd5ee-837e-4f71-9b9e-2f3003de4ffe
+          version: 4
+          score: 15.9
+          distM: 24.1
+          areaM2: 77.5
+          height: 3.121537923812866
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -103.9194726
+          - 36.8443801
+        - gers: 97199748-f146-428e-926e-009159eff505
+          version: 2
+          score: 0.0
+          distM: 289.2
+          areaM2: 749.9
+          height: 4.158071041107178
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.9199649
+          - 36.8416753
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Arched openings fragmented; too-big footprint with rear additions.
+        judgeRounds: 3
+  f22d1a01-075d-4283-a378-64d29465025f:
+    gersId: f22d1a01-075d-4283-a378-64d29465025f
+    nrhpRefs:
+    - '87000891'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87000891'
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture:
+    - gersId: f22d1a01-075d-4283-a378-64d29465025f
+      version: 2
+    footprintProblem: none
+    modelFile: 87000891/candidate.gltf
+    modelPath: models/new-mexico/union/87000891/candidate.gltf
+    bytes: 599693
+    sha256: 18d73d208a83d73fe81073be785f667e5f80f3163b1095508f05be98dcc09458
+    web:
+    - ref: '87000891'
+      name: Union County Courthouse
+      city: Clayton
+      county: Union
+      address: Court St.
+      lon: -103.1876737
+      lat: 36.449390699999995
+      gers: f22d1a01-075d-4283-a378-64d29465025f
+      eave: 8.6
+      total: 17.9
+    anchor:
+      lon: -103.1876737
+      lat: 36.449390699999995
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000010142e9a04cc59c04c32175d833942405798199103cc59c0bc8b9c2a8439424058f7d91203cc59c0b75ed38382394240a067583101cc59c0daa447f883394240a00898af01cc59c0dfd1109f85394240be0dd6a400cc59c0502b966c86394240b8bd930502cc59c0e8ddb3098b39424009c4ebfa05cc59c0e4e434fa8739424010142e9a04cc59c04c32175d83394240
+      bbox:
+      - -103.187865
+      - 36.4492955
+      - -103.1875393
+      - 36.4495556
+    metadata:
+      nrhp:
+        ref: '87000891'
+        name: Union County Courthouse
+        resourceType: building
+        address: Court St.
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 1987-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.18745111899995
+        - 36.44941476100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000891.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000891.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000891
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f22d1a01-075d-4283-a378-64d29465025f
+          version: 2
+          score: 75.3
+          distM: 8.8
+          areaM2: 500.2
+          height: 6.5077433586120605
+          name: Union County Courthouse Historic Site
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 8.8m
+          - name-sim 0.77 'Union County Courthouse Historic Site'
+          - road-name in building name
+          centroid: &id015
+          - -103.1876939
+          - 36.4494246
+        topCandidates:
+        - gers: f22d1a01-075d-4283-a378-64d29465025f
+          version: 2
+          score: 75.3
+          distM: 8.8
+          areaM2: 500.2
+          height: 6.5077433586120605
+          name: Union County Courthouse Historic Site
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 177f7d25-17fe-40e5-8f7b-379536157202
+          version: 4
+          score: 24.2
+          distM: 15.8
+          areaM2: 355.3
+          height: 4.274977684020996
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -103.1874893
+          - 36.4491492
+        - gers: d36577aa-a1a1-47c9-b62c-4c1295fde899
+          version: 4
+          score: 14.8
+          distM: 25.2
+          areaM2: 78.8
+          height: 3.4472010135650635
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1876973
+          - 36.4492459
+        - gers: 83085c07-7f11-4fb0-af04-6931d7fd7595
+          version: 4
+          score: 6.3
+          distM: 33.7
+          areaM2: 133.5
+          height: 3.24421763420105
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1876647
+          - 36.4490641
+        - gers: 53f72b2b-f37b-4877-977a-98508c2a6d4e
+          version: 4
+          score: 0.0
+          distM: 254.3
+          areaM2: 992.4
+          height: 3.6073694229125977
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1877336
+          - 36.4466999
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Mansard reads as flat blue slab with crest spikes.
+        judgeRounds: 3
+  unmatched-96000264:
+    gersId: null
+    nrhpRefs:
+    - '96000264'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: candidates 157-184m score0'
+    heldRefs: []
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96000264'
+      name: Amistad Gymnasium
+      city: Amistad
+      county: Union
+      address: 0.5 mi. E of NM 402
+      lon: -103.15412560799996
+      lat: 35.920035649000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96000264'
+        name: Amistad Gymnasium
+        resourceType: building
+        address: 0.5 mi. E of NM 402
+        city: Amistad
+        county: Union
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.15412560799996
+        - 35.920035649000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000264.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000264.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000264
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 22cc1411-bb82-450e-bdcd-6b53618312bd
+          version: 2
+          score: 0.0
+          distM: 182.6
+          areaM2: 346.8
+          height: 2.9194507598876953
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1542734
+          - 35.9180877
+        - gers: e6e8981e-d3b2-4c70-816b-9b86b6c06f70
+          version: 2
+          score: 0.0
+          distM: 183.5
+          areaM2: 420.1
+          height: 4.266646862030029
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1546952
+          - 35.9181541
+        - gers: 8afb4849-01b6-4444-929f-03de27485773
+          version: 2
+          score: 0.0
+          distM: 157.3
+          areaM2: 91.3
+          height: 2.3405275344848633
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1542897
+          - 35.9184178
+        - gers: cf0d41b2-4b9a-4e28-918b-14eee9228eab
+          version: 2
+          score: 0.0
+          distM: 158.5
+          areaM2: 47.6
+          height: 2.3642053604125977
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1544258
+          - 35.9184381
+        - gers: 232662ff-eb71-4b2b-a7c6-a816b4f263f3
+          version: 4
+          score: 0.0
+          distM: 158.9
+          areaM2: 75.4
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1535782
+          - 35.9184581
+      review: null
+  unmatched-96000269:
+    gersId: null
+    nrhpRefs:
+    - '96000269'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Union
+    countySlug: union
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96000269'
+      name: Clayton Public Schools Historic District
+      city: Clayton
+      county: Union
+      address: Four blocks in SE Clayton centered on 6th and Cedar Sts.
+      lon: -103.17657733264654
+      lat: 36.4502176365528
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96000269'
+        name: Clayton Public Schools Historic District
+        resourceType: district
+        address: Four blocks in SE Clayton centered on 6th and Cedar Sts.
+        city: Clayton
+        county: Union
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -103.17657733264654
+        - 36.4502176365528
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000269.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000269.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000269
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ace7e7bb-7156-4ac8-926f-3adc92dfcae4
+          version: 3
+          score: 56.0
+          distM: 14.0
+          areaM2: 2289.8
+          height: 7.044260501861572
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -103.1769517
+          - 36.4500212
+        - gers: c5a04873-0a52-4e9f-ad67-c22b6ceeefd0
+          version: 3
+          score: 43.5
+          distM: 26.5
+          areaM2: 321.0
+          height: 5.478701114654541
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -103.1766933
+          - 36.450573
+        - gers: 823f2953-6d3f-428b-857e-1ac9dc77db9b
+          version: 2
+          score: 41.2
+          distM: 28.8
+          areaM2: 495.5
+          height: 8.037333488464355
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -103.1769438
+          - 36.4504928
+        - gers: 52316425-b510-472f-897c-3b6c63b1d0be
+          version: 4
+          score: 30.0
+          distM: 102.9
+          areaM2: 331.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -103.1766837
+          - 36.4490579
+        - gers: 14e16aaf-475b-4a7c-aa23-d300415ddb97
+          version: 3
+          score: 30.0
+          distM: 51.8
+          areaM2: 281.1
+          height: 5.675267219543457
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -103.1768303
+          - 36.44964
+      review: null
