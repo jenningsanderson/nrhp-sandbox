@@ -11,9 +11,7 @@ held_reason: "below judge pass bar (mean 3.5, verdict HELD); ships with quality 
   \ Building is modelled from the merged 6,125 m2 campus footprint: Grout Observatory and Community Bandshell\
   \ (named contributing resources) remain absent \u2014 honestly flagged rather than invented, but the\
   \ listed complex is incomplete and footprint fit stays below the pass bar."
-footprint_problem: 'merged campus footprint (6125m2: Copley + 1951 north wing + gym + 1958 east/south
-  wings in one polygon); Copley Building identified as westernmost 44m lobe and modelled only; observatory/bandshell
-  flagged not placed (stage 5: no separable lobe, small candidates unidentified and area-mismatched)'
+footprint_problem: too-big
 lon: -72.59004833513514
 lat: 44.56277487027027
 eave_height_m: 11.0

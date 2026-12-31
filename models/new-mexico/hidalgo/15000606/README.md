@@ -11,7 +11,7 @@ status: held
 held_reason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
   iteration continues; reassigned by exact name, NRHP point 278m offset; footprint
   includes wings beyond T core
-footprint_problem: merged
+footprint_problem: too-big
 lon: -108.714901278125
 lat: 32.349844465625
 eave_height_m: 8.2
