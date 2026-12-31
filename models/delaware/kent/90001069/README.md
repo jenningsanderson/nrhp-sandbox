@@ -30,7 +30,7 @@ anchor:
   - 38.9911143
 publishable: true
 held_reason: null
-footprint_problem: merged
+footprint_problem: none
 quality:
   verdict: PASS
   score: 3.5
