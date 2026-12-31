@@ -1,0 +1,937 @@
+schema: nrhp-county-index/v1
+state: wyoming
+county: Weston
+countySlug: weston
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-30 (State=WYOMING, deduped by ref)
+boundsEnvelopePlus1km:
+- -104.214999
+- 43.801334
+- -104.101362
+- 43.9645
+counts:
+  entries: 6
+  finished: 2
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 2
+models:
+  fd827add-04d5-4d84-bb7c-b1bfdf573f59:
+    gersId: fd827add-04d5-4d84-bb7c-b1bfdf573f59
+    nrhpRefs:
+    - 01000930
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Weston
+    countySlug: weston
+    alsoInCounties: []
+    overture: &id001
+    - gersId: fd827add-04d5-4d84-bb7c-b1bfdf573f59
+      version: 2
+    modelFile: 01000930/candidate.gltf
+    modelPath: models/wyoming/weston/01000930/candidate.gltf
+    bytes: 708725
+    sha256: f9c9d87aa5fbbe8b1cf14355b1474256a05e5ac9570127b33a58d42cbbf344ce
+    web:
+    - ref: 01000930
+      name: Weston County Courthouse
+      city: Newcastle
+      county: Weston
+      address: 1 West Main
+      lon: -104.20251810769231
+      lat: 43.85589882307693
+      gers: fd827add-04d5-4d84-bb7c-b1bfdf573f59
+      eave: 9.0
+      total: 15.9
+    anchor:
+      lon: -104.20251810769231
+      lat: 43.85589882307693
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000fa6761aaf40c5ac08541994693ed4540cda2c1b7fa0c5ac0054713398eed4540c82d41a1f90c5ac0a1a17f828bed4540a55afa86f80c5ac000ec376e8ced4540fed30d14f80c5ac0bfba2a508bed45408e38094af60c5ac0dcfbafce8ced45404da83baaf50c5ac01ec3633f8bed45407d602239f40c5ac0112917748ced45405987a3abf40c5ac0be9a4d918ded4540ee601ff8f30c5ac0cf8f75278eed45404df38e53f40c5ac087dd770c8fed45404895174ff30c5ac01cb1bbe58fed4540fa6761aaf40c5ac08541994693ed4540
+      bbox:
+      - -104.2028026
+      - 43.855812
+      - -104.2023504
+      - 43.856057
+    metadata:
+      nrhp:
+        ref: 01000930
+        name: Weston County Courthouse
+        resourceType: building
+        address: 1 West Main
+        city: Newcastle
+        county: Weston
+        state: WYOMING
+        certDate: 2001-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.20299916299996
+        - 43.857839123000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000930.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000930.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000930
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id001
+        chosen:
+          gers: fd827add-04d5-4d84-bb7c-b1bfdf573f59
+          version: 2
+          score: 25.0
+          distM: 203.1
+          areaM2: 533.8
+          height: 6.505372524261475
+          name: Weston County Courthouse
+          sources: &id002
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id003
+          - name-sim 1.00 'Weston County Courthouse'
+          centroid: &id004
+          - -104.2025572
+          - 43.85592
+        topCandidates:
+        - gers: 78920c5e-b16c-4830-846d-f3d600e74367
+          version: 3
+          score: 34.0
+          distM: 6.0
+          areaM2: 163.5
+          height: 4.8260498046875
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.0m
+          centroid:
+          - -104.2030082
+          - 43.8579899
+        - gers: c026a6bc-2ecf-44a2-9a03-3deee59e9293
+          version: 3
+          score: 33.6
+          distM: 6.4
+          areaM2: 148.0
+          height: 5.248748302459717
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.4m
+          centroid:
+          - -104.203177
+          - 43.857907
+        - gers: fd827add-04d5-4d84-bb7c-b1bfdf573f59
+          version: 2
+          score: 25.0
+          distM: 203.1
+          areaM2: 533.8
+          height: 6.505372524261475
+          name: Weston County Courthouse
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
+        - gers: 621d25e5-1e94-4d9a-9f65-0560b3199017
+          version: 3
+          score: 23.2
+          distM: 16.8
+          areaM2: 125.8
+          height: 5.6123576164245605
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.8m
+          centroid:
+          - -104.203295
+          - 43.8578392
+        - gers: 667bf2ac-5066-4ab9-9286-7c984393f406
+          version: 3
+          score: 18.8
+          distM: 21.2
+          areaM2: 85.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -104.2028022
+          - 43.8580409
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The flat roof still reads as a broad slab/lid overhanging the parapet rather than a roof set behind
+          it, and the cupola, though now genuinely domed and taller, remains squat and wide with boxy drum panels instead
+          of round-arched openings alternating with blind panels as Section 7 describes. The east secondary entrance also
+          overlaps an east-side window bay, and the memorial wing at 8.9 m is barely s
+        judgeRounds: 1
+    footprintProblem: none
+  unmatched-08001061:
+    gersId: null
+    nrhpRefs:
+    - 08001061
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Weston
+    countySlug: weston
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08001061
+      name: Newcastle Commercial District
+      city: Newcastle
+      county: Weston
+      address: Bounded by Burlington Northern Santa-Fe Railroad tracks and West Main St.
+      lon: -104.20239902799995
+      lat: 43.856187222000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08001061
+        name: Newcastle Commercial District
+        resourceType: district
+        address: Bounded by Burlington Northern Santa-Fe Railroad tracks and West Main St.
+        city: Newcastle
+        county: Weston
+        state: WYOMING
+        certDate: 2009-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 23
+        point:
+        - -104.20239902799995
+        - 43.856187222000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001061.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001061.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001061
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: fd827add-04d5-4d84-bb7c-b1bfdf573f59
+          version: 2
+          score: 25.3
+          distM: 14.7
+          areaM2: 533.8
+          height: 6.505372524261475
+          name: Weston County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.7m
+          centroid:
+          - -104.2025572
+          - 43.85592
+        - gers: 82810b7f-241b-4559-b155-7f1c47d29d8c
+          version: 3
+          score: 18.5
+          distM: 21.5
+          areaM2: 158.2
+          height: 5.665398120880127
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -104.2021645
+          - 43.8563815
+        - gers: 70296b10-bc21-4a37-8fdc-1c44c72900cf
+          version: 1
+          score: 15.0
+          distM: 105.7
+          areaM2: 300.3
+          height: null
+          name: Newcastle Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.60 'Newcastle Post Office'
+          centroid:
+          - -104.2027064
+          - 43.8551467
+        - gers: c4771503-b84f-43a8-b822-8be0b6e2cdce
+          version: 3
+          score: 10.2
+          distM: 29.8
+          areaM2: 277.2
+          height: 5.297929286956787
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.2022297
+          - 43.8565561
+        - gers: 49014694-df89-4207-8d2a-a50205f51558
+          version: 3
+          score: 6.4
+          distM: 33.6
+          areaM2: 512.7
+          height: 5.186499118804932
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.2028927
+          - 43.8564162
+      review: null
+  unmatched-69000198:
+    gersId: null
+    nrhpRefs:
+    - '69000198'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Weston
+    countySlug: weston
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '69000198'
+      name: Jenney Stockade Site
+      city: Newcastle
+      county: Weston
+      address: Off US 16
+      lon: -104.11336198199996
+      lat: 43.810333772000035
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '69000198'
+        name: Jenney Stockade Site
+        resourceType: site
+        address: Off US 16
+        city: Newcastle
+        county: Weston
+        state: WYOMING
+        certDate: 1969-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.11336198199996
+        - 43.810333772000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/69000198.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/69000198.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/69000198
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: c0e61d8c-f9ae-4948-81fb-7d60e2708445
+          version: 4
+          score: 30.8
+          distM: 9.2
+          areaM2: 270.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.2m
+          centroid:
+          - -104.1135265
+          - 43.8102245
+        - gers: 6cb780e9-bc63-4431-a0ec-612fae42a562
+          version: 1
+          score: 21.4
+          distM: 114.1
+          areaM2: 104.7
+          height: null
+          name: Jenney Stockade
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.86 'Jenney Stockade'
+          centroid:
+          - -104.1121577
+          - 43.8109704
+        - gers: a806a3c2-b70b-4e64-a025-5ac731dc98d9
+          version: 4
+          score: 14.0
+          distM: 26.0
+          areaM2: 620.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1138709
+          - 43.8105452
+        - gers: c335f87b-cc00-4d21-86e5-57643ad91271
+          version: 4
+          score: 0.0
+          distM: 236.0
+          areaM2: 58.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1125348
+          - 43.8082582
+        - gers: 3d83a1ef-0e8b-483d-8508-f22f63765fee
+          version: 4
+          score: 0.0
+          distM: 113.4
+          areaM2: 118.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1148434
+          - 43.8100119
+      review: null
+  58843799-0766-483b-8b27-9dd7d4ce4b00:
+    gersId: 58843799-0766-483b-8b27-9dd7d4ce4b00
+    nrhpRefs:
+    - '80004058'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80004058'
+    county: Weston
+    countySlug: weston
+    alsoInCounties: []
+    overture: &id005
+    - gersId: 58843799-0766-483b-8b27-9dd7d4ce4b00
+      version: 1
+    modelFile: 80004058/candidate.gltf
+    modelPath: models/wyoming/weston/80004058/candidate.gltf
+    bytes: 397963
+    sha256: 2a0f060d8de456b323a3316a38eaade04f53ae414cfc00ef4caf5a28c3820706
+    web:
+    - ref: '80004058'
+      name: Cambria Casino
+      city: Newcastle
+      county: Weston
+      address: N of Newcastle
+      lon: -104.19312876363637
+      lat: 43.95559523636364
+      gers: 58843799-0766-483b-8b27-9dd7d4ce4b00
+      eave: 6.2
+      total: 12.4
+    anchor:
+      lon: -104.19312876363637
+      lat: 43.95559523636364
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000002334dd465e0c5ac0ea132f055afa4540bd7ca136600c5ac06db0cb4b59fa4540e2b77c7f5e0c5ac090edc6cc4ffa45400c3ac6ba5d0c5ac0b9c8981650fa4540ad4ece505c0c5ac0c9f08e4248fa45402571fb8a5a0c5ac0cfdbd8ec48fa4540e955ae015b0c5ac09e93837e4bfa45406eb99ff8560c5ac0a3923a014dfa454014f8d4fb570c5ac06506859c52fa454054a7a89f5c0c5ac0ada415df50fa45402334dd465e0c5ac0ea132f055afa4540
+      bbox:
+      - -104.1933724
+      - 43.9553302
+      - -104.1928083
+      - 43.9558722
+    metadata:
+      nrhp:
+        ref: '80004058'
+        name: Cambria Casino
+        resourceType: building
+        address: N of Newcastle
+        city: Newcastle
+        county: Weston
+        state: WYOMING
+        certDate: 1980-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -104.19322023199999
+        - 43.955500363000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004058.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004058.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004058
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id005
+        chosen:
+          gers: 58843799-0766-483b-8b27-9dd7d4ce4b00
+          version: 1
+          score: 63.1
+          distM: 1.9
+          areaM2: 976.5
+          height: null
+          name: Cambria Casino
+          sources: &id006
+          - OpenStreetMap
+          evidence: &id007
+          - dist 1.9m
+          - name-sim 1.00 'Cambria Casino'
+          centroid: &id008
+          - -104.1931033
+          - 43.9555778
+        topCandidates:
+        - gers: 58843799-0766-483b-8b27-9dd7d4ce4b00
+          version: 1
+          score: 63.1
+          distM: 1.9
+          areaM2: 976.5
+          height: null
+          name: Cambria Casino
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
+        - gers: ce4aa63a-7964-4dc6-b659-5ad6d25caca7
+          version: 4
+          score: 18.7
+          distM: 21.3
+          areaM2: 119.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.3m
+          centroid:
+          - -104.192997
+          - 43.955703
+        - gers: 8fc476d6-7bc8-4709-9ead-b479d82bed35
+          version: 4
+          score: 0.0
+          distM: 225.1
+          areaM2: 63.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1915705
+          - 43.9538095
+        - gers: 1fe8b420-b8a2-44be-852e-193bb146c5ad
+          version: 4
+          score: 0.0
+          distM: 228.5
+          areaM2: 354.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.195664
+          - 43.9542319
+        - gers: afd7263b-0eb4-4cb3-adc5-be4488bee473
+          version: 4
+          score: 0.0
+          distM: 225.9
+          areaM2: 233.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1958468
+          - 43.9545135
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The tower is now exposed flanking the breezeway with conical cap and V, and the invented SW block
+          is gone, but the tower is a full round cylinder protruding well south rather than the semi-circular/apse-like towered
+          stairwell of Section 7 and the tower photo, wing contact is still about 8 m rather than the documented 16 ft, and
+          a continuous stucco-and-stud half-timber band is invented across the w
+        judgeRounds: 1
+    footprintProblem: too-big
+  70296b10-bc21-4a37-8fdc-1c44c72900cf:
+    gersId: 70296b10-bc21-4a37-8fdc-1c44c72900cf
+    nrhpRefs:
+    - '87000791'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Weston
+    countySlug: weston
+    alsoInCounties: []
+    overture: &id009
+    - gersId: 70296b10-bc21-4a37-8fdc-1c44c72900cf
+      version: 1
+    modelFile: 87000791/candidate.gltf
+    modelPath: models/wyoming/weston/87000791/candidate.gltf
+    bytes: 398208
+    sha256: ad7c20688c5d91a1c4bcb4ebc79b2a8b307735e40919cb922b1d0227afce6194
+    web:
+    - ref: '87000791'
+      name: US Post Office--Newcastle Main
+      city: Newcastle
+      county: Weston
+      address: W. Main St. and Sumner Ave.
+      lon: -104.2027064
+      lat: 43.8551467
+      gers: 70296b10-bc21-4a37-8fdc-1c44c72900cf
+      eave: 5.3
+      total: 6.1
+    anchor:
+      lon: -104.2027064
+      lat: 43.8551467
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005e521097f70c5ac016fc36c478ed4540cd295ceafb0c5ac0cab2165575ed4540f10577b1fa0c5ac031ccae2072ed4540822e2b5ef60c5ac07c15cf8f75ed45405e521097f70c5ac016fc36c478ed4540
+      bbox:
+      - -104.2028757
+      - 43.8550454
+      - -104.2025371
+      - 43.855248
+    metadata:
+      nrhp:
+        ref: '87000791'
+        name: US Post Office--Newcastle Main
+        resourceType: building
+        address: W. Main St. and Sumner Ave.
+        city: Newcastle
+        county: Weston
+        state: WYOMING
+        certDate: 1987-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.20269911699995
+        - 43.85514486400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000791.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000791.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000791
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id009
+        chosen:
+          gers: 70296b10-bc21-4a37-8fdc-1c44c72900cf
+          version: 1
+          score: 103.0
+          distM: 0.0
+          areaM2: 300.3
+          height: null
+          name: Newcastle Post Office
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.52 'Newcastle Post Office'
+          centroid: &id012
+          - -104.2027064
+          - 43.8551467
+        topCandidates:
+        - gers: 70296b10-bc21-4a37-8fdc-1c44c72900cf
+          version: 1
+          score: 103.0
+          distM: 0.0
+          areaM2: 300.3
+          height: null
+          name: Newcastle Post Office
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 3f99826d-d43a-4f0f-8c95-6b3a95150931
+          version: 3
+          score: 10.2
+          distM: 29.8
+          areaM2: 294.3
+          height: 5.021547794342041
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.202301
+          - 43.855246
+        - gers: b3ff2e84-4c5d-4082-b866-d031fb96bfc1
+          version: 3
+          score: 4.8
+          distM: 35.2
+          areaM2: 577.5
+          height: 5.257257461547852
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.202416
+          - 43.854706
+        - gers: d0419bed-1950-487e-86ea-8af8efab67b6
+          version: 1
+          score: 4.2
+          distM: 35.8
+          areaM2: 370.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.2030833
+          - 43.8547978
+        - gers: 4565f9dc-0095-4468-8d7e-3ab11fa63b8c
+          version: 3
+          score: 0.0
+          distM: 292.5
+          areaM2: 261.8
+          height: 6.631700038909912
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.2022507
+          - 43.8524032
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: 'The entry still reads as a single dark door panel: the double 10-light doors, 6-light transom
+          and inscribed ''Post Office'' lintel are not legibly modelled (the lintel field is a wall-coloured box on the entablature),
+          the brick-filled east side bay is not shown, and the rear loading vestibule remains a comparatively blank box. The
+          alternating brick battlements and limestone balustrades are, however,'
+        judgeRounds: 1
+    footprintProblem: none
+  2d8fd9dd-dc30-468b-9531-72cbb610ad81:
+    gersId: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
+    nrhpRefs:
+    - '94000680'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '94000680'
+    county: Weston
+    countySlug: weston
+    alsoInCounties: []
+    overture: &id013
+    - gersId: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
+      version: 2
+    modelFile: 94000680/candidate.gltf
+    modelPath: models/wyoming/weston/94000680/candidate.gltf
+    bytes: 272544
+    sha256: 51cabf22cc865bb40b135ea479bc780d9870819e870bcd73bf4e149f1ab70c63
+    web:
+    - ref: '94000680'
+      name: Wyoming Army National Guard Cavalry Stable
+      city: Newcastle
+      county: Weston
+      address: 401 Delaware St.
+      lon: -104.192930575
+      lat: 43.849703
+      gers: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
+      eave: 3.7
+      total: 7.4
+    anchor:
+      lon: -104.192930575
+      lat: 43.849703
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000384481e3570c5ac0bc0befcdcaec45406ddb41365a0c5ac0bc0befcdcaec454067a8401c5a0c5ac0d07f0f5ebbec4540f73deaaf570c5ac005099b4bbbec4540384481e3570c5ac0bc0befcdcaec4540
+      bbox:
+      - -104.1930061
+      - 43.8494658
+      - -104.192852
+      - 43.8499391
+    metadata:
+      nrhp:
+        ref: '94000680'
+        name: Wyoming Army National Guard Cavalry Stable
+        resourceType: building
+        address: 401 Delaware St.
+        city: Newcastle
+        county: Weston
+        state: WYOMING
+        certDate: 1994-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.19307357199995
+        - 43.84922473900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000680.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000680.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000680
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id013
+        chosen:
+          gers: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
+          version: 2
+          score: 12.3
+          distM: 27.7
+          areaM2: 610.6
+          height: 4.760091304779053
+          name: Anna Miller Museum
+          sources: &id014
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id015 []
+          centroid: &id016
+          - -104.1929305
+          - 43.8497014
+        topCandidates:
+        - gers: 1461c782-1612-4b00-9fdd-7f2e63ecad29
+          version: 3
+          score: 14.6
+          distM: 25.4
+          areaM2: 515.9
+          height: 3.5666637420654297
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1925638
+          - 43.8490956
+        - gers: 2d8fd9dd-dc30-468b-9531-72cbb610ad81
+          version: 2
+          score: 12.3
+          distM: 27.7
+          areaM2: 610.6
+          height: 4.760091304779053
+          name: Anna Miller Museum
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
+        - gers: 8bfb5486-ecff-4e8e-80cd-4f9aa6e36404
+          version: 3
+          score: 0.0
+          distM: 285.0
+          areaM2: 246.8
+          height: 3.4115991592407227
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.191688
+          - 43.8467415
+        - gers: 7e99c46f-c123-4123-bae2-67958ce7be69
+          version: 3
+          score: 0.0
+          distM: 246.6
+          areaM2: 158.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.19286
+          - 43.8469012
+        - gers: 7dca7d35-e1f1-4dfc-be5e-1107cb076d07
+          version: 2
+          score: 0.0
+          distM: 248.7
+          areaM2: 361.8
+          height: 3.0721118450164795
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.1922986
+          - 43.8469044
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'Materials remain the weak point: the generic stone texture does not read as rock-faced native
+          sandstone ashlar laid in courses — the building''s defining material in Section 7 and the south-front photo — and
+          the documented green exposed eaves on the stable are modelled with the brown accent material, not green. The stepped
+          south parapet is now present but its raised centre (7.4 m vs 6.55 m sides) e'
+        judgeRounds: 1
+    footprintProblem: none

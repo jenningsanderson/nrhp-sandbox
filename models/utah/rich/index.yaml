@@ -1,0 +1,355 @@
+schema: nrhp-county-index/v1
+state: utah
+county: Rich
+countySlug: rich
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=UTAH, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -111.198731
+- 41.512966
+- -111.149551
+- 41.675157
+counts:
+  entries: 2
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  ec24c179-096d-453a-96de-0a7136fe39ad:
+    gersId: ec24c179-096d-453a-96de-0a7136fe39ad
+    nrhpRefs:
+    - 00001586
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 00001586
+    county: Rich
+    countySlug: rich
+    alsoInCounties: []
+    overture:
+    - gersId: ec24c179-096d-453a-96de-0a7136fe39ad
+      version: 5
+    footprintProblem: none
+    modelFile: 00001586/candidate.gltf
+    modelPath: models/utah/rich/00001586/candidate.gltf
+    bytes: 180337
+    sha256: b2dda50168b5dadf9683a8b3786d591f7fbd2ac20c6d208d4287cc17fe36bb17
+    web:
+    - ref: 00001586
+      name: Woodruff Stake House
+      city: Woodruff
+      county: Rich
+      address: 50 South Main
+      lon: -111.16259818750001
+      lat: 41.522900199999995
+      gers: ec24c179-096d-453a-96de-0a7136fe39ad
+      eave: 6.0
+      total: 8.2
+    anchor:
+      lon: -111.16259818750001
+      lat: 41.522900199999995
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000005a6d591968ca5bc039fa4e82edc244405a6d591968ca5bc0ce77a686ecc24440d130c6d166ca5bc0ce77a686ecc244409c9031d266ca5bc0d8898164f0c244405a6d591968ca5bc0d8898164f0c244405a6d591968ca5bc0eb28bd25efc2444024f83a0469ca5bc0eb28bd25efc2444024f83a0469ca5bc039fa4e82edc244405a6d591968ca5bc039fa4e82edc24440
+      bbox:
+      - -111.1626597
+      - 41.5228432
+      - -111.1625256
+      - 41.5229612
+    metadata:
+      nrhp:
+        ref: 00001586
+        name: Woodruff Stake House
+        resourceType: building
+        address: 50 South Main
+        city: Woodruff
+        county: Rich
+        state: UTAH
+        certDate: 2000-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -111.16255085399996
+        - 41.522965749000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001586.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001586.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001586
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ec24c179-096d-453a-96de-0a7136fe39ad
+          version: 5
+          score: 39.5
+          distM: 0.5
+          areaM2: 110.6
+          height: null
+          name: null
+          sources: &id001
+          - Esri Community Maps
+          evidence: &id002
+          - dist 0.5m
+          centroid: &id003
+          - -111.1625803
+          - 41.5229013
+        topCandidates:
+        - gers: ec24c179-096d-453a-96de-0a7136fe39ad
+          version: 5
+          score: 39.5
+          distM: 0.5
+          areaM2: 110.6
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9c4769ba-90c8-467f-962c-f5fe778393fc
+          version: 4
+          score: 24.6
+          distM: 15.4
+          areaM2: 233.0
+          height: 3.328810691833496
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.4m
+          centroid:
+          - -111.1623636
+          - 41.5231316
+        - gers: 973ece8b-61b6-4064-ac9c-8342182ee097
+          version: 4
+          score: 0.0
+          distM: 65.1
+          areaM2: 165.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.1619237
+          - 41.5232062
+        - gers: c2834ae0-3c5b-4840-a6ac-d29c9a382afc
+          version: 1
+          score: 0.0
+          distM: 75.6
+          areaM2: 123.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.163284
+          - 41.522717
+        - gers: 9d667da9-e916-4916-b0f5-73ea80644ca6
+          version: 2
+          score: 0.0
+          distM: 82.0
+          areaM2: 200.6
+          height: 3.3142716884613037
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.1633603
+          - 41.5230855
+      review:
+        sculptorAgent: 4db575ac-72b4-4122-8494-ece9b501b9cc
+        judgeAgent: 3ce1d090-5912-43c7-a62d-9062ae5187c6
+        fixAgent: 5ea022d2-950c-47c7-912f-3b7d937a6363
+        rejudgeAgent: 4806bbdd-5b9c-4c6d-8576-eda7abeefdc9
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'Temple-form symmetry is still not readable in render: central gable section and flanking wings
+          merge into one long brick block, mirrored wing door/window bays are sparse/sharded, and rear porch canopy reads
+          as an unrelated awning.'
+        judgeRounds: 2
+  3648ceee-42ea-4c2c-8c8d-94d69d15a0e6:
+    gersId: 3648ceee-42ea-4c2c-8c8d-94d69d15a0e6
+    nrhpRefs:
+    - '86000724'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.0, verdict HELD); ships with quality noted, iteration continues; identity assumptive/provisional
+      — see README match decision
+    heldRefs:
+    - '86000724'
+    county: Rich
+    countySlug: rich
+    alsoInCounties: []
+    overture:
+    - gersId: 3648ceee-42ea-4c2c-8c8d-94d69d15a0e6
+      version: 4
+    footprintProblem: merged
+    modelFile: 86000724/candidate.gltf
+    modelPath: models/utah/rich/86000724/candidate.gltf
+    bytes: 322612
+    sha256: 1ec498d26b3ad08daad9d8104d09483e076308709c4af3a97529b46ab03e4aba
+    web:
+    - ref: '86000724'
+      name: Randolph Tabernacle
+      city: Randolph
+      county: Rich
+      address: Off UT 16
+      lon: -111.1855847882353
+      lat: 41.665104299999996
+      gers: 3648ceee-42ea-4c2c-8c8d-94d69d15a0e6
+      eave: 7.0
+      total: 16.5
+    anchor:
+      lon: -111.1855847882353
+      lat: 41.665104299999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000120000009b9b25b7dccb5bc04f5c8e5720d54440782403e5dbcb5bc0ba9cb75620d544401805c1e3dbcb5bc012f6ed2422d54440305bfcb7dccb5bc03c759b2622d5444006dc4eb6dccb5bc08eaf3db324d54440fe68931ee1cb5bc035acf3b924d5444093286a1fe1cb5bc0a0aa9dbc23d54440bc033c69e1cb5bc0a0aa9dbc23d54440f715b545e3cb5bc0356a74bd23d544406256de44e3cb5bc009ed8b3a29d54440cbc97a20e8cb5bc09eac623b29d544402ae9bc21e8cb5bc0625d26d41dd54440a4761ac4e2cb5bc038de78d21dd54440d916afc3e2cb5bc01478279f1ed5444058fc4bf7dfcb5bc0eaf8799d1ed544408d9ce0f6dfcb5bc0312f76b11fd544409b9b25b7dccb5bc073f0f1ae1fd544409b9b25b7dccb5bc04f5c8e5720d54440
+      bbox:
+      - -111.1860432
+      - 41.6649726
+      - -111.185296
+      - 41.6653208
+    metadata:
+      nrhp:
+        ref: '86000724'
+        name: Randolph Tabernacle
+        resourceType: building
+        address: Off UT 16
+        city: Randolph
+        county: Rich
+        state: UTAH
+        certDate: 1986-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.18573139699998
+        - 41.66515737800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000724.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000724.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000724
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity assumptive/provisional — see README match decision
+        chosen:
+          gers: 3648ceee-42ea-4c2c-8c8d-94d69d15a0e6
+          version: 4
+          score: 64.5
+          distM: 0.5
+          areaM2: 1569.8
+          height: 4.98467493057251
+          name: Randolph Tabernacle
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.5m
+          - name-sim 1.00 'Randolph Tabernacle'
+          centroid: &id006
+          - -111.1857549
+          - 41.6651247
+        topCandidates:
+        - gers: 3648ceee-42ea-4c2c-8c8d-94d69d15a0e6
+          version: 4
+          score: 64.5
+          distM: 0.5
+          areaM2: 1569.8
+          height: 4.98467493057251
+          name: Randolph Tabernacle
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 2e6a01b2-248e-4a2d-a848-f7f9e68738be
+          version: 1
+          score: 0.0
+          distM: 75.5
+          areaM2: 88.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -111.186456
+          - 41.6652839
+        - gers: 668f2faf-3c77-4bdc-ba12-6470b04af20f
+          version: 5
+          score: 0.0
+          distM: 67.4
+          areaM2: 499.7
+          height: 3.3118855953216553
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.1853157
+          - 41.6658163
+        - gers: b6d49717-437d-4032-a0a0-815f39051e4d
+          version: 5
+          score: 0.0
+          distM: 80.0
+          areaM2: 220.7
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -111.1862054
+          - 41.6658275
+        - gers: d44710b0-b8e0-44df-a34a-c00e24aca1b0
+          version: 1
+          score: 0.0
+          distM: 78.4
+          areaM2: 181.1
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -111.1853282
+          - 41.6644667
+      review:
+        sculptorAgent: 4db575ac-72b4-4122-8494-ece9b501b9cc
+        judgeAgent: 3ce1d090-5912-43c7-a62d-9062ae5187c6
+        fixAgent: 5ea022d2-950c-47c7-912f-3b7d937a6363
+        rejudgeAgent: 4806bbdd-5b9c-4c6d-8576-eda7abeefdc9
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 1.0
+        mean: 2.0
+        verdict: HELD
+        largestDiscrepancy: Merged-complex addition still dominates as a huge low flat-roofed slab in the foreground; the
+          chapel tower with bell-cast/domed cap is tiny and buried, and buttressed round-arch bays do not read at true 50x120
+          ft scale.
+        judgeRounds: 2

@@ -1,0 +1,156 @@
+schema: nrhp-county-index/v1
+state: nevada
+county: Esmeralda
+countySlug: esmeralda
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEVADA, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -117.248132
+- 37.698986
+- -117.222132
+- 37.718986
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-82003213:
+    gersId: null
+    nrhpRefs:
+    - '82003213'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Esmeralda
+    countySlug: esmeralda
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82003213'
+      name: Goldfield Historic District
+      city: Goldfield
+      county: Esmeralda
+      address: Roughly bounded by 5th St., Miner, Spring, Crystal and Elliott Aves.
+      lon: -117.23513242799999
+      lat: 37.70898555400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82003213'
+        name: Goldfield Historic District
+        resourceType: district
+        address: Roughly bounded by 5th St., Miner, Spring, Crystal and Elliott Aves.
+        city: Goldfield
+        county: Esmeralda
+        state: NEVADA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 106
+        point:
+        - -117.23513242799999
+        - 37.70898555400004
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003213.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003213.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003213
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e7779b6c-e793-4d68-817a-dae940ed9239
+          version: 3
+          score: 120.0
+          distM: 0.0
+          areaM2: 700.0
+          height: 4.399755954742432
+          name: John S. Cook Bank Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -117.2350593
+          - 37.7090232
+        - gers: 707535e7-0ec5-4a07-9972-5a29383e16d4
+          version: 2
+          score: 53.0
+          distM: 17.0
+          areaM2: 50.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -117.2349301
+          - 37.7089054
+        - gers: 7a5c9485-c41c-4da5-ac43-8806fbe41157
+          version: 1
+          score: 47.6
+          distM: 225.3
+          areaM2: 133.0
+          height: null
+          name: Goldfield Visitor Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.71 'Goldfield Visitor Center'
+          centroid:
+          - -117.2377105
+          - 37.7094223
+        - gers: 7efad278-01b2-484b-85c1-a7775151b2ae
+          version: 3
+          score: 44.3
+          distM: 83.4
+          areaM2: 1762.9
+          height: 7.967536926269531
+          name: Goldfield Hotel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.57 'Goldfield Hotel'
+          centroid:
+          - -117.2356105
+          - 37.7080207
+        - gers: 7af30e45-824f-4510-9614-929fb545aa75
+          version: 2
+          score: 43.9
+          distM: 342.6
+          areaM2: 40.5
+          height: null
+          name: Goldfield's First Jailhouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.56 'Goldfield's First Jailhouse'
+          centroid:
+          - -117.2387445
+          - 37.7077345
+      review: null

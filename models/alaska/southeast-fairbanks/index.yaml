@@ -1,0 +1,1141 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Southeast Fairbanks
+countySlug: southeast-fairbanks
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS 2026-12-30 (alaska-matches.json tranche C); bounds from NRHP points +1km
+boundsEnvelopePlus1km:
+- -145.879407
+- 62.695928
+- -141.192961
+- 64.798636
+counts:
+  entries: 11
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 8
+  publishableRefs: 0
+models:
+  b6a262bb-0e07-4da5-829d-61b0172e85ec:
+    gersId: b6a262bb-0e07-4da5-829d-61b0172e85ec
+    nrhpRefs:
+    - '01000021'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-small'
+    heldRefs:
+    - '01000021'
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: 01000021/candidate.gltf
+    modelPath: models/alaska/southeast-fairbanks/01000021/candidate.gltf
+    bytes: 75271
+    sha256: 82894983df4e67994ca8cb98cf085f05ae00cd15c880170f5cc32d1ad6f6208c
+    web:
+    - ref: '01000021'
+      name: Rapids Roadhouse
+      city: Delta
+      county: Southeast Fairbanks
+      address: Mile 227.4 Richardson Hwy.
+      lon: -145.858689875
+      lat: 63.529428949999996
+      gers: b6a262bb-0e07-4da5-829d-61b0172e85ec
+      eave: 5.6
+      total: 7.8
+    anchor:
+      lon: -145.858689875
+      lat: 63.529428949999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d90b60257a3b62c0bd7383fcc7c34f40c45e28607b3b62c0bee94c90c7c34f401b6e1ba17a3b62c0805a56abc0c34f404b6b1d66793b62c07fe48c17c1c34f40d90b60257a3b62c0bd7383fcc7c34f40
+      bbox:
+      - -145.85882568359375
+      - 63.52931594848633
+      - -145.8585662841797
+      - 63.529541015625
+    footprintProblem: too-small
+    overture:
+    - gersId: b6a262bb-0e07-4da5-829d-61b0172e85ec
+      version: 1
+    metadata:
+      nrhp:
+        ref: '01000021'
+        name: Rapids Roadhouse
+        resourceType: building
+        address: Mile 227.4 Richardson Hwy.
+        city: Delta
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 2001-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -145.85892100799998
+        - 63.529431687000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000021.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000021.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000021
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest footprint
+        chosen:
+          gers: b6a262bb-0e07-4da5-829d-61b0172e85ec
+          version: 1
+          score: 32.6
+          distM: 7.4
+          areaM2: 181.6
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 7.4m
+          centroid: &id003
+          - -145.8586899
+          - 63.5294289
+        topCandidates:
+        - gers: b6a262bb-0e07-4da5-829d-61b0172e85ec
+          version: 1
+          score: 32.6
+          distM: 7.4
+          areaM2: 181.6
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 71a8645a-5972-47fd-a8ea-a851b48c88e5
+          version: 1
+          score: 0.0
+          distM: 86.1
+          areaM2: 322.8
+          height: null
+          name: Lodge at Black Rapids
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -145.857076
+          - 63.5294663
+        - gers: 66f14fb3-ce10-4b3a-a1b3-f22276219420
+          version: 1
+          score: 0.0
+          distM: 73.0
+          areaM2: 49.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -145.8577726
+          - 63.5299079
+        - gers: 41381f26-6b66-43dc-bffc-f86832fc6dbe
+          version: 1
+          score: 0.0
+          distM: 59.7
+          areaM2: 125.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -145.8586687
+          - 63.530003
+        decision: 'Nearest candidate b6a262bb, 7.4 m from NRHP point, 181.6 m2, score 32.6, accepted assumptively
+          (<=25 m rule, flagged). Its 23.7 x 7.6 m N-S rectangle is shorter than the documented ~120 ft
+          (36.6 m) L-shaped roadhouse, so footprintProblem=too-small: it captures the long leg / original
+          block, not the full L. Lodge at Black Rapids (86 m E) rejected as the separate 1950s complex.'
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Verify siting of the overhanging range against imagery/parcel evidence, or
+          obtain a footprint that contains the full L; anchor remains unverified.
+        judgeRounds: 2
+  unmatched-01001053:
+    gersId: null
+    nrhpRefs:
+    - '01001053'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01001053'
+      name: Chicken Historic District
+      city: Eagle
+      county: Southeast Fairbanks
+      address: Mi. 66.5 Taylor Hwy.
+      lon: -141.9337104272424
+      lat: 64.07579569211889
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: one-of-several
+    overture: []
+    metadata:
+      nrhp:
+        ref: '01001053'
+        name: Chicken Historic District
+        resourceType: district
+        address: Mi. 66.5 Taylor Hwy.
+        city: Eagle
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 2001-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 15
+        point:
+        - -141.9337104272424
+        - 64.07579569211889
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001053.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001053.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001053
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: c6284405-1495-4c64-a4c0-eda84be635ae
+          version: 1
+          score: 30.0
+          distM: 214.3
+          areaM2: 35.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -141.9351539
+          - 64.0739549
+        - gers: 00724a73-1b0b-42a1-8734-93ed7744c3c6
+          version: 1
+          score: 30.0
+          distM: 232.4
+          areaM2: 92.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -141.9362178
+          - 64.0739837
+        - gers: 28cf67cb-8def-4978-ab77-4384f6e54ea9
+          version: 1
+          score: 30.0
+          distM: 209.5
+          areaM2: 104.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -141.9357251
+          - 64.0740771
+        - gers: 2da3a2ee-5b5c-4961-ad8d-c11a0c5aa1ee
+          version: 1
+          score: 30.0
+          distM: 222.8
+          areaM2: 21.2
+          height: null
+          name: Dredge Keeper's Cabin
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -141.9361564
+          - 64.0740801
+        - gers: 2330aad4-8bc6-423f-9180-be9e4a5a7473
+          version: 1
+          score: 30.0
+          distM: 192.2
+          areaM2: 13.1
+          height: null
+          name: F.E. Co. Machine Shop
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -141.9350593
+          - 64.0741544
+      review: null
+  unmatched-04001569:
+    gersId: null
+    nrhpRefs:
+    - 04001569
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04001569
+      name: Slana Roadhouse
+      city: Slana
+      county: Southeast Fairbanks
+      address: Mile 1, Nebesna Rd.
+      lon: -143.962997869
+      lat: 62.70492832200006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: one-of-several
+    overture: []
+    metadata:
+      nrhp:
+        ref: 04001569
+        name: Slana Roadhouse
+        resourceType: district
+        address: Mile 1, Nebesna Rd.
+        city: Slana
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 2005-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -143.962997869
+        - 62.70492832200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001569.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001569.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001569
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 60dc6aa3-a1be-4f79-b505-38e23e995e09
+          version: 1
+          score: 25.3
+          distM: 39.7
+          areaM2: 126.9
+          height: null
+          name: Slana Roadhouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 1.00 'Slana Roadhouse'
+          centroid:
+          - -143.9637901
+          - 62.7051513
+        - gers: ac129920-465d-4ff1-8242-cc499eeed0ef
+          version: 1
+          score: 14.8
+          distM: 223.1
+          areaM2: 768.8
+          height: null
+          name: Slana School
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.59 'Slana School'
+          centroid:
+          - -143.958313
+          - 62.7051029
+      review: null
+  unmatched-06000435:
+    gersId: null
+    nrhpRefs:
+    - '06000435'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '06000435'
+      name: F.E. Company Dredge No. 4
+      city: Chicken
+      county: Southeast Fairbanks
+      address: 0.25 mi. Chicken Airport Rd., mi. 66.4 Taylor Hwy
+      lon: -141.93971373099998
+      lat: 64.07310462900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '06000435'
+        name: F.E. Company Dredge No. 4
+        resourceType: structure
+        address: 0.25 mi. Chicken Airport Rd., mi. 66.4 Taylor Hwy
+        city: Chicken
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 2006-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -141.93971373099998
+        - 64.07310462900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000435.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000435.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000435
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: ec964453-b2e0-46b1-a6b8-ea7c371954f4
+          version: 1
+          score: 14.4
+          distM: 225.5
+          areaM2: 41.3
+          height: null
+          name: F.E. Co. Manager's House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'F.E. Co. Manager's House'
+          centroid:
+          - -141.936185
+          - 64.0744751
+        - gers: 2330aad4-8bc6-423f-9180-be9e4a5a7473
+          version: 1
+          score: 14.3
+          distM: 252.8
+          areaM2: 13.1
+          height: null
+          name: F.E. Co. Machine Shop
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'F.E. Co. Machine Shop'
+          centroid:
+          - -141.9350593
+          - 64.0741544
+        - gers: 0503126d-0ef7-4595-87f5-9f50a372c20a
+          version: 1
+          score: 13.1
+          distM: 272.2
+          areaM2: 62.8
+          height: null
+          name: F.E. Co. Storage Shop
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'F.E. Co. Storage Shop'
+          centroid:
+          - -141.9349159
+          - 64.0744393
+        - gers: dbd42674-d6a4-479c-b239-b5db366e4ac6
+          version: 1
+          score: 0.0
+          distM: 297.6
+          areaM2: 81.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -141.9375776
+          - 64.0705524
+        - gers: 76e9773f-9fe6-46b8-b4f4-fa90fdb99324
+          version: 2
+          score: 0.0
+          distM: 285.8
+          areaM2: 74.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -141.9382915
+          - 64.0705598
+      review: null
+  unmatched-13000543:
+    gersId: null
+    nrhpRefs:
+    - '13000543'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000543'
+      name: Alaska--Canada Military Highway (Segment)
+      city: Delta Junction
+      county: Southeast Fairbanks
+      address: W. of Alaska Hwy., approx. 37 mi. SE. of Delta Junction
+      lon: -144.69045843245817
+      lat: 63.7339900194917
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '13000543'
+        name: Alaska--Canada Military Highway (Segment)
+        resourceType: structure
+        address: W. of Alaska Hwy., approx. 37 mi. SE. of Delta Junction
+        city: Delta Junction
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 2013-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -144.69045843245817
+        - 63.7339900194917
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000543.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000543.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000543
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-70000919:
+    gersId: null
+    nrhpRefs:
+    - '70000919'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000919'
+      name: Fort Egbert
+      city: Eagle
+      county: Southeast Fairbanks
+      address: Mile 0, Taylor Hwy.
+      lon: -141.2134473749385
+      lat: 64.78963614750468
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '70000919'
+        name: Fort Egbert
+        resourceType: site
+        address: Mile 0, Taylor Hwy.
+        city: Eagle
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 1970-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 100
+        point:
+        - -141.2134473749385
+        - 64.78963614750468
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000919.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000919.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000919
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-75002161:
+    gersId: null
+    nrhpRefs:
+    - '75002161'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75002161'
+      name: Kink, The
+      city: Fairbanks
+      county: Southeast Fairbanks
+      address: E of Fairbanks, part of N fork of Fortymile River
+      lon: -142.0402210680356
+      lat: 64.38643795361757
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '75002161'
+        name: Kink, The
+        resourceType: site
+        address: E of Fairbanks, part of N fork of Fortymile River
+        city: Fairbanks
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 1975-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -142.0402210680356
+        - 64.38643795361757
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75002161.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75002161.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75002161
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  730a01e2-0320-4b63-bcdf-e397a3207ec5:
+    gersId: 730a01e2-0320-4b63-bcdf-e397a3207ec5
+    nrhpRefs:
+    - '76000364'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    heldRefs:
+    - '76000364'
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: 76000364/candidate.gltf
+    modelPath: models/alaska/southeast-fairbanks/76000364/candidate.gltf
+    bytes: 112064
+    sha256: 867898dd979e42eef1d71d16af75ca6a3a0160227e7f31a1df1d7de4770f0301
+    web:
+    - ref: '76000364'
+      name: Rika's Landing Roadhouse
+      city: Big Delta
+      county: Southeast Fairbanks
+      address: Mile 252, Richardson Hwy.
+      lon: -145.84093062857144
+      lat: 64.15518664285715
+      gers: 730a01e2-0320-4b63-bcdf-e397a3207ec5
+      eave: 6.0
+      total: 10.2
+    anchor:
+      lon: -145.84093062857144
+      lat: 64.15518664285715
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000080000002d98f8a3e83a62c01a4e999bef09504094f2ff4fea3a62c0de324c12f0095040a235502aeb3a62c02d1e83baed095040d09a1f7fe93a62c033993b44ed095040a7913b11e93a62c0b6a2cd71ee0950406635b808e73a62c0b6ea84e1ed0950409c4b169ce63a62c0e5f5bb0bef0950402d98f8a3e83a62c01a4e999bef095040
+      bbox:
+      - -145.84121704101562
+      - 64.15510559082031
+      - -145.84063720703125
+      - 64.15528106689453
+    footprintProblem: too-big
+    overture:
+    - gersId: 730a01e2-0320-4b63-bcdf-e397a3207ec5
+      version: 1
+    metadata:
+      nrhp:
+        ref: '76000364'
+        name: Rika's Landing Roadhouse
+        resourceType: building
+        address: Mile 252, Richardson Hwy.
+        city: Big Delta
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 1976-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -145.84074614199997
+        - 64.15541458800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000364.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000364.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000364
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident name match
+        chosen:
+          gers: 730a01e2-0320-4b63-bcdf-e397a3207ec5
+          version: 1
+          score: 45.2
+          distM: 19.8
+          areaM2: 279.1
+          height: null
+          name: Rika's Landing Roadhouse
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 19.8m
+          - name-sim 1.00 'Rika's Landing Roadhouse'
+          centroid: &id006
+          - -145.8409577
+          - 64.1551939
+        topCandidates:
+        - gers: 730a01e2-0320-4b63-bcdf-e397a3207ec5
+          version: 1
+          score: 45.2
+          distM: 19.8
+          areaM2: 279.1
+          height: null
+          name: Rika's Landing Roadhouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        decision: Candidate 730a01e2 named 'Rika's Landing Roadhouse' in Overture/OSM, 19.8 m from NRHP
+          point, score 45.2, accepted. L-shaped 279.1 m2 footprint (27.7 x 19.3 m) is larger than the
+          documented 40 x 75 ft L, so footprintProblem=too-big; model follows the footprint L at reduced
+          wing depths. Same GERS appears inside Big Delta Historic District polygon (district entry unmatched,
+          not duplicated).
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Pin exact siting within the oversize polygon from imagery; a further openings/materials
+          refinement round could lift the mean over the pass bar.
+        judgeRounds: 2
+  unmatched-79003756:
+    gersId: null
+    nrhpRefs:
+    - '79003756'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79003756'
+      name: Sullivan Roadhouse
+      city: Delta Junction
+      county: Southeast Fairbanks
+      address: Mile 266, Richardson Hwy.
+      lon: -145.73093429699998
+      lat: 64.03494979900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '79003756'
+        name: Sullivan Roadhouse
+        resourceType: site
+        address: Mile 266, Richardson Hwy.
+        city: Delta Junction
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 1979-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -145.73093429699998
+        - 64.03494979900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003756.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003756.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003756
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: c1976996-6477-4d85-85f6-112119e368a0
+          version: 1
+          score: 33.3
+          distM: 6.7
+          areaM2: 267.5
+          height: null
+          name: Buffalo Drive - In
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.7m
+          centroid:
+          - -145.7308922
+          - 64.0350956
+        - gers: a3e03233-ffe7-4f15-8e22-17ab4b792c1a
+          version: 1
+          score: 24.2
+          distM: 15.8
+          areaM2: 993.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -145.7304331
+          - 64.0347178
+        - gers: 56daee84-5181-474b-b308-0c8fc5bc6164
+          version: 1
+          score: 20.5
+          distM: 60.3
+          areaM2: 193.9
+          height: null
+          name: Sullivan Road House Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.82 'Sullivan Road House Museum'
+          centroid:
+          - -145.7308939
+          - 64.0356019
+        - gers: b238d327-c032-45dc-8dea-335f0ac3cbb0
+          version: 1
+          score: 0.0
+          distM: 283.0
+          areaM2: 1734.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -145.7336821
+          - 64.0322824
+        - gers: 092ef69a-354b-4e18-aa74-ce2995d53ab6
+          version: 1
+          score: 0.0
+          distM: 280.8
+          areaM2: 269.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -145.7295025
+          - 64.0324235
+      review: null
+  b24931dc-498c-4836-906d-875cd91bb0d6:
+    gersId: b24931dc-498c-4836-906d-875cd91bb0d6
+    nrhpRefs:
+    - '80004576'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: unsure-match'
+    heldRefs:
+    - '80004576'
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: 80004576/candidate.gltf
+    modelPath: models/alaska/southeast-fairbanks/80004576/candidate.gltf
+    bytes: 101872
+    sha256: f28b360453c02b3d32ebe1ddcc422de3a5e14c37ec91b3c9a98884c9cae5e32d
+    web:
+    - ref: '80004576'
+      name: Steele Creek Roadhouse
+      city: Eagle
+      county: Southeast Fairbanks
+      address: Fortymile River
+      lon: -141.286197575
+      lat: 64.27090945
+      gers: b24931dc-498c-4836-906d-875cd91bb0d6
+      eave: 5.4
+      total: 7.6
+    anchor:
+      lon: -141.286197575
+      lat: 64.27090945
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c4060b2729a961c0f7990ef8571150409ab2d30f2aa961c06e15c44057115040bc557ce827a961c0bd5c1f3155115040cb59e9ff26a961c045e169e855115040c4060b2729a961c0f7990ef857115040
+      bbox:
+      - -141.28640747070312
+      - 64.27082061767578
+      - -141.28599548339844
+      - 64.27099609375
+    footprintProblem: unsure-match
+    overture:
+    - gersId: b24931dc-498c-4836-906d-875cd91bb0d6
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80004576'
+        name: Steele Creek Roadhouse
+        resourceType: building
+        address: Fortymile River
+        city: Eagle
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -141.28650758199996
+        - 64.27052715600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004576.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004576.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004576
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest footprint (remote, point imprecise)
+        chosen:
+          gers: b24931dc-498c-4836-906d-875cd91bb0d6
+          version: 1
+          score: 1.9
+          distM: 38.1
+          areaM2: 137.3
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008 []
+          centroid: &id009
+          - -141.2861976
+          - 64.2709095
+        topCandidates:
+        - gers: b24931dc-498c-4836-906d-875cd91bb0d6
+          version: 1
+          score: 1.9
+          distM: 38.1
+          areaM2: 137.3
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 0a532f3d-f948-47b0-aca4-783624739070
+          version: 1
+          score: 0.0
+          distM: 67.3
+          areaM2: 82.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -141.2871139
+          - 64.2711252
+        - gers: 108dc704-a4ae-4a0e-8e81-ccc39574112d
+          version: 1
+          score: 0.0
+          distM: 65.3
+          areaM2: 53.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -141.286603
+          - 64.2711599
+        decision: Nearest candidate b24931dc, 38.1 m from NRHP point, 137.3 m2, 18.9 x 7.2 m. Beyond the
+          25 m assumptive rule, but size converges with the documented 50 x 25 ft two-story log roadhouse
+          plus 15 ft west first-story continuation (~65 ft overall) at a remote river-mouth site with
+          an imprecise locator point; accepted flagged unsure-match. Other candidates are smaller cabins
+          53-67 m away (the three other log cabins in the text).
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Independently verify identity/position on the riverbank flat (imagery) to
+          clear unsure-match; then re-seat additions within a correct footprint.
+        judgeRounds: 2
+  unmatched-91000252:
+    gersId: null
+    nrhpRefs:
+    - '91000252'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Southeast Fairbanks
+    countySlug: southeast-fairbanks
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '91000252'
+      name: Big Delta Historic District
+      city: Delta Junction
+      county: Southeast Fairbanks
+      address: Richardson Hwy., Mile 274.5 at jct. of Tanana and Delta Rivers
+      lon: -145.83682455415533
+      lat: 64.15485324571111
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: one-of-several
+    overture: []
+    metadata:
+      nrhp:
+        ref: '91000252'
+        name: Big Delta Historic District
+        resourceType: district
+        address: Richardson Hwy., Mile 274.5 at jct. of Tanana and Delta Rivers
+        city: Delta Junction
+        county: Southeast Fairbanks
+        state: ALASKA
+        certDate: 1991-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -145.83682455415533
+        - 64.15485324571111
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000252.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000252.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000252
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 730a01e2-0320-4b63-bcdf-e397a3207ec5
+          version: 1
+          score: 30.0
+          distM: 190.4
+          areaM2: 279.1
+          height: null
+          name: Rika's Landing Roadhouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -145.8409577
+          - 64.1551939
+      review: null

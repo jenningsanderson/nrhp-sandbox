@@ -1,0 +1,2705 @@
+schema: nrhp-county-index/v1
+state: wyoming
+county: Johnson
+countySlug: johnson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-30 (State=WYOMING, deduped by ref)
+boundsEnvelopePlus1km:
+- -107.222908
+- 43.611244
+- -106.038912
+- 44.567249
+counts:
+  entries: 22
+  finished: 1
+  held: 8
+  queued: 0
+  unmatched: 13
+  publishableRefs: 1
+models:
+  fdd31aac-a665-4cc7-94e1-be93589a470f:
+    gersId: fdd31aac-a665-4cc7-94e1-be93589a470f
+    nrhpRefs:
+    - '11000772'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; complex: office
+      modelled only; cabins/multi-unit buildings/residence/pool unmodelled'
+    heldRefs:
+    - '11000772'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id001
+    - gersId: fdd31aac-a665-4cc7-94e1-be93589a470f
+      version: 2
+    modelFile: 11000772/candidate.gltf
+    modelPath: models/wyoming/johnson/11000772/candidate.gltf
+    bytes: 209782
+    sha256: f48781d4bba60140ce037071eb62c5a7a8f31d4bfc2237dc5c967b83c8d7fb5f
+    web:
+    - ref: '11000772'
+      name: Blue Gables Motel
+      city: Buffalo
+      county: Johnson
+      address: 662 N. Main St.
+      lon: -106.6992146875
+      lat: 44.35522245
+      gers: fdd31aac-a665-4cc7-94e1-be93589a470f
+      eave: 2.7
+      total: 6.5
+    anchor:
+      lon: -106.6992146875
+      lat: 44.35522245
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000da35c6f3beac5ac01510a49c792d4640d9469792c0ac5ac0aacf7a9d792d4640a3a60293c0ac5ac02825a9f1772d4640610d6146c2ac5ac0bde47ff2772d4640610d6146c2ac5ac0c950ba99762d46400a78e3eebdac5ac03491e398762d4640401878eebdac5ac08dd6ac8e772d4640a49531f4beac5ac02296838f772d4640da35c6f3beac5ac01510a49c792d4640
+      bbox:
+      - -106.6993576
+      - 44.3551818
+      - -106.6990925
+      - 44.3552739
+    metadata:
+      nrhp:
+        ref: '11000772'
+        name: Blue Gables Motel
+        resourceType: building
+        address: 662 N. Main St.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 2011-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 13
+        point:
+        - -106.69942011699999
+        - 44.35528915500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000772.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000772.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000772
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; complex: office modelled only; cabins/multi-unit buildings/residence/pool unmodelled'
+        footprints: *id001
+        chosen:
+          gers: fdd31aac-a665-4cc7-94e1-be93589a470f
+          version: 2
+          score: 50.0
+          distM: 8.9
+          areaM2: 134.5
+          height: 3.450644016265869
+          name: Blue Gables Motel & Coffee Bar
+          sources: &id002
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id003
+          - dist 8.9m
+          - name-sim 0.76 'Blue Gables Motel & Coffee Bar'
+          centroid: &id004
+          - -106.6992231
+          - 44.3552169
+        topCandidates:
+        - gers: fdd31aac-a665-4cc7-94e1-be93589a470f
+          version: 2
+          score: 50.0
+          distM: 8.9
+          areaM2: 134.5
+          height: 3.450644016265869
+          name: Blue Gables Motel & Coffee Bar
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
+        - gers: 8b7d1e1c-d1d1-4d4d-9340-82f5c56a5cfc
+          version: 2
+          score: 38.0
+          distM: 2.0
+          areaM2: 35.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.0m
+          centroid:
+          - -106.6994921
+          - 44.3552858
+        - gers: 47fe9b86-d7fc-443e-b0a7-7bd7e615eb0b
+          version: 1
+          score: 35.1
+          distM: 4.9
+          areaM2: 35.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.9m
+          centroid:
+          - -106.6994921
+          - 44.3553512
+        - gers: dfc57307-60e7-4c5f-824f-a9158dcccd3e
+          version: 2
+          score: 34.3
+          distM: 5.7
+          areaM2: 35.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.7m
+          centroid:
+          - -106.6994963
+          - 44.3552219
+        - gers: b42e48a0-3d4e-4257-b02c-15692c79f0e3
+          version: 2
+          score: 26.8
+          distM: 13.2
+          areaM2: 35.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.2m
+          centroid:
+          - -106.6994983
+          - 44.3551522
+      review:
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: 'Even shrunk, the canopy still dominates: south strip plus east porte-cochere form one large pale
+          L-slab on poles that hides the 14x18 ft log office cabin, its door/flanking window and south picture window behind/under
+          it, while the steep brown roof mass and merged additions loom behind. The separate sign is now tall and east of
+          the canopy, but renders as a blank pale board with sparse blue ticks a'
+        judgeRounds: 2
+    footprintProblem: one-of-several
+  unmatched-13001064:
+    gersId: null
+    nrhpRefs:
+    - '13001064'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13001064'
+      name: Beaver Creek Ranch Headquarters
+      city: Buffalo
+      county: Johnson
+      address: 2333 Beaver Creek
+      lon: -106.05091159347356
+      lat: 44.09894908250842
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13001064'
+        name: Beaver Creek Ranch Headquarters
+        resourceType: district
+        address: 2333 Beaver Creek
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 2014-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -106.05091159347356
+        - 44.09894908250842
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13001064.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13001064.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13001064
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 18d2aa50-e3ff-4507-ba60-c4031b8d7b7a
+          version: 4
+          score: 34.4
+          distM: 35.6
+          areaM2: 321.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0502767
+          - 44.0987127
+        - gers: 9d3b46b6-274a-415f-8671-53b780babfcb
+          version: 4
+          score: 30.0
+          distM: 87.4
+          areaM2: 198.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0498357
+          - 44.0993618
+      review: null
+  unmatched-16000053:
+    gersId: null
+    nrhpRefs:
+    - '16000053'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000053'
+      name: Spear-O-Wigwam Ranch
+      city: Story
+      county: Johnson
+      address: Jct. of Coffeen Park & Spear-O-Wigwam Rds.
+      lon: -107.21090768848376
+      lat: 44.55163055213305
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000053'
+        name: Spear-O-Wigwam Ranch
+        resourceType: district
+        address: Jct. of Coffeen Park & Spear-O-Wigwam Rds.
+        city: Story
+        county: Johnson
+        state: WYOMING
+        certDate: 2016-02-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 9
+        point:
+        - -107.21090768848376
+        - 44.55163055213305
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000053.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000053.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000053
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 110ce2ed-341f-4a31-b906-fa3efbadd9a3
+          version: 1
+          score: 53.9
+          distM: 60.5
+          areaM2: 459.6
+          height: null
+          name: Spear-O-Wigwam Ranch
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.96 of footprint
+          - name-sim 1.00 'Spear-O-Wigwam Ranch'
+          centroid:
+          - -107.2105679
+          - 44.5510491
+        - gers: 5c43ef13-a515-43e8-b67e-393645890113
+          version: 2
+          score: 30.0
+          distM: 98.2
+          areaM2: 103.2
+          height: 3.820105791091919
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.210159
+          - 44.5524172
+        - gers: 304e526f-db94-4c1e-80cc-51b6a7e72864
+          version: 2
+          score: 26.9
+          distM: 54.2
+          areaM2: 148.2
+          height: 5.142857074737549
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.90 of footprint
+          centroid:
+          - -107.2101286
+          - 44.5515427
+      review: null
+  unmatched-66000756:
+    gersId: null
+    nrhpRefs:
+    - '66000756'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '66000756'
+      name: Fort Phil Kearny and Associated Sites
+      city: Story
+      county: Johnson
+      address: On SR W off U.S. 87
+      lon: -106.84176410666237
+      lat: 44.558249095464504
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '66000756'
+        name: Fort Phil Kearny and Associated Sites
+        resourceType: site
+        address: On SR W off U.S. 87
+        city: Story
+        county: Johnson
+        state: WYOMING
+        certDate: 1966-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -106.84176410666237
+        - 44.558249095464504
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000756.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000756.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000756
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-70000672:
+    gersId: null
+    nrhpRefs:
+    - '70000672'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000672'
+      name: Fort Reno
+      city: Sussex
+      county: Johnson
+      address: E of Sussex on Powder River
+      lon: -106.24113991853613
+      lat: 43.82844159369877
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '70000672'
+        name: Fort Reno
+        resourceType: site
+        address: E of Sussex on Powder River
+        city: Sussex
+        county: Johnson
+        state: WYOMING
+        certDate: 1970-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.24113991853613
+        - 43.82844159369877
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000672.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000672.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000672
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  fe49043b-fb1c-41fe-be8f-d8d249bd6f84:
+    gersId: fe49043b-fb1c-41fe-be8f-d8d249bd6f84
+    nrhpRefs:
+    - '76001949'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues; merged museum-complex
+      footprint; original-block split estimated
+    heldRefs:
+    - '76001949'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id005
+    - gersId: fe49043b-fb1c-41fe-be8f-d8d249bd6f84
+      version: 2
+    modelFile: 76001949/candidate.gltf
+    modelPath: models/wyoming/johnson/76001949/candidate.gltf
+    bytes: 186840
+    sha256: 4e774496969944365a171851aa017c7487d95d2d36d08805ea40b7098bcaff98
+    web:
+    - ref: '76001949'
+      name: Carnegie Public Library
+      city: Buffalo
+      county: Johnson
+      address: 90 N. Main
+      lon: -106.69996836666667
+      lat: 44.34797088095238
+      gers: fe49043b-fb1c-41fe-be8f-d8d249bd6f84
+      eave: 4.6
+      total: 7.1
+    anchor:
+      lon: -106.69996836666667
+      lat: 44.34797088095238
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001600000045ad7a0acaac5ac07491e79f852c46405dd83ff4c9ac5ac0f6ab4a6c882c4640eb138abeccac5ac00d1c2b8c882c4640eb138abeccac5ac05a571696892c46401b118c83cbac5ac07ea3c27d892c464062eeff88cbac5ac036678ef6892c46408ce3761ecbac5ac066eb2aee892c4640daaed007cbac5ac047567e198c2c4640c8e41e5ccbac5ac018d2e1218c2c46406ecacb50cbac5ac0c4b9e1d28c2c46409874ef3cccac5ac0d0f1d1e28c2c4640a3c3e85eccac5ac0db85e63a8d2c46403ecdc98bccac5ac08811c2a38d2c4640d35bf22ecdac5ac04cb159e48d2c46402ce97294cdac5ac09449b2b38d2c464061fc34eecdac5ac0e7bdd64a8d2c4640fc05161bceac5ac023c21ac28c2c464096f551fcceac5ac0c4b9e1d28c2c4640842ba050cfac5ac093ca6f2c832c46402ddb3d2fcbac5ac087365bd4822c46408ce3761ecbac5ac0450d4ba8852c464045ad7a0acaac5ac07491e79f852c4640
+      bbox:
+      - -106.7001535
+      - 44.3477426
+      - -106.6998263
+      - 44.3480802
+    metadata:
+      nrhp:
+        ref: '76001949'
+        name: Carnegie Public Library
+        resourceType: building
+        address: 90 N. Main
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.70002587899995
+        - 44.34803275200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001949.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001949.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001949
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged museum-complex footprint; original-block split estimated
+        footprints: *id005
+        chosen:
+          gers: fe49043b-fb1c-41fe-be8f-d8d249bd6f84
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 696.1
+          height: 4.643135070800781
+          name: Jim Gatchell Memorial Museum
+          sources: &id006
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id007
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id008
+          - -106.7000118
+          - 44.3478976
+        topCandidates:
+        - gers: fe49043b-fb1c-41fe-be8f-d8d249bd6f84
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 696.1
+          height: 4.643135070800781
+          name: Jim Gatchell Memorial Museum
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
+        - gers: ac555071-90e0-4d01-a044-af924478ea77
+          version: 4
+          score: 15.0
+          distM: 25.0
+          areaM2: 54.8
+          height: 3.746462345123291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6996494
+          - 44.3479871
+        - gers: f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc
+          version: 2
+          score: 14.7
+          distM: 25.3
+          areaM2: 599.2
+          height: 8.109931945800781
+          name: Johnson County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6996043
+          - 44.3477905
+        - gers: e82c2962-aec4-49aa-9e0f-f17660c056c4
+          version: 4
+          score: 0.2
+          distM: 39.8
+          areaM2: 570.5
+          height: 4.705562114715576
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.7002871
+          - 44.3485422
+        - gers: e5de720c-651d-470d-a689-7f0bcc14afd6
+          version: 3
+          score: 0.0
+          distM: 294.8
+          areaM2: 478.5
+          height: 2.819312810897827
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6991406
+          - 44.3453192
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'The east front is now the hero elevation, but the mass behind it is still wrong: a vast steep
+          grey hip roof dominates a long stone block, and the central pediment is a pale triangular gable roof intersecting
+          that hip rather than the low, wide pediment/entablature composition in Photo 1, where the roof sits quietly behind
+          the frieze. The semicircular north bay reads as a separate turret-like drum w'
+        judgeRounds: 2
+    footprintProblem: too-big
+  unmatched-76001950:
+    gersId: null
+    nrhpRefs:
+    - '76001950'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76001950'
+      name: Fort McKinney
+      city: Buffalo
+      county: Johnson
+      address: About 2 mi. W of Buffalo on U.S. 16
+      lon: -106.73530628958062
+      lat: 44.331971182209
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76001950'
+        name: Fort McKinney
+        resourceType: district
+        address: About 2 mi. W of Buffalo on U.S. 16
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1976-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 11
+        point:
+        - -106.73530628958062
+        - 44.331971182209
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001950.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001950.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001950
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: ca9e0c23-0ce5-4403-b1ea-6a29a5d1e28b
+          version: 1
+          score: 30.0
+          distM: 374.4
+          areaM2: 8.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.7400082
+          - 44.3317212
+        - gers: 5b23603c-bf8d-4084-8d65-8559838bd6ff
+          version: 4
+          score: 30.0
+          distM: 266.0
+          areaM2: 439.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.7388145
+          - 44.3319701
+        - gers: 945bc297-b59d-4b62-9574-5785e1bd5480
+          version: 3
+          score: 30.0
+          distM: 330.3
+          areaM2: 491.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.7396759
+          - 44.332043
+        - gers: 1790337e-c1cd-478a-adb2-c14196bb4f31
+          version: 3
+          score: 30.0
+          distM: 231.9
+          areaM2: 363.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.7383971
+          - 44.3320792
+        - gers: 5c8857f7-f6f1-423a-a847-fd6d058b2d6a
+          version: 1
+          score: 30.0
+          distM: 386.4
+          areaM2: 279.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.740251
+          - 44.3322543
+      review: null
+  f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc:
+    gersId: f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc
+    nrhpRefs:
+    - '76001951'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76001951'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id009
+    - gersId: f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc
+      version: 2
+    modelFile: 76001951/candidate.gltf
+    modelPath: models/wyoming/johnson/76001951/candidate.gltf
+    bytes: 508234
+    sha256: 26fe1a4d6100dc88d22a9731796a75898ecd5cf50c05c766d83633527506f60f
+    web:
+    - ref: '76001951'
+      name: Johnson County Courthouse
+      city: Buffalo
+      county: Johnson
+      address: 76 N. Main
+      lon: -106.6996401875
+      lat: 44.34778465
+      gers: f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc
+      eave: 8.1
+      total: 9.9
+    anchor:
+      lon: -106.6996401875
+      lat: 44.34778465
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000f0de5163c2ac5ac0f8d79711832c464007f07101c3ac5ac002fedfc7872c464070912001c8ac5ac038e9c770862c464058665b17c8ac5ac07f958d18872c46407b1ffde5c9ac5ac020d50b99862c4640fea4901ac9ac5ac07dc2233b802c46409a2a734ec7ac5ac0ca45c6b4802c464070d9d770c7ac5ac0ed0104bd812c4640f0de5163c2ac5ac0f8d79711832c4640
+      bbox:
+      - -106.6998229
+      - 44.3476633
+      - -106.6993645
+      - 44.3478937
+    metadata:
+      nrhp:
+        ref: '76001951'
+        name: Johnson County Courthouse
+        resourceType: building
+        address: 76 N. Main
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.69945503199995
+        - 44.34781617900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001951.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001951.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001951
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id009
+        chosen:
+          gers: f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 599.2
+          height: 8.109931945800781
+          name: Johnson County Courthouse
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Johnson County Courthouse'
+          centroid: &id012
+          - -106.6996043
+          - 44.3477905
+        topCandidates:
+        - gers: f8b7c2d7-1f32-462f-81d2-9e270fe4ecbc
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 599.2
+          height: 8.109931945800781
+          name: Johnson County Courthouse
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: ac555071-90e0-4d01-a044-af924478ea77
+          version: 4
+          score: 20.6
+          distM: 19.4
+          areaM2: 54.8
+          height: 3.746462345123291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.4m
+          centroid:
+          - -106.6996494
+          - 44.3479871
+        - gers: fe49043b-fb1c-41fe-be8f-d8d249bd6f84
+          version: 2
+          score: 10.0
+          distM: 30.0
+          areaM2: 696.1
+          height: 4.643135070800781
+          name: Jim Gatchell Memorial Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.7000118
+          - 44.3478976
+        - gers: d1065c44-25b6-418d-8e2b-fc9189066da7
+          version: 3
+          score: 0.0
+          distM: 293.9
+          areaM2: 285.4
+          height: 5.151110649108887
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6997171
+          - 44.3450902
+        - gers: 49840c7d-c494-4211-bdb7-10f8a98b10be
+          version: 3
+          score: 0.0
+          distM: 272.7
+          areaM2: 528.3
+          height: 4.1341352462768555
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6993883
+          - 44.3452421
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The central white pediment/gablet is now a large solid wedge sitting on the front roof slope,
+          whereas Photo 1 shows a comparatively small, set-back triangular white gable face breaking the eaves over the centred
+          door. The rising-sun emblem reads as a spoked wheel/disc on the facade rather than a high emblem integrated above
+          the doorway, and the lowered annex still sprawls as a second near-equal hi
+        judgeRounds: 2
+    footprintProblem: none
+  b1047798-37fa-4112-8f5f-454eb9e17d87:
+    gersId: b1047798-37fa-4112-8f5f-454eb9e17d87
+    nrhpRefs:
+    - '76001952'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues; merged footprint
+      with later hall; split estimated
+    heldRefs:
+    - '76001952'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id013
+    - gersId: b1047798-37fa-4112-8f5f-454eb9e17d87
+      version: 1
+    modelFile: 76001952/candidate.gltf
+    modelPath: models/wyoming/johnson/76001952/candidate.gltf
+    bytes: 187890
+    sha256: 7d81ae8ab1d3437480a408a9d439794258ec3ee649c80760e459711f56bb541a
+    web:
+    - ref: '76001952'
+      name: Methodist Episcopal Church
+      city: Buffalo
+      county: Johnson
+      address: Fort and N. Adams Sts.
+      lon: -106.70089445
+      lat: 44.34849333333333
+      gers: b1047798-37fa-4112-8f5f-454eb9e17d87
+      eave: 3.7
+      total: 12.2
+    anchor:
+      lon: -106.70089445
+      lat: 44.34849333333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000509abcb7d8ac5ac0acae9eee972c4640790261a7d8ac5ac0b64ab0389c2c4640363575c3dbac5ac0fd3e2d509c2c46405a982abddbac5ac0566a51fa9d2c46405f6633e2ddac5ac0f761180b9e2c4640473b6ef8ddac5ac0949ae216982c4640509abcb7d8ac5ac0acae9eee972c4640
+      bbox:
+      - -106.701048
+      - 44.3483866
+      - -106.7007235
+      - 44.3485731
+    metadata:
+      nrhp:
+        ref: '76001952'
+        name: Methodist Episcopal Church
+        resourceType: building
+        address: Fort and N. Adams Sts.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1976-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.70085666199998
+        - 44.34856055300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001952.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001952.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001952
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged footprint with later hall; split estimated
+        footprints: *id013
+        chosen:
+          gers: b1047798-37fa-4112-8f5f-454eb9e17d87
+          version: 1
+          score: 60.6
+          distM: 4.4
+          areaM2: 430.8
+          height: null
+          name: Methodist Episcopal Church
+          sources: &id014
+          - OpenStreetMap
+          evidence: &id015
+          - dist 4.4m
+          - name-sim 1.00 'Methodist Episcopal Church'
+          centroid: &id016
+          - -106.7008984
+          - 44.3484671
+        topCandidates:
+        - gers: e0879ec3-4986-4a77-bdca-af0dc35a21bf
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 189.8
+          height: 3.3083999156951904
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -106.7008026
+          - 44.348581
+        - gers: b1047798-37fa-4112-8f5f-454eb9e17d87
+          version: 1
+          score: 60.6
+          distM: 4.4
+          areaM2: 430.8
+          height: null
+          name: Methodist Episcopal Church
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
+        - gers: 53016981-acb3-453d-b2f8-9329ecfcc5d6
+          version: 4
+          score: 30.4
+          distM: 9.6
+          areaM2: 181.5
+          height: 3.219493865966797
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.6m
+          centroid:
+          - -106.7008632
+          - 44.3487053
+        - gers: 7962423c-3fae-4feb-a0ee-bfdb1ce8a6c5
+          version: 4
+          score: 20.2
+          distM: 19.8
+          areaM2: 144.6
+          height: 2.9450602531433105
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.8m
+          centroid:
+          - -106.7011766
+          - 44.3484926
+        - gers: d0bc7c3e-0970-4fa6-9791-457ff1958d0c
+          version: 4
+          score: 14.9
+          distM: 25.1
+          areaM2: 62.3
+          height: 2.5619418621063232
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.7011789
+          - 44.348709
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'The 40 ft tower still does not dominate as in Photo 1: the documented tower is a tall white shaft
+          largely covered by a huge flared shingled skirt rising to an open belfry and steep shingled spire. In the render
+          the skirt is a small dark pyramid at roof level, the belfry/spire are comparatively miniature behind the east cross-gable
+          roof, and the east roof mass overwhelms the tower. The blue pointed'
+        judgeRounds: 2
+    footprintProblem: too-big
+  42092edf-7a07-4a4d-bacc-ad27717554f8:
+    gersId: 42092edf-7a07-4a4d-bacc-ad27717554f8
+    nrhpRefs:
+    - '76001953'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues; merged parish-complex
+      footprint; nave portion estimated, parish masses unmodelled
+    heldRefs:
+    - '76001953'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id017
+    - gersId: 42092edf-7a07-4a4d-bacc-ad27717554f8
+      version: 1
+    modelFile: 76001953/candidate.gltf
+    modelPath: models/wyoming/johnson/76001953/candidate.gltf
+    bytes: 188599
+    sha256: 2e365dd903e182b4f798fb921f3c4267548bd9efa97bf2667b35027787cfb962
+    web:
+    - ref: '76001953'
+      name: St. Luke's Episcopal Church
+      city: Buffalo
+      county: Johnson
+      address: 178 S. Main
+      lon: -106.69809175
+      lat: 44.3443968375
+      gers: 42092edf-7a07-4a4d-bacc-ad27717554f8
+      eave: 3.9
+      total: 15.2
+    anchor:
+      lon: -106.69809175
+      lat: 44.3443968375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b4cbb73eacac5ac09a6e23af182c4640b9b601e9acac5ac075722b291c2c46408d98d9e7b1ac5ac03a048e041a2c464076a4faceafac5ac07b325aa20e2c4640c5d44cadadac5ac0f290ce650f2c4640774e0efaadac5ac04bbcf20f112c46400e4b033faaac5ac0142d2faf122c464043893b83abac5ac00b1060ec182c4640b4cbb73eacac5ac09a6e23af182c4640
+      bbox:
+      - -106.6983585
+      - 44.3441966
+      - -106.697891
+      - 44.3446094
+    metadata:
+      nrhp:
+        ref: '76001953'
+        name: St. Luke's Episcopal Church
+        resourceType: building
+        address: 178 S. Main
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.69804077399999
+        - 44.34446111500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001953.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001953.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001953
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged parish-complex footprint; nave portion estimated, parish masses unmodelled
+        footprints: *id017
+        chosen:
+          gers: 42092edf-7a07-4a4d-bacc-ad27717554f8
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 1026.8
+          height: null
+          name: St. Luke's Episcopal Church
+          sources: &id018
+          - OpenStreetMap
+          evidence: &id019
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'St. Luke's Episcopal Church'
+          centroid: &id020
+          - -106.6981347
+          - 44.3444135
+        topCandidates:
+        - gers: 42092edf-7a07-4a4d-bacc-ad27717554f8
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 1026.8
+          height: null
+          name: St. Luke's Episcopal Church
+          sources: *id018
+          evidence: *id019
+          centroid: *id020
+        - gers: 97f2166c-d5da-4ecc-be9b-16f5d3c5178b
+          version: 3
+          score: 15.3
+          distM: 24.7
+          areaM2: 228.0
+          height: 6.270294666290283
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.7m
+          centroid:
+          - -106.6982326
+          - 44.3447098
+        - gers: f991cfd0-d6ad-4c3a-8ab7-18454dfc13ed
+          version: 2
+          score: 1.6
+          distM: 38.4
+          areaM2: 976.8
+          height: 5.317135810852051
+          name: Buffalo Theatre
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6972847
+          - 44.3443023
+        - gers: 0afecaf4-9b67-4db2-845e-b2779f1dbfb9
+          version: 3
+          score: 0.5
+          distM: 39.5
+          areaM2: 126.0
+          height: 5.430147171020508
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6982591
+          - 44.3448193
+        - gers: 516ef6f4-1b9c-4bbf-98d0-b6fcb6ec6227
+          version: 3
+          score: 0.0
+          distM: 299.0
+          areaM2: 217.7
+          height: 4.113370418548584
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.698821
+          - 44.3417459
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'The steeple/narthex/dormer identity group still does not read cleanly: the belfry/spire sit as
+          a detached cap above the ridge with the askew offset barely legible, the white narthex is a flat triangular screen
+          with a diagonal blue door shard rather than a projecting gabled porch with chamfered framework, and the two south
+          dormers are white shards poking through the roof slope rather than small gab'
+        judgeRounds: 2
+    footprintProblem: too-big
+  unmatched-77001382:
+    gersId: null
+    nrhpRefs:
+    - '77001382'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77001382'
+      name: Cantonment Reno
+      city: Sussex
+      county: Johnson
+      address: 5 mi. N of Sussex at Powder River
+      lon: -106.25414021071046
+      lat: 43.785038748136095
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '77001382'
+        name: Cantonment Reno
+        resourceType: site
+        address: 5 mi. N of Sussex at Powder River
+        city: Sussex
+        county: Johnson
+        state: WYOMING
+        certDate: 1977-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.25414021071046
+        - 43.785038748136095
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-79002609:
+    gersId: null
+    nrhpRefs:
+    - '79002609'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79002609'
+      name: Dull Knife Battlefield
+      city: Barnum
+      county: Johnson
+      address: N of Barnum
+      lon: -106.95886413749737
+      lat: 43.76541272693584
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79002609'
+        name: Dull Knife Battlefield
+        resourceType: site
+        address: N of Barnum
+        city: Barnum
+        county: Johnson
+        state: WYOMING
+        certDate: 1979-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.95886413749737
+        - 43.76541272693584
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002609.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002609.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002609
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-84000392:
+    gersId: null
+    nrhpRefs:
+    - '84000392'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84000392'
+      name: HF Bar Ranch Historic District
+      city: Buffalo
+      county: Johnson
+      address: NW of Buffalo
+      lon: -106.90191918983795
+      lat: 44.45940272323769
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84000392'
+        name: HF Bar Ranch Historic District
+        resourceType: district
+        address: NW of Buffalo
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 36
+        point:
+        - -106.90191918983795
+        - 44.45940272323769
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000392.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000392.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000392
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 19016e9f-2165-4fe1-aa1b-8034b20c5bf2
+          version: 4
+          score: 64.8
+          distM: 5.2
+          areaM2: 131.1
+          height: 5.595606327056885
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.9018079
+          - 44.459471
+        - gers: c648f480-80f0-4461-b732-abd55ef700d6
+          version: 4
+          score: 60.1
+          distM: 9.9
+          areaM2: 152.3
+          height: 4.008751392364502
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.9019807
+          - 44.4595485
+        - gers: 99db63d5-c26c-4019-bd4d-78906bd5738a
+          version: 4
+          score: 49.4
+          distM: 20.6
+          areaM2: 119.1
+          height: 4.339674949645996
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.9021432
+          - 44.4592385
+        - gers: 36f26686-6dd0-43b2-8caa-e8715c6bbd01
+          version: 4
+          score: 38.3
+          distM: 31.7
+          areaM2: 52.0
+          height: 9.237674713134766
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.9022442
+          - 44.4596376
+        - gers: 4fab20ce-4748-43d8-9811-fd90e022188b
+          version: 4
+          score: 30.0
+          distM: 156.5
+          areaM2: 133.3
+          height: 2.749915838241577
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.9010041
+          - 44.4580834
+      review: null
+  unmatched-84003676:
+    gersId: null
+    nrhpRefs:
+    - '84003676'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84003676'
+      name: Main Street Historic District
+      city: Buffalo
+      county: Johnson
+      address: Main St.
+      lon: -106.69883244520116
+      lat: 44.34667765894041
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84003676'
+        name: Main Street Historic District
+        resourceType: district
+        address: Main St.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1984-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 12
+        point:
+        - -106.69883244520116
+        - 44.34667765894041
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003676.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003676.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003676
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 7ea47442-edbf-467a-bbe6-fd610c09cda7
+          version: 2
+          score: 57.1
+          distM: 8.2
+          areaM2: 1749.2
+          height: 8.517220497131348
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.2m
+          - polygon-overlap 0.84 of footprint
+          centroid:
+          - -106.6990452
+          - 44.3463451
+        - gers: b470cbc8-0443-4a9a-9bc3-ac87d23fc6f1
+          version: 2
+          score: 44.7
+          distM: 38.2
+          areaM2: 401.0
+          height: null
+          name: The Historic Occidental Hotel
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.52 'The Historic Occidental Hotel'
+          centroid:
+          - -106.6992379
+          - 44.3470772
+        - gers: ab8cc6b7-c585-4dcb-8844-2044fb043ae2
+          version: 1
+          score: 37.6
+          distM: 27.8
+          areaM2: 550.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.85 of footprint
+          centroid:
+          - -106.6992746
+          - 44.3469123
+        - gers: 7c1debb3-8549-4618-a242-3f5c1c256083
+          version: 2
+          score: 30.0
+          distM: 93.0
+          areaM2: 369.8
+          height: null
+          name: Historic Capitol Hotel Vacation Suites
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.6987675
+          - 44.3457573
+        - gers: 364d81a1-bba1-4066-bbcd-27782cbda1f6
+          version: 1
+          score: 25.7
+          distM: 104.8
+          areaM2: 1239.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.86 of footprint
+          centroid:
+          - -106.6986647
+          - 44.3455471
+      review: null
+  6e19d307-33a5-449c-becd-ae57ac72cb72:
+    gersId: 6e19d307-33a5-449c-becd-ae57ac72cb72
+    nrhpRefs:
+    - '85000248'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000248'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id021
+    - gersId: 6e19d307-33a5-449c-becd-ae57ac72cb72
+      version: 2
+    - gersId: d0b91387-2668-41f9-9e35-e1063cb83903
+      version: 2
+    modelFile: 85000248/candidate.gltf
+    modelPath: models/wyoming/johnson/85000248/candidate.gltf
+    bytes: 227543
+    sha256: 94f8f022bded21ea32417fea6b0979628cf9f2d7f7318df03a4d83cc7302925b
+    web:
+    - ref: '85000248'
+      name: Union Congregational Church and Parsonage
+      city: Buffalo
+      county: Johnson
+      address: 110 Bennett St.
+      lon: -106.69622763
+      lat: 44.34518603
+      gers: 6e19d307-33a5-449c-becd-ae57ac72cb72
+      eave: 6.0
+      total: 13.4
+    anchor:
+      lon: -106.69622763
+      lat: 44.34518603
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000005e1c4b0e8eac5ac045285bc9332c464081d5ecdc8fac5ac0b687180a332c464087dd770c8fac5ac02fca22032f2c4640452dcdad90ac5ac06ba054562e2c4640d4d347e08fac5ac05b5b785e2a2c4640f4ca50708cac5ac0ae2589ca2b2c46405e1c4b0e8eac5ac045285bc9332c4640
+      bbox:
+      - -106.6963305
+      - 44.345043
+      - -106.6960717
+      - 44.3453304
+    metadata:
+      nrhp:
+        ref: '85000248'
+        name: Union Congregational Church and Parsonage
+        resourceType: building
+        address: 110 Bennett St.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.69649401499998
+        - 44.34520435300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000248.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000248.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000248
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id021
+        chosen:
+          gers: 6e19d307-33a5-449c-becd-ae57ac72cb72
+          version: 2
+          score: 46.1
+          distM: 13.8
+          areaM2: 374.0
+          height: 4.563381195068359
+          name: Union Congregational Church
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - dist 13.8m
+          - name-sim 0.79 'Union Congregational Church'
+          centroid: &id024
+          - -106.696201
+          - 44.3451713
+        topCandidates:
+        - gers: d0b91387-2668-41f9-9e35-e1063cb83903
+          version: 2
+          score: 56.9
+          distM: 6.8
+          areaM2: 115.9
+          height: 5.847779750823975
+          name: Union Congregational Church Parsonage
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.8m
+          - name-sim 0.95 'Union Congregational Church Parsonage'
+          centroid:
+          - -106.6963587
+          - 44.345246
+        - gers: 6e19d307-33a5-449c-becd-ae57ac72cb72
+          version: 2
+          score: 46.1
+          distM: 13.8
+          areaM2: 374.0
+          height: 4.563381195068359
+          name: Union Congregational Church
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 0d40cd24-e49a-4ba8-ac2a-56f73ff09def
+          version: 3
+          score: 23.3
+          distM: 16.7
+          areaM2: 424.6
+          height: 6.700997829437256
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -106.6968984
+          - 44.345146
+        - gers: 90603254-d18d-4b0d-9fbe-a25cdd44c233
+          version: 3
+          score: 8.3
+          distM: 31.7
+          areaM2: 63.7
+          height: 4.063478469848633
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6961282
+          - 44.3454071
+        - gers: 50578d19-77f7-4b0d-8d1d-22f1c4c4f189
+          version: 1
+          score: 0.0
+          distM: 296.6
+          areaM2: 130.1
+          height: 3.861435890197754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6961415
+          - 44.3425028
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.0
+        - 4.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'The tower signature is still wrong in the opposite direction: Photos 1/3 show a white square
+          tower with small paired dark belfry openings near the top, an overhanging pyramidal roof, and a cross on that roof.
+          The render shows a large glazed belfry band like an office storey, no legible pyramidal tower roof (it merges/flattens
+          against the sanctuary roof), and the cross appears displaced onto the ma'
+        judgeRounds: 2
+    footprintProblem: none
+  unmatched-85000425:
+    gersId: null
+    nrhpRefs:
+    - '85000425'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000425'
+      name: EDL Peloux Bridge
+      city: Buffalo
+      county: Johnson
+      address: Cty. Rd. CN16-40
+      lon: -106.65439982799995
+      lat: 44.36292786000007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000425'
+        name: EDL Peloux Bridge
+        resourceType: structure
+        address: Cty. Rd. CN16-40
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.65439982799995
+        - 44.36292786000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000425.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000425.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000425
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 6d79dcb1-ecf0-4124-9846-5679a0cccf14
+          version: 2
+          score: 1.1
+          distM: 38.9
+          areaM2: 232.0
+          height: 3.1882636547088623
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.654936
+          - 44.3627208
+        - gers: 92f9cc45-c7cf-4ea8-bf15-e0f4ddcf6b40
+          version: 1
+          score: 0.0
+          distM: 240.9
+          areaM2: 267.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.6563304
+          - 44.3611069
+        - gers: 148da737-d982-4f02-9914-b1b172a25935
+          version: 1
+          score: 0.0
+          distM: 180.5
+          areaM2: 221.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.6548265
+          - 44.3612615
+        - gers: b67dbf80-fd1d-458e-b4ab-15fcedf13166
+          version: 1
+          score: 0.0
+          distM: 241.6
+          areaM2: 117.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.656643
+          - 44.361363
+        - gers: 0d47b352-4677-4b82-97e7-45f019a1d329
+          version: 1
+          score: 0.0
+          distM: 167.2
+          areaM2: 96.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.6547045
+          - 44.3613945
+      review: null
+  unmatched-85000426:
+    gersId: null
+    nrhpRefs:
+    - '85000426'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000426'
+      name: AJX Bridge over South Fork and Powder River
+      city: Kaycee
+      county: Johnson
+      address: I-25 W. Service Rd. (old hwy 87)
+      lon: -106.57688343799998
+      lat: 43.62024392200004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000426'
+        name: AJX Bridge over South Fork and Powder River
+        resourceType: structure
+        address: I-25 W. Service Rd. (old hwy 87)
+        city: Kaycee
+        county: Johnson
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.57688343799998
+        - 43.62024392200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000426.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000426.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000426
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-85000427:
+    gersId: null
+    nrhpRefs:
+    - '85000427'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000427'
+      name: EDZ Irigary Bridge
+      city: Sussex
+      county: Johnson
+      address: Cty. Rd. CN16-254
+      lon: -106.15677639799998
+      lat: 43.942161928000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000427'
+        name: EDZ Irigary Bridge
+        resourceType: structure
+        address: Cty. Rd. CN16-254
+        city: Sussex
+        county: Johnson
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.15677639799998
+        - 43.942161928000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000427.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000427.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000427
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 11ffff2d-6d93-495b-891d-0b9e35af9554
+          version: 4
+          score: 1.1
+          distM: 38.9
+          areaM2: 46.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.1567662
+          - 43.9417666
+        - gers: a0761318-8f6e-4d33-a545-2a095e4c07d9
+          version: 4
+          score: 0.0
+          distM: 178.6
+          areaM2: 172.7
+          height: 4.505753040313721
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.1577719
+          - 43.9406209
+        - gers: 75280b0e-76e2-45e5-8c7c-4010dc4afbd5
+          version: 4
+          score: 0.0
+          distM: 174.4
+          areaM2: 245.7
+          height: 3.387624502182007
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.1583969
+          - 43.9409657
+        - gers: a726d6f8-9416-42a5-9008-8abb5a9864b7
+          version: 4
+          score: 0.0
+          distM: 165.5
+          areaM2: 50.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.15838
+          - 43.941155
+        - gers: 105cb1cf-7f45-4d88-ac24-3bf1e758b88d
+          version: 4
+          score: 0.0
+          distM: 52.2
+          areaM2: 229.6
+          height: 3.0583384037017822
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.1567185
+          - 43.9416015
+      review: null
+  84e0789b-d734-439b-9604-577f58e96b7f:
+    gersId: 84e0789b-d734-439b-9604-577f58e96b7f
+    nrhpRefs:
+    - '87000785'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87000785'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id025
+    - gersId: 84e0789b-d734-439b-9604-577f58e96b7f
+      version: 2
+    modelFile: 87000785/candidate.gltf
+    modelPath: models/wyoming/johnson/87000785/candidate.gltf
+    bytes: 1065259
+    sha256: 814476b9e6172fa38c4ba2fc56b863e2b215e1ee38298fa7fbccf0393a2bf67d
+    web:
+    - ref: '87000785'
+      name: US Post Office--Buffalo Main
+      city: Buffalo
+      county: Johnson
+      address: 193 S. Main St.
+      lon: -106.69756445
+      lat: 44.34494051
+      gers: 84e0789b-d734-439b-9604-577f58e96b7f
+      eave: 9.3
+      total: 10.05
+    anchor:
+      lon: -106.69756445
+      lat: 44.34494051
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000011d3742ca5ac5ac05b898a822a2c464062d9cc21a9ac5ac0ce1c925a282c4640e633ea6ba7ac5ac01ed2b9ec212c4640dc4f21b2a3ac5ac06b4f24f3232c464029eacc3da4ac5ac0f3881b01262c4640b9db9a19a2ac5ac0ecf3bd2b272c46400ca947bfa2ac5ac0e5fc039b292c46403595eaa7a4ac5ac098c11891282c464011d3742ca5ac5ac05b898a822a2c4640
+      bbox:
+      - -106.697823
+      - 44.3447853
+      - -106.6973938
+      - 44.3450473
+    metadata:
+      nrhp:
+        ref: '87000785'
+        name: US Post Office--Buffalo Main
+        resourceType: building
+        address: 193 S. Main St.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1987-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.69748945299995
+        - 44.34491946400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000785.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000785.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000785
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id025
+        chosen:
+          gers: 84e0789b-d734-439b-9604-577f58e96b7f
+          version: 2
+          score: 102.7
+          distM: 0.0
+          areaM2: 559.6
+          height: 6.554046154022217
+          name: Buffalo Main Post Office
+          sources: &id026
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id027
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.51 'Buffalo Main Post Office'
+          centroid: &id028
+          - -106.6976244
+          - 44.3449248
+        topCandidates:
+        - gers: 84e0789b-d734-439b-9604-577f58e96b7f
+          version: 2
+          score: 102.7
+          distM: 0.0
+          areaM2: 559.6
+          height: 6.554046154022217
+          name: Buffalo Main Post Office
+          sources: *id026
+          evidence: *id027
+          centroid: *id028
+        - gers: 92946660-dc26-4a33-ac36-c64339a89d58
+          version: 3
+          score: 0.0
+          distM: 269.1
+          areaM2: 221.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.6978616
+          - 44.3423999
+        - gers: 2ed8b936-453b-4273-811e-411c93bad2f9
+          version: 3
+          score: 0.0
+          distM: 288.7
+          areaM2: 130.9
+          height: 3.6954989433288574
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6988143
+          - 44.3424267
+        - gers: 50578d19-77f7-4b0d-8d1d-22f1c4c4f189
+          version: 1
+          score: 0.0
+          distM: 282.5
+          areaM2: 130.1
+          height: 3.861435890197754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6961415
+          - 44.3425028
+        - gers: f1397d98-ddee-4e03-add3-6712f6a74e05
+          version: 3
+          score: 0.0
+          distM: 289.5
+          areaM2: 138.7
+          height: 4.815489768981934
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.6991473
+          - 44.3425193
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'Front civic composition is now verifiable and much closer, but feature treatment still misreads:
+          balustrade panels are black grille/teeth inserts on the parapet face rather than light limestone balustrades recessed
+          between solid parapet sections, the Palladian sunburst fans are large white discs obscuring the arch heads, roundels
+          are flat pale discs, and UNITED STATES POST OFFICE lettering is a ro'
+        judgeRounds: 2
+    footprintProblem: none
+  unmatched-93000198:
+    gersId: null
+    nrhpRefs:
+    - '93000198'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000198'
+      name: TA Ranch Historic District
+      city: Buffalo
+      county: Johnson
+      address: E of Wy 196 on N. Fork, Crazy Woman Cr.
+      lon: -106.67100563245391
+      lat: 44.15489768568644
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000198'
+        name: TA Ranch Historic District
+        resourceType: district
+        address: E of Wy 196 on N. Fork, Crazy Woman Cr.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1993-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 11
+        point:
+        - -106.67100563245391
+        - 44.15489768568644
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000198.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000198.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000198
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  6293d94c-8b65-4b9e-8c8a-0696320684be:
+    gersId: 6293d94c-8b65-4b9e-8c8a-0696320684be
+    nrhpRefs:
+    - '93001185'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues; provisional
+      identity: exact-named footprint 45.6m from NRHP point; simplified outline omits bay/porch protrusions'
+    heldRefs:
+    - '93001185'
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id029
+    - gersId: 6293d94c-8b65-4b9e-8c8a-0696320684be
+      version: 1
+    modelFile: 93001185/candidate.gltf
+    modelPath: models/wyoming/johnson/93001185/candidate.gltf
+    bytes: 159325
+    sha256: d6f7f857b13c069468b9e6314bdffd3755b7ec67850544e2e86a8392cc1e7fec
+    web:
+    - ref: '93001185'
+      name: Holland House
+      city: Buffalo
+      county: Johnson
+      address: 312 N. Main St.
+      lon: -106.69939345
+      lat: 44.3508268
+      gers: 6293d94c-8b65-4b9e-8c8a-0696320684be
+      eave: 3.6
+      total: 7.4
+    anchor:
+      lon: -106.69939345
+      lat: 44.3508268
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000003ec45098c1ac5ac0eecad35ee92c46401381ea1fc4ac5ac0ac095861e92c464072a02c21c4ac5ac084c42c6ae62c46409de39299c1ac5ac0c685a867e62c46403ec45098c1ac5ac0eecad35ee92c4640
+      bbox:
+      - -106.6994708
+      - 44.3507814
+      - -106.6993161
+      - 44.3508722
+    metadata:
+      nrhp:
+        ref: '93001185'
+        name: Holland House
+        resourceType: building
+        address: 312 N. Main St.
+        city: Buffalo
+        county: Johnson
+        state: WYOMING
+        certDate: 1993-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.69942976799996
+        - 44.351282695000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001185.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001185.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001185
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; provisional identity: exact-named footprint 45.6m from NRHP point; simplified
+          outline omits bay/porch protrusions'
+        footprints: *id029
+        chosen:
+          gers: 6293d94c-8b65-4b9e-8c8a-0696320684be
+          version: 1
+          score: 25.0
+          distM: 45.6
+          areaM2: 123.8
+          height: 4.473321437835693
+          name: Holland House
+          sources: &id030
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id031
+          - name-sim 1.00 'Holland House'
+          centroid: &id032
+          - -106.6993934
+          - 44.3508268
+        topCandidates:
+        - gers: 6610e62c-b117-40c3-8733-cc29bc929da2
+          version: 3
+          score: 32.7
+          distM: 7.3
+          areaM2: 196.5
+          height: 3.6934001445770264
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.3m
+          centroid:
+          - -106.6992627
+          - 44.3511852
+        - gers: f5682ad6-7b31-484a-9460-06a8348915ca
+          version: 3
+          score: 28.6
+          distM: 11.4
+          areaM2: 53.5
+          height: 3.9795618057250977
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.4m
+          centroid:
+          - -106.6992536
+          - 44.3512961
+        - gers: 09e7537b-4677-425b-aa6b-a0ef73373ebd
+          version: 2
+          score: 28.0
+          distM: 12.0
+          areaM2: 198.5
+          height: 3.601884126663208
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.0m
+          centroid:
+          - -106.6996412
+          - 44.3512474
+        - gers: 72d2d88d-08cf-4db5-85e2-d3b565cfda4c
+          version: 3
+          score: 27.9
+          distM: 12.1
+          areaM2: 150.2
+          height: 5.104209899902344
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.1m
+          centroid:
+          - -106.6995699
+          - 44.3514361
+        - gers: 6293d94c-8b65-4b9e-8c8a-0696320684be
+          version: 1
+          score: 25.0
+          distM: 45.6
+          areaM2: 123.8
+          height: 4.473321437835693
+          name: Holland House
+          sources: *id030
+          evidence: *id031
+          centroid: *id032
+      review:
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: 'Identity/footprint uncertainty remains largest, followed by the south bay: it now projects, but
+          as a flat/shed-capped glass box with oversized multi-pane windows, whereas Photo 3 shows a brick bay with three
+          tall narrow 1/1 windows, white boxed cornice/frieze and a low hipped cap, round-headed window centred above in the
+          brick gable. The front door/fanlight are obscured by a grey slab/hood posts, '
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  1807a2e6-11b3-42d9-9025-eee4b114dfe9:
+    gersId: 1807a2e6-11b3-42d9-9025-eee4b114dfe9
+    nrhpRefs:
+    - '98001377'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Johnson
+    countySlug: johnson
+    alsoInCounties: []
+    overture: &id033
+    - gersId: 1807a2e6-11b3-42d9-9025-eee4b114dfe9
+      version: 1
+    modelFile: 98001377/candidate.gltf
+    modelPath: models/wyoming/johnson/98001377/candidate.gltf
+    bytes: 196924
+    sha256: 2b216b11f908b057ff49d7c0810285032bd01dd471e3603057fecf2bc152562d
+    web:
+    - ref: '98001377'
+      name: Sussex Post Office and Store
+      city: Kaycee
+      county: Johnson
+      address: Sussex Rd. and Powder R.
+      lon: -106.29538805
+      lat: 43.6975889
+      gers: 1807a2e6-11b3-42d9-9025-eee4b114dfe9
+      eave: 3.4
+      total: 5.7
+    anchor:
+      lon: -106.29538805
+      lat: 43.6975889
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000dee4b7e8e4925ac0b6d5517a4bd945403b93910eea925ac09d03159f4cd94540ac4bd75dea925ac0c2b755b549d945404f9dfd37e5925ac0db89929048d94540dee4b7e8e4925ac0b6d5517a4bd94540
+      bbox:
+      - -106.2955546
+      - 43.697527
+      - -106.2952215
+      - 43.6976508
+    metadata:
+      nrhp:
+        ref: '98001377'
+        name: Sussex Post Office and Store
+        resourceType: building
+        address: Sussex Rd. and Powder R.
+        city: Kaycee
+        county: Johnson
+        state: WYOMING
+        certDate: 1998-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.29515409499999
+        - 43.69770778100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001377
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id033
+        chosen:
+          gers: 1807a2e6-11b3-42d9-9025-eee4b114dfe9
+          version: 1
+          score: 53.4
+          distM: 11.6
+          areaM2: 255.9
+          height: null
+          name: Sussex Post Office and Store
+          sources: &id034
+          - OpenStreetMap
+          evidence: &id035
+          - dist 11.6m
+          - name-sim 1.00 'Sussex Post Office and Store'
+          centroid: &id036
+          - -106.295388
+          - 43.6975889
+        topCandidates:
+        - gers: 1807a2e6-11b3-42d9-9025-eee4b114dfe9
+          version: 1
+          score: 53.4
+          distM: 11.6
+          areaM2: 255.9
+          height: null
+          name: Sussex Post Office and Store
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: d78595aa-50d6-4bff-bfcc-f1d260d6a7ed
+          version: 4
+          score: 0.0
+          distM: 128.0
+          areaM2: 122.3
+          height: 5.435568809509277
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.2955058
+          - 43.6989067
+        - gers: 0fd98086-d7ce-448e-a78f-49d62ec0da02
+          version: 4
+          score: 0.0
+          distM: 114.9
+          areaM2: 114.0
+          height: 4.302041053771973
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.293712
+          - 43.6973875
+        - gers: 3da12688-e29d-4f93-af2e-29e1d2171e6c
+          version: 4
+          score: 0.0
+          distM: 195.8
+          areaM2: 89.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.292643
+          - 43.697798
+        - gers: 0a400176-2bc6-45ab-a4e0-a94a38cc6651
+          version: 4
+          score: 0.0
+          distM: 283.3
+          areaM2: 381.1
+          height: 4.21733283996582
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.2918493
+          - 43.698954
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: 'The two NE shed-roofed additions (WPA/storage/vestibule) barely read as volumes — they appear
+          as small bumps under the main roof edge rather than distinct lean-to blocks against the NE wall, so the merged-width
+          footprint is explained in text but not legible in the model. Secondary: gable-end windows read as single wide openings
+          where photos/Section 7 show paired double windows flanking each end do'
+        judgeRounds: 1
+    footprintProblem: none

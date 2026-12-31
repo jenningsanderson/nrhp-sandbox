@@ -1,0 +1,152 @@
+schema: nrhp-county-index/v1
+state: nevada
+county: Eureka
+countySlug: eureka
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEVADA, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -115.978477
+- 39.503117
+- -115.952477
+- 39.523117
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-73001078:
+    gersId: null
+    nrhpRefs:
+    - '73001078'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Eureka
+    countySlug: eureka
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001078'
+      name: Eureka Historic District
+      city: Eureka
+      county: Eureka
+      address: Along U.S. 50
+      lon: -115.96547730153499
+      lat: 39.51311728603848
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001078'
+        name: Eureka Historic District
+        resourceType: district
+        address: Along U.S. 50
+        city: Eureka
+        county: Eureka
+        state: NEVADA
+        certDate: 1973-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 18
+        point:
+        - -115.96547730153499
+        - 39.51311728603848
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001078.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001078.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001078
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 5bfb7cc4-09c1-4895-8208-196fce443186
+          version: 4
+          score: 61.2
+          distM: 8.8
+          areaM2: 74.8
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9653069
+          - 39.5130233
+        - gers: 098a5ed4-db7a-4b35-bab3-ac5129d47865
+          version: 2
+          score: 58.1
+          distM: 11.9
+          areaM2: 267.2
+          height: 5.981473445892334
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9655476
+          - 39.5129429
+        - gers: 3e9b9f9c-957b-4569-89fa-777c068db426
+          version: 4
+          score: 34.8
+          distM: 35.2
+          areaM2: 56.8
+          height: 3.9122314453125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9650512
+          - 39.5129618
+        - gers: c0a162c8-695e-4bab-9725-ba8d60c13cb0
+          version: 1
+          score: 34.3
+          distM: 35.7
+          areaM2: 57.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9654589
+          - 39.5134734
+        - gers: 5a747607-5736-47b9-ad4d-95370cd2723d
+          version: 4
+          score: 30.0
+          distM: 441.6
+          areaM2: 129.2
+          height: 2.4200730323791504
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9654602
+          - 39.5090827
+      review: null

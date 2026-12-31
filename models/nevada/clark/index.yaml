@@ -1,0 +1,6486 @@
+schema: nrhp-county-index/v1
+state: nevada
+county: Clark
+countySlug: clark
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEVADA, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -115.686452
+- 35.47885
+- -114.0427
+- 36.815104
+counts:
+  entries: 48
+  finished: 8
+  held: 11
+  queued: 0
+  unmatched: 29
+  publishableRefs: 8
+models:
+  unmatched-01000863:
+    gersId: null
+    nrhpRefs:
+    - 01000863
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000863
+      name: Spanish Trail, Old,--Mormon Road Historic District
+      city: Las Vegas
+      county: Clark
+      address: From California border to Arizona across southern Nevada, through Las Vegas
+      lon: -114.91428838893769
+      lat: 36.40694735566384
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01000863
+        name: Spanish Trail, Old,--Mormon Road Historic District
+        resourceType: district
+        address: From California border to Arizona across southern Nevada, through Las Vegas
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2001-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.91428838893769
+        - 36.40694735566384
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000863.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000863.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000863
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  10d92500-4a2e-4844-9803-7691292213e4:
+    gersId: 10d92500-4a2e-4844-9803-7691292213e4
+    nrhpRefs:
+    - 02000819
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 10d92500-4a2e-4844-9803-7691292213e4
+      version: 2
+    footprintProblem: none
+    modelFile: 02000819/candidate.gltf
+    modelPath: models/nevada/clark/02000819/candidate.gltf
+    bytes: 62822
+    sha256: a7182aa65af5000d633ebdb2f1137a4ea5e2d71ac2beb2980ebe3977c54bd2ce
+    web:
+    - ref: 02000819
+      name: LDS Moapa Stake Office Building
+      city: Overton
+      county: Clark
+      address: 161 W. Virginia St.
+      lon: -114.444352925
+      lat: 36.54031165
+      gers: 10d92500-4a2e-4844-9803-7691292213e4
+      eave: 3.4
+      total: 4.6
+    anchor:
+      lon: -114.444352925
+      lat: 36.54031165
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000003999d456f9c5cc097bbe01d2a4542403dd92846719c5cc0a9f8bf232a454240c6771849719c5cc03faa61bf27454240c1d721486f9c5cc02d6d82b92745424003999d456f9c5cc097bbe01d2a454240
+      bbox:
+      - -114.4444144
+      - 36.5402748
+      - -114.4442915
+      - 36.5403485
+    metadata:
+      nrhp:
+        ref: 02000819
+        name: LDS Moapa Stake Office Building
+        resourceType: building
+        address: 161 W. Virginia St.
+        city: Overton
+        county: Clark
+        state: NEVADA
+        certDate: 2002-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.44439219099996
+        - 36.54029974400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000819.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000819.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000819
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 10d92500-4a2e-4844-9803-7691292213e4
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 88.7
+          height: 3.2335615158081055
+          name: Muddy River Camp Daughters of Utah Pioneers Museum
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -114.4443529
+          - 36.5403116
+        topCandidates:
+        - gers: 10d92500-4a2e-4844-9803-7691292213e4
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 88.7
+          height: 3.2335615158081055
+          name: Muddy River Camp Daughters of Utah Pioneers Museum
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 68be26b8-1eae-4d1d-9c79-43fe196f965f
+          version: 2
+          score: 23.7
+          distM: 16.3
+          areaM2: 157.1
+          height: 3.189946413040161
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.3m
+          centroid:
+          - -114.4441503
+          - 36.5402716
+        - gers: cab3b24a-30ee-41f6-8770-08ab3d1b9e4d
+          version: 1
+          score: 18.2
+          distM: 21.8
+          areaM2: 74.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.8m
+          centroid:
+          - -114.4443232
+          - 36.540055
+        - gers: 37bac4a8-4bf4-4e99-bd69-3a6f7b79e021
+          version: 2
+          score: 4.5
+          distM: 35.5
+          areaM2: 128.7
+          height: 4.99735164642334
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.4448396
+          - 36.5402268
+        - gers: 0728d989-5535-4e9e-8c12-91604618580c
+          version: 1
+          score: 0.0
+          distM: 472.5
+          areaM2: 96.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.4464577
+          - 36.5362994
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 5.0
+        mean: 3.9
+        verdict: PASS
+        largestDiscrepancy: Gable parapets/chimneys present but split-face block texture and sidelight/transom entry simplified;
+          roof overhang heavier than photo.
+        judgeRounds: 1
+  unmatched-03000412:
+    gersId: null
+    nrhpRefs:
+    - '03000412'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '03000412'
+      name: John S. Park Historic District
+      city: Las Vegas
+      county: Clark
+      address: Roughly bounded by Charleston Blvd., Las Vegas Blvd., Franklin Ave., and S. Ninth St.
+      lon: -115.1453967394465
+      lat: 36.15222338909323
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '03000412'
+        name: John S. Park Historic District
+        resourceType: district
+        address: Roughly bounded by Charleston Blvd., Las Vegas Blvd., Franklin Ave., and S. Ninth St.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2003-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 126
+        point:
+        - -115.1453967394465
+        - 36.15222338909323
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000412.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000412.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000412
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e68b19e5-1b20-4cfb-b3c6-e0ef01b648eb
+          version: 2
+          score: 67.7
+          distM: 2.3
+          areaM2: 281.3
+          height: 3.3827688694000244
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1455504
+          - 36.152144
+        - gers: cdd2b2de-255c-457b-be57-07f744c2bb1d
+          version: 2
+          score: 65.1
+          distM: 4.9
+          areaM2: 316.9
+          height: 3.385585308074951
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 4.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1455328
+          - 36.1523179
+        - gers: a9c9502b-3106-485e-af1b-5718e6e56749
+          version: 2
+          score: 49.9
+          distM: 20.1
+          areaM2: 322.8
+          height: 3.2124886512756348
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.145505
+          - 36.1525113
+        - gers: d2d95d5e-01c3-426d-9306-5c8c393e169c
+          version: 2
+          score: 47.1
+          distM: 22.9
+          areaM2: 165.5
+          height: 2.8086020946502686
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1455096
+          - 36.1519374
+        - gers: 5d9dd90f-6a99-4271-83ff-4e30b68aee8d
+          version: 2
+          score: 42.7
+          distM: 27.3
+          areaM2: 227.9
+          height: 3.6974449157714844
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1450743
+          - 36.1520098
+      review: null
+  unmatched-03001509:
+    gersId: null
+    nrhpRefs:
+    - 03001509
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 03001509
+      name: Clark Avenue Railroad Underpass
+      city: Las Vegas
+      county: Clark
+      address: Jct. of Bonanza Rd. and Union Pacific Railroad Tracks
+      lon: -115.14399767199995
+      lat: 36.17717553700004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 03001509
+        name: Clark Avenue Railroad Underpass
+        resourceType: structure
+        address: Jct. of Bonanza Rd. and Union Pacific Railroad Tracks
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2004-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.14399767199995
+        - 36.17717553700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001509.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001509.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001509
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: b2cde4b1-d546-4517-8a68-2828436e705d
+          version: 2
+          score: 5.6
+          distM: 34.4
+          areaM2: 3414.4
+          height: 6.618984699249268
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1435109
+          - 36.1779078
+        - gers: 2b6d97ef-b396-4cfe-b550-d3f298dc2870
+          version: 2
+          score: 0.0
+          distM: 402.5
+          areaM2: 2256.4
+          height: 14.38553524017334
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.147095
+          - 36.1741263
+        - gers: b45b79d7-9602-4865-9dd7-95805f1f8647
+          version: 2
+          score: 0.0
+          distM: 415.7
+          areaM2: 8161.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.1481655
+          - 36.1741731
+        - gers: 99f2d7a3-ebe5-4d78-ac23-7a00e5bb4cd2
+          version: 4
+          score: 0.0
+          distM: 408.4
+          areaM2: 68.5
+          height: 5.816257476806641
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1472965
+          - 36.174572
+        - gers: ebd451bb-9e25-45c3-a2ca-f5b77f20f39a
+          version: 4
+          score: 0.0
+          distM: 350.8
+          areaM2: 440.6
+          height: 4.336615562438965
+          name: The Wagen
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1478005
+          - 36.1761058
+      review: null
+  unmatched-04001529:
+    gersId: null
+    nrhpRefs:
+    - 04001529
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04001529
+      name: St. Thomas Memorial Cemetery
+      city: Overton
+      county: Clark
+      address: Magnasite Rd. off Moapa Valley Blvd.
+      lon: -114.43577121899995
+      lat: 36.520647360000055
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 04001529
+        name: St. Thomas Memorial Cemetery
+        resourceType: site
+        address: Magnasite Rd. off Moapa Valley Blvd.
+        city: Overton
+        county: Clark
+        state: NEVADA
+        certDate: 2005-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.43577121899995
+        - 36.520647360000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001529.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001529.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001529
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: cf83e919-fe35-45c4-8153-81632eea9053
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 198.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -114.435822
+          - 36.5206303
+        - gers: 193c07ea-ea8a-452e-8923-5abed366e3db
+          version: 2
+          score: 0.0
+          distM: 549.6
+          areaM2: 565.0
+          height: 4.13992166519165
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.4317773
+          - 36.5167023
+        - gers: e102aa81-6a33-40df-ab22-6bf52a611d57
+          version: 4
+          score: 0.0
+          distM: 504.0
+          areaM2: 164.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.438979
+          - 36.516819
+        - gers: a7ac2855-d952-4237-bec7-d67332e3c0ee
+          version: 4
+          score: 0.0
+          distM: 368.5
+          areaM2: 23.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.4319356
+          - 36.5193652
+        - gers: ddc3feca-76e1-4a81-ad1b-8b18399133f2
+          version: 4
+          score: 0.0
+          distM: 342.8
+          areaM2: 141.5
+          height: 4.668496131896973
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.431871
+          - 36.5205761
+      review: null
+  unmatched-06001060:
+    gersId: null
+    nrhpRefs:
+    - '06001060'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '06001060'
+      name: Woodlawn Cemetery
+      city: Las Vegas
+      county: Clark
+      address: 1500 Las Vegas Blvd N
+      lon: -115.12949984528298
+      lat: 36.187350696924085
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '06001060'
+        name: Woodlawn Cemetery
+        resourceType: district
+        address: 1500 Las Vegas Blvd N
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2006-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.12949984528298
+        - 36.187350696924085
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001060.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001060.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001060
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f4d0b4d3-af67-44c4-9b91-d53d534db65b
+          version: 1
+          score: 30.0
+          distM: 90.9
+          areaM2: 173.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1290843
+          - 36.1864958
+        - gers: 0ffc64f0-abc7-40a9-8184-8294f2ad0397
+          version: 2
+          score: 30.0
+          distM: 78.9
+          areaM2: 152.4
+          height: 3.112980842590332
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1291515
+          - 36.18663
+        - gers: 661118df-5f09-472e-a143-b8c9adb83c87
+          version: 4
+          score: 0.0
+          distM: 471.4
+          areaM2: 20.6
+          height: 2.944903612136841
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1276327
+          - 36.1833564
+        - gers: 332de1d2-cc11-4656-b68e-10faae3ef391
+          version: 2
+          score: 0.0
+          distM: 462.2
+          areaM2: 171.2
+          height: 3.3733062744140625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1275161
+          - 36.1834204
+        - gers: 5022d36a-6ddd-442e-ae01-7938b78ae4f9
+          version: 4
+          score: 0.0
+          distM: 461.9
+          areaM2: 36.4
+          height: 2.5971338748931885
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1276363
+          - 36.1834269
+      review: null
+  unmatched-08000229:
+    gersId: null
+    nrhpRefs:
+    - 08000229
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08000229
+      name: Spanish Trail, Old,--Mormon Road Historic District (Boundary Increase)
+      city: Moapa
+      county: Clark
+      address: Near jct. of I 15 & NV 169
+      lon: -114.5191658552903
+      lat: 36.68043902222222
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08000229
+        name: Spanish Trail, Old,--Mormon Road Historic District (Boundary Increase)
+        resourceType: site
+        address: Near jct. of I 15 & NV 169
+        city: Moapa
+        county: Clark
+        state: NEVADA
+        certDate: 2008-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.5191658552903
+        - 36.68043902222222
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000229.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000229.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000229
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-08001392:
+    gersId: null
+    nrhpRefs:
+    - 08001392
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08001392
+      name: Walking Box Ranch
+      city: Searchlight
+      county: Clark
+      address: 6333 W. NV 164
+      lon: -115.04070893272863
+      lat: 35.48884956773051
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08001392
+        name: Walking Box Ranch
+        resourceType: district
+        address: 6333 W. NV 164
+        city: Searchlight
+        county: Clark
+        state: NEVADA
+        certDate: 2009-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 2
+        point:
+        - -115.04070893272863
+        - 35.48884956773051
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001392.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001392.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001392
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-09000284:
+    gersId: null
+    nrhpRefs:
+    - 09000284
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000284
+      name: '"Welcome to Fabulous Las Vegas" Sign, The'
+      city: Paradise Township
+      county: Clark
+      address: Las Vegas Blvd., in public right of way, approx. .5 mi. S. of intersection with Russell Rd.
+      lon: -115.17354226199996
+      lat: 36.08346603700005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000284
+        name: '"Welcome to Fabulous Las Vegas" Sign, The'
+        resourceType: object
+        address: Las Vegas Blvd., in public right of way, approx. .5 mi. S. of intersection with Russell Rd.
+        city: Paradise Township
+        county: Clark
+        state: NEVADA
+        certDate: 2009-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.17354226199996
+        - 36.08346603700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000284.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000284.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000284
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 0a83d95e-eb9b-4bd6-aacc-4096bff49f1d
+          version: 3
+          score: 25.3
+          distM: 14.7
+          areaM2: 1003.7
+          height: 7.134660243988037
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.7m
+          centroid:
+          - -115.1738735
+          - 36.0832978
+        - gers: 393e8a7e-f1d9-45c1-9fbb-cf1d9ac898f4
+          version: 1
+          score: 15.0
+          distM: 387.0
+          areaM2: 933.2
+          height: 9.0
+          name: Signature Aviation LAS
+          sources:
+          - OpenStreetMap
+          evidence:
+          - house-number in building name
+          centroid:
+          - -115.1710573
+          - 36.0802455
+        - gers: ae0eaef5-637f-47d7-a868-db3292d110d3
+          version: 4
+          score: 15.0
+          distM: 147.3
+          areaM2: 3419.4
+          height: 10.0
+          name: Las Vegas Harley-Davidson
+          sources:
+          - OpenStreetMap
+          evidence:
+          - house-number in building name
+          centroid:
+          - -115.1715745
+          - 36.0832176
+        - gers: 6ea4d3c4-897e-4060-aaeb-69e0f1150524
+          version: 2
+          score: 15.0
+          distM: 84.5
+          areaM2: 1716.0
+          height: 5.215581893920898
+          name: Las Vegas Metropolitan Police Southern Command
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -115.1738687
+          - 36.0845118
+        - gers: 7d18cb4c-59d8-4ddd-a450-db610c631475
+          version: 2
+          score: 0.0
+          distM: 402.0
+          areaM2: 138.0
+          height: 6.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.1712755
+          - 36.0802404
+      review: null
+  unmatched-09000846:
+    gersId: null
+    nrhpRefs:
+    - 09000846
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000846
+      name: Berkley Square
+      city: Las Vegas
+      county: Clark
+      address: Area bounded by Byrnes Ave., D St., Leonard Ave., and G St.
+      lon: -115.14934094049721
+      lat: 36.19045719136536
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000846
+        name: Berkley Square
+        resourceType: district
+        address: Area bounded by Byrnes Ave., D St., Leonard Ave., and G St.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2009-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 95
+        point:
+        - -115.14934094049721
+        - 36.19045719136536
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000846.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000846.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000846
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 8ef4c51a-2bdb-44bf-a253-7400ff100baf
+          version: 4
+          score: 68.9
+          distM: 1.1
+          areaM2: 250.1
+          height: 3.2082560062408447
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1494369
+          - 36.1903627
+        - gers: 062392d7-aac0-4d87-9761-6bc0a34a217d
+          version: 4
+          score: 68.4
+          distM: 1.6
+          areaM2: 245.9
+          height: 3.6239397525787354
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1492354
+          - 36.1903901
+        - gers: 9493af6a-7212-4e91-9b75-78e88755c4df
+          version: 4
+          score: 51.3
+          distM: 18.7
+          areaM2: 293.5
+          height: 3.401658773422241
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1494602
+          - 36.1907075
+        - gers: 20b82d72-3e86-44c7-bb25-35b2c05992b5
+          version: 4
+          score: 50.5
+          distM: 19.5
+          areaM2: 212.0
+          height: 3.1857728958129883
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1496356
+          - 36.1903653
+        - gers: 0c20f78e-f972-42e1-a422-59f52528d7eb
+          version: 4
+          score: 49.6
+          distM: 20.4
+          areaM2: 238.1
+          height: 3.6784846782684326
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1492565
+          - 36.19073
+      review: null
+  unmatched-100007431:
+    gersId: null
+    nrhpRefs:
+    - '100007431'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100007431'
+      name: Las Vegas High School Historic District
+      city: Las Vegas
+      county: Clark
+      address: 315 South 7th St., 925 East Clark Ave.
+      lon: -115.13944078610733
+      lat: 36.16404976300246
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100007431'
+        name: Las Vegas High School Historic District
+        resourceType: district
+        address: 315 South 7th St., 925 East Clark Ave.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2022-03-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 7
+        point:
+        - -115.13944078610733
+        - 36.16404976300246
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007431.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007431.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007431
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 917ce005-4f77-4a5f-8878-30f3e312b8f8
+          version: 1
+          score: 120.0
+          distM: 0.0
+          areaM2: 1349.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1394666
+          - 36.1639147
+        - gers: ec0a859e-2df1-48d0-84fe-1b1b2fbc4f15
+          version: 2
+          score: 56.3
+          distM: 13.7
+          areaM2: 839.3
+          height: 2.7169387340545654
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1394209
+          - 36.1643298
+        - gers: 40c314db-395b-4d0b-91b5-0601832cfaf4
+          version: 3
+          score: 30.0
+          distM: 121.7
+          areaM2: 2048.0
+          height: 9.36231803894043
+          name: Performing Arts Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1385462
+          - 36.1628855
+        - gers: 26880f5d-a9b4-4f63-a422-5f4f498b8b27
+          version: 2
+          score: 30.0
+          distM: 55.2
+          areaM2: 3235.9
+          height: 8.237689018249512
+          name: Lowden Theater
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1391401
+          - 36.1632219
+        - gers: b955cb0d-db25-40f8-a75a-ab12470fa9ac
+          version: 4
+          score: 30.0
+          distM: 79.2
+          areaM2: 81.9
+          height: 0.9943262338638306
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1386083
+          - 36.1644219
+      review: null
+  b57b48ae-0efb-4216-8581-f68dcb59853e:
+    gersId: b57b48ae-0efb-4216-8581-f68dcb59853e
+    nrhpRefs:
+    - '100009944'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: b57b48ae-0efb-4216-8581-f68dcb59853e
+      version: 2
+    footprintProblem: none
+    modelFile: 100009944/candidate.gltf
+    modelPath: models/nevada/clark/100009944/candidate.gltf
+    bytes: 87218
+    sha256: 2b33fa754878a416a1777ff116788a55d5c4bee7b49e5e05f3056308fa24adb5
+    web:
+    - ref: '100009944'
+      name: Leroy and Carrie Christensen House
+      city: Las Vegas
+      county: Clark
+      address: 500 W. Van Buren Street
+      lon: -115.14866876666667
+      lat: 36.187288716666664
+      gers: b57b48ae-0efb-4216-8581-f68dcb59853e
+      eave: 5.6
+      total: 8.4
+    anchor:
+      lon: -115.14866876666667
+      lat: 36.187288716666664
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000aa79330f85c95cc097d17e5afb17424075c295fd84c95cc0e1bdfe7ff717424028428fbd83c95cc0c376418ef71742407b40eac083c95cc0ecdb4944f817424005583f9182c95cc03ad5b551f8174240e710829f82c95cc05c430477fb174240aa79330f85c95cc097d17e5afb174240
+      bbox:
+      - -115.1487463
+      - 36.1872406
+      - -115.1485942
+      - 36.1873616
+    metadata:
+      nrhp:
+        ref: '100009944'
+        name: Leroy and Carrie Christensen House
+        resourceType: building
+        address: 500 W. Van Buren Street
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2024-02-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -115.14867642921911
+        - 36.18725475716707
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009944.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009944.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009944
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b57b48ae-0efb-4216-8581-f68dcb59853e
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 159.0
+          height: 4.719625949859619
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id006
+          - -115.1486738
+          - 36.1873057
+        topCandidates:
+        - gers: b57b48ae-0efb-4216-8581-f68dcb59853e
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 159.0
+          height: 4.719625949859619
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 4b338aab-11dc-4681-9548-30218462c385
+          version: 2
+          score: 29.4
+          distM: 10.6
+          areaM2: 221.7
+          height: 4.934139251708984
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.6m
+          centroid:
+          - -115.1488497
+          - 36.1872108
+        - gers: b0fdb882-b234-4b69-8c97-878545332d93
+          version: 1
+          score: 24.4
+          distM: 15.6
+          areaM2: 32.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.6m
+          centroid:
+          - -115.1488639
+          - 36.1873451
+        - gers: 47d1b4ab-479e-423b-840b-bc7caa2e7751
+          version: 2
+          score: 0.2
+          distM: 39.8
+          areaM2: 255.1
+          height: 4.104252338409424
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1488508
+          - 36.1877069
+        - gers: f8200f26-9df1-42dd-abce-73cf5759392d
+          version: 4
+          score: 0.0
+          distM: 559.7
+          areaM2: 311.6
+          height: 1.21193528175354
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1525853
+          - 36.1831815
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: 'Substitute-source only (NPS not digitized, no Mapillary): round stone tower/conical roof present
+          but openings, stone/stucco mix and front L gable are inferred, not photo-verified.'
+        judgeRounds: 1
+  80e77dc0-015c-4ac1-93e1-0e244793a61a:
+    gersId: 80e77dc0-015c-4ac1-93e1-0e244793a61a
+    nrhpRefs:
+    - '100010949'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100010949'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 80e77dc0-015c-4ac1-93e1-0e244793a61a
+      version: 2
+    footprintProblem: none
+    modelFile: 100010949/candidate.gltf
+    modelPath: models/nevada/clark/100010949/candidate.gltf
+    bytes: 212699
+    sha256: 4b48aa95725466bb486f5c4d3006e7dbe7e388bcae6a76305c2dde00fe49c33f
+    web:
+    - ref: '100010949'
+      name: LULAC Multi-Purpose Senior Center
+      city: Las Vegas
+      county: Clark
+      address: 330 N. 13th Street
+      lon: -115.129556
+      lat: 36.168658375
+      gers: 80e77dc0-015c-4ac1-93e1-0e244793a61a
+      eave: 4.2
+      total: 6.0
+    anchor:
+      lon: -115.129556
+      lat: 36.168658375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000999a046f48c85cc03ffd67cd8f1542407c8159a148c85cc0e179a9d8981542408124ecdb49c85cc04182e2c798154240395e81e849c85cc01096b1a19b1542403ecdc98b4cc85cc0cea623809b154240cd599f724cc85cc066c0594a96154240cd7344be4bc85cc0363cbd5296154240a4c684984bc85cc05d16139b8f154240999a046f48c85cc03ffd67cd8f154240
+      bbox:
+      - -115.129672
+      - 36.168445
+      - -115.129421
+      - 36.168812
+    metadata:
+      nrhp:
+        ref: '100010949'
+        name: LULAC Multi-Purpose Senior Center
+        resourceType: building
+        address: 330 N. 13th Street
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2024-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -115.12952578499994
+        - 36.16862437900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010949.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010949.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010949
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 80e77dc0-015c-4ac1-93e1-0e244793a61a
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 704.2
+          height: 5.368837833404541
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -115.1295421
+          - 36.1686264
+        topCandidates:
+        - gers: 80e77dc0-015c-4ac1-93e1-0e244793a61a
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 704.2
+          height: 5.368837833404541
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: a9c4819e-21e4-4773-a6d8-4c5e4fe2a6cc
+          version: 2
+          score: 0.0
+          distM: 244.2
+          areaM2: 282.2
+          height: 3.063838481903076
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1267925
+          - 36.1693621
+        - gers: b0faccd6-9f32-4644-bc20-3b8a9708407f
+          version: 2
+          score: 0.0
+          distM: 290.0
+          areaM2: 197.7
+          height: 3.045828342437744
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1263175
+          - 36.1693641
+        - gers: 2a42b7ae-4ecd-4f5d-b0fd-803d050ca8c2
+          version: 4
+          score: 0.0
+          distM: 362.9
+          areaM2: 285.2
+          height: 3.259756088256836
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1254374
+          - 36.1693614
+        - gers: f46077af-6f3a-43b4-8cdf-cdb38e6ed991
+          version: 4
+          score: 0.0
+          distM: 336.6
+          areaM2: 294.6
+          height: 3.7593719959259033
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1257433
+          - 36.1694002
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Triple-arch entry pavilion/2015-addition distinction still do not read in the stage-5 render and
+          bay rhythm remains substitute-source inference with no NPS photos in cache-tranche2-3 (placeholder PDFs).
+        judgeRounds: 2
+  7da751d6-945b-4612-863d-e6d709cfad5b:
+    gersId: 7da751d6-945b-4612-863d-e6d709cfad5b
+    nrhpRefs:
+    - '11001086'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '11001086'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 7da751d6-945b-4612-863d-e6d709cfad5b
+      version: 4
+    footprintProblem: reassigned-assumptive
+    modelFile: 11001086/candidate.gltf
+    modelPath: models/nevada/clark/11001086/candidate.gltf
+    bytes: 226786
+    sha256: b19c831c1a36048b55c7502893edca4002bfde0dc8dfb491c7b9be3480499432
+    web:
+    - ref: '11001086'
+      name: Morelli House
+      city: Las Vegas
+      county: Clark
+      address: 861 E. Bridger Ave.
+      lon: -115.13869734999999
+      lat: 36.16713276666667
+      gers: 7da751d6-945b-4612-863d-e6d709cfad5b
+      eave: 3.3
+      total: 3.9
+    anchor:
+      lon: -115.13869734999999
+      lat: 36.16713276666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000046be6dae1c85cc0f183f3a963154240647f8fb0dec85cc0a44808a0621542408e740646dec85cc08423edeb65154240f8f076cee0c85cc03139ffc06615424093286a1fe1c85cc01abbe93b6415424092f7bbc1e1c85cc0bbe0c27064154240046be6dae1c85cc0f183f3a963154240
+      bbox:
+      - -115.1387851
+      - 36.1670723
+      - -115.1385665
+      - 36.1671983
+    metadata:
+      nrhp:
+        ref: '11001086'
+        name: Morelli House
+        resourceType: building
+        address: 861 E. Bridger Ave.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2012-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.13877064399998
+        - 36.16688131300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11001086.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11001086.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11001086
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7da751d6-945b-4612-863d-e6d709cfad5b
+          version: 4
+          score: 16.0
+          distM: 24.0
+          areaM2: 171.2
+          height: 4.379403591156006
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 24.0m
+          centroid: &id012
+          - -115.1386624
+          - 36.167134
+        topCandidates:
+        - gers: 2cdf24be-42ca-417e-882d-e272d4f38fa6
+          version: 2
+          score: 33.6
+          distM: 6.4
+          areaM2: 2733.3
+          height: null
+          name: eat.
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.4m
+          centroid:
+          - -115.139098
+          - 36.166529
+        - gers: 8865ca67-54b0-42d8-89e1-8013e3349e09
+          version: 3
+          score: 18.4
+          distM: 21.6
+          areaM2: 1143.2
+          height: 5.531246662139893
+          name: The Bargain Motel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.6m
+          centroid:
+          - -115.1384256
+          - 36.1665358
+        - gers: 7da751d6-945b-4612-863d-e6d709cfad5b
+          version: 4
+          score: 16.0
+          distM: 24.0
+          areaM2: 171.2
+          height: 4.379403591156006
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 739cc24a-f141-4bef-abb0-2743486a3d44
+          version: 2
+          score: 13.6
+          distM: 197.7
+          areaM2: 730.6
+          height: 8.194826126098633
+          name: Brew It Coffee House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Brew It Coffee House'
+          centroid:
+          - -115.1409849
+          - 36.1660978
+        - gers: 49fc8859-5c93-47df-ac0d-d5cbdf259739
+          version: 1
+          score: 10.7
+          distM: 29.3
+          areaM2: 54.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.1388978
+          - 36.1671742
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'Text-only (Photos placeholder): open-work screens/battens now read, but robin''s-egg blue double
+          doors are not colourable in the palette and rear glass bank/clerestory remain weak in render; reassigned footprint
+          unverified.'
+        judgeRounds: 2
+  unmatched-13000010:
+    gersId: null
+    nrhpRefs:
+    - '13000010'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000010'
+      name: El Cortez Hotel and Casino
+      city: Las Vegas
+      county: Clark
+      address: 600 Fremont St.
+      lon: -115.13944408999998
+      lat: 36.17088116200006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13000010'
+        name: El Cortez Hotel and Casino
+        resourceType: district
+        address: 600 Fremont St.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2013-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.13944408999998
+        - 36.17088116200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000010.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000010.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000010
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 920ae312-221e-4a6c-a741-96a404f6100b
+          version: 5
+          score: 25.0
+          distM: 227.8
+          areaM2: 10525.8
+          height: 12.0
+          name: Fremont Street Experience Parking
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1416413
+          - 36.1689101
+        - gers: 2c2f8fc0-b7c8-494d-a5d8-edcde16de9c6
+          version: 3
+          score: 25.0
+          distM: 146.5
+          areaM2: 671.7
+          height: 6.192139148712158
+          name: El Cortez Hotel and Casino
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'El Cortez Hotel and Casino'
+          centroid:
+          - -115.1376163
+          - 36.171154
+        - gers: 8e2a3d8c-e8ed-4d3d-b2f5-f4eca7bb6971
+          version: 3
+          score: 22.9
+          distM: 139.4
+          areaM2: 5457.2
+          height: 12.453302383422852
+          name: El Cortez Hotel & Casino
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.92 'El Cortez Hotel & Casino'
+          centroid:
+          - -115.1388306
+          - 36.1691854
+        - gers: a4d4457a-ebdf-4480-b70a-dd6b95e68378
+          version: 2
+          score: 14.6
+          distM: 25.4
+          areaM2: 1093.8
+          height: 11.104954719543457
+          name: Oasis at Gold Spike
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1398853
+          - 36.1711106
+        - gers: c748c3d2-d148-425d-b2ad-2d5a71988115
+          version: 5
+          score: 14.3
+          distM: 267.7
+          areaM2: 10927.0
+          height: 54.0
+          name: Fremont Hotel & Casino Las Vegas
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'Fremont Hotel & Casino Las Vegas'
+          centroid:
+          - -115.1431394
+          - 36.1710398
+      review: null
+  740bb43b-1abe-4bd7-9334-ab61cb5eed3b:
+    gersId: 740bb43b-1abe-4bd7-9334-ab61cb5eed3b
+    nrhpRefs:
+    - '15000009'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 740bb43b-1abe-4bd7-9334-ab61cb5eed3b
+      version: 2
+    footprintProblem: none
+    modelFile: 15000009/candidate.gltf
+    modelPath: models/nevada/clark/15000009/candidate.gltf
+    bytes: 152764
+    sha256: 0d300134df2538a0a5396f429a164f1fca188ede9c63da554c910eaa97fc60c5
+    web:
+    - ref: '15000009'
+      name: Harrison's Guest House
+      city: Las Vegas
+      county: Clark
+      address: 1001 F St.
+      lon: -115.1497537625
+      lat: 36.18207085
+      gers: 740bb43b-1abe-4bd7-9334-ab61cb5eed3b
+      eave: 3.6
+      total: 6.2
+    anchor:
+      lon: -115.1497537625
+      lat: 36.18207085
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000d220600894c95cc0a202cc214e17424002bc051294c95cc0bf29ac5450174240ad2aa0f595c95cc00df5053e50174240726e13ee95c95cc019051c9d4e174240dc0429c297c95cc0fc8f4c874e174240fa4be6b397c95cc04b6716574b1742407ec3448394c95cc0df54ff7b4b174240a23d038f94c95cc091c5ec1b4e174240d220600894c95cc0a202cc214e174240
+      bbox:
+      - -115.1498876
+      - 36.1819867
+      - -115.1496602
+      - 36.182139
+    metadata:
+      nrhp:
+        ref: '15000009'
+        name: Harrison's Guest House
+        resourceType: building
+        address: 1001 F St.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 2016-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.14974249299996
+        - 36.182099436000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000009.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000009.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000009
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 740bb43b-1abe-4bd7-9334-ab61cb5eed3b
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 252.1
+          height: 3.2252848148345947
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -115.1497703
+          - 36.1820556
+        topCandidates:
+        - gers: 740bb43b-1abe-4bd7-9334-ab61cb5eed3b
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 252.1
+          height: 3.2252848148345947
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 346738ca-2357-4e3a-9d4c-6c8c43eb317b
+          version: 4
+          score: 31.1
+          distM: 8.9
+          areaM2: 31.4
+          height: 1.6363636255264282
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.9m
+          centroid:
+          - -115.149884
+          - 36.1821294
+        - gers: 78d16b21-8f1a-4769-b3ba-4273ef09bcb8
+          version: 4
+          score: 25.9
+          distM: 14.1
+          areaM2: 57.3
+          height: 3.2282497882843018
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.1m
+          centroid:
+          - -115.1497535
+          - 36.1822645
+        - gers: dbf9f55c-ea4a-4949-b6d8-7b6db04136fe
+          version: 2
+          score: 4.3
+          distM: 35.7
+          areaM2: 419.1
+          height: 3.852701425552368
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.150223
+          - 36.1820946
+        - gers: ce379882-190f-4f74-8a5d-eb3be6029d74
+          version: 1
+          score: 2.6
+          distM: 37.4
+          areaM2: 82.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.1497372
+          - 36.1817121
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: 'Text-only (Photos placeholder): picture-window/boxed-bay and guest-house detail remain simplified
+          and some openings read as sparse X panels.'
+        judgeRounds: 2
+  930e589b-b992-463a-b295-e219ddc1cad2:
+    gersId: 930e589b-b992-463a-b295-e219ddc1cad2
+    nrhpRefs:
+    - '72000764'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '72000764'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 930e589b-b992-463a-b295-e219ddc1cad2
+      version: 1
+    footprintProblem: reassigned-assumptive
+    modelFile: 72000764/candidate.gltf
+    modelPath: models/nevada/clark/72000764/candidate.gltf
+    bytes: 245827
+    sha256: 20709bca17bedddf10e1ec5acf54e5e847c871928b9c60e853bd74a88ab6f729
+    web:
+    - ref: '72000764'
+      name: Las Vegas Mormon Fort
+      city: Las Vegas
+      county: Clark
+      address: 900 Las Vegas Blvd., N.
+      lon: -115.1330871
+      lat: 36.1804579
+      gers: 930e589b-b992-463a-b295-e219ddc1cad2
+      eave: 3.6
+      total: 4.4
+    anchor:
+      lon: -115.1330871
+      lat: 36.1804579
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000008000000e783aff982c85cc08993a06417174240c925e9f582c85cc0227a08991a1742408d7dc9c683c85cc07578639c1a174240aa317c9f85c85cc087b542a21a174240214bd52c86c85cc0b134f0a31a1742403ea99b3086c85cc0838eb16e17174240753bfbca83c85cc047d2246717174240e783aff982c85cc08993a06417174240
+      bbox:
+      - -115.1331903
+      - 36.1804014
+      - -115.1329932
+      - 36.1805005
+    metadata:
+      nrhp:
+        ref: '72000764'
+        name: Las Vegas Mormon Fort
+        resourceType: building
+        address: 900 Las Vegas Blvd., N.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.13325097199998
+        - 36.18025363600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000764.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000764.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000764
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 930e589b-b992-463a-b295-e219ddc1cad2
+          version: 1
+          score: 22.6
+          distM: 17.4
+          areaM2: 191.7
+          height: 5.392765522003174
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 17.4m
+          centroid: &id018
+          - -115.1330918
+          - 36.1804509
+        topCandidates:
+        - gers: f1cb5321-8f5b-44be-b0df-9788535d4174
+          version: 2
+          score: 52.8
+          distM: 12.2
+          areaM2: 3287.8
+          height: 6.348653316497803
+          name: Las Vegas Natural History Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.2m
+          - road-name in building name
+          centroid:
+          - -115.1337922
+          - 36.1799389
+        - gers: bc805173-83e5-4739-81d4-a553ee12b247
+          version: 2
+          score: 33.3
+          distM: 6.7
+          areaM2: 56.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.7m
+          centroid:
+          - -115.133198
+          - 36.1803399
+        - gers: 51d03b09-3902-43c6-91fe-ceecac1d6eeb
+          version: 3
+          score: 25.0
+          distM: 187.3
+          areaM2: 7226.5
+          height: 12.134325981140137
+          name: Department of Human Resources - City of Las Vegas
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1356846
+          - 36.1793557
+        - gers: 930e589b-b992-463a-b295-e219ddc1cad2
+          version: 1
+          score: 22.6
+          distM: 17.4
+          areaM2: 191.7
+          height: 5.392765522003174
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: d5d8ced4-f6d2-4455-9dfc-e5a5ed6cc434
+          version: 4
+          score: 19.7
+          distM: 20.3
+          areaM2: 100.4
+          height: 2.6777493953704834
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -115.133495
+          - 36.1803896
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Chosen adobe block identity vs later complex remains unverified; ten windows/three doors and wall
+          taper still sparse under the canopy. 78003379 grouped here.
+        judgeRounds: 2
+  unmatched-74001143:
+    gersId: null
+    nrhpRefs:
+    - '74001143'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74001143'
+      name: Mormon Well Spring
+      city: Las Vegas
+      county: Clark
+      address: N of Las Vegas on Mormon Spring
+      lon: -115.09668234799994
+      lat: 36.64413194000008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74001143'
+        name: Mormon Well Spring
+        resourceType: site
+        address: N of Las Vegas on Mormon Spring
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1974-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.09668234799994
+        - 36.64413194000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001143.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001143.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001143
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 025fee25-ee35-4634-a349-ede4b2ac614b
+          version: 1
+          score: 0.0
+          distM: 454.5
+          areaM2: 7.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.0999432
+          - 36.6472995
+      review: null
+  unmatched-74001144:
+    gersId: null
+    nrhpRefs:
+    - '74001144'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74001144'
+      name: Potosi
+      city: Las Vegas
+      county: Clark
+      address: S of Las Vegas off I-15 near Potosi Pass
+      lon: -115.54445574329698
+      lat: 35.96677310878762
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74001144'
+        name: Potosi
+        resourceType: district
+        address: S of Las Vegas off I-15 near Potosi Pass
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1974-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.54445574329698
+        - 35.96677310878762
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001144.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001144.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001144
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-75001106:
+    gersId: null
+    nrhpRefs:
+    - '75001106'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001106'
+      name: Hidden Forest Cabin
+      city: Las Vegas
+      county: Clark
+      address: About 20 mi. N of Las Vegas on Hidden Forest Rd.
+      lon: -115.21893297399998
+      lat: 36.631726884000045
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001106'
+        name: Hidden Forest Cabin
+        resourceType: building
+        address: About 20 mi. N of Las Vegas on Hidden Forest Rd.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1975-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.21893297399998
+        - 36.631726884000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001106.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001106.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001106
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-75001107:
+    gersId: null
+    nrhpRefs:
+    - '75001107'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 22.4m score 47.6'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001107'
+      name: Kyle Ranch
+      city: North Las Vegas
+      county: Clark
+      address: Losee St. and Carey Ave.
+      lon: -115.1400371520227
+      lat: 36.20437877278902
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001107'
+        name: Kyle Ranch
+        resourceType: building
+        address: Losee St. and Carey Ave.
+        city: North Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1975-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -115.1400371520227
+        - 36.20437877278902
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001107.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001107.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001107
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 71ee6509-780f-446f-885c-bfb00593b948
+          version: 2
+          score: 47.6
+          distM: 22.4
+          areaM2: 9557.4
+          height: 8.822850227355957
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1394487
+          - 36.204155
+        - gers: e4ed34d3-0879-4d47-9b23-6ff0dc1cc135
+          version: 4
+          score: 36.2
+          distM: 33.8
+          areaM2: 37.2
+          height: 1.9066873788833618
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1404345
+          - 36.20428
+        - gers: a76e24d3-86b6-4b3b-981b-b835e6569339
+          version: 4
+          score: 30.0
+          distM: 117.9
+          areaM2: 214.1
+          height: 2.4750406742095947
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1392399
+          - 36.2034089
+        - gers: a8721e58-6cb5-4465-a960-741af8c67e73
+          version: 4
+          score: 30.0
+          distM: 119.6
+          areaM2: 14.3
+          height: 7.461538314819336
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1390624
+          - 36.203609
+        - gers: 4c92e681-455b-40bc-ac98-858aaad7820c
+          version: 4
+          score: 30.0
+          distM: 116.1
+          areaM2: 12.2
+          height: 6.815165996551514
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1390621
+          - 36.2036583
+      review: null
+  unmatched-78003379:
+    gersId: null
+    nrhpRefs:
+    - '78003379'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 12.2m score 52.8'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78003379'
+      name: Las Vegas Mormon Fort (Boundary Increase)
+      city: Las Vegas
+      county: Clark
+      address: 900 Las Vegas Blvd., N
+      lon: -115.13325097199998
+      lat: 36.18025363600003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78003379'
+        name: Las Vegas Mormon Fort (Boundary Increase)
+        resourceType: building
+        address: 900 Las Vegas Blvd., N
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1978-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.13325097199998
+        - 36.18025363600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78003379.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78003379.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78003379
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: f1cb5321-8f5b-44be-b0df-9788535d4174
+          version: 2
+          score: 52.8
+          distM: 12.2
+          areaM2: 3287.8
+          height: 6.348653316497803
+          name: Las Vegas Natural History Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.2m
+          - road-name in building name
+          centroid:
+          - -115.1337922
+          - 36.1799389
+        - gers: bc805173-83e5-4739-81d4-a553ee12b247
+          version: 2
+          score: 33.3
+          distM: 6.7
+          areaM2: 56.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.7m
+          centroid:
+          - -115.133198
+          - 36.1803399
+        - gers: 51d03b09-3902-43c6-91fe-ceecac1d6eeb
+          version: 3
+          score: 25.0
+          distM: 187.3
+          areaM2: 7226.5
+          height: 12.134325981140137
+          name: Department of Human Resources - City of Las Vegas
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1356846
+          - 36.1793557
+        - gers: 930e589b-b992-463a-b295-e219ddc1cad2
+          version: 1
+          score: 22.6
+          distM: 17.4
+          areaM2: 191.7
+          height: 5.392765522003174
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.4m
+          centroid:
+          - -115.1330918
+          - 36.1804509
+        - gers: d5d8ced4-f6d2-4455-9dfc-e5a5ed6cc434
+          version: 4
+          score: 19.7
+          distM: 20.3
+          areaM2: 100.4
+          height: 2.6777493953704834
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -115.133495
+          - 36.1803896
+      review: null
+  dccc8488-2b0d-4f61-8fe9-dbf1e6c7ea18:
+    gersId: dccc8488-2b0d-4f61-8fe9-dbf1e6c7ea18
+    nrhpRefs:
+    - '79001460'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79001460'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: dccc8488-2b0d-4f61-8fe9-dbf1e6c7ea18
+      version: 2
+    footprintProblem: none
+    modelFile: 79001460/candidate.gltf
+    modelPath: models/nevada/clark/79001460/candidate.gltf
+    bytes: 144179
+    sha256: a08ea6ca4b49c4d120746238150f4468698e51ec9db2ee310a60b199f6916fd7
+    web:
+    - ref: '79001460'
+      name: Las Vegas Grammar School
+      city: Las Vegas
+      county: Clark
+      address: 330 West Washington Avenue
+      lon: -115.1463395888889
+      lat: 36.181344466666665
+      gers: dccc8488-2b0d-4f61-8fe9-dbf1e6c7ea18
+      eave: 4.0
+      total: 6.1
+    anchor:
+      lon: -115.1463395888889
+      lat: 36.181344466666665
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a0000008fa5b4a35dc95cc0e23554313a1742401228ac9e5dc95cc04e4ea37f38174240b202322a5fc95cc096140e73381742405872158b5fc95cc0d7d5897038174240a53d6f745fc95cc0c3b1d3b4301742407d68d59d5dc95cc03a2aedc330174240c5ef5cce5bc95cc0f36382d030174240adc497e45bc95cc00788388c381742402a42a0e95bc95cc0302fc03e3a1742408fa5b4a35dc95cc0e23554313a174240
+      bbox:
+      - -115.1464565
+      - 36.1811739
+      - -115.1462284
+      - 36.181465
+    metadata:
+      nrhp:
+        ref: '79001460'
+        name: Las Vegas Grammar School
+        resourceType: building
+        address: 330 West Washington Avenue
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1979-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.14623624999996
+        - 36.18126660400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001460.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001460.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001460
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: dccc8488-2b0d-4f61-8fe9-dbf1e6c7ea18
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 579.2
+          height: 6.007601737976074
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -115.1463372
+          - 36.1813072
+        topCandidates:
+        - gers: dccc8488-2b0d-4f61-8fe9-dbf1e6c7ea18
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 579.2
+          height: 6.007601737976074
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 92f33d9a-af00-4b23-9d48-d919c4f9450c
+          version: 2
+          score: 14.7
+          distM: 25.3
+          areaM2: 1575.8
+          height: 4.403679847717285
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1467084
+          - 36.1813844
+        - gers: 090869ac-0eec-4405-ac66-757b87348afb
+          version: 4
+          score: 0.0
+          distM: 464.1
+          areaM2: 23.6
+          height: 4.087500095367432
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1482728
+          - 36.1773922
+        - gers: 6fbacd32-0616-4602-b38a-e5406bd4fafb
+          version: 4
+          score: 0.0
+          distM: 427.5
+          areaM2: 13.6
+          height: 5.831223487854004
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1470961
+          - 36.1774633
+        - gers: 076a2d5b-6a9a-48d7-ad7a-120accea5820
+          version: 2
+          score: 0.0
+          distM: 438.7
+          areaM2: 689.6
+          height: 6.395913600921631
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1484401
+          - 36.1775512
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: East classroom window rhythm remains sparser than nomination photos and several windows read as
+          X panels; curvilinear entry parapet is small in render.
+        judgeRounds: 2
+  unmatched-81000382:
+    gersId: null
+    nrhpRefs:
+    - '81000382'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '81000382'
+      name: Hoover Dam
+      city: Boulder City
+      county: Clark
+      address: E of Las Vegas on U.S. 93
+      lon: -114.73741385604417
+      lat: 36.01604988841031
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '81000382'
+        name: Hoover Dam
+        resourceType: structure
+        address: E of Las Vegas on U.S. 93
+        city: Boulder City
+        county: Clark
+        state: NEVADA
+        certDate: 1981-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.73741385604417
+        - 36.01604988841031
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 80df5d6e-446b-498b-a282-360d4792fa6e
+          version: 2
+          score: 46.1
+          distM: 73.2
+          areaM2: 17412.4
+          height: null
+          name: Hoover Dam Powerhouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.65 'Hoover Dam Powerhouse'
+          centroid:
+          - -114.7389486
+          - 36.0150437
+        - gers: e1da95fb-189a-48bd-82ed-625cc8c66567
+          version: 1
+          score: 44.3
+          distM: 155.7
+          areaM2: 859.5
+          height: null
+          name: Hoover Dam Visitor Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.57 'Hoover Dam Visitor Center'
+          centroid:
+          - -114.7393648
+          - 36.0161187
+        - gers: 32f59a60-873f-4163-acc1-9e4443adebef
+          version: 2
+          score: 39.0
+          distM: 31.0
+          areaM2: 30.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.7370888
+          - 36.0158779
+        - gers: 9844c043-32a2-4869-81c7-53f8df7be1b8
+          version: 1
+          score: 30.0
+          distM: 343.1
+          areaM2: 196.2
+          height: null
+          name: Cableway Tower - Arizona Side
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.7387164
+          - 36.0130268
+        - gers: 647e73de-c0de-4e11-8884-249f889417f1
+          version: 1
+          score: 30.0
+          distM: 347.3
+          areaM2: 821.5
+          height: null
+          name: Arizona Valve House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.7397783
+          - 36.0132217
+      review: null
+  9a77cc8e-bc60-44f2-9c66-0f4b12412c8f:
+    gersId: 9a77cc8e-bc60-44f2-9c66-0f4b12412c8f
+    nrhpRefs:
+    - '81000383'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '81000383'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 9a77cc8e-bc60-44f2-9c66-0f4b12412c8f
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: 81000383/candidate.gltf
+    modelPath: models/nevada/clark/81000383/candidate.gltf
+    bytes: 249981
+    sha256: f76a4c26b18c3c77aadba3ed55defd0948a41722cd7406dcb3122a376958ed1c
+    web:
+    - ref: '81000383'
+      name: Tule Springs Ranch
+      city: Las Vegas
+      county: Clark
+      address: 9200 Tule Springs Rd.
+      lon: -115.2678381
+      lat: 36.3205515
+      gers: 9a77cc8e-bc60-44f2-9c66-0f4b12412c8f
+      eave: 3.4
+      total: 6.0
+    anchor:
+      lon: -115.2678381
+      lat: 36.3205515
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000ab144b126d15cc05c1e6b4606294240a74297cb21d15cc0c78ca66906294240ad5e8fd321d15cc0ae1056630929424010cd3cb926d15cc043a21a40092942400ab144b126d15cc05c1e6b4606294240
+      bbox:
+      - -115.2679885
+      - 36.320504
+      - -115.2676877
+      - 36.320599
+    metadata:
+      nrhp:
+        ref: '81000383'
+        name: Tule Springs Ranch
+        resourceType: building
+        address: 9200 Tule Springs Rd.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1981-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 23
+        point:
+        - -115.26792150150007
+        - 36.3206480604655
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000383.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000383.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000383
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9a77cc8e-bc60-44f2-9c66-0f4b12412c8f
+          version: 4
+          score: 64.2
+          distM: 5.8
+          areaM2: 270.5
+          height: 3.810499429702759
+          name: null
+          sources: &id022
+          - Microsoft ML Buildings
+          evidence: &id023
+          - dist 5.8m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id024
+          - -115.2678381
+          - 36.3205515
+        topCandidates:
+        - gers: 9a77cc8e-bc60-44f2-9c66-0f4b12412c8f
+          version: 4
+          score: 64.2
+          distM: 5.8
+          areaM2: 270.5
+          height: 3.810499429702759
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: fbbf02dd-c9c6-40e0-9d28-d3c194e65a35
+          version: 4
+          score: 30.0
+          distM: 80.1
+          areaM2: 111.0
+          height: 2.7206034660339355
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.2678154
+          - 36.3198753
+        - gers: 413522e2-e0bf-41b5-a610-4be5163ad55f
+          version: 4
+          score: 30.0
+          distM: 82.6
+          areaM2: 36.2
+          height: 4.771929740905762
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.2682839
+          - 36.3199197
+        - gers: 13a3fcc2-fb87-4071-9c31-ab86c53e3e2f
+          version: 4
+          score: 30.0
+          distM: 75.6
+          areaM2: 26.2
+          height: 4.002207279205322
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.2679627
+          - 36.3199356
+        - gers: 913cd1b4-54e9-45c6-b46a-d92a68fad0fd
+          version: 4
+          score: 30.0
+          distM: 50.2
+          areaM2: 95.4
+          height: 3.1221282482147217
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.2681077
+          - 36.3201819
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Only one ranch building modelled and its identity within the complex is unverified; faceted cupola
+          reads tiny and porch depth/columns are simplified.
+        judgeRounds: 2
+  unmatched-82003210:
+    gersId: null
+    nrhpRefs:
+    - '82003210'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 270.6m score 14.1'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82003210'
+      name: Boulder Dam Hotel
+      city: Boulder City
+      county: Clark
+      address: 1305 Arizona St.
+      lon: -114.83067982999995
+      lat: 35.979193449000036
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82003210'
+        name: Boulder Dam Hotel
+        resourceType: building
+        address: 1305 Arizona St.
+        city: Boulder City
+        county: Clark
+        state: NEVADA
+        certDate: 1982-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.83067982999995
+        - 35.979193449000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003210
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: a00b35e6-ccca-42df-84e6-2452ba0b6528
+          version: 3
+          score: 14.1
+          distM: 270.6
+          areaM2: 1068.1
+          height: 9.796096801757812
+          name: Boulder City City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Boulder City City Hall'
+          centroid:
+          - -114.8337574
+          - 35.9787649
+        - gers: 46f85373-d455-4c21-ba96-e7f2820098d0
+          version: 2
+          score: 12.8
+          distM: 219.3
+          areaM2: 2196.9
+          height: 8.716401100158691
+          name: Boulder City Recreation Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.51 'Boulder City Recreation Center'
+          centroid:
+          - -114.8332777
+          - 35.9788488
+        - gers: d713b65d-1529-41b2-a8fc-4f7502dbd093
+          version: 2
+          score: 0.0
+          distM: 526.5
+          areaM2: 113.8
+          height: 4.598159313201904
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.8275243
+          - 35.975143
+        - gers: 2e1f0d91-2027-41a0-99bb-2b3b9478a23d
+          version: 4
+          score: 0.0
+          distM: 469.9
+          areaM2: 280.0
+          height: 4.146813869476318
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.8287266
+          - 35.9751659
+        - gers: b3dfe889-451d-46f7-a1df-7c949e519ea2
+          version: 4
+          score: 0.0
+          distM: 458.5
+          areaM2: 130.2
+          height: 4.279642105102539
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.829241
+          - 35.9751618
+      review: null
+  unmatched-82003211:
+    gersId: null
+    nrhpRefs:
+    - '82003211'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 270.6m score 18.1'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82003211'
+      name: Old Boulder City Hospital
+      city: Boulder City
+      county: Clark
+      address: 701 Park Pl.
+      lon: -114.83067982999995
+      lat: 35.979193449000036
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82003211'
+        name: Old Boulder City Hospital
+        resourceType: building
+        address: 701 Park Pl.
+        city: Boulder City
+        county: Clark
+        state: NEVADA
+        certDate: 1982-04-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.83067982999995
+        - 35.979193449000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003211.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003211.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003211
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: a00b35e6-ccca-42df-84e6-2452ba0b6528
+          version: 3
+          score: 18.1
+          distM: 270.6
+          areaM2: 1068.1
+          height: 9.796096801757812
+          name: Boulder City City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.72 'Boulder City City Hall'
+          centroid:
+          - -114.8337574
+          - 35.9787649
+        - gers: 6f40b84b-3860-4382-a9d7-b59873acd60f
+          version: 2
+          score: 16.3
+          distM: 282.6
+          areaM2: 846.2
+          height: 7.065357685089111
+          name: Boulder City Police Station
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Boulder City Police Station'
+          centroid:
+          - -114.833715
+          - 35.9779398
+        - gers: 46f85373-d455-4c21-ba96-e7f2820098d0
+          version: 2
+          score: 13.6
+          distM: 219.3
+          areaM2: 2196.9
+          height: 8.716401100158691
+          name: Boulder City Recreation Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Boulder City Recreation Center'
+          centroid:
+          - -114.8332777
+          - 35.9788488
+        - gers: d713b65d-1529-41b2-a8fc-4f7502dbd093
+          version: 2
+          score: 0.0
+          distM: 526.5
+          areaM2: 113.8
+          height: 4.598159313201904
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.8275243
+          - 35.975143
+        - gers: 2e1f0d91-2027-41a0-99bb-2b3b9478a23d
+          version: 4
+          score: 0.0
+          distM: 469.9
+          areaM2: 280.0
+          height: 4.146813869476318
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.8287266
+          - 35.9751659
+      review: null
+  unmatched-83001107:
+    gersId: null
+    nrhpRefs:
+    - '83001107'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83001107'
+      name: Boulder City Historic District
+      city: Boulder City
+      county: Clark
+      address: Roughly bounded by Nevada Hwy., Avenue L, Date, and 5th Sts.
+      lon: -114.83503091423928
+      lat: 35.97774222170506
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83001107'
+        name: Boulder City Historic District
+        resourceType: district
+        address: Roughly bounded by Nevada Hwy., Avenue L, Date, and 5th Sts.
+        city: Boulder City
+        county: Clark
+        state: NEVADA
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 408
+        point:
+        - -114.83503091423928
+        - 35.97774222170506
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001107.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001107.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001107
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 96c8f40a-cb0a-4ec1-978f-2bae2082f97c
+          version: 1
+          score: 70.6
+          distM: 12.6
+          areaM2: 776.8
+          height: null
+          name: Boulder City Antique Market
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.6m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.53 'Boulder City Antique Market'
+          centroid:
+          - -114.8352545
+          - 35.9779516
+        - gers: 58b6c6a0-2b3b-4e4b-a6bb-b54b7ea826d4
+          version: 1
+          score: 66.0
+          distM: 4.0
+          areaM2: 545.0
+          height: null
+          name: Boulder Bowl
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.8352771
+          - 35.977771
+        - gers: 00a5a83b-92f6-4426-8ca0-ebb71f8ac9c4
+          version: 1
+          score: 65.1
+          distM: 4.9
+          areaM2: 371.0
+          height: null
+          name: Boulder Vintage
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.8352342
+          - 35.9776506
+        - gers: 50b57861-6fd0-4935-8ac4-b7e16188b3b0
+          version: 2
+          score: 54.8
+          distM: 15.2
+          areaM2: 636.2
+          height: 3.554379940032959
+          name: Grace Christian Academy
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.8353
+          - 35.9774794
+        - gers: 9cab5171-e859-4bd3-8340-1d34ca1cbf9f
+          version: 2
+          score: 46.7
+          distM: 132.5
+          areaM2: 1562.8
+          height: 6.172884464263916
+          name: Boulder City Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.67 'Boulder City Post Office'
+          centroid:
+          - -114.8356465
+          - 35.9790251
+      review: null
+  4e290206-f322-4cc9-9d3c-b62de4db0fe8:
+    gersId: 4e290206-f322-4cc9-9d3c-b62de4db0fe8
+    nrhpRefs:
+    - '83001108'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 4e290206-f322-4cc9-9d3c-b62de4db0fe8
+      version: 3
+    footprintProblem: none
+    modelFile: 83001108/candidate.gltf
+    modelPath: models/nevada/clark/83001108/candidate.gltf
+    bytes: 475925
+    sha256: 4e3b11f4e4e29b1efc21ec71d5f89bfc7c26e078d5a05a377c26d94df39b330b
+    web:
+    - ref: '83001108'
+      name: U.S. Post Office and Courthouse
+      city: Las Vegas
+      county: Clark
+      address: 300 E. Stewart Ave.
+      lon: -115.14123767777778
+      lat: 36.17282566666667
+      gers: 4e290206-f322-4cc9-9d3c-b62de4db0fe8
+      eave: 13.0
+      total: 14.6
+    anchor:
+      lon: -115.14123767777778
+      lat: 36.17282566666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a000000112917740cc95cc07c8c03f9231642402e39ee940ec95cc0bb325ea91d16424090cc34ab08c95cc03b0ac67718164240c7bab88d06c95cc0384e0af31e164240085ff30508c95cc025afce3120164240de0d582808c95cc07ee02a4f2016424031653b3a09c95cc04402fc091d1642400034efdd0bc95cc09de568441f16424000db66cf0ac95cc071885d8022164240112917740cc95cc07c8c03f923164240
+      bbox:
+      - -115.141515
+      - 36.1726217
+      - -115.141025
+      - 36.1729728
+    metadata:
+      nrhp:
+        ref: '83001108'
+        name: U.S. Post Office and Courthouse
+        resourceType: building
+        address: 300 E. Stewart Ave.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1983-02-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -115.14128505099995
+        - 36.17279315600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001108.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001108.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001108
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4e290206-f322-4cc9-9d3c-b62de4db0fe8
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 697.1
+          height: 21.975353240966797
+          name: The Mob Museum
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id027
+          - -115.1412791
+          - 36.172784
+        topCandidates:
+        - gers: 4e290206-f322-4cc9-9d3c-b62de4db0fe8
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 697.1
+          height: 21.975353240966797
+          name: The Mob Museum
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: b49269ca-8062-4d60-8a5c-8ec69e66f502
+          version: 1
+          score: 39.1
+          distM: 0.9
+          areaM2: 349.1
+          height: null
+          name: The Underground Speakeasy and Distillery
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 0.9m
+          centroid:
+          - -115.1412134
+          - 36.1728787
+        - gers: b86db89f-6c01-4a43-b074-d62f9eb11277
+          version: 2
+          score: 15.0
+          distM: 247.7
+          areaM2: 1094.5
+          height: 5.169829845428467
+          name: 300 N.
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -115.1386472
+          - 36.1716728
+        - gers: eaf927df-5110-4ffc-a703-a669c8e83be5
+          version: 1
+          score: 1.3
+          distM: 38.7
+          areaM2: 3.1
+          height: 3.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.1417253
+          - 36.1728222
+        - gers: 84626b0f-6aab-49a7-ab39-b457ca58d671
+          version: 3
+          score: 0.0
+          distM: 480.2
+          areaM2: 2031.7
+          height: 16.643207550048828
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1435648
+          - 36.1686365
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Front eight-column arcade/granite stair remain weak from the render viewpoint and flat roof plane
+          triangulates, though entablature/balustraded parapet now read.
+        judgeRounds: 2
+  unmatched-86000587:
+    gersId: null
+    nrhpRefs:
+    - '86000587'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86000587'
+      name: Willow Beach Gauging Station
+      city: Boulder City
+      county: Clark
+      address: Lake Mead National Recreation Area
+      lon: -114.68333653025603
+      lat: 35.888164886073085
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86000587'
+        name: Willow Beach Gauging Station
+        resourceType: structure
+        address: Lake Mead National Recreation Area
+        city: Boulder City
+        county: Clark
+        state: NEVADA
+        certDate: 1986-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.68333653025603
+        - 35.888164886073085
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000587.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000587.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000587
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  fb70e0ed-c6b6-4856-b55d-83f71f02757c:
+    gersId: fb70e0ed-c6b6-4856-b55d-83f71f02757c
+    nrhpRefs:
+    - '86002293'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86002293'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: fb70e0ed-c6b6-4856-b55d-83f71f02757c
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 86002293/candidate.gltf
+    modelPath: models/nevada/clark/86002293/candidate.gltf
+    bytes: 489015
+    sha256: cd222179d0ff091153fe25e569dd04e47eb3841b426be9ec62671fd9e881ddc0
+    web:
+    - ref: '86002293'
+      name: Las Vegas High School Academic Building and Gymnasium
+      city: Las Vegas
+      county: Clark
+      address: 315 S. Seventh St.
+      lon: -115.1398487409091
+      lat: 36.165300540909094
+      gers: fb70e0ed-c6b6-4856-b55d-83f71f02757c
+      eave: 10.8
+      total: 12.6
+    anchor:
+      lon: -115.1398487409091
+      lat: 36.165300540909094
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000170000008170aa5af7c85cc07d02cd8c23154240345d9901f8c85cc00762d9cc2115424077e805e9f3c85cc08b660a421e154240f5adc55df3c85cc06742380b201542406bc71eebf3c85cc0c602ba8a201542400c1ea67df3c85cc02433cd2a22154240efc27bb3f2c85cc0a1f88c9f21154240ebc9fca3efc85cc008cdae7b2b154240c1029832f0c85cc0903af0202c1542402ca281b3efc85cc0ef3cf19c2d1542406eabb420efc85cc0fbbc981c2d154240334ee89aeec85cc000ea61c32e15424054d0a398f2c85cc06375502e32154240a76f3e1af3c85cc02fc4ea8f30154240781c5080f2c85cc01dfdd41d30154240b3d2a414f4c85cc079e4b44c2b1542403c4382f3f3c85cc06d7eb2182b154240e8894226f4c85cc085645ccc2a15424035f6db8df4c85cc0432d173b2b154240881fad7bf5c85cc02daf01b628154240a6dc3301f5c85cc0c212b46e28154240e7dc92c1f6c85cc07d4a84fc221542408170aa5af7c85cc07d02cd8c23154240
+      bbox:
+      - -115.1401371
+      - 36.1649859
+      - -115.1395633
+      - 36.1655939
+    metadata:
+      nrhp:
+        ref: '86002293'
+        name: Las Vegas High School Academic Building and Gymnasium
+        resourceType: building
+        address: 315 S. Seventh St.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1986-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -115.13971743799999
+        - 36.16539064300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002293.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002293.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002293
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fb70e0ed-c6b6-4856-b55d-83f71f02757c
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1376.2
+          height: 11.221353530883789
+          name: Main Building
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id030
+          - -115.1398383
+          - 36.1652849
+        topCandidates:
+        - gers: fb70e0ed-c6b6-4856-b55d-83f71f02757c
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1376.2
+          height: 11.221353530883789
+          name: Main Building
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 5475ed93-abf5-4864-93f1-4c2271734ad5
+          version: 2
+          score: 17.2
+          distM: 22.8
+          areaM2: 1900.7
+          height: 6.785029411315918
+          name: Frazer Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -115.1389224
+          - 36.1651998
+        - gers: 66745705-f8f8-4f61-9011-8f996d20dbbc
+          version: 1
+          score: 0.0
+          distM: 448.6
+          areaM2: 807.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.140484
+          - 36.1611616
+        - gers: d07a456f-23bf-44af-85d0-1440908e8d6c
+          version: 2
+          score: 0.0
+          distM: 448.4
+          areaM2: 237.8
+          height: 5.667996406555176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.138906
+          - 36.1612862
+        - gers: 316b1d2a-cc1d-4869-b05c-d0e3daa6abed
+          version: 2
+          score: 0.0
+          distM: 513.8
+          areaM2: 335.6
+          height: 4.681488990783691
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1366398
+          - 36.1613118
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 4.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Sixteen-by-five bay rhythm, central pavilion/corner towers and triple sash remain sparse/squat
+          in render; gymnasium separate and not modelled.
+        judgeRounds: 2
+  8bc02082-1267-42a2-9856-af2c5bae7940:
+    gersId: 8bc02082-1267-42a2-9856-af2c5bae7940
+    nrhpRefs:
+    - '87000077'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87000077'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 8bc02082-1267-42a2-9856-af2c5bae7940
+      version: 4
+    footprintProblem: merged-oversize
+    modelFile: 87000077/candidate.gltf
+    modelPath: models/nevada/clark/87000077/candidate.gltf
+    bytes: 141265
+    sha256: e364f50ec32418a9832f2acff58ca7b6bd0abcc899f2b893f167f54b1b317064
+    web:
+    - ref: '87000077'
+      name: Smith, Jay Dayton, House
+      city: Las Vegas
+      county: Clark
+      address: 624 S. Sixth St.
+      lon: -115.14501858000001
+      lat: 36.161004250000005
+      gers: 8bc02082-1267-42a2-9856-af2c5bae7940
+      eave: 3.8
+      total: 7.0
+    anchor:
+      lon: -115.14501858000001
+      lat: 36.161004250000005
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000008fb63bb544c95cc0e53ede509d14424022f4d83b48c95cc0deff6c50a01442405202ac9f48c95cc0afdd2c149f14424040d9397249c95cc0925a28999c14424051b4bcbc4ac95cc0560e2db29d1442407a1629394cc95cc0c993ff24991442400b9b012e48c95cc0e98a08b5951442403537f0b446c95cc010cafb389a144240363a8cee45c95cc0345e5f909914424066aabb0d45c95cc07589343b9c1442408fb63bb544c95cc0e53ede509d144240
+      bbox:
+      - -115.1452773
+      - 36.1608187
+      - -115.1448186
+      - 36.1611424
+    metadata:
+      nrhp:
+        ref: '87000077'
+        name: Smith, Jay Dayton, House
+        resourceType: building
+        address: 624 S. Sixth St.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1987-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -115.14493538299996
+        - 36.16096444200008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000077.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000077.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000077
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8bc02082-1267-42a2-9856-af2c5bae7940
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 748.8
+          height: 7.343651294708252
+          name: null
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id033
+          - -115.1450479
+          - 36.1609818
+        topCandidates:
+        - gers: 8bc02082-1267-42a2-9856-af2c5bae7940
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 748.8
+          height: 7.343651294708252
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: a46ee2fd-277b-4a72-9206-61e859e80178
+          version: 2
+          score: 11.4
+          distM: 28.6
+          areaM2: 291.2
+          height: 4.06184196472168
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1447394
+          - 36.1612258
+        - gers: 29e732d8-2f47-4a4b-afe2-349a164410b4
+          version: 1
+          score: 3.3
+          distM: 36.7
+          areaM2: 142.8
+          height: null
+          name: Taqueria Ktrina
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.1453231
+          - 36.1611644
+        - gers: f3f3e412-9200-476e-9ff7-f8cd17252adf
+          version: 2
+          score: 0.0
+          distM: 449.3
+          areaM2: 510.6
+          height: 4.375405788421631
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1457703
+          - 36.1568556
+        - gers: 841a45d1-d2e1-4b6e-b6c4-ab3d00751049
+          version: 2
+          score: 0.0
+          distM: 443.4
+          areaM2: 263.7
+          height: 3.9187119007110596
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1447155
+          - 36.1569096
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Merged 749 m2 footprint spans house+garage+carport+wing walls vs documented 40x52 ft house; red
+          roof still dominates and ogee/tower/carport arch read weak.
+        judgeRounds: 2
+  unmatched-87001622:
+    gersId: null
+    nrhpRefs:
+    - '87001622'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87001622'
+      name: Railroad Cottage Historic District
+      city: Las Vegas
+      county: Clark
+      address: 601--629 S. Casino Center
+      lon: -115.14795668929435
+      lat: 36.16398337694173
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87001622'
+        name: Railroad Cottage Historic District
+        resourceType: district
+        address: 601--629 S. Casino Center
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1987-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -115.14795668929435
+        - 36.16398337694173
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001622.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001622.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001622
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: af0d0685-f145-4088-bef5-2936c59cea4e
+          version: 4
+          score: 51.1
+          distM: 18.9
+          areaM2: 44.1
+          height: 1.3482260704040527
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1477712
+          - 36.1638486
+        - gers: aa4e52a2-198a-4f9e-acff-57d295517635
+          version: 2
+          score: 40.2
+          distM: 29.8
+          areaM2: 130.5
+          height: 3.3897690773010254
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1482819
+          - 36.1637864
+        - gers: b2457d9a-1fe4-49b8-8e58-c8c0243486ba
+          version: 2
+          score: 25.9
+          distM: 43.9
+          areaM2: 120.0
+          height: 4.018443584442139
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.86 of footprint
+          centroid:
+          - -115.1474709
+          - 36.1642207
+        - gers: 377a526f-9f9a-4281-88fe-600acbc47abd
+          version: 2
+          score: 10.5
+          distM: 68.4
+          areaM2: 204.7
+          height: 4.678374767303467
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.35 of footprint
+          centroid:
+          - -115.1472924
+          - 36.1644197
+        - gers: ff09a867-42f9-4e46-8c54-7811e513d4ab
+          version: 2
+          score: 4.0
+          distM: 36.0
+          areaM2: 713.6
+          height: 5.01964807510376
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1475522
+          - 36.1636847
+      review: null
+  unmatched-88000549:
+    gersId: null
+    nrhpRefs:
+    - '88000549'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 262.8m score 39.0'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88000549'
+      name: Las Vegas Grammar School
+      city: Las Vegas
+      county: Clark
+      address: 400 Las Vegas Blvd. S
+      lon: -115.14747141599997
+      lat: 36.16468149900004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88000549'
+        name: Las Vegas Grammar School
+        resourceType: building
+        address: 400 Las Vegas Blvd. S
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1988-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.14747141599997
+        - 36.16468149900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000549.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000549.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000549
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: bffcc9fc-1d8f-42b4-bab8-26df5b25eced
+          version: 2
+          score: 39.0
+          distM: 262.8
+          areaM2: 5481.2
+          height: 20.671123504638672
+          name: Las Vegas City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Las Vegas City Hall'
+          - road-name in building name
+          centroid:
+          - -115.1484848
+          - 36.167386
+        - gers: 9deeb916-6f6a-4989-9011-7812fc6e70ab
+          version: 2
+          score: 25.0
+          distM: 402.6
+          areaM2: 941.9
+          height: 5.927543640136719
+          name: Greenlight Marijuana Dispensary Las Vegas
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1486287
+          - 36.1609981
+        - gers: c4781658-fea4-4eb2-a97a-198ffd9a6ea8
+          version: 4
+          score: 25.0
+          distM: 311.3
+          areaM2: 6441.5
+          height: 10.975399017333984
+          name: Las Vegas City Hall Self Parking
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1501657
+          - 36.1671639
+        - gers: e3ce6aaf-34c1-4831-983c-e5f9aa41efb9
+          version: 3
+          score: 25.0
+          distM: 124.4
+          areaM2: 3024.2
+          height: 27.913496017456055
+          name: City of Las Vegas Municipal Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1483463
+          - 36.1659019
+        - gers: eaf4b26f-b7a1-4518-ac7e-7ae5a788c2d1
+          version: 1
+          score: 25.0
+          distM: 426.7
+          areaM2: 410.9
+          height: null
+          name: Bridger Inn Hotel Las Vegas
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.147919
+          - 36.1686478
+      review: null
+  unmatched-90002204:
+    gersId: null
+    nrhpRefs:
+    - '90002204'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90002204'
+      name: Las Vegas High School Neighborhood Historic District
+      city: Las Vegas
+      county: Clark
+      address: Roughly bounded by E. Bridger, S. 9th, E. Gass and S. 6th Sts.
+      lon: -115.14065873491778
+      lat: 36.162321442833225
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90002204'
+        name: Las Vegas High School Neighborhood Historic District
+        resourceType: district
+        address: Roughly bounded by E. Bridger, S. 9th, E. Gass and S. 6th Sts.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1991-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 150
+        point:
+        - -115.14065873491778
+        - 36.162321442833225
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90002204.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90002204.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90002204
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 22d2b4c3-d401-44fa-b526-c57640cbbf4e
+          version: 2
+          score: 63.9
+          distM: 6.1
+          areaM2: 175.0
+          height: 5.148811340332031
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1405442
+          - 36.1622248
+        - gers: c13815f0-f76a-4bf1-8b3f-9871c07cd03c
+          version: 2
+          score: 61.4
+          distM: 8.6
+          areaM2: 265.5
+          height: 2.4898550510406494
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1404108
+          - 36.1623529
+        - gers: fa2805fd-7bd2-4107-a845-5aa36f33191b
+          version: 2
+          score: 46.2
+          distM: 23.8
+          areaM2: 167.9
+          height: 4.506051063537598
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1403691
+          - 36.1624843
+        - gers: 38b6287f-5efd-4930-a638-0f887d78c18b
+          version: 1
+          score: 41.1
+          distM: 28.9
+          areaM2: 130.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1406837
+          - 36.1619996
+        - gers: 4ddad2b0-3e6d-4113-b090-d9bf01bcc136
+          version: 4
+          score: 37.9
+          distM: 32.1
+          areaM2: 14.0
+          height: 3.798353910446167
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1403158
+          - 36.1621911
+      review: null
+  d8fbed5a-9be8-4bc8-a39a-96d1e6c6ea80:
+    gersId: d8fbed5a-9be8-4bc8-a39a-96d1e6c6ea80
+    nrhpRefs:
+    - '91001527'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: d8fbed5a-9be8-4bc8-a39a-96d1e6c6ea80
+      version: 2
+    footprintProblem: none
+    modelFile: 91001527/candidate.gltf
+    modelPath: models/nevada/clark/91001527/candidate.gltf
+    bytes: 134358
+    sha256: 2ec41b7466cb9ae95031da55f1bf986ab3d421b7a33c5b802160dd71b62c7ec8
+    web:
+    - ref: '91001527'
+      name: Desert Valley Museum
+      city: Mesquite
+      county: Clark
+      address: 31 W. Mesquite Blvd.
+      lon: -114.068797425
+      lat: 36.80423245
+      gers: d8fbed5a-9be8-4bc8-a39a-96d1e6c6ea80
+      eave: 3.5
+      total: 4.6
+    anchor:
+      lon: -114.068797425
+      lat: 36.80423245
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000061dadc3d65845cc0aa25c22bee66424049980e4265845cc07d7ac784f3664240721184d066845cc095bc9580f36642408a5352cc66845cc0d85537cdf1664240d1e5722868845cc0ef9705c9f1664240d1e5722868845cc0f68887e6f0664240dc79878068845cc061c9b0e5f0664240f4bb557c68845cc045ea8722ee66424061dadc3d65845cc0aa25c22bee664240
+      bbox:
+      - -114.0688783
+      - 36.8041423
+      - -114.0686793
+      - 36.8043066
+    metadata:
+      nrhp:
+        ref: '91001527'
+        name: Desert Valley Museum
+        resourceType: building
+        address: 31 W. Mesquite Blvd.
+        city: Mesquite
+        county: Clark
+        state: NEVADA
+        certDate: 1991-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.06879313599995
+        - 36.80412115000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001527.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001527.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001527
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d8fbed5a-9be8-4bc8-a39a-96d1e6c6ea80
+          version: 2
+          score: 52.9
+          distM: 2.4
+          areaM2: 261.8
+          height: 3.3254361152648926
+          name: Virgin Valley Heritage Museum
+          sources: &id034
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id035
+          - dist 2.4m
+          - name-sim 0.61 'Virgin Valley Heritage Museum'
+          centroid: &id036
+          - -114.0687673
+          - 36.8042129
+        topCandidates:
+        - gers: d8fbed5a-9be8-4bc8-a39a-96d1e6c6ea80
+          version: 2
+          score: 52.9
+          distM: 2.4
+          areaM2: 261.8
+          height: 3.3254361152648926
+          name: Virgin Valley Heritage Museum
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: 76f86750-b36c-462b-be02-cdfe4f2a5b8f
+          version: 1
+          score: 23.4
+          distM: 16.6
+          areaM2: 139.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.6m
+          centroid:
+          - -114.069012
+          - 36.8042554
+        - gers: 3a894092-e985-453b-a10a-9a376b49d303
+          version: 1
+          score: 22.6
+          distM: 17.4
+          areaM2: 799.7
+          height: null
+          name: Mesquite Fine Arts Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.4m
+          centroid:
+          - -114.0684435
+          - 36.8042805
+        - gers: fcd76c15-7821-4f78-ad2d-603739f3a15c
+          version: 2
+          score: 22.2
+          distM: 17.8
+          areaM2: 54.0
+          height: 3.075653076171875
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.8m
+          centroid:
+          - -114.0688837
+          - 36.80431
+        - gers: 73e9b20c-2dd5-4ec5-b6b1-de8a325d3bbf
+          version: 2
+          score: 15.8
+          distM: 44.4
+          areaM2: 1004.9
+          height: 4.8373260498046875
+          name: Desert Palms Motel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Desert Palms Motel'
+          centroid:
+          - -114.0693786
+          - 36.8036105
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Five-bay/6-1 sash detail and inside-L entrances remain sparse; flat parapet planes warp in render.
+        judgeRounds: 2
+  7aa789e1-8609-48e5-a459-41a059bc332a:
+    gersId: 7aa789e1-8609-48e5-a459-41a059bc332a
+    nrhpRefs:
+    - '91001652'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 7aa789e1-8609-48e5-a459-41a059bc332a
+      version: 4
+    footprintProblem: none
+    modelFile: 91001652/candidate.gltf
+    modelPath: models/nevada/clark/91001652/candidate.gltf
+    bytes: 50973
+    sha256: 920864cc3ab968541995dfc23ceaf89257820ddf5065a2fa9bdf82fbdf107e84
+    web:
+    - ref: '91001652'
+      name: Hunt, Parley, House
+      city: Bunkerville
+      county: Clark
+      address: Canal St. near jct. with Virgin St.
+      lon: -114.117263925
+      lat: 36.775446325000004
+      gers: 7aa789e1-8609-48e5-a459-41a059bc332a
+      eave: 3.3
+      total: 6.0
+    anchor:
+      lon: -114.117263925
+      lat: 36.775446325000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f9c6c67281875cc072d1da7e4363424076583c5082875cc01aa6b6d44163424035f91c0e81875cc0033c0e284063424083c7123180875cc0c7a75bd141634240f9c6c67281875cc072d1da7e43634240
+      bbox:
+      - -114.1173287
+      - 36.7753954
+      - -114.1171992
+      - 36.7754973
+    metadata:
+      nrhp:
+        ref: '91001652'
+        name: Hunt, Parley, House
+        resourceType: building
+        address: Canal St. near jct. with Virgin St.
+        city: Bunkerville
+        county: Clark
+        state: NEVADA
+        certDate: 1991-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.11727214520435
+        - 36.77546532847207
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001652.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001652.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001652
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7aa789e1-8609-48e5-a459-41a059bc332a
+          version: 4
+          score: 120.0
+          distM: 0.0
+          areaM2: 65.4
+          height: 2.695810556411743
+          name: null
+          sources: &id037
+          - Microsoft ML Buildings
+          evidence: &id038
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id039
+          - -114.1172639
+          - 36.7754463
+        topCandidates:
+        - gers: 7aa789e1-8609-48e5-a459-41a059bc332a
+          version: 4
+          score: 120.0
+          distM: 0.0
+          areaM2: 65.4
+          height: 2.695810556411743
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: 0992a835-efa4-4844-bae3-6bb888c9d84b
+          version: 4
+          score: 48.8
+          distM: 21.2
+          areaM2: 137.8
+          height: 5.630035877227783
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.1173673
+          - 36.775227
+        - gers: 035c781a-d8de-47ab-95b6-dd486720c354
+          version: 4
+          score: 6.6
+          distM: 55.7
+          areaM2: 115.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.22 of footprint
+          centroid:
+          - -114.117031
+          - 36.7760037
+        - gers: 825ced59-ebd5-4bb0-989c-5c8826931475
+          version: 4
+          score: 0.0
+          distM: 503.5
+          areaM2: 33.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.1132245
+          - 36.7722638
+        - gers: 44a8f921-6ff9-4aac-81fb-85648dd21efc
+          version: 2
+          score: 0.0
+          distM: 446.0
+          areaM2: 308.2
+          height: 3.24337100982666
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.1208441
+          - 36.7725137
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 4.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Cross-gable stone house steepness exaggerated and shingled gable flare/rake, gable windows and
+          infilled inside corner simplified.
+        judgeRounds: 1
+  680ee169-5f21-4428-bf81-4befcc2fa187:
+    gersId: 680ee169-5f21-4428-bf81-4befcc2fa187
+    nrhpRefs:
+    - '91001653'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 680ee169-5f21-4428-bf81-4befcc2fa187
+      version: 2
+    footprintProblem: reassigned-assumptive
+    modelFile: 91001653/candidate.gltf
+    modelPath: models/nevada/clark/91001653/candidate.gltf
+    bytes: 224319
+    sha256: baf48d0c166a66887cb9867a0638af3556e2f9738515ace9ba6cedcd84ae08c7
+    web:
+    - ref: '91001653'
+      name: Leavitt, Thomas, House
+      city: Bunkerville
+      county: Clark
+      address: 160 S. First West St.
+      lon: -114.1278634
+      lat: 36.7708266
+      gers: 680ee169-5f21-4428-bf81-4befcc2fa187
+      eave: 6.0
+      total: 8.6
+    anchor:
+      lon: -114.1278634
+      lat: 36.7708266
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000892fc9b72d885cc049b9a063ac624240f9b0283630885cc0e34f5436ac624240f37d271c30885cc0c229bd80a862424083fcc79d2d885cc0279309aea8624240892fc9b72d885cc049b9a063ac624240
+      bbox:
+      - -114.1279426
+      - 36.7707673
+      - -114.1277842
+      - 36.7708859
+    metadata:
+      nrhp:
+        ref: '91001653'
+        name: Leavitt, Thomas, House
+        resourceType: building
+        address: 160 S. First West St.
+        city: Bunkerville
+        county: Clark
+        state: NEVADA
+        certDate: 1991-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.12772395792135
+        - 36.770853345269884
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001653.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001653.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001653
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 680ee169-5f21-4428-bf81-4befcc2fa187
+          version: 2
+          score: 59.8
+          distM: 5.8
+          areaM2: 171.2
+          height: 5.244226932525635
+          name: null
+          sources: &id040
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id041
+          - dist 5.8m
+          - polygon-overlap 0.85 of footprint
+          centroid: &id042
+          - -114.1278634
+          - 36.7708266
+        topCandidates:
+        - gers: 93f22dbe-e0cb-44f5-a0dd-fc03867ef493
+          version: 2
+          score: 63.8
+          distM: 6.2
+          areaM2: 77.2
+          height: 3.7237820625305176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.1276041
+          - 36.7707963
+        - gers: 680ee169-5f21-4428-bf81-4befcc2fa187
+          version: 2
+          score: 59.8
+          distM: 5.8
+          areaM2: 171.2
+          height: 5.244226932525635
+          name: null
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: 834a27dd-1ceb-4933-b9b9-320b1fa15e57
+          version: 1
+          score: 18.8
+          distM: 21.2
+          areaM2: 58.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -114.1274697
+          - 36.7707409
+        - gers: 052d428f-7aaa-44a6-9beb-0a3f99d4cfd1
+          version: 2
+          score: 7.4
+          distM: 32.6
+          areaM2: 203.8
+          height: 2.9648797512054443
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.1272636
+          - 36.7707954
+        - gers: de35d3c8-a88c-4699-afca-f884ab021de3
+          version: 2
+          score: 6.0
+          distM: 34.0
+          areaM2: 183.8
+          height: 3.9920780658721924
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.1278538
+          - 36.7712136
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: House-vs-granary footprint assignment remains unverified (margin 4.0); shed-roof infill and transom
+          detail simplified.
+        judgeRounds: 2
+  d37297aa-f93d-4283-b712-491dce1c2b96:
+    gersId: d37297aa-f93d-4283-b712-491dce1c2b96
+    nrhpRefs:
+    - '92000118'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000118'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: d37297aa-f93d-4283-b712-491dce1c2b96
+      version: 2
+    footprintProblem: merged-campus
+    modelFile: 92000118/candidate.gltf
+    modelPath: models/nevada/clark/92000118/candidate.gltf
+    bytes: 285599
+    sha256: f6fc8cc0f4ea38c89baeeb5618d8f91fd6143e7c3a0d72ecdc9d333ef3ee2e33
+    web:
+    - ref: '92000118'
+      name: Overton Gymnasium
+      city: Overton
+      county: Clark
+      address: N. West Thomas St. W of jct. with S. Anderson St.
+      lon: -114.44775792857142
+      lat: 36.54195573214285
+      gers: d37297aa-f93d-4283-b712-491dce1c2b96
+      eave: 6.4
+      total: 8.4
+    anchor:
+      lon: -114.44775792857142
+      lat: 36.54195573214285
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001d000000218e1ab8a89c5cc0a6b915c26a454240f70e6db6a89c5cc09fdc007d6c454240a260c614ac9c5cc0da988d846c454240d2fb6b1eac9c5cc0fedbc0786145424027aa12c0a89c5cc0c21f347161454240d3abb7bca89c5cc08b146f096545424046cc913aa69c5cc00e9766046545424099caec3da69c5cc0fe7f9c3061454240aa2fa6f4a79c5cc0517ef733614542403fef7cf5a79c5cc00415fa056045424072edfabbad9c5cc0520e661360454240302c7fbead9c5cc0dcfde0325d454240ac5e341aaf9c5cc030fc3b365d454240be9b1320af9c5cc080553f8056454240af2e5d77a99c5cc0c81baa735645424086afaf75a99c5cc091442fa358454240884b8e3ba59c5cc02c09f59958454240a6a9543fa59c5cc01c0cd011544542406734a8ecaa9c5cc0d545651e5445424085926ef0aa9c5cc0ddb820b64f45424024021fcda29c5cc01342aca34f4542401ee626c5a29c5cc020ff16ae58454240a154b1e7a19c5cc0f67f69ac58454240b9967fe3a19c5cc0b2ac45555d4542403628f5c0a29c5cc0dc2bf3565d454240dc0da2b5a29c5cc07c821f306a4542405d67e844a79c5cc0767d303a6a45424093077d44a79c5cc052bbbabe6a454240218e1ab8a89c5cc0a6b915c26a454240
+      bbox:
+      - -114.4481888
+      - 36.5414929
+      - -114.4473809
+      - 36.5423742
+    metadata:
+      nrhp:
+        ref: '92000118'
+        name: Overton Gymnasium
+        resourceType: building
+        address: N. West Thomas St. W of jct. with S. Anderson St.
+        city: Overton
+        county: Clark
+        state: NEVADA
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.44791045399995
+        - 36.54199739400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000118.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000118.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000118
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d37297aa-f93d-4283-b712-491dce1c2b96
+          version: 2
+          score: 39.6
+          distM: 0.4
+          areaM2: 4438.2
+          height: 5.4545512199401855
+          name: null
+          sources: &id043
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id044
+          - dist 0.4m
+          centroid: &id045
+          - -114.4477438
+          - 36.5419262
+        topCandidates:
+        - gers: d37297aa-f93d-4283-b712-491dce1c2b96
+          version: 2
+          score: 39.6
+          distM: 0.4
+          areaM2: 4438.2
+          height: 5.4545512199401855
+          name: null
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: a0e9dc1b-1208-487a-a814-58f22be3c4ad
+          version: 4
+          score: 13.9
+          distM: 386.2
+          areaM2: 409.5
+          height: 4.872331619262695
+          name: Overton Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Overton Post Office'
+          centroid:
+          - -114.4447572
+          - 36.5445736
+        - gers: de5d5a85-3c80-4498-9024-5d1158407043
+          version: 1
+          score: 10.6
+          distM: 29.4
+          areaM2: 2362.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.4484304
+          - 36.5417031
+        - gers: 49e788fe-818b-4505-a785-522c7755249a
+          version: 4
+          score: 0.0
+          distM: 443.9
+          areaM2: 82.9
+          height: 2.6773977279663086
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.4484237
+          - 36.5379651
+        - gers: bf357089-56a4-48a5-bdc9-f7f87d913057
+          version: 2
+          score: 0.0
+          distM: 471.6
+          areaM2: 119.2
+          height: 3.4796745777130127
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.4458334
+          - 36.5380283
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Documented 60x130 ft gymnasium sits inside 4,438 m2 merged school-complex footprint; frontispiece
+          is small at the far end in render.
+        judgeRounds: 2
+  unmatched-92000119:
+    gersId: null
+    nrhpRefs:
+    - '92000119'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 199.8m score 0.0'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000119'
+      name: Mesquite High School Gymnasium
+      city: Mesquite
+      county: Clark
+      address: 144 E. North 1st St.
+      lon: -114.05570028199998
+      lat: 36.80510421400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000119'
+        name: Mesquite High School Gymnasium
+        resourceType: building
+        address: 144 E. North 1st St.
+        city: Mesquite
+        county: Clark
+        state: NEVADA
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.05570028199998
+        - 36.80510421400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000119.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000119.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000119
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 3ffa954a-0d14-4509-8287-d7bee8c78019
+          version: 2
+          score: 0.0
+          distM: 199.8
+          areaM2: 212.7
+          height: 5.2137064933776855
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.0578484
+          - 36.804307
+        - gers: 435f3a5c-473b-40df-a7c4-9ce6f630284f
+          version: 2
+          score: 0.0
+          distM: 156.0
+          areaM2: 334.5
+          height: 3.1494479179382324
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.0572999
+          - 36.8043077
+        - gers: b0f0466a-c502-4b38-87dd-42fa2aa71128
+          version: 1
+          score: 0.0
+          distM: 359.2
+          areaM2: 280.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.0597305
+          - 36.8043327
+        - gers: b1fb93e9-badb-42b2-8e4b-bb41927a50d5
+          version: 1
+          score: 0.0
+          distM: 340.1
+          areaM2: 254.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.0594968
+          - 36.8043302
+        - gers: 80de9f44-9fd3-4f5a-a6d2-7f4a7628a07c
+          version: 2
+          score: 0.0
+          distM: 99.4
+          areaM2: 229.5
+          height: 5.027973175048828
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.0564668
+          - 36.8043245
+      review: null
+  5ae2c6b9-c172-46d4-9d7d-4b3bfc4a69c3:
+    gersId: 5ae2c6b9-c172-46d4-9d7d-4b3bfc4a69c3
+    nrhpRefs:
+    - '92000120'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000120'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 5ae2c6b9-c172-46d4-9d7d-4b3bfc4a69c3
+      version: 2
+    footprintProblem: assumptive
+    modelFile: 92000120/candidate.gltf
+    modelPath: models/nevada/clark/92000120/candidate.gltf
+    bytes: 192336
+    sha256: 573bd556517700bbb162f671ec986a6b9df38e2435424211b1a0fcae0dd0bdad
+    web:
+    - ref: '92000120'
+      name: Washington School
+      city: North Las Vegas
+      county: Clark
+      address: 1901 N. White St.
+      lon: -115.13230658333333
+      lat: 36.19549791666667
+      gers: 5ae2c6b9-c172-46d4-9d7d-4b3bfc4a69c3
+      eave: 4.4
+      total: 5.3
+    anchor:
+      lon: -115.13230658333333
+      lat: 36.19549791666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000005262d7f676c85cc044c2f7fe061942403a2009fb76c85cc0b3cd8de9091942400a68226c78c85cc0e3512ae1091942400a68226c78c85cc0a296e65608194240876f61dd78c85cc0d21a834e08194240b6f3fdd478c85cc0634337fb03194240f225547078c85cc034bf9a03041942400a68226c78c85cc0e198654f021942403a2009fb76c85cc0e198654f0219424022de3aff76c85cc0fd497cee041942405e10919a76c85cc0fd497cee041942405e10919a76c85cc044c2f7fe061942405262d7f676c85cc044c2f7fe06194240
+      bbox:
+      - -115.132377
+      - 36.195383
+      - -115.132239
+      - 36.195615
+    metadata:
+      nrhp:
+        ref: '92000120'
+        name: Washington School
+        resourceType: building
+        address: 1901 N. White St.
+        city: North Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.13205818699998
+        - 36.19537887800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000120.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000120.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000120
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5ae2c6b9-c172-46d4-9d7d-4b3bfc4a69c3
+          version: 2
+          score: 21.7
+          distM: 18.3
+          areaM2: 252.3
+          height: 2.195042133331299
+          name: null
+          sources: &id046
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id047
+          - dist 18.3m
+          centroid: &id048
+          - -115.1323106
+          - 36.195499
+        topCandidates:
+        - gers: 5ae2c6b9-c172-46d4-9d7d-4b3bfc4a69c3
+          version: 2
+          score: 21.7
+          distM: 18.3
+          areaM2: 252.3
+          height: 2.195042133331299
+          name: null
+          sources: *id046
+          evidence: *id047
+          centroid: *id048
+        - gers: bdfdbecf-a08a-4520-b99b-2a3bfe73d697
+          version: 3
+          score: 0.0
+          distM: 452.8
+          areaM2: 176.9
+          height: 3.4692938327789307
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1300043
+          - 36.1915705
+        - gers: 95e54382-9c41-4281-a613-cd134ee04014
+          version: 3
+          score: 0.0
+          distM: 446.3
+          areaM2: 166.9
+          height: 2.921180486679077
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1302067
+          - 36.191571
+        - gers: 227f9790-7879-4cce-b844-5f3474f96634
+          version: 3
+          score: 0.0
+          distM: 435.8
+          areaM2: 167.9
+          height: 2.9407129287719727
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1303979
+          - 36.1915986
+        - gers: 8705bcbc-f3c4-479c-826d-070366a41dfe
+          version: 4
+          score: 0.0
+          distM: 441.5
+          areaM2: 27.1
+          height: 1.930672287940979
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.130072
+          - 36.1917019
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Cruciform projections/stepped frontispiece and Moderne pilasters remain weak and steel-window
+          rhythm sparse vs photos; assumptive anchor unverified.
+        judgeRounds: 2
+  83383be0-c194-4ea7-bf68-cca3cdc44411:
+    gersId: 83383be0-c194-4ea7-bf68-cca3cdc44411
+    nrhpRefs:
+    - '92000121'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000121'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 83383be0-c194-4ea7-bf68-cca3cdc44411
+      version: 2
+    footprintProblem: none
+    modelFile: 92000121/candidate.gltf
+    modelPath: models/nevada/clark/92000121/candidate.gltf
+    bytes: 164917
+    sha256: 66f62b3550f21f7ea8b6b63eb5cecf4690fd9fc986ffc381bb2cee039f148254
+    web:
+    - ref: '92000121'
+      name: Goodsprings Schoolhouse
+      city: Goodsprings
+      county: Clark
+      address: San Pedro Ave. E of jct. with Esmeralda St.
+      lon: -115.43560244
+      lat: 35.83154612
+      gers: 83383be0-c194-4ea7-bf68-cca3cdc44411
+      eave: 4.0
+      total: 8.6
+    anchor:
+      lon: -115.43560244
+      lat: 35.83154612
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000008e2c4fd6dedb5cc0c7c5072c6fea41401c29b6dddfdb5cc097416b346fea414005d0decfdfdb5cc0a10b8fa273ea41407a11120ee2db5cc06b8203b573ea414057ae5c14e2db5cc06dfe04bc71ea41407b2bb759e1db5cc05bc125b671ea41408147af61e1db5cc0df07d6276fea4140daa38169e2db5cc0af8339306fea414015600e71e2db5cc05772bad16cea4140944847dededb5cc0fe405eb46cea41408e2c4fd6dedb5cc0c7c5072c6fea4140
+      bbox:
+      - -115.4356959
+      - 35.8314424
+      - -115.4354759
+      - 35.8316561
+    metadata:
+      nrhp:
+        ref: '92000121'
+        name: Goodsprings Schoolhouse
+        resourceType: building
+        address: San Pedro Ave. E of jct. with Esmeralda St.
+        city: Goodsprings
+        county: Clark
+        state: NEVADA
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.43564390999995
+        - 35.83156502500003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000121.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000121.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000121
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 83383be0-c194-4ea7-bf68-cca3cdc44411
+          version: 2
+          score: 38.7
+          distM: 1.3
+          areaM2: 314.9
+          height: 3.4421026706695557
+          name: null
+          sources: &id049
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id050
+          - dist 1.3m
+          centroid: &id051
+          - -115.4355899
+          - 35.8315357
+        topCandidates:
+        - gers: 83383be0-c194-4ea7-bf68-cca3cdc44411
+          version: 2
+          score: 38.7
+          distM: 1.3
+          areaM2: 314.9
+          height: 3.4421026706695557
+          name: null
+          sources: *id049
+          evidence: *id050
+          centroid: *id051
+        - gers: bbe6cf50-d0e9-40df-a7f3-a7f3298a16d4
+          version: 4
+          score: 18.4
+          distM: 21.6
+          areaM2: 213.1
+          height: 5.26247501373291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.6m
+          centroid:
+          - -115.435466
+          - 35.8313182
+        - gers: f58a129d-68ed-4659-b967-64eeb8c94c32
+          version: 1
+          score: 15.6
+          distM: 331.7
+          areaM2: 115.2
+          height: null
+          name: Goodsprings General Store
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.62 'Goodsprings General Store'
+          centroid:
+          - -115.4321007
+          - 35.832533
+        - gers: b7f58e96-a67a-4e90-b557-a593089decb3
+          version: 2
+          score: 14.7
+          distM: 118.7
+          areaM2: 156.8
+          height: 3.455888032913208
+          name: Goodsprings Community Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.59 'Goodsprings Community Church'
+          centroid:
+          - -115.4369301
+          - 35.832053
+        - gers: b3502220-f983-4a73-a0f8-d72d73b196a5
+          version: 2
+          score: 5.4
+          distM: 34.6
+          areaM2: 209.2
+          height: 4.513613700866699
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.4352889
+          - 35.8312781
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'Substitute-source (NPS not digitized): distinctive bell tower/spire still reads small against
+          a hip-like shingled roof mass; bay rhythm inferred.'
+        judgeRounds: 2
+  unmatched-92001161:
+    gersId: null
+    nrhpRefs:
+    - '92001161'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 0.0m score 80.0'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92001161'
+      name: Little Church of the West
+      city: Las Vegas
+      county: Clark
+      address: 3960 Las Vegas Blvd. S.
+      lon: -115.17421953599995
+      lat: 36.09164338800008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92001161'
+        name: Little Church of the West
+        resourceType: building
+        address: 3960 Las Vegas Blvd. S.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1992-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.17421953599995
+        - 36.09164338800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001161.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001161.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001161
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 25e238a0-fc2f-46b2-990a-0d442a3bbad6
+          version: 6
+          score: 80.0
+          distM: 0.0
+          areaM2: 81932.8
+          height: null
+          name: Mandalay Bay
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - oversize 81933m2
+          centroid:
+          - -115.1757846
+          - 36.092338
+        - gers: a6e7ec1b-c477-461d-8cf2-27257687fc59
+          version: 3
+          score: 42.5
+          distM: 22.5
+          areaM2: 15275.5
+          height: null
+          name: Four Seasons Hotel Las Vegas
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.5m
+          - road-name in building name
+          centroid:
+          - -115.1745119
+          - 36.0907507
+        - gers: ccbb8f18-dac0-4c8d-aa2c-ea18edaa1c70
+          version: 2
+          score: 39.2
+          distM: 0.8
+          areaM2: 6148.0
+          height: 146.0
+          name: Mandalay Bay Resort & Casino
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 0.8m
+          centroid:
+          - -115.1748141
+          - 36.0918037
+        - gers: 31d648b1-10eb-41c0-ba9b-7595ebbfc3c1
+          version: 2
+          score: 25.0
+          distM: 195.3
+          areaM2: 102.0
+          height: 3.9545977115631104
+          name: Motel 8 Las Vegas
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1719915
+          - 36.0915467
+        - gers: 439611b0-ab01-4963-a01a-e571b8bd16c4
+          version: 2
+          score: 25.0
+          distM: 269.6
+          areaM2: 2839.5
+          height: 148.0
+          name: W Las Vegas
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -115.1774918
+          - 36.0929847
+      review: null
+  unmatched-92001701:
+    gersId: null
+    nrhpRefs:
+    - '92001701'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: demolished after fires 2010/2017; no extant building
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92001701'
+      name: Moulin Rouge Hotel
+      city: Las Vegas
+      county: Clark
+      address: 900 W. Bonanza Rd.
+      lon: -115.15254735199994
+      lat: 36.17766828500004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92001701'
+        name: Moulin Rouge Hotel
+        resourceType: building
+        address: 900 W. Bonanza Rd.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1992-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.15254735199994
+        - 36.17766828500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001701.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001701.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001701
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 18ff9132-5a50-4950-acea-c01ac258ad1c
+          version: 3
+          score: 20.6
+          distM: 19.4
+          areaM2: 436.4
+          height: 5.926693439483643
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.4m
+          centroid:
+          - -115.1526847
+          - 36.1774105
+        - gers: d7af61e4-b682-4cd4-afdd-6fb2ddf245be
+          version: 4
+          score: 11.8
+          distM: 28.2
+          areaM2: 102.4
+          height: 5.613469123840332
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1524655
+          - 36.1773551
+        - gers: 7045f86c-0f76-4778-a3dc-f3036f873ce8
+          version: 2
+          score: 11.8
+          distM: 28.2
+          areaM2: 674.9
+          height: 5.428715229034424
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1520989
+          - 36.1776302
+        - gers: fca8b758-89d4-4525-80c6-467e04f3537a
+          version: 3
+          score: 0.0
+          distM: 274.3
+          areaM2: 562.7
+          height: 11.514628410339355
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.155111
+          - 36.176047
+        - gers: 1e87b88b-c951-4823-9b78-53f2bfbe0d5e
+          version: 4
+          score: 0.0
+          distM: 340.1
+          areaM2: 34.9
+          height: 10.729684829711914
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1559997
+          - 36.176331
+      review: null
+  7c35af4c-e376-47cb-bced-2407d02078a2:
+    gersId: 7c35af4c-e376-47cb-bced-2407d02078a2
+    nrhpRefs:
+    - '93000686'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 7c35af4c-e376-47cb-bced-2407d02078a2
+      version: 2
+    footprintProblem: none
+    modelFile: 93000686/candidate.gltf
+    modelPath: models/nevada/clark/93000686/candidate.gltf
+    bytes: 107860
+    sha256: e166031894268af6d10869c20196baf20d48dde075aaacd00646af796b77c14f
+    web:
+    - ref: '93000686'
+      name: Huntridge Theater
+      city: Las Vegas
+      county: Clark
+      address: 1208 E. Charleston Blvd.
+      lon: -115.13624607222222
+      lat: 36.15810881666667
+      gers: 7c35af4c-e376-47cb-bced-2407d02078a2
+      eave: 8.6
+      total: 22.9
+    anchor:
+      lon: -115.13624607222222
+      lat: 36.15810881666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000130000003a5edca1bcc85cc04a02791b401442403a5edca1bcc85cc09bcb0d863a1442408ea4ee14bcc85cc09bcb0d863a1442408ea4ee14bcc85cc04ec46c1338144240b8f8252cbbc85cc04ec46c1338144240b8f8252cbbc85cc04d767d303a1442403d8dc580b6c85cc04d767d303a1442403d8dc580b6c85cc0b4d194f8371442408d367d2cb3c85cc0b4d194f8371442408d367d2cb3c85cc0941c0b653c1442403edbb463b4c85cc0941c0b653c1442403edbb463b4c85cc04a02791b401442407f935cb4b6c85cc04a02791b401442407f935cb4b6c85cc026ca390c41144240cca3d1d3b6c85cc0855ca96741144240f6679a0bb7c85cc0a9047a9741144240ac1ff69dbac85cc0a9047a9741144240a64819ccbac85cc04a02791b401442403a5edca1bcc85cc04a02791b40144240
+      bbox:
+      - -115.1365132
+      - 36.1579581
+      - -115.1359359
+      - 36.1582517
+    metadata:
+      nrhp:
+        ref: '93000686'
+        name: Huntridge Theater
+        resourceType: building
+        address: 1208 E. Charleston Blvd.
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1993-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.13600278599995
+        - 36.15794122800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000686.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000686.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000686
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7c35af4c-e376-47cb-bced-2407d02078a2
+          version: 2
+          score: 38.1
+          distM: 1.9
+          areaM2: 1235.9
+          height: 8.37304973602295
+          name: null
+          sources: &id052
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id053
+          - dist 1.9m
+          centroid: &id054
+          - -115.1362311
+          - 36.1581067
+        topCandidates:
+        - gers: 7c35af4c-e376-47cb-bced-2407d02078a2
+          version: 2
+          score: 38.1
+          distM: 1.9
+          areaM2: 1235.9
+          height: 8.37304973602295
+          name: null
+          sources: *id052
+          evidence: *id053
+          centroid: *id054
+        - gers: 5e5e09ab-b4e7-4782-bec3-e78ffee3a36a
+          version: 2
+          score: 17.2
+          distM: 22.8
+          areaM2: 5605.0
+          height: 6.089788913726807
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -115.1354719
+          - 36.1581842
+        - gers: e63d537d-2c16-452d-9dc7-081321c08dea
+          version: 2
+          score: 13.6
+          distM: 277.3
+          areaM2: 515.6
+          height: 5.254070281982422
+          name: Henriksen Butler
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Henriksen Butler'
+          centroid:
+          - -115.1385702
+          - 36.1595705
+        - gers: 9a3c5dda-034b-46a2-9c24-c9c47b5d21a7
+          version: 2
+          score: 0.0
+          distM: 449.5
+          areaM2: 226.7
+          height: 3.0527710914611816
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1350224
+          - 36.1538714
+        - gers: 4e954d25-d5ad-4f06-8b23-0b6c72fedc7f
+          version: 2
+          score: 0.0
+          distM: 498.8
+          areaM2: 176.1
+          height: 4.063725471496582
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1333954
+          - 36.1538866
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: 75 ft fluted tower present but marquee, curved wall, glass door bank/piers and porthole simplified;
+          lettering correctly not modelled.
+        judgeRounds: 1
+  unmatched-94000552:
+    gersId: null
+    nrhpRefs:
+    - '94000552'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: demolished c.2005; top candidate is a different motel
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000552'
+      name: Green Shack
+      city: Las Vegas
+      county: Clark
+      address: 2504 E. Fremont
+      lon: -115.11544207099996
+      lat: 36.157799827000076
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000552'
+        name: Green Shack
+        resourceType: building
+        address: 2504 E. Fremont
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1994-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.11544207099996
+        - 36.157799827000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000552.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000552.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000552
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: da7d7efa-bdd5-435e-ab60-81d1608a45ed
+          version: 2
+          score: 17.4
+          distM: 22.6
+          areaM2: 570.8
+          height: 4.463068962097168
+          name: La Palm Motel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.6m
+          centroid:
+          - -115.1158689
+          - 36.1578476
+        - gers: e7185c6b-3adb-42db-8371-ed9224e28a21
+          version: 2
+          score: 13.0
+          distM: 101.0
+          areaM2: 233.0
+          height: 3.6602132320404053
+          name: Pepe's Tacos
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Pepe's Tacos'
+          centroid:
+          - -115.1164152
+          - 36.1583584
+        - gers: a639a224-46c5-4208-8eb1-d34736e6c16b
+          version: 2
+          score: 0.0
+          distM: 347.8
+          areaM2: 212.5
+          height: 3.5033037662506104
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1193967
+          - 36.157526
+        - gers: b1b2ffb3-b8ea-4dda-86bf-d07963b5d804
+          version: 2
+          score: 0.0
+          distM: 348.7
+          areaM2: 154.5
+          height: 4.0049262046813965
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1193973
+          - 36.1579329
+        - gers: ebadda30-c0e9-46d3-bc2c-c648eb8b66ce
+          version: 2
+          score: 0.0
+          distM: 349.4
+          areaM2: 49.7
+          height: 2.6372549533843994
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.1193381
+          - 36.1581611
+      review: null
+  b0d01528-93e9-4f2c-a780-ae0034354d9f:
+    gersId: b0d01528-93e9-4f2c-a780-ae0034354d9f
+    nrhpRefs:
+    - '96000126'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000126'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: b0d01528-93e9-4f2c-a780-ae0034354d9f
+      version: 2
+    footprintProblem: none
+    modelFile: 96000126/candidate.gltf
+    modelPath: models/nevada/clark/96000126/candidate.gltf
+    bytes: 270689
+    sha256: 0347553cfd6c72388054bbc21f6bfd1eb4557f103359d44ed52303e695221746
+    web:
+    - ref: '96000126'
+      name: Boulder Dam Park Museum
+      city: Overton
+      county: Clark
+      address: NV 169, W side
+      lon: -114.44097388125
+      lat: 36.531540234375
+      gers: b0d01528-93e9-4f2c-a780-ae0034354d9f
+      eave: 4.2
+      total: 5.6
+    anchor:
+      lon: -114.44097388125
+      lat: 36.531540234375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000210000008e31c1ba3b9c5cc0e3f505990944424095cc5603399c5cc08dc2e4fc03444240c03a3366379c5cc0c70270fd054442405b47b0cc369c5cc0b28a92eb014442406e5cb521359c5cc07cb94f8e024442407adc5ca1349c5cc063e712b3034442409e561bad349c5cc039f29b1d04444240f1b33632349c5cc03920ae410444424086cf317b349c5cc0201a27cf0644424062c8a0c9349c5cc06ee580b806444240a3ce37fd349c5cc09cbf098508444240d3c5014f359c5cc0c00bb66c0844424097c1bdd7359c5cc041aa17320d44424025be24df369c5cc0d57d5b0b0e4442404227840e3a9c5cc060fd440a0a444240007d11233a9c5cc04eee77280a4442408ff2ddf7399c5cc01893fe5e0a444240187ac4e8399c5cc08f954eda0a444240128cde043a9c5cc0361c3b4d0b4442408f37f92d3a9c5cc059f21da10b444240dc7580713a9c5cc047e350bf0b4442405f3d93a23a9c5cc06b2ffda60b444240dce8adcb3a9c5cc0d03c258c0b444240e232b8f73a9c5cc0594e42e90b444240c5c0841b3a9c5cc0354415fe0c444240dc2dc9013b9c5cc01c5833d70e4442400593d1b73b9c5cc0640a31f20d444240419479f53b9c5cc02e0bdc700e444240ed61d45a3d9c5cc0b86ae8b00c44424088403f9d3c9c5cc0cbadff290b4442403a1625323d9c5cc0b98ac56f0a44424034fdc8633c9c5cc0615fa1c5084442408e31c1ba3b9c5cc0e3f5059909444240
+      bbox:
+      - -114.4412448
+      - 36.5313086
+      - -114.4406858
+      - 36.5317029
+    metadata:
+      nrhp:
+        ref: '96000126'
+        name: Boulder Dam Park Museum
+        resourceType: building
+        address: NV 169, W side
+        city: Overton
+        county: Clark
+        state: NEVADA
+        certDate: 1996-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -114.44077390899997
+        - 36.53147987500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000126.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000126.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000126
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b0d01528-93e9-4f2c-a780-ae0034354d9f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1088.7
+          height: 4.1703972816467285
+          name: Lost City Museum
+          sources: &id055
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id056
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id057
+          - -114.440936
+          - 36.5315163
+        topCandidates:
+        - gers: b0d01528-93e9-4f2c-a780-ae0034354d9f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1088.7
+          height: 4.1703972816467285
+          name: Lost City Museum
+          sources: *id055
+          evidence: *id056
+          centroid: *id057
+        - gers: 301a1942-ae8f-4871-9e6d-90b9b90fa558
+          version: 4
+          score: 0.0
+          distM: 130.8
+          areaM2: 342.9
+          height: 4.227447032928467
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.4417595
+          - 36.5304476
+        - gers: ff239120-b601-4ccf-bed8-aac3aa07aa21
+          version: 1
+          score: 0.0
+          distM: 129.1
+          areaM2: 297.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.4420325
+          - 36.5306595
+        - gers: 99659386-d885-42c6-b29f-b8c44463978d
+          version: 4
+          score: 0.0
+          distM: 84.8
+          areaM2: 25.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.441057
+          - 36.530726
+        - gers: c7cda63c-210a-42f0-ac9e-3d9c6eb6e17b
+          version: 1
+          score: 0.0
+          distM: 79.9
+          areaM2: 38.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.4405091
+          - 36.5307527
+      review:
+        sculptorAgent: 808a2be1-2c0c-4130-9719-e91c2f1bf4d4
+        judgeAgent: 9c3c5c5a-2683-4053-b497-26cedc4ba7f1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Stepped flat-parapet volumes still warp into large sloped roof planes in render; viga porches/canales/grilled
+          casements and original-vs-wing distinction weak.
+        judgeRounds: 2
+  unmatched-96001561:
+    gersId: null
+    nrhpRefs:
+    - '96001561'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96001561'
+      name: Camp Lee Canyon
+      city: Las Vegas
+      county: Clark
+      address: NV 156, approximately 50 mi. NW of Las Vegas, Spring Mountains National Recreation Area
+      lon: -115.67345219665452
+      lat: 36.308738884714735
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96001561'
+        name: Camp Lee Canyon
+        resourceType: district
+        address: NV 156, approximately 50 mi. NW of Las Vegas, Spring Mountains National Recreation Area
+        city: Las Vegas
+        county: Clark
+        state: NEVADA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 12
+        point:
+        - -115.67345219665452
+        - 36.308738884714735
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001561.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001561.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001561
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: a924a98c-8fa9-4d31-9352-64b7fdb4abc9
+          version: 4
+          score: 10.6
+          distM: 37.5
+          areaM2: 72.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.27 of footprint
+          centroid:
+          - -115.6730032
+          - 36.3088679
+        - gers: 5e33df3e-c3fd-4b15-8e58-d60ae18bd26d
+          version: 4
+          score: 0.0
+          distM: 529.0
+          areaM2: 229.3
+          height: 5.200901985168457
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6772586
+          - 36.3049849
+        - gers: 1905df3a-a848-4f09-8fa4-6a2584c4077e
+          version: 4
+          score: 0.0
+          distM: 510.0
+          areaM2: 58.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6770654
+          - 36.3051383
+        - gers: f575de21-61f1-44cc-94bd-42dbb254946a
+          version: 4
+          score: 0.0
+          distM: 173.0
+          areaM2: 224.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6752494
+          - 36.3079136
+        - gers: 6878d96c-aee3-4989-b7ca-cd4dc39a06fc
+          version: 4
+          score: 0.0
+          distM: 182.3
+          areaM2: 179.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6713377
+          - 36.3084117
+      review: null

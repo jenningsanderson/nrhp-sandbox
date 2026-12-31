@@ -1,0 +1,1289 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Kodiak Island
+countySlug: kodiak-island
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS 2026-12-30 (alaska-matches.json tranche C); bounds from NRHP points +1km
+boundsEnvelopePlus1km:
+- -154.475038
+- 56.936126
+- -152.325957
+- 58.01947
+counts:
+  entries: 11
+  finished: 1
+  held: 3
+  queued: 0
+  unmatched: 7
+  publishableRefs: 1
+models:
+  unmatched-04000716:
+    gersId: null
+    nrhpRefs:
+    - '04000716'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 21.5m is the 1932m2 Kodiak Island Borough
+      building (wrong building, rejected); documented 32x40 ft barn has no candidate near the point'
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '04000716'
+      name: Agricultural Experiment Station Barn
+      city: Kodiak
+      county: Kodiak Island
+      address: 614 Egan Way
+      lon: -152.39820687099996
+      lat: 57.792859544000066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: wrong-building
+    overture: []
+    metadata:
+      nrhp:
+        ref: '04000716'
+        name: Agricultural Experiment Station Barn
+        resourceType: building
+        address: 614 Egan Way
+        city: Kodiak
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 2004-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -152.39820687099996
+        - 57.792859544000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000716.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000716.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000716
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates:
+        - gers: bcfcc9a5-400e-4e98-a395-9eed4f4ee210
+          version: 1
+          score: 18.5
+          distM: 21.5
+          areaM2: 1932.4
+          height: null
+          name: Kodiak Island Borough
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -152.3976143
+          - 57.7931733
+        - gers: fc5ed354-6864-4462-a294-e13fe479111f
+          version: 1
+          score: 0.0
+          distM: 264.1
+          areaM2: 250.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.3982159
+          - 57.7904129
+        - gers: b64aedfb-f98d-4150-a1c5-389d0a76039d
+          version: 1
+          score: 0.0
+          distM: 222.0
+          areaM2: 253.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.39676
+          - 57.7909409
+        - gers: 06716043-174d-42bf-86b0-d9c8a57c1d36
+          version: 1
+          score: 0.0
+          distM: 221.3
+          areaM2: 191.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.3999485
+          - 57.7910192
+        - gers: fb9e318a-f050-4418-8334-fdea9cba2774
+          version: 1
+          score: 0.0
+          distM: 212.7
+          areaM2: 218.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.3963421
+          - 57.7911157
+      review: null
+  29eedc2b-0519-47a9-b8bb-3086d4ff4c05:
+    gersId: 29eedc2b-0519-47a9-b8bb-3086d4ff4c05
+    nrhpRefs:
+    - '66000954'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: 66000954/candidate.gltf
+    modelPath: models/alaska/kodiak-island/66000954/candidate.gltf
+    bytes: 139441
+    sha256: 2bfa0b2d20bfd8840da7dbac6f8c612608f67f215069b9fae29a0a4ea339cdd4
+    web:
+    - ref: '66000954'
+      name: Russian-American Company Magazin
+      city: Kodiak
+      county: Kodiak Island
+      address: Main St. and Mission Rd.
+      lon: -152.40341
+      lat: 57.787681925
+      gers: 29eedc2b-0519-47a9-b8bb-3086d4ff4c05
+      eave: 5.8
+      total: 10.6
+    anchor:
+      lon: -152.40341
+      lat: 57.787681925
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ca501553e90c63c0609ad832cfe44c40abed26f8e60c63c0a6684018d3e44c407de71725e80c63c0e64b5e53d6e44c409d4a0680ea0c63c00bbe1f6dd2e44c40ca501553e90c63c0609ad832cfe44c40
+      bbox:
+      - -152.4036407470703
+      - 57.787567138671875
+      - -152.40318298339844
+      - 57.78779220581055
+    footprintProblem: none
+    overture:
+    - gersId: 29eedc2b-0519-47a9-b8bb-3086d4ff4c05
+      version: 1
+    metadata:
+      nrhp:
+        ref: '66000954'
+        name: Russian-American Company Magazin
+        resourceType: building
+        address: Main St. and Mission Rd.
+        city: Kodiak
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1966-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -152.40335895099997
+        - 57.78769895700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000954.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000954.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000954
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident point-in-footprint
+        chosen:
+          gers: 29eedc2b-0519-47a9-b8bb-3086d4ff4c05
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 300.6
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -152.40341
+          - 57.7876819
+        topCandidates:
+        - gers: 29eedc2b-0519-47a9-b8bb-3086d4ff4c05
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 300.6
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: adcba477-0bde-4f66-8f04-0dc316f056d3
+          version: 1
+          score: 0.0
+          distM: 261.2
+          areaM2: 143.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4069784
+          - 57.786297
+        - gers: 4584bf10-1618-4bbf-a2f7-8c147d2956b3
+          version: 1
+          score: 0.0
+          distM: 191.0
+          areaM2: 2654.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4064025
+          - 57.7864532
+        - gers: 22467de2-ee0e-4e31-839d-c5c1dbcf776b
+          version: 1
+          score: 0.0
+          distM: 119.0
+          areaM2: 1197.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4045978
+          - 57.786525
+        - gers: 2f4fe57c-878f-4ef1-b109-ce448cdc94c5
+          version: 1
+          score: 0.0
+          distM: 171.4
+          areaM2: 1267.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4058935
+          - 57.7865456
+        decision: Candidate 29eedc2b contains the NRHP point (0.0 m), 300.6 m2, score 90.0, accepted.
+          21.5 x 14.0 m rectangle matches documented 36 x 72 ft (11.0 x 21.9 m) magazin plus its southeast
+          porch strip.
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Enlarge front windows/doors, strengthen centre front gable.
+        judgeRounds: 1
+  unmatched-70000917:
+    gersId: null
+    nrhpRefs:
+    - '70000917'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000917'
+      name: Fort Abercrombie State Historic Site
+      city: Kodiak Island
+      county: Kodiak Island
+      address: Miller Point, 5 mi. from Kodiak
+      lon: -152.3549785690503
+      lat: 57.83280334828708
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '70000917'
+        name: Fort Abercrombie State Historic Site
+        resourceType: site
+        address: Miller Point, 5 mi. from Kodiak
+        city: Kodiak Island
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1970-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -152.3549785690503
+        - 57.83280334828708
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000917.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000917.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000917
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  ee58f1fb-a73f-4820-9e00-70a9f5eccde0:
+    gersId: ee58f1fb-a73f-4820-9e00-70a9f5eccde0
+    nrhpRefs:
+    - '77001574'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: one-of-several'
+    heldRefs:
+    - '77001574'
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: 77001574/candidate.gltf
+    modelPath: models/alaska/kodiak-island/77001574/candidate.gltf
+    bytes: 127927
+    sha256: 10ba36e0640cb30f1b69c026e9d68e3b8e06fddf14bd79277fbe1b80013eb0be
+    web:
+    - ref: '77001574'
+      name: Holy Resurrection Church
+      city: Kodiak
+      county: Kodiak Island
+      address: Mission Rd. and Kashevaroff St.
+      lon: -152.40221000000003
+      lat: 57.78905208
+      gers: ee58f1fb-a73f-4820-9e00-70a9f5eccde0
+      eave: 5.2
+      total: 13.5
+    anchor:
+      lon: -152.40221000000003
+      lat: 57.78905208
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000060000004002356bdf0c63c043e7902ffce44c4053149e86de0c63c02cbf677ffbe44c4060837467dc0c63c0c5bf74fffde44c40f9556fc3de0c63c0987ed30506e54c40f2a3d068e10c63c04c35b39602e54c404002356bdf0c63c043e7902ffce44c40
+      bbox:
+      - -152.40252685546875
+      - 57.788917541503906
+      - -152.4019012451172
+      - 57.78925323486328
+    footprintProblem: one-of-several
+    overture:
+    - gersId: ee58f1fb-a73f-4820-9e00-70a9f5eccde0
+      version: 1
+    metadata:
+      nrhp:
+        ref: '77001574'
+        name: Holy Resurrection Church
+        resourceType: building
+        address: Mission Rd. and Kashevaroff St.
+        city: Kodiak
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1977-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -152.40178195699997
+        - 57.78926547900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001574.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001574.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001574
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest footprint, merged polygon
+        chosen:
+          gers: ee58f1fb-a73f-4820-9e00-70a9f5eccde0
+          version: 1
+          score: 18.2
+          distM: 21.8
+          areaM2: 689.7
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 21.8m
+          centroid: &id006
+          - -152.4022094
+          - 57.7890774
+        topCandidates:
+        - gers: ee58f1fb-a73f-4820-9e00-70a9f5eccde0
+          version: 1
+          score: 18.2
+          distM: 21.8
+          areaM2: 689.7
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 4cab4167-e031-45fa-aa53-1e029db483f4
+          version: 1
+          score: 0.0
+          distM: 289.7
+          areaM2: 382.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4037282
+          - 57.7867314
+        - gers: 316b0866-8b18-483e-9e81-c0fa21d5bf74
+          version: 1
+          score: 0.0
+          distM: 295.3
+          areaM2: 642.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4050826
+          - 57.7871065
+        - gers: d00e5ab5-e2ba-4212-9037-e87f6c463645
+          version: 1
+          score: 0.0
+          distM: 235.5
+          areaM2: 220.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4030042
+          - 57.7871523
+        - gers: 7fa49a77-3ed2-496e-a6ba-36b11fd9d1d2
+          version: 1
+          score: 0.0
+          distM: 277.4
+          areaM2: 449.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4047951
+          - 57.7872323
+        decision: Nearest candidate ee58f1fb, 21.8 m from NRHP point, 689.7 m2 irregular pentagon, score
+          18.2, accepted assumptively (<=25 m, flagged). Polygon is far larger than the church (nave 35
+          x 23 ft) and merges the church with St. Herman's Pastoral School immediately northwest (text),
+          so footprintProblem=one-of-several; the church alone is modelled in the southeast part of the
+          polygon. No other candidate within 235 m.
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Verify church offset within the merged polygon from imagery and split the
+          footprint; building itself is near pass quality.
+        judgeRounds: 2
+  unmatched-80004570:
+    gersId: null
+    nrhpRefs:
+    - '80004570'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004570'
+      name: American Cemetery
+      city: Kodiak
+      county: Kodiak Island
+      address: Upper Mill Bay
+      lon: -152.40261262799996
+      lat: 57.78988919200003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '80004570'
+        name: American Cemetery
+        resourceType: site
+        address: Upper Mill Bay
+        city: Kodiak
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -152.40261262799996
+        - 57.78988919200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004570.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004570.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004570
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 9887d44a-8dab-47c5-bd3f-77ba6becff6f
+          version: 1
+          score: 17.4
+          distM: 22.6
+          areaM2: 127.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.6m
+          centroid:
+          - -152.4030026
+          - 57.7900508
+        - gers: 9db8a926-b6b9-4c0a-85a9-8afe99483fed
+          version: 1
+          score: 11.9
+          distM: 28.1
+          areaM2: 88.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.402844
+          - 57.7901749
+        - gers: 92c2ee24-f7fc-49df-b8d2-fcb8e0d7a192
+          version: 1
+          score: 11.5
+          distM: 28.5
+          areaM2: 344.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4033297
+          - 57.7898785
+        - gers: d00e5ab5-e2ba-4212-9037-e87f6c463645
+          version: 1
+          score: 0.0
+          distM: 295.0
+          areaM2: 220.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4030042
+          - 57.7871523
+        - gers: 60e35129-f6bd-4992-9f85-021a3685a858
+          version: 1
+          score: 0.0
+          distM: 265.1
+          areaM2: 677.7
+          height: null
+          name: Kodiak National Wildlife Refuge Visitor Center
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4043771
+          - 57.787512
+      review: null
+  unmatched-80004577:
+    gersId: null
+    nrhpRefs:
+    - '80004577'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point (Afognak village church not in Overture)
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004577'
+      name: Nativity of Holy Theolokos Church
+      city: Afognak
+      county: Kodiak Island
+      address: In Afognak
+      lon: -152.76446825699998
+      lat: 58.01047035700003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '80004577'
+        name: Nativity of Holy Theolokos Church
+        resourceType: building
+        address: In Afognak
+        city: Afognak
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -152.76446825699998
+        - 58.01047035700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004577.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004577.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004577
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-80004580:
+    gersId: null
+    nrhpRefs:
+    - '80004580'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 140.7m away, unnamed; Karluk chapel not identifiable
+      in Overture'
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004580'
+      name: Ascension of Our Lord Chapel
+      city: Karluk
+      county: Kodiak Island
+      address: In Karluk
+      lon: -154.45820601299997
+      lat: 57.56903407500005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '80004580'
+        name: Ascension of Our Lord Chapel
+        resourceType: building
+        address: In Karluk
+        city: Karluk
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -154.45820601299997
+        - 57.56903407500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004580.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004580.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004580
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates:
+        - gers: 6e2c3b21-d3ea-4076-ae7e-c5a578f04ef0
+          version: 1
+          score: 0.0
+          distM: 201.2
+          areaM2: 54.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.4548226
+          - 57.5687201
+        - gers: 2ae772f4-e4ea-4271-8cc9-3fd25f965a2d
+          version: 1
+          score: 0.0
+          distM: 140.7
+          areaM2: 65.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.4557846
+          - 57.5688525
+        - gers: 3b8da4c2-357e-4e81-bd3b-f411ed9f92f4
+          version: 1
+          score: 0.0
+          distM: 197.1
+          areaM2: 16.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.4548941
+          - 57.5688525
+        - gers: 22de982d-0c52-4fb0-9ab9-9b79b01cc630
+          version: 1
+          score: 0.0
+          distM: 151.6
+          areaM2: 42.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.4556096
+          - 57.5689183
+        - gers: ce7971a1-7362-43aa-aa6d-7531b07dc43d
+          version: 1
+          score: 0.0
+          distM: 112.7
+          areaM2: 91.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.4562134
+          - 57.5690177
+      review: null
+  unmatched-80004581:
+    gersId: null
+    nrhpRefs:
+    - '80004581'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point (Spruce Island chapel not in Overture)
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004581'
+      name: Sts. Sergius and Herman of Valaam Chapel
+      city: Ouzinkie
+      county: Kodiak Island
+      address: Spruce Island, Mok's Lagoon
+      lon: -152.34278875499996
+      lat: 57.91278688300008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '80004581'
+        name: Sts. Sergius and Herman of Valaam Chapel
+        resourceType: building
+        address: Spruce Island, Mok's Lagoon
+        city: Ouzinkie
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -152.34278875499996
+        - 57.91278688300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004581.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004581.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004581
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building
+        chosen: null
+        topCandidates: []
+      review: null
+  c80356fa-27a6-4f1e-aa1a-9b97433dac8c:
+    gersId: c80356fa-27a6-4f1e-aa1a-9b97433dac8c
+    nrhpRefs:
+    - '80004582'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-small'
+    heldRefs:
+    - '80004582'
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: 80004582/candidate.gltf
+    modelPath: models/alaska/kodiak-island/80004582/candidate.gltf
+    bytes: 78669
+    sha256: fb88e58a260b126af4e570f1fa32c22544bf1c02f4135bebab7a2ff29d09d0d4
+    web:
+    - ref: '80004582'
+      name: Nativity of Our Lord Chapel
+      city: Ouzinkie
+      county: Kodiak Island
+      address: In Ouzinkie
+      lon: -152.500131825
+      lat: 57.9231482
+      gers: c80356fa-27a6-4f1e-aa1a-9b97433dac8c
+      eave: 3.6
+      total: 8.8
+    anchor:
+      lon: -152.500131825
+      lat: 57.9231482
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000071a13c3d001063c01a5245f12af64c408e55ef15021063c04ac274102af64c40973ac8eb011063c0620a7b7f28f64c4095d6df12001063c0329a4b6029f64c4071a13c3d001063c01a5245f12af64c40
+      bbox:
+      - -152.50025939941406
+      - 57.92310333251953
+      - -152.49998474121094
+      - 57.923187255859375
+    footprintProblem: too-small
+    overture:
+    - gersId: c80356fa-27a6-4f1e-aa1a-9b97433dac8c
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80004582'
+        name: Nativity of Our Lord Chapel
+        resourceType: building
+        address: In Ouzinkie
+        city: Ouzinkie
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -152.50039241799996
+        - 57.92322454100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004582.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004582.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004582
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident name match
+        chosen:
+          gers: c80356fa-27a6-4f1e-aa1a-9b97433dac8c
+          version: 1
+          score: 50.3
+          distM: 11.0
+          areaM2: 74.6
+          height: null
+          name: Nativity of Our Lord Church
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 11.0m
+          - name-sim 0.85 'Nativity of Our Lord Church'
+          centroid: &id009
+          - -152.5001318
+          - 57.9231482
+        topCandidates:
+        - gers: c80356fa-27a6-4f1e-aa1a-9b97433dac8c
+          version: 1
+          score: 50.3
+          distM: 11.0
+          areaM2: 74.6
+          height: null
+          name: Nativity of Our Lord Church
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 9fc9b438-9c5e-4242-9341-4a786e4082d6
+          version: 1
+          score: 0.0
+          distM: 71.9
+          areaM2: 224.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.5007969
+          - 57.9239019
+        - gers: aaae1d67-6cbd-4796-a79d-6fa4190d0740
+          version: 1
+          score: 0.0
+          distM: 84.0
+          areaM2: 235.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.5002817
+          - 57.9240735
+        - gers: 51c27485-4d5e-4f1e-9c42-41fd3cb81e33
+          version: 1
+          score: 0.0
+          distM: 164.8
+          areaM2: 160.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4979902
+          - 57.9241177
+        - gers: 74881fbd-b169-481c-b1fe-43afc3d9eb6a
+          version: 1
+          score: 0.0
+          distM: 107.4
+          areaM2: 437.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -152.4996255
+          - 57.9242631
+        decision: Candidate c80356fa named 'Nativity of Our Lord Church', 11.0 m from NRHP point, score
+          50.3, accepted. Its 13.7 x 5.4 m rectangle is shorter than the documented three segments totalling
+          55'5" (16.9 m), so footprintProblem=too-small; segment proportions are scaled to the footprint.
+          The relocated cupola/bell-tower gateway at the front gate (Photo p.1) is outside the footprint
+          and not modelled.
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Model the entrance gateway as its own structure/footprint; verify end overhang
+          siting against imagery.
+        judgeRounds: 2
+  4d5310ac-60e3-4f74-82f5-4b97fd618544:
+    gersId: 4d5310ac-60e3-4f74-82f5-4b97fd618544
+    nrhpRefs:
+    - '80004590'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: unsure-match'
+    heldRefs:
+    - '80004590'
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: 80004590/candidate.gltf
+    modelPath: models/alaska/kodiak-island/80004590/candidate.gltf
+    bytes: 92512
+    sha256: 612294c2a57bfc501cb2632c5dfd20fc5f377dcce177d1c7643d06124fc14975
+    web:
+    - ref: '80004590'
+      name: Protection of the Theotokos Chapel
+      city: Akhiok
+      county: Kodiak Island
+      address: In Akhiok
+      lon: -154.1681028
+      lat: 56.9448533
+      gers: 4d5310ac-60e3-4f74-82f5-4b97fd618544
+      eave: 3.7
+      total: 9.2
+    anchor:
+      lon: -154.1681028
+      lat: 56.9448533
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000009930f54e604563c049111956f1784c400a14b188614563c0a8b7f589f2784c40bf5653a3614563c01f78c608f2784c40b6cd9e15624563c072005878f2784c4095a6f743624563c00db1b096f1784c402dd38aca614563c0142c6920f1784c4078d503e6614563c00e6f319af0784c402b6c06b8604563c06802ea72ef784c40e08096ae604563c0cd6b36a0ef784c4049fb7a19604563c0a334400eef784c4002c2e2cb5f4563c0af38e686f0784c40e729615c604563c0f0b1aa14f1784c409930f54e604563c049111956f1784c40
+      bbox:
+      - -154.1682586669922
+      - 56.944793701171875
+      - -154.16793823242188
+      - 56.944908142089844
+    footprintProblem: unsure-match
+    overture:
+    - gersId: 4d5310ac-60e3-4f74-82f5-4b97fd618544
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80004590'
+        name: Protection of the Theotokos Chapel
+        resourceType: building
+        address: In Akhiok
+        city: Akhiok
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -154.17035738999996
+        - 56.945125949000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004590.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004590.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004590
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: name-convergence reassignment
+        chosen:
+          gers: 4d5310ac-60e3-4f74-82f5-4b97fd618544
+          version: 1
+          score: 22.1
+          distM: 131.6
+          areaM2: 107.5
+          height: null
+          name: Protection of the Theotokos Church
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - name-sim 0.88 'Protection of the Theotokos Church'
+          centroid: &id012
+          - -154.1680907
+          - 56.9448506
+        topCandidates:
+        - gers: 4d5310ac-60e3-4f74-82f5-4b97fd618544
+          version: 1
+          score: 22.1
+          distM: 131.6
+          areaM2: 107.5
+          height: null
+          name: Protection of the Theotokos Church
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: fa9e8fb9-a29e-4576-bbd8-01393b2be5a8
+          version: 1
+          score: 13.8
+          distM: 26.2
+          areaM2: 77.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1707601
+          - 56.9453168
+        - gers: 25db7120-76d7-4386-83af-b740b1c26eba
+          version: 1
+          score: 2.0
+          distM: 38.0
+          areaM2: 87.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1704762
+          - 56.9455193
+        - gers: f2616abc-704a-4297-8a5e-6ce128875060
+          version: 1
+          score: 0.7
+          distM: 39.3
+          areaM2: 128.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1710398
+          - 56.9449236
+        - gers: 5060f3af-6922-4a06-8aa6-089de27bfab8
+          version: 1
+          score: 0.0
+          distM: 293.9
+          areaM2: 34.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -154.1746764
+          - 56.9438675
+        decision: 'Explicit reassignment: nearest candidates (26-39 m, unnamed houses) rejected; candidate
+          4d5310ac named ''Protection of the Theotokos Church'' at 131.6 m accepted on exact name convergence
+          plus church-shaped plan (west tower bump, nave, narrower altar). NRHP locator point is evidently
+          imprecise for the village. Flagged unsure-match until judge verifies.'
+      review:
+        sculptorAgent: tranche-c sculptor
+        judgeAgent: null
+        fixAgent: a113a899-41ab-4e7e-bac2-16995ca41ae4
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 4.0
+        - 2.5
+        mean: 3.6
+        verdict: HELD
+        largestDiscrepancy: Verify position/identity from imagery to clear unsure-match; no geometry change
+          needed for identity.
+        judgeRounds: 2
+  unmatched-85002731:
+    gersId: null
+    nrhpRefs:
+    - '85002731'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kodiak Island
+    countySlug: kodiak-island
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85002731'
+      name: Kodiak Naval Operating Base and Forts Greely and Abercrombie
+      city: Kodiak
+      county: Kodiak Island
+      address: Address unknown
+      lon: -152.3554257641304
+      lat: 57.83128293458444
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: missing
+    overture: []
+    metadata:
+      nrhp:
+        ref: '85002731'
+        name: Kodiak Naval Operating Base and Forts Greely and Abercrombie
+        resourceType: site
+        address: Address unknown
+        city: Kodiak
+        county: Kodiak Island
+        state: ALASKA
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -152.3554257641304
+        - 57.83128293458444
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002731
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null

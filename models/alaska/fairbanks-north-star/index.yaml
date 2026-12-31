@@ -1,0 +1,4736 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Fairbanks North Star
+countySlug: fairbanks-north-star
+overtureRelease: 2026-12-16.0
+censusSource: NPS GIS 2026-12-30
+boundsEnvelopePlus1km:
+- -148.04110937280174
+- 62.36508228061795
+- -142.97882783525282
+- 65.12108241034507
+counts:
+  entries: 36
+  finished: 8
+  held: 12
+  queued: 0
+  unmatched: 16
+  publishableRefs: 8
+models:
+  unmatched-01000966:
+    gersId: null
+    nrhpRefs:
+    - 01000966
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000966
+      name: Illinois Street Historic District
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 300-700 Illinois St.
+      lon: -147.72000033382307
+      lat: 64.85140614988642
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: 01000966
+        name: Illinois Street Historic District
+        resourceType: district
+        address: 300-700 Illinois St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2001-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 13
+        point:
+        - -147.72000033382307
+        - 64.85140614988642
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000966.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000966.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000966
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 65a2d72a-487d-48c2-9096-649ef69273ff
+          score: 51.8
+          distM: 18.2
+          areaM2: 521.4
+          height: 10.391104698181152
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7196026
+          - 64.8516144
+        - gers: 3a7e0d0b-d9de-4c19-9008-7d48db439049
+          score: 49.8
+          distM: 20.2
+          areaM2: 2315.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7202796
+          - 64.8510937
+        - gers: b9175775-aeb3-47fe-880b-86d39e0e9d4c
+          score: 30.0
+          distM: 238.2
+          areaM2: 105.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7195834
+          - 64.8492256
+        - gers: 3a3dd5b5-de02-4362-abc5-dfab03b6dfab
+          score: 30.0
+          distM: 179.4
+          areaM2: 197.3
+          height: 5.197086811065674
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7191449
+          - 64.8497727
+        - gers: f4c6b946-d319-4a8e-beb2-a60d9d960b55
+          score: 30.0
+          distM: 174.2
+          areaM2: 84.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.720225
+          - 64.8497842
+      review: null
+  f618c751-efbb-48a3-802f-1b40bf3138e3:
+    gersId: f618c751-efbb-48a3-802f-1b40bf3138e3
+    nrhpRefs:
+    - '02000561'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '02000561'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 02000561/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/02000561/candidate.gltf
+    bytes: 363267
+    sha256: 83ec299fb438e42a83b878ef6a16adf902774431d33efee8091c46be93f9b5fc
+    web:
+    - ref: '02000561'
+      name: City Hall, Old
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 410 Cushman St.
+      lon: -147.72119873333335
+      lat: 64.84187481666667
+      gers: f618c751-efbb-48a3-802f-1b40bf3138e3
+      eave: 8.2
+      total: 8.6
+    anchor:
+      lon: -147.72119873333335
+      lat: 64.84187481666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000dfa9db34117762c09c20a0b1e5355040d8f0f44a197762c0f06316ebe535504026bc4e34197762c0235f5331df355040cf3ddaee147762c04cb0ee0edf3550409032e202107762c0f98381e7de355040c26856b60f7762c03b45fde4de355040dfa9db34117762c09c20a0b1e5355040
+      bbox:
+      - -147.7218375
+      - 64.8417294
+      - -147.720668
+      - 64.8421581
+    overture:
+    - gersId: f618c751-efbb-48a3-802f-1b40bf3138e3
+      version: 2
+    metadata:
+      nrhp:
+        ref: '02000561'
+        name: City Hall, Old
+        resourceType: building
+        address: 410 Cushman St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2002-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.72118436699998
+        - 64.84193836200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000561.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000561.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000561
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint 2333m2/72.7x62.7m h~13.0 merged downtown block; documented concrete two-story
+          Art Deco city hall original 48x50ft + ~24x30ft addition modeled inside merged footprint
+        chosen:
+          gers: f618c751-efbb-48a3-802f-1b40bf3138e3
+          score: 90.0
+          distM: 0.0
+          areaM2: 2333.0
+          height: 12.952990531921387
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -147.7212939
+          - 64.8419394
+        topCandidates:
+        - gers: f618c751-efbb-48a3-802f-1b40bf3138e3
+          score: 90.0
+          distM: 0.0
+          areaM2: 2333.0
+          height: 12.952990531921387
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 90618952-1376-4f0d-b226-195bca610669
+          score: 35.2
+          distM: 4.8
+          areaM2: 459.7
+          height: 15.0
+          name: Fairbanks Distilling Company
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.8m
+          centroid:
+          - -147.721035
+          - 64.8418088
+        - gers: 9c71ee80-fa9f-4378-af30-571821612b3a
+          score: 14.1
+          distM: 218.3
+          areaM2: 2551.0
+          height: null
+          name: Fairbanks City Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.56 'Fairbanks City Hall'
+          centroid:
+          - -147.721318
+          - 64.8396983
+        - gers: 86faa023-d321-4469-bca0-f435d623cd8d
+          score: 4.9
+          distM: 35.1
+          areaM2: 1916.0
+          height: 7.725979804992676
+          name: Fairbanks Children's Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7214621
+          - 64.8424539
+        - gers: c492d380-b617-4dc4-ad03-8dd642dabc5f
+          score: 0.0
+          distM: 296.3
+          areaM2: 163.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7230751
+          - 64.8393342
+        note: point-in-footprint 2333m2/72.7x62.7m h~13.0 merged downtown block; documented concrete two-story Art
+          Deco city hall original 48x50ft + ~24x30ft addition modeled inside merged footprint
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Merged-block footprint an order of magnitude too big; model position inside it is
+          provisional.
+        judgeRounds: 2
+  unmatched-04000186:
+    gersId: null
+    nrhpRefs:
+    - 04000186
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, buildings first, never forced into a footprint this run'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04000186
+      name: F.E. Company Gold Dredge No. 5
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Upper Dome Creek
+      lon: -147.57552919399998
+      lat: 65.03039955600008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: 04000186
+        name: F.E. Company Gold Dredge No. 5
+        resourceType: structure
+        address: Upper Dome Creek
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2004-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -147.57552919399998
+        - 65.03039955600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000186
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  ce7d1c24-85cf-4f01-86a0-0f6df79f96fa:
+    gersId: ce7d1c24-85cf-4f01-86a0-0f6df79f96fa
+    nrhpRefs:
+    - 05001196
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '05001196'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 05001196/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/05001196/candidate.gltf
+    bytes: 520544
+    sha256: b8f37cbafe901caf0f98a3ae73350351634ffdd69c11c6a15e7eef3f0bc87d8a
+    web:
+    - ref: 05001196
+      name: Constitution Hall
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: University of Alaska Fairbanks campus
+      lon: -147.82206690625
+      lat: 64.8573741875
+      gers: ce7d1c24-85cf-4f01-86a0-0f6df79f96fa
+      eave: 9.0
+      total: 9.4
+    anchor:
+      lon: -147.82206690625
+      lat: 64.8573741875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000108013654a7a62c09359187de03650403e71a5434c7a62c0fe7c00f7e136504023f02ce64c7a62c0d45c1377e1365040826b932f4d7a62c0b6b9313de13650406f568eda4e7a62c0c2a6cea3e236504045ffba89507a62c028165344e13650409ed4f25e507a62c0bca71721e13650409ff133e44e7a62c0764309e9df365040e0ac776e507a62c0b84fd88fde365040259694bb4f7a62c0659934fcdd3650404e9cdcef507a62c030a017eedc36504069adc32c4f7a62c0a2197a7adb365040ac8b80af4d7a62c006f357c8dc365040fc36c4784d7a62c02a9b28f8dc365040fc08b2544d7a62c047270120dd3650402c2e8eca4d7a62c0650ffe8fdd365040108013654a7a62c09359187de0365040
+      bbox:
+      - -147.82238
+      - 64.8571459
+      - -147.8215814
+      - 64.857583
+    overture:
+    - gersId: ce7d1c24-85cf-4f01-86a0-0f6df79f96fa
+      version: 3
+    metadata:
+      nrhp:
+        ref: 05001196
+        name: Constitution Hall
+        resourceType: building
+        address: University of Alaska Fairbanks campus
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2005-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.82315030399997
+        - 64.85745364600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001196.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001196.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001196
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in Wood Center 5992m2 rejected; named Constitution Hall candidate 1, 862.7m2/47.6x35.8m
+          h~12.7 at 39.2m chosen by name; documented two-story concrete hall + L-shaped single-story wrap modeled
+          inside
+        chosen:
+          gers: ce7d1c24-85cf-4f01-86a0-0f6df79f96fa
+          score: 25.8
+          distM: 39.2
+          areaM2: 862.7
+          height: 12.742064476013184
+          name: Constitution Hall
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - name-sim 1.00 'Constitution Hall'
+          centroid: &id006
+          - -147.8220307
+          - 64.8573815
+        topCandidates:
+        - gers: 3dd73456-7bcd-4f38-8e4f-0f2d27f4ef05
+          score: 90.0
+          distM: 0.0
+          areaM2: 5992.5
+          height: null
+          name: Wood Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -147.8234842
+          - 64.8574096
+        - gers: ce7d1c24-85cf-4f01-86a0-0f6df79f96fa
+          score: 25.8
+          distM: 39.2
+          areaM2: 862.7
+          height: 12.742064476013184
+          name: Constitution Hall
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: c9301956-4130-498a-87c1-eb0a1327c49b
+          score: 14.3
+          distM: 100.3
+          areaM2: 553.6
+          height: null
+          name: Stuart Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'Stuart Hall'
+          centroid:
+          - -147.8240921
+          - 64.8583884
+        - gers: 8731df90-ebd9-4ecf-8d2d-ca8cbcfa0e16
+          score: 13.3
+          distM: 162.2
+          areaM2: 525.8
+          height: null
+          name: McIntosh Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'McIntosh Hall'
+          centroid:
+          - -147.8249407
+          - 64.8560674
+        - gers: e8c60c2e-a2a8-4e75-9de4-91f4b44f3079
+          score: 0.0
+          distM: 211.3
+          areaM2: 1618.1
+          height: null
+          name: Lola Tilly Commons
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.8259204
+          - 64.855658
+        note: point-in Wood Center 5992m2 rejected; named Constitution Hall candidate 1, 862.7m2/47.6x35.8m h~12.7
+          at 39.2m chosen by name; documented two-story concrete hall + L-shaped single-story wrap modeled inside
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Missing vertical-fin/stair-window identity; oversized campus footprint.
+        judgeRounds: 2
+  592f2dcf-2841-4e5b-ae09-fca1562a510b:
+    gersId: 592f2dcf-2841-4e5b-ae09-fca1562a510b
+    nrhpRefs:
+    - '100006828'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '100006828'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 100006828/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/100006828/candidate.gltf
+    bytes: 75503
+    sha256: bd444d02dbc2770206fd4747bf0766b6182e7f571ac53990b749ef9bae8bc3fd
+    web:
+    - ref: '100006828'
+      name: Gould Cabin
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 105 Dunkel St.
+      lon: -147.71323765
+      lat: 64.84585445
+      gers: 592f2dcf-2841-4e5b-ae09-fca1562a510b
+      eave: 2.6
+      total: 3.9
+    anchor:
+      lon: -147.71323765
+      lat: 64.84585445
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000023bbd232d27662c04dc6e704233650401161b2a7d37662c0a17f27d2223650408586b47cd37662c0485167ee2136504098e0d407d27662c0dd5559252236504023bbd232d27662c04dc6e70423365040
+      bbox:
+      - -147.7133368
+      - 64.845821
+      - -147.7131385
+      - 64.8458874
+    overture:
+    - gersId: 592f2dcf-2841-4e5b-ae09-fca1562a510b
+      version: 1
+    metadata:
+      nrhp:
+        ref: '100006828'
+        name: Gould Cabin
+        resourceType: building
+        address: 105 Dunkel St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2021-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.71326999999997
+        - 64.84585200000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006828.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006828.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006828
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h; NOT DIGITIZED (placeholder PDFs); evidence
+          from web/HABS sources cited in README
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'point-in-footprint 51.9m2/8.6x6.1m; NPS Text/Photos NOT DIGITIZED; web/HABS evidence: 16.5x20.5ft
+          round spruce log cabin, low metal gable extending 5.5ft over front porch, rear addition removed'
+        chosen:
+          gers: 592f2dcf-2841-4e5b-ae09-fca1562a510b
+          score: 90.0
+          distM: 0.0
+          areaM2: 51.9
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -147.7132379
+          - 64.8458544
+        topCandidates:
+        - gers: 592f2dcf-2841-4e5b-ae09-fca1562a510b
+          score: 90.0
+          distM: 0.0
+          areaM2: 51.9
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: a63afc99-e970-4f79-9045-7af07845ae9d
+          score: 22.9
+          distM: 17.1
+          areaM2: 2772.7
+          height: 8.58590030670166
+          name: Morris Thompson Cultural & Visitors Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.1m
+          centroid:
+          - -147.7120655
+          - 64.8459144
+        - gers: 14eec978-53d4-4d36-9779-9a6bc2b4f0b1
+          score: 5.0
+          distM: 35.0
+          areaM2: 40.0
+          height: 4.2534356117248535
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7140379
+          - 64.8459533
+        - gers: b144ec90-a0ac-4ba5-a774-00bc6728aa94
+          score: 0.0
+          distM: 281.6
+          areaM2: 37.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.712264
+          - 64.84332
+        - gers: 18712612-ac4a-4ab9-97e1-506ea2fedb6e
+          score: 0.0
+          distM: 277.1
+          areaM2: 122.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7120955
+          - 64.8433269
+        note: 'point-in-footprint 51.9m2/8.6x6.1m; NPS Text/Photos NOT DIGITIZED; web/HABS evidence: 16.5x20.5ft
+          round spruce log cabin, low metal gable extending 5.5ft over front porch, rear addition removed'
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Unverifiable against nomination (not digitized); unevidenced roof strips.
+        judgeRounds: 2
+  dbf254c0-ccb1-42d8-a272-89c671eba366:
+    gersId: dbf254c0-ccb1-42d8-a272-89c671eba366
+    nrhpRefs:
+    - '100011138'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: unsure-match'
+    footprintProblem: unsure-match
+    heldRefs:
+    - '100011138'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 100011138/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/100011138/candidate.gltf
+    bytes: 87607
+    sha256: 6da07fd711262fc9f49987e8a88bd212efd30fc6fddfb3256dd628990f9b5bd5
+    web:
+    - ref: '100011138'
+      name: Chena Building
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Chena River State Recreation Site. Mile 8 Chena Pump Road
+      lon: -147.95328383333333
+      lat: 64.79545666666667
+      gers: dbf254c0-ccb1-42d8-a272-89c671eba366
+      eave: 3.4
+      total: 6.2
+    anchor:
+      lon: -147.95328383333333
+      lat: 64.79545666666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ffcbb568817e62c0249c16bce8325040c4995fcd817e62c0ad510fd1e8325040ed461ff3817e62c077103b53e8325040063065e0807e62c0c5ad8218e8325040ee7a698a807e62c059ddea39e932504005a3923a817e62c0838aaa5fe9325040ffcbb568817e62c0249c16bce8325040
+      bbox:
+      - -147.953363
+      - 64.795416
+      - -147.953191
+      - 64.795494
+    overture:
+    - gersId: dbf254c0-ccb1-42d8-a272-89c671eba366
+      version: 4
+    metadata:
+      nrhp:
+        ref: '100011138'
+        name: Chena Building
+        resourceType: building
+        address: Chena River State Recreation Site. Mile 8 Chena Pump Road
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2024-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -147.95288099999996
+        - 64.79534800000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011138.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011138.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011138
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h; NOT DIGITIZED (placeholder PDFs); evidence
+          from web/HABS sources cited in README
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest footprint 40.5m2/9.8x7.2m at 18.3m, two similar duplicate traces nearby; NPS Text/Photos
+          NOT DIGITIZED; web evidence one-story narrow false-front wood-frame commercial ca.1905 returned to Chena
+          townsite/Chena Pump Wayside; identity unsure-match
+        chosen:
+          gers: dbf254c0-ccb1-42d8-a272-89c671eba366
+          score: 21.7
+          distM: 18.3
+          areaM2: 40.5
+          height: null
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 18.3m
+          centroid: &id012
+          - -147.9532685
+          - 64.7954525
+        topCandidates:
+        - gers: dbf254c0-ccb1-42d8-a272-89c671eba366
+          score: 21.7
+          distM: 18.3
+          areaM2: 40.5
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: f894a301-718c-4c93-93c4-f84bdd5dc972
+          score: 9.9
+          distM: 30.1
+          areaM2: 40.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.9531357
+          - 64.7950615
+        - gers: 0a8afa24-619a-46bb-a734-71297ffba735
+          score: 0.0
+          distM: 43.9
+          areaM2: 40.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.9520775
+          - 64.7956133
+        note: nearest footprint 40.5m2/9.8x7.2m at 18.3m, two similar duplicate traces nearby; NPS Text/Photos NOT
+          DIGITIZED; web evidence one-story narrow false-front wood-frame commercial ca.1905 returned to Chena townsite/Chena
+          Pump Wayside; identity unsure-match
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Unsure-match among duplicate traces with no nomination evidence fetched.
+        judgeRounds: 2
+  unmatched-100011912:
+    gersId: null
+    nrhpRefs:
+    - '100011912'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100011912'
+      name: Pike's Landing
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 1850 Hoselton DR
+      lon: -147.848284043037
+      lat: 64.83021285849021
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '100011912'
+        name: Pike's Landing
+        resourceType: site
+        address: 1850 Hoselton DR
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2025-07-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -147.848284043037
+        - 64.83021285849021
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011912.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011912.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011912
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 6f475cb8-e95c-4695-b476-071bd93a621c
+          score: 79.2
+          distM: 15.8
+          areaM2: 1138.4
+          height: 4.527599811553955
+          name: Pike's Landing
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.8m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 1.00 'Pike's Landing'
+          centroid:
+          - -147.8488446
+          - 64.8299827
+        - gers: 8e6c88c0-b228-457d-b541-0d6bf230a39d
+          score: 13.7
+          distM: 53.2
+          areaM2: 5410.6
+          height: null
+          name: Pike's Waterfront Lodge
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.01 of footprint
+          - name-sim 0.54 'Pike's Waterfront Lodge'
+          centroid:
+          - -147.8477594
+          - 64.8315796
+        - gers: 958e7b15-53a4-4e96-b67b-ab26ab831ca2
+          score: 0.0
+          distM: 255.2
+          areaM2: 2205.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.848144
+          - 64.8276178
+        - gers: 317246b9-7e07-4f62-bca2-863aa8d6173f
+          score: 0.0
+          distM: 207.8
+          areaM2: 92.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8511657
+          - 64.82873
+        - gers: 74e42ff4-5ed4-4568-bdbe-443b70bfa1a8
+          score: 0.0
+          distM: 144.2
+          areaM2: 179.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8503009
+          - 64.8291344
+      review: null
+  unmatched-100011920:
+    gersId: null
+    nrhpRefs:
+    - '100011920'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100011920'
+      name: Growden Memorial Ballpark
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 207 Wilbur Street
+      lon: -147.75864011315173
+      lat: 64.84093025403722
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '100011920'
+        name: Growden Memorial Ballpark
+        resourceType: site
+        address: 207 Wilbur Street
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2025-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -147.75864011315173
+        - 64.84093025403722
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011920.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011920.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011920
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 4a57ec2d-9bab-48ef-87bb-4072e5fda48c
+          score: 30.0
+          distM: 49.1
+          areaM2: 120.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.758287
+          - 64.8404817
+        - gers: 84e2d267-8cdf-4aff-9420-f8d575586763
+          score: 30.0
+          distM: 45.6
+          areaM2: 971.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7597634
+          - 64.8407692
+        - gers: bb6de1ca-9476-4226-b2ad-92fa902ac60c
+          score: 23.3
+          distM: 44.4
+          areaM2: 901.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.78 of footprint
+          centroid:
+          - -147.7592125
+          - 64.8404441
+        - gers: cb7a5438-5664-4600-9d4e-85b997b3acf1
+          score: 0.0
+          distM: 216.8
+          areaM2: 1.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7627423
+          - 64.8400568
+        - gers: a1efd9c8-8c15-4ad1-801c-4a4d1a5155da
+          score: 0.0
+          distM: 216.3
+          areaM2: 1.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7627429
+          - 64.8400674
+      review: null
+  2a105166-6894-4876-95b1-cae44cb18642:
+    gersId: 2a105166-6894-4876-95b1-cae44cb18642
+    nrhpRefs:
+    - '16000001'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '16000001'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 16000001/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/16000001/candidate.gltf
+    bytes: 164254
+    sha256: 3da5ded760b3dd93a42bd0a7b095eabbfaad5e8f113f6214b0cc215999f41b92
+    web:
+    - ref: '16000001'
+      name: St. Matthew's Episcopal Church
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 1029 1st Ave.
+      lon: -147.73079901111112
+      lat: 64.84569965555555
+      gers: 2a105166-6894-4876-95b1-cae44cb18642
+      eave: 4.6
+      total: 10.2
+    anchor:
+      lon: -147.73079901111112
+      lat: 64.84569965555555
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a00000004882760607762c0248ff17222365040a40689a3617762c0c4b12e6e23365040acc8e880647762c0194630c420365040e7954627667762c06d4ac33a1f3650409ba84a00637762c0214322c81c3650408d7f9f71617762c01a0ae93a1e365040d190966f627762c0bbe70a001f365040e01e3af3617762c0f62dce731f365040477cddd8627762c0013510262036504004882760607762c0248ff17222365040
+      bbox:
+      - -147.7312199
+      - 64.8455067
+      - -147.7305146
+      - 64.8459125
+    overture:
+    - gersId: 2a105166-6894-4876-95b1-cae44cb18642
+      version: 1
+    metadata:
+      nrhp:
+        ref: '16000001'
+        name: St. Matthew's Episcopal Church
+        resourceType: building
+        address: 1029 1st Ave.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 2016-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.73067999999998
+        - 64.84582000000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000001.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000001.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000001
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h; Photos NOT DIGITIZED, Text read
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint 610.6m2/44.7x27.8m merged church complex; documented log church with steep
+          gable wood-shingle roof modeled inside; Photos NOT DIGITIZED, Text read
+        chosen:
+          gers: 2a105166-6894-4876-95b1-cae44cb18642
+          score: 90.0
+          distM: 0.0
+          areaM2: 610.6
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -147.7308598
+          - 64.8456993
+        topCandidates:
+        - gers: 2a105166-6894-4876-95b1-cae44cb18642
+          score: 90.0
+          distM: 0.0
+          areaM2: 610.6
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 9bc83b78-cd58-4bdf-a07f-21c48c7045ec
+          score: 20.9
+          distM: 19.1
+          areaM2: 131.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.1m
+          centroid:
+          - -147.731266
+          - 64.8457595
+        - gers: 4fbe68b8-631a-473c-b98c-30192e098590
+          score: 0.0
+          distM: 293.3
+          areaM2: 121.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7317998
+          - 64.8431519
+        - gers: 155f7831-b001-4d99-9b36-1eb18788c3fa
+          score: 0.0
+          distM: 282.0
+          areaM2: 74.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7299042
+          - 64.8432548
+        - gers: 3d99116e-bf83-493d-a48b-666a972ea6d8
+          score: 0.0
+          distM: 299.9
+          areaM2: 122.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7281111
+          - 64.8432922
+        note: point-in-footprint 610.6m2/44.7x27.8m merged church complex; documented log church with steep gable
+          wood-shingle roof modeled inside; Photos NOT DIGITIZED, Text read
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged-complex footprint; gable diagonal-log identity detail missing and no photos
+          to verify form.
+        judgeRounds: 2
+  4f40451a-8a9f-40bc-bfed-57f15118fe51:
+    gersId: 4f40451a-8a9f-40bc-bfed-57f15118fe51
+    nrhpRefs:
+    - '72001542'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '72001542'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 72001542/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/72001542/candidate.gltf
+    bytes: 193368
+    sha256: 7a2f0cbb82cb09e0e74cfdaaf6493f4901e42163082866e8200fd35d2184ea3f
+    web:
+    - ref: '72001542'
+      name: Thomas, George C., Memorial Library
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 901 1st Ave.
+      lon: -147.7314028
+      lat: 64.849692475
+      gers: 4f40451a-8a9f-40bc-bfed-57f15118fe51
+      eave: 3.4
+      total: 6.4
+    anchor:
+      lon: -147.7314028
+      lat: 64.849692475
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000580fa9b3647762c086a28a2c63365040233aba006a7762c0325c78b963365040a37d079a6a7762c0b791578c5f365040d852f64c657762c0d537d5ff5e365040580fa9b3647762c086a28a2c63365040
+      bbox:
+      - -147.7317629
+      - 64.8495483
+      - -147.7310427
+      - 64.8498367
+    overture:
+    - gersId: 4f40451a-8a9f-40bc-bfed-57f15118fe51
+      version: 2
+    metadata:
+      nrhp:
+        ref: '72001542'
+        name: Thomas, George C., Memorial Library
+        resourceType: building
+        address: 901 1st Ave.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.73104849999996
+        - 64.84961633500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001542.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001542.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001542
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest footprint 884.5m2/31.1x28.7m h~5.3 at 2.2m, too-big (lot/complex trace); documented square
+          log library with hip roof over wide gallery north+east on six log columns modeled inside
+        chosen:
+          gers: 4f40451a-8a9f-40bc-bfed-57f15118fe51
+          score: 37.8
+          distM: 2.2
+          areaM2: 884.5
+          height: 5.256748199462891
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 2.2m
+          centroid: &id018
+          - -147.7314028
+          - 64.8496925
+        topCandidates:
+        - gers: 4f40451a-8a9f-40bc-bfed-57f15118fe51
+          score: 37.8
+          distM: 2.2
+          areaM2: 884.5
+          height: 5.256748199462891
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 1f747446-3c07-43d7-a379-05a988ede38e
+          score: 24.5
+          distM: 15.5
+          areaM2: 22.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.5m
+          centroid:
+          - -147.7306962
+          - 64.8495597
+        - gers: 63a649fe-21be-4a82-b6d1-41bb5e501a2f
+          score: 15.4
+          distM: 24.6
+          areaM2: 352.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.6m
+          centroid:
+          - -147.7301574
+          - 64.8497164
+        - gers: 9fe08c1c-9c4f-4f35-8f4d-96d4d29c50d9
+          score: 0.0
+          distM: 41.5
+          areaM2: 371.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7301435
+          - 64.849937
+        - gers: 6a4a2380-9262-4d63-abb1-2f536fb8c7f1
+          score: 0.0
+          distM: 72.2
+          areaM2: 32.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.729785
+          - 64.85006
+        note: nearest footprint 884.5m2/31.1x28.7m h~5.3 at 2.2m, too-big (lot/complex trace); documented square
+          log library with hip roof over wide gallery north+east on six log columns modeled inside
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Lot-sized footprint; chimney placement and gallery orientation provisional.
+        judgeRounds: 2
+  unmatched-72001581:
+    gersId: null
+    nrhpRefs:
+    - '72001581'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, buildings first, never forced into a footprint this run'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '72001581'
+      name: NENANA (steamer)
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Alaskaland
+      lon: -147.77518759199998
+      lat: 64.84011424800008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '72001581'
+        name: NENANA (steamer)
+        resourceType: structure
+        address: Alaskaland
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1972-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -147.77518759199998
+        - 64.84011424800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001581.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001581.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001581
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 4a777099-3a13-49c1-b1a8-8bb15fe5aa5d
+          score: 14.0
+          distM: 26.0
+          areaM2: 131.2
+          height: null
+          name: Moose Creek Picnic Shelter
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7758756
+          - 64.8401293
+        - gers: ffca2879-1726-4721-a40b-c20d61f740ed
+          score: 13.1
+          distM: 26.9
+          areaM2: 117.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7749937
+          - 64.8404188
+        - gers: d21af569-75f2-4a74-af11-ece86600dcea
+          score: 13.0
+          distM: 186.4
+          areaM2: 911.6
+          height: null
+          name: SS Nenana
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'SS Nenana'
+          centroid:
+          - -147.7723538
+          - 64.8386466
+        - gers: 9538d09c-a96a-4a6e-8a52-bfe1b3020e81
+          score: 0.0
+          distM: 280.3
+          areaM2: 27.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.770955
+          - 64.838317
+        - gers: d6087e11-f2e7-4261-a8fc-b6b91b655622
+          score: 0.0
+          distM: 281.8
+          areaM2: 26.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7708267
+          - 64.8383558
+      review: null
+  155354d2-dac6-4557-bdf5-835b8433a728:
+    gersId: 155354d2-dac6-4557-bdf5-835b8433a728
+    nrhpRefs:
+    - '75002158'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 75002158/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/75002158/candidate.gltf
+    bytes: 81541
+    sha256: 36966994d594a1133f3b05b5d73d7234843bd797d5fbe3a3084202fe978619df
+    web:
+    - ref: '75002158'
+      name: Rainey's Cabin
+      city: College
+      county: Fairbanks North Star
+      address: University of Alaska campus
+      lon: -147.831784725
+      lat: 64.8589351
+      gers: 155354d2-dac6-4557-bdf5-835b8433a728
+      eave: 2.9
+      total: 4.3
+    anchor:
+      lon: -147.831784725
+      lat: 64.8589351
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d906ee409d7a62c0bcc73e6df93650404413cda89e7a62c0ec62e476f9365040179d2cb59e7a62c0bd299b28f8365040c7e0174d9d7a62c08d8ef51ef8365040d906ee409d7a62c0bcc73e6df9365040
+      bbox:
+      - -147.8318735
+      - 64.8588941
+      - -147.831696
+      - 64.8589761
+    overture:
+    - gersId: 155354d2-dac6-4557-bdf5-835b8433a728
+      version: 1
+    metadata:
+      nrhp:
+        ref: '75002158'
+        name: Rainey's Cabin
+        resourceType: building
+        address: University of Alaska campus
+        city: College
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1975-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.84097904199996
+        - 64.85891533800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75002158.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75002158.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75002158
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest Museum of the North footprint rejected; reassigned named Rainey-Skarland Cabin 72m2/8.8x8.1m
+          at -147.83179,64.85893 (~430m east of NRHP point) by name convergence
+        chosen:
+          gers: 155354d2-dac6-4557-bdf5-835b8433a728
+          score: null
+          distM: 434.8
+          areaM2: 72
+          height: null
+          name: Rainey-Skarland Cabin
+          sources:
+          - OpenStreetMap
+          evidence: reassigned footprint from overture-alaska-candidates.json (not in topCandidates)
+          centroid:
+          - -147.831784725
+          - 64.8589351
+        topCandidates:
+        - gers: 29fe4f26-3411-44c3-9981-1665c2e43dac
+          score: 17.6
+          distM: 22.4
+          areaM2: 3934.5
+          height: null
+          name: University of Alaska Museum of the North
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.4m
+          centroid:
+          - -147.8423776
+          - 64.858481
+        - gers: 4831e264-557e-4a03-9f45-b4cf8861b3e5
+          score: 0.0
+          distM: 169.2
+          areaM2: 592.8
+          height: null
+          name: Institute of Arctic Biology Greenhouse
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.8427067
+          - 64.8574604
+        - gers: 67c9fedd-2e94-457a-a15f-32b8c55636e6
+          score: 0.0
+          distM: 206.0
+          areaM2: 4417.5
+          height: 11.142875671386719
+          name: Reichardt Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8356203
+          - 64.858487
+        - gers: 5496e0e4-1808-4555-8f3e-95f6bbfc97fd
+          score: 0.0
+          distM: 238.8
+          areaM2: 103.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8461
+          - 64.858489
+        - gers: 2b29d906-92a9-4c0c-9a43-f5e0f6cde6b6
+          score: 0.0
+          distM: 259.6
+          areaM2: 4875.4
+          height: 8.045105934143066
+          name: Arctic Health Research Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8475481
+          - 64.8585307
+        note: nearest Museum of the North footprint rejected; reassigned named Rainey-Skarland Cabin 72m2/8.8x8.1m
+          at -147.83179,64.85893 (~430m east of NRHP point) by name convergence
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Asymmetric roof slopes and pointed-arch window — the cabin's distinctive details
+          — are simplified/absent.
+        judgeRounds: 1
+  79a4a822-e08d-46ae-9395-edb796981b7d:
+    gersId: 79a4a822-e08d-46ae-9395-edb796981b7d
+    nrhpRefs:
+    - '76002278'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: too-big
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 76002278/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/76002278/candidate.gltf
+    bytes: 382605
+    sha256: 688b319b85d47d86fb8559b2053b23b1ce08b6d071bb6ca29d4e756021a137fa
+    web:
+    - ref: '76002278'
+      name: Immaculate Conception Church
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 115 N. Cushman St.
+      lon: -147.7216706909091
+      lat: 64.84534741818182
+      gers: 79a4a822-e08d-46ae-9395-edb796981b7d
+      eave: 6.4
+      total: 17.6
+    anchor:
+      lon: -147.7216706909091
+      lat: 64.84534741818182
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c00000029852f02197762c092e7fa3e1c3650401393dc061a7762c02d7eae111c36504005dd5ed2187762c071dea40e17365040d33659fe177762c006cc8d33173650408f537424177762c030794d5917365040e80e07ae177762c0b1db6795193650400a3ce6f2157762c02eb594e2193650408c48145a167762c0451f3d8f1b365040d9c81a9a177762c0e6badf571b365040af777fbc177762c0f2930fe61b365040e795a1e0187762c0454d4fb31b36504029852f02197762c092e7fa3e1c365040
+      bbox:
+      - -147.7219271
+      - 64.8451573
+      - -147.7214293
+      - 64.845474
+    overture:
+    - gersId: 79a4a822-e08d-46ae-9395-edb796981b7d
+      version: 3
+    metadata:
+      nrhp:
+        ref: '76002278'
+        name: Immaculate Conception Church
+        resourceType: building
+        address: 115 N. Cushman St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1976-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.72205136699998
+        - 64.84518253900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76002278.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76002278.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76002278
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: named Immaculate Conception Parish 460.4m2/34.9x21.6m h~6.5 at 12m; church + 1914 addition modeled
+          inside oversized parish footprint
+        chosen:
+          gers: 79a4a822-e08d-46ae-9395-edb796981b7d
+          score: 48.5
+          distM: 12.0
+          areaM2: 460.4
+          height: 6.505334854125977
+          name: Immaculate Conception Parish
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 12.0m
+          - name-sim 0.82 'Immaculate Conception Parish'
+          centroid: &id021
+          - -147.7216995
+          - 64.8453309
+        topCandidates:
+        - gers: 79a4a822-e08d-46ae-9395-edb796981b7d
+          score: 48.5
+          distM: 12.0
+          areaM2: 460.4
+          height: 6.505334854125977
+          name: Immaculate Conception Parish
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 3f63db8c-d849-4771-bad3-6a4b9777deaa
+          score: 0.0
+          distM: 281.8
+          areaM2: 2608.7
+          height: null
+          name: Fairbanks Downtown Station Post Office
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7235854
+          - 64.8425063
+        - gers: 86faa023-d321-4469-bca0-f435d623cd8d
+          score: 0.0
+          distM: 280.8
+          areaM2: 1916.0
+          height: 7.725979804992676
+          name: Fairbanks Children's Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7214621
+          - 64.8424539
+        - gers: 93cb8719-7a83-4197-af33-a6a42eb386a6
+          score: 0.0
+          distM: 288.6
+          areaM2: 738.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7198743
+          - 64.8425379
+        - gers: 3cb81170-fb2d-42d4-9402-b33611399dcb
+          score: 0.0
+          distM: 291.0
+          areaM2: 715.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7195463
+          - 64.8425744
+        note: named Immaculate Conception Parish 460.4m2/34.9x21.6m h~6.5 at 12m; church + 1914 addition modeled
+          inside oversized parish footprint
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Solid belfry stage; oversized parish footprint.
+        judgeRounds: 1
+  b79154e5-bee5-45e7-b031-329eb9ab570f:
+    gersId: b79154e5-bee5-45e7-b031-329eb9ab570f
+    nrhpRefs:
+    - '77001572'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: one-of-several'
+    footprintProblem: one-of-several
+    heldRefs:
+    - '77001572'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 77001572/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/77001572/candidate.gltf
+    bytes: 229932
+    sha256: 03c985f19c6820b7a54a6767382f64a866cf57b9a450b777fabd9eacc4c2a903
+    web:
+    - ref: '77001572'
+      name: Hinckley-Creamer Dairy
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Between Farmer's Loop and College Rd.
+      lon: -147.73945805
+      lat: 64.8642662875
+      gers: b79154e5-bee5-45e7-b031-329eb9ab570f
+      eave: 4.6
+      total: 9.2
+    anchor:
+      lon: -147.73945805
+      lat: 64.8642662875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000a7d2aaf1ad7762c03b5c61b05137504051398144ae7762c0b3f1bb4450375040f42e83d6a87762c09c56653a4f375040eefb81bca87762c0787de6ac4f3750405734e72aa77762c08a5ea16a4f3750403fc4060ba77762c0a258b8f64f375040d68ba19ca87762c0c5179238503750404bc8ac83a87762c024c10aa650375040a7d2aaf1ad7762c03b5c61b051375040
+      bbox:
+      - -147.7400229
+      - 64.8642107
+      - -147.739141
+      - 64.8643609
+    overture:
+    - gersId: b79154e5-bee5-45e7-b031-329eb9ab570f
+      version: 2
+    metadata:
+      nrhp:
+        ref: '77001572'
+        name: Hinckley-Creamer Dairy
+        resourceType: building
+        address: Between Farmer's Loop and College Rd.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1977-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -147.73875772640415
+        - 64.86425223567562
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001572.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001572.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001572
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'candidate 1 elongated barn footprint 351.8m2/41.5x9.9m at 18.2m chosen over candidate 0 Creamer''s
+          Dairy complex polygon 1682.8m2; CB5 complex (barn, house, bunkhouse/office/garage, boiler house) of which
+          gambrel barn modeled: one-of-several'
+        chosen:
+          gers: b79154e5-bee5-45e7-b031-329eb9ab570f
+          score: 51.8
+          distM: 18.2
+          areaM2: 351.8
+          height: 3.618133544921875
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - dist 18.2m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id024
+          - -147.7396292
+          - 64.8642819
+        topCandidates:
+        - gers: 91b68b8f-653f-441a-ae5a-c6d0901765d9
+          score: 75.1
+          distM: 12.5
+          areaM2: 1682.8
+          height: 7.167967319488525
+          name: Creamer's Dairy
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.70 'Creamer's Dairy'
+          centroid:
+          - -147.7376673
+          - 64.8642813
+        - gers: b79154e5-bee5-45e7-b031-329eb9ab570f
+          score: 51.8
+          distM: 18.2
+          areaM2: 351.8
+          height: 3.618133544921875
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 6522ba78-3827-42fc-835a-21456f3a7410
+          score: 42.7
+          distM: 27.3
+          areaM2: 97.7
+          height: 4.764955520629883
+          name: Farmhouse Visitor Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.738209
+          - 64.864061
+        - gers: 5bd4256b-8490-478d-a948-49cc1ca8ed5b
+          score: 34.4
+          distM: 35.6
+          areaM2: 15.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7382389
+          - 64.8645116
+        - gers: 7790f4e3-14f2-46c1-a6c5-77670dab14e1
+          score: 30.0
+          distM: 90.8
+          areaM2: 18.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -147.7371307
+          - 64.8637771
+        note: 'candidate 1 elongated barn footprint 351.8m2/41.5x9.9m at 18.2m chosen over candidate 0 Creamer''s
+          Dairy complex polygon 1682.8m2; CB5 complex (barn, house, bunkhouse/office/garage, boiler house) of which
+          gambrel barn modeled: one-of-several'
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Gambrel roof geometry broken — signature barn silhouette does not read.
+        judgeRounds: 2
+  78aec87c-6055-4dc0-9fe3-d1e327454e91:
+    gersId: 78aec87c-6055-4dc0-9fe3-d1e327454e91
+    nrhpRefs:
+    - '78003422'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 78003422/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/78003422/candidate.gltf
+    bytes: 913954
+    sha256: 8e6f1d82c160e30793c8e5fc27e9b530af4ed78b14f39acbc9278aa7d06c51a6
+    web:
+    - ref: '78003422'
+      name: Federal Building
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Cushman St. and 3rd Ave.
+      lon: -147.7215343
+      lat: 64.84296655
+      gers: 78aec87c-6055-4dc0-9fe3-d1e327454e91
+      eave: 12.0
+      total: 14.6
+    anchor:
+      lon: -147.7215343
+      lat: 64.84296655
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001c3746fc147762c02326f26ef635504028c7aefe197762c0354f649cf53550408b3f40ad187762c0a964a5eeef355040cc7a3194137762c03705e8adf03550401c3746fc147762c02326f26ef6355040
+      bbox:
+      - -147.7219232
+      - 64.8427693
+      - -147.72114
+      - 64.8431661
+    overture:
+    - gersId: 78aec87c-6055-4dc0-9fe3-d1e327454e91
+      version: 2
+    metadata:
+      nrhp:
+        ref: '78003422'
+        name: Federal Building
+        resourceType: building
+        address: Cushman St. and 3rd Ave.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1978-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.72178044199998
+        - 64.84294049500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78003422.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78003422.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78003422
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint 1179.9m2/40.8x30.8m h~12.3; documented rectangular 128x92ft (39x28m) concrete
+          federal building fits footprint
+        chosen:
+          gers: 78aec87c-6055-4dc0-9fe3-d1e327454e91
+          score: 90.0
+          distM: 0.0
+          areaM2: 1179.9
+          height: 12.279391288757324
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id027
+          - -147.7215333
+          - 64.8429662
+        topCandidates:
+        - gers: 78aec87c-6055-4dc0-9fe3-d1e327454e91
+          score: 90.0
+          distM: 0.0
+          areaM2: 1179.9
+          height: 12.279391288757324
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 18dafad2-7d45-4455-a3e6-a015e427885a
+          score: 14.7
+          distM: 229.2
+          areaM2: 3004.0
+          height: 9.724578857421875
+          name: Northward Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.59 'Northward Building'
+          centroid:
+          - -147.7161958
+          - 64.8428568
+        - gers: 52bf6cc9-78d9-4721-ac4d-2ddf72814340
+          score: 13.0
+          distM: 277.0
+          areaM2: 2847.8
+          height: null
+          name: Fairbanks Regional Office Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'Fairbanks Regional Office Building'
+          centroid:
+          - -147.7238292
+          - 64.8403818
+        - gers: 86faa023-d321-4469-bca0-f435d623cd8d
+          score: 9.2
+          distM: 30.8
+          areaM2: 1916.0
+          height: 7.725979804992676
+          name: Fairbanks Children's Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7214621
+          - 64.8424539
+        - gers: e3db6e4e-e4cf-4dbc-bace-ab2911b8ba1d
+          score: 3.8
+          distM: 36.2
+          areaM2: 8.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7225825
+          - 64.8428795
+        note: point-in-footprint 1179.9m2/40.8x30.8m h~12.3; documented rectangular 128x92ft (39x28m) concrete federal
+          building fits footprint
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Paired-window bays and entry vestibule — the Art Deco facade rhythm — are under-modeled.
+        judgeRounds: 1
+  unmatched-78003423:
+    gersId: null
+    nrhpRefs:
+    - '78003423'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, buildings first, never forced into a footprint this run'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78003423'
+      name: Harding Railroad Car
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Alaskaland
+      lon: -147.77226569199996
+      lat: 64.83893597400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '78003423'
+        name: Harding Railroad Car
+        resourceType: structure
+        address: Alaskaland
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1978-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -147.77226569199996
+        - 64.83893597400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78003423.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78003423.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78003423
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: d21af569-75f2-4a74-af11-ece86600dcea
+          score: 90.0
+          distM: 0.0
+          areaM2: 911.6
+          height: null
+          name: SS Nenana
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -147.7723538
+          - 64.8386466
+        - gers: 90d8af1e-849b-4963-9f80-113fcbc7a9be
+          score: 19.9
+          distM: 20.1
+          areaM2: 59.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.1m
+          centroid:
+          - -147.7717218
+          - 64.8389705
+        - gers: 225c22cd-9010-4ac9-b1a0-13b4522d6a06
+          score: 18.6
+          distM: 21.4
+          areaM2: 50.6
+          height: null
+          name: N.C.Co Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -147.7720002
+          - 64.8387237
+        - gers: 448d9cb0-37f8-4b32-b773-a215cbc29e81
+          score: 17.4
+          distM: 22.6
+          areaM2: 32.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.6m
+          centroid:
+          - -147.7717053
+          - 64.8389122
+        - gers: 6b4a3f11-7f01-417e-9bc5-9afd6de04d5e
+          score: 13.1
+          distM: 26.9
+          areaM2: 36.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7716376
+          - 64.8388552
+      review: null
+  unmatched-79003753:
+    gersId: null
+    nrhpRefs:
+    - '79003753'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: Chatanika Gold Camp CB12 complex (36x72ft bunkhouse/mess, 31x60ft bunkhouse + wing, five corrugated
+      steel two-story buildings), no Overture candidates, tier C
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79003753'
+      name: Chatanika Gold Camp
+      city: Chatanika
+      county: Fairbanks North Star
+      address: Mile 27 3/4, Steese Hwy.
+      lon: -147.47983085697953
+      lat: 65.11203591134019
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '79003753'
+        name: Chatanika Gold Camp
+        resourceType: building
+        address: Mile 27 3/4, Steese Hwy.
+        city: Chatanika
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1979-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 12
+        point:
+        - -147.47983085697953
+        - 65.11203591134019
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003753.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003753.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003753
+        note: Text+Photos fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building tier C, no defensible footprint
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-79003755:
+    gersId: null
+    nrhpRefs:
+    - '79003755'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79003755'
+      name: Nabesna Gold Mine Historic District
+      city: Nabesna
+      county: Fairbanks North Star
+      address: Base of White Mountain
+      lon: -142.99992670091382
+      lat: 62.374128779622836
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '79003755'
+        name: Nabesna Gold Mine Historic District
+        resourceType: district
+        address: Base of White Mountain
+        city: Nabesna
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 19
+        point:
+        - -142.99992670091382
+        - 62.374128779622836
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003755.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003755.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003755
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  64bbf8dc-7b0d-49bc-ac06-ef8dc80da3f0:
+    gersId: 64bbf8dc-7b0d-49bc-ac06-ef8dc80da3f0
+    nrhpRefs:
+    - '79003757'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: too-big
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 79003757/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/79003757/candidate.gltf
+    bytes: 127378
+    sha256: e4e0a6dae6b4643c84885f171e9a255007c9142a61b97005a4fbe5c1390a8ac2
+    web:
+    - ref: '79003757'
+      name: Wickersham House
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Alaskaland
+      lon: -147.77133354
+      lat: 64.83852951
+      gers: 64bbf8dc-7b0d-49bc-ac06-ef8dc80da3f0
+      eave: 3.2
+      total: 5.6
+    anchor:
+      lon: -147.77133354
+      lat: 64.83852951
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000a7e617caae7862c0ea40d653ab3550406d776a89b07862c085645cccaa3550401dcfc2f9af7862c026906d74a9355040dc419193ae7862c0f1790fe1a935504086634cb0ae7862c0d3776d25aa355040fd512f53ae7862c0cd898741aa355040c2acab5dae7862c0085d1d5baa3550400fd7c5c8ad7862c0a366fe87aa355040399b8e00ae7862c0dec3ca0dab355040ee7e7099ae7862c01a3b3cdfaa355040a7e617caae7862c0ea40d653ab355040
+      bbox:
+      - -147.7715499
+      - 64.8384677
+      - -147.7712139
+      - 64.838582
+    overture:
+    - gersId: 64bbf8dc-7b0d-49bc-ac06-ef8dc80da3f0
+      version: 2
+    metadata:
+      nrhp:
+        ref: '79003757'
+        name: Wickersham House
+        resourceType: building
+        address: Alaskaland
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1979-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -147.77139701199997
+        - 64.83851421900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003757.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003757.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003757
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: named Judge James Wickersham House point-in 113.9m2/14.4x9.7m; documented one-story essentially
+          square cottage 720sqft modeled inside, moved to Alaskaland/Pioneer Park 1967
+        chosen:
+          gers: 64bbf8dc-7b0d-49bc-ac06-ef8dc80da3f0
+          score: 108.2
+          distM: 0.0
+          areaM2: 113.9
+          height: null
+          name: Judge James Wickersham House
+          sources: &id028
+          - OpenStreetMap
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.73 'Judge James Wickersham House'
+          centroid: &id030
+          - -147.7713954
+          - 64.8385279
+        topCandidates:
+        - gers: 64bbf8dc-7b0d-49bc-ac06-ef8dc80da3f0
+          score: 108.2
+          distM: 0.0
+          areaM2: 113.9
+          height: null
+          name: Judge James Wickersham House
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: bcb458cd-11ff-4e31-9449-d15874967be5
+          score: 34.3
+          distM: 18.5
+          areaM2: 38.1
+          height: null
+          name: Kitty Hensley House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.5m
+          - name-sim 0.51 'Kitty Hensley House'
+          centroid:
+          - -147.7711478
+          - 64.838343
+        - gers: 2cddc93a-fccd-4726-9754-91e6f3d92e85
+          score: 30.4
+          distM: 9.6
+          areaM2: 144.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.6m
+          centroid:
+          - -147.7715376
+          - 64.8386523
+        - gers: b97ef3ef-e2fe-4ec5-891e-f29aaf41f750
+          score: 28.7
+          distM: 11.3
+          areaM2: 106.6
+          height: null
+          name: First Presbyterian Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.3m
+          centroid:
+          - -147.7711036
+          - 64.8385733
+        - gers: d044436e-51be-4944-857d-87e63b7d9040
+          score: 26.3
+          distM: 13.7
+          areaM2: 264.3
+          height: null
+          name: The Palace Theatre & Saloon
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.7m
+          centroid:
+          - -147.771206
+          - 64.838717
+        note: named Judge James Wickersham House point-in 113.9m2/14.4x9.7m; documented one-story essentially square
+          cottage 720sqft modeled inside, moved to Alaskaland/Pioneer Park 1967
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Footprint too-big for the 720 sq ft cottage.
+        judgeRounds: 1
+  1f6ac4a4-56d1-4bec-95c9-7db763df12f2:
+    gersId: 1f6ac4a4-56d1-4bec-95c9-7db763df12f2
+    nrhpRefs:
+    - '80004567'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 80004567/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/80004567/candidate.gltf
+    bytes: 302804
+    sha256: 90da29e26993702fa9402c111951d6f4fc0d8634f691895721fb74820e9754c8
+    web:
+    - ref: '80004567'
+      name: Joslin, Falcon, House
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 413 Cowles St.
+      lon: -147.7302370625
+      lat: 64.8429988625
+      gers: 1f6ac4a4-56d1-4bec-95c9-7db763df12f2
+      eave: 6.4
+      total: 9.4
+    anchor:
+      lon: -147.7302370625
+      lat: 64.8429988625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000007acd06f45d7762c0592b7f63f43550400baa57db5e7762c0a6dc3301f53550404c09771d607762c03ce75dabf335504053e9279c5d7762c0550152f6f1355040b9f9ebba5c7762c03ceaf9e4f23550407791f8cb5d7762c04e0d349ff33550406e39f29b5d7762c0fa53f4d1f3355040fc9419255e7762c04dc57c2ff43550407acd06f45d7762c0592b7f63f4355040
+      bbox:
+      - -147.7304828
+      - 64.8428932
+      - -147.7300696
+      - 64.8430789
+    overture:
+    - gersId: 1f6ac4a4-56d1-4bec-95c9-7db763df12f2
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80004567'
+        name: Joslin, Falcon, House
+        resourceType: building
+        address: 413 Cowles St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.73021264099998
+        - 64.84289933100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004567.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004567.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004567
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest footprint 181.6m2/20.4x12.7m at 0.5m; documented 2.5-story frame house + east room/north
+          wing/screened porch fits
+        chosen:
+          gers: 1f6ac4a4-56d1-4bec-95c9-7db763df12f2
+          score: 39.5
+          distM: 0.5
+          areaM2: 181.6
+          height: null
+          name: null
+          sources: &id031
+          - OpenStreetMap
+          evidence: &id032
+          - dist 0.5m
+          centroid: &id033
+          - -147.7302768
+          - 64.8429848
+        topCandidates:
+        - gers: 1f6ac4a4-56d1-4bec-95c9-7db763df12f2
+          score: 39.5
+          distM: 0.5
+          areaM2: 181.6
+          height: null
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 04a099bb-93b0-4aba-af66-0b71890cab16
+          score: 18.8
+          distM: 21.2
+          areaM2: 85.3
+          height: 4.481986999511719
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -147.7297132
+          - 64.8428225
+        - gers: 6c30fc31-abd2-4b0f-9012-1df2faf93359
+          score: 5.5
+          distM: 34.5
+          areaM2: 292.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7303611
+          - 64.842494
+        - gers: 155f7831-b001-4d99-9b36-1eb18788c3fa
+          score: 3.5
+          distM: 36.5
+          areaM2: 74.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7299042
+          - 64.8432548
+        - gers: c9e87649-c517-47c2-9776-8da09dfc0a22
+          score: 2.3
+          distM: 37.7
+          areaM2: 117.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7293164
+          - 64.843053
+        note: nearest footprint 181.6m2/20.4x12.7m at 0.5m; documented 2.5-story frame house + east room/north wing/screened
+          porch fits
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Dormer/screened-porch identity details under-modeled.
+        judgeRounds: 1
+  unmatched-80004568:
+    gersId: null
+    nrhpRefs:
+    - '80004568'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: Masonic Temple demolished 2018 after snow-load collapse, NRHP removal approved 2018 (in Text PDF);
+      candidate footprint is not the temple, do not sculpt, tier C
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004568'
+      name: Masonic Temple
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 809 1st Ave.
+      lon: -147.72602435199997
+      lat: 64.84395178300008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '80004568'
+        name: Masonic Temple
+        resourceType: building
+        address: 809 1st Ave.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1980-06-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.72602435199997
+        - 64.84395178300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004568.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004568.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004568
+        note: Text+Photos fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building tier C, no defensible footprint
+        chosen: null
+        topCandidates:
+        - gers: fda558ad-8f20-4c16-842e-7792f42a105e
+          score: 33.2
+          distM: 6.8
+          areaM2: 631.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.8m
+          centroid:
+          - -147.7257889
+          - 64.8438542
+        - gers: ef4cb275-b467-42c6-a9ee-41705d20a3ec
+          score: 18.0
+          distM: 22.0
+          areaM2: 657.7
+          height: null
+          name: Bridgewater Hotel, Trademark Collection by Wyndham
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.0m
+          centroid:
+          - -147.725499
+          - 64.8437981
+        - gers: 6333153b-ee4d-4051-9a17-238179963f96
+          score: 0.0
+          distM: 261.3
+          areaM2: 3667.8
+          height: null
+          name: UAF CTC Parking
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7246311
+          - 64.8412027
+        - gers: 1585f061-1aa1-46b7-8a8a-21009e46dc74
+          score: 0.0
+          distM: 278.0
+          areaM2: 903.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.723569
+          - 64.8414635
+        - gers: be2c0901-12d7-484b-9d20-a7b57425c370
+          score: 0.0
+          distM: 289.2
+          areaM2: 3799.3
+          height: null
+          name: Sadler's Home Furnishings
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7228308
+          - 64.8412595
+      review: null
+  968b912c-f067-4fed-be97-3e865d0308b0:
+    gersId: 968b912c-f067-4fed-be97-3e865d0308b0
+    nrhpRefs:
+    - '80004569'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 80004569/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/80004569/candidate.gltf
+    bytes: 278015
+    sha256: 08694ae74bee91a7cc4c9e8fc32f09f4e86176286dbf7851fd3052e961a2b206
+    web:
+    - ref: '80004569'
+      name: Oddfellows House
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 825 1st Ave.
+      lon: -147.72743628571428
+      lat: 64.84442844285715
+      gers: 968b912c-f067-4fed-be97-3e865d0308b0
+      eave: 6.2
+      total: 8.8
+    anchor:
+      lon: -147.72743628571428
+      lat: 64.84442844285715
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000800000061c1fd80477762c0e911fea0093650405fb939f0457762c07d83e5be0b3650409d3b0b8c467762c01ed7d0170c36504068fa360e467762c04d2abfb10c365040f17e81c5467762c0885979130d365040e690d442497762c01391aba2093650404c2e6b07487762c072ca92ef0836504061c1fd80477762c0e911fea009365040
+      bbox:
+      - -147.727693
+      - 64.8442954
+      - -147.7272874
+      - 64.8445481
+    overture:
+    - gersId: 968b912c-f067-4fed-be97-3e865d0308b0
+      version: 1
+    metadata:
+      nrhp:
+        ref: '80004569'
+        name: Oddfellows House
+        resourceType: building
+        address: 825 1st Ave.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.72643526099998
+        - 64.87091492200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004569.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004569.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004569
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: NRHP point lat 64.8709 wrong (~3km north, no candidates); reassigned footprint at published coordinates
+          64.84444,-147.72750, 825 1st Ave at Cowles (Wikipedia Oddfellows Hall Fairbanks, checked 2026-12-30),
+          219m2/28x10.1m long bathhouse plan fits
+        chosen:
+          gers: 968b912c-f067-4fed-be97-3e865d0308b0
+          score: null
+          distM: 2928.2
+          areaM2: 219
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: reassigned footprint from overture-alaska-candidates.json (not in topCandidates)
+          centroid:
+          - -147.72743628571428
+          - 64.84442844285715
+        topCandidates: []
+        note: NRHP point lat 64.8709 wrong (~3km north, no candidates); reassigned footprint at published coordinates
+          64.84444,-147.72750, 825 1st Ave at Cowles (Wikipedia Oddfellows Hall Fairbanks, checked 2026-12-30),
+          219m2/28x10.1m long bathhouse plan fits
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Entrance/clinic frontage legibility and orientation after reassignment.
+        judgeRounds: 1
+  unmatched-82001619:
+    gersId: null
+    nrhpRefs:
+    - '82001619'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82001619'
+      name: Clay Street Cemetery (AHRS Site No. FAI-164)
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 7th Ave. and Riverside Dr.
+      lon: -147.71630546099996
+      lat: 64.84319130300008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '82001619'
+        name: Clay Street Cemetery (AHRS Site No. FAI-164)
+        resourceType: site
+        address: 7th Ave. and Riverside Dr.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1982-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -147.71630546099996
+        - 64.84319130300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001619.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001619.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001619
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 767c95bd-6f8a-47c1-b244-895e0a4dae8f
+          score: 37.5
+          distM: 2.5
+          areaM2: 2653.3
+          height: 16.008981704711914
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.5m
+          centroid:
+          - -147.7164239
+          - 64.8434001
+        - gers: 18dafad2-7d45-4455-a3e6-a015e427885a
+          score: 25.5
+          distM: 14.5
+          areaM2: 3004.0
+          height: 9.724578857421875
+          name: Northward Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.5m
+          centroid:
+          - -147.7161958
+          - 64.8428568
+        - gers: 8ca31d89-95d6-4e5b-b55f-65fe167d9ef4
+          score: 0.0
+          distM: 290.2
+          areaM2: 117.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7166285
+          - 64.8405311
+        - gers: 14b9733c-2b42-4b0b-9877-c824d76a46be
+          score: 0.0
+          distM: 284.3
+          areaM2: 1059.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7152559
+          - 64.8405894
+        - gers: a860c8dd-2f80-4767-94a4-0e99aa21a0f7
+          score: 0.0
+          distM: 273.9
+          areaM2: 345.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7173045
+          - 64.8406724
+      review: null
+  d0a1772c-c8ec-4535-a968-99934d18f193:
+    gersId: d0a1772c-c8ec-4535-a968-99934d18f193
+    nrhpRefs:
+    - '82004900'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '82004900'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 82004900/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/82004900/candidate.gltf
+    bytes: 240852
+    sha256: f918bafb2ac069e2a037d0d3bc420896e83902948fde3afb03c56c28bee60ede
+    web:
+    - ref: '82004900'
+      name: Chena Pump House
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Chena Pump Rd.
+      lon: -147.88477077857144
+      lat: 64.83131956428572
+      gers: d0a1772c-c8ec-4535-a968-99934d18f193
+      eave: 4.6
+      total: 7.6
+    anchor:
+      lon: -147.88477077857144
+      lat: 64.83131956428572
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000009524743c4b7c62c0f1f85168343550400a7778194f7c62c0267ca5e235355040f2c17cc34e7c62c0f0aa628536355040a59762584f7c62c0798e6dbe36355040bc4c5eae4f7c62c0af5fb01b36355040e5075339527c62c05ba3d4143735504049827005547c62c0aa3583ae33355040af923424537c62c0c8201c583335504061dee34c537c62c016a75a0b333550401855d0fe517c62c0ec866d8b323550408059ebd5517c62c069609ad832355040e1568b994e7c62c0a57e839b31355040ded8fd744d7c62c05d6a29c533355040f72004e44b7c62c0f876a62b333550409524743c4b7c62c0f1f8516834355040
+      bbox:
+      - -147.8852565
+      - 64.8311528
+      - -147.8841841
+      - 64.8314869
+    overture:
+    - gersId: d0a1772c-c8ec-4535-a968-99934d18f193
+      version: 1
+    metadata:
+      nrhp:
+        ref: '82004900'
+        name: Chena Pump House
+        resourceType: building
+        address: Chena Pump Rd.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1982-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.88836394499998
+        - 64.83086644500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004900.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004900.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004900
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'tiny 19.9m2 candidate 0 at 19m rejected; named The Pump House Restaurant & Saloon candidate 1,
+          1000.9m2/50.9x40m at 154.5m, at published coords 64.831389,-147.884722 / 796 Chena Pump Rd: converted
+          pump house in merged restaurant footprint, documented 20x108ft building modeled inside'
+        chosen:
+          gers: d0a1772c-c8ec-4535-a968-99934d18f193
+          score: 13.5
+          distM: 154.5
+          areaM2: 1000.9
+          height: null
+          name: The Pump House Restaurant & Saloon
+          sources: &id034
+          - OpenStreetMap
+          evidence: &id035
+          - name-sim 0.54 'The Pump House Restaurant & Saloon'
+          centroid: &id036
+          - -147.8847728
+          - 64.8313189
+        topCandidates:
+        - gers: 96dddf8e-3c08-4ca9-a890-597d75e81d1d
+          score: 21.0
+          distM: 19.0
+          areaM2: 19.9
+          height: 4.2832794189453125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.0m
+          centroid:
+          - -147.8887345
+          - 64.830735
+        - gers: d0a1772c-c8ec-4535-a968-99934d18f193
+          score: 13.5
+          distM: 154.5
+          areaM2: 1000.9
+          height: null
+          name: The Pump House Restaurant & Saloon
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: 17640fe3-bfae-4078-aa94-4faf1d3db836
+          score: 9.9
+          distM: 30.1
+          areaM2: 52.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8888015
+          - 64.8306085
+        - gers: fc23174a-05a1-46e3-9e18-6019d6b80015
+          score: 8.3
+          distM: 31.7
+          areaM2: 33.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.8883445
+          - 64.830527
+        - gers: df4e2cd3-1d5d-4940-a196-2b5c00f38c61
+          score: 0.0
+          distM: 188.5
+          areaM2: 93.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.892462
+          - 64.830699
+        note: 'tiny 19.9m2 candidate 0 at 19m rejected; named The Pump House Restaurant & Saloon candidate 1, 1000.9m2/50.9x40m
+          at 154.5m, at published coords 64.831389,-147.884722 / 796 Chena Pump Rd: converted pump house in merged
+          restaurant footprint, documented 20x108ft building modeled inside'
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Blank slab wing and merged restaurant footprint five times the documented building.
+        judgeRounds: 2
+  a27488a9-6df3-42a4-8931-9b90ef923d30:
+    gersId: a27488a9-6df3-42a4-8931-9b90ef923d30
+    nrhpRefs:
+    - '82004901'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: too-big
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 82004901/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/82004901/candidate.gltf
+    bytes: 205758
+    sha256: 39d98252c362498dbd872211f441be9548e1f277cb0e4ef61edef6f534d93e67
+    web:
+    - ref: '82004901'
+      name: Davis, Mary Lee, House
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 410 Cowles St.
+      lon: -147.731000475
+      lat: 64.843324975
+      gers: a27488a9-6df3-42a4-8931-9b90ef923d30
+      eave: 3.8
+      total: 6.4
+    anchor:
+      lon: -147.731000475
+      lat: 64.843324975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000024bd0397627762c0f2dd9c00f9355040179348ec647762c0df837c75fa355040fbc9181f667762c05d35cf11f9355040eea309ca637762c03aef5a9df735504024bd0397627762c0f2dd9c00f9355040
+      bbox:
+      - -147.731216
+      - 64.8432382
+      - -147.7307849
+      - 64.8434118
+    overture:
+    - gersId: a27488a9-6df3-42a4-8931-9b90ef923d30
+      version: 1
+    metadata:
+      nrhp:
+        ref: '82004901'
+        name: Davis, Mary Lee, House
+        resourceType: building
+        address: 410 Cowles St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1982-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 2
+        point:
+        - -147.73095082699996
+        - 64.84328106700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004901.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004901.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004901
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint 196.3m2/16.8x11.8m; documented 32x48ft 1.5-story bungalow (143m2) modeled inside,
+          CB2
+        chosen:
+          gers: a27488a9-6df3-42a4-8931-9b90ef923d30
+          score: 90.0
+          distM: 0.0
+          areaM2: 196.3
+          height: null
+          name: null
+          sources: &id037
+          - OpenStreetMap
+          evidence: &id038
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id039
+          - -147.7310005
+          - 64.843325
+        topCandidates:
+        - gers: a27488a9-6df3-42a4-8931-9b90ef923d30
+          score: 90.0
+          distM: 0.0
+          areaM2: 196.3
+          height: null
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: cceb3291-5e26-49e9-9c4e-75739d672f27
+          score: 26.5
+          distM: 13.5
+          areaM2: 35.7
+          height: 4.7998857498168945
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.5m
+          centroid:
+          - -147.7313038
+          - 64.8433112
+        - gers: 2d343a82-f19a-4349-84d3-8e854dd40a9c
+          score: 23.3
+          distM: 16.7
+          areaM2: 185.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -147.7306536
+          - 64.8434725
+        - gers: a950931f-df78-4420-a506-75622be1be99
+          score: 14.4
+          distM: 25.6
+          areaM2: 180.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7314722
+          - 64.8434885
+        - gers: 2a61dc51-07e0-45ef-9a0a-d62dafcc3223
+          score: 7.8
+          distM: 32.2
+          areaM2: 197.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7316071
+          - 64.8430565
+        note: point-in-footprint 196.3m2/16.8x11.8m; documented 32x48ft 1.5-story bungalow (143m2) modeled inside,
+          CB2
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Footprint too-big (porch/garage traced).
+        judgeRounds: 1
+  unmatched-84000637:
+    gersId: null
+    nrhpRefs:
+    - '84000637'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84000637'
+      name: Goldstream Dredge No. 8
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Mile 9, Steese Hwy., Goldstream Valley
+      lon: -147.65512714399998
+      lat: 64.93702004500005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '84000637'
+        name: Goldstream Dredge No. 8
+        resourceType: district
+        address: Mile 9, Steese Hwy., Goldstream Valley
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1984-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.65512714399998
+        - 64.93702004500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000637.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000637.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000637
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: eb0f13f9-cd70-40a5-84e6-fe46498897a1
+          score: 0.0
+          distM: 102.6
+          areaM2: 20.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.6534575
+          - 64.9364
+        - gers: 0476947c-b1e5-4a72-84c3-efb81e84f2a0
+          score: 0.0
+          distM: 69.7
+          areaM2: 58.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.6543524
+          - 64.9364343
+        - gers: ab6e59b0-a38e-45e2-b452-93e3e1a14b46
+          score: 0.0
+          distM: 60.6
+          areaM2: 58.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.6547328
+          - 64.936462
+        - gers: 26f596f1-1947-42ed-862a-e2e5b592a281
+          score: 0.0
+          distM: 54.2
+          areaM2: 25.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.6545755
+          - 64.936545
+        - gers: 53d30ac8-31bd-42f0-a2ee-60863b4a85ad
+          score: 0.0
+          distM: 66.2
+          areaM2: 17.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.6538705
+          - 64.9367075
+      review: null
+  unmatched-85002730:
+    gersId: null
+    nrhpRefs:
+    - '85002730'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85002730'
+      name: Ladd Field
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Address Unknown
+      lon: -147.6158308723177
+      lat: 64.83803041583727
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '85002730'
+        name: Ladd Field
+        resourceType: district
+        address: Address Unknown
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 14
+        point:
+        - -147.6158308723177
+        - 64.83803041583727
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002730.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002730.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002730
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-87000703:
+    gersId: null
+    nrhpRefs:
+    - '87000703'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87000703'
+      name: Ester Camp Historic District
+      city: Ester
+      county: Fairbanks North Star
+      address: Off AK 3
+      lon: -148.02001050714074
+      lat: 64.846653043833
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '87000703'
+        name: Ester Camp Historic District
+        resourceType: district
+        address: Off AK 3
+        city: Ester
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1987-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 11
+        point:
+        - -148.02001050714074
+        - 64.846653043833
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000703.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000703.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000703
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  9bae5781-2d43-47cd-997f-d0a18585f2ee:
+    gersId: 9bae5781-2d43-47cd-997f-d0a18585f2ee
+    nrhpRefs:
+    - '90000878'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '90000878'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 90000878/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/90000878/candidate.gltf
+    bytes: 600581
+    sha256: 473ec00e947c2ac41dbf846840c03a09f7d53a14b44a8942d2d84ad8c6e9e8e9
+    web:
+    - ref: '90000878'
+      name: Lacey Street Theatre
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 504 Second Ave.
+      lon: -147.71838615
+      lat: 64.84377565
+      gers: 9bae5781-2d43-47cd-997f-d0a18585f2ee
+      eave: 11.5
+      total: 18.1
+    anchor:
+      lon: -147.71838615
+      lat: 64.84377565
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000efa42a12f87662c0fe1b6aca04365040411a040c017762c01cae7a650336504050357a35007762c048c9062dff3550406f51c13cff7662c07d97ad50ff3550409b5434d6fe7662c078e0ad3dfd355040238216b7f67662c08ad2399afe355040efa42a12f87662c0fe1b6aca04365040
+      bbox:
+      - -147.7188778
+      - 64.8435816
+      - -147.7176166
+      - 64.8440424
+    overture:
+    - gersId: 9bae5781-2d43-47cd-997f-d0a18585f2ee
+      version: 2
+    metadata:
+      nrhp:
+        ref: '90000878'
+        name: Lacey Street Theatre
+        resourceType: building
+        address: 504 Second Ave.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.71790038499998
+        - 64.84370407100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000878.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000878.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000878
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint 2216.1m2/55.7x47.6m h~8.1 merged downtown block; documented theatre on ~53x90ft
+          lot modeled inside
+        chosen:
+          gers: 9bae5781-2d43-47cd-997f-d0a18585f2ee
+          score: 90.0
+          distM: 0.0
+          areaM2: 2216.1
+          height: 8.06960678100586
+          name: null
+          sources: &id040
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id041
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id042
+          - -147.7182355
+          - 64.8438147
+        topCandidates:
+        - gers: 9bae5781-2d43-47cd-997f-d0a18585f2ee
+          score: 90.0
+          distM: 0.0
+          areaM2: 2216.1
+          height: 8.06960678100586
+          name: null
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: f673fe65-949a-4c9a-a3bd-4c8f5f306b80
+          score: 15.0
+          distM: 25.0
+          areaM2: 1081.1
+          height: 7.064944744110107
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7177449
+          - 64.8433108
+        - gers: 767c95bd-6f8a-47c1-b244-895e0a4dae8f
+          score: 1.8
+          distM: 38.2
+          areaM2: 2653.3
+          height: 16.008981704711914
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7164239
+          - 64.8434001
+        - gers: a3453454-60d8-4cbe-8761-b83d5133042c
+          score: 0.0
+          distM: 293.4
+          areaM2: 134.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7159781
+          - 64.8411252
+        - gers: 7a0eb176-3b38-4b33-b33e-f4f1be557ffc
+          score: 0.0
+          distM: 272.3
+          areaM2: 353.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7180921
+          - 64.8411598
+        note: point-in-footprint 2216.1m2/55.7x47.6m h~8.1 merged downtown block; documented theatre on ~53x90ft
+          lot modeled inside
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Art Deco stepped facade/fin/marquee missing; generic block in a merged footprint.
+        judgeRounds: 2
+  9c71ee80-fa9f-4378-af30-571821612b3a:
+    gersId: 9c71ee80-fa9f-4378-af30-571821612b3a
+    nrhpRefs:
+    - '90001472'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '90001472'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 90001472/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/90001472/candidate.gltf
+    bytes: 938113
+    sha256: a713ec513179bda5e6e1d7c58986bfa9f36fd51a860e87576888f333b902f4bb
+    web:
+    - ref: '90001472'
+      name: Main School
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Jct. of Seventh Ave. and Cushman St.
+      lon: -147.72119248947368
+      lat: 64.83972485263158
+      gers: 9c71ee80-fa9f-4378-af30-571821612b3a
+      eave: 12.4
+      total: 12.9
+    anchor:
+      lon: -147.72119248947368
+      lat: 64.83972485263158
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000014000000cb129d65167762c0142bfe4ac2355040def5e340197762c0551a8c6cc2355040d2191879197762c0abe2d759be3550400b838d46197762c0f96e4e80bc3550401dda1198187762c029b407b5ba35504083740c23187762c0b252f7b7ba355040475c5bd3177762c078cab447b9355040d48e2caa0f7762c035a7dc8eba3550407edef9ea0f7762c0c4d155babb35504060dc572f107762c035176eafbb3550409e020583107762c0a5564e31bd355040fb44f9dd0f7762c0ab894f4bbd355040957cec2e107762c02def05c1be3550408f7461ff107762c081bf4ea0be3550407a9cb34f117762c044e68013c0355040987043e7107762c01b7edc23c03550403ca41820117762c014bb6c2ac1355040ad6fbb2b167762c0f75f4260c03550409e85f35f167762c05c81d71dc1355040cb129d65167762c0142bfe4ac2355040
+      bbox:
+      - -147.7218595
+      - 64.8394336
+      - -147.7206622
+      - 64.8399917
+    overture:
+    - gersId: 9c71ee80-fa9f-4378-af30-571821612b3a
+      version: 1
+    metadata:
+      nrhp:
+        ref: '90001472'
+        name: Main School
+        resourceType: building
+        address: Jct. of Seventh Ave. and Cushman St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1990-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.72074300399996
+        - 64.83962535500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001472.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001472.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001472
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: named Fairbanks City Hall footprint 2551m2/61.3x59.5m at 0.1m (Main School converted to city hall,
+          identity convergence); three-story school + gym modeled inside merged/too-big footprint
+        chosen:
+          gers: 9c71ee80-fa9f-4378-af30-571821612b3a
+          score: 39.9
+          distM: 0.1
+          areaM2: 2551.0
+          height: null
+          name: Fairbanks City Hall
+          sources: &id043
+          - OpenStreetMap
+          evidence: &id044
+          - dist 0.1m
+          centroid: &id045
+          - -147.721318
+          - 64.8396983
+        topCandidates:
+        - gers: 9c71ee80-fa9f-4378-af30-571821612b3a
+          score: 39.9
+          distM: 0.1
+          areaM2: 2551.0
+          height: null
+          name: Fairbanks City Hall
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: 9474af71-dfd7-4be4-a43e-f5d386c3b162
+          score: 15.9
+          distM: 24.1
+          areaM2: 1565.5
+          height: 7.733619213104248
+          name: City of Fairbanks Police Station
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -147.7208646
+          - 64.8391864
+        - gers: 12c02e92-75b9-4872-8f02-3e3edfbaf4f2
+          score: 0.0
+          distM: 128.4
+          areaM2: 152.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7180049
+          - 64.8392638
+        - gers: c492d380-b617-4dc4-ad03-8dd642dabc5f
+          score: 0.0
+          distM: 106.7
+          areaM2: 163.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7230751
+          - 64.8393342
+        - gers: fcc6ab16-0d42-4a4d-af20-0771c39317d6
+          score: 0.0
+          distM: 137.1
+          areaM2: 164.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7177757
+          - 64.8393786
+        note: named Fairbanks City Hall footprint 2551m2/61.3x59.5m at 0.1m (Main School converted to city hall,
+          identity convergence); three-story school + gym modeled inside merged/too-big footprint
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged/too-big city-hall footprint; flat generic facade vs Art Deco piers.
+        judgeRounds: 2
+  411054d9-95fe-44fe-ae47-51b404879e46:
+    gersId: 411054d9-95fe-44fe-ae47-51b404879e46
+    nrhpRefs:
+    - '92000444'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '92000444'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 92000444/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/92000444/candidate.gltf
+    bytes: 419120
+    sha256: e3c5d2c41d3615bd87d7b72d84bd02adc855d130b0662b57d550d9bcffc66b39
+    web:
+    - ref: '92000444'
+      name: Rose Building
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 520 Church St.
+      lon: -147.72116846086956
+      lat: 64.84586324347826
+      gers: 411054d9-95fe-44fe-ae47-51b404879e46
+      eave: 7.2
+      total: 11.4
+    anchor:
+      lon: -147.72116846086956
+      lat: 64.84586324347826
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000180000002f0384c5177762c0ffc3a74a2536504044094499177762c0350bb43b24365040862c1c52167762c067bb9dd81e36504040868e1d147762c09dce5f321f3650405bed612f147762c0de4724c01f365040eadb93d1127762c0a2e7bb002036504002356bdf127762c072bf4351203650401d71c806127762c061b0766f2036504059445e20127762c08ab95add2036504062122ee4117762c0e3d3ade820365040a934bd1f127762c0f4f34b6922365040d9e66b3b127762c0c5b4caa7223650402c2ae274127762c018e137cf22365040d382bcc3127762c0539dc4d6223650400b8ad5d5137762c0595d9896223650401c0cd011147762c00cbdb49723365040462f59cb137762c0acb47ba8233650408202efe4137762c05940571124365040d046ae9b127762c0478dae77243650406479b2f6127762c0bd19355f25365040cfcaac94147762c011ea7d3e253650409c07663b157762c08e507d3125365040e312ec64157762c0b13d6997253650402f0384c5177762c0ffc3a74a25365040
+      bbox:
+      - -147.7216518
+      - 64.8456327
+      - -147.720934
+      - 64.8460444
+    overture:
+    - gersId: 411054d9-95fe-44fe-ae47-51b404879e46
+      version: 2
+    metadata:
+      nrhp:
+        ref: '92000444'
+        name: Rose Building
+        resourceType: building
+        address: 520 Church St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1992-05-
+        status: Listed
+        extant: 'False'
+        contributingBuildings: 1
+        point:
+        - -147.72175797099996
+        - 64.84603643900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000444.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000444.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000444
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest footprint 1034.2m2/45.7x32.6m h~19.2 at 5.2m merged with adjacent high-rise; documented
+          three-story log building 50x36ft + 12x36ft addition modeled inside
+        chosen:
+          gers: 411054d9-95fe-44fe-ae47-51b404879e46
+          score: 34.8
+          distM: 5.2
+          areaM2: 1034.2
+          height: 19.23433494567871
+          name: null
+          sources: &id046
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id047
+          - dist 5.2m
+          centroid: &id048
+          - -147.7213119
+          - 64.845848
+        topCandidates:
+        - gers: 411054d9-95fe-44fe-ae47-51b404879e46
+          score: 34.8
+          distM: 5.2
+          areaM2: 1034.2
+          height: 19.23433494567871
+          name: null
+          sources: *id046
+          evidence: *id047
+          centroid: *id048
+        - gers: 5c5bf402-d1a4-4efe-b875-bf8b382ebe96
+          score: 0.0
+          distM: 286.1
+          areaM2: 340.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7246326
+          - 64.8436236
+        - gers: a50cb155-8c21-47dd-b5d3-160e028a7f1e
+          score: 0.0
+          distM: 285.2
+          areaM2: 446.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7217487
+          - 64.8433908
+        - gers: db225ed8-b9b9-4235-b0df-ae04a6d32817
+          score: 0.0
+          distM: 258.1
+          areaM2: 834.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7218432
+          - 64.8435767
+        - gers: 5c3934bb-738d-4597-8e74-08b91928ed1b
+          score: 0.0
+          distM: 262.1
+          areaM2: 1812.7
+          height: 28.9
+          name: SpringHill Suites Fairbanks
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7203398
+          - 64.8435989
+        note: nearest footprint 1034.2m2/45.7x32.6m h~19.2 at 5.2m merged with adjacent high-rise; documented three-story
+          log building 50x36ft + 12x36ft addition modeled inside
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Merged high-rise footprint five times the documented building; gable-end material
+          distinction missing.
+        judgeRounds: 2
+  unmatched-92000498:
+    gersId: null
+    nrhpRefs:
+    - '92000498'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000498'
+      name: Discovery Claim on Pedro Creek
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Mile 16.5 Steese Hwy.
+      lon: -147.5022118734017
+      lat: 65.00841972514284
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '92000498'
+        name: Discovery Claim on Pedro Creek
+        resourceType: site
+        address: Mile 16.5 Steese Hwy.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1992-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -147.5022118734017
+        - 65.00841972514284
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000498.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000498.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000498
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  d13563b7-6ced-488c-9250-b4cbf8a8ca1e:
+    gersId: d13563b7-6ced-488c-9250-b4cbf8a8ca1e
+    nrhpRefs:
+    - '95001164'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '95001164'
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 95001164/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/95001164/candidate.gltf
+    bytes: 443371
+    sha256: 7edf1a9da7a378de5c0d6f62b5e9a54675d321134361131ecf4854e745cfea5c
+    web:
+    - ref: '95001164'
+      name: F. E. Company Machine Shop
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 612 Illinois St.
+      lon: -147.7197515625
+      lat: 64.8534190375
+      gers: d13563b7-6ced-488c-9250-b4cbf8a8ca1e
+      eave: 6.1
+      total: 7.4
+    anchor:
+      lon: -147.7197515625
+      lat: 64.8534190375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000aa65c636047762c07e39b35da1365040fc6772d60c7762c0483dfa15a13650400b804cc60c7762c0914eb8b29f36504077a96cb30c7762c0f761180b9e36504032ace28d0c7762c093043cc49a3650404cedfb26037762c0a59d3f129b365040ae484c50037762c038f2e5aa9e3650405d555117047762c091f52fa49e365040aa65c636047762c07e39b35da1365040
+      bbox:
+      - -147.7203171
+      - 64.8531962
+      - -147.7191348
+      - 64.853599
+    overture:
+    - gersId: d13563b7-6ced-488c-9250-b4cbf8a8ca1e
+      version: 2
+    metadata:
+      nrhp:
+        ref: '95001164'
+        name: F. E. Company Machine Shop
+        resourceType: building
+        address: 612 Illinois St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1995-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.71995533699996
+        - 64.85353798800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001164.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001164.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001164
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint 2259.1m2/57.5x46.4m h~7.8; machine shop + additions modeled inside oversized
+          industrial footprint
+        chosen:
+          gers: d13563b7-6ced-488c-9250-b4cbf8a8ca1e
+          score: 90.0
+          distM: 0.0
+          areaM2: 2259.1
+          height: 7.827478885650635
+          name: null
+          sources: &id049
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id050
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id051
+          - -147.719745
+          - 64.853394
+        topCandidates:
+        - gers: d13563b7-6ced-488c-9250-b4cbf8a8ca1e
+          score: 90.0
+          distM: 0.0
+          areaM2: 2259.1
+          height: 7.827478885650635
+          name: null
+          sources: *id049
+          evidence: *id050
+          centroid: *id051
+        - gers: d0028e18-9df7-4058-aafe-5ee5c88ac6dd
+          score: 22.6
+          distM: 17.4
+          areaM2: 311.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.4m
+          centroid:
+          - -147.7205657
+          - 64.853458
+        - gers: 98ed9bc6-dd6f-4038-aa41-b9d0f32d52ac
+          score: 3.9
+          distM: 36.1
+          areaM2: 1740.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7214003
+          - 64.8535513
+        - gers: 856797a9-969b-4e69-862a-2c3f93616c19
+          score: 0.0
+          distM: 293.1
+          areaM2: 185.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7185623
+          - 64.8508889
+        - gers: 32d6e6f3-d1ae-4750-8d74-dbc86de1c150
+          score: 0.0
+          distM: 293.4
+          areaM2: 167.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.717821
+          - 64.8509882
+        note: point-in-footprint 2259.1m2/57.5x46.4m h~7.8; machine shop + additions modeled inside oversized industrial
+          footprint
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Broken overlapping roof geometry; additions and shop doors missing.
+        judgeRounds: 2
+  c97b88e8-57bb-40d3-bbf7-189835499f02:
+    gersId: c97b88e8-57bb-40d3-bbf7-189835499f02
+    nrhpRefs:
+    - '96000095'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: 96000095/candidate.gltf
+    modelPath: models/alaska/fairbanks-north-star/96000095/candidate.gltf
+    bytes: 288429
+    sha256: b735283b94f74e901bc28c72d57f0548777a411f4f0c39803d00bd2aa18faef0
+    web:
+    - ref: '96000095'
+      name: F. E. Company Manager's House
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 757 Illinois St.
+      lon: -147.7160214
+      lat: 64.8529216888889
+      gers: c97b88e8-57bb-40d3-bbf7-189835499f02
+      eave: 6.6
+      total: 9.8
+    anchor:
+      lon: -147.7160214
+      lat: 64.8529216888889
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a00000046973787eb7662c06000868a96365040e43e8397ea7662c025198398953650404419aa62ea7662c0ba933e639536504029e384aee97662c0787302e4953650401a587d64e97662c0ef78ee989536504053db977de87662c078e62f3e96365040ad3a06bfe87662c06605758096365040d954826ae87662c042e7dabc9636504077aede97e97662c0832ff1ec9736504046973787eb7662c06000868a96365040
+      bbox:
+      - -147.716251
+      - 64.8528679
+      - -147.7158711
+      - 64.8530228
+    overture:
+    - gersId: c97b88e8-57bb-40d3-bbf7-189835499f02
+      version: 1
+    metadata:
+      nrhp:
+        ref: '96000095'
+        name: F. E. Company Manager's House
+        resourceType: building
+        address: 757 Illinois St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1996-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -147.71742945599996
+        - 64.85372965900007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000095.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000095.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000095
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-h
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest candidate 37.4m tiny 36.7m2 rejected; reassigned footprint at published coords 64.85292,-147.71608,
+          757 Illinois St (Wikipedia F.E. Company Manager's House, checked 2026-12-30), 167m2/16.2x14.2m fits documented
+          30x48ft house + T leg
+        chosen:
+          gers: c97b88e8-57bb-40d3-bbf7-189835499f02
+          score: null
+          distM: 111.4
+          areaM2: 167
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: reassigned footprint from overture-alaska-candidates.json (not in topCandidates)
+          centroid:
+          - -147.7160214
+          - 64.8529216888889
+        topCandidates:
+        - gers: 5a35370b-057a-4b0b-bb45-d3f9731b6aa8
+          score: 2.6
+          distM: 37.4
+          areaM2: 36.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7182394
+          - 64.8538573
+        - gers: 32d6e6f3-d1ae-4750-8d74-dbc86de1c150
+          score: 0.0
+          distM: 296.3
+          areaM2: 167.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.717821
+          - 64.8509882
+        - gers: 3a7e0d0b-d9de-4c19-9008-7d48db439049
+          score: 0.0
+          distM: 296.3
+          areaM2: 2315.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7202796
+          - 64.8510937
+        - gers: d9c1989f-2203-473e-abc4-69498a496f0d
+          score: 0.0
+          distM: 297.7
+          areaM2: 152.9
+          height: 3.8664724826812744
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7135696
+          - 64.8515441
+        - gers: b340c8f2-0eb4-4723-9d2c-c0c2e9eba634
+          score: 0.0
+          distM: 287.7
+          areaM2: 107.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7139161
+          - 64.8515453
+        note: nearest candidate 37.4m tiny 36.7m2 rejected; reassigned footprint at published coords 64.85292,-147.71608,
+          757 Illinois St (Wikipedia F.E. Company Manager's House, checked 2026-12-30), 167m2/16.2x14.2m fits documented
+          30x48ft house + T leg
+      review:
+        sculptorAgent: tranche-h sculptor
+        judgeAgent: 186a4403-bf93-4b7c-a35d-27b9f7734e81
+        fixAgent: 0e8b06e9
+        rejudgeAgent: 3ce678a7-b133-4b50-b2c9-e302124a650b
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Tower-like entry projection — silhouette error vs the small portico/fanlight door.
+        judgeRounds: 2
+  unmatched-97000400:
+    gersId: null
+    nrhpRefs:
+    - '97000400'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000400'
+      name: F. E. Company Housing
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: 505, 507, 521, and 523 Illinois St.
+      lon: -147.71900996499997
+      lat: 64.84972885600007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '97000400'
+        name: F. E. Company Housing
+        resourceType: district
+        address: 505, 507, 521, and 523 Illinois St.
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1997-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -147.71900996499997
+        - 64.84972885600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000400.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000400.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000400
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 3a3dd5b5-de02-4362-abc5-dfab03b6dfab
+          score: 39.1
+          distM: 0.9
+          areaM2: 197.3
+          height: 5.197086811065674
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.9m
+          centroid:
+          - -147.7191449
+          - 64.8497727
+        - gers: 47834b71-a1ea-475b-a73a-7eae01080cc2
+          score: 14.2
+          distM: 25.8
+          areaM2: 559.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7188382
+          - 64.850047
+        - gers: 9fe70689-4592-4f9f-87d8-bde5b2913d93
+          score: 1.8
+          distM: 38.2
+          areaM2: 37.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.7191246
+          - 64.8493621
+        - gers: 4820f6ac-f312-4c84-8e84-ce3da158ddcb
+          score: 0.0
+          distM: 97.2
+          areaM2: 84.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -147.719271
+          - 64.8488286
+        - gers: aee7bdad-3581-4a8c-b8e4-1e402838e6d2
+          score: 0.0
+          distM: 117.3
+          areaM2: 84.4
+          height: 5.345295429229736
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -147.7174712
+          - 64.8488301
+      review: null
+  unmatched-99000763:
+    gersId: null
+    nrhpRefs:
+    - '99000763'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, buildings first, never forced into a footprint this run'
+    footprintProblem: missing
+    heldRefs: []
+    county: Fairbanks North Star
+    countySlug: fairbanks-north-star
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99000763'
+      name: F.E. Company Dredge No. 2
+      city: Fairbanks
+      county: Fairbanks North Star
+      address: Fairbanks Creek
+      lon: -147.09498000199997
+      lat: 65.04204679600008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '99000763'
+        name: F.E. Company Dredge No. 2
+        resourceType: structure
+        address: Fairbanks Creek
+        city: Fairbanks
+        county: Fairbanks North Star
+        state: ALASKA
+        certDate: 1999-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -147.09498000199997
+        - 65.04204679600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000763.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000763.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000763
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null

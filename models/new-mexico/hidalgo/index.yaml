@@ -1,0 +1,585 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: Hidalgo
+countySlug: hidalgo
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -108.749702
+- 32.318313
+- -108.69446
+- 32.359838
+counts:
+  entries: 4
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  a501f774-fc53-4080-9977-0e215d22fd05:
+    gersId: a501f774-fc53-4080-9977-0e215d22fd05
+    nrhpRefs:
+    - '03001547'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '03001547'
+    county: Hidalgo
+    countySlug: hidalgo
+    alsoInCounties: []
+    overture:
+    - gersId: a501f774-fc53-4080-9977-0e215d22fd05
+      version: 3
+    footprintProblem: too-big
+    modelFile: 03001547/candidate.gltf
+    modelPath: models/new-mexico/hidalgo/03001547/candidate.gltf
+    bytes: 310420
+    sha256: 92bb79091ef4d2c010c4ba0bb364ec75424f7e2cb57e21a3f0ba2066478220f9
+    web:
+    - ref: '03001547'
+      name: Lordsburg--Hidalgo County Library
+      city: Lordsburg
+      county: Hidalgo
+      address: 208 E. Third St.
+      lon: -108.70767185
+      lat: 32.3480921
+      gers: a501f774-fc53-4080-9977-0e215d22fd05
+      eave: 4.2
+      total: 6.8
+    anchor:
+      lon: -108.70767185
+      lat: 32.3480921
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000002eb6ffb7482d5bc06f95719d902c404092b7b7b64b2d5bc0148cef30922c4040144e1c8a4c2d5bc0a68691b98d2c4040bc98c1734a2d5bc04d13b69f8c2c4040abd1ab014a2d5bc006f126648c2c4040e6ecf88a492d5bc06bd03c258c2c40402eb6ffb7482d5bc06f95719d902c4040
+      bbox:
+      - -108.7077966
+      - 32.3480269
+      - -108.7075634
+      - 32.3482114
+    metadata:
+      nrhp:
+        ref: '03001547'
+        name: Lordsburg--Hidalgo County Library
+        resourceType: building
+        address: 208 E. Third St.
+        city: Lordsburg
+        county: Hidalgo
+        state: NEW MEXICO
+        certDate: 2004-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.70745950799994
+        - 32.34792449100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001547.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001547.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001547
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a501f774-fc53-4080-9977-0e215d22fd05
+          version: 3
+          score: 43.4
+          distM: 18.5
+          areaM2: 279.4
+          height: 4.864415645599365
+          name: Lordsburg-Hidalgo Library
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 18.5m
+          - name-sim 0.88 'Lordsburg-Hidalgo Library'
+          centroid: &id003
+          - -108.70768
+          - 32.3481192
+        topCandidates:
+        - gers: a501f774-fc53-4080-9977-0e215d22fd05
+          version: 3
+          score: 43.4
+          distM: 18.5
+          areaM2: 279.4
+          height: 4.864415645599365
+          name: Lordsburg-Hidalgo Library
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 014124f5-1997-4df4-a705-f357df607ad3
+          version: 4
+          score: 32.3
+          distM: 7.7
+          areaM2: 152.3
+          height: 3.354133367538452
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.7m
+          centroid:
+          - -108.7073263
+          - 32.3480268
+        - gers: e06f5f9a-ca56-40ed-b900-87cffde409db
+          version: 4
+          score: 28.3
+          distM: 11.7
+          areaM2: 31.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.7m
+          centroid:
+          - -108.7073186
+          - 32.3478838
+        - gers: bee8cf0b-428f-42c6-b4bc-f3ef55e818a8
+          version: 3
+          score: 21.5
+          distM: 18.5
+          areaM2: 649.6
+          height: 5.167971134185791
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -108.7077722
+          - 32.3478491
+        - gers: a9b02bfd-db33-4ac1-a079-bdcd56759619
+          version: 1
+          score: 19.0
+          distM: 21.0
+          areaM2: 5.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.0m
+          centroid:
+          - -108.7076592
+          - 32.3480282
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Stepped parapets over-read as crenellations on a simplified too-big outline
+        judgeRounds: 3
+  65a2fb11-1b8f-41f2-8b58-1daaba07987e:
+    gersId: 65a2fb11-1b8f-41f2-8b58-1daaba07987e
+    nrhpRefs:
+    - '15000606'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; reassigned by
+      exact name, NRHP point 278m offset; footprint includes wings beyond T core
+    heldRefs:
+    - '15000606'
+    county: Hidalgo
+    countySlug: hidalgo
+    alsoInCounties: []
+    overture:
+    - gersId: 65a2fb11-1b8f-41f2-8b58-1daaba07987e
+      version: 5
+    footprintProblem: merged
+    modelFile: 15000606/candidate.gltf
+    modelPath: models/new-mexico/hidalgo/15000606/candidate.gltf
+    bytes: 425312
+    sha256: e98b0e27e1e1b04a58f8fc324512308603dafa376fad589835693be310d2f945
+    web:
+    - ref: '15000606'
+      name: Lordsburg High School
+      city: Lordsburg
+      county: Hidalgo
+      address: 209 Penn St.
+      lon: -108.714901278125
+      lat: 32.349844465625
+      gers: 65a2fb11-1b8f-41f2-8b58-1daaba07987e
+      eave: 8.2
+      total: 11.5
+    anchor:
+      lon: -108.714901278125
+      lat: 32.349844465625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000002100000096067e54c32d5bc0a1f9f774d02c40401e9f35e4c42d5bc0d696f03ad12c40405aceef45c52d5bc04f2fe708cf2c4040006f8104c52d5bc0a2ff2fe8ce2c4040adb54137c52d5bc04f9143c4cd2c40400615b078c52d5bc0fcc0fae4cd2c404035c4c25ac62d5bc0400ae8cfc82c4040dc645419c62d5bc093da30afc82c40401e6beb4cc62d5bc09a6f8e84c72c4040412ac58ec62d5bc0479f45a5c72c40408e965ef6c62d5bc012088552c52c40407155d977c52d5bc0ade6ef94c42c4040d762015dc52d5bc0a799492fc52c4040dfd5bcf4c02d5bc073309b00c32c4040bbb72231c12d5bc02c9e7aa4c12c40401a3625b4c02d5bc0263d6766c12c40405c25b3d5c02d5bc0449ec9a3c02c4040989fc0e0bf2d5bc0f71a272ac02c404056b032bfbf2d5bc0d9b9c4ecc02c404028c23c1abd2d5bc04b61399dbf2c404040bfefdfbc2d5bc0d9b9c4ecc02c4040ed1f555ebc2d5bc0141a2dacc02c4040ed5003bcbb2d5bc09648fd50c42c4040fab9a129bb2d5bc096ecd808c42c40407d845094ba2d5bc058800063c72c4040711bb226bb2d5bc0ed9bfbabc72c4040e2a8818bba2d5bc0f11eb127cb2c40408e4b6606bb2d5bc062c0ed64cb2c4040ee3c96e3ba2d5bc0801b182fcc2c4040a5e0849dbd2d5bc09d2e8b89cd2c4040513e4ee2bd2d5bc00975ecfbcb2c404060c20d9dc32d5bc0848a60d2ce2c404096067e54c32d5bc0a1f9f774d02c4040
+      bbox:
+      - -108.7152687
+      - 32.3495976
+      - -108.7145108
+      - 32.3501352
+    metadata:
+      nrhp:
+        ref: '15000606'
+        name: Lordsburg High School
+        resourceType: building
+        address: 209 Penn St.
+        city: Lordsburg
+        county: Hidalgo
+        state: NEW MEXICO
+        certDate: 2015-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.71173299999998
+        - 32.349838000000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000606.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000606.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000606
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; reassigned by exact name, NRHP point 278m offset; footprint includes wings beyond
+          T core
+        chosen:
+          gers: 65a2fb11-1b8f-41f2-8b58-1daaba07987e
+          version: 5
+          score: 25.0
+          distM: 278.0
+          areaM2: 2421.7
+          height: 6.586207866668701
+          name: Lordsburg High School
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - name-sim 1.00 'Lordsburg High School'
+          centroid: &id006
+          - -108.7148745
+          - 32.3498545
+        topCandidates:
+        - gers: 65a2fb11-1b8f-41f2-8b58-1daaba07987e
+          version: 5
+          score: 25.0
+          distM: 278.0
+          areaM2: 2421.7
+          height: 6.586207866668701
+          name: Lordsburg High School
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 7b22cf8c-72d6-416a-9d6f-80403adff5e3
+          version: 4
+          score: 0.0
+          distM: 296.5
+          areaM2: 285.8
+          height: 3.685558795928955
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.7120618
+          - 32.3468124
+        - gers: a2a00539-691c-4d21-9a63-1ea8a26d69e6
+          version: 4
+          score: 0.0
+          distM: 295.4
+          areaM2: 35.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.7118292
+          - 32.346851
+        - gers: 7622baa0-0945-4f03-9226-65e822d86f7b
+          version: 4
+          score: 0.0
+          distM: 290.1
+          areaM2: 197.1
+          height: 4.425388813018799
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.7109322
+          - 32.3469387
+        - gers: eec83caf-a3e6-4be7-8959-340520a99a32
+          version: 4
+          score: 0.0
+          distM: 291.6
+          areaM2: 103.6
+          height: 3.048093557357788
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.7125771
+          - 32.3469998
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Rear auditorium/wings remain disjoint slabs beyond T core
+        judgeRounds: 3
+  unmatched-73001141:
+    gersId: null
+    nrhpRefs:
+    - '73001141'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Hidalgo
+    countySlug: hidalgo
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001141'
+      name: Shakespeare Ghost Town
+      city: Lordsburg
+      county: Hidalgo
+      address: SW of Lordsburg, off NM 494
+      lon: -108.7367019670038
+      lat: 32.32831296467589
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001141'
+        name: Shakespeare Ghost Town
+        resourceType: district
+        address: SW of Lordsburg, off NM 494
+        city: Lordsburg
+        county: Hidalgo
+        state: NEW MEXICO
+        certDate: 1973-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -108.7367019670038
+        - 32.32831296467589
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001141.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001141.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001141
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  875d6250-fbff-4c7c-9b3e-01a5624ea4bd:
+    gersId: 875d6250-fbff-4c7c-9b3e-01a5624ea4bd
+    nrhpRefs:
+    - '87000897'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Hidalgo
+    countySlug: hidalgo
+    alsoInCounties: []
+    overture:
+    - gersId: 875d6250-fbff-4c7c-9b3e-01a5624ea4bd
+      version: 3
+    footprintProblem: merged
+    modelFile: 87000897/candidate.gltf
+    modelPath: models/new-mexico/hidalgo/87000897/candidate.gltf
+    bytes: 262628
+    sha256: 618f18defc190776e4d7eea4d66847b982b01c9796ba0ecda4f5fa5d833bda8d
+    web:
+    - ref: '87000897'
+      name: Hidalgo County Courthouse
+      city: Lordsburg
+      county: Hidalgo
+      address: 300 S. Shakespeare St.
+      lon: -108.70795518461539
+      lat: 32.348112376923076
+      gers: 875d6250-fbff-4c7c-9b3e-01a5624ea4bd
+      eave: 7.8
+      total: 8.4
+    anchor:
+      lon: -108.70795518461539
+      lat: 32.348112376923076
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000e000000de1d19ab4d2d5bc0268117c7922c404060c8ea564f2d5bc0b44f6caa932c4040668522dd4f2d5bc08c3853d7902c40408a8cb38e4f2d5bc07acd61ad902c4040a8469eda4f2d5bc081d888168f2c4040e9bf6268502d5bc0d43208628f2c4040ad8a7093512d5bc0bad51819892c4040c074fffd4e2d5bc020459db9872c4040314a86d24d2d5bc0a5e2b5018e2c4040845c4eae4e2d5bc00aa826778e2c4040a891f1834e2d5bc099767b5a8f2c404025cade524e2d5bc093437a408f2c40404f1b7a304e2d5bc0e62730f88f2c4040de1d19ab4d2d5bc0268117c7922c4040
+      bbox:
+      - -108.708104
+      - 32.347892
+      - -108.7078655
+      - 32.3482564
+    metadata:
+      nrhp:
+        ref: '87000897'
+        name: Hidalgo County Courthouse
+        resourceType: building
+        address: 300 S. Shakespeare St.
+        city: Lordsburg
+        county: Hidalgo
+        state: NEW MEXICO
+        certDate: 1987-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.70796806999999
+        - 32.347978832000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000897.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000897.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000897
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 875d6250-fbff-4c7c-9b3e-01a5624ea4bd
+          version: 3
+          score: 109.5
+          distM: 0.0
+          areaM2: 479.9
+          height: 6.8232269287109375
+          name: Hidalgo County Courthouse Historic Site
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.78 'Hidalgo County Courthouse Historic Site'
+          centroid: &id009
+          - -108.7079744
+          - 32.3480588
+        topCandidates:
+        - gers: 875d6250-fbff-4c7c-9b3e-01a5624ea4bd
+          version: 3
+          score: 109.5
+          distM: 0.0
+          areaM2: 479.9
+          height: 6.8232269287109375
+          name: Hidalgo County Courthouse Historic Site
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: bee8cf0b-428f-42c6-b4bc-f3ef55e818a8
+          version: 3
+          score: 25.4
+          distM: 14.6
+          areaM2: 649.6
+          height: 5.167971134185791
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.6m
+          centroid:
+          - -108.7077722
+          - 32.3478491
+        - gers: a501f774-fc53-4080-9977-0e215d22fd05
+          version: 3
+          score: 20.3
+          distM: 19.7
+          areaM2: 279.4
+          height: 4.864415645599365
+          name: Lordsburg-Hidalgo Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.7m
+          centroid:
+          - -108.70768
+          - 32.3481192
+        - gers: a9b02bfd-db33-4ac1-a079-bdcd56759619
+          version: 1
+          score: 10.5
+          distM: 29.5
+          areaM2: 5.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.7076592
+          - 32.3480282
+        - gers: 0a7518ae-6178-43af-86ac-e6a63db8c667
+          version: 4
+          score: 0.0
+          distM: 293.0
+          areaM2: 193.5
+          height: 3.7649343013763428
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.7079251
+          - 32.3449616
+      review:
+        sculptorAgent: 15cf118c-2399-4971-a84a-f09f8c7a614b
+        judgeAgent: c53bdb1c-4caf-42f4-aaa5-430c03bf9b9b
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Pressed-metal cresting reads as a row of spikes and floral medallions do not read
+        judgeRounds: 2

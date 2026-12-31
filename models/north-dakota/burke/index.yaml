@@ -1,0 +1,697 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Burke
+countySlug: burke
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -102.56718152765437
+- 48.791820334995144
+- -102.23492098434555
+- 49.00631649900496
+counts:
+  entries: 4
+  finished: 3
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 3
+models:
+  bdfaa3f5-dbbb-4f80-86d8-11eda8d75570:
+    gersId: bdfaa3f5-dbbb-4f80-86d8-11eda8d75570
+    nrhpRefs:
+    - 07000841
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Centred gables, porch and
+      art-glass improved, but merged 342 m2 footprint (house+porch+garage vs 34x32 ft plan) with unverified anchor
+      fails footprint fit.
+    heldRefs:
+    - 07000841
+    county: Burke
+    countySlug: burke
+    alsoInCounties: []
+    modelFile: 07000841/candidate.gltf
+    modelPath: models/north-dakota/burke/07000841/candidate.gltf
+    bytes: 121058
+    sha256: 1ab17746d341c4d4bd9b742c3d52045299db039a258685fe20289c2c7c4f0555
+    web:
+    - ref: 07000841
+      name: Metzger, William E., House
+      city: Portal
+      county: Burke
+      address: 112 Makee St.
+      lon: -102.55359617500001
+      lat: 48.997347125
+      gers: bdfaa3f5-dbbb-4f80-86d8-11eda8d75570
+      eave: 6.8
+      total: 10.6
+    anchor:
+      lon: -102.55359617500001
+      lat: 48.997347125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000001c881ba66ca359c0cc834fceab7f484069f118d46da359c0500c7f3caa7f484003f85dc76ea359c0ea6ee877ab7f4840df1b430070a359c08b3ed5d7a97f48405036e50a6fa359c0339de799a87f484056ab652170a359c039d62027a77f4840631a3c026ea359c005b52968a47f48403518d9846aa359c0d923d40ca97f48401c881ba66ca359c0cc834fceab7f4840
+      bbox:
+      - -102.5537189
+      - 48.9972048
+      - -102.5533764
+      - 48.9974306
+    metadata:
+      nrhp:
+        ref: 07000841
+        name: Metzger, William E., House
+        resourceType: building
+        address: 112 Makee St.
+        city: Portal
+        county: Burke
+        state: NORTH DAKOTA
+        certDate: 2007-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.55350999999996
+        - 48.99727000000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000841.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000841.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000841
+        photosDigitized: true
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: point-in-footprint but merged/oversize; Queen Anne plan 34x32ft, NW porch, SE two-story bay located
+          within NE portion of polygon
+        chosen:
+          gers: bdfaa3f5-dbbb-4f80-86d8-11eda8d75570
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 341.9
+          height: null
+          floors: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -102.5535609
+          - 48.9973257
+        topCandidates:
+        - gers: bdfaa3f5-dbbb-4f80-86d8-11eda8d75570
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 341.9
+          height: null
+          floors: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8fefe9f4-02aa-4adb-ad80-222b122ef354
+          version: 1
+          score: 17.8
+          distM: 22.2
+          areaM2: 23.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -102.5536486
+          - 48.9974777
+        - gers: 40d6b369-de2b-4c6f-b763-9abd9456bdca
+          version: 3
+          score: 5.6
+          distM: 34.4
+          areaM2: 132.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.5530667
+          - 48.9970505
+        - gers: ee2c9bff-86f9-4c38-bd3a-cc8f47b5fa09
+          version: 3
+          score: 0.9
+          distM: 39.1
+          areaM2: 131.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.5540817
+          - 48.9971138
+        - gers: 6655b25f-ec70-4942-98b0-d373a17bd6ce
+          version: 3
+          score: 0.0
+          distM: 292.4
+          areaM2: 200.5
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.5557819
+          - 48.9949914
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 2.5
+        largestDiscrepancy: Centred gables, porch and art-glass improved, but merged 342 m2 footprint (house+porch+garage
+          vs 34x32 ft plan) with unverified anchor fails footprint fit.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: bdfaa3f5-dbbb-4f80-86d8-11eda8d75570
+      version: 1
+  e67d877c-3a69-434f-9442-bddada7ca73b:
+    gersId: e67d877c-3a69-434f-9442-bddada7ca73b
+    nrhpRefs:
+    - '100001952'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Burke
+    countySlug: burke
+    alsoInCounties: []
+    modelFile: 100001952/candidate.gltf
+    modelPath: models/north-dakota/burke/100001952/candidate.gltf
+    bytes: 169099
+    sha256: f9896de8807d0c77b1fc9c746dd7b11095bcfe4bcb36f4a0a60d0527263e6357
+    web:
+    - ref: '100001952'
+      name: Burke County World War Memorial Hall
+      city: Flaxton
+      county: Burke
+      address: 101 1st St.
+      lon: -102.392789025
+      lat: 48.899556175
+      gers: e67d877c-3a69-434f-9442-bddada7ca73b
+      eave: 8.6
+      total: 9.4
+    anchor:
+      lon: -102.392789025
+      lat: 48.899556175
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001f20a9cf1f9959c0990f087426734840c5e57805229959c097d5856929734840ecdcb419279959c065daa3dc227348407cb779e3249959c0d2544fe61f7348401f20a9cf1f9959c0990f087426734840
+      bbox:
+      - -102.3930115
+      - 48.899411
+      - -102.3925666
+      - 48.8997013
+    metadata:
+      nrhp:
+        ref: '100001952'
+        name: Burke County World War Memorial Hall
+        resourceType: building
+        address: 101 1st St.
+        city: Flaxton
+        county: Burke
+        state: NORTH DAKOTA
+        certDate: 2018-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.39290100399995
+        - 48.899529950000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001952.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001952.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001952
+        photosDigitized: false
+        photosNote: Photos PDF not digitized (PNG placeholder returned 2026-12-30); Text PDF figures used where
+          present
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint, plan 31.7x14.0m in frame vs nomination 50x100ft, SW front on First
+          St'
+        chosen:
+          gers: e67d877c-3a69-434f-9442-bddada7ca73b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 448.7
+          height: 6.209531307220459
+          floors: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -102.392789
+          - 48.8995562
+        topCandidates:
+        - gers: e67d877c-3a69-434f-9442-bddada7ca73b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 448.7
+          height: 6.209531307220459
+          floors: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 60071031-c7bc-4684-b6a7-ed5ac1b79e28
+          version: 4
+          score: 14.6
+          distM: 25.4
+          areaM2: 206.1
+          height: 5.487203121185303
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3931839
+          - 48.8997289
+        - gers: 1fcd941a-feee-4d8e-86ef-d2a79274affe
+          version: 4
+          score: 11.5
+          distM: 28.5
+          areaM2: 120.4
+          height: 3.882503032684326
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3929986
+          - 48.8998504
+        - gers: 993ef2c5-168a-4a9e-95b4-2eb0437f14cf
+          version: 4
+          score: 0.0
+          distM: 296.8
+          areaM2: 185.1
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.392025
+          - 48.8968414
+        - gers: 4c6fb953-f8c4-4bc5-90ca-e77729144389
+          version: 4
+          score: 0.0
+          distM: 275.2
+          areaM2: 11.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.391618
+          - 48.8971862
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 4
+          openings_bays: 3.5
+          features: 3
+          materials_color: 3
+          footprint_fit: 4.5
+        largestDiscrepancy: Art Deco stepped parapet, limestone geometric pilaster detail and entry inscription/architrave
+          are only weakly readable; brick renders tan.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: e67d877c-3a69-434f-9442-bddada7ca73b
+      version: 4
+  edfab2be-64b6-4f9e-9345-c9194479face:
+    gersId: edfab2be-64b6-4f9e-9345-c9194479face
+    nrhpRefs:
+    - '85002979'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Burke
+    countySlug: burke
+    alsoInCounties: []
+    modelFile: 85002979/candidate.gltf
+    modelPath: models/north-dakota/burke/85002979/candidate.gltf
+    bytes: 194973
+    sha256: 5afcf4f39f9f92c00ab8858b012c18699716b3bf17283564b8ada5710ae13ab8
+    web:
+    - ref: '85002979'
+      name: Burke County Courthouse
+      city: Bowbells
+      county: Burke
+      address: Main St.
+      lon: -102.2487416
+      lat: 48.800852963636366
+      gers: edfab2be-64b6-4f9e-9345-c9194479face
+      eave: 10.4
+      total: 11.0
+    anchor:
+      lon: -102.2487416
+      lat: 48.800852963636366
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c000000d06c0d5be98f59c0a49fba0386664840b164332ceb8f59c069d5f89683664840882aa160eb8f59c01633c2db83664840db9b29beeb8f59c0c23467d883664840588c5f1dec8f59c06374e55883664840d47c957cec8f59c099733ada82664840349cd77dec8f59c02371ea5e826648405dd66949ec8f59c00bd3f71a826648401b82e332ee8f59c024d97e8d7f66484058a60469eb8f59c08b68e0ec7b664840d7f09991e68f59c00b2f1c6382664840d06c0d5be98f59c0a49fba0386664840
+      bbox:
+      - -102.2489135
+      - 48.8006569
+      - -102.2484478
+      - 48.8009648
+    metadata:
+      nrhp:
+        ref: '85002979'
+        name: Burke County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Bowbells
+        county: Burke
+        state: NORTH DAKOTA
+        certDate: 1985-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.24859251199996
+        - 48.80086683400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002979.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002979.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002979
+        photosDigitized: true
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint; rotated plan 31x17.5m + NW entry bay matches photo from NW, Main
+          St front NW'
+        chosen:
+          gers: edfab2be-64b6-4f9e-9345-c9194479face
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 557.6
+          height: null
+          floors: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -102.2486833
+          - 48.8008127
+        topCandidates:
+        - gers: edfab2be-64b6-4f9e-9345-c9194479face
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 557.6
+          height: null
+          floors: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 6dcb6d25-6f5f-4a01-b9c3-8b60c21f2801
+          version: 2
+          score: 0.0
+          distM: 124.9
+          areaM2: 124.4
+          height: 2.8387715816497803
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2493511
+          - 48.7997771
+        - gers: bbf437ca-8c3f-496d-8dac-d544db393fa5
+          version: 2
+          score: 0.0
+          distM: 112.2
+          areaM2: 163.1
+          height: 3.8009347915649414
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2481843
+          - 48.799804
+        - gers: 573594b5-4d30-4d87-9534-e317cd2f2d77
+          version: 4
+          score: 0.0
+          distM: 112.9
+          areaM2: 46.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2485475
+          - 48.799815
+        - gers: 0b020563-78f3-4848-a309-d09dcd20cdd1
+          version: 4
+          score: 0.0
+          distM: 113.3
+          areaM2: 36.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2487603
+          - 48.7998246
+      review:
+        verdict: PASS
+        mean: 3.8
+        scores:
+          massing_roof: 4
+          openings_bays: 4
+          features: 3.5
+          materials_color: 3
+          footprint_fit: 4.5
+        largestDiscrepancy: Brick renders tan and stone banding/cornice detail is thin vs the NW photo, though the
+          three-bays-each-side rhythm and tall centre window over entry are correct.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: edfab2be-64b6-4f9e-9345-c9194479face
+      version: 1
+  f7df6ec3-4ced-4f00-a65b-b077cdc02f9d:
+    gersId: f7df6ec3-4ced-4f00-a65b-b077cdc02f9d
+    nrhpRefs:
+    - '96001067'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Burke
+    countySlug: burke
+    alsoInCounties: []
+    modelFile: 96001067/candidate.gltf
+    modelPath: models/north-dakota/burke/96001067/candidate.gltf
+    bytes: 87857
+    sha256: f2970e7ce921e7bc59fec5f68c2f30f843e11790a1c14e4506bd5238b4ac19d4
+    web:
+    - ref: '96001067'
+      name: Portal State Bank
+      city: Portal
+      county: Burke
+      address: 19 Main St.
+      lon: -102.54887775
+      lat: 48.9960887
+      gers: f7df6ec3-4ced-4f00-a65b-b077cdc02f9d
+      eave: 5.4
+      total: 7.6
+    anchor:
+      lon: -102.54887775
+      lat: 48.9960887
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e349777c20a359c0d7b738cf7d7f4840d285fd431fa359c0a128756e7f7f48406096d12321a359c070b20ddc817f4840715a4b5c22a359c0a741d13c807f4840e349777c20a359c0d7b738cf7d7f4840
+      bbox:
+      - -102.5489722
+      - 48.9960269
+      - -102.5487833
+      - 48.9961505
+    metadata:
+      nrhp:
+        ref: '96001067'
+        name: Portal State Bank
+        resourceType: building
+        address: 19 Main St.
+        city: Portal
+        county: Burke
+        state: NORTH DAKOTA
+        certDate: 1996-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.54878880199999
+        - 48.996017616000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001067.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001067.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001067
+        photosDigitized: true
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain by form/position: nearest rectangular 7.8x11.8m footprint, front SE per nomination; irregular
+          pentagon NW rejected as neighbouring commercial building, margin noted'
+        chosen:
+          gers: f7df6ec3-4ced-4f00-a65b-b077cdc02f9d
+          version: 3
+          score: 35.7
+          distM: 4.3
+          areaM2: 91.1
+          height: null
+          floors: null
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 4.3m
+          centroid: &id012
+          - -102.5488777
+          - 48.9960887
+        topCandidates:
+        - gers: f7df6ec3-4ced-4f00-a65b-b077cdc02f9d
+          version: 3
+          score: 35.7
+          distM: 4.3
+          areaM2: 91.1
+          height: null
+          floors: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 08f7afca-6ae2-4de3-af7b-be5b6fe5d0ed
+          version: 3
+          score: 33.4
+          distM: 6.6
+          areaM2: 106.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.6m
+          centroid:
+          - -102.5488346
+          - 48.9961497
+        - gers: ea6d2a54-0c3e-4faa-bbc3-1e3e6482ffd1
+          version: 3
+          score: 20.5
+          distM: 19.5
+          areaM2: 349.5
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.5m
+          centroid:
+          - -102.548515
+          - 48.9958072
+        - gers: 7cf0d039-e36a-4a98-9556-a52bd65a910d
+          version: 3
+          score: 16.6
+          distM: 23.4
+          areaM2: 810.5
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.4m
+          centroid:
+          - -102.5481898
+          - 48.9959255
+        - gers: eeddddfb-379a-4dd6-8e25-e151f5265bdf
+          version: 3
+          score: 13.4
+          distM: 26.6
+          areaM2: 699.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.5486041
+          - 48.9963987
+      review:
+        verdict: PASS
+        mean: 3.8
+        scores:
+          massing_roof: 3.5
+          openings_bays: 4
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.5
+        largestDiscrepancy: Full-width pediment is flattened/stepped rather than a clear triangular pediment on
+          three Ionic columns, and acroteria/frieze detail is token.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: f7df6ec3-4ced-4f00-a65b-b077cdc02f9d
+      version: 3

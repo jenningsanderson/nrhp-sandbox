@@ -1,0 +1,312 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Golden Valley
+countySlug: golden_valley
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -104.0175149382253
+- 46.90433314299516
+- -103.82598182077464
+- 46.926583879004944
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-82001313:
+    gersId: null
+    nrhpRefs:
+    - '82001313'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'demolished/delisted: NPS Weekly List 2023-11-17 REMOVED 2023-11-15 (status Removed in census);
+      no extant building to model, nearby rotated rectangles are not the school'
+    heldRefs: []
+    county: Golden Valley
+    countySlug: golden_valley
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82001313'
+      name: Sentinel Butte Public School
+      city: Sentinel Butte
+      county: Golden Valley
+      address: Byron St.
+      lon: -103.83913277599999
+      lat: 46.917537380000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82001313'
+        name: Sentinel Butte Public School
+        resourceType: building
+        address: Byron St.
+        city: Sentinel Butte
+        county: Golden Valley
+        state: NORTH DAKOTA
+        certDate: 1982-10-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.83913277599999
+        - 46.917537380000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001313.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001313.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001313
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier building
+        chosen: null
+        topCandidates:
+        - gers: bb4b2535-fd79-4e3b-b2f5-df53dfb56442
+          version: 3
+          score: 29.4
+          distM: 10.6
+          areaM2: 446.4
+          height: 3.749932050704956
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.6m
+          centroid:
+          - -103.8391623
+          - 46.917352
+        - gers: a0ef8d60-5ff6-4aa3-bbcc-88298803fd9b
+          version: 3
+          score: 13.5
+          distM: 26.5
+          areaM2: 562.2
+          height: 5.348565578460693
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8386441
+          - 46.9175914
+        - gers: d2a1abce-2970-44e2-9f92-89d7254677a1
+          version: 3
+          score: 6.0
+          distM: 34.0
+          areaM2: 319.6
+          height: 4.822449684143066
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8394359
+          - 46.9178428
+        - gers: 00b6fdc3-5058-4827-add6-9d1508a4a492
+          version: 1
+          score: 0.0
+          distM: 290.0
+          areaM2: 19.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.8371324
+          - 46.9152885
+        - gers: 4dd11828-ce07-401c-a769-1753b8c914d5
+          version: 3
+          score: 0.0
+          distM: 276.3
+          areaM2: 124.2
+          height: 4.0332865715026855
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8373093
+          - 46.9153046
+  72a29425-1012-42a2-ad51-c10564e41d5d:
+    gersId: 72a29425-1012-42a2-ad51-c10564e41d5d
+    nrhpRefs:
+    - '85002983'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted; Historic composition now
+      at documented 43x76ft inside merged 639m2 footprint, but broken-pediment/Palladian entry still not readable
+      and brick renders pale beige vs dark brick/white bands.
+    heldRefs:
+    - '85002983'
+    county: Golden Valley
+    countySlug: golden_valley
+    alsoInCounties: []
+    modelFile: 85002983/candidate.gltf
+    modelPath: models/north-dakota/golden_valley/85002983/candidate.gltf
+    bytes: 290033
+    sha256: f757400246299b5d8af864fd19c13ca6ee45f942c1e6670255f147306a07ae92
+    web:
+    - ref: '85002983'
+      name: Golden Valley County Courthouse
+      city: Beach
+      county: Golden Valley
+      address: First Ave. SE
+      lon: -104.00443505999999
+      lat: 46.91344058
+      gers: 72a29425-1012-42a2-ad51-c10564e41d5d
+      eave: 10.6
+      total: 13.4
+    anchor:
+      lon: -104.00443505999999
+      lat: 46.91344058
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000e15dd32849005ac0187ecbf7e7744740cf3a996e48005ac01e83baede77447409983fb5c48005ac064575a46ea7447405e995c3148005ac0a618d643ea7447401821e12046005ac04de77926ea74474041727cfe45005ac03365f1acee7447403403a61d48005ac08c964dcaee7447406487421548005ac0a348ade6ef74474021b7baf74b005ac002ad0a1ef0744740fd9820344c005ac054686a23e8744740e15dd32849005ac0187ecbf7e7744740
+      bbox:
+      - -104.0046511
+      - 46.9133279
+      - -104.0042721
+      - 46.9135778
+    metadata:
+      nrhp:
+        ref: '85002983'
+        name: Golden Valley County Courthouse
+        resourceType: building
+        address: First Ave. SE
+        city: Beach
+        county: Golden Valley
+        state: NORTH DAKOTA
+        certDate: 1985-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.00436398299996
+        - 46.91337964200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002983.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002983.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002983
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: building certain by name-similarity (Golden Valley County Building) + 2.0m, score 56.3; footprint
+          expanded/merged east lobe
+        chosen:
+          gers: 72a29425-1012-42a2-ad51-c10564e41d5d
+          version: 1
+          score: 56.3
+          distM: 2.0
+          areaM2: 639.0
+          height: null
+          name: Golden Valley County Building
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 2.0m
+          - name-sim 0.73 'Golden Valley County Building'
+          centroid: &id003
+          - -104.0044822
+          - 46.9134566
+        topCandidates:
+        - gers: 72a29425-1012-42a2-ad51-c10564e41d5d
+          version: 1
+          score: 56.3
+          distM: 2.0
+          areaM2: 639.0
+          height: null
+          name: Golden Valley County Building
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 4479e44b-b586-4daf-ab54-48e1d8926bba
+          version: 2
+          score: 20.7
+          distM: 52.7
+          areaM2: 1025.2
+          height: 3.921271562576294
+          name: Golden Valley County Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.83 'Golden Valley County Museum'
+          centroid:
+          - -104.0053035
+          - 46.9131161
+        - gers: 5ff90c20-6a11-4376-90b5-47596377f7a7
+          version: 2
+          score: 18.6
+          distM: 140.1
+          areaM2: 745.9
+          height: 4.213871002197266
+          name: Golden Valley County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.75 'Golden Valley County Library'
+          centroid:
+          - -104.0058985
+          - 46.9143581
+        - gers: 97177292-daab-45c2-9a63-97cbdd4743ed
+          version: 4
+          score: 12.6
+          distM: 27.4
+          areaM2: 43.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.0040667
+          - 46.9131757
+        - gers: 6d5e9f1a-fde4-48f0-82ff-7997b1003a48
+          version: 4
+          score: 11.6
+          distM: 28.4
+          areaM2: 69.7
+          height: 2.507817029953003
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.0040214
+          - 46.9135791
+      evidence: Nomination description + Photos (from northwest, 1984) read/viewed
+      review:
+        verdict: HELD
+        mean: 2.7
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 2.5
+          materials_color: 2.5
+          footprint_fit: 2.5
+        largestDiscrepancy: Historic composition now at documented 43x76ft inside merged 639m2 footprint, but broken-pediment/Palladian
+          entry still not readable and brick renders pale beige vs dark brick/white bands.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 72a29425-1012-42a2-ad51-c10564e41d5d
+      version: 1
