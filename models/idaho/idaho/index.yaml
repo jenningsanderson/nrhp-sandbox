@@ -1,0 +1,4457 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Idaho
+countySlug: idaho
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -116.404322
+- 45.204275
+- -114.705658
+- 46.21479
+counts:
+  entries: 41
+  finished: 4
+  held: 10
+  queued: 0
+  unmatched: 27
+  publishableRefs: 4
+models:
+  9de383c1-804a-4be6-9957-5d9af4ed3181:
+    gersId: 9de383c1-804a-4be6-9957-5d9af4ed3181
+    nrhpRefs:
+    - 00000792
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 00000792
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 9de383c1-804a-4be6-9957-5d9af4ed3181
+      version: 4
+    footprintProblem: too-small
+    modelFile: 00000792/candidate.gltf
+    modelPath: models/idaho/idaho/00000792/candidate.gltf
+    bytes: 152991
+    sha256: 9308848143edcdee1f50e13c7eee66fa998ed3dc88dcb01d7c715f517c347b7b
+    web:
+    - ref: 00000792
+      name: Gold Point Mill
+      city: Elk City
+      county: Idaho
+      address: Forest Service Rd. 222
+      lon: -115.3935828
+      lat: 45.7820809
+      gers: 9de383c1-804a-4be6-9957-5d9af4ed3181
+      eave: 6.8
+      total: 10.0
+    anchor:
+      lon: -115.3935828
+      lat: 45.7820809
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000995a006432d95cc01c2d62331be446406bf9dc642fd95cc0828879fb18e44640b9c7d2872ed95cc06926ce401be44640e728f68631d95cc003cbb6781de44640995a006432d95cc01c2d62331be44640
+      bbox:
+      - -115.3937006
+      - 45.7820124
+      - -115.393465
+      - 45.7821494
+    metadata:
+      nrhp:
+        ref: 00000792
+        name: Gold Point Mill
+        resourceType: building
+        address: Forest Service Rd. 222
+        city: Elk City
+        county: Idaho
+        state: IDAHO
+        certDate: 2000-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.39350255499994
+        - 45.78204140300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000792.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000792.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000792
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9de383c1-804a-4be6-9957-5d9af4ed3181
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 139.4
+          height: 1.449181318283081
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -115.3935828
+          - 45.7820809
+        topCandidates:
+        - gers: 9de383c1-804a-4be6-9957-5d9af4ed3181
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 139.4
+          height: 1.449181318283081
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d61198bb-7581-4c21-a3b7-2013a48def81
+          version: 4
+          score: 0.0
+          distM: 126.4
+          areaM2: 21.1
+          height: 3.1979591846466064
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.3929574
+          - 45.7831464
+        - gers: 52168360-981f-4fdd-a795-38c0a4c52080
+          version: 4
+          score: 0.0
+          distM: 136.6
+          areaM2: 93.1
+          height: 1.4114655256271362
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.3927195
+          - 45.7832421
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Slanting ore bin on heavy timbers does not read and the west end still stands on tall stilts;
+          outline is shorter than the documented 75 ft mill.
+        judgeRounds: 2
+  unmatched-01000536:
+    gersId: null
+    nrhpRefs:
+    - '01000536'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01000536'
+      name: Elk City Wagon Road-Vicory Gulch--Smith Grade Segment
+      city: Elk City
+      county: Idaho
+      address: Nez Perce National Forest
+      lon: -115.61688171499998
+      lat: 45.862907043000064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '01000536'
+        name: Elk City Wagon Road-Vicory Gulch--Smith Grade Segment
+        resourceType: site
+        address: Nez Perce National Forest
+        city: Elk City
+        county: Idaho
+        state: IDAHO
+        certDate: 2001-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.61688171499998
+        - 45.862907043000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000536.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000536.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000536
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  3e487e4b-bdd0-40ec-97a8-e4e83f4bb685:
+    gersId: 3e487e4b-bdd0-40ec-97a8-e4e83f4bb685
+    nrhpRefs:
+    - 01000979
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 3e487e4b-bdd0-40ec-97a8-e4e83f4bb685
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 01000979/candidate.gltf
+    modelPath: models/idaho/idaho/01000979/candidate.gltf
+    bytes: 260481
+    sha256: 4ba05f37f4e7bc1832c0a7ce46cdf39099b1b43370f0a35f013059c655bc0fdf
+    web:
+    - ref: 01000979
+      name: Riggins Motel
+      city: Riggins
+      county: Idaho
+      address: 615 S ID 95
+      lon: -116.318121425
+      lat: 45.4180395
+      gers: 3e487e4b-bdd0-40ec-97a8-e4e83f4bb685
+      eave: 3.1
+      total: 5.9
+    anchor:
+      lon: -116.318121425
+      lat: 45.4180395
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008a085adc5a145dc04647cdb282b546402a841fe65c145dc0c30655b483b54640a78b5e575d145dc064a82ff081b54640d16f044e5b145dc0e8e8a7ee80b546408a085adc5a145dc04647cdb282b54640
+      bbox:
+      - -116.3181971
+      - 45.4179972
+      - -116.3180457
+      - 45.4180818
+    metadata:
+      nrhp:
+        ref: 01000979
+        name: Riggins Motel
+        resourceType: building
+        address: 615 S ID 95
+        city: Riggins
+        county: Idaho
+        state: IDAHO
+        certDate: 2001-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -116.31808753399997
+        - 45.41801558900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000979.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000979.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000979
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3e487e4b-bdd0-40ec-97a8-e4e83f4bb685
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 65.1
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -116.3181214
+          - 45.4180395
+        topCandidates:
+        - gers: 3e487e4b-bdd0-40ec-97a8-e4e83f4bb685
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 65.1
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 3aaae82a-8edd-49a0-90f0-361e7ae3427b
+          version: 1
+          score: 33.1
+          distM: 6.9
+          areaM2: 145.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.9m
+          centroid:
+          - -116.3181015
+          - 45.4181281
+        - gers: 2649c50c-af5b-4a10-a94c-ba323e95cf30
+          version: 1
+          score: 29.0
+          distM: 11.0
+          areaM2: 154.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.0m
+          centroid:
+          - -116.3181104
+          - 45.4178338
+        - gers: 79c50b50-e68b-46aa-867e-23571ce8647c
+          version: 1
+          score: 17.2
+          distM: 260.3
+          areaM2: 533.4
+          height: null
+          name: Riggins One Stop
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.69 'Riggins One Stop'
+          centroid:
+          - -116.3200342
+          - 45.4159663
+        - gers: 81a29ff6-b072-4060-8e87-3eee5153a90a
+          version: 1
+          score: 17.2
+          distM: 255.7
+          areaM2: 132.5
+          height: null
+          name: Riggins Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.69 'Riggins Post Office'
+          centroid:
+          - -116.3160718
+          - 45.4199053
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Exposed-rafter/verge detail renders as stray blocks on the roof slopes, though cottage identity
+          and four-light casements now read.
+        judgeRounds: 2
+  7f48ad97-2256-46be-a847-333b4bf692b9:
+    gersId: 7f48ad97-2256-46be-a847-333b4bf692b9
+    nrhpRefs:
+    - '03001366'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '03001366'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 7f48ad97-2256-46be-a847-333b4bf692b9
+      version: 4
+    footprintProblem: too-big
+    modelFile: 03001366/candidate.gltf
+    modelPath: models/idaho/idaho/03001366/candidate.gltf
+    bytes: 376327
+    sha256: 7bb5932c5147a3cdee4ebaa5d67f6a2fd3ff3eca0c51c416d2c263e3007f7031
+    web:
+    - ref: '03001366'
+      name: Baker, James V. and Sophia, House
+      city: Cottonwood
+      county: Idaho
+      address: 204 Broadway St.
+      lon: -116.3511891125
+      lat: 46.047392275
+      gers: 7f48ad97-2256-46be-a847-333b4bf692b9
+      eave: 6.4
+      total: 10.4
+    anchor:
+      lon: -116.3511891125
+      lat: 46.047392275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000016bab7c777165dc039e16fc50f064740395fecbd78165dc0d415c7dc10064740f28414f277165dc0f1283a371206474062bebc007b165dc00deebdae150647408b20297d7c165dc061b0d128130647409245f5317a165dc0c27cc38e100647406836d9507b165dc0f9af62a70e06474003d3c49679165dc0e2e995b20c06474016bab7c777165dc039e16fc50f064740
+      bbox:
+      - -116.3513482
+      - 46.0472625
+      - -116.3510608
+      - 46.0475367
+    metadata:
+      nrhp:
+        ref: '03001366'
+        name: Baker, James V. and Sophia, House
+        resourceType: building
+        address: 204 Broadway St.
+        city: Cottonwood
+        county: Idaho
+        state: IDAHO
+        certDate: 2004-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.35122867099994
+        - 46.04745050100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001366.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001366.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001366
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7f48ad97-2256-46be-a847-333b4bf692b9
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 321.7
+          height: 6.285436630249023
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -116.351195
+          - 46.0474034
+        topCandidates:
+        - gers: 7f48ad97-2256-46be-a847-333b4bf692b9
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 321.7
+          height: 6.285436630249023
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 3f42fd87-b27b-4fb4-85eb-586183c9f14b
+          version: 4
+          score: 19.7
+          distM: 20.3
+          areaM2: 140.6
+          height: 5.966057777404785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -116.3509361
+          - 46.047332
+        - gers: 79f57aed-55e7-47f5-8f1a-8e1ef5fc5f8b
+          version: 4
+          score: 11.8
+          distM: 28.2
+          areaM2: 238.0
+          height: 5.435564994812012
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3515026
+          - 46.047181
+        - gers: fc34ff47-5075-4701-bdca-a4be2b9ad3d4
+          version: 4
+          score: 2.1
+          distM: 37.9
+          areaM2: 144.3
+          height: 4.061054229736328
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3512674
+          - 46.0470312
+        - gers: c2a79aa8-2f14-4750-a137-f137bb8b8b58
+          version: 4
+          score: 0.0
+          distM: 381.6
+          areaM2: 468.3
+          height: 4.338740348815918
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3473652
+          - 46.0450165
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        - 2.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Recent garage still reads detached with grid doors and both wall stories are too dark against
+          photos; garage-inclusive outline caps footprint fit.
+        judgeRounds: 2
+  unmatched-03001388:
+    gersId: null
+    nrhpRefs:
+    - 03001388
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 03001388
+      name: Chamberlain Ranger Station Historic District
+      city: Payette National Forest
+      county: Idaho
+      address: Frank Church-River of No Return Wilderness
+      lon: -115.19964997059643
+      lat: 45.376159633411206
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 03001388
+        name: Chamberlain Ranger Station Historic District
+        resourceType: district
+        address: Frank Church-River of No Return Wilderness
+        city: Payette National Forest
+        county: Idaho
+        state: IDAHO
+        certDate: 2004-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -115.19964997059643
+        - 45.376159633411206
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001388.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001388.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001388
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: d9628e23-2afe-4319-9a61-ad5bfea94687
+          version: 4
+          score: 30.0
+          distM: 99.2
+          areaM2: 33.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.1988265
+          - 45.3754295
+      review: null
+  ae942eaf-50b5-4952-9b4c-ff6193489849:
+    gersId: ae942eaf-50b5-4952-9b4c-ff6193489849
+    nrhpRefs:
+    - '05000337'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: ae942eaf-50b5-4952-9b4c-ff6193489849
+      version: 2
+    footprintProblem: none
+    modelFile: 05000337/candidate.gltf
+    modelPath: models/idaho/idaho/05000337/candidate.gltf
+    bytes: 274719
+    sha256: 3ec7e317055b2970f1fdb6209cfe41b2826855894e20684e338cc8f28b2f53a2
+    web:
+    - ref: '05000337'
+      name: Foskett, Dr. Wilson, Home and Drugstore
+      city: White Bird
+      county: Idaho
+      address: West side of River Rd.
+      lon: -116.30094604444444
+      lat: 45.762004822222224
+      gers: ae942eaf-50b5-4952-9b4c-ff6193489849
+      eave: 4.4
+      total: 8.8
+    anchor:
+      lon: -116.30094604444444
+      lat: 45.762004822222224
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a000000eb3bbf2841135dc03575c35b8ce1464037fe446543135dc07cd9d1938de14640b9910dff44135dc0f6f301dc87e146409c1fda2244135dc0d3ef0c6487e14640b4da0dec42135dc062c499ba86e146404927b79242135dc0ba6587f887e14640d20d5e0542135dc043ed6de987e14640731fca6141135dc0e9c946318ae14640f614efb641135dc078b240608ae14640eb3bbf2841135dc03575c35b8ce14640
+      bbox:
+      - -116.3010862
+      - 45.7619241
+      - -116.300852
+      - 45.7621331
+    metadata:
+      nrhp:
+        ref: '05000337'
+        name: Foskett, Dr. Wilson, Home and Drugstore
+        resourceType: building
+        address: West side of River Rd.
+        city: White Bird
+        county: Idaho
+        state: IDAHO
+        certDate: 2005-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -116.30118163899999
+        - 45.76197488200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000337.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000337.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000337
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ae942eaf-50b5-4952-9b4c-ff6193489849
+          version: 2
+          score: 32.4
+          distM: 7.6
+          areaM2: 246.3
+          height: 4.2141008377075195
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 7.6m
+          centroid: &id012
+          - -116.3009652
+          - 45.7620268
+        topCandidates:
+        - gers: ae942eaf-50b5-4952-9b4c-ff6193489849
+          version: 2
+          score: 32.4
+          distM: 7.6
+          areaM2: 246.3
+          height: 4.2141008377075195
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 7652e3df-6086-4c62-b077-a9d4deaca4a6
+          version: 4
+          score: 30.7
+          distM: 9.3
+          areaM2: 57.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.3m
+          centroid:
+          - -116.3012787
+          - 45.7618486
+        - gers: 13d38303-b666-4113-a965-61e7f25c6f5f
+          version: 4
+          score: 30.0
+          distM: 10.0
+          areaM2: 31.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.0m
+          centroid:
+          - -116.3013365
+          - 45.7619735
+        - gers: d9b57bb3-8f8b-457d-a6f7-fd5b1ac172d6
+          version: 1
+          score: 28.8
+          distM: 11.2
+          areaM2: 182.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.2m
+          centroid:
+          - -116.3010324
+          - 45.7618536
+        - gers: b100e324-c5e5-448a-9b44-adba5c004b37
+          version: 2
+          score: 19.9
+          distM: 20.1
+          areaM2: 46.1
+          height: 3.3360636234283447
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.1m
+          centroid:
+          - -116.3010462
+          - 45.7621627
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Canopy and roofs are flat grey slabs without shake/corrugated texture, and knee braces remain
+          small stepped blocks against the photo braces.
+        judgeRounds: 3
+  unmatched-07000037:
+    gersId: null
+    nrhpRefs:
+    - '07000037'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07000037'
+      name: Campbell's Ferry
+      city: Riggins
+      county: Idaho
+      address: SE bank of Salmon River at Mile 148; Frank Church River of No Return Wilderness
+      lon: -115.33101992043545
+      lat: 45.487624867526534
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07000037'
+        name: Campbell's Ferry
+        resourceType: district
+        address: SE bank of Salmon River at Mile 148; Frank Church River of No Return Wilderness
+        city: Riggins
+        county: Idaho
+        state: IDAHO
+        certDate: 2007-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -115.33101992043545
+        - 45.487624867526534
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000037.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000037.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000037
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 516d25e0-7bc2-412e-9e45-19ee53063ed1
+          version: 4
+          score: 30.0
+          distM: 56.0
+          areaM2: 70.0
+          height: 2.3625621795654297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.3313035
+          - 45.4881515
+        - gers: 1ea5b5ad-b452-4fe0-a868-7aafaa060817
+          version: 4
+          score: 30.0
+          distM: 129.2
+          areaM2: 163.9
+          height: 4.135953426361084
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.3306827
+          - 45.4888524
+        - gers: 1acacea3-f801-4338-8c9e-c66e97b59e67
+          version: 4
+          score: 30.0
+          distM: 199.9
+          areaM2: 109.2
+          height: 3.9421849250793457
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.3324248
+          - 45.4892255
+      review: null
+  unmatched-07000544:
+    gersId: null
+    nrhpRefs:
+    - '07000544'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest 148m, 479.8m2 vs documented 38x48ft barn
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07000544'
+      name: Elfers, Jurden Henry, Barn and Field
+      city: Lucile
+      county: Idaho
+      address: John Day Creek
+      lon: -116.29206560529985
+      lat: 45.581598874364545
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07000544'
+        name: Elfers, Jurden Henry, Barn and Field
+        resourceType: building
+        address: John Day Creek
+        city: Lucile
+        county: Idaho
+        state: IDAHO
+        certDate: 2007-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.29206560529985
+        - 45.581598874364545
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000544.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000544.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000544
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 229714a5-e259-47ca-aa41-afc9f498fc21
+          version: 4
+          score: 10.2
+          distM: 148.2
+          areaM2: 479.8
+          height: 4.5847272872924805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.34 of footprint
+          centroid:
+          - -116.2928712
+          - 45.5829373
+        - gers: f1554025-a6c4-4558-9730-441fa7a2f1de
+          version: 4
+          score: 0.0
+          distM: 282.8
+          areaM2: 193.4
+          height: 3.799989938735962
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2956895
+          - 45.580881
+        - gers: ef54f3e1-2371-4b27-be7d-94f1d3d3be91
+          version: 4
+          score: 0.0
+          distM: 343.1
+          areaM2: 89.0
+          height: 3.215318202972412
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2880152
+          - 45.5829642
+        - gers: 708de57c-d8e1-4cbd-b04c-7c9e8579ef48
+          version: 4
+          score: 0.0
+          distM: 275.3
+          areaM2: 265.0
+          height: 2.776972532272339
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2891265
+          - 45.583176
+        - gers: 06cb7f64-edb2-4dc3-b3a3-9136ed8091cf
+          version: 4
+          score: 0.0
+          distM: 304.9
+          areaM2: 427.2
+          height: 5.982665538787842
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2886575
+          - 45.5832837
+      review: null
+  unmatched-100001053:
+    gersId: null
+    nrhpRefs:
+    - '100001053'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100001053'
+      name: Yawwinma Traditional Cultural Property
+      city: Riggins
+      county: Idaho
+      address: 143 Rapid River Rd.
+      lon: -116.36163075097309
+      lat: 45.37208099569887
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100001053'
+        name: Yawwinma Traditional Cultural Property
+        resourceType: site
+        address: 143 Rapid River Rd.
+        city: Riggins
+        county: Idaho
+        state: IDAHO
+        certDate: 2017-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -116.36163075097309
+        - 45.37208099569887
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001053.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001053.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001053
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: a89fd902-8ddf-4a49-9afc-60c0746d1492
+          version: 4
+          score: 30.0
+          distM: 120.2
+          areaM2: 194.0
+          height: 6.472239971160889
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.3632405
+          - 45.3720147
+        - gers: ca622d99-7ac6-4088-988e-d86fe527aeae
+          version: 4
+          score: 30.0
+          distM: 80.5
+          areaM2: 39.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.3626981
+          - 45.3720652
+        - gers: 48ddc419-706d-416c-896c-7781e1f8f479
+          version: 4
+          score: 30.0
+          distM: 80.3
+          areaM2: 98.4
+          height: 2.542656421661377
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.3627462
+          - 45.3721338
+        - gers: eda1c2e0-47b6-4157-9cf9-f5c852c03ad0
+          version: 4
+          score: 0.0
+          distM: 476.9
+          areaM2: 160.1
+          height: 3.7360877990722656
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3586438
+          - 45.3682229
+        - gers: 7d45b688-c5b2-4f2a-9fa2-ba4b35592052
+          version: 4
+          score: 0.0
+          distM: 471.6
+          areaM2: 56.5
+          height: 3.7864649295806885
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3584267
+          - 45.3684072
+      review: null
+  bdf68ad5-4382-427a-b186-873abbd9943e:
+    gersId: bdf68ad5-4382-427a-b186-873abbd9943e
+    nrhpRefs:
+    - '100002295'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: bdf68ad5-4382-427a-b186-873abbd9943e
+      version: 1
+    footprintProblem: none
+    modelFile: 100002295/candidate.gltf
+    modelPath: models/idaho/idaho/100002295/candidate.gltf
+    bytes: 218148
+    sha256: 725145e1b6168f82f4d664d0b6ee6d5984778346c4a63fa08087d3ac454ee53d
+    web:
+    - ref: '100002295'
+      name: Gardiner Peak Lookout
+      city: Darby (MT)
+      county: Idaho
+      address: Gardiner Peak, West Fork District, Bitterroot NF
+      lon: -114.7665444
+      lat: 45.969951325
+      gers: bdf68ad5-4382-427a-b186-873abbd9943e
+      eave: 5.9
+      total: 7.6
+    anchor:
+      lon: -114.7665444
+      lat: 45.969951325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000052126d220eb15cc0e6a617c627fc464099a48d7e0fb15cc0ebbf739428fc4640f8640ffe0fb15cc08d8f60f426fc4640b1d2eea10eb15cc01c36db2626fc464052126d220eb15cc0e6a617c627fc4640
+      bbox:
+      - -114.7666011
+      - 45.9699143
+      - -114.7664877
+      - 45.9699884
+    metadata:
+      nrhp:
+        ref: '100002295'
+        name: Gardiner Peak Lookout
+        resourceType: building
+        address: Gardiner Peak, West Fork District, Bitterroot NF
+        city: Darby (MT)
+        county: Idaho
+        state: IDAHO
+        certDate: 2018-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.76660599999997
+        - 45.96995000000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002295.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002295.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002295
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: bdf68ad5-4382-427a-b186-873abbd9943e
+          version: 1
+          score: 79.2
+          distM: 0.8
+          areaM2: 41.6
+          height: null
+          name: Gardiner Peak Lookout
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - dist 0.8m
+          - name-sim 1.00 'Gardiner Peak Lookout'
+          - house-number in building name
+          centroid: &id015
+          - -114.7665444
+          - 45.9699513
+        topCandidates:
+        - gers: bdf68ad5-4382-427a-b186-873abbd9943e
+          version: 1
+          score: 79.2
+          distM: 0.8
+          areaM2: 41.6
+          height: null
+          name: Gardiner Peak Lookout
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Cab window band reads as near-solid black glass with white framing too weak, and the tan pyramid
+          roof is steeper/more saturated than the light cedar roof in photos.
+        judgeRounds: 3
+  565417a7-b90e-4be0-a310-924db6e2f5be:
+    gersId: 565417a7-b90e-4be0-a310-924db6e2f5be
+    nrhpRefs:
+    - '100002296'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100002296'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 565417a7-b90e-4be0-a310-924db6e2f5be
+      version: 1
+    footprintProblem: too-small
+    modelFile: 100002296/candidate.gltf
+    modelPath: models/idaho/idaho/100002296/candidate.gltf
+    bytes: 292011
+    sha256: 41f72378c466bb3e18f8a2086a6bb512dc181643ae9d850ce3e2994a2d122339
+    web:
+    - ref: '100002296'
+      name: Salmon Mountain Lookout
+      city: Darby (MT)
+      county: Idaho
+      address: Salmon Mtn., West Fork District, Bitterroot NF
+      lon: -114.8367427
+      lat: 45.616932575
+      gers: 565417a7-b90e-4be0-a310-924db6e2f5be
+      eave: 3.9
+      total: 5.9
+    anchor:
+      lon: -114.8367427
+      lat: 45.616932575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000007cdc6dcd8cb55cc0ecad3720f8ce46404c55359c8db55cc03474a213f8ce4640dbf813958db55cc02828452bf7ce46400b804cc68cb55cc04ca20337f7ce46407cdc6dcd8cb55cc0ecad3720f8ce4640
+      bbox:
+      - -114.8367682
+      - 45.616918
+      - -114.8367172
+      - 45.6169472
+    metadata:
+      nrhp:
+        ref: '100002296'
+        name: Salmon Mountain Lookout
+        resourceType: building
+        address: Salmon Mtn., West Fork District, Bitterroot NF
+        city: Darby (MT)
+        county: Idaho
+        state: IDAHO
+        certDate: 2018-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.836773
+        - 45.61692800000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002296.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002296.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002296
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 565417a7-b90e-4be0-a310-924db6e2f5be
+          version: 1
+          score: 79.5
+          distM: 0.5
+          areaM2: 11.8
+          height: null
+          name: Salmon Mountain Lookout
+          sources: &id016
+          - OpenStreetMap
+          evidence: &id017
+          - dist 0.5m
+          - name-sim 1.00 'Salmon Mountain Lookout'
+          - house-number in building name
+          centroid: &id018
+          - -114.8367427
+          - 45.6169326
+        topCandidates:
+        - gers: 565417a7-b90e-4be0-a310-924db6e2f5be
+          version: 1
+          score: 79.5
+          distM: 0.5
+          areaM2: 11.8
+          height: null
+          name: Salmon Mountain Lookout
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Four-light windows are dense vertical barcode stripes and stone foundation reads as dark fence-post
+          banding; outline caps footprint fit.
+        judgeRounds: 2
+  unmatched-100002786:
+    gersId: null
+    nrhpRefs:
+    - '100002786'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprints
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100002786'
+      name: Butts Point Creek Fire Lookout
+      city: Salmon
+      county: Idaho
+      address: Butts Creek Point, approx 40 mi NE of Salmon, ID; Frank Church – River of No Return Wilderness
+      lon: -114.73734699999994
+      lat: 45.36155400000007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100002786'
+        name: Butts Point Creek Fire Lookout
+        resourceType: building
+        address: Butts Creek Point, approx 40 mi NE of Salmon, ID; Frank Church – River of No Return Wilderness
+        city: Salmon
+        county: Idaho
+        state: IDAHO
+        certDate: 2018-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.73734699999994
+        - 45.36155400000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002786.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002786.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002786
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  64c0d89a-82e8-4d00-810a-b5fb27835f73:
+    gersId: 64c0d89a-82e8-4d00-810a-b5fb27835f73
+    nrhpRefs:
+    - '100010901'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100010901'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 64c0d89a-82e8-4d00-810a-b5fb27835f73
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 100010901/candidate.gltf
+    modelPath: models/idaho/idaho/100010901/candidate.gltf
+    bytes: 66366
+    sha256: 73a31f407f12aad455ad3f0c2812f82c30518bf153e1601a35d71d18fa5db5ce
+    web:
+    - ref: '100010901'
+      name: Riggins High School
+      city: Riggins
+      county: Idaho
+      address: 121 N. Main Street
+      lon: -116.31489996666666
+      lat: 45.42288238333333
+      gers: 64c0d89a-82e8-4d00-810a-b5fb27835f73
+      eave: 5.5
+      total: 7.5
+    anchor:
+      lon: -116.31489996666666
+      lat: 45.42288238333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ca0fa67224145dc06cf9371e22b6464062ae563728145dc0887c3c9924b64640447b061e29145dc00c95dae621b64640b60b72bc27145dc06c89a6fd20b646402737e56528145dc04386fa021fb646401c08c90226145dc0324f53701db64640ca0fa67224145dc06cf9371e22b64640
+      bbox:
+      - -116.3150096
+      - 45.4227734
+      - -116.3147246
+      - 45.4229919
+    metadata:
+      nrhp:
+        ref: '100010901'
+        name: Riggins High School
+        resourceType: building
+        address: 121 N. Main Street
+        city: Riggins
+        county: Idaho
+        state: IDAHO
+        certDate: 2024-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -116.31486099999995
+        - 45.42281600000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010901.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010901.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010901
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 64c0d89a-82e8-4d00-810a-b5fb27835f73
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 292.3
+          height: 5.1489739418029785
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -116.3148689
+          - 45.4228858
+        topCandidates:
+        - gers: 64c0d89a-82e8-4d00-810a-b5fb27835f73
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 292.3
+          height: 5.1489739418029785
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 81a29ff6-b072-4060-8e87-3eee5153a90a
+          version: 1
+          score: 13.2
+          distM: 330.1
+          areaM2: 132.5
+          height: null
+          name: Riggins Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Riggins Post Office'
+          centroid:
+          - -116.3160718
+          - 45.4199053
+        - gers: 5cc6f9fb-5e93-4792-881f-cb45775a3ba6
+          version: 1
+          score: 12.7
+          distM: 27.3
+          areaM2: 429.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.3154149
+          - 45.4230279
+        - gers: 5d724f63-e2da-4051-bc7e-29146d1a0cf2
+          version: 2
+          score: 9.4
+          distM: 30.6
+          areaM2: 152.2
+          height: 4.664638996124268
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3145538
+          - 45.4230663
+        - gers: 86a40c07-e993-46f5-897d-15345251a7b7
+          version: 1
+          score: 0.0
+          distM: 490.4
+          areaM2: 266.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.317581
+          - 45.4187521
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Gable-end 9-over-9 window bands are still absent (blank ends) and roof mass/pitch remains overstated
+          vs photo
+        judgeRounds: 2
+  unmatched-10001200:
+    gersId: null
+    nrhpRefs:
+    - '10001200'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '10001200'
+      name: Tolo Lake
+      city: Grangeville
+      county: Idaho
+      address: Tolo Lake Rd, Nez Perce National Historical Park
+      lon: -116.2388987008265
+      lat: 45.91694741111282
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '10001200'
+        name: Tolo Lake
+        resourceType: site
+        address: Tolo Lake Rd, Nez Perce National Historical Park
+        city: Grangeville
+        county: Idaho
+        state: IDAHO
+        certDate: 2011-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -116.2388987008265
+        - 45.91694741111282
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001200.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001200.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001200
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 86dd3ab8-53a8-4f0f-ab64-d10713846255
+          version: 4
+          score: 30.0
+          distM: 73.7
+          areaM2: 24.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.2382553
+          - 45.9174756
+      review: null
+  unmatched-13000902:
+    gersId: null
+    nrhpRefs:
+    - '13000902'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000902'
+      name: Deep Creek Ranger Station
+      city: Darby, MT.
+      county: Idaho
+      address: West Fork Ranger District, Bitterroot NF
+      lon: -114.71865816917017
+      lat: 45.70617473324162
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13000902'
+        name: Deep Creek Ranger Station
+        resourceType: district
+        address: West Fork Ranger District, Bitterroot NF
+        city: Darby, MT.
+        county: Idaho
+        state: IDAHO
+        certDate: 2013-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -114.71865816917017
+        - 45.70617473324162
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000902.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000902.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000902
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 4527ff93-7273-4f55-bcf9-597456bfeb02
+          version: 1
+          score: 12.8
+          distM: 467.7
+          areaM2: 75.0
+          height: null
+          name: Magruder Rangers House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Magruder Rangers House'
+          centroid:
+          - -114.7161436
+          - 45.7022748
+      review: null
+  unmatched-16000806:
+    gersId: null
+    nrhpRefs:
+    - '16000806'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 37.3m score 2.7'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000806'
+      name: Big Cedar School
+      city: Kooskia
+      county: Idaho
+      address: 947 Red Fir Rd.
+      lon: -115.81381462199994
+      lat: 46.08146402400007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000806'
+        name: Big Cedar School
+        resourceType: building
+        address: 947 Red Fir Rd.
+        city: Kooskia
+        county: Idaho
+        state: IDAHO
+        certDate: 2016-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.81381462199994
+        - 46.08146402400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000806.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000806.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000806
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: d28acdc9-4fc7-4b5e-b957-3437c138fd26
+          version: 4
+          score: 2.7
+          distM: 37.3
+          areaM2: 129.2
+          height: 4.177403450012207
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.8141088
+          - 46.081822
+        - gers: 56ba41c7-9779-4227-a753-f7cd575d48c9
+          version: 4
+          score: 0.0
+          distM: 397.3
+          areaM2: 135.2
+          height: 5.31926965713501
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.8177305
+          - 46.0790066
+        - gers: 7598cd65-f11c-4045-93bf-eb42049193ae
+          version: 4
+          score: 0.0
+          distM: 275.7
+          areaM2: 280.5
+          height: 5.204159259796143
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.8116861
+          - 46.0793763
+        - gers: 956bc6c8-3403-412d-a424-49c126681121
+          version: 4
+          score: 0.0
+          distM: 218.6
+          areaM2: 181.3
+          height: 4.099435806274414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.8128004
+          - 46.079574
+        - gers: 255c1504-781f-45c1-bac4-978ad3a4c598
+          version: 4
+          score: 0.0
+          distM: 299.6
+          areaM2: 135.0
+          height: 4.033817768096924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.8171307
+          - 46.0799084
+      review: null
+  a6679bf2-0a43-40fd-8045-2c4e4066f1ee:
+    gersId: a6679bf2-0a43-40fd-8045-2c4e4066f1ee
+    nrhpRefs:
+    - '72000441'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '72000441'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: a6679bf2-0a43-40fd-8045-2c4e4066f1ee
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 72000441/candidate.gltf
+    modelPath: models/idaho/idaho/72000441/candidate.gltf
+    bytes: 95458
+    sha256: dca23bcb92e0f16e168c15ce04d0ff1c09e0bd399cfb0f67ada204de2cc05142
+    web:
+    - ref: '72000441'
+      name: Burgdorf
+      city: Warrens
+      county: Idaho
+      address: About 15 mi. W of Warrens
+      lon: -115.9133829
+      lat: 45.27693233333333
+      gers: a6679bf2-0a43-40fd-8045-2c4e4066f1ee
+      eave: 5.4
+      total: 8.0
+    anchor:
+      lon: -115.9133829
+      lat: 45.27693233333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000084c76dea72fa5cc04d7dc5bf74a3464023cd696075fa5cc006eba46373a34640e298c00875fa5cc0724573ae72a34640db17d00b77fa5cc0dee7f86871a346404ceabaa676fa5cc08b1de8fc6fa34640f5262b2b72fa5cc03ceaf9e472a3464084c76dea72fa5cc04d7dc5bf74a34640
+      bbox:
+      - -115.913516
+      - 45.2768551
+      - -115.9132183
+      - 45.2770004
+    metadata:
+      nrhp:
+        ref: '72000441'
+        name: Burgdorf
+        resourceType: building
+        address: About 15 mi. W of Warrens
+        city: Warrens
+        county: Idaho
+        state: IDAHO
+        certDate: 1972-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -115.91291040711378
+        - 45.27711561690642
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000441.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000441.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000441
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a6679bf2-0a43-40fd-8045-2c4e4066f1ee
+          version: 2
+          score: 39.6
+          distM: 30.4
+          areaM2: 148.5
+          height: 3.1828954219818115
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - polygon-overlap 1.00 of footprint
+          centroid: &id024
+          - -115.913362
+          - 45.2769301
+        topCandidates:
+        - gers: 42659273-b6d8-48a3-8f24-0a26df27ff76
+          version: 4
+          score: 54.2
+          distM: 15.8
+          areaM2: 47.8
+          height: 5.431192874908447
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9127166
+          - 45.2772436
+        - gers: f49bd6b0-40e4-4013-8981-f1e91fb41013
+          version: 1
+          score: 42.8
+          distM: 27.2
+          areaM2: 51.3
+          height: 2.1573994159698486
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9131688
+          - 45.276891
+        - gers: a6679bf2-0a43-40fd-8045-2c4e4066f1ee
+          version: 2
+          score: 39.6
+          distM: 30.4
+          areaM2: 148.5
+          height: 3.1828954219818115
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 1f86228c-64fc-4d31-a32e-3166a643e8f7
+          version: 4
+          score: 30.0
+          distM: 305.3
+          areaM2: 100.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9099845
+          - 45.2751967
+        - gers: 88a49c08-b37c-4620-b90e-df613441fe8e
+          version: 2
+          score: 30.0
+          distM: 66.4
+          areaM2: 213.2
+          height: 2.4513401985168457
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.9126694
+          - 45.276442
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Gallery-front windows are undersized slits versus stage-6 sash, lodge identity remains inferred
+          by size, and cabins/bath house/pools are unmodelled
+        judgeRounds: 3
+  unmatched-74000332:
+    gersId: null
+    nrhpRefs:
+    - '74000332'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000332'
+      name: White Bird Battlefield
+      city: White Bird
+      county: Idaho
+      address: N of White Bird off U.S. 95
+      lon: -116.28069122153933
+      lat: 45.791650127459285
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74000332'
+        name: White Bird Battlefield
+        resourceType: site
+        address: N of White Bird off U.S. 95
+        city: White Bird
+        county: Idaho
+        state: IDAHO
+        certDate: 1974-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -116.28069122153933
+        - 45.791650127459285
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000332
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-74000740:
+    gersId: null
+    nrhpRefs:
+    - '74000740'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000740'
+      name: White Bird Grade
+      city: White Bird
+      county: Idaho
+      address: NE of White Bird
+      lon: -116.24373668092733
+      lat: 45.82379666144938
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74000740'
+        name: White Bird Grade
+        resourceType: structure
+        address: NE of White Bird
+        city: White Bird
+        county: Idaho
+        state: IDAHO
+        certDate: 1974-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -116.24373668092733
+        - 45.82379666144938
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000740.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000740.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000740
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  10a85593-e2c3-4db1-8020-123b5e1559d0:
+    gersId: 10a85593-e2c3-4db1-8020-123b5e1559d0
+    nrhpRefs:
+    - '76000674'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76000674'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 10a85593-e2c3-4db1-8020-123b5e1559d0
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 76000674/candidate.gltf
+    modelPath: models/idaho/idaho/76000674/candidate.gltf
+    bytes: 126576
+    sha256: 969647f612acc4c4bad4d21cdabe3bc47fe46a73c59949842e749b3e59128536
+    web:
+    - ref: '76000674'
+      name: First Presbyterian Church
+      city: Kamiah
+      county: Idaho
+      address: SE of Kamiah on U.S. 12
+      lon: -116.006605025
+      lat: 46.204242825
+      gers: 10a85593-e2c3-4db1-8020-123b5e1559d0
+      eave: 4.8
+      total: 12.6
+    anchor:
+      lon: -116.006605025
+      lat: 46.204242825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000cada4bbf69005dc0b8a4b448241a47402d1e83ba6d005dc07bdcb75a271a4740f1a375af6e005dc0cfccddf8241a474058c0a9b46a005dc0a154b1e7211a4740cada4bbf69005dc0b8a4b448241a4740
+      bbox:
+      - -116.0067557
+      - 46.2041597
+      - -116.0064543
+      - 46.204326
+    metadata:
+      nrhp:
+        ref: '76000674'
+        name: First Presbyterian Church
+        resourceType: building
+        address: SE of Kamiah on U.S. 12
+        city: Kamiah
+        county: Idaho
+        state: IDAHO
+        certDate: 1976-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.00659462699997
+        - 46.204470453000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000674.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000674.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000674
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 10a85593-e2c3-4db1-8020-123b5e1559d0
+          version: 2
+          score: 22.2
+          distM: 17.8
+          areaM2: 196.9
+          height: 3.303968906402588
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - dist 17.8m
+          centroid: &id027
+          - -116.006605
+          - 46.2042428
+        topCandidates:
+        - gers: 10a85593-e2c3-4db1-8020-123b5e1559d0
+          version: 2
+          score: 22.2
+          distM: 17.8
+          areaM2: 196.9
+          height: 3.303968906402588
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: c2942223-caba-471f-9c3f-765063498064
+          version: 4
+          score: 0.0
+          distM: 433.7
+          areaM2: 143.1
+          height: 4.7915802001953125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0080402
+          - 46.2005971
+        - gers: 111a8f7d-eefb-4f70-bd5b-a5e64fe18269
+          version: 4
+          score: 0.0
+          distM: 409.0
+          areaM2: 83.0
+          height: 1.109183669090271
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0071902
+          - 46.2007393
+        - gers: 73aee6ef-701f-4c14-9d4d-8b9e54a946fd
+          version: 4
+          score: 0.0
+          distM: 478.8
+          areaM2: 104.9
+          height: 3.3869144916534424
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.010152
+          - 46.2008453
+        - gers: 85b2b4e5-129f-4aed-8665-1d934a139151
+          version: 4
+          score: 0.0
+          distM: 466.5
+          areaM2: 76.4
+          height: 2.414119005203247
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0098933
+          - 46.2008722
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Belfry/spire still squat against the corrected roof and front door/flanking sash are not readable;
+          assumptive match unchanged
+        judgeRounds: 2
+  unmatched-76000675:
+    gersId: null
+    nrhpRefs:
+    - '76000675'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 441.6m score 0.0'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000675'
+      name: McBeth, Sue, Cabin
+      city: Kamiah
+      county: Idaho
+      address: SE of Kamiah on U.S. 12
+      lon: -116.00710734699999
+      lat: 46.20478991700003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76000675'
+        name: McBeth, Sue, Cabin
+        resourceType: building
+        address: SE of Kamiah on U.S. 12
+        city: Kamiah
+        county: Idaho
+        state: IDAHO
+        certDate: 1976-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.00710734699999
+        - 46.20478991700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000675.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000675.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000675
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 111a8f7d-eefb-4f70-bd5b-a5e64fe18269
+          version: 4
+          score: 0.0
+          distM: 441.6
+          areaM2: 83.0
+          height: 1.109183669090271
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0071902
+          - 46.2007393
+        - gers: 0ed11e34-a502-4a07-b5e9-6b96086b6832
+          version: 4
+          score: 0.0
+          distM: 533.0
+          areaM2: 208.4
+          height: 3.3922810554504395
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0112161
+          - 46.2007954
+        - gers: 73aee6ef-701f-4c14-9d4d-8b9e54a946fd
+          version: 4
+          score: 0.0
+          distM: 488.9
+          areaM2: 104.9
+          height: 3.3869144916534424
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.010152
+          - 46.2008453
+        - gers: 85b2b4e5-129f-4aed-8665-1d934a139151
+          version: 4
+          score: 0.0
+          distM: 478.3
+          areaM2: 76.4
+          height: 2.414119005203247
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0098933
+          - 46.2008722
+        - gers: 1b18fdb6-782e-4f49-b8dd-3d337ebcf923
+          version: 4
+          score: 0.0
+          distM: 459.7
+          areaM2: 237.5
+          height: 4.69028902053833
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.0096383
+          - 46.2009239
+      review: null
+  unmatched-78001063:
+    gersId: null
+    nrhpRefs:
+    - '78001063'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78001063'
+      name: Moore, Jim, Place
+      city: Dixie
+      county: Idaho
+      address: Salmon River Canyon
+      lon: -115.33821394484531
+      lat: 45.48688718891357
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78001063'
+        name: Moore, Jim, Place
+        resourceType: district
+        address: Salmon River Canyon
+        city: Dixie
+        county: Idaho
+        state: IDAHO
+        certDate: 1978-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -115.33821394484531
+        - 45.48688718891357
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001063.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001063.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001063
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 240878be-cd23-4609-a5b5-81bbebe600d6
+          version: 4
+          score: 30.0
+          distM: 101.8
+          areaM2: 49.5
+          height: 1.6801762580871582
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.3394445
+          - 45.4864597
+        - gers: e7b9d598-cddf-419f-824d-c61e3dbe62da
+          version: 4
+          score: 30.0
+          distM: 113.6
+          areaM2: 18.7
+          height: 1.9908883571624756
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.3396309
+          - 45.4865497
+        - gers: 46182b4a-c33c-486d-8bc7-2bdbbcdd2522
+          version: 4
+          score: 30.0
+          distM: 68.5
+          areaM2: 46.2
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.3391179
+          - 45.4867278
+      review: null
+  7542e04a-1ea4-4fbe-9e57-abe675a3c443:
+    gersId: 7542e04a-1ea4-4fbe-9e57-abe675a3c443
+    nrhpRefs:
+    - '78001067'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001067'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 7542e04a-1ea4-4fbe-9e57-abe675a3c443
+      version: 2
+    footprintProblem: too-big
+    modelFile: 78001067/candidate.gltf
+    modelPath: models/idaho/idaho/78001067/candidate.gltf
+    bytes: 96143
+    sha256: 3af36333b9cf2320e55116835d8075be22f91a6962e37d4b2cb4c94000521fcf
+    web:
+    - ref: '78001067'
+      name: State Bank of Kooskia
+      city: Kooskia
+      county: Idaho
+      address: 1 S. Main St.
+      lon: -115.9785804
+      lat: 46.140009825
+      gers: 7542e04a-1ea4-4fbe-9e57-abe675a3c443
+      eave: 5.2
+      total: 6.1
+    anchor:
+      lon: -115.9785804
+      lat: 46.140009825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000af0b3f389ffe5cc04b1d893cee114740dc69c6fda2fe5cc0dfae4d19ee1147402a3520e7a2fe5cc0e2c0f572e9114740fcd698219ffe5cc0b86f5a95e9114740af0b3f389ffe5cc04b1d893cee114740
+      bbox:
+      - -115.9786982
+      - 46.1399368
+      - -115.9784626
+      - 46.1400829
+    metadata:
+      nrhp:
+        ref: '78001067'
+        name: State Bank of Kooskia
+        resourceType: building
+        address: 1 S. Main St.
+        city: Kooskia
+        county: Idaho
+        state: IDAHO
+        certDate: 1978-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.97862576999995
+        - 46.14000575600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001067.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001067.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001067
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7542e04a-1ea4-4fbe-9e57-abe675a3c443
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 278.8
+          height: 4.863778591156006
+          name: Sterling Savings Bank
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id030
+          - -115.9785804
+          - 46.1400098
+        topCandidates:
+        - gers: 7542e04a-1ea4-4fbe-9e57-abe675a3c443
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 278.8
+          height: 4.863778591156006
+          name: Sterling Savings Bank
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: f58e8625-c40a-4e43-b641-59fe7d5c50aa
+          version: 2
+          score: 14.8
+          distM: 25.2
+          areaM2: 1001.7
+          height: 5.088326930999756
+          name: NAPA Auto Parts
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.9785327
+          - 46.1395405
+        - gers: c74a01b3-ab58-48a9-8e6f-afeb262c131c
+          version: 2
+          score: 10.5
+          distM: 29.5
+          areaM2: 413.1
+          height: 5.0431013107299805
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.9781411
+          - 46.1399833
+        - gers: 6f6d8d07-2294-4ec2-8e12-b489b642472c
+          version: 1
+          score: 9.5
+          distM: 30.5
+          areaM2: 946.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.9792276
+          - 46.1398087
+        - gers: cdeee4d2-dc2f-4f64-8368-f25924c8f324
+          version: 1
+          score: 0.0
+          distM: 442.5
+          areaM2: 148.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.9789962
+          - 46.1359663
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Merged too-big addition dominates and brick-textured roof/grey triangle plus weak corner column
+          obscure the inset arched entry
+        judgeRounds: 2
+  7e7bc40f-64b3-40d1-989c-061e944f8e89:
+    gersId: 7e7bc40f-64b3-40d1-989c-061e944f8e89
+    nrhpRefs:
+    - '79000790'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79000790'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: 7e7bc40f-64b3-40d1-989c-061e944f8e89
+      version: 4
+    footprintProblem: too-big
+    modelFile: 79000790/candidate.gltf
+    modelPath: models/idaho/idaho/79000790/candidate.gltf
+    bytes: 365872
+    sha256: ab0a40ca9ee0cc133b65f3fdfade62b32fb723dd147ad407a791b2074e682bd5
+    web:
+    - ref: '79000790'
+      name: St. Gertrude's Convent and Chapel
+      city: Cottonwood
+      county: Idaho
+      address: W of Cottonwood
+      lon: -116.3912645625
+      lat: 46.033458575
+      gers: 7e7bc40f-64b3-40d1-989c-061e944f8e89
+      eave: 11.0
+      total: 29.6
+    anchor:
+      lon: -116.3912645625
+      lat: 46.033458575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000210000006c94f59b09195dc028e89bd9530447409c2f9ba509195dc0c96999565404474080457efd10195dc0ed73c641530447407ab6589b10195dc0fc33283f4e044740643843160e195dc04384c99e4e04474029ad646c0d195dc06bda20ee45044740abfb11d00e195dc05f741eba450447408d5830960e195dc061aea0c442044740ca1af5100d195dc07e5182fe42044740faa12d420c195dc04216b36f380447404e8fb7a60a195dc01ff818ac380447409b5a11900a195dc0a20a7f8637044740491a379009195dc0ccb73eac37044740249ddc4a0a195dc00eb67d34410447402b46a7f809195dc0c7ef1241410447409c46a4b709195dc0027855b14204474084c256bf08195dc096653ed642044740ba90fde208195dc06c3c7da944044740736e6ea708195dc02414b6fa4504474001857afa08195dc0e8853b1746044740723dc04909195dc0818010244a0447408b99339108195dc01c73e83e4a04474031adf2a908195dc01b118c834b044740cc6e1c6709195dc0eb5edd674b0447401f84807c09195dc05c14877d4c044740965b5a0d09195dc0fd0b4e8e4c044740e382d83e09195dc06688be164f04474055b4835b08195dc0a8774c384f0447401926097808195dc0a13e13ab5004474002d369dd06195dc07d2079e750044740bad8b45208195dc047212466510447406d24647b08195dc023597677530447406c94f59b09195dc028e89bd953044740
+      bbox:
+      - -116.391662
+      - 46.0329445
+      - -116.391044
+      - 46.0338238
+    metadata:
+      nrhp:
+        ref: '79000790'
+        name: St. Gertrude's Convent and Chapel
+        resourceType: building
+        address: W of Cottonwood
+        city: Cottonwood
+        county: Idaho
+        state: IDAHO
+        certDate: 1979-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.39132191599998
+        - 46.03344963400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000790.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000790.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000790
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7e7bc40f-64b3-40d1-989c-061e944f8e89
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 2095.2
+          height: 11.446775436401367
+          name: null
+          sources: &id031
+          - Microsoft ML Buildings
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id033
+          - -116.3913453
+          - 46.0334789
+        topCandidates:
+        - gers: 7e7bc40f-64b3-40d1-989c-061e944f8e89
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 2095.2
+          height: 11.446775436401367
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 6e1335ce-ab39-4893-ad90-42461d29700f
+          version: 4
+          score: 6.4
+          distM: 33.6
+          areaM2: 53.1
+          height: 2.6113688945770264
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3917614
+          - 46.0332901
+        - gers: cd2024ef-3ba5-42cc-b429-ba8a48cfff52
+          version: 4
+          score: 5.8
+          distM: 34.2
+          areaM2: 71.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.391797
+          - 46.0333976
+        - gers: 84208fe6-8c88-470c-b84a-47138a955e21
+          version: 4
+          score: 0.0
+          distM: 440.4
+          areaM2: 396.6
+          height: 2.7238919734954834
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3921148
+          - 46.0293974
+        - gers: 84e1b5e0-a5f4-4d4a-9ec3-1cbcc45fa092
+          version: 4
+          score: 0.0
+          distM: 502.2
+          areaM2: 371.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3878879
+          - 46.0294559
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Stretched merged plan, flat convent roof slab and floating-looking cream portico/balcony; walls
+          read brown, not blue porphyry
+        judgeRounds: 2
+  b62b45cb-828a-4600-955b-98d8edcf10db:
+    gersId: b62b45cb-828a-4600-955b-98d8edcf10db
+    nrhpRefs:
+    - '82002512'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002512'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: b62b45cb-828a-4600-955b-98d8edcf10db
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 82002512/candidate.gltf
+    modelPath: models/idaho/idaho/82002512/candidate.gltf
+    bytes: 48804
+    sha256: 28c6e712a61745e0d3e77ef444e1862b5c608cb502e636772fa30ed13c66529f
+    web:
+    - ref: '82002512'
+      name: Aitken Barn
+      city: Riggins
+      county: Idaho
+      address: SW of Riggins on US 95
+      lon: -116.3298060117647
+      lat: 45.40787280000001
+      gers: b62b45cb-828a-4600-955b-98d8edcf10db
+      eave: 6.8
+      total: 11.5
+    anchor:
+      lon: -116.3298060117647
+      lat: 45.40787280000001
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001200000021e7fd7f1c155dc04e20915b38b44640a968acfd1d155dc0b36f383d39b44640ba432f481f155dc0151450f234b44640a4839ac61b155dc07b9d79de32b4464022abb6f619155dc0c92654cb31b44640ffa95db818155dc01456cfee35b446400b6c843419155dc03e31a13836b44640b12083cb19155dc0682c504134b446409f84e3431a155dc0d3c89d8834b44640c3b986191a155dc080828b1535b44640e630a9eb1a155dc08b44b29135b446408dce9e701b155dc027e19dd733b44640f2d82a1c1c155dc0806e1e3d34b44640f8c610001c155dc09e3f129b34b4464063bf828f1c155dc056d5cbef34b4464069965f611c155dc05088258a35b44640c1ad16331d155dc05b4a4c0636b4464021e7fd7f1c155dc04e20915b38b44640
+      bbox:
+      - -116.3300343
+      - 45.4077696
+      - -116.3296338
+      - 45.4079968
+    metadata:
+      nrhp:
+        ref: '82002512'
+        name: Aitken Barn
+        resourceType: building
+        address: SW of Riggins on US 95
+        city: Riggins
+        county: Idaho
+        state: IDAHO
+        certDate: 1982-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.32983730699999
+        - 45.40795844400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002512.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002512.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002512
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b62b45cb-828a-4600-955b-98d8edcf10db
+          version: 4
+          score: 37.5
+          distM: 2.5
+          areaM2: 278.8
+          height: 4.300043106079102
+          name: null
+          sources: &id034
+          - Microsoft ML Buildings
+          evidence: &id035
+          - dist 2.5m
+          centroid: &id036
+          - -116.3298557
+          - 45.4078727
+        topCandidates:
+        - gers: b62b45cb-828a-4600-955b-98d8edcf10db
+          version: 4
+          score: 37.5
+          distM: 2.5
+          areaM2: 278.8
+          height: 4.300043106079102
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: c6e8e997-b432-45a8-a7b8-74331e9d8b92
+          version: 4
+          score: 4.4
+          distM: 35.6
+          areaM2: 416.9
+          height: 5.499356269836426
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3292879
+          - 45.407802
+        - gers: ea559ac3-e750-4266-9a15-66857dcd25b2
+          version: 4
+          score: 0.0
+          distM: 388.5
+          areaM2: 196.6
+          height: 4.639334678649902
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.331271
+          - 45.4044994
+        - gers: 4076429c-aff7-4517-9ce3-f18fb323aa14
+          version: 4
+          score: 0.0
+          distM: 352.9
+          areaM2: 231.1
+          height: 5.2045674324035645
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3309551
+          - 45.4047727
+        - gers: 9d161875-ad8a-45e3-bf4c-2ed90ff82bdf
+          version: 4
+          score: 0.0
+          distM: 340.6
+          areaM2: 110.9
+          height: 4.279451370239258
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3326743
+          - 45.4055381
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Hay-hood/wagon porch floats on thin posts, cupola is sunk in the roof slope, and walls still read
+          tan-grey, not weathered white
+        judgeRounds: 2
+  unmatched-87001561:
+    gersId: null
+    nrhpRefs:
+    - '87001561'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 422.3m score 0.0'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87001561'
+      name: Meinert Ranch Cabin
+      city: Elk City
+      county: Idaho
+      address: 1.8 mi. SW of Red River Hot Springs on Red River-Beargrass Rd. No. 234
+      lon: -115.22376185899998
+      lat: 45.77178901600007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87001561'
+        name: Meinert Ranch Cabin
+        resourceType: building
+        address: 1.8 mi. SW of Red River Hot Springs on Red River-Beargrass Rd. No. 234
+        city: Elk City
+        county: Idaho
+        state: IDAHO
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -115.22376185899998
+        - 45.77178901600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001561.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001561.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001561
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 1618168c-8b5d-4377-a8ec-1999b0119220
+          version: 4
+          score: 0.0
+          distM: 422.3
+          areaM2: 269.0
+          height: 3.9056694507598877
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.2198597
+          - 45.7689828
+        - gers: b18a2eb5-e407-4fd0-bcfe-ce4cb710e232
+          version: 4
+          score: 0.0
+          distM: 388.4
+          areaM2: 92.9
+          height: 2.87615966796875
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.2199393
+          - 45.7694273
+        - gers: 11e6517b-bc59-451b-8802-0ba4259196e6
+          version: 4
+          score: 0.0
+          distM: 356.5
+          areaM2: 291.0
+          height: 3.130492687225342
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.2203297
+          - 45.7694929
+        - gers: e866dd79-3c9e-41b9-9ff1-a9d4b7ec6dfb
+          version: 4
+          score: 0.0
+          distM: 238.9
+          areaM2: 95.6
+          height: 0.7516899704933167
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.2262577
+          - 45.7704237
+        - gers: d4c866e6-a1aa-4a24-8a74-9317d76e8509
+          version: 4
+          score: 0.0
+          distM: 212.1
+          areaM2: 217.0
+          height: 1.212782859802246
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.2260967
+          - 45.7706654
+      review: null
+  unmatched-87002152:
+    gersId: null
+    nrhpRefs:
+    - '87002152'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 234.5m score 0.0'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87002152'
+      name: Bemis, Polly, House
+      city: Riggins
+      county: Idaho
+      address: Accessible on Salmon River via boat
+      lon: -115.67116836733331
+      lat: 45.432989609666734
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87002152'
+        name: Bemis, Polly, House
+        resourceType: building
+        address: Accessible on Salmon River via boat
+        city: Riggins
+        county: Idaho
+        state: IDAHO
+        certDate: 1988-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.67116836733331
+        - 45.432989609666734
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002152.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002152.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002152
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 15c33356-120d-41d9-af42-69ff878a563d
+          version: 2
+          score: 0.0
+          distM: 234.5
+          areaM2: 76.0
+          height: 4.284671306610107
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6704558
+          - 45.4308846
+        - gers: 85872294-5f2f-470c-8f26-ceb8a9416ca6
+          version: 4
+          score: 0.0
+          distM: 226.4
+          areaM2: 41.4
+          height: 1.1180189847946167
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6702484
+          - 45.4310055
+        - gers: 2bcfd37f-316f-437c-b950-e289b3abb2b4
+          version: 1
+          score: 0.0
+          distM: 216.7
+          areaM2: 83.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.6697218
+          - 45.4312582
+        - gers: ba5ca7d9-266e-49bf-b2e2-c38589e10978
+          version: 1
+          score: 0.0
+          distM: 201.3
+          areaM2: 59.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -115.669776
+          - 45.4314238
+        - gers: 6efef584-38db-4f88-833f-a943744a1b0d
+          version: 2
+          score: 0.0
+          distM: 238.6
+          areaM2: 358.4
+          height: 3.627594232559204
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6687813
+          - 45.4314928
+      review: null
+  unmatched-90000891:
+    gersId: null
+    nrhpRefs:
+    - '90000891'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90000891'
+      name: Celadon Slope Garden
+      city: Warren
+      county: Idaho
+      address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+      lon: -115.57167798393215
+      lat: 45.21607793908041
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90000891'
+        name: Celadon Slope Garden
+        resourceType: site
+        address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.57167798393215
+        - 45.21607793908041
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000891.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000891.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000891
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-90000892:
+    gersId: null
+    nrhpRefs:
+    - '90000892'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90000892'
+      name: Chi-Sandra Garden
+      city: Warren
+      county: Idaho
+      address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+      lon: -115.56494369599994
+      lat: 45.214275083000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90000892'
+        name: Chi-Sandra Garden
+        resourceType: site
+        address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.56494369599994
+        - 45.214275083000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000892.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000892.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000892
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-90000893:
+    gersId: null
+    nrhpRefs:
+    - '90000893'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90000893'
+      name: Ah Toy Garden
+      city: Warren
+      county: Idaho
+      address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+      lon: -115.55675700999996
+      lat: 45.21570230300006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90000893'
+        name: Ah Toy Garden
+        resourceType: site
+        address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.55675700999996
+        - 45.21570230300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000893.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000893.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000893
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-90000894:
+    gersId: null
+    nrhpRefs:
+    - '90000894'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90000894'
+      name: Old China Trail
+      city: Warren
+      county: Idaho
+      address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+      lon: -115.56431227787655
+      lat: 45.21654189580452
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90000894'
+        name: Old China Trail
+        resourceType: site
+        address: Along China Cr. near jct. with S. Fork Salmon R., Payette NF
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.56431227787655
+        - 45.21654189580452
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000894.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000894.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000894
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-90000931:
+    gersId: null
+    nrhpRefs:
+    - '90000931'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90000931'
+      name: Fenn Ranger Station
+      city: Kooskia
+      county: Idaho
+      address: Selway Rd. 223 near Johnson Cr., Nez Perce NF
+      lon: -115.54559707714269
+      lat: 46.101477141000316
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90000931'
+        name: Fenn Ranger Station
+        resourceType: district
+        address: Selway Rd. 223 near Johnson Cr., Nez Perce NF
+        city: Kooskia
+        county: Idaho
+        state: IDAHO
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 14
+        point:
+        - -115.54559707714269
+        - 46.101477141000316
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000931.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000931.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000931
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 02460b98-8efb-461c-bd4f-73f400434997
+          version: 2
+          score: 63.5
+          distM: 6.5
+          areaM2: 143.5
+          height: 4.933976650238037
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.5456104
+          - 46.1013663
+        - gers: c03d08e3-b38d-457f-9a39-e0c8b1239858
+          version: 2
+          score: 56.9
+          distM: 13.1
+          areaM2: 166.9
+          height: 3.3534202575683594
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.5458619
+          - 46.1015556
+        - gers: 03338de6-2816-4843-a63f-ac55c38956d8
+          version: 2
+          score: 43.8
+          distM: 26.2
+          areaM2: 192.2
+          height: 3.0204272270202637
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.5459609
+          - 46.1012857
+        - gers: 6ea759c4-8690-4ea6-9d55-79dc713c3ec4
+          version: 1
+          score: 38.5
+          distM: 31.5
+          areaM2: 130.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.5451859
+          - 46.1012567
+        - gers: 2e4de2ad-dfa5-4e28-a28b-32e4c570e3c7
+          version: 1
+          score: 30.0
+          distM: 204.5
+          areaM2: 147.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -115.5436836
+          - 46.1001008
+      review: null
+  unmatched-90000932:
+    gersId: null
+    nrhpRefs:
+    - '90000932'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90000932'
+      name: Moose Creek Administrative Site
+      city: Grangeville
+      county: Idaho
+      address: E side of Moose Cr. S of Whistling Pig Cr., Nez Perce NF
+      lon: -114.92165120959795
+      lat: 46.11095800350215
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90000932'
+        name: Moose Creek Administrative Site
+        resourceType: district
+        address: E side of Moose Cr. S of Whistling Pig Cr., Nez Perce NF
+        city: Grangeville
+        county: Idaho
+        state: IDAHO
+        certDate: 1990-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -114.92165120959795
+        - 46.11095800350215
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000932.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000932.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000932
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  cc9ef13d-2736-4d94-91b8-a989dbb9c33c:
+    gersId: cc9ef13d-2736-4d94-91b8-a989dbb9c33c
+    nrhpRefs:
+    - '92000307'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000307'
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: cc9ef13d-2736-4d94-91b8-a989dbb9c33c
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 92000307/candidate.gltf
+    modelPath: models/idaho/idaho/92000307/candidate.gltf
+    bytes: 140276
+    sha256: 23fd1c83eb7f5003e143fe20ec2eb0084b4e9674153c327729550874edfbd88c
+    web:
+    - ref: '92000307'
+      name: Foster, Blacky, House
+      city: Shoup
+      county: Idaho
+      address: Along Salmon R. W of Shoup, Bitterroot NF
+      lon: -114.97583781666667
+      lat: 45.48594935
+      gers: cc9ef13d-2736-4d94-91b8-a989dbb9c33c
+      eave: 2.55
+      total: 3.95
+    anchor:
+      lon: -114.97583781666667
+      lat: 45.48594935
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ef1ea0fb72be5cc0986835c934be464017f19d9875be5cc08be88d4935be46408e97c9cb75be5cc06fefbf3a33be4640a7107e9873be5cc0042560cf32be46400630c09973be5cc0f8ec6fbf32be46408f44793073be5cc004f74dab32be4640ef1ea0fb72be5cc0986835c934be4640
+      bbox:
+      - -114.9759397
+      - 45.4859213
+      - -114.975768
+      - 45.4860012
+    metadata:
+      nrhp:
+        ref: '92000307'
+        name: Foster, Blacky, House
+        resourceType: building
+        address: Along Salmon R. W of Shoup, Bitterroot NF
+        city: Shoup
+        county: Idaho
+        state: IDAHO
+        certDate: 1992-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.97555783499996
+        - 45.48592414600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000307.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000307.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000307
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cc9ef13d-2736-4d94-91b8-a989dbb9c33c
+          version: 4
+          score: 22.8
+          distM: 17.2
+          areaM2: 88.4
+          height: 4.502955436706543
+          name: null
+          sources: &id037
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 17.2m
+          centroid: &id039
+          - -114.9758536
+          - 45.485962
+        topCandidates:
+        - gers: cc9ef13d-2736-4d94-91b8-a989dbb9c33c
+          version: 4
+          score: 22.8
+          distM: 17.2
+          areaM2: 88.4
+          height: 4.502955436706543
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: 93d73ed7-939a-42e4-8f89-0cc6c672096c
+          version: 4
+          score: 7.6
+          distM: 32.4
+          areaM2: 166.4
+          height: 4.5809149742126465
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.9760266
+          - 45.4860001
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: South gable-front door and multi-pane window are missing; the only window sits on a long side,
+          so orientation/front identity is wrong
+        judgeRounds: 2
+  unmatched-94000268:
+    gersId: null
+    nrhpRefs:
+    - '94000268'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000268'
+      name: Carey Dome Fire Lookout
+      city: Burgdorf
+      county: Idaho
+      address: Nezperce National Forest, 9 mi. N of USFS Burgdorf Guard Sta
+      lon: -115.90441042999998
+      lat: 45.402562309000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000268'
+        name: Carey Dome Fire Lookout
+        resourceType: building
+        address: Nezperce National Forest, 9 mi. N of USFS Burgdorf Guard Sta
+        city: Burgdorf
+        county: Idaho
+        state: IDAHO
+        certDate: 1994-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.90441042999998
+        - 45.402562309000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000268.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000268.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000268
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-94000270:
+    gersId: null
+    nrhpRefs:
+    - '94000270'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000270'
+      name: Chinese Cemetery
+      city: Warren
+      county: Idaho
+      address: Payette National Forest, 0.5 mi. NW of Warren Wagon Rd. at B
+      lon: -115.68598317199996
+      lat: 45.27271124100008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000270'
+        name: Chinese Cemetery
+        resourceType: site
+        address: Payette National Forest, 0.5 mi. NW of Warren Wagon Rd. at B
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1994-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.68598317199996
+        - 45.27271124100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000270.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000270.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000270
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 620b3547-799f-481c-bab9-8d45964d2fff
+          version: 4
+          score: 0.0
+          distM: 366.5
+          areaM2: 74.9
+          height: 1.7152047157287598
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6896963
+          - 45.2748088
+      review: null
+  unmatched-94000271:
+    gersId: null
+    nrhpRefs:
+    - '94000271'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 493.7m score 0.0'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000271'
+      name: Warren Guard Station, Building 1206
+      city: Warren
+      county: Idaho
+      address: SW side, Warren Wagon Rd., Forest HWY. 21
+      lon: -115.67206734399997
+      lat: 45.26701449900003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000271'
+        name: Warren Guard Station, Building 1206
+        resourceType: building
+        address: SW side, Warren Wagon Rd., Forest HWY. 21
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1994-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -115.67206734399997
+        - 45.26701449900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000271.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000271.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000271
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 7956e0c9-cfef-41ed-ad92-c76975fab407
+          version: 4
+          score: 0.0
+          distM: 493.7
+          areaM2: 78.8
+          height: 1.7340011596679688
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6750823
+          - 45.2630495
+        - gers: 75a7a95c-462d-4501-9391-bc38eab10268
+          version: 4
+          score: 0.0
+          distM: 485.8
+          areaM2: 250.3
+          height: 2.962165117263794
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6752999
+          - 45.2631773
+        - gers: 4b4d2ebf-b755-49b4-b378-05da1d856445
+          version: 4
+          score: 0.0
+          distM: 439.0
+          areaM2: 79.4
+          height: 3.263681650161743
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6738974
+          - 45.2631983
+        - gers: 3a3eedeb-00e6-4be8-b448-840a309ecfe5
+          version: 4
+          score: 0.0
+          distM: 427.6
+          areaM2: 195.4
+          height: 4.048933982849121
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6740602
+          - 45.263314
+        - gers: 088dfbbd-8ad7-41a2-965d-2d5fb5e7742d
+          version: 4
+          score: 0.0
+          distM: 459.6
+          areaM2: 102.3
+          height: 1.8389031887054443
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -115.6751363
+          - 45.2633996
+      review: null
+  unmatched-94001017:
+    gersId: null
+    nrhpRefs:
+    - '94001017'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94001017'
+      name: Cold Meadows Guard Station
+      city: McCall
+      county: Idaho
+      address: NE of McCall, Frank Church--River of No Return Wilderness, Payette NF
+      lon: -114.94213388699995
+      lat: 45.286034192000045
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94001017'
+        name: Cold Meadows Guard Station
+        resourceType: district
+        address: NE of McCall, Frank Church--River of No Return Wilderness, Payette NF
+        city: McCall
+        county: Idaho
+        state: IDAHO
+        certDate: 1994-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -114.94213388699995
+        - 45.286034192000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001017.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001017.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001017
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: c6f86675-955a-4112-b10e-5490eab2ec2c
+          version: 1
+          score: 27.2
+          distM: 12.8
+          areaM2: 46.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.8m
+          centroid:
+          - -114.9419398
+          - 45.2859537
+        - gers: 6dc1c9f7-0837-43b4-af52-e61e536f2409
+          version: 1
+          score: 22.2
+          distM: 17.8
+          areaM2: 32.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.8m
+          centroid:
+          - -114.9422585
+          - 45.2858589
+        - gers: 3faa796f-92f4-4db3-840d-79c33d7520e3
+          version: 1
+          score: 13.4
+          distM: 26.6
+          areaM2: 54.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.9423688
+          - 45.2858018
+        - gers: f8382e9f-396f-42ac-a4aa-3d0665bbfcc6
+          version: 1
+          score: 6.6
+          distM: 33.4
+          areaM2: 29.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.9419044
+          - 45.2857439
+        - gers: bbe8d828-0a98-4b01-b459-eea5d43b3ce9
+          version: 1
+          score: 3.4
+          distM: 36.6
+          areaM2: 26.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.942317
+          - 45.2856939
+      review: null
+  unmatched-94001018:
+    gersId: null
+    nrhpRefs:
+    - '94001018'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94001018'
+      name: Chinese Mining Camp Archeological Site
+      city: Warren
+      county: Idaho
+      address: NW of Warren, Payette NF
+      lon: -115.69381333099994
+      lat: 45.27037057700005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94001018'
+        name: Chinese Mining Camp Archeological Site
+        resourceType: site
+        address: NW of Warren, Payette NF
+        city: Warren
+        county: Idaho
+        state: IDAHO
+        certDate: 1994-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -115.69381333099994
+        - 45.27037057700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001018.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001018.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001018
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-94001019:
+    gersId: null
+    nrhpRefs:
+    - '94001019'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94001019'
+      name: Arctic Point Fire Lookout
+      city: Big Creek
+      county: Idaho
+      address: N of Big Creek, Idaho Primitive Area, Payette NF
+      lon: -115.03859731399996
+      lat: 45.47442254200007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94001019'
+        name: Arctic Point Fire Lookout
+        resourceType: structure
+        address: N of Big Creek, Idaho Primitive Area, Payette NF
+        city: Big Creek
+        county: Idaho
+        state: IDAHO
+        certDate: 1994-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -115.03859731399996
+        - 45.47442254200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001019.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001019.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001019
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  b574a334-1206-4c79-8bd9-814ec9a1c234:
+    gersId: b574a334-1206-4c79-8bd9-814ec9a1c234
+    nrhpRefs:
+    - '99001412'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Idaho
+    countySlug: idaho
+    alsoInCounties: []
+    overture:
+    - gersId: b574a334-1206-4c79-8bd9-814ec9a1c234
+      version: 3
+    footprintProblem: none
+    modelFile: 99001412/candidate.gltf
+    modelPath: models/idaho/idaho/99001412/candidate.gltf
+    bytes: 66202
+    sha256: dd64810f100c35b139040df0e731dc06f109677227f1a2755879d4680c5a8f45
+    web:
+    - ref: '99001412'
+      name: Blue Fox Theatre
+      city: Grangeville
+      county: Idaho
+      address: 116 W. Main St.
+      lon: -116.12025105000001
+      lat: 45.92557375
+      gers: b574a334-1206-4c79-8bd9-814ec9a1c234
+      eave: 7.6
+      total: 11.95
+    anchor:
+      lon: -116.12025105000001
+      lat: 45.92557375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ecb71be9b1075dc0adcdb51e74f646406b8313d1af075dc031d527147df64640b7cfcf79b2075dc0907b04487ef646403804d891b4075dc00b74925275f64640ecb71be9b1075dc0adcdb51e74f64640
+      bbox:
+      - -116.1203961
+      - 45.9254187
+      - -116.120106
+      - 45.9257288
+    metadata:
+      nrhp:
+        ref: '99001412'
+        name: Blue Fox Theatre
+        resourceType: building
+        address: 116 W. Main St.
+        city: Grangeville
+        county: Idaho
+        state: IDAHO
+        certDate: 1999-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.12025017899998
+        - 45.925482043000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001412.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001412.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001412
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b574a334-1206-4c79-8bd9-814ec9a1c234
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 420.0
+          height: null
+          name: LPL Financial & USDA Service Center
+          sources: &id040
+          - OpenStreetMap
+          evidence: &id041
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id042
+          - -116.120251
+          - 45.9255738
+        topCandidates:
+        - gers: b574a334-1206-4c79-8bd9-814ec9a1c234
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 420.0
+          height: null
+          name: LPL Financial & USDA Service Center
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: c82015e7-27ee-42bc-8e78-81fae3d499eb
+          version: 1
+          score: 44.8
+          distM: 11.8
+          areaM2: 469.2
+          height: null
+          name: Blue Fox
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.8m
+          - name-sim 0.67 'Blue Fox'
+          centroid:
+          - -116.120448
+          - 45.9256204
+        - gers: d9ec9c66-5378-49ef-9b98-00cdbc97de6c
+          version: 2
+          score: 21.2
+          distM: 18.8
+          areaM2: 347.5
+          height: 5.776320457458496
+          name: '#9 Mt. Idaho Mason''s Lodge'
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.8m
+          centroid:
+          - -116.120466
+          - 45.9252874
+        - gers: cf3d1b0e-3e6b-42f9-90c2-1d6f558ef723
+          version: 2
+          score: 14.0
+          distM: 26.0
+          areaM2: 821.5
+          height: 5.100810527801514
+          name: US Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.1196731
+          - 45.9254175
+        - gers: 6de02908-9883-4a70-bf41-5d6a0d0430d7
+          version: 1
+          score: 13.3
+          distM: 26.7
+          areaM2: 241.0
+          height: null
+          name: Tabitha's Barber Shop
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.1205853
+          - 45.9256634
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Spanish Colonial facade double-arch and decorative parapet are flattened/absent above the marquee
+        judgeRounds: 1

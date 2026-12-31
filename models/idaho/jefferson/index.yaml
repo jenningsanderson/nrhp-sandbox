@@ -1,0 +1,817 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Jefferson
+countySlug: jefferson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -112.140235
+- 43.621258
+- -111.725663
+- 43.731124
+counts:
+  entries: 6
+  finished: 2
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 2
+models:
+  e55a004c-9da5-4dd6-b568-7a105fb80a13:
+    gersId: e55a004c-9da5-4dd6-b568-7a105fb80a13
+    nrhpRefs:
+    - '100003924'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100003924'
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: e55a004c-9da5-4dd6-b568-7a105fb80a13
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 100003924/candidate.gltf
+    modelPath: models/idaho/jefferson/100003924/candidate.gltf
+    bytes: 280290
+    sha256: de788b28968785dd7425fc6d80b2a56ca68c36ff5811c779ee5ad2b8dd6af885
+    web:
+    - ref: '100003924'
+      name: Ririe Community Hall
+      city: Ririe
+      county: Jefferson
+      address: 455 Main St.
+      lon: -111.773953213
+      lat: 43.630876131
+      gers: e55a004c-9da5-4dd6-b568-7a105fb80a13
+      eave: 6.2
+      total: 8.2
+    anchor:
+      lon: -111.773953213
+      lat: 43.630876131
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000503f034587f15bc0c94f4fc4c7d0454030a41efd8af15bc029869ad7c7d0454000378b178bf15bc0870f913fbdd04540e9afa1e58af15bc0f34fba3ebdd0454048cfe3e68af15bc07c4d6ac3bcd0454066ba7c908af15bc052cebcc1bcd0454024f900938af15bc0ff8de2c1bbd045408524b37a87f15bc05e961bb1bbd04540d306167687f15bc040a54a94bdd04540d981ceff86f15bc08166c691bdd045409dc541f886f15bc056ad9685c0d0454003322a5f86f15bc003af3b82c0d04540bb54b65986f15bc0fc896fcdc2d04540cd60e70187f15bc04f88cad0c2d04540c744eff986f15bc047776bf4c5d04540025da04987f15bc071f618f6c5d04540503f034587f15bc0c94f4fc4c7d04540
+      bbox:
+      - -111.7741145
+      - 43.6307279
+      - -111.7738251
+      - 43.6310987
+    metadata:
+      nrhp:
+        ref: '100003924'
+        name: Ririe Community Hall
+        resourceType: building
+        address: 455 Main St.
+        city: Ririe
+        county: Jefferson
+        state: IDAHO
+        certDate: 2019-05-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -111.77396057274048
+        - 43.6312577929847
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003924.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003924.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003924
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e55a004c-9da5-4dd6-b568-7a105fb80a13
+          version: 2
+          score: 52.3
+          distM: 17.7
+          areaM2: 803.0
+          height: 4.023705959320068
+          name: null
+          sources: &id001
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 17.7m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id003
+          - -111.7739855
+          - 43.6309156
+        topCandidates:
+        - gers: e55a004c-9da5-4dd6-b568-7a105fb80a13
+          version: 2
+          score: 52.3
+          distM: 17.7
+          areaM2: 803.0
+          height: 4.023705959320068
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: af6a4154-92f6-4ed7-8a58-1f904cefb2b2
+          version: 1
+          score: 16.4
+          distM: 23.6
+          areaM2: 20.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -111.7742792
+          - 43.6312065
+        - gers: 9077c5df-0396-4a2d-9829-85fe90309bcb
+          version: 2
+          score: 1.3
+          distM: 38.7
+          areaM2: 234.5
+          height: 5.211677074432373
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.7745517
+          - 43.6314234
+        - gers: 9aa1a6e8-2b2a-439e-836f-1a690547133b
+          version: 2
+          score: 0.0
+          distM: 469.6
+          areaM2: 208.7
+          height: 4.632552146911621
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.7764159
+          - 43.6273055
+        - gers: 6a86689e-af93-47c9-822c-8decdaf08f67
+          version: 2
+          score: 0.0
+          distM: 482.7
+          areaM2: 161.5
+          height: 3.4189109802246094
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.7768609
+          - 43.6273533
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'text-only: side-gabled gym/wings at documented ridge heights, sandstone east entry, log-course
+          bands, twin windows and west chimney, thinner overhangs and plain sash with no regression; roof mass still heavy
+          and orientation/details cannot be photo-verified'
+        judgeRounds: 3
+  c0c31084-163e-4f28-9d01-354fd29396d8:
+    gersId: c0c31084-163e-4f28-9d01-354fd29396d8
+    nrhpRefs:
+    - '78001068'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: c0c31084-163e-4f28-9d01-354fd29396d8
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 78001068/candidate.gltf
+    modelPath: models/idaho/jefferson/78001068/candidate.gltf
+    bytes: 363035
+    sha256: 52d79e921b2aad29a301031af7c0f77320817c6e8471b71552783f38747b607b
+    web:
+    - ref: '78001068'
+      name: Hotel Patrie
+      city: Roberts
+      county: Jefferson
+      address: U.S. 91
+      lon: -112.127013143
+      lat: 43.721001971
+      gers: c0c31084-163e-4f28-9d01-354fd29396d8
+      eave: 7.6
+      total: 8.6
+    anchor:
+      lon: -112.127013143
+      lat: 43.721001971
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f00000097c9703c1f085cc0f9bce2a947dc4540082692431f085cc036bc6aaf4fdc4540ca575de223085cc0664007a74fdc45400b19d9df23085cc0448a01124ddc454090d552e520085cc0c1070a174ddc4540073763e220085cc0a4face2f4adc4540e2fb879922085cc051fc732c4adc4540ee1c6f9722085cc02f7480bb47dc4540e3bca4d620085cc08272dbbe47dc4540195d39d620085cc088916f0047dc45408a01124d20085cc0b2101d0247dc454055617d4d20085cc029b7483547dc45406717c2201f085cc05336f63647dc454032772d211f085cc0f9bce2a947dc454097c9703c1f085cc0f9bce2a947dc4540
+      bbox:
+      - -112.1271902
+      - 43.7209168
+      - -112.1268999
+      - 43.7211818
+    metadata:
+      nrhp:
+        ref: '78001068'
+        name: Hotel Patrie
+        resourceType: building
+        address: U.S. 91
+        city: Roberts
+        county: Jefferson
+        state: IDAHO
+        certDate: 1978-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.12723482799998
+        - 43.72112360500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001068.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001068.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001068
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c0c31084-163e-4f28-9d01-354fd29396d8
+          version: 2
+          score: 36.4
+          distM: 3.6
+          areaM2: 429.2
+          height: 8.138130187988281
+          name: null
+          sources: &id004
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 3.6m
+          centroid: &id006
+          - -112.1270159
+          - 43.721066
+        topCandidates:
+        - gers: c0c31084-163e-4f28-9d01-354fd29396d8
+          version: 2
+          score: 36.4
+          distM: 3.6
+          areaM2: 429.2
+          height: 8.138130187988281
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 367f20a7-c7df-4637-8bea-ec7490abfc21
+          version: 1
+          score: 36.1
+          distM: 3.9
+          areaM2: 37.2
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 3.9m
+          centroid:
+          - -112.1272028
+          - 43.7210674
+        - gers: 70efdf13-64d2-4921-b49a-8cff44b5146e
+          version: 2
+          score: 18.1
+          distM: 21.9
+          areaM2: 141.1
+          height: 3.0173161029815674
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.9m
+          centroid:
+          - -112.127565
+          - 43.7211186
+        - gers: 698f3e92-4255-4289-80b0-76056290d567
+          version: 2
+          score: 8.7
+          distM: 31.3
+          areaM2: 97.0
+          height: 4.971402645111084
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.1272904
+          - 43.7208179
+        - gers: 16a55d26-7f16-47c0-a8f8-3b4ac7e13600
+          version: 1
+          score: 0.0
+          distM: 476.7
+          areaM2: 18.4
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -112.1249998
+          - 43.7171052
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: U-plan two-story brick mass with exact eight-bay facade in elevation, plate-glass storefront bays,
+          plain segmental sash on facade/sides/courtyard and thin inset flat roofs, no regression; largest gap is small stepped
+          section-arch panels and weak corbelled cornice vs photo
+        judgeRounds: 3
+  2eb5742e-bb2a-4507-b216-42fe3b4c8fd2:
+    gersId: 2eb5742e-bb2a-4507-b216-42fe3b4c8fd2
+    nrhpRefs:
+    - '82000387'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: 2eb5742e-bb2a-4507-b216-42fe3b4c8fd2
+      version: 2
+    footprintProblem: none
+    modelFile: 82000387/candidate.gltf
+    modelPath: models/idaho/jefferson/82000387/candidate.gltf
+    bytes: 67274
+    sha256: c6eaa6d833c65b14cdd950db764932e71e84039e257fbd4fffd774a0169a70fd
+    web:
+    - ref: '82000387'
+      name: Scott, Josiah, House
+      city: Annis
+      county: Jefferson
+      address: SW of Annis
+      lon: -111.951414217
+      lat: 43.720316967
+      gers: 2eb5742e-bb2a-4507-b216-42fe3b4c8fd2
+      eave: 3.9
+      total: 7.0
+    anchor:
+      lon: -111.951414217
+      lat: 43.720316967
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000021675023e3fc5bc0565f025c35dc4540f038a000e5fc5bc074a6bf4d35dc4540971e4df5e4fc5bc0f862395332dc4540c701aa6ee4fc5bc04b61945632dc4540623fd532e3fc5bc0b19cce5f32dc4540c74cfd17e3fc5bc0455ca56032dc454021675023e3fc5bc0565f025c35dc4540
+      bbox:
+      - -111.9514772
+      - 43.7202858
+      - -111.9513607
+      - 43.7203784
+    metadata:
+      nrhp:
+        ref: '82000387'
+        name: Scott, Josiah, House
+        resourceType: building
+        address: SW of Annis
+        city: Annis
+        county: Jefferson
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.95139147299994
+        - 43.720291141000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000387.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000387.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000387
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2eb5742e-bb2a-4507-b216-42fe3b4c8fd2
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 92.1
+          height: 3.669426918029785
+          name: null
+          sources: &id007
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -111.9514189
+          - 43.7203321
+        topCandidates:
+        - gers: 2eb5742e-bb2a-4507-b216-42fe3b4c8fd2
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 92.1
+          height: 3.669426918029785
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: a954bc25-1c74-4b18-83a7-254dce2f42a2
+          version: 2
+          score: 27.5
+          distM: 12.5
+          areaM2: 26.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -111.951244
+          - 43.7201931
+        - gers: 7879a308-60bf-4e79-bed0-2f950e77d399
+          version: 2
+          score: 10.3
+          distM: 29.7
+          areaM2: 89.6
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -111.9514676
+          - 43.7199497
+        - gers: 6f7db24b-bffc-4e8d-bcd9-99bd2f147c08
+          version: 2
+          score: 0.0
+          distM: 231.0
+          areaM2: 126.2
+          height: 2.6650140285491943
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.9543202
+          - 43.719782
+        - gers: 0ebda318-60de-41bd-a435-b27cb1097925
+          version: 2
+          score: 0.0
+          distM: 204.3
+          areaM2: 253.9
+          height: 3.3431503772735596
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.9539776
+          - 43.7198663
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Openings are sparse/irregular and tuff two-tone quoins/pediment shingles are simplified
+        judgeRounds: 1
+  eb2e541d-7bb9-4db2-a27a-711e32ec5874:
+    gersId: eb2e541d-7bb9-4db2-a27a-711e32ec5874
+    nrhpRefs:
+    - '87001586'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87001586'
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: eb2e541d-7bb9-4db2-a27a-711e32ec5874
+      version: 1
+    footprintProblem: too-big
+    modelFile: 87001586/candidate.gltf
+    modelPath: models/idaho/jefferson/87001586/candidate.gltf
+    bytes: 226905
+    sha256: 682460a1421ed3103b73906156c8b8dd58c810fb85da7cc6802bd0b60344fdc1
+    web:
+    - ref: '87001586'
+      name: Jefferson County Courthouse
+      city: Rigby
+      county: Jefferson
+      address: 134 N. Clark
+      lon: -111.911311475
+      lat: 43.673050825
+      gers: eb2e541d-7bb9-4db2-a27a-711e32ec5874
+      eave: 9.0
+      total: 10.4
+    anchor:
+      lon: -111.911311475
+      lat: 43.673050825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000241a93b451fa5bc038fb5e9e29d64540b110c24854fa5bc07fefdbb529d64540a5d8d13854fa5bc0ec4fe27327d64540f8fe06ed55fa5bc0f226bf4527d64540ecc616dd55fa5bc0a26e563321d64540964eda0a50fa5bc05a04108821d645405a3629bb4ffa5bc0a4e59bc827d6454018e2a2a451fa5bc0b6f468aa27d64540241a93b451fa5bc038fb5e9e29d64540
+      bbox:
+      - -111.9114945
+      - 43.6728882
+      - -111.9111164
+      - 43.6731479
+    metadata:
+      nrhp:
+        ref: '87001586'
+        name: Jefferson County Courthouse
+        resourceType: building
+        address: 134 N. Clark
+        city: Rigby
+        county: Jefferson
+        state: IDAHO
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.91129885399994
+        - 43.673167223000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001586.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001586.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001586
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eb2e541d-7bb9-4db2-a27a-711e32ec5874
+          version: 1
+          score: 37.7
+          distM: 2.3
+          areaM2: 705.8
+          height: null
+          name: D.L. Evans Bank
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 2.3m
+          centroid: &id012
+          - -111.9113094
+          - 43.6730047
+        topCandidates:
+        - gers: eb2e541d-7bb9-4db2-a27a-711e32ec5874
+          version: 1
+          score: 37.7
+          distM: 2.3
+          areaM2: 705.8
+          height: null
+          name: D.L. Evans Bank
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 8f0c273c-f2fb-4a9f-a6af-4fd00b4131d1
+          version: 1
+          score: 14.3
+          distM: 155.1
+          areaM2: 271.1
+          height: null
+          name: Country Cottons
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'Country Cottons'
+          centroid:
+          - -111.9131539
+          - 43.6725211
+        - gers: e746b0d5-3d28-4128-be6b-870e9d064d4e
+          version: 3
+          score: 12.7
+          distM: 27.3
+          areaM2: 107.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.9111745
+          - 43.6734545
+        - gers: ab71b7d0-5bdc-4966-8060-5d2e2b129821
+          version: 3
+          score: 12.3
+          distM: 27.7
+          areaM2: 122.6
+          height: 3.632481813430786
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.911393
+          - 43.67346
+        - gers: 8f432d3f-8e14-45e2-bcde-000acae07ff8
+          version: 3
+          score: 3.3
+          distM: 36.7
+          areaM2: 163.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.911703
+          - 43.6734595
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: five-bay front, stepped terra-cotta entry and regular plain multi-light grid sash with thin flat
+          roofs inset behind parapets improved with no regression, but addition sprawl still obscures the two-story-on-raised-basement
+          main block and terra-cotta/lamps remain weak
+        judgeRounds: 3
+  unmatched-97000759:
+    gersId: null
+    nrhpRefs:
+    - '97000759'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000759'
+      name: Ririe A Pegram Truss Railroad Bridge
+      city: Ririe
+      county: Jefferson
+      address: Over the Snake R.  1 mi. NNE of jct. of Heise Rd. and East Belt Branch RR tracks
+      lon: -111.73866347599994
+      lat: 43.666399573000035
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000759'
+        name: Ririe A Pegram Truss Railroad Bridge
+        resourceType: structure
+        address: Over the Snake R.  1 mi. NNE of jct. of Heise Rd. and East Belt Branch RR tracks
+        city: Ririe
+        county: Jefferson
+        state: IDAHO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -111.73866347599994
+        - 43.666399573000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000759.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000759.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000759
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-97000760:
+    gersId: null
+    nrhpRefs:
+    - '97000760'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000760'
+      name: Ririe B Pegram Truss Railroad Bridge
+      city: Ririe
+      county: Jefferson
+      address: Over the Snake R. flood channel, 0.5 mi. NNE of jct. of Heise Rd. and East Belt Branch RR tracks
+      lon: -111.74106873799997
+      lat: 43.66026126700007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000760'
+        name: Ririe B Pegram Truss Railroad Bridge
+        resourceType: structure
+        address: Over the Snake R. flood channel, 0.5 mi. NNE of jct. of Heise Rd. and East Belt Branch RR tracks
+        city: Ririe
+        county: Jefferson
+        state: IDAHO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -111.74106873799997
+        - 43.66026126700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000760.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000760.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000760
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 4639c581-bdaf-4ba4-a82a-177c12f9753c
+          version: 2
+          score: 0.0
+          distM: 113.3
+          areaM2: 38.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -111.7413736
+          - 43.6592264
+      review: null

@@ -1,0 +1,1671 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Gem
+countySlug: gem
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -116.514358
+- 43.862893
+- -116.276541
+- 44.186873
+counts:
+  entries: 10
+  finished: 3
+  held: 6
+  queued: 0
+  unmatched: 1
+  publishableRefs: 3
+models:
+  a40fd006-b0a9-48e0-8e65-fd2b32dc69ec:
+    gersId: a40fd006-b0a9-48e0-8e65-fd2b32dc69ec
+    nrhpRefs:
+    - '80001323'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001323'
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: a40fd006-b0a9-48e0-8e65-fd2b32dc69ec
+      version: 2
+    footprintProblem: too-big
+    modelFile: 80001323/candidate.gltf
+    modelPath: models/idaho/gem/80001323/candidate.gltf
+    bytes: 134077
+    sha256: 32f78a69116acf52884e024a30cb52c1722992dda546b05b254f45e754b630e2
+    web:
+    - ref: '80001323'
+      name: Catholic Church of the Sacred Heart
+      city: Emmett
+      county: Gem
+      address: 1st St.
+      lon: -116.498330875
+      lat: 43.874310125
+      gers: a40fd006-b0a9-48e0-8e65-fd2b32dc69ec
+      eave: 5.5
+      total: 9.5
+    anchor:
+      lon: -116.498330875
+      lat: 43.874310125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000009529e620e81f5dc0f70489edeeef45407de71725e81f5dc0df8b2fdae3ef4540390b7bdae11f5dc00e10ccd1e3ef4540514d49d6e11f5dc05a1135d1e7ef45400e10ccd1e31f5dc05a1135d1e7ef454026529acde31f5dc04cfbe6feeaef45406150a6d1e41f5dc04cfbe6feeaef45406150a6d1e41f5dc0f70489edeeef45409529e620e81f5dc0f70489edeeef4540
+      bbox:
+      - -116.498544
+      - 43.87414
+      - -116.498159
+      - 43.874479
+    metadata:
+      nrhp:
+        ref: '80001323'
+        name: Catholic Church of the Sacred Heart
+        resourceType: building
+        address: 1st St.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.49845227099996
+        - 43.87402081300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001323.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001323.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001323
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a40fd006-b0a9-48e0-8e65-fd2b32dc69ec
+          version: 2
+          score: 26.7
+          distM: 13.3
+          areaM2: 856.6
+          height: 6.7979631423950195
+          name: Sacred Heart Catholic Church
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 13.3m
+          centroid: &id003
+          - -116.4983901
+          - 43.8742849
+        topCandidates:
+        - gers: d0638cd5-8192-4946-a5fa-8f3e39e4176a
+          version: 2
+          score: 30.7
+          distM: 9.3
+          areaM2: 129.3
+          height: 5.489747524261475
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.3m
+          centroid:
+          - -116.4984
+          - 43.8738965
+        - gers: a40fd006-b0a9-48e0-8e65-fd2b32dc69ec
+          version: 2
+          score: 26.7
+          distM: 13.3
+          areaM2: 856.6
+          height: 6.7979631423950195
+          name: Sacred Heart Catholic Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: fb3544f5-4712-45bc-b493-e86789a93364
+          version: 1
+          score: 25.0
+          distM: 73.9
+          areaM2: 616.9
+          height: null
+          name: Emmett First Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -116.4984537
+          - 43.8748934
+        - gers: 471b565b-453a-485d-9255-f8881ce7e19e
+          version: 1
+          score: 25.0
+          distM: 95.4
+          areaM2: 89.9
+          height: null
+          name: Emmett First Baptist Church Parish Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -116.4981421
+          - 43.8749196
+        - gers: 7baf7f8d-e6a6-4f77-a3ba-d2ae2ce3dc7f
+          version: 2
+          score: 17.9
+          distM: 22.1
+          areaM2: 131.3
+          height: 6.377546310424805
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.1m
+          centroid:
+          - -116.498467
+          - 43.873771
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: curved-profile bell tower now in facade plane with porch/disc/steps and no stage-5 regression,
+          but tower still reads as stacked slices not smooth baroque curve and low addition slabs dominate the merged outline
+        judgeRounds: 3
+  82ea863f-f4e2-40ec-bd61-2bae1dec514e:
+    gersId: 82ea863f-f4e2-40ec-bd61-2bae1dec514e
+    nrhpRefs:
+    - '80001324'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001324'
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: 82ea863f-f4e2-40ec-bd61-2bae1dec514e
+      version: 2
+    footprintProblem: too-big
+    modelFile: 80001324/candidate.gltf
+    modelPath: models/idaho/gem/80001324/candidate.gltf
+    bytes: 104500
+    sha256: 85be99519d4c4e2aff05a4902a0f0def24f127cd9c600f9dca23ed2829fe8b65
+    web:
+    - ref: '80001324'
+      name: Emmett Presbyterian Church
+      city: Emmett
+      county: Gem
+      address: 2nd St.
+      lon: -116.497817778
+      lat: 43.872882778
+      gers: 82ea863f-f4e2-40ec-bd61-2bae1dec514e
+      eave: 4.6
+      total: 7.4
+    anchor:
+      lon: -116.497817778
+      lat: 43.872882778
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a000000a208a9dbd91f5dc085984baab6ef454038ba4a77d71f5dc0791edc9db5ef4540e0a293a5d61f5dc0f4a3e194b9ef454078279f1edb1f5dc0f92ccf83bbef454078279f1edb1f5dc097546d37c1ef45402ff99ffcdd1f5dc097546d37c1ef45402ff99ffcdd1f5dc05f268a90baef45404b766c04e21f5dc05f268a90baef45404b766c04e21f5dc085984baab6ef4540a208a9dbd91f5dc085984baab6ef4540
+      bbox:
+      - -116.49817
+      - 43.87273
+      - -116.497476
+      - 43.873084
+    metadata:
+      nrhp:
+        ref: '80001324'
+        name: Emmett Presbyterian Church
+        resourceType: building
+        address: 2nd St.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.49783940099996
+        - 43.87289263000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001324.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001324.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001324
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 82ea863f-f4e2-40ec-bd61-2bae1dec514e
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1054.6
+          height: 3.7617554664611816
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -116.4978296
+          - 43.8728688
+        topCandidates:
+        - gers: 82ea863f-f4e2-40ec-bd61-2bae1dec514e
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1054.6
+          height: 3.7617554664611816
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: fb3544f5-4712-45bc-b493-e86789a93364
+          version: 1
+          score: 41.0
+          distM: 203.3
+          areaM2: 616.9
+          height: null
+          name: Emmett First Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.64 'Emmett First Baptist Church'
+          - road-name in building name
+          centroid:
+          - -116.4984537
+          - 43.8748934
+        - gers: 471b565b-453a-485d-9255-f8881ce7e19e
+          version: 1
+          score: 25.0
+          distM: 218.7
+          areaM2: 89.9
+          height: null
+          name: Emmett First Baptist Church Parish Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -116.4981421
+          - 43.8749196
+        - gers: 1d84256d-6c07-452f-a200-49d249454c04
+          version: 1
+          score: 8.9
+          distM: 31.1
+          areaM2: 81.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.498027
+          - 43.873206
+        - gers: c4b94f18-e7dd-48c4-bc11-1bdb67ddcc99
+          version: 4
+          score: 1.5
+          distM: 38.5
+          areaM2: 38.6
+          height: 3.086904764175415
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4981365
+          - 43.8732201
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: flared pyramidal tower cap and prouder triple-gothic cross-bays read with no regression, but 1909
+          church remains a small SW fragment against vast flat addition slabs (one gap reads detached) and jerkin clapboard
+          gable is weak
+        judgeRounds: 3
+  fb3544f5-4712-45bc-b493-e86789a93364:
+    gersId: fb3544f5-4712-45bc-b493-e86789a93364
+    nrhpRefs:
+    - '80001325'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001325'
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: fb3544f5-4712-45bc-b493-e86789a93364
+      version: 1
+    footprintProblem: none
+    modelFile: 80001325/candidate.gltf
+    modelPath: models/idaho/gem/80001325/candidate.gltf
+    bytes: 162269
+    sha256: 633b8b17c1ec8cd48a1358fc13d2c7dc6d2379385b0507ec0f52e01f7e691750
+    web:
+    - ref: '80001325'
+      name: First Baptist Church of Emmett
+      city: Emmett
+      county: Gem
+      address: 1st St.
+      lon: -116.4984523
+      lat: 43.874910337
+      gers: fb3544f5-4712-45bc-b493-e86789a93364
+      eave: 7.2
+      total: 11.5
+    anchor:
+      lon: -116.4984523
+      lat: 43.874910337
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000003621ad31e81f5dc0298aa1e6f5ef4540deb3098be51f5dc064181ccaf5ef45406d29d65fe51f5dc0d1f7640ffeef4540f6ca619ce41f5dc0017c0107feef45406d156987e41f5dc08e3ee60302f04540e2676d64e81f5dc03469ae2e02f04540a1bdfa78e81f5dc007dd1445feef4540fa360e06e81f5dc08a5f0c40feef45403621ad31e81f5dc0298aa1e6f5ef4540
+      bbox:
+      - -116.498564
+      - 43.8746884
+      - -116.4983233
+      - 43.8750666
+    metadata:
+      nrhp:
+        ref: '80001325'
+        name: First Baptist Church of Emmett
+        resourceType: building
+        address: 1st St.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.49844661399999
+        - 43.87469608400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001325.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001325.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001325
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fb3544f5-4712-45bc-b493-e86789a93364
+          version: 1
+          score: 132.5
+          distM: 0.0
+          areaM2: 616.9
+          height: null
+          name: Emmett First Baptist Church
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.70 'Emmett First Baptist Church'
+          - road-name in building name
+          centroid: &id009
+          - -116.4984537
+          - 43.8748934
+        topCandidates:
+        - gers: fb3544f5-4712-45bc-b493-e86789a93364
+          version: 1
+          score: 132.5
+          distM: 0.0
+          areaM2: 616.9
+          height: null
+          name: Emmett First Baptist Church
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 471b565b-453a-485d-9255-f8881ce7e19e
+          version: 1
+          score: 52.1
+          distM: 28.0
+          areaM2: 89.9
+          height: null
+          name: Emmett First Baptist Church Parish Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.60 'Emmett First Baptist Church Parish Building'
+          - road-name in building name
+          centroid:
+          - -116.4981421
+          - 43.8749196
+        - gers: a40fd006-b0a9-48e0-8e65-fd2b32dc69ec
+          version: 2
+          score: 16.0
+          distM: 24.0
+          areaM2: 856.6
+          height: 6.7979631423950195
+          name: Sacred Heart Catholic Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -116.4983901
+          - 43.8742849
+        - gers: 0e8377fe-dba0-4acc-9492-4eace50fac79
+          version: 1
+          score: 7.6
+          distM: 32.4
+          areaM2: 145.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.498196
+          - 43.8743695
+        - gers: 15dbd4f8-0bcb-4b4f-a6c8-1ec019367d4d
+          version: 2
+          score: 4.7
+          distM: 35.3
+          areaM2: 146.1
+          height: 3.711498737335205
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4989385
+          - 43.8748745
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: battlemented tower, gabled pavilion with large arch window and full-height half-hexagonal side
+          bays present, plain sash, no regression; but body remains squat/long vs imposing photo, pavilion arch head is stepped/messy
+          and north remainder sprawls
+        judgeRounds: 3
+  unmatched-80001326:
+    gersId: null
+    nrhpRefs:
+    - '80001326'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 0.0m score 90.0'
+    heldRefs: []
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80001326'
+      name: Methodist Episcopal Church
+      city: Emmett
+      county: Gem
+      address: 1st St. and Washington Ave.
+      lon: -116.49969124599994
+      lat: 43.87470153900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80001326'
+        name: Methodist Episcopal Church
+        resourceType: building
+        address: 1st St. and Washington Ave.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.49969124599994
+        - 43.87470153900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001326.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001326.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001326
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: d5765876-c2c9-4453-b03f-55f02156286f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1326.4
+          height: 5.173058032989502
+          name: True Value
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -116.4996818
+          - 43.8748894
+        - gers: 90e8a981-9393-4f1c-92c9-d04ac3243352
+          version: 2
+          score: 1.9
+          distM: 38.1
+          areaM2: 525.4
+          height: 5.313582897186279
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4997244
+          - 43.8742758
+        - gers: ba41b2cd-06d9-4b63-8c42-87657c714412
+          version: 2
+          score: 0.0
+          distM: 443.6
+          areaM2: 170.0
+          height: 3.3417446613311768
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4989137
+          - 43.8706392
+        - gers: 207ad72d-80fe-437f-bde7-fc2a97c754b8
+          version: 2
+          score: 0.0
+          distM: 452.4
+          areaM2: 77.7
+          height: 3.6616342067718506
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4983905
+          - 43.8706605
+        - gers: 3d6e6d4a-5c20-4852-8292-4662caeeeb1a
+          version: 2
+          score: 0.0
+          distM: 454.0
+          areaM2: 172.1
+          height: 3.656277894973755
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4981112
+          - 43.870668
+      review: null
+  0d17add7-57c7-4766-a25e-178e2759448b:
+    gersId: 0d17add7-57c7-4766-a25e-178e2759448b
+    nrhpRefs:
+    - '80001327'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: 0d17add7-57c7-4766-a25e-178e2759448b
+      version: 2
+    footprintProblem: none
+    modelFile: 80001327/candidate.gltf
+    modelPath: models/idaho/gem/80001327/candidate.gltf
+    bytes: 126276
+    sha256: e8f1f5dacefceee10661724fcf0b495c4ba2259c12b3c36146e2a8f203e9f808
+    web:
+    - ref: '80001327'
+      name: St. Mary's Episcopal Church
+      city: Emmett
+      county: Gem
+      address: 1st St.
+      lon: -116.4977935
+      lat: 43.874046333
+      gers: 0d17add7-57c7-4766-a25e-178e2759448b
+      eave: 4.4
+      total: 7.0
+    anchor:
+      lon: -116.4977935
+      lat: 43.874046333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f08b4b55da1f5dc022e3512ae1ef454048895ddbdb1f5dc022e3512ae1ef454030478fdfdb1f5dc0bce9961de2ef4540b8c83d5ddd1f5dc0ec6d3315e2ef4540d00a0c59dd1f5dc09a7b48f8deef454007ce1951da1f5dc06af7ab00dfef4540f08b4b55da1f5dc022e3512ae1ef4540
+      bbox:
+      - -116.497886
+      - 43.873992
+      - -116.4977
+      - 43.874088
+    metadata:
+      nrhp:
+        ref: '80001327'
+        name: St. Mary's Episcopal Church
+        resourceType: building
+        address: 1st St.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.49782996199997
+        - 43.87401808100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001327.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001327.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001327
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0d17add7-57c7-4766-a25e-178e2759448b
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 132.1
+          height: 3.2643346786499023
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -116.4978013
+          - 43.874034
+        topCandidates:
+        - gers: 0d17add7-57c7-4766-a25e-178e2759448b
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 132.1
+          height: 3.2643346786499023
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: fb3544f5-4712-45bc-b493-e86789a93364
+          version: 1
+          score: 38.2
+          distM: 86.5
+          areaM2: 616.9
+          height: null
+          name: Emmett First Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Emmett First Baptist Church'
+          - road-name in building name
+          centroid:
+          - -116.4984537
+          - 43.8748934
+        - gers: 804484eb-53e1-4637-857d-5b92ae5c6161
+          version: 1
+          score: 30.3
+          distM: 9.7
+          areaM2: 200.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.7m
+          centroid:
+          - -116.497901
+          - 43.8738335
+        - gers: 471b565b-453a-485d-9255-f8881ce7e19e
+          version: 1
+          score: 25.0
+          distM: 95.8
+          areaM2: 89.9
+          height: null
+          name: Emmett First Baptist Church Parish Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -116.4981421
+          - 43.8749196
+        - gers: 1a879ad9-de34-4ab2-8500-30886c9d8990
+          version: 1
+          score: 21.5
+          distM: 18.5
+          areaM2: 136.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -116.4975307
+          - 43.8740278
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: facade tripartite pointed lights with disc, crenellated tower, sacristy ell and plain pointed
+          sash now read in elevation with no regression; largest gap is broad/shallow nave roof and squat tower top vs steep
+          gable with eave returns in photo
+        judgeRounds: 3
+  beb7d07e-7d0f-4820-acb0-ab95958cdb93:
+    gersId: beb7d07e-7d0f-4820-acb0-ab95958cdb93
+    nrhpRefs:
+    - '82000345'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000345'
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: beb7d07e-7d0f-4820-acb0-ab95958cdb93
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 82000345/candidate.gltf
+    modelPath: models/idaho/gem/82000345/candidate.gltf
+    bytes: 128755
+    sha256: 9cb003a1b9ce9c3af9879cb4d96263bd1579a79cb20cb1e91ae218deb17e3c60
+    web:
+    - ref: '82000345'
+      name: Bliss, F. T., House
+      city: Emmett
+      county: Gem
+      address: E. 2nd and McKinley Sts
+      lon: -116.496274167
+      lat: 43.873084667
+      gers: beb7d07e-7d0f-4820-acb0-ab95958cdb93
+      eave: 3.6
+      total: 6.4
+    anchor:
+      lon: -116.496274167
+      lat: 43.873084667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000679c86a8c21f5dc044faedebc0ef45407fde54a4c21f5dc02158552fbfef4540e4d70fb1c11f5dc0f2d3b837bfef45406d8d08c6c11f5dc0a29a92acc3ef4540e36f7b82c41f5dc031276893c3ef45402a36e675c41f5dc0a30227dbc0ef4540679c86a8c21f5dc044faedebc0ef4540
+      bbox:
+      - -116.496369
+      - 43.873022
+      - -116.496197
+      - 43.873159
+    metadata:
+      nrhp:
+        ref: '82000345'
+        name: Bliss, F. T., House
+        resourceType: building
+        address: E. 2nd and McKinley Sts
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -116.49597061599997
+        - 43.873109502000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000345.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000345.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000345
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: beb7d07e-7d0f-4820-acb0-ab95958cdb93
+          version: 2
+          score: 21.6
+          distM: 18.4
+          areaM2: 150.1
+          height: 2.7993004322052
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 18.4m
+          centroid: &id015
+          - -116.4962737
+          - 43.8731039
+        topCandidates:
+        - gers: 5440aab8-c761-439b-9898-b46950d6f6f0
+          version: 4
+          score: 39.1
+          distM: 0.9
+          areaM2: 32.4
+          height: 2.5383522510528564
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.9m
+          centroid:
+          - -116.4960263
+          - 43.8731072
+        - gers: beb7d07e-7d0f-4820-acb0-ab95958cdb93
+          version: 2
+          score: 21.6
+          distM: 18.4
+          areaM2: 150.1
+          height: 2.7993004322052
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 715629df-93a7-487a-8ba4-3286f8295318
+          version: 2
+          score: 19.3
+          distM: 20.7
+          areaM2: 300.0
+          height: 5.468723773956299
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.7m
+          centroid:
+          - -116.4961922
+          - 43.8733525
+        - gers: f04057e4-7361-4e58-a2ec-4a432c0a0e6d
+          version: 2
+          score: 19.1
+          distM: 20.9
+          areaM2: 186.3
+          height: 3.34625506401062
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -116.4961136
+          - 43.8728411
+        - gers: 2bd1cc0b-cd4b-4616-a49a-6813c5629ab4
+          version: 4
+          score: 19.1
+          distM: 20.9
+          areaM2: 54.1
+          height: 4.134239673614502
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -116.495667
+          - 43.8730752
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: polygonal gazebo, sun porch/steps, wall dormer and brackets read with no regression, but oversized
+          low roof slab still dominates, openings are sparse and stone first story vs flared shingled half-story split remains
+          weak
+        judgeRounds: 3
+  fc2095dc-c5d0-44b0-a07b-7668ff11281b:
+    gersId: fc2095dc-c5d0-44b0-a07b-7668ff11281b
+    nrhpRefs:
+    - '82000347'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: fc2095dc-c5d0-44b0-a07b-7668ff11281b
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 82000347/candidate.gltf
+    modelPath: models/idaho/gem/82000347/candidate.gltf
+    bytes: 180623
+    sha256: f5e5a3e5cfb46551b6eca3c8dc28d77629bff7a719b6c0c40a8f3cc37ca89c08
+    web:
+    - ref: '82000347'
+      name: Gem County Courthouse
+      city: Emmett
+      county: Gem
+      address: Main St. and McKinley Ave.
+      lon: -116.49517675
+      lat: 43.87524475
+      gers: fc2095dc-c5d0-44b0-a07b-7668ff11281b
+      eave: 10.8
+      total: 12.6
+    anchor:
+      lon: -116.49517675
+      lat: 43.87524475
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000adc090d5ad1f5dc0bf61a2410af0454009dffb1bb41f5dc090dd054a0af04540f19c2d20b41f5dc03f1f65c405f04540adc090d5ad1f5dc03f1f65c405f04540adc090d5ad1f5dc0bf61a2410af04540
+      bbox:
+      - -116.495369
+      - 43.875176
+      - -116.494985
+      - 43.875314
+    metadata:
+      nrhp:
+        ref: '82000347'
+        name: Gem County Courthouse
+        resourceType: building
+        address: Main St. and McKinley Ave.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.49533124199996
+        - 43.87513256500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000347.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000347.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000347
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fc2095dc-c5d0-44b0-a07b-7668ff11281b
+          version: 2
+          score: 35.2
+          distM: 4.8
+          areaM2: 467.7
+          height: 7.349750518798828
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 4.8m
+          centroid: &id018
+          - -116.495177
+          - 43.8752447
+        topCandidates:
+        - gers: fc2095dc-c5d0-44b0-a07b-7668ff11281b
+          version: 2
+          score: 35.2
+          distM: 4.8
+          areaM2: 467.7
+          height: 7.349750518798828
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 8fde2da4-3b76-4853-9548-68b25920296a
+          version: 2
+          score: 28.8
+          distM: 11.2
+          areaM2: 1245.0
+          height: 5.275446891784668
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.2m
+          centroid:
+          - -116.4954183
+          - 43.8748915
+        - gers: 7e1a5cd0-6255-4d84-a787-c48899d3422f
+          version: 2
+          score: 18.4
+          distM: 103.1
+          areaM2: 259.1
+          height: 3.8111166954040527
+          name: Gem County Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.74 'Gem County Museum'
+          centroid:
+          - -116.4942975
+          - 43.8743925
+        - gers: 9382f718-b584-4ea9-88b3-f6142ddda31c
+          version: 2
+          score: 12.8
+          distM: 359.4
+          areaM2: 840.2
+          height: 3.815211534500122
+          name: Community Bible Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.51 'Community Bible Church'
+          centroid:
+          - -116.4989963
+          - 43.8729316
+        - gers: 264e1a1d-54e1-49f3-ba82-694773df8a28
+          version: 2
+          score: 0.0
+          distM: 464.4
+          areaM2: 212.1
+          height: 3.406081438064575
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4933821
+          - 43.8710673
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Facade orientation is unverified (modelled north from NW photo caption; README flag) and stepped
+          angular-arch entry/cross vents/pilaster roundels are simplified
+        judgeRounds: 1
+  d28c9753-be55-4960-9c0e-89bd42c207ad:
+    gersId: d28c9753-be55-4960-9c0e-89bd42c207ad
+    nrhpRefs:
+    - '92000415'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000415'
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: d28c9753-be55-4960-9c0e-89bd42c207ad
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 92000415/candidate.gltf
+    modelPath: models/idaho/gem/92000415/candidate.gltf
+    bytes: 107240
+    sha256: b684fa54f23d66b500a26b029cebaa34947a2ae650ae8482be56d55b7a05c7e5
+    web:
+    - ref: '92000415'
+      name: Ola School
+      city: Ola
+      county: Gem
+      address: 5 Ola School Rd.
+      lon: -116.2901425
+      lat: 44.1768065
+      gers: d28c9753-be55-4960-9c0e-89bd42c207ad
+      eave: 4.2
+      total: 7.6
+    anchor:
+      lon: -116.2901425
+      lat: 44.1768065
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005182fe428f125dc02a91442fa3164640aed4b32094125dc02a91442fa3164640aed4b32094125dc037a79201a01646405182fe428f125dc037a79201a01646405182fe428f125dc02a91442fa3164640
+      bbox:
+      - -116.290291
+      - 44.176758
+      - -116.289994
+      - 44.176855
+    metadata:
+      nrhp:
+        ref: '92000415'
+        name: Ola School
+        resourceType: building
+        address: 5 Ola School Rd.
+        city: Ola
+        county: Gem
+        state: IDAHO
+        certDate: 1992-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.28954063399999
+        - 44.176873217000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000415.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000415.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000415
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d28c9753-be55-4960-9c0e-89bd42c207ad
+          version: 4
+          score: 3.7
+          distM: 36.3
+          areaM2: 254.2
+          height: 4.0180182456970215
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020 []
+          centroid: &id021
+          - -116.2901425
+          - 44.1768065
+        topCandidates:
+        - gers: d28c9753-be55-4960-9c0e-89bd42c207ad
+          version: 4
+          score: 3.7
+          distM: 36.3
+          areaM2: 254.2
+          height: 4.0180182456970215
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 35531019-6c20-4de5-87f9-54c288ea74cf
+          version: 4
+          score: 0.0
+          distM: 92.5
+          areaM2: 112.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2891438
+          - 44.1760245
+        - gers: 1f17e68b-4d4e-4fc0-97ed-ed811cf5a40d
+          version: 4
+          score: 0.0
+          distM: 71.7
+          areaM2: 156.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2891333
+          - 44.1761957
+        - gers: 5686eb6b-fdcc-4bb0-af6b-05fe5a563ba0
+          version: 4
+          score: 0.0
+          distM: 119.7
+          areaM2: 160.8
+          height: 4.684285640716553
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2910745
+          - 44.1765795
+        - gers: 97e25233-3cc6-4e53-8fa4-373c70a0ed4e
+          version: 4
+          score: 0.0
+          distM: 300.1
+          areaM2: 68.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.2933598
+          - 44.176633
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: hipped rectangular mass, louvered cupola and tall plain 1/1 sash at documented counts improved
+          with no regression, but front-gabled porch still reads as a flat post slab rather than the prominent gabled bay
+          in the photo
+        judgeRounds: 3
+  e7417a59-9c65-4b5b-a207-e8ab98cbab02:
+    gersId: e7417a59-9c65-4b5b-a207-e8ab98cbab02
+    nrhpRefs:
+    - '95000506'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: e7417a59-9c65-4b5b-a207-e8ab98cbab02
+      version: 2
+    footprintProblem: none
+    modelFile: 95000506/candidate.gltf
+    modelPath: models/idaho/gem/95000506/candidate.gltf
+    bytes: 142663
+    sha256: bdf740498680896a21455a0ed218d5ec761a37960d5a6241cb64adeaeb3a5d56
+    web:
+    - ref: '95000506'
+      name: Oregon Short Line Railway Depot
+      city: Emmett
+      county: Gem
+      address: 119 N. Commercial Ave.
+      lon: -116.501407225
+      lat: 43.87639785
+      gers: e7417a59-9c65-4b5b-a207-e8ab98cbab02
+      eave: 4.4
+      total: 7.2
+    anchor:
+      lon: -116.501407225
+      lat: 43.87639785
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000610cf67013205dc0f4cb16ff2df0454049c78b3b14205dc0cf17d6e830f04540a51309a61a205dc0e304018d2df045401673c6e619205dc0202922c32af04540610cf67013205dc0f4cb16ff2df04540
+      bbox:
+      - -116.5016265
+      - 43.876305
+      - -116.5011866
+      - 43.8764926
+    metadata:
+      nrhp:
+        ref: '95000506'
+        name: Oregon Short Line Railway Depot
+        resourceType: building
+        address: 119 N. Commercial Ave.
+        city: Emmett
+        county: Gem
+        state: IDAHO
+        certDate: 1995-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.50135762999997
+        - 43.87637455000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000506.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000506.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000506
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e7417a59-9c65-4b5b-a207-e8ab98cbab02
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 345.1
+          height: 4.649961948394775
+          name: Thunder Mountain Line
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id024
+          - -116.5014057
+          - 43.8763982
+        topCandidates:
+        - gers: e7417a59-9c65-4b5b-a207-e8ab98cbab02
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 345.1
+          height: 4.649961948394775
+          name: Thunder Mountain Line
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 70a7cf5c-8e5d-4096-a9c0-e65c6ed8458c
+          version: 1
+          score: 7.1
+          distM: 32.9
+          areaM2: 444.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.5012235
+          - 43.8759051
+        - gers: b6841a9c-1e1d-447f-9ccb-737a6b7d196a
+          version: 2
+          score: 2.4
+          distM: 37.6
+          areaM2: 58.3
+          height: 2.1444969177246094
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.5016605
+          - 43.876056
+        - gers: 32989bb6-217c-4a14-938c-dea339838423
+          version: 2
+          score: 0.0
+          distM: 441.1
+          areaM2: 214.4
+          height: 2.9111714363098145
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.5020129
+          - 43.8723379
+        - gers: 06e62d21-d6ca-4e9a-9f97-0b828e7b6de0
+          version: 2
+          score: 0.0
+          distM: 532.4
+          areaM2: 127.4
+          height: 4.986794471740723
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.4975575
+          - 43.8723415
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Freight sliding doors/bracketed cornice and waiting-room bay hoods are simplified; sash regularity
+          is imperfect
+        judgeRounds: 1
+  21220266-d02d-4c3f-8367-ddab68bb1d41:
+    gersId: 21220266-d02d-4c3f-8367-ddab68bb1d41
+    nrhpRefs:
+    - '97000766'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97000766'
+    county: Gem
+    countySlug: gem
+    alsoInCounties: []
+    overture:
+    - gersId: 21220266-d02d-4c3f-8367-ddab68bb1d41
+      version: 2
+    footprintProblem: too-big
+    modelFile: 97000766/candidate.gltf
+    modelPath: models/idaho/gem/97000766/candidate.gltf
+    bytes: 86531
+    sha256: 4645394c96b0ed043d82c83fde0c17a316bf31ed921d50b58afbe07f3572be0d
+    web:
+    - ref: '97000766'
+      name: Sweet Methodist Episcopal Church
+      city: Sweet
+      county: Gem
+      address: 7200 Sweet-Ola Hwy
+      lon: -116.32766925
+      lat: 43.96904225
+      gers: 21220266-d02d-4c3f-8367-ddab68bb1d41
+      eave: 4.6
+      total: 10.5
+    anchor:
+      lon: -116.32766925
+      lat: 43.96904225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000001b2c9ca4f9145dc01f6adb300afc45406e6c76a4fa145dc04240be840afc4540d331e719fb145dc0732cefaa07fc454058923cd7f7145dc097361c9606fc4540f3cccb61f7145dc00742b28009fc454017d7f84cf6145dc013f06b2409fc4540ac3aab05f6145dc0d789cbf10afc4540e013eb54f9145dc083fb010f0cfc45401b2c9ca4f9145dc01f6adb300afc4540
+      bbox:
+      - -116.327826
+      - 43.968951
+      - -116.327516
+      - 43.969118
+    metadata:
+      nrhp:
+        ref: '97000766'
+        name: Sweet Methodist Episcopal Church
+        resourceType: building
+        address: 7200 Sweet-Ola Hwy
+        city: Sweet
+        county: Gem
+        state: IDAHO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.32767438999997
+        - 43.96903418000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000766.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000766.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000766
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 21220266-d02d-4c3f-8367-ddab68bb1d41
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 267.9
+          height: 4.483226776123047
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id027
+          - -116.3276786
+          - 43.9690357
+        topCandidates:
+        - gers: 21220266-d02d-4c3f-8367-ddab68bb1d41
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 267.9
+          height: 4.483226776123047
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 0c2ac1ba-03d7-4a80-b4a6-f55ca268de04
+          version: 2
+          score: 19.2
+          distM: 20.8
+          areaM2: 113.1
+          height: 5.0120978355407715
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -116.3276475
+          - 43.968782
+        - gers: ed78bef1-8d93-4f72-ba5e-92f90b40ec37
+          version: 4
+          score: 0.0
+          distM: 420.5
+          areaM2: 709.5
+          height: 3.5484580993652344
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3290305
+          - 43.965197
+        - gers: 67a36be1-4a7b-4089-92b3-3101df2a896b
+          version: 2
+          score: 0.0
+          distM: 442.0
+          areaM2: 243.0
+          height: 5.097999095916748
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.3300858
+          - 43.9653541
+        - gers: 898e3b3b-ceb8-45da-b701-f16ba630a8bf
+          version: 2
+          score: 0.0
+          distM: 450.8
+          areaM2: 68.0
+          height: 3.6252856254577637
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.330326
+          - 43.965386
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: church/entry/square belfry with flared cap and spire at documented dims, plain false-Gothic sash
+          and single-plane annex shed, no regression; belfry louvers/diamond casement still read dark/small and annex reads
+          detached
+        judgeRounds: 3
