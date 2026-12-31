@@ -27,15 +27,22 @@ def build():
     s.roof_gable(U0,U1,V0,V1,EAVE,11.2,axis='u',over=0.3)
     s.box(CU-4.2,CU+0.5,CV-3.2,CV+3.2,9.0,14.2,mat='wall')
     s.roof_gable(CU-4.2,CU+0.5,CV-3.2,CV+3.2,14.2,TOTAL,axis='v',over=0.25)
-    s.win(F,0.42,1.1,10.6,12.2); s.win(Bk,0.42,1.1,10.6,12.2)
+    # loft windows on the narrower headhouse faces themselves (not floating on main plane)
+    HF=((CU-4.2,CV-3.2),(CU+0.5,CV-3.2)); HB=((CU+0.5,CV+3.2),(CU-4.2,CV+3.2))
+    s.win(HF,0.5,1.1,10.6,12.2); s.win(HB,0.5,1.1,10.6,12.2)
+    s.win(((CU-4.2,CV+3.2),(CU-4.2,CV-3.2)),0.5,0.9,10.6,12.0)
     s.win(F,0.42,1.0,0.05,2.3,'door'); s.win(F,0.42,0.9,7.4,8.6)
+    s.win(Bk,0.42,1.0,0.05,2.3,'door'); s.win(Bk,0.42,0.9,7.4,8.6)
     for seg in (Lf,Rt): s.win(seg,0.5,2.2,0.05,3.0,'door'); s.win(seg,0.5,0.9,7.4,8.6)
-    s.cyl(U1+2.6,CV,2.7,0,9.6,mat='wall',seg=14)
-    s.cone(U1+2.6,CV,2.9,9.6,11.0,mat='roof',seg=14)
-    s.box(U0+1,U1-1,V0-2.4,V0,0,3.4,mat='wall'); s.roof_shed_v(U0+1,U1-1,V0-2.4,V0,2.9,3.7)
-    s.box(U1,U1+2.2,CV-3,CV+0.5,0,3.2,mat='wall')
+    # east round bin pulled in/smaller so it attaches within footprint bbox
+    s.cyl(U1+0.7,CV,1.9,0,9.6,mat='wall',seg=14)
+    s.cone(U1+0.7,CV,2.05,9.6,11.0,mat='roof',seg=14)
+    s.box(U0+1.5,U1-2.0,V0-1.4,V0,0,3.2,mat='wall'); s.roof_shed_v(U0+1.5,U1-2.0,V0-1.4,V0,2.7,3.5)
+    s.win(((U0+1.5,V0-1.4),(U1-2.0,V0-1.4)),0.5,1.6,0.05,2.4,'door')
+    s.box(U1,U1+1.1,CV-2.6,CV+0.2,0,3.0,mat='wall')
     for h in (2.4,4.8,7.2): s.band(U0,U1,V0,V1,h,h+0.18,mat='accent',off=0.06)
-    s.box(CU-0.25,CU+0.25,V0-2.8,V0-0.2,4.6,5.0,mat='accent')
+    # loading spout on north face below loft loading-bay window/door
+    s.box(CU-2.1,CU-1.6,V1,V1+1.7,4.4,4.85,mat='accent')
     return s
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Eave 9.0m/total 15.5m from nomination dimensions/form + photo proportion; Overture height not used as truth.",photo_credit="NRHP nomination Photos PDF")
 def main():

@@ -9,8 +9,9 @@ gers_id: 8f18eecc-4d55-4f41-9e35-97526762dee2
 overture_version: 4
 status: held
 held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
-  iteration continues; awaiting judge; identity_held assumptive match (score 18.3,
-  21.7m east of point on Broadway)
+  iteration continues; below judge pass bar (mean 3.0, verdict HELD); ships with quality
+  noted, iteration continues; awaiting judge; identity_held assumptive match (score
+  18.3, 21.7m east of point on Broadway)
 lon: -98.30731733
 lat: 34.36084633
 eave_height_m: 11.0
@@ -45,8 +46,9 @@ quality:
   - 2.0
   footprint_fit: 2.0
   held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
-    iteration continues; awaiting judge; identity_held assumptive match (score 18.3,
-    21.7m east of point on Broadway)
+    iteration continues; below judge pass bar (mean 3.0, verdict HELD); ships with
+    quality noted, iteration continues; awaiting judge; identity_held assumptive match
+    (score 18.3, 21.7m east of point on Broadway)
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

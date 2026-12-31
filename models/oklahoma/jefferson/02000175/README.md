@@ -8,9 +8,10 @@ address: 124 West Broadway
 gers_id: cb25c05e-7067-47d9-9a0f-f44b12b39e88
 overture_version: 4
 status: held
-held_reason: 'below judge pass bar (mean 2.6, verdict HELD); ships with quality noted,
-  iteration continues; identity_held: merged/oversize footprint, text-only (photos
-  not digitized); awaiting judge'
+held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 2.6, verdict HELD); ships with quality
+  noted, iteration continues; identity_held: merged/oversize footprint, text-only
+  (photos not digitized); awaiting judge'
 lon: -98.00256533
 lat: 34.16530655
 eave_height_m: 6.2
@@ -36,17 +37,18 @@ publishable: false
 footprint_problem: merged
 quality:
   verdict: HELD
-  score: 2.6
+  score: 2.8
   scores_massing_openings_features_materials_footprint:
   - 3.0
   - 3.0
-  - 2.0
+  - 3.0
   - 3.0
   - 2.0
   footprint_fit: 2.0
-  held_reason: 'below judge pass bar (mean 2.6, verdict HELD); ships with quality
-    noted, iteration continues; identity_held: merged/oversize footprint, text-only
-    (photos not digitized); awaiting judge'
+  held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality
+    noted, iteration continues; below judge pass bar (mean 2.6, verdict HELD); ships
+    with quality noted, iteration continues; identity_held: merged/oversize footprint,
+    text-only (photos not digitized); awaiting judge'
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

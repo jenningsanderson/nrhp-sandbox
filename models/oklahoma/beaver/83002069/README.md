@@ -8,9 +8,10 @@ address: U.S. 64
 gers_id: a05f6b8f-174a-4030-a55d-6be716db26ff
 overture_version: 1
 status: held
-held_reason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted,
-  iteration continues; awaiting judge; identity_held exact-name at 248 m from NRHP
-  point
+held_reason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 2.6, verdict HELD); ships with quality
+  noted, iteration continues; awaiting judge; identity_held exact-name at 248 m from
+  NRHP point
 lon: -100.19451265
 lat: 36.87565858
 eave_height_m: 9.0
@@ -36,17 +37,18 @@ publishable: false
 footprint_problem: complex
 quality:
   verdict: HELD
-  score: 2.6
+  score: 2.8
   scores_massing_openings_features_materials_footprint:
   - 3.0
-  - 2.0
+  - 3.0
   - 3.0
   - 3.0
   - 2.0
   footprint_fit: 2.0
-  held_reason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted,
-    iteration continues; awaiting judge; identity_held exact-name at 248 m from NRHP
-    point
+  held_reason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
+    iteration continues; below judge pass bar (mean 2.6, verdict HELD); ships with
+    quality noted, iteration continues; awaiting judge; identity_held exact-name at
+    248 m from NRHP point
   sculptor_agent: null
   judge_agent: null
   fix_agent: null
@@ -58,7 +60,7 @@ quality:
 # 83002069 — Knowles Grain Elevator
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -78,6 +80,7 @@ Anchor = footprint ring vertex-mean (-100.19451265, 36.87565858), never the NRHP
 1. Massing: footprint-rooted 13.0×9.0 m block (centre offset 0.0,0.0 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: loft windows moved onto the narrower headhouse faces (no longer floating on main plane); east round bin shrunk/pulled in and lean-tos reduced toward footprint; north door and loading spout aligned under north loft loading bay.
 
 Heights eave 9.0 m / total 15.5 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

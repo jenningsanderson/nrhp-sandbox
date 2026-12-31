@@ -25,13 +25,21 @@ def build():
     s=UVSculptor(PTS,T,_th)
     s.walls(U0,U1,V0,V1,0,EAVE)
     s.roof_gable(U0,U1,V0,V1,EAVE,TOTAL,axis='v',over=0.35)
-    for t in (0.22,0.55,0.82): s.win(Rt,t,0.95,0.75,2.05)
-    s.win(Rt,0.38,1.05,0.05,2.1,'door')
+    for t in (0.14,0.66,0.88): s.win(Rt,t,0.95,0.75,2.05)
+    s.win(Rt,0.40,1.05,0.05,2.1,'door')
     for t in (0.3,0.7): s.win(Lf,t,0.9,0.8,2.0)
     s.win(F,0.5,0.9,0.8,2.0); s.win(Bk,0.5,1.0,0.05,2.1,'door')
     s.band(U0,U1,V0,V1,0,0.35,mat='accent',off=0.04)
-    s.chimney(CU,CV-3.4,3.6,5.0,0.6)
-    s.steps(Rt,0.38,w=1.5,top=0.25,n=1)
+    # exposed log-like corner stacks from photo; no chimney (undocumented)
+    for uu in (U0,U1):
+     for vv in (V0,V1):
+      for i in range(6):
+       w=0.34 if i%2==0 else 0.26
+       s.box(uu-w/2,uu+w/2,vv-w/2,vv+w/2,i*0.4,i*0.4+0.34,mat='accent')
+    # darker stucco over sod portion / north gable end
+    s.box(U0+0.05,U1-0.05,V1-0.07,V1+0.02,0.35,EAVE,mat='accent')
+    s.box(U0+0.7,U1-0.7,V1-0.05,V1+0.02,EAVE,TOTAL-0.55,mat='accent')
+    s.steps(Rt,0.40,w=1.5,top=0.25,n=1)
     return s
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Eave 2.4m/total 4.3m from nomination dimensions/form + photo proportion; Overture height not used as truth.",photo_credit="NRHP nomination Photos PDF")
 def main():

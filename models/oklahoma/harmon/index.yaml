@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 34.694622
 counts:
   entries: 4
-  finished: 0
-  held: 4
+  finished: 1
+  held: 3
   queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   58f46a6a-4f13-4576-85a0-01c92e6be906:
     gersId: 58f46a6a-4f13-4576-85a0-01c92e6be906
@@ -189,8 +189,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held:
-      footprint too-small/truncated vs long north elevation; awaiting judge'
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held: footprint too-small/truncated
+      vs long north elevation; awaiting judge'
     heldRefs:
     - '07001267'
     county: Harmon
@@ -250,8 +251,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001267
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'see README match decision; identity_held: footprint too-small/truncated vs long north elevation; awaiting
-          judge'
+        identity: 'see README match decision; below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: footprint too-small/truncated vs long north elevation; awaiting judge'
         chosen:
           gers: 7a9495ce-76a1-4270-a186-1645a2473df4
           version: 4
@@ -338,26 +339,26 @@ models:
         rejudgeAgent: null
         independent: true
         scores:
-        - 2.0
+        - 3.0
         - 3.0
         - 3.0
         - 4.0
         - 2.0
-        mean: 2.8
+        mean: 3.0
         verdict: HELD
-        largestDiscrepancy: 'footprint is truncated: long north elevation with eight second-floor windows is compressed onto
-          a ~12m facade, so building depth/length are wrong'
-        judgeRounds: 1
+        largestDiscrepancy: chosen 134.1m2 footprint remains truncated/too-small; stage-5 correctly extends massing west to
+          the documented long north elevation, so the model now overhangs the GERS footprint and a rematch/merged footprint
+          is still owed
+        judgeRounds: 2
   e81cddb2-e70e-4bcc-9ac6-3d6922ebe08a:
     gersId: e81cddb2-e70e-4bcc-9ac6-3d6922ebe08a
     nrhpRefs:
     - 09000215
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
-    heldRefs:
-    - 09000215
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
     county: Harmon
     countySlug: harmon
     alsoInCounties: []
@@ -502,15 +503,15 @@ models:
         independent: true
         scores:
         - 3.0
-        - 3.0
+        - 4.0
         - 3.0
         - 4.0
         - 4.0
-        mean: 3.4
-        verdict: HELD
-        largestDiscrepancy: 'east facade under-modelled: five steps vs documented seven, four tall windows per side vs five
-          window spaces, centre concrete/wheat panel too plain and high'
-        judgeRounds: 1
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: centre concrete/wheat panel remains schematic and stamped UNITED STATES POST OFFICE lettering,
+          lampposts and porch railing are absent; exterior judged from Section 7 only (rendered photos are interior mural)
+        judgeRounds: 2
   6afdcdd7-2f43-443c-a185-09fa52d1d450:
     gersId: 6afdcdd7-2f43-443c-a185-09fa52d1d450
     nrhpRefs:
@@ -518,8 +519,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; identity_held:
-      named footprint south of chosen point-in footprint; awaiting judge'
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; identity_held: named footprint south
+      of chosen point-in footprint; awaiting judge'
     heldRefs:
     - '84003031'
     county: Harmon
@@ -579,8 +581,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003031
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'see README match decision; identity_held: named footprint south of chosen point-in footprint; awaiting
-          judge'
+        identity: 'see README match decision; below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: named footprint south of chosen point-in footprint; awaiting judge'
         chosen:
           gers: 6afdcdd7-2f43-443c-a185-09fa52d1d450
           version: 4
@@ -672,11 +674,11 @@ models:
         scores:
         - 4.0
         - 4.0
-        - 3.0
+        - 4.0
         - 3.0
         - 2.0
-        mean: 3.2
+        mean: 3.4
         verdict: HELD
         largestDiscrepancy: 'identity unresolved: OSM-named Harmon County Courthouse footprint lies south of chosen point-in
-          footprint, so this may be wrong/annex building'
-        judgeRounds: 1
+          footprint, so this may be wrong/annex building; geometry fix cannot resolve it'
+        judgeRounds: 2

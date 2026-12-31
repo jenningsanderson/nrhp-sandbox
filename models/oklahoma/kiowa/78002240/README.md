@@ -7,9 +7,8 @@ city: Hobart
 address: Main and 3rd Sts.
 gers_id: eeec8b3d-1815-4a67-aba9-58e3018bd724
 overture_version: 4
-status: held
-held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -99.09273676
 lat: 35.02617743
 eave_height_m: 11.0
@@ -31,20 +30,19 @@ anchor:
   - 35.0259245
   - -99.0924832
   - 35.0264078
-publishable: false
+publishable: true
 footprint_problem: merged
 quality:
-  verdict: HELD
-  score: 3.4
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
   - 3.0
-  - 3.0
-  - 3.0
+  - 4.0
+  - 4.0
   - 4.0
   - 3.0
   footprint_fit: 3.0
-  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null
@@ -56,7 +54,7 @@ quality:
 # 78002240 — Hobart City Hall
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -76,6 +74,7 @@ Anchor = footprint ring vertex-mean (-99.09273676, 35.02617743), never the NRHP 
 1. Massing: footprint-rooted 30.5×21.3 m block (centre offset -2.4,-17.0 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: recessed flush-framed south portico replaces projecting column canopy; centre door narrowed and storefront bays moved clear of it; upper arched bays densified to eight; undocumented chimney removed.
 
 Heights eave 11.0 m / total 13.5 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

@@ -8,8 +8,9 @@ address: N. Main St.
 gers_id: c391056c-2972-4630-8a46-5491a31fde48
 overture_version: 4
 status: held
-held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
-  iteration continues; identity_held: merged footprint, main square block modelled;
+held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 2.8, verdict HELD); ships with quality
+  noted, iteration continues; identity_held: merged footprint, main square block modelled;
   awaiting judge'
 lon: -98.00112439
 lat: 34.16555187
@@ -36,17 +37,18 @@ publishable: false
 footprint_problem: merged
 quality:
   verdict: HELD
-  score: 2.8
+  score: 3.0
   scores_massing_openings_features_materials_footprint:
   - 3.0
   - 3.0
-  - 2.0
+  - 3.0
   - 4.0
   - 2.0
   footprint_fit: 2.0
-  held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality
-    noted, iteration continues; identity_held: merged footprint, main square block
-    modelled; awaiting judge'
+  held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality
+    noted, iteration continues; below judge pass bar (mean 2.8, verdict HELD); ships
+    with quality noted, iteration continues; identity_held: merged footprint, main
+    square block modelled; awaiting judge'
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

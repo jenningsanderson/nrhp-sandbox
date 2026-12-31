@@ -8,8 +8,10 @@ address: Main St. and Ave. C
 gers_id: 9fadb70c-af4c-4438-b01a-2979ecb1b1a2
 overture_version: 2
 status: held
-held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
-  iteration continues; awaiting judge; identity_held size-reassigned, nearest rejected
+held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 3.0, verdict HELD); ships with quality
+  noted, iteration continues; awaiting judge; identity_held size-reassigned, nearest
+  rejected
 lon: -100.51801022
 lat: 36.817517
 eave_height_m: 2.4
@@ -35,16 +37,18 @@ publishable: false
 footprint_problem: none
 quality:
   verdict: HELD
-  score: 3.0
+  score: 3.4
   scores_massing_openings_features_materials_footprint:
   - 4.0
   - 3.0
-  - 2.0
+  - 4.0
   - 3.0
   - 3.0
   footprint_fit: 3.0
-  held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
-    iteration continues; awaiting judge; identity_held size-reassigned, nearest rejected
+  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
+    iteration continues; below judge pass bar (mean 3.0, verdict HELD); ships with
+    quality noted, iteration continues; awaiting judge; identity_held size-reassigned,
+    nearest rejected
   sculptor_agent: null
   judge_agent: null
   fix_agent: null
@@ -56,7 +60,7 @@ quality:
 # 74001654 — Lane Cabin
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -76,6 +80,7 @@ Anchor = footprint ring vertex-mean (-100.51801022, 36.81751700), never the NRHP
 1. Massing: footprint-rooted 5.8×11.2 m block (centre offset 0.0,0.0 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: undocumented chimney removed; exposed log-like corner stacks added at all corners; darker stucco differentiated on sod/north gable end; east door/window spacing uncrowded.
 
 Heights eave 2.4 m / total 4.3 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

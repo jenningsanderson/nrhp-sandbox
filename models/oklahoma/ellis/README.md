@@ -5,14 +5,14 @@ Code only in GitHub: `index.yaml` (NRHP ref → GERS census) + per-building
 separate county archive `oklahoma-ellis-models.zip` (download/S3, not git).
 Ship everything with quality noted; iterate up to 10 rounds while improving.
 
-- Census entries: 9 · sculpt scripts: 3 · packages built: 3 · package failures: 0 · census refs without sculpt: 6
+- Census entries: 9 · sculpt scripts: 3 · census refs without sculpt: 6
 - Index counts: `{"entries": 9, "finished": 0, "held": 3, "queued": 0, "unmatched": 6, "publishableRefs": 0}`
 
 | NRHP ref | Building | City | GERS | Status | Quality verdict | Score |
 |---|---|---|---|---|---|---|
-| [83004169](83004169/README.md) | Bank of Gage | Gage | `3df0c924-07c4-4898-9491-344ae8374a50` | held | HELD | [{'label': 'Final', 'scores': '3/3.5/3/3/2 = 2.90'}] |
-| [85000681](85000681/README.md) | Ellis County Courthouse | Arnett | `9200e93b-5354-4982-988a-c621fb51e9dd` | held | HELD | [{'label': 'Final', 'scores': '3.5/3/3.5/3/3 = 3.20'}] |
-| [85000788](85000788/README.md) | Carr, George, Ranch House | Camargo | `f12249b5-851a-437e-9e25-48242cb7f100` | held | HELD | [{'label': 'Final', 'scores': '3/3/3/3/2 = 2.80'}] |
+| [83004169](83004169/README.md) | Bank of Gage | Gage | `3df0c924-07c4-4898-9491-344ae8374a50` | held | HELD | 2.9 |
+| [85000681](85000681/README.md) | Ellis County Courthouse | Arnett | `9200e93b-5354-4982-988a-c621fb51e9dd` | held | HELD | 3.2 |
+| [85000788](85000788/README.md) | Carr, George, Ranch House | Camargo | `f12249b5-851a-437e-9e25-48242cb7f100` | held | HELD | 2.8 |
 
 ## Census refs without a sculpt script yet
 

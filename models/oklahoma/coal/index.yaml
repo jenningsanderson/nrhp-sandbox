@@ -1,0 +1,641 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Coal
+countySlug: coal
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.289108
+- 34.452313
+- -96.132164
+- 34.619594
+counts:
+  entries: 5
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  0b415383-9003-43c3-9380-1de482fdc7c1:
+    gersId: 0b415383-9003-43c3-9380-1de482fdc7c1
+    nrhpRefs:
+    - '06001112'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 7.9m score 32.1, footprint 16.2x10.3m/146m2 smaller than nomination 70x34ft/221m2 (truncated ML footprint);
+      awaiting judge'
+    heldRefs:
+    - '06001112'
+    county: Coal
+    countySlug: coal
+    alsoInCounties: []
+    overture:
+    - gersId: 0b415383-9003-43c3-9380-1de482fdc7c1
+      version: 4
+    footprintProblem: too-small
+    modelFile: 06001112/candidate.gltf
+    modelPath: models/oklahoma/coal/06001112/candidate.gltf
+    bytes: 163018
+    sha256: 080bb023e16f50fe6fda615ead6511177527c2db03c12d0156ef2cbbf80ed9d3
+    web:
+    - ref: '06001112'
+      name: Merchants National Bank Building
+      city: Lehigh
+      county: Coal
+      address: SW corner of Main and Railway Sts.
+      lon: -96.22505233
+      lat: 34.46412586
+      gers: 0b415383-9003-43c3-9380-1de482fdc7c1
+      eave: 10.4
+      total: 15.2
+    anchor:
+      lon: -96.22505233
+      lat: 34.46412586
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000008add8838670e58c0e958ef81673b41408ac67f26670e58c0fb0b981b673b4140140f8354650e58c0605b3ffd673b41404f6c4fda650e58c0b72407ec6a3b41406072480f680e58c02f2d8fda693b4140062ae3df670e58c077b17ad1683b41408964236b680e58c0f4d25e8e683b4140a766c526680e58c0ae122c0e673b41408add8838670e58c0e958ef81673b4140
+      bbox:
+      - -96.2251232
+      - 34.4640825
+      - -96.2249347
+      - 34.4642005
+    metadata:
+      nrhp:
+        ref: '06001112'
+        name: Merchants National Bank Building
+        resourceType: building
+        address: SW corner of Main and Railway Sts.
+        city: Lehigh
+        county: Coal
+        state: OKLAHOMA
+        certDate: 2006-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.22489923199998
+        - 34.46404551400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001112.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001112.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001112
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 7.9m score 32.1, footprint 16.2x10.3m/146m2
+          smaller than nomination 70x34ft/221m2 (truncated ML footprint); awaiting judge'
+        chosen:
+          gers: 0b415383-9003-43c3-9380-1de482fdc7c1
+          version: 4
+          score: 32.1
+          distM: 7.9
+          areaM2: 146.4
+          height: 5.688295841217041
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 7.9m
+          centroid: &id003
+          - -96.2250263
+          - 34.4641371
+        topCandidates:
+        - gers: 0b415383-9003-43c3-9380-1de482fdc7c1
+          version: 4
+          score: 32.1
+          distM: 7.9
+          areaM2: 146.4
+          height: 5.688295841217041
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 6cc943ff-0c91-490f-9ec1-da451d41b180
+          version: 4
+          score: 9.5
+          distM: 30.5
+          areaM2: 120.7
+          height: 4.155301094055176
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2245774
+          - 34.4642364
+        - gers: b1a4f56f-6438-4aa3-8aaf-4c38bc0a31ad
+          version: 4
+          score: 8.7
+          distM: 31.3
+          areaM2: 119.1
+          height: 3.0849342346191406
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2249037
+          - 34.4636575
+        - gers: f7708c7b-c2a0-429e-9928-7953812d7866
+          version: 4
+          score: 6.8
+          distM: 33.2
+          areaM2: 100.1
+          height: 3.2719614505767822
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2244884
+          - 34.4639365
+        - gers: dbdef1af-21e6-44e7-bd5b-c8fb02f03153
+          version: 4
+          score: 0.0
+          distM: 183.9
+          areaM2: 148.8
+          height: 4.688340187072754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.225406
+          - 34.4623575
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: truncated footprint 146 m2 / 16.2x10.3 m vs nomination 70x34 ft (221 m2), shortening the long
+          east elevation
+        judgeRounds: 2
+  unmatched-07000257:
+    gersId: null
+    nrhpRefs:
+    - '07000257'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Coal
+    countySlug: coal
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07000257'
+      name: Keel Creek Bridge
+      city: Coalgate
+      county: Coal
+      address: OK 31 over Keel Creek
+      lon: -96.14516441099994
+      lat: 34.60959356200004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07000257'
+        name: Keel Creek Bridge
+        resourceType: structure
+        address: OK 31 over Keel Creek
+        city: Coalgate
+        county: Coal
+        state: OKLAHOMA
+        certDate: 2007-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -96.14516441099994
+        - 34.60959356200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000257.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000257.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000257
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  377d912f-af8c-4d94-a107-4bbace9b0cc9:
+    gersId: 377d912f-af8c-4d94-a107-4bbace9b0cc9
+    nrhpRefs:
+    - 09000214
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Coal
+    countySlug: coal
+    alsoInCounties: []
+    overture:
+    - gersId: 377d912f-af8c-4d94-a107-4bbace9b0cc9
+      version: 2
+    footprintProblem: none
+    modelFile: 09000214/candidate.gltf
+    modelPath: models/oklahoma/coal/09000214/candidate.gltf
+    bytes: 95685
+    sha256: 2c161d0545aef1643527308856caa7665b699f02d78643e1c98d8a5b59a991d8
+    web:
+    - ref: 09000214
+      name: United States Post Office Coalgate
+      city: Coalgate
+      county: Coal
+      address: 38 N. Main St.
+      lon: -96.21781414
+      lat: 34.53917586
+      gers: 377d912f-af8c-4d94-a107-4bbace9b0cc9
+      eave: 4.6
+      total: 5.4
+    anchor:
+      lon: -96.21781414
+      lat: 34.53917586
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000b526cc6af00d58c0f7cec36405454140f0b4464ef00d58c0d3c4967906454140d1eeeb1bf30d58c085df974407454140480845a9f30d58c08206f6f301454140c0bae0c2f00d58c0beae152301454140910832a7f00d58c04cab7c2a02454140ea3c2afeef0d58c02903acfa01454140f02a10e2ef0d58c0c93cf20703454140d9d4d40def0d58c0821a63cc0245414050f1c9d4ee0d58c05148d7f104454140b526cc6af00d58c0f7cec36405454140
+      bbox:
+      - -96.2179969
+      - 34.5390972
+      - -96.2177021
+      - 34.5392843
+    metadata:
+      nrhp:
+        ref: 09000214
+        name: United States Post Office Coalgate
+        resourceType: building
+        address: 38 N. Main St.
+        city: Coalgate
+        county: Coal
+        state: OKLAHOMA
+        certDate: 2009-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.21796113599999
+        - 34.53925020600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000214.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000214.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000214
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 377d912f-af8c-4d94-a107-4bbace9b0cc9
+          version: 2
+          score: 103.9
+          distM: 0.0
+          areaM2: 373.1
+          height: 4.132679462432861
+          name: Coalgate Post Office
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.56 'Coalgate Post Office'
+          centroid: &id006
+          - -96.2178655
+          - 34.5391881
+        topCandidates:
+        - gers: 377d912f-af8c-4d94-a107-4bbace9b0cc9
+          version: 2
+          score: 103.9
+          distM: 0.0
+          areaM2: 373.1
+          height: 4.132679462432861
+          name: Coalgate Post Office
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 90812f19-4f21-4a04-92e0-d7353e1e6515
+          version: 4
+          score: 13.5
+          distM: 26.5
+          areaM2: 502.0
+          height: 4.01364278793335
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2180132
+          - 34.5388948
+        - gers: cf4dd5df-b70d-4d47-aeec-b3d6450811ce
+          version: 4
+          score: 2.2
+          distM: 37.8
+          areaM2: 169.2
+          height: 3.5860846042633057
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2175711
+          - 34.5395317
+        - gers: 23926c7e-b51e-4266-b612-8970e20dd23b
+          version: 2
+          score: 0.0
+          distM: 240.4
+          areaM2: 308.6
+          height: 2.9673469066619873
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2182585
+          - 34.5370126
+        - gers: 1972f29a-2de2-4380-8728-b0ebd7c10423
+          version: 4
+          score: 0.0
+          distM: 326.0
+          areaM2: 213.2
+          height: 3.7483108043670654
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2154533
+          - 34.5370364
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: exterior evidence is text-led (photo pages are mural interiors); flagpole is not documented in
+          the cited Section 7 summary
+        judgeRounds: 1
+  unmatched-82003676:
+    gersId: null
+    nrhpRefs:
+    - '82003676'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Coal
+    countySlug: coal
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82003676'
+      name: Smallwood, Benjamin Franklin, House
+      city: Lehigh
+      county: Coal
+      address: W of Lehigh
+      lon: -96.27610849599995
+      lat: 34.46231344600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82003676'
+        name: Smallwood, Benjamin Franklin, House
+        resourceType: building
+        address: W of Lehigh
+        city: Lehigh
+        county: Coal
+        state: OKLAHOMA
+        certDate: 1982-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.27610849599995
+        - 34.46231344600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003676.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003676.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003676
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  61fabcfa-98fd-4aa1-a44b-f9d804d5d328:
+    gersId: 61fabcfa-98fd-4aa1-a44b-f9d804d5d328
+    nrhpRefs:
+    - '88001382'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      size-convergence reassignment to 691m2 candidate 13.7m (nearest fragments 169/295m2 rejected as split footprint); footprint
+      larger than 91x59ft gym, gym modelled at nomination dims within it; awaiting judge'
+    heldRefs:
+    - '88001382'
+    county: Coal
+    countySlug: coal
+    alsoInCounties: []
+    overture:
+    - gersId: 61fabcfa-98fd-4aa1-a44b-f9d804d5d328
+      version: 2
+    footprintProblem: merged
+    modelFile: 88001382/candidate.gltf
+    modelPath: models/oklahoma/coal/88001382/candidate.gltf
+    bytes: 89538
+    sha256: 1ecc9b6b84bd15b53d7654355acc97ffd664f97f3fa47e6b7bf0938148b2a3ac
+    web:
+    - ref: '88001382'
+      name: Coalgate School Gymnasium--Auditorium
+      city: Coalgate
+      county: Coal
+      address: Fox and Frey Sts.
+      lon: -96.22041331
+      lat: 34.53387651
+      gers: 61fabcfa-98fd-4aa1-a44b-f9d804d5d328
+      eave: 5.2
+      total: 8.6
+    anchor:
+      lon: -96.22041331
+      lat: 34.53387651
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000080000005fe34405180e58c0a2f19fc95944414015af0d701c0e58c060cec7105b44414098d244e91c0e58c0ebc37aa356444140c870862c1c0e58c08c5f1d6c564441402d3993db1b0e58c0456ba05456444140b678c25c1c0e58c02a087998514441406a46abff180e58c0e9047e9e504441405fe34405180e58c0a2f19fc959444140
+      bbox:
+      - -96.2205146
+      - 34.5337103
+      - -96.2202161
+      - 34.5340291
+    metadata:
+      nrhp:
+        ref: '88001382'
+        name: Coalgate School Gymnasium--Auditorium
+        resourceType: building
+        address: Fox and Frey Sts.
+        city: Coalgate
+        county: Coal
+        state: OKLAHOMA
+        certDate: 1988-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.22062860799997
+        - 34.53372194100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: size-convergence reassignment to 691m2 candidate 13.7m (nearest
+          fragments 169/295m2 rejected as split footprint); footprint larger than 91x59ft gym, gym modelled at nomination
+          dims within it; awaiting judge'
+        chosen:
+          gers: 61fabcfa-98fd-4aa1-a44b-f9d804d5d328
+          version: 2
+          score: 26.3
+          distM: 13.7
+          areaM2: 691.1
+          height: 4.265105724334717
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 13.7m
+          centroid: &id009
+          - -96.2203643
+          - 34.5338771
+        topCandidates:
+        - gers: 1fbd4a00-837b-4b10-9749-fa385853b1a0
+          version: 2
+          score: 30.5
+          distM: 9.5
+          areaM2: 168.9
+          height: 2.8888111114501953
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.5m
+          centroid:
+          - -96.2207927
+          - 34.5336773
+        - gers: 3b8ac1b7-48c2-43aa-a70b-304c5dfb5d87
+          version: 2
+          score: 28.6
+          distM: 11.4
+          areaM2: 294.6
+          height: 4.11560583114624
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.4m
+          centroid:
+          - -96.2206955
+          - 34.5339447
+        - gers: 10d05bc5-2f62-4c85-ae29-b94c3abbf92f
+          version: 1
+          score: 28.4
+          distM: 11.6
+          areaM2: 68.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -96.2205163
+          - 34.5338493
+        - gers: 61fabcfa-98fd-4aa1-a44b-f9d804d5d328
+          version: 2
+          score: 26.3
+          distM: 13.7
+          areaM2: 691.1
+          height: 4.265105724334717
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: e6eab682-9c38-43f1-8cdb-39815c9a6c8e
+          version: 1
+          score: 18.7
+          distM: 21.3
+          areaM2: 173.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.3m
+          centroid:
+          - -96.2208937
+          - 34.5338301
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 2.0
+        mean: 3.6
+        verdict: HELD
+        largestDiscrepancy: merged 691 m2 footprint (gym plus attached school mass) vs nomination 91x59 ft / 499 m2; gym modelled
+          at nomination dims inside it
+        judgeRounds: 2

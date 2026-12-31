@@ -2,12 +2,12 @@
 """Beaver County Courthouse (84002964), Off US 270, Beaver City.
 Evidence read/viewed: NPS nomination Section 7 text + Photos PDF (cache-ok1-2). 1926 two-story square red brick courthouse, 75 ft square, nine bays each elevation, flat roof, triple-hung single-light windows, three rounded-arch windows above south entrance, stone sills/fascia painted white, east entrance recessed rounded arch, south entrance flat porch, metal/glass doors twin sidelights, 5 ft yellow-brick water table, bricked basement windows, continuous stone sill molding; photo viewed.
 MATCH: score 115 point-in-footprint+exact name, area 922.8 bbox 42.7x31.3 includes west annex/appendages; modelled 75 ft square main block + lower west annex; identity confident, footprint complex. Anchor = footprint ring vertex-mean, never NRHP point.
-Frame: u east width 22.9m, v north depth 22.9m, centre offset (5.0,-4.0) from anchor; front facade at -v (south) unless noted in build().
+Frame: u east width 22.9m, v north depth 22.9m, centre offset (6.1,0.1) from anchor; front facade at -v (south) unless noted in build().
 No procedural generator; explicit dimensions from evidence above."""
 import math, sys
 from pathlib import Path
 REF="84002964"; NAME="Beaver County Courthouse"; GERS="75d4eb24-c2a9-4272-bbfe-2db46f317fca"
-ANG=0.0; EAVE=9.2; TOTAL=10.0; W=22.9; D=22.9; CU=5.0; CV=-4.0
+ANG=0.0; EAVE=9.2; TOTAL=10.0; W=22.9; D=22.9; CU=6.1; CV=0.1
 WALL=[0.52, 0.29, 0.22, 1]; ROOF=[0.4, 0.38, 0.36, 1]; ACCENT=[0.9, 0.87, 0.8, 1]; TEXTURE="brick"
 ANCHOR=(-100.52163264,36.81591352)
 FOOTPRINTS=[
@@ -25,19 +25,34 @@ def build():
     s=UVSculptor(PTS,T,_th)
     s.walls(U0,U1,V0,V1,0,EAVE)
     s.box(U0,U1,V0,V1,EAVE,TOTAL,mat='wall')
-    s.walls(-25.0,U0-0.2,CV-7,CV+6,0,5.2)
-    s.box(-25.0,U0-0.2,CV-7,CV+6,5.2,5.7,mat='roof')
+    # lower west annex, reduced and windowed (not a blank dominant slab)
+    s.walls(-22.0,U0-0.2,CV-8,CV+5,0,4.6)
+    s.box(-22.0,U0-0.2,CV-8,CV+5,4.6,5.0,mat='roof')
+    AF=((-22.0,CV-8),(U0-0.2,CV-8)); AB=((U0-0.2,CV+5),(-22.0,CV+5)); AL=((-22.0,CV+5),(-22.0,CV-8))
+    for seg in (AF,AB):
+     for t in (0.18,0.42,0.66,0.88): s.win(seg,t,1.1,1.6,3.6)
+    for t in (0.3,0.7): s.win(AL,t,1.1,1.6,3.6)
+    # documented nine bays on each elevation
     for seg in (F,Bk,Lf,Rt):
-     for t in (0.10,0.21,0.32,0.68,0.79,0.90):
-      s.win(seg,t,1.25,1.9,4.1); s.win(seg,t,1.25,5.3,7.9)
+     for i in range(9):
+      t=(i+0.5)/9
+      if not (seg is F and i==4): s.win(seg,t,1.05,1.9,4.1)
+      if not (seg is F and i in (3,4,5)): s.win(seg,t,1.05,5.3,7.9)
+      s.win(seg,t,0.85,0.35,1.15)  # basement windows
     for t in (0.42,0.5,0.58): s.win(F,t,1.15,5.2,7.9,'arch')
-    s.win(F,0.5,2.2,0.1,3.3,'door'); s.win(Rt,0.5,2.2,0.1,3.3,'door')
+    s.win(F,0.5,2.2,0.1,3.3,'door')
+    # east recessed rounded-arch entrance with sidelights
+    s.box(U1-0.05,U1+0.14,CV-1.7,CV+1.7,0,4.1,mat='trim')
+    s.win(Rt,0.5,1.9,0.1,3.7,'arch')
+    s.win(Rt,0.435,0.55,0.8,3.0); s.win(Rt,0.565,0.55,0.8,3.0)
     s.band(U0,U1,V0,V1,8.45,8.85,mat='trim',off=0.10)
     s.band(U0,U1,V0,V1,7.95,8.2,mat='trim',off=0.08)
     s.band(U0,U1,V0,V1,0,1.5,mat='accent',off=0.06)
     s.band(U0,U1,V0,V1,1.75,1.95,mat='trim',off=0.07)
-    s.box(CU-2.6,CU+2.6,V0-1.8,V0,3.55,3.85,mat='trim')
-    for u in (CU-2.3,CU+2.3): s.column(u,V0-1.6,0,3.55,0.15)
+    # flat recessed south porch slab, no overstated columns
+    s.box(CU-2.6,CU+2.6,V0-1.15,V0,3.55,3.85,mat='trim')
+    s.box(CU-2.6,CU-2.35,V0-1.15,V0,0,3.55,mat='wall')
+    s.box(CU+2.35,CU+2.6,V0-1.15,V0,0,3.55,mat='wall')
     s.steps(F,0.5,w=3.0,top=0.45,n=3); s.steps(Rt,0.5,w=2.6,top=0.45,n=3)
     return s
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Eave 9.2m/total 10.0m from nomination dimensions/form + photo proportion; Overture height not used as truth.",photo_credit="NRHP nomination Photos PDF")

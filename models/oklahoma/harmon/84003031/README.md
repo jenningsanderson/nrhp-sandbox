@@ -8,9 +8,10 @@ address: W. Hollis St.
 gers_id: 6afdcdd7-2f43-443c-a185-09fa52d1d450
 overture_version: 4
 status: held
-held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
-  iteration continues; identity_held: named footprint south of chosen point-in footprint;
-  awaiting judge'
+held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 3.2, verdict HELD); ships with quality
+  noted, iteration continues; identity_held: named footprint south of chosen point-in
+  footprint; awaiting judge'
 lon: -99.91885122
 lat: 34.68462695
 eave_height_m: 15.0
@@ -36,17 +37,18 @@ publishable: false
 footprint_problem: wrong-building
 quality:
   verdict: HELD
-  score: 3.2
+  score: 3.4
   scores_massing_openings_features_materials_footprint:
   - 4.0
   - 4.0
-  - 3.0
+  - 4.0
   - 3.0
   - 2.0
   footprint_fit: 2.0
-  held_reason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality
-    noted, iteration continues; identity_held: named footprint south of chosen point-in
-    footprint; awaiting judge'
+  held_reason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality
+    noted, iteration continues; below judge pass bar (mean 3.2, verdict HELD); ships
+    with quality noted, iteration continues; identity_held: named footprint south
+    of chosen point-in footprint; awaiting judge'
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

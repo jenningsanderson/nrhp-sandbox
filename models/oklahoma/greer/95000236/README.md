@@ -35,12 +35,12 @@ anchor:
 publishable: false
 footprint_problem: none
 quality:
-  verdict: HELD
-  score: 3.0
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
+  - 4.0
   - 3.0
-  - 3.0
-  - 2.0
+  - 4.0
   - 4.0
   - 3.0
   footprint_fit: 3.0

@@ -7,9 +7,8 @@ city: Mangum
 address: Courthouse Sq.
 gers_id: 547fd7bf-9fa4-44f7-be0b-9c51d62b4ee4
 overture_version: 2
-status: held
-held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -99.50529203
 lat: 34.87292605
 eave_height_m: 13.0
@@ -31,20 +30,19 @@ anchor:
   - 34.8727593
   - -99.5050449
   - 34.8730916
-publishable: false
+publishable: true
 footprint_problem: none
 quality:
-  verdict: HELD
-  score: 3.4
+  verdict: PASS
+  score: 3.8
   scores_massing_openings_features_materials_footprint:
-  - 2.0
+  - 4.0
   - 4.0
   - 3.0
   - 4.0
   - 4.0
   footprint_fit: 4.0
-  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

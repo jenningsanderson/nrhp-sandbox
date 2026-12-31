@@ -7,9 +7,8 @@ city: Beaver City
 address: Off US 270
 gers_id: 75d4eb24-c2a9-4272-bbfe-2db46f317fca
 overture_version: 2
-status: held
-held_reason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -100.52163264
 lat: 36.81591352
 eave_height_m: 9.2
@@ -31,20 +30,19 @@ anchor:
   - 36.8157471
   - -100.5214347
   - 36.8160305
-publishable: false
+publishable: true
 footprint_problem: complex
 quality:
-  verdict: HELD
-  score: 3.2
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
   - 3.0
-  - 3.0
-  - 3.0
+  - 4.0
+  - 4.0
   - 4.0
   - 3.0
   footprint_fit: 3.0
-  held_reason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null
@@ -56,7 +54,7 @@ quality:
 # 84002964 — Beaver County Courthouse
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -76,6 +74,7 @@ Anchor = footprint ring vertex-mean (-100.52163264, 36.81591352), never the NRHP
 1. Massing: footprint-rooted 22.9×22.9 m block (centre offset 5.0,-4.0 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: nine bays coded on each elevation with basement windows; east recessed rounded-arch entrance with sidelights added; west annex reduced, lowered and windowed; south porch made flat/recessed without columns; main block refitted to footprint centre.
 
 Heights eave 9.2 m / total 10.0 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

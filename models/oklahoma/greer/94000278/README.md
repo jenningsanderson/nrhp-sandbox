@@ -7,9 +7,8 @@ city: Mangum
 address: 115 E. Lincoln St.
 gers_id: 9a215043-97f1-41ba-a3d3-040b87abdcaf
 overture_version: 1
-status: held
-held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -99.50328312
 lat: 34.87258788
 eave_height_m: 6.2
@@ -31,20 +30,19 @@ anchor:
   - 34.872414
   - -99.503069
   - 34.872809
-publishable: false
+publishable: true
 footprint_problem: none
 quality:
-  verdict: HELD
-  score: 3.4
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
-  - 3.0
+  - 4.0
   - 3.0
   - 3.0
   - 4.0
   - 4.0
   footprint_fit: 4.0
-  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

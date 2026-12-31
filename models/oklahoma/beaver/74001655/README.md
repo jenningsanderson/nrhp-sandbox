@@ -8,13 +8,14 @@ address: 3rd St. and Ave. E
 gers_id: 2a894d2f-3689-44b0-84e4-ccba8ed568cd
 overture_version: 2
 status: held
-held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-  iteration continues; awaiting judge; identity_held reassigned, Baptist annex candidate
-  rejected
+held_reason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 3.4, verdict HELD); ships with quality
+  noted, iteration continues; awaiting judge; identity_held reassigned, Baptist annex
+  candidate rejected
 lon: -100.52041926
 lat: 36.81427695
-eave_height_m: 3.8
-total_height_m: 6.2
+eave_height_m: 4.4
+total_height_m: 10.4
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001655.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001655.pdf
@@ -36,17 +37,18 @@ publishable: false
 footprint_problem: too-small
 quality:
   verdict: HELD
-  score: 3.4
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
-  - 3.0
+  - 4.0
   - 4.0
   - 4.0
   - 4.0
   - 2.0
   footprint_fit: 2.0
-  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-    iteration continues; awaiting judge; identity_held reassigned, Baptist annex candidate
-    rejected
+  held_reason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted,
+    iteration continues; below judge pass bar (mean 3.4, verdict HELD); ships with
+    quality noted, iteration continues; awaiting judge; identity_held reassigned,
+    Baptist annex candidate rejected
   sculptor_agent: null
   judge_agent: null
   fix_agent: null
@@ -58,7 +60,7 @@ quality:
 # 74001655 — Presbyterian Church
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -78,8 +80,9 @@ Anchor = footprint ring vertex-mean (-100.52041926, 36.81427695), never the NRHP
 1. Massing: footprint-rooted 15.5×7.4 m block (centre offset 0.0,1.6 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: modelled to documented length - 12.2 m sanctuary plus lower 7.3 m west basement/classroom extension with external stair (west end overruns the too-small footprint, flagged); eaves raised; total height corrected to 10.4 m belfry peak (34 ft).
 
-Heights eave 3.8 m / total 6.2 m from nomination form and
+Heights eave 4.4 m / total 10.4 m (belfry peak) from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in
 held_reason and match decision above; unseen elevations follow the documented
 rhythm. Mapillary not used — NPS text/photos were sufficient.

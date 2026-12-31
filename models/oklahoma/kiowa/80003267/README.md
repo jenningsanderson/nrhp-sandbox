@@ -12,7 +12,7 @@ held_reason: awaiting judge; merged GERS shared with 78002240, north-west portio
 lon: -99.09273676
 lat: 35.02617743
 eave_height_m: 5.6
-total_height_m: 6.4
+total_height_m: 6.15
 materials:
   nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80003267.pdf
   nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80003267.pdf
@@ -31,7 +31,7 @@ anchor:
 # 80003267 — Hobart Public Library
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -51,6 +51,7 @@ Anchor = footprint ring vertex-mean (-99.09273676, 35.02617743), never the NRHP 
 1. Massing: footprint-rooted 9.8×17.7 m block (centre offset -17.5,17.5 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: block shrunk to the 6.6x15.2 m north-west portion of the merged footprint; plain parapet now partly hides a low-pitched roof set inside it; front windows recoded as documented triple windows; south basement stair lowered with door/window.
 
 Heights eave 5.6 m / total 6.4 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

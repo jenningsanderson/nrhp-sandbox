@@ -7,9 +7,8 @@ city: Waurika
 address: 105 S. Meridian
 gers_id: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
 overture_version: 2
-status: held
-held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -97.99931183
 lat: 34.16281463
 eave_height_m: 5.4
@@ -31,20 +30,19 @@ anchor:
   - 34.1626153
   - -97.9991711
   - 34.1630156
-publishable: false
+publishable: true
 footprint_problem: none
 quality:
-  verdict: HELD
-  score: 3.4
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
-  - 3.0
+  - 4.0
   - 3.0
   - 3.0
   - 4.0
   - 4.0
   footprint_fit: 4.0
-  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

@@ -26,18 +26,21 @@ def build():
     s.walls(U0,U1,V0,V1,0,EAVE)
     s.box(CU-6,CU+6,CV-4,CV+4,EAVE,TOTAL-0.6,mat='wall')
     s.roof_hip(CU-6,CU+6,CV-4,CV+4,TOTAL-0.6,TOTAL,2.0,over=0.2)
-    for t in (0.12,0.28,0.44,0.60,0.76,0.90):
+    for t in (0.08,0.20,0.32,0.44,0.56,0.68,0.80,0.92):
      s.win(F,t,1.7,5.2,10.2,'arch'); s.win(Bk,t,1.7,5.2,10.2,'arch')
-     s.win(F,t,2.6,0.4,3.6); s.win(Bk,t,1.4,0.8,3.4)
+    for t in (0.10,0.24,0.76,0.90): s.win(F,t,2.6,0.4,3.6)
+    for t in (0.12,0.28,0.44,0.60,0.76,0.90): s.win(Bk,t,1.4,0.8,3.4)
     for t in (0.18,0.38,0.58,0.78):
      s.win(Lf,t,1.7,5.2,10.2,'arch'); s.win(Rt,t,1.7,5.2,10.2,'arch')
-    s.win(F,0.5,3.2,0.1,3.8,'door')
+    s.win(F,0.5,2.2,0.1,3.8,'door')
     s.band(U0,U1,V0,V1,10.55,11.0,mat='trim',off=0.12)
     s.band(U0,U1,V0,V1,4.15,4.45,mat='trim',off=0.08)
-    s.box(CU-3.2,CU+3.2,V0-1.6,V0,3.9,4.2,mat='trim')
-    for u in (CU-2.8,CU+2.8): s.column(u,V0-1.4,0,3.9,0.16)
+    # recessed south portico: flush stone frame + dark reveal, no projecting canopy
+    s.box(CU-2.0,CU-1.55,V0-0.10,V0+0.02,0,4.15,mat='trim')
+    s.box(CU+1.55,CU+2.0,V0-0.10,V0+0.02,0,4.15,mat='trim')
+    s.box(CU-2.0,CU+2.0,V0-0.10,V0+0.02,3.85,4.3,mat='trim')
+    s.box(CU-1.55,CU+1.55,V0-0.04,V0+0.02,3.8,3.88,mat='accent')
     s.steps(F,0.5,w=3.4,top=0.3,n=2)
-    s.chimney(CU+9,CV+5,11.0,12.6,0.8)
     return s
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Eave 11.0m/total 13.5m from nomination dimensions/form + photo proportion; Overture height not used as truth.",photo_credit="NRHP nomination Photos PDF")
 def main():

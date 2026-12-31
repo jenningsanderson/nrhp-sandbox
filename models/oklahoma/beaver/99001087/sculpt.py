@@ -13,9 +13,10 @@ ANCHOR=(-100.05717800,36.85484803)
 FOOTPRINTS=[
  {'gersId': 'd126bab6-779e-4d2b-affc-4b2698a2ed87', 'version': 2, 'outline': [[-100.0570761, 36.8548768], [-100.0570741, 36.8550554], [-100.0570821, 36.8550555], [-100.0570811, 36.8551424], [-100.0573017, 36.855144], [-100.0573067, 36.8547046], [-100.0570822, 36.854703], [-100.0570818, 36.8547434], [-100.0568732, 36.8547419], [-100.0568717, 36.8548753], [-100.0570761, 36.8548768]]},
 ]
-MU0,MU1,MV0,MV1=[-11.2, 26.8, -16.1, 32.9]
-GU0,GU1,GV0,GV1=[-43.2, -15.2, -32.1, 14.9]
-SU0,SU1,SV0,SV1=[31.8, 41.8, 10.9, 20.9]
+# footprint outline (m rel. anchor): L = west leg u-11.5..9.1 v-16.1..32.8 + east gym leg u8.5..27.3 v-11.8..3.0
+MU0,MU1,MV0,MV1=[-11.5, 9.1, -16.1, 32.8]
+GU0,GU1,GV0,GV1=[8.5, 27.3, -11.8, 3.0]
+SU0,SU1,SV0,SV1=[30.5, 38.5, 6.0, 16.0]
 HERE=Path(__file__).resolve().parent
 ROOT=next(q for q in HERE.parents if (q/"pipeline/sculpt_lib.py").exists())
 sys.path.insert(0,str(ROOT/"pipeline")); sys.path.insert(0,str(ROOT/"pipeline"/"manual"))
@@ -26,25 +27,63 @@ U0,U1,V0,V1=CU-W/2,CU+W/2,CV-D/2,CV+D/2
 F=((U0,V0),(U1,V0)); Bk=((U1,V1),(U0,V1)); Lf=((U0,V1),(U0,V0)); Rt=((U1,V0),(U1,V1))
 def build():
     s=UVSculptor(PTS,T,_th)
-    # offsets set in build() from multipolygon parts relative anchor (see CU/CV overrides below)
-    s.walls(MU0,MU1,MV0,MV1,0,EAVE)
-    s.box(MU0,MU1,MV0,MV1,EAVE,5.15,mat='wall')
-    s.walls(GU0,GU1,GV0,GV1,0,5.4)
-    s.roof_hip(GU0,GU1,GV0,GV1,5.4,TOTAL,5.0,over=0.25)
-    s.walls(SU0,SU1,SV0,SV1,0,3.8)
-    s.roof_gable(SU0,SU1,SV0,SV1,3.8,5.2,axis='u',over=0.3)
-    MF=((MU0,MV0),(MU1,MV0)); MB=((MU1,MV1),(MU0,MV1)); ML=((MU0,MV1),(MU0,MV0)); MR=((MU1,MV0),(MU1,MV1))
+    # L plan from footprint outline: west leg in thirds (south classrooms /
+    # centre parget original / north 1959 addition), east leg = gymnasium.
+    # south classroom body, flat roof behind parapet with concrete cap
+    s.walls(MU0,MU1,MV0,0.0,0,EAVE); s.box(MU0,MU1,MV0,0.0,EAVE,5.15,mat='wall')
+    s.band(MU0,MU1,MV0,0.0,0,0.9,mat='accent',off=0.05)
+    s.band(MU0,MU1,MV0,0.0,4.55,4.85,mat='trim',off=0.08)
+    # centre original red-brick body, parget-coated, rises above addition
+    s.walls(MU0,MU1,0.0,16.5,0,5.2); s.box(MU0,MU1,0.0,16.5,5.2,5.5,mat='wall')
+    s.box(MU0-0.06,MU0+0.04,0.0,16.5,0.9,5.2,mat='trim')   # west parget face
+    s.box(MU1-0.04,MU1+0.06,0.0,16.5,0.9,5.2,mat='trim')   # east parget face
+    for vv in (0.4,8.25,16.1):  # three square brick piers above west parapet
+     s.box(MU0-0.45,MU0+0.35,vv-0.4,vv+0.4,0,6.15,mat='accent')
+    WL=((MU0,16.5),(MU0,0.0)); ER=((MU1,0.0),(MU1,16.5))
+    for i in range(5):  # west: two ranks of five windows
+     tt=(i+0.5)/5; s.win(WL,tt,1.0,1.2,2.6); s.win(WL,tt,1.0,3.0,4.45)
+    for c in (0.16,0.39,0.62,0.85):  # east: four triple tiered sets
+     for dt in (-0.035,0,0.035): s.win(ER,c+dt,0.62,1.15,4.1)
+    # 1959 concrete-block north addition, lower, slight gable
+    s.walls(MU0+0.5,MU1-0.5,16.5,MV1,0,3.6)
+    s.roof_gable(MU0+0.5,MU1-0.5,16.5,MV1,3.6,4.35,axis='v',over=0.3)
+    for seg in (((MU0+0.5,MV1),(MU0+0.5,16.5)),((MU1-0.5,16.5),(MU1-0.5,MV1))):
+     for tt in (0.16,0.39,0.62,0.85): s.win(seg,tt,1.15,1.5,2.7)
+    s.win(((MU1-0.5,MV1),(MU0+0.5,MV1)),0.5,1.1,0.05,2.3,'door')
+    # gymnasium east leg: barrel-arch roof (arc across v, extruded along u)
+    s.walls(GU0,GU1,GV0,GV1,0,5.0)
+    s.band(GU0,GU1,GV0,GV1,0,0.9,mat='accent',off=0.05)
+    n=12; vm=(GV0+GV1)/2; half=(GV1-GV0)/2
+    def bh(v): return 5.0+(TOTAL-5.0)*math.sqrt(max(0.0,1-((v-vm)/half)**2))
+    for i in range(n):
+     va=GV0+(GV1-GV0)*i/n; vb=GV0+(GV1-GV0)*(i+1)/n
+     s.B.roof_quad('roof',(s.T(GU1,va),bh(va)),(s.T(GU1,vb),bh(vb)),
+                   (s.T(GU0,vb),bh(vb)),(s.T(GU0,va),bh(va)))
+     for uu in (GU0,GU1):  # arched gable infill at gym ends
+      s.box(uu-0.08,uu+0.08,va,vb,5.0,max(bh(va),bh(vb)),mat='wall')
+    for seg in (((GU0,GV0),(GU1,GV0)),((GU1,GV1),(GU0,GV1))):  # 8 tiered windows N+S
+     for i in range(8): s.win(seg,(i+0.5)/8,1.25,1.3,4.35)
+    GE=((GU1,GV0),(GU1,GV1))
+    s.win(GE,0.10,1.1,0.05,2.4,'door'); s.win(GE,0.90,1.1,0.05,2.4,'door')
+    # south facade: recessed paired entry, shield panel, tiered paired windows
+    MF=((MU0,MV0),(MU1,MV0)); cx=(MU0+MU1)/2
+    s.box(cx-1.7,cx-1.35,MV0-0.10,MV0+0.02,0,3.9,mat='trim')
+    s.box(cx+1.35,cx+1.7,MV0-0.10,MV0+0.02,0,3.9,mat='trim')
     s.win(MF,0.5,2.2,0.1,3.2,'door')
-    for t in (0.18,0.34,0.70,0.86): s.win(MF,t,2.4,1.2,3.9)
-    for t in (0.2,0.4,0.6,0.8): s.win(ML,t,1.6,1.1,4.1); s.win(MR,t,1.6,1.1,4.1)
-    GF=((GU0,GV0),(GU1,GV0)); GB=((GU1,GV1),(GU0,GV1))
-    for t in (0.16,0.32,0.48,0.64,0.80,0.92): s.win(GF,t,1.5,2.0,4.8); s.win(GB,t,1.5,2.0,4.8)
-    s.band(MU0,MU1,MV0,MV1,0,0.9,mat='accent',off=0.05)
-    s.band(MU0,MU1,MV0,MV1,4.55,4.8,mat='trim',off=0.08)
-    s.box((MU0+MU1)/2-0.45,(MU0+MU1)/2+0.45,MV0-0.12,MV0+0.02,3.55,4.25,mat='accent')
+    s.box(cx-0.45,cx+0.45,MV0-0.12,MV0+0.02,3.45,4.2,mat='accent')  # WPA shield panel
+    for c in (0.16,0.34,0.66,0.84):
+     for dt in (-0.028,0.028): s.win(MF,c+dt,0.95,1.15,3.95)
+    for seg in (((MU0,0.0),(MU0,MV0)),((MU1,MV0),(MU1,0.0))):
+     for tt in (0.2,0.45,0.7,0.9): s.win(seg,tt,1.35,1.15,3.95)
     s.steps(MF,0.5,w=2.8,top=0.3,n=2)
-    for du in (-3.2,3.2): s.box((MU0+MU1)/2+du-0.3,(MU0+MU1)/2+du+0.3,MV0-4.3,MV0-3.7,0,2.15,mat='wall')
-    s.chimney(MU0+4,MV1-4,4.8,6.4,0.8)
+    for du in (-3.2,3.2):  # entrance piers flanking sidewalk
+     s.box(cx+du-0.35,cx+du+0.35,MV0-4.6,MV0-3.9,0,2.15,mat='wall')
+     s.box(cx+du-0.45,cx+du+0.45,MV0-4.7,MV0-3.8,2.15,2.3,mat='trim')
+    # 1947 shop east/north of gym (separate small gabled building)
+    s.walls(SU0,SU1,SV0,SV1,0,3.4); s.roof_gable(SU0,SU1,SV0,SV1,3.4,4.9,axis='v',over=0.3)
+    for seg in (((SU0,SV1),(SU0,SV0)),((SU1,SV0),(SU1,SV1))):
+     for tt in (0.25,0.5,0.75): s.win(seg,tt,0.95,1.2,2.5)
+    s.win(((SU1,SV1),(SU0,SV1)),0.62,1.0,0.05,2.2,'door')
     return s
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Eave 4.8m/total 7.6m from nomination dimensions/form + photo proportion; Overture height not used as truth.",photo_credit="NRHP nomination Photos PDF")
 def main():

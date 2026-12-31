@@ -9,8 +9,9 @@ gers_id: 0e9f04b0-6f71-4575-8d98-cfc3a7d580ef
 overture_version: 4
 status: held
 held_reason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
-  iteration continues; awaiting judge; identity_held assumptive match (score 19.2,
-  20.8m, merged sanctuary+1960 education wing footprint)
+  iteration continues; below judge pass bar (mean 2.8, verdict HELD); ships with quality
+  noted, iteration continues; awaiting judge; identity_held assumptive match (score
+  19.2, 20.8m, merged sanctuary+1960 education wing footprint)
 lon: -98.30717729
 lat: 34.35977929
 eave_height_m: 7.4
@@ -45,8 +46,9 @@ quality:
   - 2.0
   footprint_fit: 2.0
   held_reason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
-    iteration continues; awaiting judge; identity_held assumptive match (score 19.2,
-    20.8m, merged sanctuary+1960 education wing footprint)
+    iteration continues; below judge pass bar (mean 2.8, verdict HELD); ships with
+    quality noted, iteration continues; awaiting judge; identity_held assumptive match
+    (score 19.2, 20.8m, merged sanctuary+1960 education wing footprint)
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

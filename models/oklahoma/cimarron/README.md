@@ -5,12 +5,12 @@ Code only in GitHub: `index.yaml` (NRHP ref → GERS census) + per-building
 separate county archive `oklahoma-cimarron-models.zip` (download/S3, not git).
 Ship everything with quality noted; iterate up to 10 rounds while improving.
 
-- Census entries: 2 · sculpt scripts: 1 · packages built: 1 · package failures: 0 · census refs without sculpt: 1
+- Census entries: 2 · sculpt scripts: 1 · census refs without sculpt: 1
 - Index counts: `{"entries": 2, "finished": 0, "held": 1, "queued": 0, "unmatched": 1, "publishableRefs": 0}`
 
 | NRHP ref | Building | City | GERS | Status | Quality verdict | Score |
 |---|---|---|---|---|---|---|
-| [84002988](84002988/README.md) | Cimarron County Courthouse | Boise City | `8691ed8a-b8fc-492e-bcd3-abce296c490c` | held | HELD | [{'label': 'Final', 'scores': '3/3/3/3/3 = 3.00'}] |
+| [84002988](84002988/README.md) | Cimarron County Courthouse | Boise City | `8691ed8a-b8fc-492e-bcd3-abce296c490c` | held | HELD | 3.0 |
 
 ## Census refs without a sculpt script yet
 

@@ -2,12 +2,12 @@
 """Kiowa County Courthouse (84003094), Courthouse Sq., Hobart.
 Evidence read/viewed: NPS nomination Section 7 text + Photos PDF (cache-ok1-2). 1905 three-story red brick courthouse, basement, rusticated ground floor, large central arched window approx 20 ft high each side with stone eyebrow heading, small round window either side, green wooden sashes, four brick pilasters stone-capped 2nd floor to cornice each side, white stone detailing, dentilled stone cornice, brick parapet with ornamented stone plaque, east section added shortly after; photo viewed.
 MATCH: score 90 point-in-footprint, area 601.7, bbox 33.1x23.5 incl east addition, margin over sheriff office candidate; identity confident. Anchor = footprint ring vertex-mean, never NRHP point.
-Frame: u east width 31.0m, v north depth 21.0m, centre offset (2.4,-3.2) from anchor; front facade at -v (south) unless noted in build().
+Frame: u east width 33.0m, v north depth 18.2m, centre offset (2.5,-5.9) from anchor; front facade at -v (south) unless noted in build().
 No procedural generator; explicit dimensions from evidence above."""
 import math, sys
 from pathlib import Path
 REF="84003094"; NAME="Kiowa County Courthouse"; GERS="d4a710b5-5ab7-445a-bdf8-10a6919d5fd8"
-ANG=0.0; EAVE=12.0; TOTAL=13.2; W=31.0; D=21.0; CU=2.4; CV=-3.2
+ANG=0.0; EAVE=12.0; TOTAL=13.2; W=33.0; D=18.2; CU=2.5; CV=-5.9
 WALL=[0.5, 0.27, 0.2, 1]; ROOF=[0.38, 0.36, 0.34, 1]; ACCENT=[0.25, 0.38, 0.3, 1]; TEXTURE="brick"
 ANCHOR=(-99.09235286,35.02520746)
 FOOTPRINTS=[
@@ -25,20 +25,34 @@ def build():
     s=UVSculptor(PTS,T,_th)
     s.walls(U0,U1,V0,V1,0,EAVE)
     s.box(U0,U1,V0,V1,EAVE,TOTAL-0.4,mat='wall')
+    # north central projection in footprint outline
+    s.walls(0.0,3.9,V1,8.5,0,10.5); s.box(0.0,3.9,V1,8.5,10.5,10.9,mat='wall')
     for seg in (F,Bk):
      s.win(seg,0.5,3.4,4.2,10.3,'arch')
      s.win(seg,0.32,0.9,8.6,9.5,'disc'); s.win(seg,0.68,0.9,8.6,9.5,'disc')
-     for t in (0.12,0.88): s.win(seg,t,1.3,1.2,3.6); s.win(seg,t,1.3,5.0,8.6)
+     for t in (0.10,0.22,0.40,0.60,0.78,0.90):
+      s.win(seg,t,1.25,1.2,3.6); s.win(seg,t,1.25,5.0,8.4)
      s.win(seg,0.5,2.0,0.1,3.4,'door')
     for seg in (Lf,Rt):
      s.win(seg,0.5,3.0,4.2,10.3,'arch')
      s.win(seg,0.28,0.9,8.6,9.5,'disc'); s.win(seg,0.72,0.9,8.6,9.5,'disc')
-     for t in (0.12,0.88): s.win(seg,t,1.2,1.2,3.6)
+     for t in (0.12,0.30,0.70,0.88):
+      s.win(seg,t,1.15,1.2,3.6); s.win(seg,t,1.15,5.0,8.4)
+    # four stone-capped brick pilasters per elevation
+    for f in (0.16,0.36,0.64,0.84):
+     u=U0+f*W; v=V0+f*D
+     for vv in (V0,V1):
+      s.box(u-0.38,u+0.38,vv-0.16,vv+0.16,0,11.2,mat='wall')
+      s.box(u-0.48,u+0.48,vv-0.20,vv+0.20,11.2,11.55,mat='trim')
+     for uu in (U0,U1):
+      s.box(uu-0.16,uu+0.16,v-0.38,v+0.38,0,11.2,mat='wall')
+      s.box(uu-0.20,uu+0.20,v-0.48,v+0.48,11.2,11.55,mat='trim')
+    # rusticated ground floor: stone string courses
+    for h in (1.25,2.5): s.band(U0,U1,V0,V1,h,h+0.16,mat='trim',off=0.05)
     s.band(U0,U1,V0,V1,11.55,12.0,mat='trim',off=0.14)
     s.band(U0,U1,V0,V1,3.9,4.25,mat='trim',off=0.09)
-    for seg,t in [(F,0.5),(Bk,0.5),(Lf,0.5),(Rt,0.5)]: s.steps(seg,t,w=2.6,top=0.35,n=2)
+    for seg in (F,Bk): s.steps(seg,0.5,w=2.6,top=0.35,n=2)
     s.box(CU-2.2,CU+2.2,V0-0.15,V0+0.05,12.15,12.95,mat='trim')
-    s.chimney(CU-10,CV,12.0,13.6,0.9); s.chimney(CU+11,CV,12.0,13.6,0.9)
     return s
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Eave 12.0m/total 13.2m from nomination dimensions/form + photo proportion; Overture height not used as truth.",photo_credit="NRHP nomination Photos PDF")
 def main():

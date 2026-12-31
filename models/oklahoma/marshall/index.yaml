@@ -1,0 +1,764 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Marshall
+countySlug: marshall
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.807476
+- 34.005376
+- -96.749903
+- 34.112422
+counts:
+  entries: 5
+  finished: 2
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  441552c9-17f2-410c-9814-c54bc25440b6:
+    gersId: 441552c9-17f2-410c-9814-c54bc25440b6
+    nrhpRefs:
+    - 09000216
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'identity_held: size-convergence reassignment at 27.2m score 12.8; nearest 1540/1792m2 candidates rejected
+      as merged commercial mass vs square-plan post office ~358m2; awaiting judge'
+    heldRefs:
+    - 09000216
+    county: Marshall
+    countySlug: marshall
+    alsoInCounties: []
+    overture:
+    - gersId: 441552c9-17f2-410c-9814-c54bc25440b6
+      version: 4
+    footprintProblem: none
+    modelFile: 09000216/candidate.gltf
+    modelPath: models/oklahoma/marshall/09000216/candidate.gltf
+    bytes: 102050
+    sha256: a69800c1a7d7e381f9c24353fb5863502ab4b99b5aac828642decfc68f12a5e7
+    web:
+    - ref: 09000216
+      name: United States Post Office Madill
+      city: Madill
+      county: Marshall
+      address: 223 W. Lille Blvd.
+      lon: -96.77283325
+      lat: 34.09017624
+      gers: 441552c9-17f2-410c-9814-c54bc25440b6
+      eave: 4.9
+      total: 7.6
+    anchor:
+      lon: -96.77283325
+      lat: 34.09017624
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000082d20616763158c020a1c101880b41403bb077da753158c066eb2aee890b4140ad57ec8a743158c0a822707f890b414036278aeb733158c0d54cadad8e0b41408747872c773158c087c3d2c08f0b414016bab7c7773158c05ac7a7b68a0b41403491e398763158c02ab9d4528a0b41406471a4d8763158c04f818241880b414082d20616763158c020a1c101880b4140
+      bbox:
+      - -96.7729358
+      - 34.0900881
+      - -96.7727002
+      - 34.0903245
+    metadata:
+      nrhp:
+        ref: 09000216
+        name: United States Post Office Madill
+        resourceType: building
+        address: 223 W. Lille Blvd.
+        city: Madill
+        county: Marshall
+        state: OKLAHOMA
+        certDate: 2009-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.77301371199997
+        - 34.09055151000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000216.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000216.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000216
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: size-convergence reassignment at 27.2m score 12.8; nearest 1540/1792m2
+          candidates rejected as merged commercial mass vs square-plan post office ~358m2; awaiting judge'
+        chosen:
+          gers: 441552c9-17f2-410c-9814-c54bc25440b6
+          version: 4
+          score: 12.8
+          distM: 27.2
+          areaM2: 358.3
+          height: 3.7283971309661865
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -96.7728202
+          - 34.090221
+        topCandidates:
+        - gers: 25c8b6ac-7c66-447e-914d-693de55bf702
+          version: 4
+          score: 21.7
+          distM: 18.3
+          areaM2: 1540.4
+          height: 4.25647497177124
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.3m
+          centroid:
+          - -96.7734944
+          - 34.0903645
+        - gers: 8855cf06-4384-494e-b906-1e6a335bb5c9
+          version: 2
+          score: 14.3
+          distM: 25.7
+          areaM2: 1791.9
+          height: 5.133443832397461
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7724628
+          - 34.0907956
+        - gers: 441552c9-17f2-410c-9814-c54bc25440b6
+          version: 4
+          score: 12.8
+          distM: 27.2
+          areaM2: 358.3
+          height: 3.7283971309661865
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b2b2f588-7012-45e3-9283-b6c0d3034376
+          version: 4
+          score: 0.0
+          distM: 259.8
+          areaM2: 1016.3
+          height: 5.642460346221924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7715219
+          - 34.0883235
+        - gers: 8a3dd0f5-94ea-4abd-8657-265b18b7ad69
+          version: 4
+          score: 0.0
+          distM: 247.9
+          areaM2: 316.5
+          height: 4.344265460968018
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7715691
+          - 34.0885175
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: identity rests on size-convergence reassignment at 27.2 m with no name evidence; sidelights/transom
+          and dentil detail simplified
+        judgeRounds: 1
+  unmatched-13000941:
+    gersId: null
+    nrhpRefs:
+    - '13000941'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 190.3m score 0.0'
+    heldRefs: []
+    county: Marshall
+    countySlug: marshall
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000941'
+      name: Bounds, James H., Barn
+      city: Kingston
+      county: Marshall
+      address: Williams Rd. & OK 70
+      lon: -96.76290280299997
+      lat: 34.01537560500003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13000941'
+        name: Bounds, James H., Barn
+        resourceType: building
+        address: Williams Rd. & OK 70
+        city: Kingston
+        county: Marshall
+        state: OKLAHOMA
+        certDate: 2013-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.76290280299997
+        - 34.01537560500003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000941.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000941.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000941
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 524f8810-9647-4504-af23-0d346bce82e3
+          version: 4
+          score: 0.0
+          distM: 190.3
+          areaM2: 164.7
+          height: 5.704797267913818
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7625771
+          - 34.0136166
+        - gers: 5e441484-c503-4a8c-8de0-911b5cf61585
+          version: 4
+          score: 0.0
+          distM: 198.7
+          areaM2: 311.2
+          height: 3.29418683052063
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7616201
+          - 34.0137978
+      review: null
+  e2371017-0ef9-4498-9f63-27bee9016a17:
+    gersId: e2371017-0ef9-4498-9f63-27bee9016a17
+    nrhpRefs:
+    - '16000373'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Marshall
+    countySlug: marshall
+    alsoInCounties: []
+    overture:
+    - gersId: e2371017-0ef9-4498-9f63-27bee9016a17
+      version: 4
+    footprintProblem: none
+    modelFile: 16000373/candidate.gltf
+    modelPath: models/oklahoma/marshall/16000373/candidate.gltf
+    bytes: 116848
+    sha256: f2f24252487789e5c4282a23fb4433b2e0e0f114defcd1c98e16c99080e0dee7
+    web:
+    - ref: '16000373'
+      name: Oakland School
+      city: Oakland
+      county: Marshall
+      address: NW. corner of Fern & N. 8th Sts.
+      lon: -96.7944886
+      lat: 34.10241725
+      gers: e2371017-0ef9-4498-9f63-27bee9016a17
+      eave: 5.6
+      total: 6.9
+    anchor:
+      lon: -96.7944886
+      lat: 34.10241725
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a4cffd8bd63258c047fafe17190d4140154328a5d63258c032772d211f0d414019366f41db3258c0915154ec1e0d4140a8c24428db3258c0a6d425e3180d4140a4cffd8bd63258c047fafe17190d4140
+      bbox:
+      - -96.7946323
+      - 34.102322
+      - -96.7943449
+      - 34.1025125
+    metadata:
+      nrhp:
+        ref: '16000373'
+        name: Oakland School
+        resourceType: building
+        address: NW. corner of Fern & N. 8th Sts.
+        city: Oakland
+        county: Marshall
+        state: OKLAHOMA
+        certDate: 2016-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.79447599999997
+        - 34.10242200000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000373.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000373.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000373
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e2371017-0ef9-4498-9f63-27bee9016a17
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 528.5
+          height: 4.194463729858398
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -96.7944886
+          - 34.1024173
+        topCandidates:
+        - gers: e2371017-0ef9-4498-9f63-27bee9016a17
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 528.5
+          height: 4.194463729858398
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 3bc689da-dd76-40cc-ac31-d3961d0bca8c
+          version: 4
+          score: 11.1
+          distM: 28.9
+          areaM2: 171.1
+          height: 3.2025539875030518
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7943703
+          - 34.1027481
+        - gers: fdb6d01d-c01c-49a3-8c0d-eee39ce30a9d
+          version: 4
+          score: 5.7
+          distM: 34.3
+          areaM2: 171.1
+          height: 3.396453857421875
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7946904
+          - 34.1027646
+        - gers: f2c8c895-c859-4017-a678-ad762d545029
+          version: 4
+          score: 0.0
+          distM: 231.0
+          areaM2: 110.8
+          height: 4.24725866317749
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7939161
+          - 34.1002742
+        - gers: 8761f92e-1416-40ba-915c-27e8e5abee6e
+          version: 4
+          score: 0.0
+          distM: 228.1
+          areaM2: 17.0
+          height: 2.7857143878936768
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7945959
+          - 34.1003453
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: basket-weave brick frieze/parapet infill simplified to a pale accent band; shallow roof is more
+          visible than 'concealed by parapet' (text-only evidence)
+        judgeRounds: 1
+  9d1885db-64b9-44c2-bbba-eef5f7a898a8:
+    gersId: 9d1885db-64b9-44c2-bbba-eef5f7a898a8
+    nrhpRefs:
+    - '84003154'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Marshall
+    countySlug: marshall
+    alsoInCounties: []
+    overture:
+    - gersId: 9d1885db-64b9-44c2-bbba-eef5f7a898a8
+      version: 2
+    footprintProblem: none
+    modelFile: 84003154/candidate.gltf
+    modelPath: models/oklahoma/marshall/84003154/candidate.gltf
+    bytes: 405025
+    sha256: 9b9258ad2ab8eb843ba344aa5855f27dc33a0914186a815c566059c697ef92c0
+    web:
+    - ref: '84003154'
+      name: Marshall County Courthouse
+      city: Madill
+      county: Marshall
+      address: Courthouse Sq.
+      lon: -96.77063838
+      lat: 34.0907777
+      gers: 9d1885db-64b9-44c2-bbba-eef5f7a898a8
+      eave: 12.0
+      total: 13.0
+    anchor:
+      lon: -96.77063838
+      lat: 34.0907777
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000fa9d81ec503158c0e82bed79a30b41405df8c1f9543158c0cba8e8fea00b41405ee7f05a533158c0db8827bb990b4140312d454d4f3158c0f80b2c369c0b4140fa9d81ec503158c0e82bed79a30b4140
+      bbox:
+      - -96.7708115
+      - 34.090629
+      - -96.7704652
+      - 34.0909264
+    metadata:
+      nrhp:
+        ref: '84003154'
+        name: Marshall County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Madill
+        county: Marshall
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.77061038099998
+        - 34.09086855400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003154.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003154.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003154
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9d1885db-64b9-44c2-bbba-eef5f7a898a8
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 635.2
+          height: 8.553943634033203
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -96.7706384
+          - 34.0907777
+        topCandidates:
+        - gers: 9d1885db-64b9-44c2-bbba-eef5f7a898a8
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 635.2
+          height: 8.553943634033203
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 21454cf8-b1f1-4a7d-aa34-8fe52f53a275
+          version: 2
+          score: 15.8
+          distM: 263.8
+          areaM2: 2034.6
+          height: 5.100314140319824
+          name: Marshall County Sheriffs Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Marshall County Sheriffs Office'
+          centroid:
+          - -96.7693572
+          - 34.0932918
+        - gers: b2b2f588-7012-45e3-9283-b6c0d3034376
+          version: 4
+          score: 0.0
+          distM: 274.0
+          areaM2: 1016.3
+          height: 5.642460346221924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7715219
+          - 34.0883235
+        - gers: 8a3dd0f5-94ea-4abd-8657-265b18b7ad69
+          version: 4
+          score: 0.0
+          distM: 266.9
+          areaM2: 316.5
+          height: 4.344265460968018
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7715691
+          - 34.0885175
+        - gers: 197a3cf4-2572-4b4e-8a58-18fed886856a
+          version: 4
+          score: 0.0
+          distM: 275.0
+          areaM2: 80.3
+          height: 3.736006021499634
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7690928
+          - 34.0886733
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: slightly recessed central portion of each side not modelled; Ionic capitals simplified to plain
+          shafts
+        judgeRounds: 1
+  d90d6367-c734-4ee9-8062-af254892c85e:
+    gersId: d90d6367-c734-4ee9-8062-af254892c85e
+    nrhpRefs:
+    - '85000846'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      merged footprint 1369.7m2 (score 39, 1.0m) is adjoined commercial row; hotel modelled at nomination 60x75ft on west
+      portion; awaiting judge'
+    heldRefs:
+    - '85000846'
+    county: Marshall
+    countySlug: marshall
+    alsoInCounties: []
+    overture:
+    - gersId: d90d6367-c734-4ee9-8062-af254892c85e
+      version: 1
+    footprintProblem: merged
+    modelFile: 85000846/candidate.gltf
+    modelPath: models/oklahoma/marshall/85000846/candidate.gltf
+    bytes: 110180
+    sha256: d4c71f8378fa4ce2d8963c81ef60fab1f895a1fe411cfc68a2a3bab3827a9491
+    web:
+    - ref: '85000846'
+      name: Worth Hotel
+      city: Madill
+      county: Marshall
+      address: 203 E. Main St.
+      lon: -96.76985943
+      lat: 34.0913141
+      gers: d90d6367-c734-4ee9-8062-af254892c85e
+      eave: 7.4
+      total: 8.0
+    anchor:
+      lon: -96.76985943
+      lat: 34.0913141
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000024e6a3d6453158c04f57772cb60b414057d0b4c44a3158c0c8db0022b30b414064cc5d4b483158c0b61fdf94a80b41400e5a59ec403158c0cb4f0537ad0b4140bbb486f7413158c01609b7c6b10b4140e9746a78443158c005d20f34b00b414024e6a3d6453158c04f57772cb60b4140
+      bbox:
+      - -96.7701885
+      - 34.0910822
+      - -96.7695876
+      - 34.091497
+    metadata:
+      nrhp:
+        ref: '85000846'
+        name: Worth Hotel
+        resourceType: building
+        address: 203 E. Main St.
+        city: Madill
+        county: Marshall
+        state: OKLAHOMA
+        certDate: 1985-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.77006216099994
+        - 34.091111056000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000846.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000846.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000846
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: merged footprint 1369.7m2 (score 39, 1.0m) is adjoined commercial
+          row; hotel modelled at nomination 60x75ft on west portion; awaiting judge'
+        chosen:
+          gers: d90d6367-c734-4ee9-8062-af254892c85e
+          version: 1
+          score: 39.0
+          distM: 1.0
+          areaM2: 1369.7
+          height: null
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 1.0m
+          centroid: &id012
+          - -96.7699152
+          - 34.0912862
+        topCandidates:
+        - gers: d90d6367-c734-4ee9-8062-af254892c85e
+          version: 1
+          score: 39.0
+          distM: 1.0
+          areaM2: 1369.7
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 197a3cf4-2572-4b4e-8a58-18fed886856a
+          version: 4
+          score: 0.0
+          distM: 279.6
+          areaM2: 80.3
+          height: 3.736006021499634
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7690928
+          - 34.0886733
+        - gers: 9deacfca-dce3-4020-b08f-dbf14f04fe98
+          version: 4
+          score: 0.0
+          distM: 258.9
+          areaM2: 507.3
+          height: 4.4733123779296875
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7707865
+          - 34.0886868
+        - gers: 61a13caf-d5e9-4a6b-95d7-2ead8b3f910a
+          version: 4
+          score: 0.0
+          distM: 279.1
+          areaM2: 145.2
+          height: 5.473860263824463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7689098
+          - 34.0887033
+        - gers: b0e8ff88-eaae-41b2-a87d-39c9b8de893e
+          version: 4
+          score: 0.0
+          distM: 316.0
+          areaM2: 185.7
+          height: 4.46908712387085
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7680164
+          - 34.0887398
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: merged 1369.7 m2 adjoined commercial-row footprint vs nomination 60x75 ft / 418 m2; hotel modelled
+          as west sub-block
+        judgeRounds: 2

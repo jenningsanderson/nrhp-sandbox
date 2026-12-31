@@ -7,9 +7,8 @@ city: Hollis
 address: 120 N. 2nd St.
 gers_id: e81cddb2-e70e-4bcc-9ac6-3d6922ebe08a
 overture_version: 4
-status: held
-held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -99.92013724
 lat: 34.68252244
 eave_height_m: 5.2
@@ -31,20 +30,19 @@ anchor:
   - 34.6824382
   - -99.9199501
   - 34.6826082
-publishable: false
+publishable: true
 footprint_problem: none
 quality:
-  verdict: HELD
-  score: 3.4
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
   - 3.0
-  - 3.0
+  - 4.0
   - 3.0
   - 4.0
   - 4.0
   footprint_fit: 4.0
-  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

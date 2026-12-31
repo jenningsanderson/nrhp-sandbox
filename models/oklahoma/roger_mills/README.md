@@ -5,7 +5,7 @@ Code only in GitHub: `index.yaml` (NRHP ref → GERS census) + per-building
 separate county archive `oklahoma-roger_mills-models.zip` (download/S3, not git).
 Ship everything with quality noted; iterate up to 10 rounds while improving.
 
-- Census entries: 4 · sculpt scripts: 1 · packages built: 1 · package failures: 0 · census refs without sculpt: 3
+- Census entries: 4 · sculpt scripts: 1 · census refs without sculpt: 3
 - Index counts: `{"entries": 4, "finished": 1, "held": 0, "queued": 0, "unmatched": 3, "publishableRefs": 1}`
 
 | NRHP ref | Building | City | GERS | Status | Quality verdict | Score |

@@ -7,9 +7,8 @@ city: Hobart
 address: Courthouse Sq.
 gers_id: d4a710b5-5ab7-445a-bdf8-10a6919d5fd8
 overture_version: 4
-status: held
-held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
-  iteration continues
+status: finished
+held_reason: null
 lon: -99.09235286
 lat: 35.02520746
 eave_height_m: 12.0
@@ -31,20 +30,19 @@ anchor:
   - 35.0250719
   - -99.0921446
   - 35.0252845
-publishable: false
+publishable: true
 footprint_problem: none
 quality:
-  verdict: HELD
-  score: 3.0
+  verdict: PASS
+  score: 3.6
   scores_massing_openings_features_materials_footprint:
   - 3.0
-  - 2.0
-  - 2.0
+  - 4.0
+  - 3.0
   - 4.0
   - 4.0
   footprint_fit: 4.0
-  held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
-    iteration continues
+  held_reason: null
   sculptor_agent: null
   judge_agent: null
   fix_agent: null
@@ -56,7 +54,7 @@ quality:
 # 84003094 — Kiowa County Courthouse
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -76,6 +74,7 @@ Anchor = footprint ring vertex-mean (-99.09235286, 35.02520746), never the NRHP 
 1. Massing: footprint-rooted 31.0×21.0 m block (centre offset 2.4,-3.2 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: four stone-capped brick pilasters added per elevation with fuller bay rhythm; rusticated ground-floor string courses; main block refitted to footprint (33.0x18.2 m) with north central projection; undocumented chimneys and side steps (no side doors) removed.
 
 Heights eave 12.0 m / total 13.2 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

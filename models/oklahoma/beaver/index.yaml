@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 36.889291
 counts:
   entries: 7
-  finished: 0
-  held: 5
+  finished: 1
+  held: 4
   queued: 0
   unmatched: 2
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   9fadb70c-af4c-4438-b01a-2979ecb1b1a2:
     gersId: 9fadb70c-af4c-4438-b01a-2979ecb1b1a2
@@ -25,8 +25,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; awaiting judge;
-      identity_held size-reassigned, nearest rejected
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; awaiting judge; identity_held size-reassigned,
+      nearest rejected
     heldRefs:
     - '74001654'
     county: Beaver
@@ -38,8 +39,8 @@ models:
     footprintProblem: none
     modelFile: 74001654/candidate.gltf
     modelPath: models/oklahoma/beaver/74001654/candidate.gltf
-    bytes: 39676
-    sha256: 91c6b651e28e6f61c37fd42a10cc68160042321d4ee4d7602d394e53f4ca2dee
+    bytes: 81152
+    sha256: 6194e2759579406c6cc9aa6bf2f98257928c02c23f65a38d082dc1c60e63a700
     web:
     - ref: '74001654'
       name: Lane Cabin
@@ -86,7 +87,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001654
       match:
         overtureRelease: 2026-12-16.0
-        identity: see README match decision; awaiting judge; identity_held size-reassigned, nearest rejected
+        identity: see README match decision; below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration
+          continues; awaiting judge; identity_held size-reassigned, nearest rejected
         chosen:
           gers: 9fadb70c-af4c-4438-b01a-2979ecb1b1a2
           version: 2
@@ -179,14 +181,15 @@ models:
         scores:
         - 4.0
         - 3.0
-        - 2.0
+        - 4.0
         - 3.0
         - 3.0
-        mean: 3.0
+        mean: 3.4
         verdict: HELD
-        largestDiscrepancy: prominent chimney is undocumented in the nomination evidence and the exposed log-like corner stacks
-          visible in the photo are absent.
-        judgeRounds: 1
+        largestDiscrepancy: identity/footprint remain held (nearest shed-like footprint rejected, model placed on a size-reassigned
+          5.8x11.2 m footprint), and the exposed log-like stacks are placed only at the four corners whereas the photo shows
+          stack/log-end detailing along the long east wall between openings.
+        judgeRounds: 2
   2a894d2f-3689-44b0-84e4-ccba8ed568cd:
     gersId: 2a894d2f-3689-44b0-84e4-ccba8ed568cd
     nrhpRefs:
@@ -194,8 +197,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; awaiting judge;
-      identity_held reassigned, Baptist annex candidate rejected
+    heldReason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; awaiting judge; identity_held reassigned,
+      Baptist annex candidate rejected
     heldRefs:
     - '74001655'
     county: Beaver
@@ -207,8 +211,8 @@ models:
     footprintProblem: too-small
     modelFile: 74001655/candidate.gltf
     modelPath: models/oklahoma/beaver/74001655/candidate.gltf
-    bytes: 71896
-    sha256: 1f7da59e4de1c204b6bc79cddc9a507932934f64c6cd70e5efa29aeee57db936
+    bytes: 93251
+    sha256: 3c20fb03f4b4b247a52db2d8eebf3495b48ced4e4ad28f66c8d7d9a49fc4fb05
     web:
     - ref: '74001655'
       name: Presbyterian Church
@@ -218,8 +222,8 @@ models:
       lon: -100.52041926
       lat: 36.81427695
       gers: 2a894d2f-3689-44b0-84e4-ccba8ed568cd
-      eave: 3.8
-      total: 6.2
+      eave: 4.4
+      total: 10.4
     anchor:
       lon: -100.52041926
       lat: 36.81427695
@@ -255,7 +259,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001655
       match:
         overtureRelease: 2026-12-16.0
-        identity: see README match decision; awaiting judge; identity_held reassigned, Baptist annex candidate rejected
+        identity: see README match decision; below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration
+          continues; awaiting judge; identity_held reassigned, Baptist annex candidate rejected
         chosen:
           gers: 2a894d2f-3689-44b0-84e4-ccba8ed568cd
           version: 2
@@ -350,16 +355,17 @@ models:
         rejudgeAgent: null
         independent: true
         scores:
-        - 3.0
+        - 4.0
         - 4.0
         - 4.0
         - 4.0
         - 2.0
-        mean: 3.4
+        mean: 3.6
         verdict: HELD
-        largestDiscrepancy: modelled length is too short for the 24x40 ft sanctuary plus 24 ft west basement/classroom extension,
-          and stated total height 6.2 m understates the modelled/documented ~10.4 m belfry peak.
-        judgeRounds: 1
+        largestDiscrepancy: 'footprint fit remains below the pass bar: the documented-length model (12.2 m sanctuary plus
+          7.3 m west extension = 19.5 m) overruns the too-small 15.9 m chosen footprint to the west, and identity remains
+          reassigned after rejecting the named Baptist annex footprint.'
+        judgeRounds: 2
   a05f6b8f-174a-4030-a55d-6be716db26ff:
     gersId: a05f6b8f-174a-4030-a55d-6be716db26ff
     nrhpRefs:
@@ -367,8 +373,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; awaiting judge;
-      identity_held exact-name at 248 m from NRHP point
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; awaiting judge; identity_held exact-name
+      at 248 m from NRHP point
     heldRefs:
     - '83002069'
     county: Beaver
@@ -380,8 +387,8 @@ models:
     footprintProblem: complex
     modelFile: 83002069/candidate.gltf
     modelPath: models/oklahoma/beaver/83002069/candidate.gltf
-    bytes: 74787
-    sha256: 7c10f868d5565cd531eaa203be2a7869659c4ff3ebe86fbf34644e78112d4321
+    bytes: 87773
+    sha256: 5a193c3ba90528db762578d36bf8cb97a538236d01bc0cbca6f7430fc2330a62
     web:
     - ref: '83002069'
       name: Knowles Grain Elevator
@@ -428,7 +435,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83002069
       match:
         overtureRelease: 2026-12-16.0
-        identity: see README match decision; awaiting judge; identity_held exact-name at 248 m from NRHP point
+        identity: see README match decision; below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration
+          continues; awaiting judge; identity_held exact-name at 248 m from NRHP point
         chosen:
           gers: a05f6b8f-174a-4030-a55d-6be716db26ff
           version: 1
@@ -516,15 +524,16 @@ models:
         independent: true
         scores:
         - 3.0
-        - 2.0
         - 3.0
         - 3.0
+        - 3.0
         - 2.0
-        mean: 2.6
+        mean: 2.8
         verdict: HELD
-        largestDiscrepancy: loft window on the front plane floats in air in front of the narrower headhouse, and the round
-          bin/lean-tos extend well outside the chosen footprint.
-        judgeRounds: 1
+        largestDiscrepancy: identity/footprint remain held (exact-name footprint is 247.6 m from the NRHP point) and the east
+          round bin and lean-tos still project outside the main 13.0x9.0 m block rectangle; the north ground door (u approx.
+          +1.0 m) is also not aligned under the north loft loading bay/spout (u approx. -1.85 m) as claimed.
+        judgeRounds: 2
   unmatched-83002071:
     gersId: null
     nrhpRefs:
@@ -669,12 +678,11 @@ models:
     gersId: 75d4eb24-c2a9-4272-bbfe-2db46f317fca
     nrhpRefs:
     - '84002964'
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
-    heldRefs:
-    - '84002964'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
     county: Beaver
     countySlug: beaver
     alsoInCounties: []
@@ -684,8 +692,8 @@ models:
     footprintProblem: complex
     modelFile: 84002964/candidate.gltf
     modelPath: models/oklahoma/beaver/84002964/candidate.gltf
-    bytes: 259779
-    sha256: f02cab6600cc05e8a2cf056bc2665a8c3e184b10a7226bb4a82a9ba17ec4fec0
+    bytes: 379021
+    sha256: 5fd28a55e04701507015bb261ee892c252c294a2d55bbcf36cd911a20098eb5d
     web:
     - ref: '84002964'
       name: Beaver County Courthouse
@@ -828,15 +836,16 @@ models:
         independent: true
         scores:
         - 3.0
-        - 3.0
-        - 3.0
+        - 4.0
+        - 4.0
         - 4.0
         - 3.0
-        mean: 3.2
-        verdict: HELD
-        largestDiscrepancy: blank west annex is oversized/dominant and non-south elevations have six bays rather than the
-          documented nine bays on each elevation; east recessed rounded-arch entrance is absent.
-        judgeRounds: 1
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: the west annex remains a large lower slab (approx. 16.5x13 m) attached to the 75 ft square main
+          block and the complex footprint's south appendage is unmodelled, so the annex/footprint relationship is still only
+          approximate.
+        judgeRounds: 2
   d126bab6-779e-4d2b-affc-4b2698a2ed87:
     gersId: d126bab6-779e-4d2b-affc-4b2698a2ed87
     nrhpRefs:
@@ -844,7 +853,7 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
     heldRefs:
     - '99001087'
     county: Beaver
@@ -856,8 +865,8 @@ models:
     footprintProblem: complex
     modelFile: 99001087/candidate.gltf
     modelPath: models/oklahoma/beaver/99001087/candidate.gltf
-    bytes: 156823
-    sha256: cfc93f666a2d54b33983eca91f6856725cea85cc3bbef64958e94beb52e58e0b
+    bytes: 312341
+    sha256: 6b138884b01687ca3c311797c630c270087c27f8b12f15f24748e438a4d2056b
     web:
     - ref: '99001087'
       name: Gate School
@@ -995,12 +1004,13 @@ models:
         independent: true
         scores:
         - 3.0
+        - 4.0
+        - 4.0
         - 3.0
-        - 2.0
         - 3.0
-        - 3.0
-        mean: 2.8
+        mean: 3.4
         verdict: HELD
-        largestDiscrepancy: gymnasium barrel-arch roof is modelled as a low hip and the three masses read as disconnected
-          flat slabs, with the L-shaped main plan and rear red-brick/parget body not expressed.
-        judgeRounds: 1
+        largestDiscrepancy: the exact-name multipolygon's large western part (approx. 1,200 m2, u -42.9..-15.1 m) is unmodelled
+          and unexplained in the match decision, and the east shop (modelled u 30.5..38.5, v 6.0..16.0 m) is offset south-west
+          from its own footprint part (u 31.9..42.0, v 10.7..20.7 m).
+        judgeRounds: 2

@@ -12,22 +12,21 @@ boundsEnvelopePlus1km:
 - 34.175706
 counts:
   entries: 4
-  finished: 0
-  held: 3
+  finished: 1
+  held: 2
   queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   ec4c1a05-2575-4aae-bc98-3d0ac96a47ec:
     gersId: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
     nrhpRefs:
     - '02000173'
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
-    heldRefs:
-    - '02000173'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
     county: Jefferson
     countySlug: jefferson
     alsoInCounties: []
@@ -173,16 +172,16 @@ models:
         rejudgeAgent: null
         independent: true
         scores:
-        - 3.0
+        - 4.0
         - 3.0
         - 3.0
         - 4.0
         - 4.0
-        mean: 3.4
-        verdict: HELD
-        largestDiscrepancy: model widths (central ~12m, south bay ~10m) exceed documented 49x30ft central and 91x26ft south
-          bay widths, making roofs too steep/tall vs low photo profile
-        judgeRounds: 1
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: smallest north restroom/lounge section is not modelled as a distinct third section, and stepped
+          parapet slabs at the central bay remain crude; name plate unlettered
+        judgeRounds: 2
   cb25c05e-7067-47d9-9a0f-f44b12b39e88:
     gersId: cb25c05e-7067-47d9-9a0f-f44b12b39e88
     nrhpRefs:
@@ -190,8 +189,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 'below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; identity_held:
-      merged/oversize footprint, text-only (photos not digitized); awaiting judge'
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; identity_held: merged/oversize footprint,
+      text-only (photos not digitized); awaiting judge'
     heldRefs:
     - '02000175'
     county: Jefferson
@@ -251,8 +251,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000175
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'see README match decision; identity_held: merged/oversize footprint, text-only (photos not digitized);
-          awaiting judge'
+        identity: 'see README match decision; below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: merged/oversize footprint, text-only (photos not digitized); awaiting judge'
         chosen:
           gers: cb25c05e-7067-47d9-9a0f-f44b12b39e88
           version: 4
@@ -341,14 +341,14 @@ models:
         scores:
         - 3.0
         - 3.0
-        - 2.0
+        - 3.0
         - 3.0
         - 2.0
-        mean: 2.6
+        mean: 2.8
         verdict: HELD
-        largestDiscrepancy: merged 713.9m2 footprint with church block placed in south portion; tower rises to 13.2m vs README
-          total 10.0m and green-shingled gable/tower treatment absent
-        judgeRounds: 1
+        largestDiscrepancy: merged 713.9m2 footprint with church block placed in south portion; identity/footprint fit unresolved
+          and evidence is text-only (photos not digitized)
+        judgeRounds: 2
   unmatched-09000977:
     gersId: null
     nrhpRefs:
@@ -465,8 +465,9 @@ models:
     status: held
     publishable: false
     held: true
-    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held:
-      merged footprint, main square block modelled; awaiting judge'
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held: merged footprint, main
+      square block modelled; awaiting judge'
     heldRefs:
     - '84003065'
     county: Jefferson
@@ -526,7 +527,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003065
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'see README match decision; identity_held: merged footprint, main square block modelled; awaiting judge'
+        identity: 'see README match decision; below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: merged footprint, main square block modelled; awaiting judge'
         chosen:
           gers: c391056c-2972-4630-8a46-5491a31fde48
           version: 4
@@ -615,11 +617,12 @@ models:
         scores:
         - 3.0
         - 3.0
-        - 2.0
+        - 3.0
         - 4.0
         - 2.0
-        mean: 2.8
+        mean: 3.0
         verdict: HELD
-        largestDiscrepancy: '1984m2 merged footprint: only square main block modelled, south extension omitted, and stepped
-          cornice is fragmented strips on east face only'
-        judgeRounds: 1
+        largestDiscrepancy: '1984m2 merged footprint: south extension now modelled as a low annex inside the merged outline,
+          but its identity/form is undocumented in the nomination (approximately square courthouse) and footprint fit remains
+          unresolved'
+        judgeRounds: 2

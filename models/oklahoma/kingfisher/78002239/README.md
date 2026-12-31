@@ -9,8 +9,9 @@ gers_id: 1afd845f-8495-4c04-956d-7aaad1a4a61b
 overture_version: 2
 status: held
 held_reason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted,
-  iteration continues; identity_held: assumptive nearest-footprint match below score
-  34; awaiting judge'
+  iteration continues; below judge pass bar (mean 3.1, verdict HELD); ships with quality
+  noted, iteration continues; identity_held: assumptive nearest-footprint match below
+  score 34; awaiting judge'
 lon: -97.932994
 lat: 35.864411
 eave_height_m: 6.4
@@ -45,8 +46,9 @@ quality:
   - 2.0
   footprint_fit: 2.0
   held_reason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality
-    noted, iteration continues; identity_held: assumptive nearest-footprint match
-    below score 34; awaiting judge'
+    noted, iteration continues; below judge pass bar (mean 3.1, verdict HELD); ships
+    with quality noted, iteration continues; identity_held: assumptive nearest-footprint
+    match below score 34; awaiting judge'
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

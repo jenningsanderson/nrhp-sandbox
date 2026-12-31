@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 34.970298
 counts:
   entries: 6
-  finished: 1
-  held: 3
+  finished: 3
+  held: 1
   queued: 0
   unmatched: 2
-  publishableRefs: 1
+  publishableRefs: 3
 models:
   603efc0b-9439-4e26-b39b-d2cf88551069:
     gersId: 603efc0b-9439-4e26-b39b-d2cf88551069
@@ -303,12 +303,11 @@ models:
     gersId: 547fd7bf-9fa4-44f7-be0b-9c51d62b4ee4
     nrhpRefs:
     - '85000682'
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
-    heldRefs:
-    - '85000682'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
     county: Greer
     countySlug: greer
     alsoInCounties: []
@@ -459,26 +458,25 @@ models:
         rejudgeAgent: null
         independent: true
         scores:
-        - 2.0
+        - 4.0
         - 4.0
         - 3.0
         - 4.0
         - 4.0
-        mean: 3.4
-        verdict: HELD
-        largestDiscrepancy: 'large hip roof plus central attic block invents silhouette: photo/text show modillioned cornice,
-          partial attic visible from front and side triangular pediments, dome removed (correctly absent)'
-        judgeRounds: 1
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: partial attic and modillioned cornice remain schematic (modillion brackets north/south only, attic
+          plain set-back block); dome removed in 1940s correctly absent
+        judgeRounds: 2
   9a215043-97f1-41ba-a3d3-040b87abdcaf:
     gersId: 9a215043-97f1-41ba-a3d3-040b87abdcaf
     nrhpRefs:
     - '94000278'
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
-    heldRefs:
-    - '94000278'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
     county: Greer
     countySlug: greer
     alsoInCounties: []
@@ -624,16 +622,17 @@ models:
         rejudgeAgent: null
         independent: true
         scores:
-        - 3.0
+        - 4.0
         - 3.0
         - 3.0
         - 4.0
         - 4.0
-        mean: 3.4
-        verdict: HELD
-        largestDiscrepancy: barrel-roof drill hall rendered as steep gable vault and six pyramid-capped corner towers exaggerate/invent
-          silhouette vs low south-front photo
-        judgeRounds: 1
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: barrel roof is faceted in four shallow segments rather than a true curve, stepped central parapet
+          rises to 10.0m above stated total 9.4m, and west vehicle doors are two vs three documented overhead doors; stone
+          incisions absent
+        judgeRounds: 2
   bfbd8169-917c-4638-9c0a-e1d32f72f3b7:
     gersId: bfbd8169-917c-4638-9c0a-e1d32f72f3b7
     nrhpRefs:
@@ -702,7 +701,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000236
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'see README match decision; identity_held: assumptive size-convergence match (score 30.7); awaiting judge'
+        identity: 'see README match decision; below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: assumptive size-convergence match (score 30.7); awaiting judge'
         chosen:
           gers: bfbd8169-917c-4638-9c0a-e1d32f72f3b7
           version: 2
@@ -793,13 +793,14 @@ models:
         rejudgeAgent: null
         independent: true
         scores:
-        - 3.0
-        - 3.0
-        - 2.0
         - 4.0
         - 3.0
-        mean: 3.0
-        verdict: HELD
-        largestDiscrepancy: 'gambrel roof is plain steep gable and arcaded porches are missing: south supports carry no arches,
-          integral east arcade absent'
-        judgeRounds: 1
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: identity remains assumptive size-convergence match only (score 30.7, 409.2m2 vs documented 60.5x70.25ft),
+          porch roof slopes render as crude dark flaps, and modelled window count is well below documented 64 six-over-six
+          windows
+        judgeRounds: 2

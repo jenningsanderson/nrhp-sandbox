@@ -8,9 +8,10 @@ address: 101 W. Jones St.
 gers_id: 7a9495ce-76a1-4270-a186-1645a2473df4
 overture_version: 4
 status: held
-held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
-  iteration continues; identity_held: footprint too-small/truncated vs long north
-  elevation; awaiting judge'
+held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
+  iteration continues; below judge pass bar (mean 2.8, verdict HELD); ships with quality
+  noted, iteration continues; identity_held: footprint too-small/truncated vs long
+  north elevation; awaiting judge'
 lon: -99.91750623
 lat: 34.68262647
 eave_height_m: 7.2
@@ -36,17 +37,18 @@ publishable: false
 footprint_problem: too-small
 quality:
   verdict: HELD
-  score: 2.8
+  score: 3.0
   scores_massing_openings_features_materials_footprint:
-  - 2.0
+  - 3.0
   - 3.0
   - 3.0
   - 4.0
   - 2.0
   footprint_fit: 2.0
-  held_reason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality
-    noted, iteration continues; identity_held: footprint too-small/truncated vs long
-    north elevation; awaiting judge'
+  held_reason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality
+    noted, iteration continues; below judge pass bar (mean 2.8, verdict HELD); ships
+    with quality noted, iteration continues; identity_held: footprint too-small/truncated
+    vs long north elevation; awaiting judge'
   sculptor_agent: null
   judge_agent: null
   fix_agent: null

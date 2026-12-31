@@ -8,7 +8,7 @@ address: Jct. of 4th and Texas
 gers_id: d126bab6-779e-4d2b-affc-4b2698a2ed87
 overture_version: 2
 status: held
-held_reason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
+held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
   iteration continues
 lon: -100.057178
 lat: 36.85484803
@@ -35,15 +35,15 @@ publishable: false
 footprint_problem: complex
 quality:
   verdict: HELD
-  score: 2.8
+  score: 3.4
   scores_massing_openings_features_materials_footprint:
   - 3.0
-  - 3.0
-  - 2.0
+  - 4.0
+  - 4.0
   - 3.0
   - 3.0
   footprint_fit: 3.0
-  held_reason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted,
+  held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted,
     iteration continues
   sculptor_agent: null
   judge_agent: null
@@ -56,7 +56,7 @@ quality:
 # 99001087 — Gate School
 
 Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
-Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf`, `stage-5.gltf` (= candidate, judge fix).
 Status held: awaiting independent judge; unjudged stage-3 candidate. No judge scores claimed.
 
 ## Evidence (Section 7 read; Photos PDF viewed)
@@ -76,6 +76,7 @@ Anchor = footprint ring vertex-mean (-100.05717800, 36.85484803), never the NRHP
 1. Massing: footprint-rooted 38.0×49.0 m block (centre offset 7.800000000000001,8.399999999999999 m from anchor), roof/tower massing per nomination.
 2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
 3. Refinement: bands/cornices, chimneys, porch/belfry/towers/steps as documented; lettering not modelled.
+5. Judge fix (stage 5): Stage 5 fix: rebuilt on the actual L footprint outline - west leg in thirds (south classrooms, centre parget original body with three west piers and two-rank windows, lower 1959 north addition) and east gymnasium leg with segmented barrel-arch roof, eight tiered windows north/south and east egress doors; shop retained east/north; undocumented chimney removed.
 
 Heights eave 4.8 m / total 7.6 m from nomination form and
 photo proportion (see sculpt.py SPEC note). Gaps/inference are flagged in

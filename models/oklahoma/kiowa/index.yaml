@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 35.036285
 counts:
   entries: 6
-  finished: 1
-  held: 3
+  finished: 3
+  held: 1
   queued: 0
   unmatched: 2
-  publishableRefs: 1
+  publishableRefs: 3
 models:
   unmatched-05000130:
     gersId: null
@@ -203,12 +203,11 @@ models:
     nrhpRefs:
     - '78002240'
     - '80003267'
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
     heldRefs:
-    - '78002240'
     - '80003267'
     county: Kiowa
     countySlug: kiowa
@@ -219,8 +218,8 @@ models:
     footprintProblem: merged
     modelFile: 78002240/candidate.gltf
     modelPath: models/oklahoma/kiowa/78002240/candidate.gltf
-    bytes: 209643
-    sha256: 3e9f1b415a599996e6386e39c5e994c74032452edb5648b93687a3d9b61b39b4
+    bytes: 210798
+    sha256: 6f1f5b1f060b2b4fdb6059df6d31229c17242fe507d9b45685bc603f9f787f90
     web:
     - ref: '78002240'
       name: Hobart City Hall
@@ -367,25 +366,25 @@ models:
         independent: true
         scores:
         - 3.0
-        - 3.0
-        - 3.0
+        - 4.0
+        - 4.0
         - 4.0
         - 3.0
-        mean: 3.4
-        verdict: HELD
-        largestDiscrepancy: recessed south portico/entry is rendered as a projecting column canopy and the centre door overlaps
-          the ground-floor storefront windows; upper arched bays are also sparser than the photo.
-        judgeRounds: 1
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: GERS footprint remains merged with the library/NE block (only the documented south 100x70 ft portion
+          is modelled), and the south portico is a flush stone frame rather than a truly recessed porch with interior columns;
+          ground-floor storefront glazing is simplified to four bays.
+        judgeRounds: 2
   d4a710b5-5ab7-445a-bdf8-10a6919d5fd8:
     gersId: d4a710b5-5ab7-445a-bdf8-10a6919d5fd8
     nrhpRefs:
     - '84003094'
-    status: held
-    publishable: false
-    held: true
-    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
-    heldRefs:
-    - '84003094'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
     county: Kiowa
     countySlug: kiowa
     alsoInCounties: []
@@ -395,8 +394,8 @@ models:
     footprintProblem: none
     modelFile: 84003094/candidate.gltf
     modelPath: models/oklahoma/kiowa/84003094/candidate.gltf
-    bytes: 164014
-    sha256: 8894a44883ee82fc44e46061a3ac66f24caa176e3c83d4c040b42304b83e30e6
+    bytes: 314328
+    sha256: a619edd24f84b841e5b07b276d8e3223a53b6451eaa57ee78b8df8da82faf29f
     web:
     - ref: '84003094'
       name: Kiowa County Courthouse
@@ -532,15 +531,16 @@ models:
         independent: true
         scores:
         - 3.0
-        - 2.0
-        - 2.0
+        - 4.0
+        - 3.0
         - 4.0
         - 4.0
-        mean: 3.0
-        verdict: HELD
-        largestDiscrepancy: four stone-capped brick pilasters per elevation and the fuller bay rhythm are absent, leaving
-          only a central arch, discs and corner windows on otherwise blank brick walls.
-        judgeRounds: 1
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: the four stone-capped brick pilasters per elevation run the full height (0-11.2 m) whereas the
+          nomination says they stretch from the second floor to the cornice, and the east addition is not differentiated from
+          the 1905 main block.
+        judgeRounds: 2
   71c160dd-b390-40f8-948f-5315f063dd0f:
     gersId: 71c160dd-b390-40f8-948f-5315f063dd0f
     nrhpRefs:
