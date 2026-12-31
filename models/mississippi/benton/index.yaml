@@ -1,0 +1,308 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Benton
+countySlug: benton
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -89.26502
+- 34.603872
+- -89.175454
+- 34.9887
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  af43c4cd-f176-4036-a6b2-0f0547685984:
+    gersId: af43c4cd-f176-4036-a6b2-0f0547685984
+    nrhpRefs:
+    - '100011933'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100011933'
+    county: Benton
+    countySlug: benton
+    alsoInCounties: []
+    overture:
+    - gersId: af43c4cd-f176-4036-a6b2-0f0547685984
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 100011933/candidate.gltf
+    modelPath: models/mississippi/benton/100011933/candidate.gltf
+    bytes: 90666
+    sha256: a47b7e5dbd22cb744fe10764d071310bce04ea90950b047eeb7883f219102c73
+    web:
+    - ref: '100011933'
+      name: J. W. Crawford & Co. General Store
+      city: Hickory Flat
+      county: Benton
+      address: 1187 Spruce St.
+      lon: -89.1884355
+      lat: 34.6137028
+      gers: af43c4cd-f176-4036-a6b2-0f0547685984
+      eave: 4.6
+      total: 6.8
+    anchor:
+      lon: -89.1884355
+      lat: 34.6137028
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d4a29982104c56c002ab3473924e4140154d0c6e104c56c0cc12f81e894e4140dbb05c250e4c56c0190c642c894e4140cfa67e390e4c56c050a4a080924e4140d4a29982104c56c002ab3473924e4140
+      bbox:
+      - -89.1885077
+      - 34.6135596
+      - -89.1883634
+      - 34.6138459
+    metadata:
+      nrhp:
+        ref: '100011933'
+        name: J. W. Crawford & Co. General Store
+        resourceType: building
+        address: 1187 Spruce St.
+        city: Hickory Flat
+        county: Benton
+        state: MISSISSIPPI
+        certDate: 2025-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -89.18845399999998
+        - 34.61387200000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011933.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011933.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011933
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: af43c4cd-f176-4036-a6b2-0f0547685984
+          version: 4
+          score: 37.0
+          distM: 3.0
+          areaM2: 404.0
+          height: 3.694863796234131
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.0m
+          centroid: &id003
+          - -89.1884355
+          - 34.6137028
+        topCandidates:
+        - gers: af43c4cd-f176-4036-a6b2-0f0547685984
+          version: 4
+          score: 37.0
+          distM: 3.0
+          areaM2: 404.0
+          height: 3.694863796234131
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a7cb848e-41a4-49da-8a28-4e57af62731a
+          version: 4
+          score: 34.7
+          distM: 5.3
+          areaM2: 174.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.3m
+          centroid:
+          - -89.1883805
+          - 34.6139955
+        - gers: 393d6a3c-f7da-45e5-adbc-428f71572677
+          version: 4
+          score: 13.4
+          distM: 26.6
+          areaM2: 65.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.1882292
+          - 34.614093
+        - gers: fafcaedb-4559-4386-a3ff-d115ba3268fc
+          version: 4
+          score: 12.0
+          distM: 28.0
+          areaM2: 161.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.1887207
+          - 34.6136115
+        - gers: ba0223b2-d154-4397-ba79-97b8d5d6aa98
+          version: 4
+          score: 10.4
+          distM: 29.6
+          areaM2: 106.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.1880853
+          - 34.6139701
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 3.0
+        - 2.5
+        - 1.5
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: 'Identity not established: chosen 404 m2 building beat the northern alternative by only 2.3 with
+          a not-digitized nomination, so this generic inferred false-front store may be the wrong building.'
+        judgeRounds: 2
+  unmatched-73001002:
+    gersId: null
+    nrhpRefs:
+    - '73001002'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Benton
+    countySlug: benton
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001002'
+      name: Davis' Mills Battle Site
+      city: Michigan City
+      county: Benton
+      address: Off MS 7
+      lon: -89.25202003322651
+      lat: 34.978700052226316
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001002'
+        name: Davis' Mills Battle Site
+        resourceType: site
+        address: Off MS 7
+        city: Michigan City
+        county: Benton
+        state: MISSISSIPPI
+        certDate: 1973-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -89.25202003322651
+        - 34.978700052226316
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001002.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001002.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001002
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 6ee921d1-4eaa-4841-93f6-e1f3adf1e396
+          version: 4
+          score: 30.0
+          distM: 140.5
+          areaM2: 168.3
+          height: 5.159929275512695
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.250542
+          - 34.9793045
+        - gers: 7caadd94-0cdc-4987-b576-b1a2dc94ad2a
+          version: 4
+          score: 30.0
+          distM: 162.2
+          areaM2: 178.2
+          height: 4.822661876678467
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.2501436
+          - 34.9788819
+        - gers: 7e279742-86f4-49f2-9657-e5fa1cce1429
+          version: 4
+          score: 0.0
+          distM: 165.6
+          areaM2: 179.0
+          height: 9.0523681640625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2508455
+          - 34.9799401
+        - gers: 4506f87e-cd21-4a79-be3e-8d9b1b327881
+          version: 4
+          score: 0.0
+          distM: 142.0
+          areaM2: 118.0
+          height: 2.7836878299713135
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2520898
+          - 34.9800249
+        - gers: a0fb624f-ee9f-43ae-a080-5904dc17f85d
+          version: 4
+          score: 0.0
+          distM: 269.8
+          areaM2: 94.2
+          height: 3.0886638164520264
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2515476
+          - 34.9811257
+      review: null

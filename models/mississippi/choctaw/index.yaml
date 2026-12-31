@@ -1,0 +1,403 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Choctaw
+countySlug: choctaw
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -89.413564
+- 33.248005
+- -89.188178
+- 33.485678
+counts:
+  entries: 3
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  unmatched-76000159:
+    gersId: null
+    nrhpRefs:
+    - '76000159'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Choctaw
+    countySlug: choctaw
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000159'
+      name: Old Natchez Trace (230-3H)
+      city: Mathiston
+      county: Choctaw
+      address: S of Mathiston
+      lon: -89.20117838699997
+      lat: 33.475677967000024
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76000159'
+        name: Old Natchez Trace (230-3H)
+        resourceType: structure
+        address: S of Mathiston
+        city: Mathiston
+        county: Choctaw
+        state: MISSISSIPPI
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -89.20117838699997
+        - 33.475677967000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000159.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000159.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000159
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  995e65f9-79ed-4241-8b17-4828ab6c15e3:
+    gersId: 995e65f9-79ed-4241-8b17-4828ab6c15e3
+    nrhpRefs:
+    - '83000950'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Choctaw
+    countySlug: choctaw
+    alsoInCounties: []
+    overture:
+    - gersId: 995e65f9-79ed-4241-8b17-4828ab6c15e3
+      version: 4
+    footprintProblem: none
+    modelFile: 83000950/candidate.gltf
+    modelPath: models/mississippi/choctaw/83000950/candidate.gltf
+    bytes: 102552
+    sha256: bd4ee8b6e53ff8c5296cd3ab20c4789d662cefef8aa322dc7f3a162c075e1b20
+    web:
+    - ref: '83000950'
+      name: Drane, Col. James, House
+      city: French Camp
+      county: Choctaw
+      address: Natchez Trace Pkwy
+      lon: -89.40064435
+      lat: 33.2954374
+      gers: 995e65f9-79ed-4241-8b17-4828ab6c15e3
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -89.40064435
+      lat: 33.2954374
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b72b4f7ba55956c0e921bf23cfa54040e87008b0a35956c091dcf52dcea540402a1e17d5a25956c0ffe153a5d2a54040f9d85da0a45956c058271d9bd3a54040b72b4f7ba55956c0e921bf23cfa54040
+      bbox:
+      - -89.4007252
+      - 33.2953546
+      - -89.4005635
+      - 33.2955202
+    metadata:
+      nrhp:
+        ref: '83000950'
+        name: Drane, Col. James, House
+        resourceType: building
+        address: Natchez Trace Pkwy
+        city: French Camp
+        county: Choctaw
+        state: MISSISSIPPI
+        certDate: 1983-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.40056390699993
+        - 33.29548005600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000950.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000950.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000950
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 995e65f9-79ed-4241-8b17-4828ab6c15e3
+          version: 4
+          score: 39.7
+          distM: 0.3
+          areaM2: 170.0
+          height: 4.022976875305176
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 0.3m
+          centroid: &id003
+          - -89.4006443
+          - 33.2954374
+        topCandidates:
+        - gers: 995e65f9-79ed-4241-8b17-4828ab6c15e3
+          version: 4
+          score: 39.7
+          distM: 0.3
+          areaM2: 170.0
+          height: 4.022976875305176
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 7bcdc5fb-01ee-4ba3-bbc9-3a7dd8e8646c
+          version: 4
+          score: 14.9
+          distM: 25.1
+          areaM2: 68.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.4002768
+          - 33.295356
+        - gers: 2e544561-d891-4f72-a60b-a68ba2060e27
+          version: 4
+          score: 14.7
+          distM: 25.3
+          areaM2: 111.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.400554
+          - 33.295785
+        - gers: a38dd807-5010-4d01-bd43-c2f77570c983
+          version: 4
+          score: 0.0
+          distM: 276.1
+          areaM2: 101.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.4012319
+          - 33.2930231
+        - gers: ca3ec4f9-5700-410e-8c57-bad5fc11556a
+          version: 4
+          score: 0.0
+          distM: 263.5
+          areaM2: 132.7
+          height: 2.711357355117798
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.4005916
+          - 33.2930486
+      review:
+        sculptorAgent: 8a5f2730-b4a3-4189-8933-4f020253fc22
+        judgeAgent: ecd13cde-00d0-4a63-8a4f-e7a083d9f32e
+        fixAgent: bcf5f79b-973b-43d2-9e27-d7bb47893fe1
+        rejudgeAgent: b0db5e79-a49f-4dca-bd5f-1823443cb1b5
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Lower front/breezeway doors and dogtrot articulation remain only weakly legible against Section
+          7 and the facade photos.
+        judgeRounds: 2
+  ae5c2b4f-b288-496f-a866-412e148f4690:
+    gersId: ae5c2b4f-b288-496f-a866-412e148f4690
+    nrhpRefs:
+    - '97001378'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97001378'
+    county: Choctaw
+    countySlug: choctaw
+    alsoInCounties: []
+    overture:
+    - gersId: ae5c2b4f-b288-496f-a866-412e148f4690
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 97001378/candidate.gltf
+    modelPath: models/mississippi/choctaw/97001378/candidate.gltf
+    bytes: 129898
+    sha256: c5e5a14ac326a7c9285605d0be7e41a5420fe3c4a5f799161ffa2ef5bd399e11
+    web:
+    - ref: '97001378'
+      name: Weir, Col. John, House
+      city: Weir
+      county: Choctaw
+      address: 102 Ann St.
+      lon: -89.2889787
+      lat: 33.257929625
+      gers: ae5c2b4f-b288-496f-a866-412e148f4690
+      eave: 4.6
+      total: 6.8
+    anchor:
+      lon: -89.2889787
+      lat: 33.257929625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000089a18b3c7f5256c009f2fd1e06a14040591a530b805256c0877b760a03a14040433d7d047e5256c094b99e8d01a1404073c4b5357d5256c0aaeffca204a1404089a18b3c7f5256c009f2fd1e06a14040
+      bbox:
+      - -89.2890652
+      - 33.2578599
+      - -89.2888922
+      - 33.2579993
+    metadata:
+      nrhp:
+        ref: '97001378'
+        name: Weir, Col. John, House
+        resourceType: building
+        address: 102 Ann St.
+        city: Weir
+        county: Choctaw
+        state: MISSISSIPPI
+        certDate: 1997-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.28872412599998
+        - 33.258004663000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001378.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001378.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001378
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ae5c2b4f-b288-496f-a866-412e148f4690
+          version: 4
+          score: 23.4
+          distM: 16.6
+          areaM2: 143.3
+          height: 3.592461109161377
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 16.6m
+          centroid: &id006
+          - -89.2889787
+          - 33.2579296
+        topCandidates:
+        - gers: ae5c2b4f-b288-496f-a866-412e148f4690
+          version: 4
+          score: 23.4
+          distM: 16.6
+          areaM2: 143.3
+          height: 3.592461109161377
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 4f6f65ae-4587-4614-b16c-28093b0b4fd1
+          version: 4
+          score: 15.8
+          distM: 24.2
+          areaM2: 186.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.2m
+          centroid:
+          - -89.2887444
+          - 33.2583143
+        - gers: a64c7e94-2591-47bd-9b9c-e3f6cc667dfa
+          version: 4
+          score: 0.0
+          distM: 272.6
+          areaM2: 162.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2901659
+          - 33.2557899
+        - gers: c35b7fe4-7150-485e-aecd-344f7eb6df3e
+          version: 4
+          score: 0.0
+          distM: 239.2
+          areaM2: 175.0
+          height: 4.581241607666016
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2889955
+          - 33.2557989
+        - gers: ddecb985-1d2d-4a6c-a889-01d728294a4f
+          version: 4
+          score: 0.0
+          distM: 250.3
+          areaM2: 157.4
+          height: 2.736414670944214
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2900695
+          - 33.2559707
+      review:
+        sculptorAgent: 8a5f2730-b4a3-4189-8933-4f020253fc22
+        judgeAgent: ecd13cde-00d0-4a63-8a4f-e7a083d9f32e
+        fixAgent: bcf5f79b-973b-43d2-9e27-d7bb47893fe1
+        rejudgeAgent: b0db5e79-a49f-4dca-bd5f-1823443cb1b5
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Identity is assumptive (nearest footprint, score 23.4) and the ML rectangle covers the U-plan
+          bounding box rather than the U outline, so footprint fit cannot pass.
+        judgeRounds: 2

@@ -1,0 +1,800 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Kemper
+countySlug: kemper
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -88.894548
+- 32.599095
+- -88.458829
+- 32.787004
+counts:
+  entries: 6
+  finished: 1
+  held: 3
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  1f8f0e2c-9c3e-48ba-ac25-821cb47aa919:
+    gersId: 1f8f0e2c-9c3e-48ba-ac25-821cb47aa919
+    nrhpRefs:
+    - 02001497
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Kemper
+    countySlug: kemper
+    alsoInCounties: []
+    overture:
+    - gersId: 1f8f0e2c-9c3e-48ba-ac25-821cb47aa919
+      version: 2
+    footprintProblem: none
+    modelFile: 02001497/candidate.gltf
+    modelPath: models/mississippi/kemper/02001497/candidate.gltf
+    bytes: 58833
+    sha256: 461324a505855caccaaa3542b2f7b7451b627bb2604141e604d4014ba147a2d2
+    web:
+    - ref: 02001497
+      name: Zion Baptist Church
+      city: Collinsville
+      county: Kemper
+      address: Little Zion Church Rd. W, 2 mi. N of Lauderdale/Kemper County Line
+      lon: -88.88167
+      lat: 32.6090738
+      gers: 1f8f0e2c-9c3e-48ba-ac25-821cb47aa919
+      eave: 4.2
+      total: 7.6
+    anchor:
+      lon: -88.88167
+      lat: 32.6090738
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a557b9066c3856c04098254bf74d4040e00d0e9b6d3856c0b680d07af84d40403337df886e3856c0e281b7f6f44d4040f8808af46c3856c06b990cc7f34d4040a557b9066c3856c04098254bf74d4040
+      bbox:
+      - -88.8817465
+      - 32.609002
+      - -88.8815934
+      - 32.6091455
+    metadata:
+      nrhp:
+        ref: 02001497
+        name: Zion Baptist Church
+        resourceType: building
+        address: Little Zion Church Rd. W, 2 mi. N of Lauderdale/Kemper County Line
+        city: Collinsville
+        county: Kemper
+        state: MISSISSIPPI
+        certDate: 2002-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -88.88154812599998
+        - 32.60909489100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001497.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001497.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001497
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1f8f0e2c-9c3e-48ba-ac25-821cb47aa919
+          version: 2
+          score: 78.8
+          distM: 4.5
+          areaM2: 129.0
+          height: 4.069221496582031
+          name: Zion Church
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 4.5m
+          - name-sim 0.73 'Zion Church'
+          - road-name in building name
+          centroid: &id003
+          - -88.88167
+          - 32.6090738
+        topCandidates:
+        - gers: 1f8f0e2c-9c3e-48ba-ac25-821cb47aa919
+          version: 2
+          score: 78.8
+          distM: 4.5
+          areaM2: 129.0
+          height: 4.069221496582031
+          name: Zion Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 17e39048-c7f1-47bd-a6a8-3e3ac8c9fc75
+          version: 2
+          score: 26.0
+          distM: 14.0
+          areaM2: 229.4
+          height: 5.4566802978515625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.0m
+          centroid:
+          - -88.8812988
+          - 32.6091604
+      review:
+        sculptorAgent: 7a4b8150-76c0-4a81-8c06-bb88db3dea5c
+        judgeAgent: ff47b913-dfd0-401a-9e29-7d835ff8ea19
+        fixAgent: 43c69328-c418-4e7c-bb6e-fa00b6541751
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Invented cross at the gable peak and a round vent where Section 7/photos show no steeple/cross
+          and a triangular-peaked louvered vent.
+        judgeRounds: 1
+  76bb7ffb-f3d0-4222-9d2b-8f9422aeb808:
+    gersId: 76bb7ffb-f3d0-4222-9d2b-8f9422aeb808
+    nrhpRefs:
+    - 06000195
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 06000195
+    county: Kemper
+    countySlug: kemper
+    alsoInCounties: []
+    overture:
+    - gersId: 76bb7ffb-f3d0-4222-9d2b-8f9422aeb808
+      version: 4
+    footprintProblem: too-big
+    modelFile: 06000195/candidate.gltf
+    modelPath: models/mississippi/kemper/06000195/candidate.gltf
+    bytes: 216883
+    sha256: a06ae0e90c67c44c91696d6075488a0fd9818e25fc93e8b0e5544aaf82b10f8f
+    web:
+    - ref: 06000195
+      name: Porterville General Store
+      city: Porterville
+      county: Kemper
+      address: Old MS 45
+      lon: -88.4718105
+      lat: 32.68804
+      gers: 76bb7ffb-f3d0-4222-9d2b-8f9422aeb808
+      eave: 4.6
+      total: 8.4
+    anchor:
+      lon: -88.4718105
+      lat: 32.68804
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000085251e50361e56c0b0e3bf40105840406b44300e2e1e56c0daaa24b20f584040e38e37f92d1e56c05073f22213584040fc6f253b361e56c026ac8db11358404085251e50361e56c0b0e3bf4010584040
+      bbox:
+      - -88.472065
+      - 32.687979
+      - -88.471556
+      - 32.688101
+    metadata:
+      nrhp:
+        ref: 06000195
+        name: Porterville General Store
+        resourceType: building
+        address: Old MS 45
+        city: Porterville
+        county: Kemper
+        state: MISSISSIPPI
+        certDate: 2006-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -88.47182932199996
+        - 32.68807457200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000195.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000195.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000195
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 76bb7ffb-f3d0-4222-9d2b-8f9422aeb808
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 551.3
+          height: 3.145711898803711
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -88.4718105
+          - 32.68804
+        topCandidates:
+        - gers: 76bb7ffb-f3d0-4222-9d2b-8f9422aeb808
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 551.3
+          height: 3.145711898803711
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: abc810f7-2bd8-4df8-8608-e2183296cdb0
+          version: 4
+          score: 20.2
+          distM: 19.8
+          areaM2: 211.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.8m
+          centroid:
+          - -88.471897
+          - 32.688295
+        - gers: c364ed55-bbfa-4acc-acf6-0c4400a4a718
+          version: 1
+          score: 16.7
+          distM: 77.1
+          areaM2: 56.2
+          height: null
+          name: Porterville Water Association
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.67 'Porterville Water Association'
+          centroid:
+          - -88.4716286
+          - 32.6887759
+        - gers: 915540ad-789e-41eb-b012-f2bc6195ec7b
+          version: 1
+          score: 14.2
+          distM: 122.5
+          areaM2: 199.3
+          height: null
+          name: Porterville United Methodist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'Porterville United Methodist Church'
+          centroid:
+          - -88.4711041
+          - 32.6891045
+        - gers: 19f00f22-c55f-44ce-8513-2125760f13c1
+          version: 4
+          score: 3.8
+          distM: 36.2
+          areaM2: 173.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.4718695
+          - 32.6884595
+      review:
+        sculptorAgent: 7a4b8150-76c0-4a81-8c06-bb88db3dea5c
+        judgeAgent: ff47b913-dfd0-401a-9e29-7d835ff8ea19
+        fixAgent: 43c69328-c418-4e7c-bb6e-fa00b6541751
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Merged 551 m2 outline (store+bank+storage, 49.4 m model extent) roots three largely blank sections;
+          high transom/breeze side windows, X-braced porte-cochere, gas pumps and chimneys now match Section 7.
+        judgeRounds: 2
+  f6a0fbb6-f20d-4e27-9f5f-80701621bd78:
+    gersId: f6a0fbb6-f20d-4e27-9f5f-80701621bd78
+    nrhpRefs:
+    - '100012731'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100012731'
+    county: Kemper
+    countySlug: kemper
+    alsoInCounties: []
+    overture:
+    - gersId: f6a0fbb6-f20d-4e27-9f5f-80701621bd78
+      version: 4
+    footprintProblem: too-big
+    modelFile: 100012731/candidate.gltf
+    modelPath: models/mississippi/kemper/100012731/candidate.gltf
+    bytes: 180070
+    sha256: 51670e7833c6b346d06c6cf41c8606dd33ffae18c96e8cdf52ef7b03148ae36f
+    web:
+    - ref: '100012731'
+      name: Kemper County Hospital, (Old)
+      city: DeKalb
+      county: Kemper
+      address: 14632 Highway 39 North
+      lon: -88.6533355
+      lat: 32.777152
+      gers: f6a0fbb6-f20d-4e27-9f5f-80701621bd78
+      eave: 4.4
+      total: 7.6
+    anchor:
+      lon: -88.6533355
+      lat: 32.777152
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000017000000e785e05dd32956c0a8a0ec77726340404869dbd5d02956c04e9da27e7263404030270ddad02956c0bd74eed17663404060ae450bd02956c07cb372d476634040964eda0ad02956c0f3cf679b76634040e5cc1bcccb2956c0174a26a776634040032be2cfcb2956c0094845ad7a634040bf886cd6cf2956c07a8d5da27a63404048275cd9cf2956c055ab0a687d634040ae3720f8ce2956c013ea8e6a7d634040197849f7ce2956c097fcf4447c63404075e95f92ca2956c04f368a517c634040fe874f95ca2956c083b3a5587f6340408ad1cec4cf2956c0a1fa624a7f6340407eb0e7c6cf2956c0ff10d19e816340405f1b3bf2d12956c0edd3f19881634040b81e85ebd12956c0c181dab97a634040a56208a5d42956c086c54db27a6340405264ada1d42956c0a5bc564277634040b25b15f2d22956c08d7a88467763404094fd4eeed22956c01884a8b17363404046a5225fd32956c0ee04fbaf73634040e785e05dd32956c0a8a0ec7772634040
+      bbox:
+      - -88.6536038
+      - 32.7769308
+      - -88.652989
+      - 32.7773932
+    metadata:
+      nrhp:
+        ref: '100012731'
+        name: Kemper County Hospital, (Old)
+        resourceType: building
+        address: 14632 Highway 39 North
+        city: DeKalb
+        county: Kemper
+        state: MISSISSIPPI
+        certDate: 2026-02-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 2
+        point:
+        - -88.65330939989313
+        - 32.777003633255944
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012731
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f6a0fbb6-f20d-4e27-9f5f-80701621bd78
+          version: 4
+          score: 64.2
+          distM: 5.8
+          areaM2: 1419.0
+          height: 3.120856523513794
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 5.8m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id009
+          - -88.653313
+          - 32.7771705
+        topCandidates:
+        - gers: f6a0fbb6-f20d-4e27-9f5f-80701621bd78
+          version: 4
+          score: 64.2
+          distM: 5.8
+          areaM2: 1419.0
+          height: 3.120856523513794
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: c202a064-6461-4f15-9f6b-1189058e51eb
+          version: 4
+          score: 30.0
+          distM: 70.8
+          areaM2: 470.9
+          height: 3.4844970703125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -88.6526017
+          - 32.7764687
+        - gers: cafdad1b-78e5-4012-b96b-e134af349b6f
+          version: 4
+          score: 30.0
+          distM: 40.9
+          areaM2: 272.2
+          height: 3.541393518447876
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -88.6527562
+          - 32.7770938
+        - gers: c539cb3b-21e4-4802-aab3-cf159a7789e7
+          version: 4
+          score: 30.0
+          distM: 54.4
+          areaM2: 51.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -88.6528045
+          - 32.7773295
+        - gers: 27de994b-bbc3-4420-8dde-86c52931728c
+          version: 4
+          score: 0.0
+          distM: 256.5
+          areaM2: 312.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.6532017
+          - 32.7746059
+      review:
+        sculptorAgent: 7a4b8150-76c0-4a81-8c06-bb88db3dea5c
+        judgeAgent: ff47b913-dfd0-401a-9e29-7d835ff8ea19
+        fixAgent: 43c69328-c418-4e7c-bb6e-fa00b6541751
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Merged hospital+nurse's-home outline (1,419 m2) and flat roofs still read as dark pitched slabs
+          without parapet legibility; X wings, entry awning, brick two-story nurse's home with two rows and thirteen-bay rhythm
+          now present (MDAH substitute, NPS not digitized).
+        judgeRounds: 2
+  unmatched-16000283:
+    gersId: null
+    nrhpRefs:
+    - '16000283'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nomination coords 32.765688,-88.561280 have no footprint; nearest candidates ambiguous (Perkins House, moved)
+    heldRefs: []
+    county: Kemper
+    countySlug: kemper
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000283'
+      name: Perkins House
+      city: DeKalb
+      county: Kemper
+      address: 2709 Townsend Rd.
+      lon: -88.56127999999995
+      lat: 32.76568800000007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000283'
+        name: Perkins House
+        resourceType: building
+        address: 2709 Townsend Rd.
+        city: DeKalb
+        county: Kemper
+        state: MISSISSIPPI
+        certDate: 2016-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -88.56127999999995
+        - 32.76568800000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000283.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000283.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000283
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 86cdba04-c571-4ee4-ae6e-be1968971456
+          version: 4
+          score: 0.0
+          distM: 150.1
+          areaM2: 222.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.5609535
+          - 32.764311
+        - gers: 24f696c1-451f-4f3e-8477-485e3817eb79
+          version: 4
+          score: 0.0
+          distM: 197.6
+          areaM2: 184.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.5631562
+          - 32.766699
+        - gers: bece894c-caed-4c58-8168-5696a1384b4e
+          version: 4
+          score: 0.0
+          distM: 138.6
+          areaM2: 343.1
+          height: 3.608213186264038
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.561434
+          - 32.7643644
+        - gers: f19f4ce7-63be-43a2-b02f-514e11598831
+          version: 4
+          score: 0.0
+          distM: 132.9
+          areaM2: 143.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.5609575
+          - 32.764461
+        - gers: 8419bbdf-e0b5-4c52-b455-b203cb60c2e1
+          version: 4
+          score: 0.0
+          distM: 60.5
+          areaM2: 144.4
+          height: 6.526797294616699
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.561781
+          - 32.766147
+      review: null
+  52bdb34c-1033-4034-8d23-57eb5a9a7f40:
+    gersId: 52bdb34c-1033-4034-8d23-57eb5a9a7f40
+    nrhpRefs:
+    - '85003439'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85003439'
+    county: Kemper
+    countySlug: kemper
+    alsoInCounties: []
+    overture:
+    - gersId: 52bdb34c-1033-4034-8d23-57eb5a9a7f40
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 85003439/candidate.gltf
+    modelPath: models/mississippi/kemper/85003439/candidate.gltf
+    bytes: 67188
+    sha256: aee83e5fb2464957533b5cad6a2a83284acc1d2084ee02085e97f26f48e90438
+    web:
+    - ref: '85003439'
+      name: Oliver House
+      city: Moscow
+      county: Kemper
+      address: 1 mi. SW of Moscow off MS 493
+      lon: -88.8147363
+      lat: 32.7016851
+      gers: 52bdb34c-1033-4034-8d23-57eb5a9a7f40
+      eave: 3.8
+      total: 6.4
+    anchor:
+      lon: -88.8147363
+      lat: 32.7016851
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000000057b263233456c08a198634cf59404065051ac7233456c08202efe4d3594040dba2714d263456c0db4df04dd35940409f8ac0fd253456c019309287cf59404076cc2f39243456c0ef3a1bf2cf5940401796e425243456c025b03907cf5940400057b263233456c08a198634cf594040
+      bbox:
+      - -88.8148378
+      - 32.7016305
+      - -88.81466
+      - 32.701779
+    metadata:
+      nrhp:
+        ref: '85003439'
+        name: Oliver House
+        resourceType: building
+        address: 1 mi. SW of Moscow off MS 493
+        city: Moscow
+        county: Kemper
+        state: MISSISSIPPI
+        certDate: 1985-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -88.81501313899997
+        - 32.70188785200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003439.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003439.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003439
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 52bdb34c-1033-4034-8d23-57eb5a9a7f40
+          version: 4
+          score: 18.4
+          distM: 21.6
+          areaM2: 201.8
+          height: 2.8954365253448486
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 21.6m
+          centroid: &id012
+          - -88.8147468
+          - 32.701708
+        topCandidates:
+        - gers: 52bdb34c-1033-4034-8d23-57eb5a9a7f40
+          version: 4
+          score: 18.4
+          distM: 21.6
+          areaM2: 201.8
+          height: 2.8954365253448486
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: f9f27500-e2e7-4aa1-9374-9ec390685d02
+          version: 4
+          score: 0.0
+          distM: 109.4
+          areaM2: 225.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.8137284
+          - 32.7019169
+      review:
+        sculptorAgent: 7a4b8150-76c0-4a81-8c06-bb88db3dea5c
+        judgeAgent: ff47b913-dfd0-401a-9e29-7d835ff8ea19
+        fixAgent: 43c69328-c418-4e7c-bb6e-fa00b6541751
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Assumptive identity (nearest 21.6 m, score 18.4) unverified and openings are sparse; recessed
+          central loggia/dog-trot between cabinet rooms, broken-slope roof, gabled rear wing and box columns now match Section
+          7/photo.
+        judgeRounds: 2
+  unmatched-94000643:
+    gersId: null
+    nrhpRefs:
+    - '94000643'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: moved 2012, removed and re-listed as 16000283; superseded record, no model
+    heldRefs: []
+    county: Kemper
+    countySlug: kemper
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000643'
+      name: Perkins House
+      city: DeKalb
+      county: Kemper
+      address: Murphy Hardy Rd. NW of jct. with MS 493
+      lon: -88.82426643699995
+      lat: 32.71104307000007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000643'
+        name: Perkins House
+        resourceType: building
+        address: Murphy Hardy Rd. NW of jct. with MS 493
+        city: DeKalb
+        county: Kemper
+        state: MISSISSIPPI
+        certDate: 1994-06-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -88.82426643699995
+        - 32.71104307000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000643.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000643.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000643
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 95dd9538-d4d8-4760-a875-2a2a95b88881
+          version: 4
+          score: 0.0
+          distM: 186.8
+          areaM2: 189.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -88.8263897
+          - 32.7110403
+      review: null

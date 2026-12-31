@@ -1,0 +1,355 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Issaquena
+countySlug: issaquena
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -91.065107
+- 32.626333
+- -90.852115
+- 32.910567
+counts:
+  entries: 2
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  31c5c0f5-b171-438b-8b14-e868bc15cf78:
+    gersId: 31c5c0f5-b171-438b-8b14-e868bc15cf78
+    nrhpRefs:
+    - '100007426'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100007426'
+    county: Issaquena
+    countySlug: issaquena
+    alsoInCounties: []
+    overture:
+    - gersId: 31c5c0f5-b171-438b-8b14-e868bc15cf78
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 100007426/candidate.gltf
+    modelPath: models/mississippi/issaquena/100007426/candidate.gltf
+    bytes: 58978
+    sha256: 396a4583f17eef82ebe757b9d624fc5f1c9f1e76baf26cbacc63ac31dbd4654b
+    web:
+    - ref: '100007426'
+      name: Blackwell, Unita, House
+      city: Mayersville
+      county: Issaquena
+      address: 139 Rosebud St.
+      lon: -91.0521065
+      lat: 32.9005654
+      gers: 31c5c0f5-b171-438b-8b14-e868bc15cf78
+      eave: 3.4
+      total: 5.4
+    anchor:
+      lon: -91.0521065
+      lat: 32.9005654
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002e8b2e1455c356c01147681547734040518c875256c356c0e2c2cb1d477340402d29d25856c356c0ada1d45e447340400a28791a55c356c0dd257156447340402e8b2e1455c356c01147681547734040
+      bbox:
+      - -91.0521452
+      - 32.900523
+      - -91.0520678
+      - 32.9006078
+    metadata:
+      nrhp:
+        ref: '100007426'
+        name: Blackwell, Unita, House
+        resourceType: building
+        address: 139 Rosebud St.
+        city: Mayersville
+        county: Issaquena
+        state: MISSISSIPPI
+        certDate: 2022-03-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 3
+        point:
+        - -91.05210699999998
+        - 32.900567000000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100007426.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100007426.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007426
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 31c5c0f5-b171-438b-8b14-e868bc15cf78
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 66.0
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -91.0521065
+          - 32.9005654
+        topCandidates:
+        - gers: 31c5c0f5-b171-438b-8b14-e868bc15cf78
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 66.0
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 48af9829-acd4-40a6-ad85-c8b896f1c045
+          version: 2
+          score: 31.2
+          distM: 8.8
+          areaM2: 263.9
+          height: 3.5840401649475098
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.8m
+          centroid:
+          - -91.0519091
+          - 32.9005121
+        - gers: 523f466a-47c0-4446-88ac-44477e3fa137
+          version: 2
+          score: 15.2
+          distM: 24.8
+          areaM2: 155.1
+          height: 2.94233775138855
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.8m
+          centroid:
+          - -91.0524299
+          - 32.9005614
+        - gers: 35301251-e2aa-4d74-9e84-d23af14edb40
+          version: 1
+          score: 7.5
+          distM: 32.5
+          areaM2: 33.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -91.0524693
+          - 32.900668
+        - gers: 52525f54-47f6-414f-aa3c-91e545a7ce1b
+          version: 2
+          score: 0.0
+          distM: 257.5
+          areaM2: 97.2
+          height: 5.220037937164307
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -91.0522701
+          - 32.8981994
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: 'Substitute-only evidence (NPS not digitized): openings, partial porch, door/window order and
+          colours remain inferred and the near-square plan is generic shotgun, not identifiable as the Freedom House within
+          its three-building complex.'
+        judgeRounds: 2
+  f1914029-bc3f-4270-b6f0-b2c660750510:
+    gersId: f1914029-bc3f-4270-b6f0-b2c660750510
+    nrhpRefs:
+    - '99001615'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '99001615'
+    county: Issaquena
+    countySlug: issaquena
+    alsoInCounties: []
+    overture:
+    - gersId: f1914029-bc3f-4270-b6f0-b2c660750510
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 99001615/candidate.gltf
+    modelPath: models/mississippi/issaquena/99001615/candidate.gltf
+    bytes: 151469
+    sha256: 500cc20de4125c6ea97b31b1100392e03926fddb7a6869237c7febd2ec73019b
+    web:
+    - ref: '99001615'
+      name: Railroad Section Foreman's House
+      city: Valley Park
+      county: Issaquena
+      address: No. 3 Railroad Rd.
+      lon: -90.8650058
+      lat: 32.6360649
+      gers: f1914029-bc3f-4270-b6f0-b2c660750510
+      eave: 4.6
+      total: 7.4
+    anchor:
+      lon: -90.8650058
+      lat: 32.6360649
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000602aec585bb756c0c89d2d7b6d5140409bc69ba15db756c00a4b3ca06c514040ad79443b5db756c0410e4a9869514040128a085a5cb756c065e42cec695140406c5f402f5cb756c0d086b2a668514040ccb2ccc75ab756c06b03c12d69514040602aec585bb756c0c89d2d7b6d514040
+      bbox:
+      - -90.8650898
+      - 32.6360062
+      - -90.8649158
+      - 32.6361536
+    metadata:
+      nrhp:
+        ref: '99001615'
+        name: Railroad Section Foreman's House
+        resourceType: building
+        address: No. 3 Railroad Rd.
+        city: Valley Park
+        county: Issaquena
+        state: MISSISSIPPI
+        certDate: 1999-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.86511481499997
+        - 32.636333024000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001615.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001615.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001615
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f1914029-bc3f-4270-b6f0-b2c660750510
+          version: 4
+          score: 17.1
+          distM: 22.9
+          areaM2: 177.1
+          height: 2.935769557952881
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 22.9m
+          centroid: &id006
+          - -90.8649989
+          - 32.6360819
+        topCandidates:
+        - gers: f1914029-bc3f-4270-b6f0-b2c660750510
+          version: 4
+          score: 17.1
+          distM: 22.9
+          areaM2: 177.1
+          height: 2.935769557952881
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: e98bb955-9847-4e08-ab1a-1d4ed5863f09
+          version: 4
+          score: 10.7
+          distM: 29.3
+          areaM2: 124.6
+          height: 3.6093380451202393
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.8651409
+          - 32.6366494
+        - gers: 328c6686-4281-40e8-9f2e-999ee48ae356
+          version: 4
+          score: 0.0
+          distM: 271.0
+          areaM2: 178.6
+          height: 2.5091702938079834
+          name: Old Valley Park Volunteer Fire Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.8648638
+          - 32.6338607
+        - gers: b08b4706-790d-4ea9-8cbf-bae2319e56fb
+          version: 4
+          score: 0.0
+          distM: 215.4
+          areaM2: 215.9
+          height: 4.612686634063721
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.863972
+          - 32.6345711
+        - gers: d824fde9-15a3-4994-9ac7-6d0240b51920
+          version: 4
+          score: 0.0
+          distM: 136.9
+          areaM2: 36.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.8652913
+          - 32.635087
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Assumptive footprint (score 17.1, nearest 22.9 m) is still unverified against the northern candidate;
+          two-tone paint, piers, screened porch and modest rear bay now match Section 7/photos, but the roof mass remains
+          oversize.
+        judgeRounds: 2

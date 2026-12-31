@@ -1,0 +1,352 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Simpson
+countySlug: simpson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -89.883064
+- 31.949495
+- -89.856576
+- 31.972895
+counts:
+  entries: 2
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  d7a62d54-294c-4571-93e4-ea8da000aac1:
+    gersId: d7a62d54-294c-4571-93e4-ea8da000aac1
+    nrhpRefs:
+    - '100009037'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100009037'
+    county: Simpson
+    countySlug: simpson
+    alsoInCounties: []
+    overture:
+    - gersId: d7a62d54-294c-4571-93e4-ea8da000aac1
+      version: 4
+    footprintProblem: too-big
+    modelFile: 100009037/candidate.gltf
+    modelPath: models/mississippi/simpson/100009037/candidate.gltf
+    bytes: 212149
+    sha256: f125e4f4830f4eab7a1fb0471c39d14b02e7b692b78e12b964b9fdc23f4d5b1c
+    web:
+    - ref: '100009037'
+      name: Mendenhall Hotel and Revolving Tables Restaurant, The
+      city: Mendenhall
+      county: Simpson
+      address: 100 Wm. Gerald Morgan Memorial Dr.
+      lon: -89.8701671
+      lat: 31.9595968
+      gers: d7a62d54-294c-4571-93e4-ea8da000aac1
+      eave: 7.2
+      total: 12.2
+    anchor:
+      lon: -89.8701671
+      lat: 31.9595968
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000002ed85768b17756c06c335f6facf53f40302c7fbead7756c0b5eb94fda9f53f4036be405aad7756c05e8da2bdb0f53f4021698187b37756c0c1feebdcb4f53f40d33bcbe2b47756c07a2cc7759df53f405dfa97a4b27756c05deb41f79bf53f406f7f2e1ab27756c02843554ca5f53f40181527adae7756c059e7ce02a3f53f40951f0258ae7756c0f1097ec0a8f53f4076ccd47fb17756c0327d0adbaaf53f402ed85768b17756c06c335f6facf53f40
+      bbox:
+      - -89.8704154
+      - 31.9594111
+      - -89.8699556
+      - 31.959791
+    metadata:
+      nrhp:
+        ref: '100009037'
+        name: Mendenhall Hotel and Revolving Tables Restaurant, The
+        resourceType: building
+        address: 100 Wm. Gerald Morgan Memorial Dr.
+        city: Mendenhall
+        county: Simpson
+        state: MISSISSIPPI
+        certDate: 2023-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -89.87006431675661
+        - 31.959494847484702
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009037.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009037.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009037
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d7a62d54-294c-4571-93e4-ea8da000aac1
+          version: 4
+          score: 66.9
+          distM: 3.1
+          areaM2: 1005.2
+          height: 4.859714984893799
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.1m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id003
+          - -89.8702121
+          - 31.9596227
+        topCandidates:
+        - gers: d7a62d54-294c-4571-93e4-ea8da000aac1
+          version: 4
+          score: 66.9
+          distM: 3.1
+          areaM2: 1005.2
+          height: 4.859714984893799
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 01d9808d-c128-4a84-9d9c-1f57ef98db7d
+          version: 4
+          score: 46.7
+          distM: 23.3
+          areaM2: 57.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.8702374
+          - 31.9592948
+        - gers: cfba9d0e-478a-4fd0-8ae9-0c2a71077da1
+          version: 4
+          score: 38.5
+          distM: 31.5
+          areaM2: 89.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -89.8704325
+          - 31.959343
+        - gers: 4324cfd7-63aa-432e-acbd-5f94ad9aeb1d
+          version: 2
+          score: 1.2
+          distM: 38.8
+          areaM2: 487.9
+          height: 5.024524688720703
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8703551
+          - 31.9591144
+        - gers: 196aaa57-a2cd-4a22-958b-ad5ae4e48178
+          version: 4
+          score: 0.0
+          distM: 232.3
+          areaM2: 186.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8709707
+          - 31.9574902
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: 'Merged 1,005 m2 footprint (hotel+1926 brick addition+rear wings) with not-digitized nomination:
+          bay grids remain invented and the brick flank is still largely blank, despite smaller blocks and true hip roofs.'
+        judgeRounds: 2
+  5498b1fa-1ba4-4f06-83b3-e4b436d1eab9:
+    gersId: 5498b1fa-1ba4-4f06-83b3-e4b436d1eab9
+    nrhpRefs:
+    - '85001898'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001898'
+    county: Simpson
+    countySlug: simpson
+    alsoInCounties: []
+    overture:
+    - gersId: 5498b1fa-1ba4-4f06-83b3-e4b436d1eab9
+      version: 4
+    footprintProblem: none
+    modelFile: 85001898/candidate.gltf
+    modelPath: models/mississippi/simpson/85001898/candidate.gltf
+    bytes: 642780
+    sha256: 1c984d0e0ef3af9f9ca91b59b61ee5db76a4d18682a3a64cc455c94242ba6a53
+    web:
+    - ref: '85001898'
+      name: Simpson County Courthouse
+      city: Mendenhall
+      county: Simpson
+      address: Courthouse Square
+      lon: -89.8695724
+      lat: 31.9628283
+      gers: 5498b1fa-1ba4-4f06-83b3-e4b436d1eab9
+      eave: 11.0
+      total: 19.5
+    anchor:
+      lon: -89.8695724
+      lat: 31.9628283
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000050c76306aa7756c0fd29fae879f63f40af2bc13daa7756c08eaed2dd75f63f4076e09c11a57756c01f4718ab72f63f405854c4e9a47756c0e855f88e75f63f404762388da37756c012c138b874f63f4030963325a37756c091f7054f7cf63f40ac3eb214a47756c00d2d57e47cf63f40b80375caa37756c005fc1a4982f63f40df56d526a97756c039d55a9885f63f40a9e4524ba97756c04ca8e0f082f63f40d201a491aa7756c0d44334ba83f63f40d2a2e30fab7756c0f1d7648d7af63f4050c76306aa7756c0fd29fae879f63f40
+      bbox:
+      - -89.8698158
+      - 31.9626872
+      - -89.8693326
+      - 31.962976
+    metadata:
+      nrhp:
+        ref: '85001898'
+        name: Simpson County Courthouse
+        resourceType: building
+        address: Courthouse Square
+        city: Mendenhall
+        county: Simpson
+        state: MISSISSIPPI
+        certDate: 1985-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.86957636999995
+        - 31.962895470000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001898.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001898.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001898
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5498b1fa-1ba4-4f06-83b3-e4b436d1eab9
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1045.4
+          height: 7.048888206481934
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -89.8695746
+          - 31.9628319
+        topCandidates:
+        - gers: 5498b1fa-1ba4-4f06-83b3-e4b436d1eab9
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1045.4
+          height: 7.048888206481934
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f9c16e25-5758-489d-88fc-77dfb8ae003a
+          version: 4
+          score: 0.0
+          distM: 291.6
+          areaM2: 60.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8706581
+          - 31.9604025
+        - gers: 3c9b5041-5ff7-477f-a1df-af70d9383047
+          version: 4
+          score: 0.0
+          distM: 292.8
+          areaM2: 265.9
+          height: 2.6461904048919678
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8678811
+          - 31.9605254
+        - gers: 7a94bd33-1545-4379-8151-630290543a0d
+          version: 4
+          score: 0.0
+          distM: 278.2
+          areaM2: 522.2
+          height: 3.448366641998291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8708465
+          - 31.9605245
+        - gers: 0b5bfca9-3b84-4bc4-9896-08dc3dc96a54
+          version: 4
+          score: 0.0
+          distM: 260.2
+          areaM2: 482.3
+          height: 3.5439529418945312
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.8684244
+          - 31.9606116
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Dome is still a squat cone against the tall pointed clock dome in the photo, quarter-round corners
+          read as full-height silos, and the roof is a flat grey field; portico pediments/clock faces/loggia now present.
+        judgeRounds: 2

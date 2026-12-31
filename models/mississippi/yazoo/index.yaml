@@ -1,0 +1,1700 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Yazoo
+countySlug: yazoo
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -90.448403
+- 32.745755
+- -90.022373
+- 32.894068
+counts:
+  entries: 12
+  finished: 2
+  held: 5
+  queued: 0
+  unmatched: 5
+  publishableRefs: 2
+models:
+  unmatched-01001479:
+    gersId: null
+    nrhpRefs:
+    - 01001479
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01001479
+      name: Bull Homestead
+      city: Benton
+      county: Yazoo
+      address: 13836 MS 16 E
+      lon: -90.173007612348
+      lat: 32.766432657718724
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01001479
+        name: Bull Homestead
+        resourceType: district
+        address: 13836 MS 16 E
+        city: Benton
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 2002-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -90.173007612348
+        - 32.766432657718724
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001479.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001479.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001479
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e5e5ae8c-559c-483e-b5b2-c0fe68a732c9
+          version: 4
+          score: 30.0
+          distM: 44.3
+          areaM2: 257.0
+          height: 4.352893829345703
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1724443
+          - 32.7666016
+        - gers: 62cfb27c-b0cc-4832-bc89-7198be6d8c19
+          version: 4
+          score: 30.0
+          distM: 103.2
+          areaM2: 122.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1740621
+          - 32.7668902
+        - gers: 5c8440b7-cead-47a6-aa99-ea47bf8c9a26
+          version: 4
+          score: 30.0
+          distM: 59.6
+          areaM2: 142.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1725328
+          - 32.7669002
+        - gers: 176292ea-e670-4fad-b625-7a9567c3d651
+          version: 4
+          score: 30.0
+          distM: 78.7
+          areaM2: 111.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1722978
+          - 32.7669266
+        - gers: 82f608c9-34de-429c-b345-614b88e0de92
+          version: 4
+          score: 30.0
+          distM: 77.7
+          areaM2: 486.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1736395
+          - 32.7670739
+      review: null
+  d9ad125b-6896-43c8-ada2-0737904f7627:
+    gersId: d9ad125b-6896-43c8-ada2-0737904f7627
+    nrhpRefs:
+    - '05000623'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '05000623'
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: d9ad125b-6896-43c8-ada2-0737904f7627
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 05000623/candidate.gltf
+    modelPath: models/mississippi/yazoo/05000623/candidate.gltf
+    bytes: 123983
+    sha256: b5e22cd41d5c439613306b9d742b79acd5ad37a556705d0a1c7b0543e9128834
+    web:
+    - ref: '05000623'
+      name: Mosely--Woods House
+      city: Yazoo City
+      county: Yazoo
+      address: 1461 Bell Rd.
+      lon: -90.43479838
+      lat: 32.82248188
+      gers: d9ad125b-6896-43c8-ada2-0737904f7627
+      eave: 4.6
+      total: 7.2
+    anchor:
+      lon: -90.43479838
+      lat: 32.82248188
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000007c009c28d39b56c0112dc3c947694040cf712486d39b56c069b40bbc49694040695ec42dd59b56c02ee411dc486940404cd5873fd49b56c0a2dfade2436940401d8535dfd29b56c0b302e89c44694040b2fc5470d39b56c052c02ca3476940407c009c28d39b56c0112dc3c947694040
+      bbox:
+      - -90.4348864
+      - 32.8223842
+      - -90.4347456
+      - 32.8225627
+    metadata:
+      nrhp:
+        ref: '05000623'
+        name: Mosely--Woods House
+        resourceType: building
+        address: 1461 Bell Rd.
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 2005-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.43540326599998
+        - 32.82251651400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000623.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000623.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000623
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d9ad125b-6896-43c8-ada2-0737904f7627
+          version: 4
+          score: 0.0
+          distM: 48.2
+          areaM2: 157.0
+          height: 5.8129191398620605
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -90.4348136
+          - 32.8224756
+        topCandidates:
+        - gers: 3b720bd0-378e-49c8-9bd1-3bfa709158ec
+          version: 4
+          score: 0.0
+          distM: 158.7
+          areaM2: 96.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4342345
+          - 32.82137
+        - gers: d9ad125b-6896-43c8-ada2-0737904f7627
+          version: 4
+          score: 0.0
+          distM: 48.2
+          areaM2: 157.0
+          height: 5.8129191398620605
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8c41253d-f962-46cd-a7f8-78104c27c48d
+          version: 4
+          score: 0.0
+          distM: 76.7
+          areaM2: 47.4
+          height: 4.984580993652344
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4345408
+          - 32.8225399
+        - gers: eb419338-4e4d-46c4-be63-e9271a97d604
+          version: 4
+          score: 0.0
+          distM: 112.8
+          areaM2: 66.1
+          height: 3.9883720874786377
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4360296
+          - 32.8234393
+        - gers: 148020c5-6bfa-4515-a2a0-409f4cad7e1c
+          version: 4
+          score: 0.0
+          distM: 148.5
+          areaM2: 156.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4356645
+          - 32.8239152
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Assumptive identity (48.2 m, score 0); roof still reads steep/hipped rather than a low gable over
+          the recessed porch.
+        judgeRounds: 2
+  cb3ea107-51d0-483b-b24a-f0ef70894107:
+    gersId: cb3ea107-51d0-483b-b24a-f0ef70894107
+    nrhpRefs:
+    - 05001558
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: cb3ea107-51d0-483b-b24a-f0ef70894107
+      version: 4
+    footprintProblem: none
+    modelFile: 05001558/candidate.gltf
+    modelPath: models/mississippi/yazoo/05001558/candidate.gltf
+    bytes: 309880
+    sha256: fde0567f6a42676773fc1653213d80012e7fbf8d39819eef75bb3ff69dc8d483
+    web:
+    - ref: 05001558
+      name: Afro-American Sons and Daughters Hospital
+      city: Yazoo City
+      county: Yazoo
+      address: 8th St. and Webster Ave.
+      lon: -90.40092723
+      lat: 32.85644911
+      gers: cb3ea107-51d0-483b-b24a-f0ef70894107
+      eave: 4.8
+      total: 7.4
+    anchor:
+      lon: -90.40092723
+      lat: 32.85644911
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000441c469ca99956c0e03f27ce9b6d40409df17d71a99956c003722e6a9c6d4040f3ea77bca49956c02f4503c2986d404077bb5e9aa29956c0e9656f84a06d40407c163a65a49956c06cb41ce8a16d40402269dc40a69956c02e5338279b6d4040c2b92b60a79956c0d4635b069c6d404040ca3e7ea59956c059b9bcdea26d4040f842b74da79956c0c4c59b46a46d40409e222ccfa89956c04441dfcc9e6d40404f7c105dab9956c0010462c8a06d40400ec1ccd2a99956c004392861a66d4040fcc2d08fab9956c08c8cc4baa76d404036be405aad9956c0548cf337a16d4040368d92fcad9956c08acdc7b5a16d404095641d8eae9956c0ae9575a49f6d4040441c469ca99956c0e03f27ce9b6d4040
+      bbox:
+      - -90.401279
+      - 32.8562243
+      - -90.4005495
+      - 32.8566812
+    metadata:
+      nrhp:
+        ref: 05001558
+        name: Afro-American Sons and Daughters Hospital
+        resourceType: building
+        address: 8th St. and Webster Ave.
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 2006-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.40104519999994
+        - 32.85634183700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001558.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001558.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001558
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cb3ea107-51d0-483b-b24a-f0ef70894107
+          version: 4
+          score: 39.8
+          distM: 0.2
+          areaM2: 1245.5
+          height: 5.280123233795166
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.2m
+          centroid: &id006
+          - -90.4009113
+          - 32.8564345
+        topCandidates:
+        - gers: cb3ea107-51d0-483b-b24a-f0ef70894107
+          version: 4
+          score: 39.8
+          distM: 0.2
+          areaM2: 1245.5
+          height: 5.280123233795166
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: ebea3240-c6b4-4a7d-a1f4-098206d889a7
+          version: 4
+          score: 0.0
+          distM: 284.7
+          areaM2: 275.4
+          height: 4.20758056640625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4018066
+          - 32.8537808
+        - gers: 64570793-085b-40ad-ac3b-37c5de26f3d4
+          version: 4
+          score: 0.0
+          distM: 281.7
+          areaM2: 247.8
+          height: 4.475817680358887
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4020585
+          - 32.8538681
+        - gers: f0d8080d-7d3c-4647-9570-44445ac4bfe9
+          version: 4
+          score: 0.0
+          distM: 265.5
+          areaM2: 116.2
+          height: 4.726353168487549
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4012614
+          - 32.8539131
+        - gers: 4111f25c-c6e4-41be-a1a9-b441710a1cf9
+          version: 4
+          score: 0.0
+          distM: 274.7
+          areaM2: 52.5
+          height: 3.447822093963623
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4018097
+          - 32.8539291
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Openings still read small/sparse on the long outer elevations at render scale.
+        judgeRounds: 2
+  unmatched-100003947:
+    gersId: null
+    nrhpRefs:
+    - '100003947'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100003947'
+      name: Woolwine, J.W., Homes
+      city: Yazoo City
+      county: Yazoo
+      address: 1900 Gordon Ave., 19th St., and adjacent parcels on the N and E
+      lon: -90.40220420641947
+      lat: 32.873564516322986
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100003947'
+        name: Woolwine, J.W., Homes
+        resourceType: district
+        address: 1900 Gordon Ave., 19th St., and adjacent parcels on the N and E
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 2019-05-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 15
+        point:
+        - -90.40220420641947
+        - 32.873564516322986
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003947.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003947.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003947
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 806cc9c1-f686-41df-a28b-86033077e754
+          version: 4
+          score: 62.7
+          distM: 7.3
+          areaM2: 219.2
+          height: 3.3828482627868652
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4019995
+          - 32.8735986
+        - gers: 406e614a-f4d6-4fd3-98d7-0359e96d8da4
+          version: 4
+          score: 62.4
+          distM: 7.6
+          areaM2: 173.0
+          height: 2.7028987407684326
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4023841
+          - 32.8735984
+        - gers: 58a847fd-89ae-479f-9c52-1e702fc0b476
+          version: 4
+          score: 53.5
+          distM: 16.5
+          areaM2: 227.0
+          height: 2.8698525428771973
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4020012
+          - 32.87339
+        - gers: ea3002af-4b2d-4b43-8027-3c3eb8c05499
+          version: 4
+          score: 53.4
+          distM: 16.6
+          areaM2: 178.6
+          height: 2.7091360092163086
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4023868
+          - 32.8733891
+        - gers: 85e87679-0502-402d-8cb2-397fd316f58e
+          version: 4
+          score: 46.2
+          distM: 23.8
+          areaM2: 128.6
+          height: 3.7408430576324463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4024343
+          - 32.8737783
+      review: null
+  unmatched-100003948:
+    gersId: null
+    nrhpRefs:
+    - '100003948'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100003948'
+      name: Lindsey Lawn Apartments
+      city: Yazoo City
+      county: Yazoo
+      address: 121 Lindsey Lawn Dr., E. 11th St., Calhoun Ave., and neighboring parcels on S
+      lon: -90.40506776934747
+      lat: 32.86192184117356
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100003948'
+        name: Lindsey Lawn Apartments
+        resourceType: district
+        address: 121 Lindsey Lawn Dr., E. 11th St., Calhoun Ave., and neighboring parcels on S
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 2019-05-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 22
+        point:
+        - -90.40506776934747
+        - 32.86192184117356
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003948.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003948.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003948
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e8326a33-c9d9-4b71-ad64-c5e2cacfd81b
+          version: 4
+          score: 66.3
+          distM: 3.7
+          areaM2: 181.5
+          height: 3.5975584983825684
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4051758
+          - 32.8618817
+        - gers: f5b518fd-ad47-4d1b-b1bf-f432ab772624
+          version: 4
+          score: 62.4
+          distM: 7.6
+          areaM2: 337.1
+          height: 4.416253566741943
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.404923
+          - 32.8618643
+        - gers: abf93aa9-2680-4252-b1e1-2ce7aee72990
+          version: 4
+          score: 47.5
+          distM: 22.5
+          areaM2: 233.7
+          height: 3.9078238010406494
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.405423
+          - 32.8620009
+        - gers: 8ecf9e3c-3b9c-4dbd-ac36-4bb748eae0de
+          version: 4
+          score: 43.7
+          distM: 26.3
+          areaM2: 162.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4046976
+          - 32.8620256
+        - gers: 0b7e0e3c-1a5e-47b3-8bd3-a5b7058db6ca
+          version: 4
+          score: 41.4
+          distM: 28.6
+          areaM2: 225.9
+          height: 4.4420485496521
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4047098
+          - 32.8617119
+      review: null
+  5c1c6384-530d-4992-a838-ff0b78694f0c:
+    gersId: 5c1c6384-530d-4992-a838-ff0b78694f0c
+    nrhpRefs:
+    - '11000474'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '11000474'
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: 5c1c6384-530d-4992-a838-ff0b78694f0c
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 11000474/candidate.gltf
+    modelPath: models/mississippi/yazoo/11000474/candidate.gltf
+    bytes: 171382
+    sha256: 1da9c62a1015405c840386bab2c1524bae0e31d9dfea703767dfc238ab51687b
+    web:
+    - ref: '11000474'
+      name: Rosedale Plantation
+      city: Vaughan
+      county: Yazoo
+      address: 5302 Bend Rd.
+      lon: -90.06619
+      lat: 32.7955385
+      gers: 5c1c6384-530d-4992-a838-ff0b78694f0c
+      eave: 5.2
+      total: 9.4
+    anchor:
+      lon: -90.06619
+      lat: 32.7955385
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000419ab1683a8456c0a04fe449d2654040419ab1683a8456c0dae55b1fd6654040fe0e45813e8456c0dae55b1fd6654040fe0e45813e8456c0a04fe449d2654040419ab1683a8456c0a04fe449d2654040
+      bbox:
+      - -90.066315
+      - 32.79548
+      - -90.066065
+      - 32.795597
+    metadata:
+      nrhp:
+        ref: '11000474'
+        name: Rosedale Plantation
+        resourceType: building
+        address: 5302 Bend Rd.
+        city: Vaughan
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 2011-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.06749999999994
+        - 32.79529000000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000474.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000474.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000474
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5c1c6384-530d-4992-a838-ff0b78694f0c
+          version: 4
+          score: 0.0
+          distM: 112.4
+          areaM2: 303.8
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008 []
+          centroid: &id009
+          - -90.06619
+          - 32.7955385
+        topCandidates:
+        - gers: 5c1c6384-530d-4992-a838-ff0b78694f0c
+          version: 4
+          score: 0.0
+          distM: 112.4
+          areaM2: 303.8
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: ceb2537f-e7e8-4333-b8e1-932ae8f3979e
+          version: 4
+          score: 0.0
+          distM: 159.1
+          areaM2: 130.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.0657695
+          - 32.79573
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Assumptive identity (112.4 m, score 0) remains unresolved.
+        judgeRounds: 2
+  unmatched-73001033:
+    gersId: null
+    nrhpRefs:
+    - '73001033'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001033'
+      name: Casey Jones Wreck Site
+      city: Vaughan
+      county: Yazoo
+      address: 1 mi. N of Vaughan
+      lon: -90.03537262799995
+      lat: 32.81679512200003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001033'
+        name: Casey Jones Wreck Site
+        resourceType: site
+        address: 1 mi. N of Vaughan
+        city: Vaughan
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 1973-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -90.03537262799995
+        - 32.81679512200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001033.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001033.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001033
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  13e293a4-f248-49f4-bac3-da30857e97d1:
+    gersId: 13e293a4-f248-49f4-bac3-da30857e97d1
+    nrhpRefs:
+    - '75001062'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75001062'
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: 13e293a4-f248-49f4-bac3-da30857e97d1
+      version: 4
+    footprintProblem: too-big
+    modelFile: 75001062/candidate.gltf
+    modelPath: models/mississippi/yazoo/75001062/candidate.gltf
+    bytes: 372468
+    sha256: 158ec45b1932b5939fdc9b677bb95a1b2bdaea4a141f78508699ea4b6313527f
+    web:
+    - ref: '75001062'
+      name: Ricks Memorial Library
+      city: Yazoo City
+      county: Yazoo
+      address: 310 N. Main St.
+      lon: -90.41193095
+      lat: 32.84862648
+      gers: 13e293a4-f248-49f4-bac3-da30857e97d1
+      eave: 7.6
+      total: 10.2
+    anchor:
+      lon: -90.41193095
+      lat: 32.84862648
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000004d0faf905e9a56c0bf28417fa16c4040b7a8609e5f9a56c03c8ca438a26c40402d324b4c619a56c093bc84549b6c40402a2b97d75b9a56c04d1c2f93976c4040c0ed09125b9a56c0c388d8bb9a6c4040cb98277c5b9a56c057a4d3049b6c4040de510889599a56c083667c04a36c4040d13bbab65c9a56c0e14ed834a56c404048e2e5e95c9a56c0f3774a62a46c4040ac1a84b95d9a56c0c9b0e5f0a46c40404d0faf905e9a56c0bf28417fa16c4040
+      bbox:
+      - -90.4121886
+      - 32.8483757
+      - -90.4117148
+      - 32.8487917
+    metadata:
+      nrhp:
+        ref: '75001062'
+        name: Ricks Memorial Library
+        resourceType: building
+        address: 310 N. Main St.
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 1975-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.41194430399997
+        - 32.84890360400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001062.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001062.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001062
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 13e293a4-f248-49f4-bac3-da30857e97d1
+          version: 4
+          score: 27.1
+          distM: 12.9
+          areaM2: 1183.7
+          height: 6.938868999481201
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 12.9m
+          centroid: &id012
+          - -90.4119431
+          - 32.8485882
+        topCandidates:
+        - gers: b729f281-5390-401b-b78d-05f19f3c8549
+          version: 4
+          score: 29.7
+          distM: 10.3
+          areaM2: 1106.7
+          height: 4.947047710418701
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.3m
+          centroid:
+          - -90.4119843
+          - 32.8491698
+        - gers: 13e293a4-f248-49f4-bac3-da30857e97d1
+          version: 4
+          score: 27.1
+          distM: 12.9
+          areaM2: 1183.7
+          height: 6.938868999481201
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 5a4c2dcb-8607-4d66-8153-4adadb56bc78
+          version: 4
+          score: 16.3
+          distM: 23.7
+          areaM2: 293.1
+          height: 4.214008808135986
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.7m
+          centroid:
+          - -90.411576
+          - 32.8489843
+        - gers: 47b36cbf-857d-4e0c-a085-165b72ebfec3
+          version: 4
+          score: 11.5
+          distM: 28.5
+          areaM2: 386.3
+          height: 5.500682830810547
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4123828
+          - 32.8488158
+        - gers: 2aac7e51-aa62-47c0-94e9-6fad5288d50a
+          version: 4
+          score: 11.0
+          distM: 29.0
+          areaM2: 57.3
+          height: 4.298028945922852
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.412218
+          - 32.8486961
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Oversize/merged footprint for the 'not large' library; rematch outstanding.
+        judgeRounds: 2
+  unmatched-79001342:
+    gersId: null
+    nrhpRefs:
+    - '79001342'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79001342'
+      name: Yazoo City Town Center Historic District
+      city: Yazoo City
+      county: Yazoo
+      address: Irregular pattern along Main, Madison and Broadway Sts.
+      lon: -90.41104424166662
+      lat: 32.84617981833338
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79001342'
+        name: Yazoo City Town Center Historic District
+        resourceType: district
+        address: Irregular pattern along Main, Madison and Broadway Sts.
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 1979-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 187
+        point:
+        - -90.41104424166662
+        - 32.84617981833338
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001342.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001342.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001342
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 5f935d70-ec20-4a68-88af-64540c1f93c3
+          version: 2
+          score: 54.2
+          distM: 15.8
+          areaM2: 1373.8
+          height: 5.966501235961914
+          name: Family Dollar
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4106184
+          - 32.8463107
+        - gers: 0c363c06-aa7d-4a86-9a34-5a10e84c71f9
+          version: 4
+          score: 46.6
+          distM: 23.4
+          areaM2: 475.4
+          height: 5.065744876861572
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4110765
+          - 32.8458213
+        - gers: 09d1c00c-4ba1-4159-a547-664da1b06f5f
+          version: 4
+          score: 44.4
+          distM: 25.6
+          areaM2: 305.1
+          height: 6.422967433929443
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4113067
+          - 32.8459353
+        - gers: 4dc6c958-a28a-40ff-8249-000fcc78c4d2
+          version: 4
+          score: 43.5
+          distM: 26.5
+          areaM2: 310.4
+          height: 5.0134782791137695
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4114542
+          - 32.846094
+        - gers: 256f6054-1369-472c-9366-7772669b3858
+          version: 2
+          score: 34.8
+          distM: 35.2
+          areaM2: 289.1
+          height: 6.090725898742676
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.4108199
+          - 32.8458043
+      review: null
+  767644cd-1e18-494c-8dcc-095757bb3ce6:
+    gersId: 767644cd-1e18-494c-8dcc-095757bb3ce6
+    nrhpRefs:
+    - '88001584'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88001584'
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: 767644cd-1e18-494c-8dcc-095757bb3ce6
+      version: 4
+    footprintProblem: too-big
+    modelFile: 88001584/candidate.gltf
+    modelPath: models/mississippi/yazoo/88001584/candidate.gltf
+    bytes: 118496
+    sha256: 76d30584cb53a7ffa38522787a75f291fb6202c5e70952d3c8428b54f71ed622
+    web:
+    - ref: '88001584'
+      name: Home Place
+      city: Benton
+      county: Yazoo
+      address: 2 mi. E of MS 433, S side of Midway to Ebeneezer Rd.
+      lon: -90.16066
+      lat: 32.8834915
+      gers: 767644cd-1e18-494c-8dcc-095757bb3ce6
+      eave: 4.9
+      total: 8.4
+    anchor:
+      lon: -90.16066
+      lat: 32.8834915
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000190000001d93c5fd478a56c0ffd76fdc18714040c4c02962478a56c00140040b1671404099695611498a56c0f94212071a7140400aacd2cc498a56c0e77bfc9419714040392a37514b8a56c0fa62efc517714040f7f58df94a8a56c02aedc33016714040bb9289004c8a56c0ba0908f714714040745c8dec4a8a56c0d30f8f6912714040a5b5b3f9498a56c0673ff78a1371404022c08ea4498a56c073637ac212714040b138f7b2488a56c0de1335e213714040c9d6e9f6488a56c078769e1d157140408e791d71488a56c08466d7bd157140408ec1d4e0478a56c04f119667147140401d0c2bcb468a56c02b7d3210157140404d34a37a468a56c09cdcef50147140403682435e458a56c07e33d6a315714040adc9ae0f468a56c030624447177140409afffc63468a56c0b9bb181417714040655ccc2a478a56c0c5b18927167140409a6f8e84478a56c0dc07c5fb167140407dcf4884468a56c0003acc97177140409559ceef458a56c0ac21cc4818714040f48c7dc9468a56c0a5a0db4b1a7140401d93c5fd478a56c0ffd76fdc18714040
+      bbox:
+      - -90.1608888
+      - 32.8833744
+      - -90.1604839
+      - 32.883615
+    metadata:
+      nrhp:
+        ref: '88001584'
+        name: Home Place
+        resourceType: building
+        address: 2 mi. E of MS 433, S side of Midway to Ebeneezer Rd.
+        city: Benton
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 1988-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.16122315204495
+        - 32.88406773082265
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001584.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001584.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001584
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 767644cd-1e18-494c-8dcc-095757bb3ce6
+          version: 4
+          score: 30.0
+          distM: 68.4
+          areaM2: 519.6
+          height: 4.360597133636475
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - polygon-overlap 1.00 of footprint
+          centroid: &id015
+          - -90.1606984
+          - 32.8834971
+        topCandidates:
+        - gers: da64f385-a910-4dc8-bbb7-7121e4122bd8
+          version: 4
+          score: 30.0
+          distM: 107.0
+          areaM2: 312.5
+          height: 2.6055047512054443
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1612799
+          - 32.88299
+        - gers: 767644cd-1e18-494c-8dcc-095757bb3ce6
+          version: 4
+          score: 30.0
+          distM: 68.4
+          areaM2: 519.6
+          height: 4.360597133636475
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 9c9d2e85-5d6f-47d4-ae40-546444b1ce47
+          version: 4
+          score: 30.0
+          distM: 100.8
+          areaM2: 165.8
+          height: 3.0076589584350586
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1603832
+          - 32.8847679
+        - gers: 4142ab70-aa1f-4a58-a549-00983f147147
+          version: 4
+          score: 30.0
+          distM: 112.8
+          areaM2: 62.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1607419
+          - 32.8850442
+        - gers: 54ea81ac-46fb-4a81-90e9-cec0485c7231
+          version: 4
+          score: 30.0
+          distM: 121.6
+          areaM2: 176.4
+          height: 2.7550885677337646
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.1610058
+          - 32.88523
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 2.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged complex footprint (519.6 m2) and assumptive identity remain unresolved.
+        judgeRounds: 2
+  fa2e1469-7dec-4e9f-8f96-873505dbd2a4:
+    gersId: fa2e1469-7dec-4e9f-8f96-873505dbd2a4
+    nrhpRefs:
+    - '93000207'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: fa2e1469-7dec-4e9f-8f96-873505dbd2a4
+      version: 3
+    footprintProblem: none
+    modelFile: 93000207/candidate.gltf
+    modelPath: models/mississippi/yazoo/93000207/candidate.gltf
+    bytes: 462040
+    sha256: 9f9dc4b82dc62c38c8437fc3286fd8565a23357b1a6d53bef5366899e2b6ccc5
+    web:
+    - ref: '93000207'
+      name: Oakes, Augustus J., House
+      city: Yazoo City
+      county: Yazoo
+      address: 308 Monroe St.
+      lon: -90.41368192
+      lat: 32.84393779
+      gers: fa2e1469-7dec-4e9f-8f96-873505dbd2a4
+      eave: 7.3
+      total: 10.6
+    anchor:
+      lon: -90.41368192
+      lat: 32.84393779
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000130000007a8d5da27a9a56c0723a24100a6c4040d35ff93d7b9a56c0baec212b096c4040cd0182397a9a56c038e62b37076c4040af6f719e7b9a56c0456c0b2a056c4040ebcfd95d7b9a56c039aae4ad046c40403ee53d737b9a56c0213a048e046c4040c7b4dbd37a9a56c081d2ab5c036c4040034356b77a9a56c0933d9d86036c40400979f30a7a9a56c0eda2433b026c4040c2e33675799a56c0c3239639026c404046274bad779a56c0b07e2205056c404028c984a9779a56c0c1cf6ee3056c40406f5e413f789a56c097c05202076c4040754c2723789a56c0a92b442c076c40408d5d47c1789a56c08b54185b086c404045aee5df789a56c0baaaa22e086c404075a5af31799a56c0739c80cb086c4040274d83a2799a56c0ea2e3f26086c40407a8d5da27a9a56c0723a24100a6c4040
+      bbox:
+      - -90.4137951
+      - 32.8438179
+      - -90.4135536
+      - 32.8440571
+    metadata:
+      nrhp:
+        ref: '93000207'
+        name: Oakes, Augustus J., House
+        resourceType: building
+        address: 308 Monroe St.
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 1993-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.41385229199994
+        - 32.84389364800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000207.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000207.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000207
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fa2e1469-7dec-4e9f-8f96-873505dbd2a4
+          version: 3
+          score: 34.5
+          distM: 5.5
+          areaM2: 328.5
+          height: 5.742075443267822
+          name: Oakes African American Culture Museum
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 5.5m
+          centroid: &id018
+          - -90.4136739
+          - 32.8439249
+        topCandidates:
+        - gers: fa2e1469-7dec-4e9f-8f96-873505dbd2a4
+          version: 3
+          score: 34.5
+          distM: 5.5
+          areaM2: 328.5
+          height: 5.742075443267822
+          name: Oakes African American Culture Museum
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: a9939e15-d2bf-4719-95cd-560a5c73a356
+          version: 4
+          score: 0.0
+          distM: 262.7
+          areaM2: 165.2
+          height: 5.28297233581543
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4157361
+          - 32.8420173
+        - gers: fb7b8bea-8db3-483a-81ec-caca1a4015b2
+          version: 4
+          score: 0.0
+          distM: 189.3
+          areaM2: 188.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.414015
+          - 32.8421148
+        - gers: eb8d7df9-f374-46ee-b5c3-4f4d49ccdad1
+          version: 4
+          score: 0.0
+          distM: 188.6
+          areaM2: 99.6
+          height: 4.3556904792785645
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4144553
+          - 32.8422294
+        - gers: f74d2598-cde0-4505-88e7-c5bcd502edb4
+          version: 4
+          score: 0.0
+          distM: 155.4
+          areaM2: 126.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.4138305
+          - 32.842444
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Openings remain comparatively plain against the Queen Anne/Colonial Revival facade.
+        judgeRounds: 2
+  6f1ac0db-1a36-460f-beb3-c5e525b32bf6:
+    gersId: 6f1ac0db-1a36-460f-beb3-c5e525b32bf6
+    nrhpRefs:
+    - '93000580'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '93000580'
+    county: Yazoo
+    countySlug: yazoo
+    alsoInCounties: []
+    overture:
+    - gersId: 6f1ac0db-1a36-460f-beb3-c5e525b32bf6
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 93000580/candidate.gltf
+    modelPath: models/mississippi/yazoo/93000580/candidate.gltf
+    bytes: 98122
+    sha256: fd40b17d8b68e5ef883264b6517dd09f60ac24ab697542847ce3f589de9b3862
+    web:
+    - ref: '93000580'
+      name: Hart, Big John, House
+      city: Yazoo City
+      county: Yazoo
+      address: Castle Chapel Rd., SE of Yazoo City
+      lon: -90.36858673
+      lat: 32.75545423
+      gers: 6f1ac0db-1a36-460f-beb3-c5e525b32bf6
+      eave: 4.7
+      total: 7.6
+    anchor:
+      lon: -90.36858673
+      lat: 32.75545423
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000cab040aa979756c01d42f053b0604040ad1397e3959756c065220093af604040efc0a508959756c06e8ac745b560404041e43e83979756c00ec40d53b6604040419c8713989756c05de38e92b26040400c16985f979756c075c93846b2604040cab040aa979756c01d42f053b0604040
+      bbox:
+      - -90.368657
+      - 32.7553581
+      - -90.3684713
+      - 32.7555641
+    metadata:
+      nrhp:
+        ref: '93000580'
+        name: Hart, Big John, House
+        resourceType: building
+        address: Castle Chapel Rd., SE of Yazoo City
+        city: Yazoo City
+        county: Yazoo
+        state: MISSISSIPPI
+        certDate: 1993-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.36849286099994
+        - 32.75575532800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000580.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000580.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000580
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6f1ac0db-1a36-460f-beb3-c5e525b32bf6
+          version: 4
+          score: 16.3
+          distM: 23.7
+          areaM2: 262.7
+          height: 4.341342926025391
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 23.7m
+          centroid: &id021
+          - -90.3685654
+          - 32.755466
+        topCandidates:
+        - gers: 6f1ac0db-1a36-460f-beb3-c5e525b32bf6
+          version: 4
+          score: 16.3
+          distM: 23.7
+          areaM2: 262.7
+          height: 4.341342926025391
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: a0f24dad-8e15-4192-b7be-e63a08789887
+          version: 4
+          score: 0.0
+          distM: 165.1
+          areaM2: 93.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.370308
+          - 32.7559825
+        - gers: 4fd09c69-af90-46d8-a7b7-bf2bfde5c330
+          version: 4
+          score: 0.0
+          distM: 193.3
+          areaM2: 90.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.3705627
+          - 32.7561956
+        - gers: 58914fee-4f35-4332-9580-8aacd2a75fe9
+          version: 4
+          score: 0.0
+          distM: 174.0
+          areaM2: 186.6
+          height: 3.1505215167999268
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.3695918
+          - 32.7571191
+        - gers: f205db80-7f4e-4031-bfe7-9e5afa6825fa
+          version: 4
+          score: 0.0
+          distM: 217.5
+          areaM2: 320.7
+          height: 3.9305262565612793
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.3702885
+          - 32.7571907
+      review:
+        sculptorAgent: 1739a6ce-3779-4a7f-bdeb-9bc23b4bf354
+        judgeAgent: 864393d5-c2ad-4fda-8817-a85c8d312cf7
+        fixAgent: ede4b0c2-fcaa-46b3-baa4-3e97ba3eb7c3
+        rejudgeAgent: a1f57c0a-54e7-4ee5-b04b-90f98f4202b6
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Gallery recessed under the roof still reads weakly and the gable roof dominates the cottage mass.
+        judgeRounds: 2

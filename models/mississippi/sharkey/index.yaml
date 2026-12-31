@@ -1,0 +1,436 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Sharkey
+countySlug: sharkey
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -90.965519
+- 32.781818
+- -90.865997
+- 32.906517
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  e82737ca-4559-489e-aaa6-5ba2ac95a57a:
+    gersId: e82737ca-4559-489e-aaa6-5ba2ac95a57a
+    nrhpRefs:
+    - '100003353'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100003353'
+    county: Sharkey
+    countySlug: sharkey
+    alsoInCounties: []
+    overture:
+    - gersId: e82737ca-4559-489e-aaa6-5ba2ac95a57a
+      version: 4
+    footprintProblem: too-small
+    modelFile: 100003353/candidate.gltf
+    modelPath: models/mississippi/sharkey/100003353/candidate.gltf
+    bytes: 260673
+    sha256: f688dda792d29fec2423140c3776518c0c5dc9f4347a35665f7c82f0b6a74dd4
+    web:
+    - ref: '100003353'
+      name: Georgianna
+      city: Cary
+      county: Sharkey
+      address: SW of jct. of Powell & Cary-Blanton Rds.
+      lon: -90.952935725
+      lat: 32.791487975
+      gers: e82737ca-4559-489e-aaa6-5ba2ac95a57a
+      eave: 7.2
+      total: 9.6
+    anchor:
+      lon: -90.952935725
+      lat: 32.791487975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000049038937fcbc56c0fa83dca05165404072ef2b20febc56c066b098c750654040efb4eb94fdbc56c09de96f534d654040fc68ddabfbbc56c0c67c8a2d4e65404049038937fcbc56c0fa83dca051654040
+      bbox:
+      - -90.9530106
+      - 32.7914223
+      - -90.9528608
+      - 32.7915536
+    metadata:
+      nrhp:
+        ref: '100003353'
+        name: Georgianna
+        resourceType: building
+        address: SW of jct. of Powell & Cary-Blanton Rds.
+        city: Cary
+        county: Sharkey
+        state: MISSISSIPPI
+        certDate: 2019-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -90.95251901541425
+        - 32.79181820058534
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003353.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003353.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003353
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e82737ca-4559-489e-aaa6-5ba2ac95a57a
+          version: 4
+          score: 30.0
+          distM: 45.7
+          areaM2: 136.5
+          height: 3.4083945751190186
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - polygon-overlap 1.00 of footprint
+          centroid: &id003
+          - -90.9529357
+          - 32.791488
+        topCandidates:
+        - gers: e82737ca-4559-489e-aaa6-5ba2ac95a57a
+          version: 4
+          score: 30.0
+          distM: 45.7
+          areaM2: 136.5
+          height: 3.4083945751190186
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 921fee36-8166-4a9b-ab8b-73e236fd1abc
+          version: 4
+          score: 30.0
+          distM: 40.5
+          areaM2: 103.3
+          height: 2.93888258934021
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.9529893
+          - 32.7916673
+        - gers: aeda8675-8485-4611-b0fa-4f903f268411
+          version: 4
+          score: 0.0
+          distM: 187.5
+          areaM2: 1098.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.9507274
+          - 32.7929014
+      review:
+        sculptorAgent: 8a5f2730-b4a3-4189-8933-4f020253fc22
+        judgeAgent: ecd13cde-00d0-4a63-8a4f-e7a083d9f32e
+        fixAgent: bcf5f79b-973b-43d2-9e27-d7bb47893fe1
+        rejudgeAgent: b0db5e79-a49f-4dca-bd5f-1823443cb1b5
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: ML footprint is undersize for the documented pens-plus-passage plan and the southern-footprint
+          identity is unproven, so the enlarged model is not rooted in a fitting outline.
+        judgeRounds: 2
+  a903615b-0b48-450d-b517-6c4d7afda47e:
+    gersId: a903615b-0b48-450d-b517-6c4d7afda47e
+    nrhpRefs:
+    - '100009021'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100009021'
+    county: Sharkey
+    countySlug: sharkey
+    alsoInCounties: []
+    overture:
+    - gersId: a903615b-0b48-450d-b517-6c4d7afda47e
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 100009021/candidate.gltf
+    modelPath: models/mississippi/sharkey/100009021/candidate.gltf
+    bytes: 187172
+    sha256: f375ebc7fdf6ece651baab6494799fca297a094cc4f19f5ec1f1cd44e803e167
+    web:
+    - ref: '100009021'
+      name: Tucker House
+      city: Cary
+      county: Sharkey
+      address: 12862 US 61
+      lon: -90.924940075
+      lat: 32.81075065
+      gers: a903615b-0b48-450d-b517-6c4d7afda47e
+      eave: 7.8
+      total: 10.4
+    anchor:
+      lon: -90.924940075
+      lat: 32.81075065
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e67ee25b33bb56c04c14c6bbc86740400fd07d3933bb56c0ef79596ec467404076429e1331bb56c0a7e1009fc467404016516e3631bb56c0047c6decc8674040e67ee25b33bb56c04c14c6bbc8674040
+      bbox:
+      - -90.9250097
+      - 32.8106821
+      - -90.9248704
+      - 32.8108192
+    metadata:
+      nrhp:
+        ref: '100009021'
+        name: Tucker House
+        resourceType: building
+        address: 12862 US 61
+        city: Cary
+        county: Sharkey
+        state: MISSISSIPPI
+        certDate: 2024-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.92550299999994
+        - 32.80933300000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009021.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009021.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009021
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a903615b-0b48-450d-b517-6c4d7afda47e
+          note: reassigned; see README
+        topCandidates:
+        - gers: 42ef99fe-32bb-4334-b061-807f4afdee8b
+          version: 4
+          score: 25.5
+          distM: 14.5
+          areaM2: 189.7
+          height: 4.456841945648193
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.5m
+          centroid:
+          - -90.9253822
+          - 32.8091379
+        - gers: 6c1d08fb-5e7e-4d4e-b6cd-9e0600e192fb
+          version: 4
+          score: 7.8
+          distM: 32.2
+          areaM2: 193.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.9252656
+          - 32.8096174
+        - gers: 134ad4de-1b1b-4bdc-80a1-909ad5a927b3
+          version: 4
+          score: 6.5
+          distM: 33.5
+          areaM2: 438.1
+          height: 3.822028636932373
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.9250127
+          - 32.8094711
+        - gers: 66515a6e-dacd-4e90-8338-053c44d6e3b2
+          version: 4
+          score: 0.0
+          distM: 263.2
+          areaM2: 2252.0
+          height: 5.7154741287231445
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.9239195
+          - 32.8070434
+        - gers: fd3db212-3af2-4877-9c5b-372bceace53d
+          version: 4
+          score: 0.0
+          distM: 250.9
+          areaM2: 235.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.9254861
+          - 32.8069786
+      review:
+        sculptorAgent: 8a5f2730-b4a3-4189-8933-4f020253fc22
+        judgeAgent: ecd13cde-00d0-4a63-8a4f-e7a083d9f32e
+        fixAgent: bcf5f79b-973b-43d2-9e27-d7bb47893fe1
+        rejudgeAgent: b0db5e79-a49f-4dca-bd5f-1823443cb1b5
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: No digitized nomination or photos were obtained and the footprint reassignment (NRHP point ~165
+          m south) is reasoned from address/coordinate convergence but unverified.
+        judgeRounds: 2
+  unmatched-74001065:
+    gersId: null
+    nrhpRefs:
+    - '74001065'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Sharkey
+    countySlug: sharkey
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74001065'
+      name: Rolling Fork Mounds
+      city: Rolling Fork
+      county: Sharkey
+      address: SW of Rolling Fork
+      lon: -90.87899748399997
+      lat: 32.89651675600004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74001065'
+        name: Rolling Fork Mounds
+        resourceType: site
+        address: SW of Rolling Fork
+        city: Rolling Fork
+        county: Sharkey
+        state: MISSISSIPPI
+        certDate: 1974-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -90.87899748399997
+        - 32.89651675600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001065.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001065.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001065
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 4d89563b-3f59-4166-9d27-261cde33b7d7
+          version: 4
+          score: 0.0
+          distM: 189.7
+          areaM2: 487.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.8786591
+          - 32.8947617
+        - gers: 33146601-2158-4e7f-88a6-31312aef85a2
+          version: 4
+          score: 0.0
+          distM: 120.7
+          areaM2: 326.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.8791632
+          - 32.8952875
+        - gers: a319d86e-7ae3-4ab5-9e9f-758de92d1eb0
+          version: 1
+          score: 0.0
+          distM: 166.7
+          areaM2: 238.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.87902
+          - 32.8980957
+        - gers: fef0033f-9e7c-4fcd-9527-faa4ce78fa2c
+          version: 2
+          score: 0.0
+          distM: 251.5
+          areaM2: 256.6
+          height: 3.293886661529541
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.8815532
+          - 32.897477
+        - gers: d0414eac-0ddb-48b2-b464-6816092404ac
+          version: 1
+          score: 0.0
+          distM: 134.9
+          areaM2: 10.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.8797918
+          - 32.8975536
+      review: null

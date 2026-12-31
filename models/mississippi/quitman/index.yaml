@@ -1,0 +1,151 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Quitman
+countySlug: quitman
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -90.285336
+- 34.246759
+- -90.259336
+- 34.266759
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-100010020:
+    gersId: null
+    nrhpRefs:
+    - '100010020'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Quitman
+    countySlug: quitman
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100010020'
+      name: Marks Downtown Historic District
+      city: Marks
+      county: Quitman
+      address: Main, Chestnut, Peach, Maple, Poplar, Walnut, Third, First, and Lamar/Pecan Streets
+      lon: -90.27233622771391
+      lat: 34.256759245647615
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100010020'
+        name: Marks Downtown Historic District
+        resourceType: district
+        address: Main, Chestnut, Peach, Maple, Poplar, Walnut, Third, First, and Lamar/Pecan Streets
+        city: Marks
+        county: Quitman
+        state: MISSISSIPPI
+        certDate: 2024-03-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 63
+        point:
+        - -90.27233622771391
+        - 34.256759245647615
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010020.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010020.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010020
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ff982973-be79-4b28-b33c-693ce91cfccd
+          version: 1
+          score: 56.2
+          distM: 13.8
+          areaM2: 69.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.2721516
+          - 34.2567928
+        - gers: 55e07f38-f562-4479-9bc7-389f9a9b6faa
+          version: 2
+          score: 53.1
+          distM: 16.9
+          areaM2: 365.3
+          height: 3.889841318130493
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.2725348
+          - 34.256981
+        - gers: ff175c4b-8ba0-4c1c-8d4f-20262154c3f0
+          version: 4
+          score: 40.0
+          distM: 30.0
+          areaM2: 176.4
+          height: 3.582720994949341
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.2721631
+          - 34.256455
+        - gers: 7e2eb8bb-3020-4f1f-8e85-46e8ea455d32
+          version: 1
+          score: 31.6
+          distM: 38.4
+          areaM2: 444.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.2718783
+          - 34.2569451
+        - gers: eab14f0e-cc7f-41f1-ad64-f6394917b0a2
+          version: 4
+          score: 30.0
+          distM: 234.3
+          areaM2: 177.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.2727915
+          - 34.254615
+      review: null

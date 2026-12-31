@@ -1,0 +1,183 @@
+schema: nrhp-county-index/v1
+state: mississippi
+county: Calhoun
+countySlug: calhoun
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MISSISSIPPI, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -89.238143
+- 33.875749
+- -89.212143
+- 33.895749
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  79effc67-458f-4fa9-9b41-c36cedd117ed:
+    gersId: 79effc67-458f-4fa9-9b41-c36cedd117ed
+    nrhpRefs:
+    - '97000895'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97000895'
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: 79effc67-458f-4fa9-9b41-c36cedd117ed
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 97000895/candidate.gltf
+    modelPath: models/mississippi/calhoun/97000895/candidate.gltf
+    bytes: 104489
+    sha256: a9e3876ae587bfc544f3cdcfde8a36435dea0383dfc2d14fde7262d482c2bf6c
+    web:
+    - ref: '97000895'
+      name: New Liberty School
+      city: Vardaman
+      county: Calhoun
+      address: Jct. of Co. Rd. 428, and Co. Rd. 427
+      lon: -89.225071
+      lat: 33.8858618
+      gers: 79effc67-458f-4fa9-9b41-c36cedd117ed
+      eave: 3.9
+      total: 6.1
+    anchor:
+      lon: -89.225071
+      lat: 33.8858618
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006ba79ce5684e56c043d83a8265f1404030d406cc684e56c0b0c8af1f62f14040f5db323b664e56c0e6ad5f5562f14040664f5d54664e56c0e4fd13b765f140406ba79ce5684e56c043d83a8265f14040
+      bbox:
+      - -89.2251524
+      - 33.885807
+      - -89.2249897
+      - 33.8859166
+    metadata:
+      nrhp:
+        ref: '97000895'
+        name: New Liberty School
+        resourceType: building
+        address: Jct. of Co. Rd. 428, and Co. Rd. 427
+        city: Vardaman
+        county: Calhoun
+        state: MISSISSIPPI
+        certDate: 1997-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -89.22514295799994
+        - 33.88574858100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000895.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000895.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000895
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 79effc67-458f-4fa9-9b41-c36cedd117ed
+          version: 4
+          score: 33.5
+          distM: 6.5
+          areaM2: 166.4
+          height: 5.318070888519287
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 6.5m
+          centroid: &id003
+          - -89.225071
+          - 33.8858618
+        topCandidates:
+        - gers: 79effc67-458f-4fa9-9b41-c36cedd117ed
+          version: 4
+          score: 33.5
+          distM: 6.5
+          areaM2: 166.4
+          height: 5.318070888519287
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 17fab683-6e78-424c-b641-534f2a8603cc
+          version: 4
+          score: 0.0
+          distM: 253.2
+          areaM2: 119.4
+          height: 4.233077049255371
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2252839
+          - 33.8834236
+        - gers: 502569f1-04ef-456d-a8f7-a7330fe80a45
+          version: 4
+          score: 0.0
+          distM: 245.7
+          areaM2: 86.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2257339
+          - 33.8835446
+        - gers: 771ea9d1-9e4c-4fe0-872d-930c358d1c4e
+          version: 4
+          score: 0.0
+          distM: 257.6
+          areaM2: 112.9
+          height: 3.218630313873291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2235887
+          - 33.8837523
+        - gers: cccfce9b-d8e0-4cc7-bead-72f85d1b8822
+          version: 4
+          score: 0.0
+          distM: 189.9
+          areaM2: 252.3
+          height: 3.088892936706543
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -89.2250371
+          - 33.8839515
+      review:
+        sculptorAgent: 50de7225-9a72-4edf-81de-a824a54d95b4
+        judgeAgent: ec423796-37a7-46fe-baf6-db8178557487
+        fixAgent: e001030f-7980-43db-9c4b-50f44f0d1828
+        rejudgeAgent: 1f8f968f-c910-4b2e-8062-4154dc76f105
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Assumptive road-junction identity (score 33.5) remains unconfirmed against photo orientation,
+          though the angled recessed two-door entrance, brick piers and metal south porch roof now match Section 7/photos.
+        judgeRounds: 2
