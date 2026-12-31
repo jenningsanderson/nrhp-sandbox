@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint is cruciform simplified to two crossing blocks; mansard approximated with
-  hip roofs, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.567648675

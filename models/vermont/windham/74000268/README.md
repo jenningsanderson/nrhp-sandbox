@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: assumptive nearest 13m; named modern station footprint rejected as later building
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.55627784285714

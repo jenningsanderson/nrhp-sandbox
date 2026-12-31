@@ -41,7 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 4.0
-footprint_problem: estate complex; main house only modelled, other 21 structures excluded
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.07930721111111

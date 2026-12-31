@@ -31,8 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: 'reassigned: NRHP point falls near unnamed houses 69c41ded etc.; chosen named footprint
-  2484e438 at Main/2nd SW corner matches nomination and published coordinates'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.2102941

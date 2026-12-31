@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: assumptive nearest (8.3m); ell/wing merged in footprint, barn/shed separate
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.1848009

@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: merged/oversize complex footprint; gambrel barn roof approximated with steep gable
-  + cupola, separate outbuildings not modelled
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -71.95048968617886

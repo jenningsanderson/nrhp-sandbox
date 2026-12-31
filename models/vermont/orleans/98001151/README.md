@@ -45,8 +45,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'complex: footprint merges main block (42.5x37.5ft incl. porch) and rear 2.5-story
-  addition; razed barn/one-story section not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.1342503

@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: 'reassigned within Intervale cluster: top 62m2 is rear wing fragment; chosen 218m2
-  main-block footprint south, house-number order 163-165 south of 171/175'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.21032238333333

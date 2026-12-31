@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 3.0
-footprint_problem: complex U-plan footprint modelled as main block + west ell + south wing; curved loggia
-  wall simplified to straight arcade
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.01985739599999

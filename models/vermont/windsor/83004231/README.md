@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: footprint main block only; rear wings excluded, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.794974075

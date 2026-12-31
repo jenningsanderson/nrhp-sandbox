@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: reassigned at published 90 Rockingham St coordinates; merged footprint includes vestibules/kitchen
-  wing, barrel diner modelled within it; lettering plain band
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.4466457

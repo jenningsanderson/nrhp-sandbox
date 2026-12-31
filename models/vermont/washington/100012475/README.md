@@ -37,8 +37,7 @@ quality:
   - 3
   - 2.5
   - 3.5
-footprint_problem: duplicate-GERS trap resolved in favour of Ward 5; materials/fenestration inferred without
-  nomination text, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.51256075

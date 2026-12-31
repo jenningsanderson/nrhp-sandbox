@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint merges house/wing/barn/garage; modelled as main block + appendage block
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.57934455833333

@@ -41,8 +41,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: assumptive identity (score<34); outline includes rear ell; main block+ell modelled
-  inside
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.6016067

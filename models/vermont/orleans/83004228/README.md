@@ -43,8 +43,7 @@ quality:
   - 3.0
   - 3.5
   - 3.5
-footprint_problem: 'reassigned: NRHP point falls in unnamed neighbour 65fece56 east; chosen named footprint
-  bb82330e includes tower/pavilion plan'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.21021232105262

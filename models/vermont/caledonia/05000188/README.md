@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.5
-footprint_problem: 'complex farmstead: house+wing modelled; barns/springhouse/corncrib are separate footprints
-  and not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.17666876285715

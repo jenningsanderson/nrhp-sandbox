@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint plan complex (58 pts) simplified to T of two blocks; cupola reconstruction
-  flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.71750299827586

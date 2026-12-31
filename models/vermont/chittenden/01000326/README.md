@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: named footprint; church+apse+office extension merged in outline, modelled as main mass
-  with tower
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.99526130833333

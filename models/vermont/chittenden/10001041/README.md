@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: reassigned named 'Moran Frame' footprint; top candidate is O'Brien Water Treatment
-  Facility rejected; frame/plant mass merged, sluiceways not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.22413915555555

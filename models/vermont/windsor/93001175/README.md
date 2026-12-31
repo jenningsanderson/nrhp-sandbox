@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: assumptive-flagged reassignment; ell merged in rectangle, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.69149254999999

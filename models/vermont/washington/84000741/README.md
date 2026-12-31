@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: weak score (28.9); plan/distance converge, flagged; wing wall material differs (clapboard)
-  not distinguished in palette
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.4230178125

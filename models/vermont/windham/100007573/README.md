@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: merged footprint includes house + attached conference wing; modelled as main block
-  within merged outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.5153201

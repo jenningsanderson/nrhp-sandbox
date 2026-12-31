@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.0
   - 3.0
-footprint_problem: L-plan + sheds merged in footprint (fill 0.38); modelled as north/south bays + shed
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.188027725

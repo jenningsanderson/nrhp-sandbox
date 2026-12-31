@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: merged footprint mansion+ells (+possible appendages); three sub-blocks modelled, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.39475903846154

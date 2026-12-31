@@ -37,7 +37,7 @@ quality:
   - 3
   - 2.5
   - 3.5
-footprint_problem: gambrel approximated gable + flared band, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.53746447500001

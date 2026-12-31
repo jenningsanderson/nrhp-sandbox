@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: complex L footprint; tower/vestry simplified within footprint, ell merged in plan
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

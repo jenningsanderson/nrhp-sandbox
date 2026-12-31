@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: footprint is main hotel block; demolished north wood wing absent
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.0213589

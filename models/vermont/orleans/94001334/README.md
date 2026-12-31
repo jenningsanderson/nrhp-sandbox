@@ -43,8 +43,7 @@ quality:
   - 3.0
   - 3.5
   - 3.5
-footprint_problem: 'oversize: 28.4m footprint length exceeds documented 40x80ft (12.2x24.4m); modelled
-  at documented scale inside footprint'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.2781245

@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 3.5
-footprint_problem: none material for rectangle; storefront rhythm inferred from substitute description
+footprint_problem: none
 materials_note: 'Substitute: Sheldon Historical Society/Messenger/Preservation Trust summaries.'
 sculpt: sculpt.py
 anchor:

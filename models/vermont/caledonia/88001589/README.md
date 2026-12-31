@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: 'complex: seven-house row, only the matched unit modelled; siblings are separate GERS
-  footprints'
+footprint_problem: one-of-several
 sculpt: sculpt.py
 anchor:
   lon: -72.13820211333334

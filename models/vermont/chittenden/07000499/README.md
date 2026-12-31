@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: assumptive in Intervale cluster by house-number order 171-173 between Normand/Mintzer;
-  rear wing merged in outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.21054341666667

@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: assumptive nearest footprint; woodshed/outhouse not in footprint
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.2350254

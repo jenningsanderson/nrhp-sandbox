@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: assumptive within farm polygon; size/plan converge, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.61161305

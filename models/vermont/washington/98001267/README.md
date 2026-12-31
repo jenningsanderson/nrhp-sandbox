@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 4.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: gambrel roof approximated; footprint exact rectangle
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.50679235

@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.5
-footprint_problem: 'none: ell modelled as south projection'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.341628

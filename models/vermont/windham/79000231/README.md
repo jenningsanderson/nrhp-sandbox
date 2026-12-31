@@ -31,8 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: named footprint; estate outbuildings separate, not modelled; Overture height is eave-scale
-  only
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.5642656

@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: assumptive nearest (6.5m); tower projection inside footprint
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.22982111627907

@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: 'assumptive: footprint inside NRHP polygon, NRHP point 38m east; porch side inferred
-  toward lake (west)'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.20586444

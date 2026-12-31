@@ -35,7 +35,7 @@ quality:
   - 2.5
   - 3.5
   - 3
-footprint_problem: assumptive nearest 10m; ells split/merged, modelled main block
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.99347383333334

@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: assumptive nearest 9m; rear addition merged in outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.21261246666667

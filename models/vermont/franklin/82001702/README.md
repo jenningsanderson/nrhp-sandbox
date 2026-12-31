@@ -38,7 +38,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: point offset; rectangle excludes projecting tower depth, modelled at front edge
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

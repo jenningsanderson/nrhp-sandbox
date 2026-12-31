@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: assumptive-flagged reassignment, name+size converge; tower corner inferred southeast,
-  flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.34269558000001

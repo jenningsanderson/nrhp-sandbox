@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: complex merged footprint; mansard approximated, gallery cross-plan simplified
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.021560075

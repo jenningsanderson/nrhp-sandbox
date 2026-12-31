@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: assumptive match (score 12.1, no road/name evidence in extract); plan/distance converge,
-  flagged for judge
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.549527225

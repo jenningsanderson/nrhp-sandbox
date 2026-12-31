@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: footprint L-plan merges main+wing; porches modelled projecting, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.59006695

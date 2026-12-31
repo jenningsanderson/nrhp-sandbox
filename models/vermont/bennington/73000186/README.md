@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: rectangular footprint merges vestibule and apse into main rectangle; Overture height
-  6.2m is not the tower height
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.21270985

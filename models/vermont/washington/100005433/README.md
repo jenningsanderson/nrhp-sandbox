@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: footprint merges house, ell and carriage barn; modelled as main mansard block + ell/barn
-  block; colours inferred, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.49907470000001

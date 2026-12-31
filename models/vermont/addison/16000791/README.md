@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 3.5
   - 3
-footprint_problem: 'complex property: Big House only; Little House/Chapel/gravesite not modelled'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.99894396666666

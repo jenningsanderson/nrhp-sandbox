@@ -35,7 +35,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: assumptive nearest 12m
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.9382201

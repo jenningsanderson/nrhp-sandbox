@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: assumptive match (score 29.8); merged footprint sub-blocks, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.39866071904763

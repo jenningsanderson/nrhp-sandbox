@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 2.5
   - 3.5
-footprint_problem: 'none major: 16.6x15.2m footprint is main block; rear porch modelled projecting, flagged'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.546685325

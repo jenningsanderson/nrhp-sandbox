@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 4
-footprint_problem: none major
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.53926875

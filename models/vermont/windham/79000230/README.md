@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: 'reassigned by exact dimensions: 245m2/18.5x13.2m footprint = 42x61.5ft church; larger
-  neighbour is chapel/other mass, not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.61101199999999

@@ -39,8 +39,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: footprint merges main block + ell + tower; modelled as sub-blocks, Overture height
-  3.1m is ML error ignored
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.63802904166667

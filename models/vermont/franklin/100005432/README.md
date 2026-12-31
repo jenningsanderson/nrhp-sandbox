@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: merged house/ell/porch footprint; separate carriage barn not modelled
+footprint_problem: too-big
 materials_note: 'Substitute: DocsLib nomination text + Wikipedia summary; NPS PDFs are placeholders.'
 sculpt: sculpt.py
 anchor:

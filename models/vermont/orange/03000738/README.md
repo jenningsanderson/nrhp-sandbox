@@ -41,8 +41,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: assumptive identity (score<34); outline inflated over documented 20.5x24.5ft; woodshed
-  footprint separate GERS included
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.1408556

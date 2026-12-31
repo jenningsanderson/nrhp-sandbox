@@ -41,8 +41,7 @@ quality:
   - 2.5
   - 3.5
   - 3.5
-footprint_problem: 'none: footprint bumps are the front bay windows / rear porch zone; model rooted in
-  main rectangle'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.36821745833333

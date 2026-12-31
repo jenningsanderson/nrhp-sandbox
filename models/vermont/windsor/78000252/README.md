@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: footprint merges main+addition+porch; sub-blocks modelled, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.69768035

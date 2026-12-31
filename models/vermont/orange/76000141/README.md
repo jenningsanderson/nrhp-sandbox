@@ -41,8 +41,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: outline offset/merged northward (221m2); church modelled in southern portion of outline,
-  offset inferred
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.1477754875

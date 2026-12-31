@@ -41,7 +41,7 @@ quality:
   - 2.5
   - 3
   - 3
-footprint_problem: none; footprint centre bump is main block, wings either side
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.24887955

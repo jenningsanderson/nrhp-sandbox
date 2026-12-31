@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'complex: footprint merges house, barn and ell; all modelled, junctions simplified'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.17396363

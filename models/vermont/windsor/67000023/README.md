@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: merged mansion footprint; mansard modelled as hip + dormers, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.518217475

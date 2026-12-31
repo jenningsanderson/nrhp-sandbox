@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: weak match reassessed
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.13532735

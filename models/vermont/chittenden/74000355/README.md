@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: named 'Old Round Church' 23m, polygon overlap; 16-gon approximated as round drum/cone
-  in frame bounds
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.99882617894737

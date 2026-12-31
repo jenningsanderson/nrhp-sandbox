@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: assumptive-flagged reassignment (score 30.8, 9.2m); concrete-block front modelled flat
-  sub-block, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.31888321818182

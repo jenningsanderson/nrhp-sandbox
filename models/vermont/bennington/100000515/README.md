@@ -41,8 +41,7 @@ quality:
   - 2.5
   - 2.5
   - 2.5
-footprint_problem: merged complex footprint (11,952m2) includes infill/non-contributing warehouse; four
-  historic blocks modelled within it, identity of sub-masses approximate
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.24618218387097

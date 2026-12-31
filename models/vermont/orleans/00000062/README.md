@@ -41,8 +41,7 @@ quality:
   - 3.5
   - 3.0
   - 3.0
-footprint_problem: 'complex: footprint merges 1872 core, south ell, c.1887 2.5-story addition, rear annexes
-  and veranda; 10-bay garage is a separate footprint and not modelled'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.2980247625

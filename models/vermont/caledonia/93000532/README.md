@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: complex merged footprint incl. wings/veranda; barns separate/not modelled, main block
-  enlarged to footprint scale
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -71.99378167500001

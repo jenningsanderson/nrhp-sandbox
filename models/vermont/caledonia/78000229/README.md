@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 4.0
-footprint_problem: 'none: footprint 12.4x10.7m; engaged tower modelled at facade corner'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.21234465

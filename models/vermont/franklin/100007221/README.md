@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: merged L footprint likely includes rear/adjacent volumes; main block + rear mass modelled
+footprint_problem: too-big
 materials_note: 'Substitute: Wikipedia description citing draft nomination; NPS PDFs placeholders.'
 sculpt: sculpt.py
 anchor:

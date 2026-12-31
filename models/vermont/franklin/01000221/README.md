@@ -38,8 +38,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: complex merged V footprint; angled wings approximated as offset rectangular masses
-  + hall, tower simplified
+footprint_problem: too-big
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

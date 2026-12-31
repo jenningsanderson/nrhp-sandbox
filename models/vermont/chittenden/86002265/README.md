@@ -35,8 +35,7 @@ quality:
   - 2.5
   - 3
   - 3
-footprint_problem: 'assumptive: chosen 86m2 10.8x8.0m footprint closest to 34x24ft house in museum complex,
-  NRHP point ~540m north; named museum footprint is museum building'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.23117495

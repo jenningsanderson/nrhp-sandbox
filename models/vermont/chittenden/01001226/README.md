@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: matched score>=34, 4m; ell/porch inside outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.08433566666666

@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.0
-footprint_problem: merged complex footprint (10,048m2, 51 verts) includes 28 buildings; Big Mill + representative
-  mill masses modelled, sub-mass identity approximate
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.20288432000001

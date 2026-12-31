@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: footprint merges clubhouse+ell; observatory cylinder modelled at corner per description,
-  flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.5190511

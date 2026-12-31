@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: none; footprint 18.2x12.9m vs documented 51x36ft plan, model rooted in footprint
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.1090464

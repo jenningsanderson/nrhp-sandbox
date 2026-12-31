@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: merged footprint includes rear vestibule bump, modelled as second block
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.10232221363637

@@ -45,8 +45,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'merged/oversize: 48.7m footprint merges depot (22x44ft), freighthouse, connecting
-  canopy and platform; modelled at documented building scale inside footprint'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.26439241666667

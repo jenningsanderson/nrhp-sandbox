@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: 'weak match: point error/identity assumptive for judge'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.366456625

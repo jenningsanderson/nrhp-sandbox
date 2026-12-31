@@ -31,8 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: point-in footprint is the church (150x71 ft); other 5 complex buildings separate footprints,
-  not modelled; Overture height ignores spire
+footprint_problem: one-of-several
 sculpt: sculpt.py
 anchor:
   lon: -72.98569542222222

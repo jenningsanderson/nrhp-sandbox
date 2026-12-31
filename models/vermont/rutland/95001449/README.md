@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: named footprint; porch wrap inside outline
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.178930225

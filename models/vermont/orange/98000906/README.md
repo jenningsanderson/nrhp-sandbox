@@ -43,8 +43,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: outline 257m2 vs documented 211m2 inflated; modelled at documented dimensions inside
-  footprint
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.1441325

@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: assumptive within farm polygon; plan/dimensions converge on Cape house, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.54722693333333

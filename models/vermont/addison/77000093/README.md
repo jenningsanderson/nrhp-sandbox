@@ -39,7 +39,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: footprint 10.2x8.9m larger than documented 25x20ft; model rooted in footprint
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.29675843999999

@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: top candidate (20.5x8.4m, h6.0) rejected as too low/thin for 2.5-story house; second
-  candidate (16.2x12.8m, h10.1) reassigned by size/height at North/Gage corner
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.1966913

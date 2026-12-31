@@ -40,8 +40,7 @@ quality:
   - 2.5
   - 3.0
   - 2.5
-footprint_problem: top candidate rejected as the newer school north of the site; named 'Old Bennington
-  High School' footprint reassigned; footprint merges 1913 block with later additions
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.18963971538462

@@ -38,8 +38,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: footprint merges original + additions; single mass modelled, entrance tower inferred,
-  substitute sources, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.62428947058822

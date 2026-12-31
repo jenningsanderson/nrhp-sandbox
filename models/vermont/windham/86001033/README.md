@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: named footprint 39m from NRHP point; ell merged, barn separate
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.66345185

@@ -38,7 +38,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: named footprint 43m south of NRHP point; sacristy merged in outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.57451128333334

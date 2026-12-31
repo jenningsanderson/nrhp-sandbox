@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: merged footprint includes rear wing and 1957/1999 additions; modelled as separate masses
-  within it
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.18271608888888

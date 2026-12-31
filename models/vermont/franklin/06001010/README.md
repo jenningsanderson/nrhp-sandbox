@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: 'duplicate/complex: triangular footprint merges two halves + storefront; prism massing
-  approximates wedge'
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

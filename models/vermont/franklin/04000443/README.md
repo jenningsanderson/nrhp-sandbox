@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: merged main + 2002 wing in one footprint; modelled as two masses
+footprint_problem: too-big
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

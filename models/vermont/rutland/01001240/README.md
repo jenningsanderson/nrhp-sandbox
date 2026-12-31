@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: single merged footprint covers both houses + connecting hallway; internal two-house
-  partition inferred
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.99183126363636

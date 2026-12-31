@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 3.0
   - 4.0
-footprint_problem: 'none: connected house/ell/carriage shed in one footprint, modelled as three masses'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.02418424999999

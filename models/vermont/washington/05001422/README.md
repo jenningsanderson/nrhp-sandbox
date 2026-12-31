@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: footprint merges main block and additions; modelled as one 3-story mass with elevator
-  tower, addition heights simplified
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.57075400000001

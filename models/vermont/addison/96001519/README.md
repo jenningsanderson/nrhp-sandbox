@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: 'complex: one warehouse only; second warehouse/inn ruins/landing not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.3751359

@@ -38,8 +38,7 @@ quality:
   - 2.5
   - 3.0
   - 2.5
-footprint_problem: merged house/pavilions/kitchen wing; carriage barn not in footprint/not modelled, mansard
-  approximated by steep hip + dormers
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

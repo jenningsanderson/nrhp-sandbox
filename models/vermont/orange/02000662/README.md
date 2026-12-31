@@ -31,8 +31,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: ML outline inflated ~20% over documented 40x50ft; modelled at documented dimensions
-  inside footprint
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.225352575

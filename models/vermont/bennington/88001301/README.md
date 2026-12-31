@@ -41,7 +41,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: footprint merges porte-cochere/platform canopy and squares the semicircular apse
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.1989923

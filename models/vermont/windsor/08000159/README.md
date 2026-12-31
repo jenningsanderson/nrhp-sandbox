@@ -39,8 +39,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: footprint oversize vs documented dimensions (may include tower/appendage); mass scaled
-  to footprint, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.64727457000001

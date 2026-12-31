@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: matched footprint is town hall; hearse house/carriage shed separate, not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.8017505

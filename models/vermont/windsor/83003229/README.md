@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: assumptive-flagged; footprint 11x10.6m larger than documented tavern 9.1x7.3m, auxiliary
-  not modelled, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.59067242500001

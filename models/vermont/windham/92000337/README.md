@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: assumptive nearest 34m in forest clearing; footprint larger than 13.5x24.5ft, modelled
-  within outline flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.9836811

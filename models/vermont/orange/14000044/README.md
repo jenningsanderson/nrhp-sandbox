@@ -42,8 +42,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: outline 375m2 vs documented 40x80ft=297m2 plus south addition; modelled documented
-  block + addition inside footprint; photos not digitized
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.14231050000001

@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'merged complex: footprint merges brick station, both 1-story garage wings and porte-cochere,
-  with oversize south tail; modelled as documented complex, tail not built as mass'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.41535768

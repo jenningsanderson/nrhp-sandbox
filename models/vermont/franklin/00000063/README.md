@@ -39,8 +39,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: 'merged/simplified rectangle: stone school and ell modelled as two blocks inside one
-  footprint'
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

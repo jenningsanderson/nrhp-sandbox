@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: 'complex: mill only; Knight House separate'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.06720285

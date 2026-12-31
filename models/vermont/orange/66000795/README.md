@@ -41,8 +41,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: irregular merged house+ell+library outline; internal partition inferred from photos;
-  anchor from named footprint
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.375146175

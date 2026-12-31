@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint includes rear shed addition; modelled as single brick block
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.6557871

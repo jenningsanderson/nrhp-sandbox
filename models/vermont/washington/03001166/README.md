@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 3.5
-footprint_problem: 'none major: footprint L-plan matches main block + flat-roof addition'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.50659221818182

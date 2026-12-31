@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: oversize rectangular footprint (593m2, 25.7x22.9m) merges house, porch and additions
-  and may include adjacent outbuilding; masses inset within it; Overture height 4.7m disagrees
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.25529235

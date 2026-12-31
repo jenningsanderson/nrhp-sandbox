@@ -39,8 +39,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: 'weak match: identity assumptive, flagged for judge; footprint merges main block and
-  wing'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.31513337222222

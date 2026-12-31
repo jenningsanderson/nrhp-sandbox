@@ -41,8 +41,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: outline 126m2 is main block; pavilion/porch modelled projecting front within/just beyond
-  outline edge
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.28549685

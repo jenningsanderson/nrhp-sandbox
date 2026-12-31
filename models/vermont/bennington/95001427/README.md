@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: footprint merges main block, ell, barn and chicken coop
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.00879758157895

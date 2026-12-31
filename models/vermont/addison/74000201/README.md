@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: 'complex farm/museum: main house only, outbuildings separate'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.23749339999999

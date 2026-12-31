@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: 'reassigned by exact dimensions: NRHP point offset, candidates 170m+ south are neighbours;
-  chosen 1257m2 footprint = 132x100ft main block, additions merged/separate'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.206018675

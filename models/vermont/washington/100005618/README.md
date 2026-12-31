@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: complex merged footprint (55x22m bounding) includes ells/garage additions; main store
-  + ell modelled, garage wing simplified
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.43025715

@@ -37,7 +37,7 @@ quality:
   - 3
   - 2.5
   - 2.5
-footprint_problem: fourteen gables simplified to cross-gable massing + dormer, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.6128407

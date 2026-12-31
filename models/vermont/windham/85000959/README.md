@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 4.0
-footprint_problem: assumptive nearest 11m, size matches 24x34ft
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.51137012000001

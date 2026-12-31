@@ -31,8 +31,7 @@ quality:
   - 3.5
   - 4.0
   - 3.0
-footprint_problem: 'complex: footprint merges station and gabled porte-cochere; detached 2-bay garage
-  east is a separate footprint (900f5e0f) and not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.14095292500001

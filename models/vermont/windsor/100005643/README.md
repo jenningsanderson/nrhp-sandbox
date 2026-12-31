@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: footprint merges house+carport; modelled as two flat blocks + glass gable, substitute
-  sources, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.30539175714286

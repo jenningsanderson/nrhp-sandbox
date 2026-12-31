@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: parish hall (1955, noncontributing) behind church not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.97062656666667

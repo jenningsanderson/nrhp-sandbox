@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: matched score>=34 in Intervale cluster, house-number order; rear porch/wing split into
-  adjacent footprint, modelled front main block
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.20994235

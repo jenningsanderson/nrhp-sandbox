@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: duplicate/overlapping footprints; chosen footprint excludes porch depth
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

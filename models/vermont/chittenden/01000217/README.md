@@ -39,8 +39,7 @@ quality:
   - 2.5
   - 3.5
   - 2
-footprint_problem: 'reassigned by size/form: top candidates are 101/86m2 fragments; chosen 781m2 brick
-  church footprint 18m from point, main block+addition merged'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.22265915

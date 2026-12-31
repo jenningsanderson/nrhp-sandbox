@@ -41,9 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'complex partial: chosen footprint is courthouse + entrance pavilion; 1903 jail and
-  jailhouse behind are separate masses not in this footprint and not modelled; rejected 77c46083 merged
-  2922m2 ML blob'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.210744875

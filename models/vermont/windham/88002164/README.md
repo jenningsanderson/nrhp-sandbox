@@ -38,8 +38,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: reassigned merged complex footprint at published coordinates; NRHP point ~450m south;
-  component blocks/heating plant merged in outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.44210630625

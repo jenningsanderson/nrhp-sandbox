@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'complex: stone store only; brick house/wharf/ferry dock not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.37645090000001

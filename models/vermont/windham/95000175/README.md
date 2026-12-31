@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: polygon candidate chosen by main+ell size; cottage/barn candidates rejected, NRHP point
-  offset in polygon
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.53599630000001

@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 3.0
-footprint_problem: complex connected footprint; bellcast gambrel approximated with steep gable, shed/sugarhouse
-  not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.1199642125

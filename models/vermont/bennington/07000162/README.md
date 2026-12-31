@@ -40,8 +40,7 @@ quality:
   - 3.0
   - 3.0
   - 3.0
-footprint_problem: both duplexes merged into one Overture footprint (292m2 vs 2x127m2 + porches); split
-  into two masses; NRHP point lies south of footprint
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.19351400000001

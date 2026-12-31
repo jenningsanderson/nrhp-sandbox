@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: footprint (429m2, 39.7m long) merges original house with 20th-century additions; Overture
-  height 3.0m is bogus; NRHP point 353m from named footprint
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.08766247333332

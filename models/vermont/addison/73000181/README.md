@@ -39,7 +39,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: weak match flagged; cross footprint merges mill and turbine house
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.17059900833333

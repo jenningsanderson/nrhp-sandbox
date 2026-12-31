@@ -40,8 +40,7 @@ quality:
   - 2.5
   - 3.0
   - 2.5
-footprint_problem: top candidate is the barn complex (575m2), explicitly rejected; house footprint reassigned
-  within NRHP polygon; Overture height 9.9m disagrees with 1.5-story Cape form
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.19699835

@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: 'duplicate/undersize: chosen footprint is main block only, rear ell and full T-plan
-  not captured'
+footprint_problem: too-small
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

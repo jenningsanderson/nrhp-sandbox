@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: severely merged complex footprint; section partition inferred from plan breaks, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.50122605499999

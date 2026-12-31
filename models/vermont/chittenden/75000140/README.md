@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: named 'Skiff Hall' point-in; estate house+wings merged in outline, outbuildings not
-  modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.20570774761904

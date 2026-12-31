@@ -40,7 +40,7 @@ quality:
   - 3.0
   - 3.5
   - 3.5
-footprint_problem: none for chosen footprint; NRHP locator point erroneous
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -71.90327873333332

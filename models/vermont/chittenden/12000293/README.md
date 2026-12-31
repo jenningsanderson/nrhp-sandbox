@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: matched score>=34 but footprint split into fc70+894d fragments; modelled front fragment
-  mass, full block extends into adjacent fragment
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.21745053333333

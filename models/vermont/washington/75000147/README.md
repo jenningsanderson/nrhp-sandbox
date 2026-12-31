@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 2.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint larger/merged than 39x73ft (264m2); church modelled inside footprint at documented
-  scale, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.50819901666667

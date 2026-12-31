@@ -35,8 +35,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: reassigned named 'Howard Mortuary Chapel' 120m from offset point; top candidate near
-  cemetery gate rejected
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.2291894

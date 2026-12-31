@@ -36,8 +36,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: reassigned west house footprint; top candidate is the mill itself (72000113) rejected
-  for this boundary-increase ref; wings/ell merged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.999842425

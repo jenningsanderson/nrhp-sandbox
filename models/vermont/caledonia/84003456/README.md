@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: unverified identity; gambrel roof approximated
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.12252960000001

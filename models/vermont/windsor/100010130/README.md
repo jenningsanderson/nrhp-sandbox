@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 4
-footprint_problem: substitute sources only; tower stages simplified, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.38769205555555

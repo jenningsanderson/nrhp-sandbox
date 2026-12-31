@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: reassigned named footprint 'Old Chapel'; NRHP point is at original/campus location,
-  named candidates rejected as other campus buildings
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.1779987

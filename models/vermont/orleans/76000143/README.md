@@ -45,8 +45,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: 'complex: footprint includes main block, SW tower, entrance porches and east opera-house
-  wing; modelled as documented complex'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.09772754583334

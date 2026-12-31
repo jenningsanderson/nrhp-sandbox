@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.0
   - 3.5
-footprint_problem: footprint notch at north is entrance/pavilion zone; modelled as rectangle with quoin
-  strips
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.00530756250001

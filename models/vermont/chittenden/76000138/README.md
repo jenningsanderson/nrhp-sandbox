@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: named footprint; Carnegie block merged with later library expansion in outline, modelled
-  main Carnegie mass
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.21031815833334

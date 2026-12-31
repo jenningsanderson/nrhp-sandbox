@@ -40,7 +40,8 @@ models:
     modelPath: models/vermont/chittenden/01000216/candidate.gltf
     bytes: 111534
     sha256: 8c360f5f8b7abdc3b7e5f3d0bad874e9f975278af58193975f9492d4324a78a0
-    footprintProblem: none; named point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; named point-in footprint"
     web:
     - ref: '01000216'
       name: Methodist Episcopal Church of Winooski
@@ -209,8 +210,8 @@ models:
     modelPath: models/vermont/chittenden/01000217/candidate.gltf
     bytes: 271977
     sha256: 2e547cf20cb7cc5ecf8b25aa58f4dc740f5c325a69effe1baa040bb2fc058705
-    footprintProblem: 'reassigned by size/form: top candidates are 101/86m2 fragments; chosen 781m2 brick church
-      footprint 18m from point, main block+addition merged'
+    footprintProblem: none
+    footprintMismatch: "reassigned by size/form: top candidates are 101/86m2 fragments; chosen 781m2 brick church footprint 18m from point, main block+addition merged"
     web:
     - ref: '01000217'
       name: First Baptist Church
@@ -372,8 +373,8 @@ models:
     modelPath: models/vermont/chittenden/01000326/candidate.gltf
     bytes: 270366
     sha256: e460e2b3735209c7b99cd2cce2acf47cc955a3b66e49295711a3c1ddaed30bcd
-    footprintProblem: named footprint; church+apse+office extension merged in outline, modelled as main mass with
-      tower
+    footprintProblem: none
+    footprintMismatch: "named footprint; church+apse+office extension merged in outline, modelled as main mass with tower"
     web:
     - ref: '01000326'
       name: Richmond Congregational Church
@@ -541,7 +542,8 @@ models:
     modelPath: models/vermont/chittenden/01001226/candidate.gltf
     bytes: 216716
     sha256: d1d4047149faa06f09563c60679dd5d4c9cf467808b9464fe1e0e0e2f94e03fe
-    footprintProblem: matched score>=34, 4m; ell/porch inside outline
+    footprintProblem: none
+    footprintMismatch: "matched score>=34, 4m; ell/porch inside outline"
     web:
     - ref: '01001226'
       name: Butler, Roswell, House
@@ -703,8 +705,8 @@ models:
     modelPath: models/vermont/chittenden/01001238/candidate.gltf
     bytes: 114439
     sha256: d1889f8d2af9107d52be4e6b75cba6b341b3399a7ed86b2d2dd7b2e90dc9dd15
-    footprintProblem: named footprint 29m from point (point in street); triangular plan approximated in rectangular
-      frame bounds
+    footprintProblem: too-big
+    footprintMismatch: "named footprint 29m from point (point in street); triangular plan approximated in rectangular frame bounds"
     web:
     - ref: 01001238
       name: Saltus Grocery Store
@@ -1743,8 +1745,8 @@ models:
     modelPath: models/vermont/chittenden/04001133/candidate.gltf
     bytes: 210076
     sha256: a1dbfe0568f64db9fc5b7d4705e4362790255a7133d15a06de68196cff171aee
-    footprintProblem: 'reassigned by exact dimensions: NRHP point offset, candidates 170m+ south are neighbours;
-      chosen 1257m2 footprint = 132x100ft main block, additions merged/separate'
+    footprintProblem: none
+    footprintMismatch: "reassigned by exact dimensions: NRHP point offset, candidates 170m+ south are neighbours; chosen 1257m2 footprint = 132x100ft main block, additions merged/separate"
     web:
     - ref: '04001133'
       name: Burlington Traction Company
@@ -2039,8 +2041,8 @@ models:
     modelPath: models/vermont/chittenden/05000805/candidate.gltf
     bytes: 245265
     sha256: 7ed2a6837f936cc6567272f30d1fde0956a06563712ec3f87fc26e4f9e49ba8a
-    footprintProblem: 'SHARED/MERGED: point-in 1673m2 footprint also contains Robarge duplex and neighbours; modelled
-      main duplex mass within merged outline, anchor unverified'
+    footprintProblem: too-big
+    footprintMismatch: "SHARED/MERGED: point-in 1673m2 footprint also contains Robarge duplex and neighbours; modelled main duplex mass within merged outline, anchor unverified"
     web:
     - ref: 05000805
       name: Robarge, John B. Duplex
@@ -2334,7 +2336,8 @@ models:
     modelPath: models/vermont/chittenden/05001421/candidate.gltf
     bytes: 168906
     sha256: d3650acb5c838b56f161b32ffc7294501a477c6581499961271af1d361f7e193
-    footprintProblem: assumptive nearest named 'Clement House' 24m; merged main+tower+ells/additions in outline
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest named 'Clement House' 24m; merged main+tower+ells/additions in outline"
     web:
     - ref: '05001421'
       name: Ruggles, Lucy, House
@@ -2501,8 +2504,8 @@ models:
     modelPath: models/vermont/chittenden/07000497/candidate.gltf
     bytes: 148121
     sha256: 4671c8e7da348c44fd81d1570ab38d9653cd32fc7a57f047933f45953eca4f31
-    footprintProblem: 'reassigned within Intervale cluster: top 62m2 is rear wing fragment; chosen 218m2 main-block
-      footprint south, house-number order 163-165 south of 171/175'
+    footprintProblem: unsure-match
+    footprintMismatch: "reassigned within Intervale cluster: top 62m2 is rear wing fragment; chosen 218m2 main-block footprint south, house-number order 163-165 south of 171/175"
     web:
     - ref: 07000497
       name: Normand House
@@ -2663,8 +2666,8 @@ models:
     modelPath: models/vermont/chittenden/07000498/candidate.gltf
     bytes: 108420
     sha256: a1ce0451d084b7274680b19c0ac43c2602942a591eb8ccafc7f6f377fcc76cf5
-    footprintProblem: matched score>=34 in Intervale cluster, house-number order; rear porch/wing split into adjacent
-      footprint, modelled front main block
+    footprintProblem: unsure-match
+    footprintMismatch: "matched score>=34 in Intervale cluster, house-number order; rear porch/wing split into adjacent footprint, modelled front main block"
     web:
     - ref: 07000498
       name: Mintzer House
@@ -2826,8 +2829,8 @@ models:
     modelPath: models/vermont/chittenden/07000499/candidate.gltf
     bytes: 146430
     sha256: dc024641a7ce92034bac4d5f2daa2f48a27f88e701a18f7474f89a790f15edb0
-    footprintProblem: assumptive in Intervale cluster by house-number order 171-173 between Normand/Mintzer; rear
-      wing merged in outline
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive in Intervale cluster by house-number order 171-173 between Normand/Mintzer; rear wing merged in outline"
     web:
     - ref: 07000499
       name: LeFarriere House
@@ -2988,7 +2991,8 @@ models:
     modelPath: models/vermont/chittenden/08000997/candidate.gltf
     bytes: 127180
     sha256: 103712c888479c3585345557f11b3d1baa545ac6fa04e89d677a7b7714681ec6
-    footprintProblem: none; point-in footprint, ell merged
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint, ell merged"
     web:
     - ref: 08000997
       name: House at 44 Front Street
@@ -3410,7 +3414,8 @@ models:
     modelPath: models/vermont/chittenden/100002311/candidate.gltf
     bytes: 120539
     sha256: 73acc4356760e9708d806729da20bdffe23831374b185e26e9c1532c06e54380
-    footprintProblem: none; named point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; named point-in footprint"
     web:
     - ref: '100002311'
       name: District No.5 Schoolhouse
@@ -3575,7 +3580,8 @@ models:
     modelPath: models/vermont/chittenden/100003416/candidate.gltf
     bytes: 122187
     sha256: e2bf683ea519b57bab1e293e1488637cc0f96c879ffa7ffb84fec88e6f9d24c3
-    footprintProblem: none; point-in footprint, wing/addition merged in outline
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint, wing/addition merged in outline"
     web:
     - ref: '100003416'
       name: Stannard House
@@ -3736,8 +3742,8 @@ models:
     modelPath: models/vermont/chittenden/100006655/candidate.gltf
     bytes: 375798
     sha256: 1951587a3ca6c7fcfe58cca22bd5b9a00d620e1aabf6b1190b01fea7bb64194c
-    footprintProblem: none; named point-in footprint, U-plan courtyard inside outline bounds approximated as main
-      mass
+    footprintProblem: none
+    footprintMismatch: "none; named point-in footprint, U-plan courtyard inside outline bounds approximated as main mass"
     web:
     - ref: '100006655'
       name: Converse Hall
@@ -4219,7 +4225,8 @@ models:
     modelPath: models/vermont/chittenden/10000890/candidate.gltf
     bytes: 175050
     sha256: f81d890590bb3dd1d3a71fc9d910bfbb89bd1f962bc4762a81bfab9137947490
-    footprintProblem: matched score>=34, 1.7m; ell/shed merged in outline
+    footprintProblem: too-big
+    footprintMismatch: "matched score>=34, 1.7m; ell/shed merged in outline"
     web:
     - ref: '10000890'
       name: Peck, Cicero Goddard, House
@@ -4379,8 +4386,8 @@ models:
     modelPath: models/vermont/chittenden/10001041/candidate.gltf
     bytes: 301124
     sha256: 1af49a3267bc231d161ceb754d75d010b9b06a9911e2c3b85e36f90b03a48b5d
-    footprintProblem: reassigned named 'Moran Frame' footprint; top candidate is O'Brien Water Treatment Facility
-      rejected; frame/plant mass merged, sluiceways not modelled
+    footprintProblem: none
+    footprintMismatch: "reassigned named 'Moran Frame' footprint; top candidate is O'Brien Water Treatment Facility rejected; frame/plant mass merged, sluiceways not modelled"
     web:
     - ref: '10001041'
       name: Moran Municipal Generation Station
@@ -4740,8 +4747,8 @@ models:
     modelPath: models/vermont/chittenden/11000928/candidate.gltf
     bytes: 227601
     sha256: f6dd1580466b889bf82ee737c3784125a6d9efc98cd0f563f982fb3cf0561a4f
-    footprintProblem: assumptive nearest 16m; modelled one tenement block, second tenement is adjacent footprint
-      not modelled
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 16m; modelled one tenement block, second tenement is adjacent footprint not modelled"
     web:
     - ref: '11000928'
       name: Dumas Tenements
@@ -4905,8 +4912,8 @@ models:
     modelPath: models/vermont/chittenden/12000293/candidate.gltf
     bytes: 159386
     sha256: 50f5d7984f83b7c5f08603df8c7ab5946fa676a21be9a532a78de0e0c6b90f3a
-    footprintProblem: matched score>=34 but footprint split into fc70+894d fragments; modelled front fragment mass,
-      full block extends into adjacent fragment
+    footprintProblem: too-small
+    footprintMismatch: "matched score>=34 but footprint split into fc70+894d fragments; modelled front fragment mass, full block extends into adjacent fragment"
     web:
     - ref: '12000293'
       name: Fitzgerald, William, Block
@@ -5180,7 +5187,8 @@ models:
     modelPath: models/vermont/chittenden/13001029/candidate.gltf
     bytes: 174735
     sha256: d7f6622010cb2d94e665648dd54ceef6449fc813676c96a9a8b5c4149f86b901
-    footprintProblem: none; point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint"
     web:
     - ref: '13001029'
       name: Duplex at 73-75 Sherman Street
@@ -5343,7 +5351,8 @@ models:
     modelPath: models/vermont/chittenden/13001119/candidate.gltf
     bytes: 144203
     sha256: cb64be1b112fbcaf000a2d3051018754e097d461d91acc79fca332f0fe031b06
-    footprintProblem: point-in but footprint split with adjacent fragment; modelled main front block
+    footprintProblem: too-small
+    footprintMismatch: "point-in but footprint split with adjacent fragment; modelled main front block"
     web:
     - ref: '13001119'
       name: Apartment Building at 27 and 31 Peru Street and 29 Johnson Street
@@ -5507,7 +5516,8 @@ models:
     modelPath: models/vermont/chittenden/13001120/candidate.gltf
     bytes: 137272
     sha256: e157aada066831584d2fe7291b6b8549a114d7f219e52c557b454a026c4bd70b
-    footprintProblem: assumptive nearest 9m; rear addition merged in outline
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 9m; rear addition merged in outline"
     web:
     - ref: '13001120'
       name: Roberge--Desautels Apartment House
@@ -5982,7 +5992,8 @@ models:
     modelPath: models/vermont/chittenden/71000056/candidate.gltf
     bytes: 362952
     sha256: 625665a8e5c8943f61055e55d20960ed0168b4e89f062097255331af83132361
-    footprintProblem: none; named point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; named point-in footprint"
     web:
     - ref: '71000056'
       name: Ethan Allen Engine company No. 4
@@ -6146,7 +6157,8 @@ models:
     modelPath: models/vermont/chittenden/72000091/candidate.gltf
     bytes: 358705
     sha256: 3e7094afe8da1e00c25ac2346135734c55aa607059af3dc61b5b71bc45e41c2c
-    footprintProblem: none; point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint"
     web:
     - ref: '72000091'
       name: Follett House
@@ -6306,7 +6318,8 @@ models:
     modelPath: models/vermont/chittenden/72000113/candidate.gltf
     bytes: 211865
     sha256: 7a87e87bc5c4cb2847b486f5ea9d85dadd17d988ccdfb25fa7282fcc2595ad9a
-    footprintProblem: none; point-in footprint, ell/wheel house merged in outline
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint, ell/wheel house merged in outline"
     web:
     - ref: '72000113'
       name: Old Red Mill and Mill House
@@ -6469,8 +6482,8 @@ models:
     modelPath: models/vermont/chittenden/72000114/candidate.gltf
     bytes: 584646
     sha256: 352f339c09a3dd64d7c89bb376361333cde5ed5bc7376af863ab31570c649bd7
-    footprintProblem: matched 1.9m but Overture name 'Chittenden County Courthouse' is wrong (courthouse demolished,
-      separate ref); U-plan approximated as main mass
+    footprintProblem: none
+    footprintMismatch: "matched 1.9m but Overture name 'Chittenden County Courthouse' is wrong (courthouse demolished, separate ref); U-plan approximated as main mass"
     web:
     - ref: '72000114'
       name: U.S. Post Office and Customhouse
@@ -6754,8 +6767,8 @@ models:
     modelPath: models/vermont/chittenden/73000193/candidate.gltf
     bytes: 256495
     sha256: 7385ac44a6b411d2bab0521b805a9a17e059d47fa5b7556baf24019236cc1ec8
-    footprintProblem: reassigned named 'Grasse Mount' 101m from offset point; top candidate 396 Main rejected; service
-      wing merged
+    footprintProblem: none
+    footprintMismatch: "reassigned named 'Grasse Mount' 101m from offset point; top candidate 396 Main rejected; service wing merged"
     web:
     - ref: '73000193'
       name: Grassemount
@@ -6914,7 +6927,8 @@ models:
     modelPath: models/vermont/chittenden/73000194/candidate.gltf
     bytes: 81045
     sha256: 803734a1da05744bb135e8d49856f6520aedcdd8edf0d51a01bdc26552c6ca65
-    footprintProblem: none; point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint"
     web:
     - ref: '73000194'
       name: Williston Congregational Church
@@ -7077,7 +7091,8 @@ models:
     modelPath: models/vermont/chittenden/73000271/candidate.gltf
     bytes: 100848
     sha256: 0be9657c7481040df64d4a6e5b35fac5e8b37ede2c0697ca6a14b6b0ae83ec24
-    footprintProblem: none; point-in footprint, rear addition merged
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint, rear addition merged"
     web:
     - ref: '73000271'
       name: Old Stone House
@@ -7589,7 +7604,8 @@ models:
     modelPath: models/vermont/chittenden/74000210/candidate.gltf
     bytes: 517083
     sha256: 367dade1ec87b6f11768092cdd1608e0703e11cb54d71f5c914983b577156044
-    footprintProblem: none; named footprint 0.5m from point
+    footprintProblem: none
+    footprintMismatch: "none; named footprint 0.5m from point"
     web:
     - ref: '74000210'
       name: Winooski Block
@@ -7812,8 +7828,8 @@ models:
     modelPath: models/vermont/chittenden/74000355/candidate.gltf
     bytes: 433884
     sha256: b2ba1d0e06ae4c71a81bfdef019d76a41dbf22849aedd4f3d4b2ff4a2d6b721c
-    footprintProblem: named 'Old Round Church' 23m, polygon overlap; 16-gon approximated as round drum/cone in frame
-      bounds
+    footprintProblem: none
+    footprintMismatch: "named 'Old Round Church' 23m, polygon overlap; 16-gon approximated as round drum/cone in frame bounds"
     web:
     - ref: '74000355'
       name: Round Church
@@ -7976,7 +7992,8 @@ models:
     modelPath: models/vermont/chittenden/75000140/candidate.gltf
     bytes: 243793
     sha256: ba03bb3942e7a6caeaa4dba63dc4831e86dac49ba79d677e05e92e5344d5c8cb
-    footprintProblem: named 'Skiff Hall' point-in; estate house+wings merged in outline, outbuildings not modelled
+    footprintProblem: none
+    footprintMismatch: "named 'Skiff Hall' point-in; estate house+wings merged in outline, outbuildings not modelled"
     web:
     - ref: '75000140'
       name: Winterbotham Estate
@@ -8135,8 +8152,8 @@ models:
     modelPath: models/vermont/chittenden/76000138/candidate.gltf
     bytes: 324466
     sha256: f98f79430b62a085820d9d469380d891f0953b7015ed100748cc5dbf87a470db
-    footprintProblem: named footprint; Carnegie block merged with later library expansion in outline, modelled main
-      Carnegie mass
+    footprintProblem: too-big
+    footprintMismatch: "named footprint; Carnegie block merged with later library expansion in outline, modelled main Carnegie mass"
     web:
     - ref: '76000138'
       name: Carnegie Building of the Fletcher Free Library
@@ -8298,8 +8315,8 @@ models:
     modelPath: models/vermont/chittenden/76002245/candidate.gltf
     bytes: 195191
     sha256: 5050c9b61c40f70f3011e660443a226d613432e563ade7cf14669aa281306ca6
-    footprintProblem: reassigned west house footprint; top candidate is the mill itself (72000113) rejected for
-      this boundary-increase ref; wings/ell merged
+    footprintProblem: none
+    footprintMismatch: "reassigned west house footprint; top candidate is the mill itself (72000113) rejected for this boundary-increase ref; wings/ell merged"
     web:
     - ref: '76002245'
       name: Old Red Mill and Mill House (Boundary Increase)
@@ -8591,8 +8608,8 @@ models:
     modelPath: models/vermont/chittenden/78000230/candidate.gltf
     bytes: 148722
     sha256: 19d47389e3882818f1533d978532977e331b3d5f7366a3a7a2d6491de275c2d7
-    footprintProblem: point-in but outline 635m2 merged house+ell/farm buildings; modelled main house mass within
-      merged outline
+    footprintProblem: too-small
+    footprintMismatch: "point-in but outline 635m2 merged house+ell/farm buildings; modelled main house mass within merged outline"
     web:
     - ref: '78000230'
       name: Chittenden, Martin, House
@@ -8751,8 +8768,8 @@ models:
     modelPath: models/vermont/chittenden/78000231/candidate.gltf
     bytes: 297310
     sha256: e27fc3787c000bd09d6261a1341e0e695a64a41323f8f4c939c16583e5ab49f7
-    footprintProblem: named footprint 288m from wrong NRHP point, polygon overlap; church 64x106ft merged with office/parsonage
-      in outline
+    footprintProblem: none
+    footprintMismatch: "named footprint 288m from wrong NRHP point, polygon overlap; church 64x106ft merged with office/parsonage in outline"
     web:
     - ref: '78000231'
       name: First Methodist Church of Burlington
@@ -8915,7 +8932,8 @@ models:
     modelPath: models/vermont/chittenden/78000232/candidate.gltf
     bytes: 185199
     sha256: e990bdf0af3f9f884e2a8226ca1c5692e34a7c1224b98a236c803d5f3ebacb68
-    footprintProblem: assumptive nearest 10m; ells split/merged, modelled main block
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 10m; ells split/merged, modelled main block"
     web:
     - ref: '78000232'
       name: Galusha House
@@ -9073,8 +9091,8 @@ models:
     modelPath: models/vermont/chittenden/78000233/candidate.gltf
     bytes: 72942
     sha256: a68f48bac5ffd00335529f7afaca8daea8e31dc239f5c4bcec5b3177edcce338
-    footprintProblem: assumptive nearest 2.5m but footprint is front fragment of 35x60ft building; modelled fragment
-      mass, full depth extends beyond
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 2.5m but footprint is front fragment of 35x60ft building; modelled fragment mass, full depth extends beyond"
     web:
     - ref: '78000233'
       name: Old Ohavi Zedex Synagogue
@@ -9236,8 +9254,8 @@ models:
     modelPath: models/vermont/chittenden/79000219/candidate.gltf
     bytes: 448546
     sha256: 170b4a71fa902b6cf1b0958f1356d5efb7ca5184bd1224c72e8bd8f077bd79fa
-    footprintProblem: reassigned merged apartment-complex footprint at published coordinates 110 E Spring St (NRHP
-      point latitude wrong); modelled main mill mass within 4311m2 merged outline
+    footprintProblem: none
+    footprintMismatch: "reassigned merged apartment-complex footprint at published coordinates 110 E Spring St (NRHP point latitude wrong); modelled main mill mass within 4311m2 merged outline"
     web:
     - ref: '79000219'
       name: Porter Screen Company
@@ -9340,7 +9358,8 @@ models:
     modelPath: models/vermont/chittenden/79000220/candidate.gltf
     bytes: 302821
     sha256: d02ed21da98196d116cc356603a03e9c160ccd505eb3e160ad9b698dda5fb77b
-    footprintProblem: named 'UVM Alumni House' point-in; merged with additions/service wing in outline
+    footprintProblem: none
+    footprintMismatch: "named 'UVM Alumni House' point-in; merged with additions/service wing in outline"
     web:
     - ref: '79000220'
       name: Wells, Edward, House
@@ -10023,8 +10042,8 @@ models:
     modelPath: models/vermont/chittenden/80004501/candidate.gltf
     bytes: 117692
     sha256: 42948c598cc3677821854eca9723fa75949931cdcc0abf84250cad5eb5f5f40b
-    footprintProblem: assumptive nearest at published coordinates; house split into two footprints, modelled main
-      fragment, wings/studio partly in adjacent footprint
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest at published coordinates; house split into two footprints, modelled main fragment, wings/studio partly in adjacent footprint"
     web:
     - ref: '80004501'
       name: Bentley, Wilson Alwyn "Snowflake", House
@@ -10320,8 +10339,8 @@ models:
     modelPath: models/vermont/chittenden/82001700/candidate.gltf
     bytes: 126276
     sha256: b8d98fa8084d71a8925695b5b32122e925b122f080bc463301fb10c42f142d55
-    footprintProblem: assumptive nearest 20m in farm complex; modelled top footprint as homestead main mass, inn/barn
-      identity in cluster flagged uncertain
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 20m in farm complex; modelled top footprint as homestead main mass, inn/barn identity in cluster flagged uncertain"
     web:
     - ref: '82001700'
       name: McNeil Homestead
@@ -10478,7 +10497,8 @@ models:
     modelPath: models/vermont/chittenden/82001701/candidate.gltf
     bytes: 248487
     sha256: 3f9dfd9fea68afcf8964ce457f6e39e5ca58156f17ad17fbb86a31c42da8e069
-    footprintProblem: none; point-in footprint, ell merged
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint, ell merged"
     web:
     - ref: '82001701'
       name: Robinson, Daniel Webster, House
@@ -10637,8 +10657,8 @@ models:
     modelPath: models/vermont/chittenden/82001761/candidate.gltf
     bytes: 891744
     sha256: 9014a7e11cc97b10bc706ad5d3b6e684937e5c7ee1105463ee9e18a219d6f562
-    footprintProblem: named point-in but school split into two footprints; modelled main fragment mass, full 94x66ft
-      block extends into adjacent footprint
+    footprintProblem: too-small
+    footprintMismatch: "named point-in but school split into two footprints; modelled main fragment mass, full 94x66ft block extends into adjacent footprint"
     web:
     - ref: '82001761'
       name: Champlain School
@@ -10804,7 +10824,8 @@ models:
     modelPath: models/vermont/chittenden/82001762/candidate.gltf
     bytes: 163723
     sha256: 34bc51c900e1101bd31eb9620dc2e8af859bd56ed4526ee1f45306ce84e10ed1
-    footprintProblem: assumptive nearest 12m
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 12m"
     web:
     - ref: '82001762'
       name: Jonesville Academy
@@ -10961,8 +10982,8 @@ models:
     modelPath: models/vermont/chittenden/82001763/candidate.gltf
     bytes: 119854
     sha256: ff4dd43ce9bc8bd0a3361ca0c34325cea521c8f2886adda1cff7ce780fde5c6e
-    footprintProblem: 'assumptive: 214m2 footprint fits 6x2-bay tavern, Overture height erroneous; alternative 110m2
-      footprint rejected by size'
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive: 214m2 footprint fits 6x2-bay tavern, Overture height erroneous; alternative 110m2 footprint rejected by size"
     web:
     - ref: '82001763'
       name: Tavern on Mutton Hill
@@ -11120,8 +11141,8 @@ models:
     modelPath: models/vermont/chittenden/82001764/candidate.gltf
     bytes: 117686
     sha256: 5c8cf01189003629cb279318591f2ba44f73de774b52d47fedd09ae95c2f71a1
-    footprintProblem: assumptive nearest 6.5m in complex; modelled one main carriage-house block, coachman's house
-      separate footprint not modelled
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 6.5m in complex; modelled one main carriage-house block, coachman's house separate footprint not modelled"
     web:
     - ref: '82001764'
       name: Wells-Jackson Carriage House Complex
@@ -11538,8 +11559,8 @@ models:
     modelPath: models/vermont/chittenden/83003208/candidate.gltf
     bytes: 271735
     sha256: bded5b35b3f5b38e880e8b7309dae944246d3057effabe41a3f2dc2abb6966d9
-    footprintProblem: point-in but outline merged with rear garage/long ell; modelled main house mass within merged
-      outline
+    footprintProblem: none
+    footprintMismatch: "point-in but outline merged with rear garage/long ell; modelled main house mass within merged outline"
     web:
     - ref: '83003208'
       name: Kelsey, Martin L., House
@@ -11701,7 +11722,8 @@ models:
     modelPath: models/vermont/chittenden/83004226/candidate.gltf
     bytes: 197679
     sha256: 53f9c2a514e48c3a562a34cefb37c66426c5c102ab29ba9bdd39b0654dd6165b
-    footprintProblem: assumptive nearest 22m; ells merged in outline
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive nearest 22m; ells merged in outline"
     web:
     - ref: '83004226'
       name: Tracy, Lee, House
@@ -12247,8 +12269,8 @@ models:
     modelPath: models/vermont/chittenden/84003463/candidate.gltf
     bytes: 98683
     sha256: 928b0a6892af11d2dcb273244e269e9f529890fa3c3e999829fb8fc78922c57d
-    footprintProblem: assumptive named 'Huntington Public Library' 45m; footprint 422m2 merged/larger than 40x70ft
-      church, modelled church mass+tower within outline
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive named 'Huntington Public Library' 45m; footprint 422m2 merged/larger than 40x70ft church, modelled church mass+tower within outline"
     web:
     - ref: '84003463'
       name: Huntington Lower Village Church
@@ -12407,8 +12429,8 @@ models:
     modelPath: models/vermont/chittenden/86002265/candidate.gltf
     bytes: 57177
     sha256: 53c1066f220305b380aea185c6e03559a9d5128e9748d1928fcf2831819acf9e
-    footprintProblem: 'assumptive: 86m2 footprint closest to 34x24ft house in museum complex, NRHP point ~540m north;
-      named museum footprint is museum building'
+    footprintProblem: unsure-match
+    footprintMismatch: "assumptive: 86m2 footprint closest to 34x24ft house in museum complex, NRHP point ~540m north; named museum footprint is museum building"
     web:
     - ref: '86002265'
       name: Allen, Ethan, Homestead
@@ -13212,7 +13234,8 @@ models:
     modelPath: models/vermont/chittenden/91000673/candidate.gltf
     bytes: 222790
     sha256: 92f103488ff52f7f1dd4822a3cc3a9f69642293427adf28ccdf07d561595e269
-    footprintProblem: point-in but footprint split into overlapping fragments; modelled main fragment mass
+    footprintProblem: too-small
+    footprintMismatch: "point-in but footprint split into overlapping fragments; modelled main fragment mass"
     web:
     - ref: '91000673'
       name: Burlington Montgomery Ward Building
@@ -13625,7 +13648,8 @@ models:
     modelPath: models/vermont/chittenden/92000465/candidate.gltf
     bytes: 287326
     sha256: 2f42a7831bea74b8d8b94fa3c73c61f7bfe4d89c9b3337ba681964fce48e86c3
-    footprintProblem: none; point-in footprint
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint"
     web:
     - ref: '92000465'
       name: Richmond Underwear Company Building
@@ -15299,7 +15323,8 @@ models:
     modelPath: models/vermont/chittenden/97000645/candidate.gltf
     bytes: 529151
     sha256: 33b71e7f3db1c9c9f448490ac37bfc14cbe3259ec4c0159c9c5b7079ca40909f
-    footprintProblem: none; point-in footprint, appendages merged in outline
+    footprintProblem: none
+    footprintMismatch: "none; point-in footprint, appendages merged in outline"
     web:
     - ref: '97000645'
       name: Moquin's Bakery
@@ -15898,8 +15923,8 @@ models:
     modelPath: models/vermont/chittenden/99001272/candidate.gltf
     bytes: 98562
     sha256: 94a5f16570c5e7b21b323d2494e759d91114cf7bff62963492fa4d6aae0411ca
-    footprintProblem: reassigned named 'Howard Mortuary Chapel' 120m from offset point; top candidate near cemetery
-      gate rejected
+    footprintProblem: none
+    footprintMismatch: "reassigned named 'Howard Mortuary Chapel' 120m from offset point; top candidate near cemetery gate rejected"
     web:
     - ref: '99001272'
       name: Howard Mortuary Chapel

@@ -40,8 +40,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: footprint (82m2) appears to cover main block only/understates house+ell; Overture height
-  4.9m disagrees with 2.5-story form
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.05241875

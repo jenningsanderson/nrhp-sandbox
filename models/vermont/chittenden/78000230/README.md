@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: point-in but outline 635m2 merged house+ell/farm buildings; modelled main house mass
-  within merged outline
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.0196829

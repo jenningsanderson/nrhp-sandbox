@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: assumptive nearest 20m in farm complex; modelled top footprint as homestead main mass,
-  inn/barn identity in cluster flagged uncertain
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.30124464000001

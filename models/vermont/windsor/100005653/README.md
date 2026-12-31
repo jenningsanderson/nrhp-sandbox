@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 1.5
-footprint_problem: merged/complex footprint incl. gym/auditorium wings; modelled as two main blocks +
-  connector + rear wing inside footprint, substitute sources, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.48504479636364

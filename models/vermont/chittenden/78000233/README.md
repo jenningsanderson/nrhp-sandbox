@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: assumptive nearest 2.5m but footprint is front fragment of 35x60ft building; modelled
-  fragment mass, full depth extends beyond
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.20699035

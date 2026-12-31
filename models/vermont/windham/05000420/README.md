@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: 'reassigned: NRHP point 235m north in 43m2 fragment; chosen footprint at published
-  125 Putney Rd coordinates, size/form convergence (10x14m); garage separate'
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -72.55835615

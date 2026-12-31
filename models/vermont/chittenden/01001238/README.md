@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: named footprint 29m from point (point in street); triangular plan approximated in rectangular
-  frame bounds
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.20787922

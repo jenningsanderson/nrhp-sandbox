@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: matched 1.9m but Overture name 'Chittenden County Courthouse' is wrong (courthouse
-  demolished, separate ref); U-plan approximated as main mass
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.21197649999999

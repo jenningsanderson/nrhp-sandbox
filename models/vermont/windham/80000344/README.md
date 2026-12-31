@@ -39,8 +39,7 @@ quality:
   - 2.5
   - 3.0
   - 2.5
-footprint_problem: 'complex footprint: modelled front-row factory block mass only; other 14 contributing
-  buildings separate footprints, not modelled'
+footprint_problem: one-of-several
 sculpt: sculpt.py
 anchor:
   lon: -72.5671305

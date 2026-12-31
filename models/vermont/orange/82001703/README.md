@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: assumptive identity, 43.5m from point; merged house+garage outline; house and garage
-  modelled as separate blocks inside
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.58358125

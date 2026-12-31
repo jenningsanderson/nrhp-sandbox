@@ -38,8 +38,7 @@ quality:
   - 3.5
   - 3.5
   - 2
-footprint_problem: 'duplicate/undersize: overlapping footprints, chosen plan still compact; rear addition
-  merged'
+footprint_problem: too-small
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

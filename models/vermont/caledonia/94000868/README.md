@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: complex merged footprint; garage zone modelled as north mass, junctions simplified
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -72.02115193888889

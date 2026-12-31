@@ -39,8 +39,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: 'merged/undersize: documented c.200x65ft block plus additions compressed into L footprint;
-  long block + east addition modelled'
+footprint_problem: too-small
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

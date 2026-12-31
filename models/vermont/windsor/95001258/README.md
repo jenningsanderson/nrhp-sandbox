@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 1.5
-footprint_problem: merged/complex footprint; main + wing sub-blocks inside footprint, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.54956962

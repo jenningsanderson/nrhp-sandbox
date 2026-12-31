@@ -38,7 +38,7 @@ quality:
   - 3.0
   - 3.0
   - 2.0
-footprint_problem: assumptive nearest (21m) at VT30/VT73 junction; size/form match nomination
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.20601590000001

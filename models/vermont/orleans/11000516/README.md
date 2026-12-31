@@ -40,8 +40,7 @@ quality:
   - 3.0
   - 3.0
   - 3.5
-footprint_problem: 'reassigned: NRHP point falls in unnamed neighbour e575339f; chosen named footprint
-  72777151 matches nomination address 343 Main St and cruciform plan'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.21266731666667

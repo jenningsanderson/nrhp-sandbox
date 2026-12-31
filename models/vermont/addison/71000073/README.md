@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: merged museum complex footprint; tavern/wing partition inferred
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.42101642857142

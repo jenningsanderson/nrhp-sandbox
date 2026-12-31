@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3.0
   - 2.5
-footprint_problem: reassigned at published coordinates; NRHP point ~900m west; elongated 36x12m footprint
-  matches warehouse
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.4416488375

@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: matched footprint is the school only; convent house (113 Barnes) separate and not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.05181298333333

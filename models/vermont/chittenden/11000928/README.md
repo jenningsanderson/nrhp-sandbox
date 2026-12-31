@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: assumptive nearest 16m; modelled one tenement block, second tenement is adjacent footprint
-  not modelled
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.191377575

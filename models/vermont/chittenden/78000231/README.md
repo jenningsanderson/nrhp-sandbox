@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 2.5
   - 2
-footprint_problem: named footprint 288m from wrong NRHP point, polygon overlap; church 64x106ft merged
-  with office/parsonage in outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.21033663225806

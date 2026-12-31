@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: none for chosen footprint; rear ell/porch modelled as projections beyond rectangle
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.15641675

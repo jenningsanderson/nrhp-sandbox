@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: 'merged complex: original L core, workroom and 1967 FOB merged; modelled as gabled
-  core + flat addition mass'
+footprint_problem: too-big
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

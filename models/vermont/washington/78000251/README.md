@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 4.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: none major
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.71995944999999

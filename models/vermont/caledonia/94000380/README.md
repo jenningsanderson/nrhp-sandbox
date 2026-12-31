@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: complex merged footprint; rear ells simplified to masses
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.00790912

@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: 'reassigned by size: nearest 63m2 is fragment/garage; chosen 206m2 house footprint
-  22m west'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.4455604263158

@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: none; point-in footprint, ell/wheel house merged in outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.99949849375

@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: merged footprint includes side/rear pavilions; modelled as main block + pavilion rhythm
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.9777995117647

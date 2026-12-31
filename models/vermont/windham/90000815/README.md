@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: matched footprint is Milldean main block; Alexander-Davis house/wing masses in outline/separate,
-  not separately modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.60728943333334

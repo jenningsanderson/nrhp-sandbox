@@ -38,7 +38,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: merged complex footprint; internal partition inferred, outbuildings not separate
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.30600940000001

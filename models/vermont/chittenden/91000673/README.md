@@ -35,7 +35,7 @@ quality:
   - 2.5
   - 2.5
   - 3
-footprint_problem: point-in but footprint split into overlapping fragments; modelled main fragment mass
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.21225744

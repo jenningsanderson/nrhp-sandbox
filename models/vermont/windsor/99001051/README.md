@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: footprint merges main+ell+additions; sub-blocks modelled, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.40473511

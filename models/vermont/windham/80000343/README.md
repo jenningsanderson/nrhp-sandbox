@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.0
   - 2.5
-footprint_problem: reassigned named footprint 'Brooks House'; point-in candidate is Paramount Building,
-  rejected
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.55882252222221

@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 3.0
   - 3.0
-footprint_problem: footprint merges main block, verandah and kitchen wing
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.2465428875

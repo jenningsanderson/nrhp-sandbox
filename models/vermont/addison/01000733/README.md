@@ -39,8 +39,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: 'weak match: nearest candidate only, identity flagged for judge; footprint rectangle
-  merges main+ell+rear shed'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.25892945

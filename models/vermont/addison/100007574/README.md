@@ -38,7 +38,7 @@ quality:
   - 3
   - 3
   - 3.5
-footprint_problem: none for footprint; nomination not digitized, form from MPS substitute
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.30279469999999

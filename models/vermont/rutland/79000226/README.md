@@ -38,7 +38,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: named footprint; shed wing/ell merged in outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.78664906666667

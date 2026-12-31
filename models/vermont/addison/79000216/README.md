@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: merged footprint main+wings+rear volumes; partition inferred
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.26126790833334

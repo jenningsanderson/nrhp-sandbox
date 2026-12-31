@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: named 'UVM Alumni House' point-in; merged with additions/service wing in outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.20294022799999

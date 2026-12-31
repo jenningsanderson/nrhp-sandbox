@@ -37,8 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: assumptive nearest 27m; Grange Hall footprint to north rejected as separate listed
-  building
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.62462256111111

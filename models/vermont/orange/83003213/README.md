@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: assumptive identity (score<34); blob outline 293m2 is ~3x documented 93m2 (canopy/ML
-  merge); documented block modelled inside
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.12570514464286

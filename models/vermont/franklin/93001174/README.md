@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.0
   - 3.5
-footprint_problem: rectangle excludes entry/stair projections; modelled at edges
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: footprint split into U-plan fragments; modelled largest front block only, wings are
-  separate footprints not modelled
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -72.56545173571429

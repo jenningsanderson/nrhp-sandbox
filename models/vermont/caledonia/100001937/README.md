@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: footprint includes front porch projection at west end; main block modelled to documented
-  40ft length inside 22.1m footprint length
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.307200275

@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: footprint merges main+wing; sub-blocks modelled
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.3854006125

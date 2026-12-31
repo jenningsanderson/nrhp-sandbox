@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: footprint T-plan main+wing; porch/dormers modelled, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.6302614

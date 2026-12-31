@@ -37,7 +37,7 @@ quality:
   - 3
   - 2.5
   - 2
-footprint_problem: footprint merges main+wing+garage; sub-blocks modelled, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.39035474482759

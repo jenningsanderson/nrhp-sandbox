@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 2.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: merged farmstead footprint; house/ell partition inferred, round barn not modelled,
-  flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.8112059625

@@ -39,8 +39,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: merged resort footprint includes west wings and later Equinox Resort additions; historic
-  pair + veranda modelled, sub-mass identity approximate
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.0729405340909

@@ -39,7 +39,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: footprint rectangle is main block; rear L ell merged/not separate in footprint
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.257884225

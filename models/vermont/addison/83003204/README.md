@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: merged inn complex footprint 763m2; main+ell partition inferred
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.09219279166666

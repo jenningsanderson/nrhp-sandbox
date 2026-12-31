@@ -38,8 +38,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: footprint merges 1901 cross plan + 1964 wing; modelled as main + wing blocks, substitute
-  sources, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.69459946363637

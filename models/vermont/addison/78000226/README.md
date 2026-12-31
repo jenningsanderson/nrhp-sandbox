@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: none; footprint includes platform canopy zone
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.18308415

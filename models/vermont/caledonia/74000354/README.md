@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.0
   - 2.0
-footprint_problem: 'partial footprint: rectangle covers main block/tower corner only; west annex/L arm
-  not in chosen footprint, tower modelled at SE corner of rectangle'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.0163661

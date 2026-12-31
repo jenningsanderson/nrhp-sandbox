@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 2.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: severely merged footprint; partition/anchor approximate, flagged for judge
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.512174725

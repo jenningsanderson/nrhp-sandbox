@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 3.5
-footprint_problem: 'none major: L-plan footprint matches main+shed'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.3715499

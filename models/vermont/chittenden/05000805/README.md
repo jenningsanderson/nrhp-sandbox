@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: 'SHARED/MERGED: point-in 1673m2 footprint also contains 22-26 Johnson St duplex and
-  neighbours; modelled main duplex mass within merged outline, anchor unverified'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.21675709444445

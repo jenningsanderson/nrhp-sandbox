@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: assumptive-flagged merged complex; A+B modelled inside footprint, other wings simplified,
-  flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.62071581666667

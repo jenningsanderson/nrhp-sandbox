@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: merged main/ell/porch footprint; porch zone simplified
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

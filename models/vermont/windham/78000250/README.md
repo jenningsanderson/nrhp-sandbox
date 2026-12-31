@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: 'reassigned by size: nearest 52m2 is fragment; chosen 95m2/14.5x8.4m footprint 24m
-  east matches 41x31ft'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.58764102142858

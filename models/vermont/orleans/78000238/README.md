@@ -43,8 +43,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'merged/oversize: 487m2 footprint merges mansion (35x48ft), restored wing and outbuildings;
-  modelled mansion + wing at documented scale, garage not modelled'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.39006345909091

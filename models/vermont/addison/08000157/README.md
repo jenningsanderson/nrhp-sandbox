@@ -39,7 +39,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: 'complex farm: main farmhouse only; wing/ell/outbuildings separate footprints not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.15833065000001

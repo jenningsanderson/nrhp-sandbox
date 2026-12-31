@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 1.5
-footprint_problem: assumptive match (score 22.8); merged footprint modelled as house+ell sub-blocks, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.40028107333335

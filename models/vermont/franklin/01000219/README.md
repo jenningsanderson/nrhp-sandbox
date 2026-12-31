@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: 'merged/duplicate: long rectangle merges church + 1959 annex; modelled as two masses,
-  tower at corner'
+footprint_problem: too-big
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

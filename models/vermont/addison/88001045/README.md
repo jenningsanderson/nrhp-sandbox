@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: merged main+ell footprint partition inferred
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.10856703333333

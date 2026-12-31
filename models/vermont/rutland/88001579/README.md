@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: tool shed/greenhouse/summerhouse separate, not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.968683525

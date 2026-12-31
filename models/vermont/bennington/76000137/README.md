@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: top point-in-footprint candidate (206m2) rejected as too small for documented 84x60ft
-  building; named 'Old Bennington Post Office' footprint reassigned 195m north
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.1968407625

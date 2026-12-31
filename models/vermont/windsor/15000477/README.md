@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: footprint T-plan includes ell; stories/bays inferred from photos+footprint, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.5646256875

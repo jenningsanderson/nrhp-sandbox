@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 3.0
-footprint_problem: none; nomination Text/Photos PDFs not digitized at NPS
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.9751612875

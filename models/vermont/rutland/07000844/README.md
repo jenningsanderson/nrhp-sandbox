@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: 'reassigned: NRHP point ~175m south of house; chosen footprint is the large gambrel
-  house at published 191 Grove St coordinates; carriage/garden houses separate, not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.98523352903227

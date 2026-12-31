@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: footprint step modelled as single block; tower at ridge front, flagged
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.37384551666666

@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: pair identity assumptive (see 74 Pearl); footprint L-notch is wing/porch zone, bays
-  modelled as projections
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.01676626666666

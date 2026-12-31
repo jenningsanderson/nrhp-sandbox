@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: merged footprint includes additions/store; main shed partition inferred from documented
-  30x175ft, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.50601906086956

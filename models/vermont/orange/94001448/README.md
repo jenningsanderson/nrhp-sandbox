@@ -41,9 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: 'partial footprint: named outline 62m2 covers only part of documented 24x75ft (167m2)
-  depot; full documented building modelled rooted at named footprint anchor, extending beyond outline
-  - held'
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -72.178257575

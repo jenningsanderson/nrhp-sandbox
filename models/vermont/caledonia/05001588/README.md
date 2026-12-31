@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: oversize/merged L footprint (17.8x9.4m bounding) exceeds documented 27x37ft plan; model
-  rooted inside footprint at documented scale
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.0117388

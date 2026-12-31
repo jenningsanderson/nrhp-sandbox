@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 2.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: weak score (19.7); wing outside footprint, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.43316089999999

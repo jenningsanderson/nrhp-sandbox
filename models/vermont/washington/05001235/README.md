@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: weak score (20.8) but size/plan convergence; flagged assumptive
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.5481599

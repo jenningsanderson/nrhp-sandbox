@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: footprint is main house + south wing; 4 estate outbuildings separate, not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.00655574375

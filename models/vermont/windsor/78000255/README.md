@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: assumptive (score 30, dist 256m polygon offset); ell excluded, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.65098895

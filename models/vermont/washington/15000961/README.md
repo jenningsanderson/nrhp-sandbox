@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: footprint includes 2000 rear addition; modelled as single mass with historic front
-  pavilion, addition not distinguished
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.50085810769231

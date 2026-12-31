@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 2.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: severely merged footprint; internal partition inferred, anchor is merged-footprint
-  vertex-mean
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.50312728461539

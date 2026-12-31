@@ -35,7 +35,7 @@ quality:
   - 2.5
   - 3.5
   - 3.5
-footprint_problem: none; point-in footprint, ell merged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.20371736923077

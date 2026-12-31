@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 2.5
   - 2.5
-footprint_problem: assumptive nearest 6.5m in complex; modelled one main carriage-house block, coachman's
-  house separate footprint not modelled
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.2042846625

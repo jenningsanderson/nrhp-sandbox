@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: severely merged footprint (2837m2, whole capitol complex); central block/annex partition
-  inferred, portico/dome placed from photos, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.58059765909091

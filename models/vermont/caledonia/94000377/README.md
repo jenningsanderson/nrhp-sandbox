@@ -41,7 +41,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: 'none: porch/shed modelled as projections'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.01046215

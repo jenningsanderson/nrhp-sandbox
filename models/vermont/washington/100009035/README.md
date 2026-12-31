@@ -37,8 +37,7 @@ quality:
   - 3
   - 2.5
   - 3
-footprint_problem: footprint merges house and rear ell/barn wing; main block + wing modelled; mansard
-  approximated as steep gable/hip mass, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.3085838

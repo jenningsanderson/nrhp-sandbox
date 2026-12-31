@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 3
   - 3
-footprint_problem: merged footprint main block + ell; porches modelled as additions
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.210268475

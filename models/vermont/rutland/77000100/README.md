@@ -38,7 +38,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: assumptive nearest (6.9m); pavilions inside footprint outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.23458828333334

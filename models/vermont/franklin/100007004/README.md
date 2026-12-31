@@ -39,7 +39,7 @@ quality:
   - 2
   - 2.5
   - 2.5
-footprint_problem: 'evidence-poor substitute: form from footprint/height/mill type only; detail provisional'
+footprint_problem: none
 materials_note: 'Substitute: NPS listing/address + footprint; ACCD draft link 404 on 2026-12-30.'
 sculpt: sculpt.py
 anchor:

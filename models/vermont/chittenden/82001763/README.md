@@ -35,8 +35,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: 'assumptive: chosen 214m2 17.5x12.2m footprint fits 6x2-bay tavern, Overture height
-  2.4 erroneous; alternative 110m2 footprint north rejected by size'
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.2367635

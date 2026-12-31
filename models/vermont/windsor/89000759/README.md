@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: assumptive-flagged reassignment, coords exact; footprint 14.5x22.9m merges main+ell,
-  modelled sub-blocks, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.55709791

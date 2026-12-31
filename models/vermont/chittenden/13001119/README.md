@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: point-in but footprint split with adjacent fragment; modelled main front block
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.2157838

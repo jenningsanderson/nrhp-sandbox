@@ -37,8 +37,7 @@ quality:
   - 3
   - 2.5
   - 1.5
-footprint_problem: assumptive-flagged; footprint 17.6x13.6m far larger than documented 12.2x7.6m (merged/oversize),
-  modelled inside footprint, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.60548675

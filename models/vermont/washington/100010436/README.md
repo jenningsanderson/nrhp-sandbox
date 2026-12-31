@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3
   - 3.5
-footprint_problem: rear brick addition inside footprint rectangle, not separately modelled; fenestration
-  rhythm inferred, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.65463856666666

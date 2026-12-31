@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 2.0
-footprint_problem: assumptive nearest 6m (score 33.8); merged footprint includes ell/barn mass, modelled
-  as house block
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.5316810263158

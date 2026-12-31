@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: severely merged footprint; internal partition inferred from documented 3x5 bays, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.503613825

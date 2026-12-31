@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: matched score>=34, 1.7m; ell/shed merged in outline
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.110042025

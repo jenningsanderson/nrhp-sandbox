@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3
   - 3
-footprint_problem: footprint includes rear opera-house mass; modelled as single 4-story block with arch
-  frontispiece
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.501944225

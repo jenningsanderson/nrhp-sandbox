@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2
-footprint_problem: assumptive-flagged reassignment (score 17.0, 23m); plan steps modelled, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.50606499999999

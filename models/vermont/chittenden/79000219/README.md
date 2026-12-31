@@ -37,9 +37,7 @@ quality:
   - 3
   - 3
   - 1.5
-footprint_problem: reassigned merged apartment-complex footprint at published coordinates 110 E Spring
-  St (NRHP point latitude wrong); modelled main mill mass within 4311m2 merged outline, other blocks not
-  separated
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.1817031875

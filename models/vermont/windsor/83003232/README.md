@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: complex footprint; duplex principal + Cape sub-block modelled, barn simplified, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.51510634545456

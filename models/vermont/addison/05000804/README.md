@@ -39,7 +39,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: weak match reassessed; footprint rectangle merges store, addition and porch
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.208666575

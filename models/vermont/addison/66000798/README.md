@@ -38,8 +38,7 @@ quality:
   - 2.5
   - 3.5
   - 2
-footprint_problem: merged/oversize campus footprint 550m2; house masses modelled inside, internal partition
-  inferred
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.1739935388889

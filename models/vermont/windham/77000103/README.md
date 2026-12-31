@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: 'reassigned by size/form: top candidate is Brattleboro Food Co-Op (2109m2); chosen
-  538m2 stone-school footprint 14m south, merged rear mass in outline'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.55761871666667

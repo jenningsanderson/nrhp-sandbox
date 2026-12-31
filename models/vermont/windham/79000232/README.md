@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: named footprint; stair porches inside outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.48619413333334

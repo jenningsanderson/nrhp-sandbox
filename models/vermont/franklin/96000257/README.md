@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 3.0
-footprint_problem: merged main/wing/entry footprint; tower simplified
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

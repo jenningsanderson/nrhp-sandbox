@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: footprint is Laurel Hall; mausoleum/conservatory/caretaker cottage separate, not modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.87957119166667

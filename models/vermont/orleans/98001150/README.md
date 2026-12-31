@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'reassigned: nearest unnamed 3c9bfdca is neighbour/fragment; chosen named footprint
-  area257m2 matches 45x40ft main + 35x28ft ell'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.13408461666667

@@ -35,8 +35,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: named point-in but school split into c413+1f10 footprints; modelled main fragment mass,
-  full 94x66ft block extends into adjacent footprint
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.2149583375

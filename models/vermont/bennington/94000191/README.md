@@ -41,7 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: none; attached barn excluded
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.12465995

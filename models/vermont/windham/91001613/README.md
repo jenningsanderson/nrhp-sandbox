@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.0
   - 3.5
-footprint_problem: assumptive nearest 28m, size matches 20.5x26.5ft + porch
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.4519819875

@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 4.0
   - 2.5
-footprint_problem: 'oversize: 17.3x10.3m ML rectangle exceeds documented two-room plan (rooms c.27x23.5ft
-  and 21x15ft); model rooted inside footprint at documented scale'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.3747143

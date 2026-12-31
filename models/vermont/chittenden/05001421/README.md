@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2
-footprint_problem: assumptive nearest named 'Clement House' 24m; merged main+tower+ells/additions in outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -73.20013487727273

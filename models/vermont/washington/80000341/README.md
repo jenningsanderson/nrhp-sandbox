@@ -38,8 +38,7 @@ quality:
   - 3.5
   - 2.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint 22.6x7.6m long-thin vs 4x4 bays; modelled full footprint with steeple at
-  centre, flagged
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -72.4874331

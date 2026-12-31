@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 1.5
-footprint_problem: severely merged footprint 2243m2 incl. inn additions; historic main block modelled
-  at south portion, additions as flat wings, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.47765721090909

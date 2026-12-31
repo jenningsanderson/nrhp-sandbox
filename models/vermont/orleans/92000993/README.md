@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'complex partial: footprint is store + rear/east additions (21x12.5m vs documented
-  store 30x49ft); barn/livery/hall are separate masses (2bd3ece5 candidate) and not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -71.98981839999999

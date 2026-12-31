@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.0
   - 2.5
-footprint_problem: named footprint includes entrance extension/woodshed; drum modelled round within outline,
-  shed mass approximated
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.604171332

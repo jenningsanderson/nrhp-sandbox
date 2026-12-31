@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: assumptive nearest 7m; L-plan/porch inside outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.56347974166667

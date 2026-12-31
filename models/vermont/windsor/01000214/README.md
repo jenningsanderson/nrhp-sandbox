@@ -39,8 +39,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: assumptive match (score 31.3); footprint excludes projecting tower, added per Section
-  7 and flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.54629912499999

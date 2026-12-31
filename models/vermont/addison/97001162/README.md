@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: 'complex: Old Chapel only; Starr/Painter Halls separate'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.17602955

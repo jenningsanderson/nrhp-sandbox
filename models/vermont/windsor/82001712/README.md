@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 2.5
   - 2
-footprint_problem: footprint merges house+wing+ell; sub-blocks modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.52603115833334

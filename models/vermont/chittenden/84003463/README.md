@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 2.5
-footprint_problem: assumptive named 'Huntington Public Library' 45m; footprint 422m2 merged/larger than
-  40x70ft church, modelled church mass+tower within outline
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.9879869375

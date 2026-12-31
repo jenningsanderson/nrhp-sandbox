@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: footprint merges main block + rear ell; both modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.020051025

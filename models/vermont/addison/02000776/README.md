@@ -39,7 +39,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: 'complex farm: house+ell modelled; English barn separate footprint not modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.208936

@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 2.5
-footprint_problem: assumptive nearest at published coordinates south side Nashville Rd; house split into
-  a22e+4c50 footprints, modelled main fragment, wings/studio partly in adjacent fragment
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.93266693333334

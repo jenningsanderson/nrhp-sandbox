@@ -41,7 +41,7 @@ quality:
   - 3.0
   - 2.5
   - 3.0
-footprint_problem: footprint merges main block and 1-story rear extension
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.19507415714286

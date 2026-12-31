@@ -40,7 +40,7 @@ quality:
   - 3.0
   - 3.0
   - 4.0
-footprint_problem: 'none: footprint 19.1x13.3m matches documented 62x42ft'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -71.90739454999999

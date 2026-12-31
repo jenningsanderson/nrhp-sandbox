@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: merged footprint, church partition inferred; weak/no score evidence, flagged for judge
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.4931826625

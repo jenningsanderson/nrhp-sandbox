@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: assumptive within farm polygon, substitute sources only; colours/bays inferred Georgian,
-  flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.3086836

@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 2.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: footprint 19.6x11m elongated vs cubical description; modelled full footprint, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.742769875

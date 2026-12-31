@@ -41,9 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: identity reassigned among Southern Vermont Arts Center buildings by documented overall
-  dimensions (48m long, 11.2m high); top candidate e62d53cf rejected as another campus building; east
-  pavilions not distinct in footprint
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.08051347058824

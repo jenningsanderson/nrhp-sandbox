@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3.5
   - 3
-footprint_problem: footprint simplifies bow fronts/courtyards; bows modelled as cylinders projecting,
-  flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.38925345

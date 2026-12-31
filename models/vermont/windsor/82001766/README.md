@@ -37,7 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: assumptive match (score 22.1); merged U-plan modelled as four sub-blocks, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.65090835437499

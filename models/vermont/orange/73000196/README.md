@@ -41,8 +41,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: merged/oversize outline 1084m2 vs documented 90x100ft=836m2, includes adjacent massing;
-  documented complex modelled inside, partition inferred
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.66554261538462

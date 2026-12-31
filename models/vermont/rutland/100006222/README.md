@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: 'reassigned: NRHP point ~160m east; chosen footprint inside NRHP polygon at published
-  coordinates; barn separate'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.81996486666667

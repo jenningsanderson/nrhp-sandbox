@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.0
   - 2.5
-footprint_problem: 'complex: brick house+ells modelled, frame house separate'
+footprint_problem: one-of-several
 sculpt: sculpt.py
 anchor:
   lon: -73.36184133888888

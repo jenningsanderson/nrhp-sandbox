@@ -40,7 +40,7 @@ quality:
   - 3
   - 3.5
   - 3.5
-footprint_problem: none for footprint; nomination PDF via VT SHPO substitute
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.10970855

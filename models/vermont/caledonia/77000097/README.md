@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: footprint merges main block + rear ell/woodshed additions; both modelled
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.21307841666668

@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: merged footprint includes main block, north wing and detached rear dwelling; modelled
-  as separate masses
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.196800475

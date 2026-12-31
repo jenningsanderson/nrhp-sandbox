@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: complex irregular footprint merges main/ell/porch; tower/gables simplified
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

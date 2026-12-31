@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 2.5
   - 2.0
-footprint_problem: 'merged/oversize: 1,194m2 footprint spans house + inn additions; model is historic
-  main section + 3-story wing + barn portion only, eastern additions not modelled'
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.027373225

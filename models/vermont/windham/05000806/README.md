@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 2.5
-footprint_problem: reassigned named footprint 'Grafton Public Library' (Butterfield House); NRHP point
-  ~200m north
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.60715371250001

@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: none major; Overture height 2.65m is ML under-read
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.41550888333333

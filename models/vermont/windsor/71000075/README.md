@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 3.5
-footprint_problem: nomination OCR description thin; form from photos+footprint, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.3856264

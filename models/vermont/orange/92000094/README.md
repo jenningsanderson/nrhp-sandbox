@@ -41,8 +41,7 @@ quality:
   - 3.0
   - 3.5
   - 2.5
-footprint_problem: merged outline 368m2 vs documented mill 212m2 includes dock/appendages; documented
-  mill modelled inside; duplicate GERS claim with covered bridge resolved to mill
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.49141919

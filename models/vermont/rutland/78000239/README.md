@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: cruciform + semicircular wing approximated within footprint; rear addition included
-  in outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.98105585666667

@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 3.5
-footprint_problem: footprint includes ell; main block/ell partition approximate
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.81971974285715

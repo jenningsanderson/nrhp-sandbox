@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: 'complex: merged mansion footprint incl. veranda/wings; interior court/secondary wings
-  simplified, main masses modelled'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -71.962719595

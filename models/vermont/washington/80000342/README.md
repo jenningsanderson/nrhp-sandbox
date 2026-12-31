@@ -39,7 +39,7 @@ quality:
   - 3.0
   - 3.0
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: weak score but plan/distance converge, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.5268792625

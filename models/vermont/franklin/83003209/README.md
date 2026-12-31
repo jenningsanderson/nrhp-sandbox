@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 3.0
-footprint_problem: merged main/ell/north wing footprint; three masses modelled
+footprint_problem: too-big
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 1.5
-footprint_problem: point error; footprint merges church + chancel, tower at front edge
+footprint_problem: too-big
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

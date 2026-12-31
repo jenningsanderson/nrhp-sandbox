@@ -39,7 +39,7 @@ quality:
   - 2.5
   - 2.5
   - 2
-footprint_problem: assumptive match (score 33.9); tower position inferred at roof valley, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.69656653333332

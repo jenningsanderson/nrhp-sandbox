@@ -37,8 +37,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: 'merged footprint: roundhouse diameter inferred from footprint width; adjacent sheds
-  simplified'
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.50510508571429

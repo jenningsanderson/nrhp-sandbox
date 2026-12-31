@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: named footprint includes long 1987 rear addition; modelled as main block + rear ell
-  mass
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -73.20664347499999

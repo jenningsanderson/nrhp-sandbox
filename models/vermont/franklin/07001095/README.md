@@ -39,8 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3
-footprint_problem: 'merged: footprint includes front projection/attached one-story store; main block +
-  projection modelled'
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

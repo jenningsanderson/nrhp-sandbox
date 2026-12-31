@@ -40,8 +40,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: footprint merges main block, ell and additions; Soper-Hard Cape across River Rd not
-  modelled
+footprint_problem: too-small
 sculpt: sculpt.py
 anchor:
   lon: -73.08161403125

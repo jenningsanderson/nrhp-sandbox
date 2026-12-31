@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 2.5
-footprint_problem: 'undersize/simplified: footprint narrower/shorter than documented 30x70ft overall;
-  tower/sacristy at edges'
+footprint_problem: too-small
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

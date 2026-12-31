@@ -37,7 +37,7 @@ quality:
   - 3
   - 3
   - 2
-footprint_problem: footprint merges inn+ell+porch; porch modelled projecting, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.716610958

@@ -37,8 +37,7 @@ quality:
   - 3
   - 3
   - 3
-footprint_problem: merged main block + additions/porch zone; modelled as main, west addition and east
-  one-story addition
+footprint_problem: none
 materials_note: NPS nomination Text/Photos PDFs in cache-franklin; placeholders labelled in README where
   applicable
 sculpt: sculpt.py

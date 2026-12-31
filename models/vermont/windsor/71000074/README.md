@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 2
-footprint_problem: assumptive-flagged reassignment but name+coords exact; footprint 8.8x8.2m vs documented
-  7.6x6.1m, flagged
+footprint_problem: unsure-match
 sculpt: sculpt.py
 anchor:
   lon: -72.447857825

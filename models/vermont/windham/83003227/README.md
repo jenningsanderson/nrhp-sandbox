@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 3.5
-footprint_problem: none; footprint includes front/rear additions
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.814199545

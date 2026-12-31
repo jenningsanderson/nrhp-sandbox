@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 3
-footprint_problem: merged/complex footprint (91x54m bounding) includes wings/ell and later appendages;
-  main shed modelled at documented 290ft length inside footprint, wings/ell as sub-blocks
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.521111905

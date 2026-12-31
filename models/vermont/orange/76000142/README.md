@@ -41,8 +41,7 @@ quality:
   judge_agent: null
   review_status: independent judge (did not sculpt) + fix + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: merged/oversize ML outline 454m2 vs documented ~230m2; documented school modelled inside
-  outline, offset inferred
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.0450381375

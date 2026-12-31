@@ -37,7 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: footprint merges armory+office wing+tower; modelled as sub-blocks
+footprint_problem: too-big
 sculpt: sculpt.py
 anchor:
   lon: -72.38954638

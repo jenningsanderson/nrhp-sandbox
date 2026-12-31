@@ -37,7 +37,7 @@ quality:
   - 3.0
   - 3.5
   - 2.0
-footprint_problem: ell/garage merged in footprint; detached barn separate
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.98576267391304

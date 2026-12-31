@@ -37,8 +37,7 @@ quality:
   - 3
   - 3.5
   - 2.5
-footprint_problem: reassigned named 'Grasse Mount' 101m from offset point; top candidate 396 Main rejected;
-  service wing merged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.20302679666666

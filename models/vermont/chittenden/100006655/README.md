@@ -37,8 +37,7 @@ quality:
   - 2.5
   - 3
   - 3
-footprint_problem: none; named point-in footprint, U-plan courtyard inside outline bounds approximated
-  as main mass
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.19450672560001

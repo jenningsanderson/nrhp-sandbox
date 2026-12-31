@@ -37,7 +37,7 @@ quality:
   - 3.5
   - 3
   - 3
-footprint_problem: footprint excludes shed/belfry projection, modelled per Section 7, flagged
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.59412285

@@ -31,7 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 4.0
-footprint_problem: none; cemetery not in footprint
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.0143644

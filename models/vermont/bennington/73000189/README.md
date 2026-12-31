@@ -39,8 +39,7 @@ quality:
   - 3.0
   - 3.0
   - 3.0
-footprint_problem: top candidate rejected as a house north of the tracks; named 'North Bennington Depot'
-  footprint reassigned 208m south of NRHP point
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -73.242119875

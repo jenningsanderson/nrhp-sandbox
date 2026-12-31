@@ -39,7 +39,7 @@ quality:
   - 3.5
   - 3.5
   - 3.0
-footprint_problem: 1996 wings/deck inside footprint outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -72.9328903
