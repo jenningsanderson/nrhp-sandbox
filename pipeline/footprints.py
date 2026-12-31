@@ -12,10 +12,21 @@ A script lists its footprints itself, so it needs nothing but this repository:
 `version` is Overture's own counter, which goes up when a building changes.
 The shared builders ask this module for the outline instead of a file.
 """
-import math
+import ast, math, re
 
 _footprints = []
 _name = None
+
+
+def declared(source):
+    """The FOOTPRINTS list in a script's source, without running it. None if it has none."""
+    start = re.search(r"^FOOTPRINTS\s*=\s*(?=\[)", source, re.M)
+    if not start: return None
+    rest = source[start.end():]
+    for end in re.finditer(r"\][ \t]*(?:#.*)?$", rest, re.M):  # the list ends at the first line end where it parses
+        try: return ast.literal_eval(rest[:end.start() + 1])
+        except SyntaxError: pass
+    return None
 
 
 def use(footprints, name=None):

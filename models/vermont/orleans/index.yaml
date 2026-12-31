@@ -1,0 +1,4598 @@
+schema: nrhp-county-index/v1
+state: vermont
+county: Orleans
+countySlug: orleans
+overtureRelease: 2026-12-16.0
+censusSource: 'NPS NRHP GIS via coordinator vt-matches.json 2026-12-30 (Orleans census 28: 22 buildings, 3 districts,
+  2 structures, 1 site); bounds = envelope of NRHP points + 1km (Fox Hall point is ~10km off, see its entry)'
+boundsEnvelopePlus1km:
+- -72.42792531921519
+- 44.53753437399515
+- -71.97701307078474
+- 45.014820028004955
+counts:
+  entries: 28
+  finished: 4
+  held: 16
+  queued: 0
+  unmatched: 8
+  publishableRefs: 4
+models:
+  b343e168-1e20-4657-98da-da7cc51351a9:
+    gersId: b343e168-1e20-4657-98da-da7cc51351a9
+    nrhpRefs:
+    - '00000062'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Veranda half-wall/lattice
+      render near-black (accent) against the light shingled half-wall in photos 1/7, so the unifying front feature
+      reads as a dark band; side/rear elevations remain comparatively sparse with large blank wall planes, the 10-bay
+      garage is unmodelled, and identity remains assumptive-nearest. Dense regular front fenestration, polygonal
+      bay and fenestrated rear annexes fix the stage-3 sparsity with no window-rhythm regression.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 00000062/candidate.gltf
+    modelPath: models/vermont/orleans/00000062/candidate.gltf
+    bytes: 203135
+    sha256: 355f898fea3d7672edf93266b29c76c59d1b49a46b9001eb8e62722b4b0fc605
+    web:
+    - ref: '00000062'
+      name: Lakeview Inn
+      city: Greensboro
+      county: Orleans
+      address: 295 Breezy Ave.
+      lon: -72.2980247625
+      lat: 44.57187585
+      gers: b343e168-1e20-4657-98da-da7cc51351a9
+      eave: 6.8
+      total: 10.2
+    anchor:
+      lon: -72.2980247625
+      lat: 44.57187585
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000001e6d1cb1161352c08eb27e333149464068bbf891111352c0950b957f2d4946407469b235111352c03c4aca822e494640b06df6ac101352c0a1fbcd1f2e4946402d8fda69101352c0dc9db5db2e494640aac42bff101352c0dc27ec472f494640bc49c274101352c00ba650cc30494640ea20af07131352c045b8c9a83249464062e41bc0111352c0a36cdb4136494640684293c4121352c0de0ec3fd3649464068e66e7c121352c0fb69edc7374946403140a209141352c0d15ad1e63849464090453fbf141352c0c099f3e736494640ea036e82141352c085af54bc3649464007ec6af2141352c014cc988235494640ae16331d151352c0977ca2a1354946401e6d1cb1161352c08eb27e3331494640
+      bbox:
+      - -72.29826
+      - 44.571701
+      - -72.2978768
+      - 44.572049
+    footprintProblem: unsure-match
+    footprintMismatch: "complex: footprint merges 1872 core, south ell, c.1887 2.5-story addition, rear annexes and veranda; 10-bay garage is a separate footprint and not modelled"
+    metadata:
+      nrhp:
+        ref: '00000062'
+        name: Lakeview Inn
+        resourceType: building
+        address: 295 Breezy Ave.
+        city: Greensboro
+        county: Orleans
+        state: VERMONT
+        certDate: 2000-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -72.29814470899998
+        - 44.57169148400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000062.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000062.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000062
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive-nearest (score 32, 8.0m, rambling L footprint matches inn complex; no name on footprint)
+        chosen:
+          gers: b343e168-1e20-4657-98da-da7cc51351a9
+          version: 1
+          score: 32.0
+          distM: 8.0
+          areaM2: 561.0
+          height: 9.2
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id002
+          - dist 8.0m
+          centroid:
+          - -72.2980248
+          - 44.5718758
+        topCandidates:
+        - gers: b343e168-1e20-4657-98da-da7cc51351a9
+          version: 1
+          score: 32.0
+          distM: 8.0
+          areaM2: 561.0
+          height: 9.2
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid:
+          - -72.2980248
+          - 44.5718758
+        - gers: a6e452d3-b8aa-4b2a-b9f4-1a30b13fc22c
+          version: 1
+          score: 28.0
+          distM: 12.0
+          areaM2: 48.5
+          height: 4.8
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 12.0m
+          centroid:
+          - -72.2981957
+          - 44.5715551
+        - gers: 715c4de6-fdf1-4794-86d1-2186047226ee
+          version: 1
+          score: 2.5
+          distM: 37.5
+          areaM2: 305.4
+          height: 7.6
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2983751
+          - 44.5713026
+        - gers: b4ccea0e-6026-4f12-8bc3-b99bf7e17246
+          version: 1
+          score: 0.0
+          distM: 254.9
+          areaM2: 817.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.2983462
+          - 44.5691385
+        - gers: 78ced0ce-d45f-4bfb-b48b-009d7fe734a9
+          version: 1
+          score: 0.0
+          distM: 251.1
+          areaM2: 817.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.2989741
+          - 44.5692861
+        decision: 'Chosen b343e168 score32 dist8.0m area561: L-shaped rambling footprint is the inn; rejected a6e452d3
+          (48.5m2, 12m) as outbuilding/garage fragment and 715c4de6 (37.5m) as neighbour.'
+        footprintProblem: 'complex: footprint merges 1872 core, south ell, c.1887 2.5-story addition, rear annexes
+          and veranda; 10-bay garage is a separate footprint and not modelled'
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 3.0
+        largestDiscrepancy: Veranda half-wall/lattice render near-black (accent) against the light shingled half-wall
+          in photos 1/7, so the unifying front feature reads as a dark band; side/rear elevations remain comparatively
+          sparse with large blank wall planes, the 10-bay garage is unmodelled, and identity remains assumptive-nearest.
+          Dense regular front fenestration, polygonal bay and fenestrated rear annexes fix the stage-3 sparsity
+          with no window-rhythm regression.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: b343e168-1e20-4657-98da-da7cc51351a9
+      version: 1
+  1d17c4a1-5020-4c84-b920-2322073ea138:
+    gersId: 1d17c4a1-5020-4c84-b920-2322073ea138
+    nrhpRefs:
+    - 00000831
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Recessed east porch is
+      now flush, but its screens are solid near-black bands above the apron, reading as dark glass rather than the
+      screened porch with half-height posts in photos 1/3 and hiding the porch-back sash/doors; south facade carries
+      three full bays on all four stories although Sec.7 shows only the upper three stories there with the right
+      bay being the porch front, and west/north rhythms are regularized beyond the evidence.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 00000831/candidate.gltf
+    modelPath: models/vermont/orleans/00000831/candidate.gltf
+    bytes: 270007
+    sha256: 5a9a7096513249ddb8941ebc97fffd62c822a9a63bdb351e8f906435a22b4637
+    web:
+    - ref: 00000831
+      name: House at 68 Highland Avenue
+      city: Newport
+      county: Orleans
+      address: 68 Highland Ave.
+      lon: -72.221303175
+      lat: 44.932621675
+      gers: 1d17c4a1-5020-4c84-b920-2322073ea138
+      eave: 12.2
+      total: 12.9
+    anchor:
+      lon: -72.221303175
+      lat: 44.932621675
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000babc395c2b0e52c0bd0c10165f774640205d6c5a290e52c0116dc7d45d7746404b83914d280e52c07bfda435617746401a83f34e2a0e52c092dd167662774640babc395c2b0e52c0bd0c10165f774640
+      bbox:
+      - -72.2213965
+      - 44.932551
+      - -72.2212099
+      - 44.9326923
+    footprintProblem: none
+    metadata:
+      nrhp:
+        ref: 00000831
+        name: House at 68 Highland Avenue
+        resourceType: building
+        address: 68 Highland Ave.
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 2000-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.22119131799997
+        - 44.93272044100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000831.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000831.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000831
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name-sim 1.00, 7.3m)
+        chosen:
+          gers: 1d17c4a1-5020-4c84-b920-2322073ea138
+          version: 2
+          score: 57.7
+          distM: 7.3
+          areaM2: 132.3
+          height: 4.858565330505371
+          name: House at 68 Highland Avenue
+          sources: &id003
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id004
+          - dist 7.3m
+          - name-sim 1.00 'House at 68 Highland Avenue'
+          centroid:
+          - -72.2213032
+          - 44.9326217
+        topCandidates:
+        - gers: 1d17c4a1-5020-4c84-b920-2322073ea138
+          version: 2
+          score: 57.7
+          distM: 7.3
+          areaM2: 132.3
+          height: 4.858565330505371
+          name: House at 68 Highland Avenue
+          sources: *id003
+          evidence: *id004
+          centroid:
+          - -72.2213032
+          - 44.9326217
+        - gers: 04ec9b26-b1e9-4968-859b-b955da9c59ee
+          version: 1
+          score: 13.7
+          distM: 26.3
+          areaM2: 123.2
+          height: 9.0
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2215685
+          - 44.9327316
+        - gers: 03e191ef-e6f0-49ad-91c7-31f5cccf7019
+          version: 1
+          score: 2.5
+          distM: 37.5
+          areaM2: 91.5
+          height: 4.9
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2216815
+          - 44.9329608
+        - gers: 4cfbc174-091f-4087-bdaf-2a7bb00b4d7f
+          version: 1
+          score: 0.0
+          distM: 286.3
+          areaM2: 390.6
+          height: 8.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2219856
+          - 44.9300491
+        - gers: 13c842ba-c9c6-46fa-b655-4907a4126f30
+          version: 1
+          score: 0.0
+          distM: 260.9
+          areaM2: 189.7
+          height: 4.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2206518
+          - 44.9303329
+        decision: Chosen 1d17c4a1 score57.7 name-sim 1.00 dist7.3m, 12.5x10.6m rectangle = 3x3-bay block; neighbours
+          rejected by name/distance.
+        footprintProblem: none
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 4.0
+        largestDiscrepancy: Recessed east porch is now flush, but its screens are solid near-black bands above the
+          apron, reading as dark glass rather than the screened porch with half-height posts in photos 1/3 and hiding
+          the porch-back sash/doors; south facade carries three full bays on all four stories although Sec.7 shows
+          only the upper three stories there with the right bay being the porch front, and west/north rhythms are
+          regularized beyond the evidence.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 1d17c4a1-5020-4c84-b920-2322073ea138
+      version: 2
+  63893fe7-483d-4a44-b200-65d4a695322d:
+    gersId: 63893fe7-483d-4a44-b200-65d4a695322d
+    nrhpRefs:
+    - '01000732'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Two-pitch mansard is correct
+      in intent but renders as a jumbled silhouette with cream triangular patches and crowded dormers on the side
+      slopes (az0/270), a detail regression from the clean stage-3 hip even though the section is now mansard-like;
+      front bays/pavilion are much improved, but rear-wing ground-floor fenestration is still incomplete on the
+      south face and porch is a flat slab vs the low mansard porch roof in photo 3.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 01000732/candidate.gltf
+    modelPath: models/vermont/orleans/01000732/candidate.gltf
+    bytes: 160217
+    sha256: 3f6ff0046e803ad27df308fd7fab02ee933589b281242fddb4cf9dbac4d27333
+    web:
+    - ref: '01000732'
+      name: Dickerman, Jerry E., House
+      city: Newport
+      county: Orleans
+      address: 36 Field Ave.
+      lon: -72.21000537
+      lat: 44.93605754
+      gers: 63893fe7-483d-4a44-b200-65d4a695322d
+      eave: 7.2
+      total: 10.6
+    anchor:
+      lon: -72.21000537
+      lat: 44.93605754
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000d25048d7710d52c0e89f85a9d27746407259e086730d52c0c4b5357dd177464090190346720d52c07f43f2dfcd77464049fdab7d700d52c04325091dcf77464079985187700d52c072d7b738cf77464014048f6f6f0d52c0bfb67efacf774640cd542d8e6f0d52c0368bbc51d07746401bf5108d6e0d52c00cf26904d17746403e833c716f0d52c07069eb96d3774640312b6fa2710d52c0ac2bb011d2774640d25048d7710d52c0e89f85a9d2774640
+      bbox:
+      - -72.2101762
+      - 44.9359703
+      - -72.2098725
+      - 44.9361447
+    footprintProblem: none
+    metadata:
+      nrhp:
+        ref: '01000732'
+        name: Dickerman, Jerry E., House
+        resourceType: building
+        address: 36 Field Ave.
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 2001-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.21012683199996
+        - 44.93614135000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000732.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000732.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000732
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name match, 4.3m; nearer unnamed candidate rejected)
+        chosen:
+          gers: 63893fe7-483d-4a44-b200-65d4a695322d
+          version: 2
+          score: 27.7
+          distM: 12.3
+          areaM2: 246.5
+          height: 5.798919677734375
+          name: Jerry E. Dickerman House
+          sources: &id023
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id024
+          - dist 12.3m
+          centroid:
+          - -72.2100054
+          - 44.9360575
+        topCandidates:
+        - gers: 63893fe7-483d-4a44-b200-65d4a695322d
+          version: 2
+          score: 52.0
+          distM: 4.3
+          areaM2: 246.5
+          height: 5.798919677734375
+          name: Jerry E. Dickerman House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 4.3m
+          - name-sim 0.65 'Jerry E. Dickerman House'
+          centroid:
+          - -72.2100054
+          - 44.9360575
+        - gers: 9ba52f5d-9f7a-4e74-a520-8a367efd89f4
+          version: 1
+          score: 36.5
+          distM: 3.5
+          areaM2: 196.2
+          height: 9.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 3.5m
+          centroid:
+          - -72.210219
+          - 44.9362232
+        - gers: 4c879adb-f4f6-4725-a05a-410e8c1deb58
+          version: 1
+          score: 27.8
+          distM: 12.2
+          areaM2: 138.2
+          height: 7.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 12.2m
+          centroid:
+          - -72.2099638
+          - 44.9362811
+        - gers: 9df6e279-2eec-4f15-bbd3-ab2d76341e0a
+          version: 1
+          score: 25.4
+          distM: 14.6
+          areaM2: 163.7
+          height: 9.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 14.6m
+          centroid:
+          - -72.2104166
+          - 44.9361312
+        - gers: 609de45c-26e1-471c-ae47-82367c04ca8e
+          version: 1
+          score: 17.7
+          distM: 22.3
+          areaM2: 325.8
+          height: 11.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 22.3m
+          centroid:
+          - -72.2099956
+          - 44.9358325
+        decision: Chosen 63893fe7 score52 name Jerry E. Dickerman House dist4.3m; rejected nearer 9ba52f5d (3.5m,
+          unnamed rectangle) as neighbouring tenement and 609de45c as Goodrich-side block.
+        footprintProblem: none
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 3.5
+        largestDiscrepancy: Two-pitch mansard is correct in intent but renders as a jumbled silhouette with cream
+          triangular patches and crowded dormers on the side slopes (az0/270), a detail regression from the clean
+          stage-3 hip even though the section is now mansard-like; front bays/pavilion are much improved, but rear-wing
+          ground-floor fenestration is still incomplete on the south face and porch is a flat slab vs the low mansard
+          porch roof in photo 3.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 63893fe7-483d-4a44-b200-65d4a695322d
+      version: 2
+  8e2a5448-e7d4-433b-aafc-a04dc57c30f8:
+    gersId: 8e2a5448-e7d4-433b-aafc-a04dc57c30f8
+    nrhpRefs:
+    - 01000825
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.5, verdict HELD); ships with quality noted; Oversize ML footprint
+      still caps the verdict: model is rooted at documented 7.2 m width inside a 17.3x10.3 m rectangle. Stage 5
+      also removes the documented 1947 north door and substitutes three irregular north windows (Sec.7: north door,
+      one remaining 6/6, basement lights), the south-left sash does not render, and the belfry lacks finial/brackets
+      with a solid dark bell box.'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 01000825/candidate.gltf
+    modelPath: models/vermont/orleans/01000825/candidate.gltf
+    bytes: 126822
+    sha256: c8fa128481d3a344df8aebe6b9395884a493ccddf11b81265fc74e4d6c86b190
+    web:
+    - ref: 01000825
+      name: District Number Four School
+      city: Craftsbury
+      county: Orleans
+      address: 116 N. Craftsbury Rd.
+      lon: -72.3747143
+      lat: 44.6375191
+      gers: 8e2a5448-e7d4-433b-aafc-a04dc57c30f8
+      eave: 4.4
+      total: 10.0
+    anchor:
+      lon: -72.3747143
+      lat: 44.6375191
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000095f4ebffa1752c0dfddca129d5146403d52335afd1752c09a99999999514640f08c11e4fb1752c06b35da6097514640bc992c49f91752c0b1790bda9a514640095f4ebffa1752c0dfddca129d514640
+      bbox:
+      - -72.3748384
+      - 44.6374322
+      - -72.3745902
+      - 44.637606
+    footprintProblem: too-big
+    footprintMismatch: "oversize: 17.3x10.3m ML rectangle exceeds documented two-room plan (rooms c.27x23.5ft and 21x15ft); model rooted inside footprint at documented scale"
+    metadata:
+      nrhp:
+        ref: 01000825
+        name: District Number Four School
+        resourceType: building
+        address: 116 N. Craftsbury Rd.
+        city: Craftsbury
+        county: Orleans
+        state: VERMONT
+        certDate: 2001-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.37489092099997
+        - 44.63775846500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000825.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000825.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000825
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name-sim 1.00, 23.8m)
+        chosen:
+          gers: 8e2a5448-e7d4-433b-aafc-a04dc57c30f8
+          version: 1
+          score: 41.2
+          distM: 23.8
+          areaM2: 178.5
+          height: 11.4
+          name: District Number Four School
+          sources: &id005
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id006
+          - dist 23.8m
+          - name-sim 1.00 'District Number Four School'
+          centroid:
+          - -72.3747143
+          - 44.6375191
+        topCandidates:
+        - gers: 8e2a5448-e7d4-433b-aafc-a04dc57c30f8
+          version: 1
+          score: 41.2
+          distM: 23.8
+          areaM2: 178.5
+          height: 11.4
+          name: District Number Four School
+          sources: *id005
+          evidence: *id006
+          centroid:
+          - -72.3747143
+          - 44.6375191
+        - gers: a7692f08-0ef6-4c90-b05a-232aa3daf506
+          version: 1
+          score: 0.0
+          distM: 286.1
+          areaM2: 126.3
+          height: 10.6
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3730322
+          - 44.6354989
+        - gers: 42923ba8-7fea-4148-b977-19caa3f76532
+          version: 1
+          score: 0.0
+          distM: 245.3
+          areaM2: 45.1
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3748006
+          - 44.6355088
+        - gers: 90068ec1-03ed-4842-a29b-743e133c23e7
+          version: 1
+          score: 0.0
+          distM: 237.6
+          areaM2: 159.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.3750002
+          - 44.6355473
+        - gers: 814d9057-6c06-4f60-9bd6-fc434ca79512
+          version: 1
+          score: 0.0
+          distM: 259.7
+          areaM2: 54.6
+          height: 6.3
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3735461
+          - 44.63559
+        decision: Chosen 8e2a5448 score41.2 name-sim 1.00 dist23.8m; all other candidates >237m away.
+        footprintProblem: 'oversize: 17.3x10.3m ML rectangle exceeds documented two-room plan (rooms c.27x23.5ft
+          and 21x15ft); model rooted inside footprint at documented scale'
+      review:
+        verdict: HELD
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 4.0
+          footprint_fit: 2.5
+        largestDiscrepancy: 'Oversize ML footprint still caps the verdict: model is rooted at documented 7.2 m width
+          inside a 17.3x10.3 m rectangle. Stage 5 also removes the documented 1947 north door and substitutes three
+          irregular north windows (Sec.7: north door, one remaining 6/6, basement lights), the south-left sash does
+          not render, and the belfry lacks finial/brackets with a solid dark bell box.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 8e2a5448-e7d4-433b-aafc-a04dc57c30f8
+      version: 1
+  a40db55e-e6be-448b-8a8d-1a67ca1474e3:
+    gersId: a40db55e-e6be-448b-8a8d-1a67ca1474e3
+    nrhpRefs:
+    - '02000663'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 02000663/candidate.gltf
+    modelPath: models/vermont/orleans/02000663/candidate.gltf
+    bytes: 358169
+    sha256: 6f287bc44df807029742d0ad65cb1a7f902d55a2b8c81b8f403102ccbee77186
+    web:
+    - ref: '02000663'
+      name: King Block
+      city: Barton
+      county: Orleans
+      address: 117 High St.
+      lon: -72.1769363
+      lat: 44.749444275
+      gers: a40db55e-e6be-448b-8a8d-1a67ca1474e3
+      eave: 9.8
+      total: 12.4
+    anchor:
+      lon: -72.1769363
+      lat: 44.749444275
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004c930843530b52c0eff32911f25f4640c8ab1853550b52c07f86376bf05f464088693a96520b52c0eef8e582e95f46400c512a86500b52c0f325af29eb5f46404c930843530b52c0eff32911f25f4640
+      bbox:
+      - -72.1770828
+      - 44.7493137
+      - -72.1767898
+      - 44.7495748
+    footprintProblem: none
+    metadata:
+      nrhp:
+        ref: '02000663'
+        name: King Block
+        resourceType: building
+        address: 117 High St.
+        city: Barton
+        county: Orleans
+        state: VERMONT
+        certDate: 2002-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.17678280999996
+        - 44.74920393800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000663.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000663.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000663
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name-sim 1.00, 15.8m)
+        chosen:
+          gers: a40db55e-e6be-448b-8a8d-1a67ca1474e3
+          version: 1
+          score: 49.2
+          distM: 15.8
+          areaM2: 307.7
+          height: 11.0
+          name: King Block
+          sources: &id007
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id008
+          - dist 15.8m
+          - name-sim 1.00 'King Block'
+          centroid:
+          - -72.1769363
+          - 44.7494443
+        topCandidates:
+        - gers: a40db55e-e6be-448b-8a8d-1a67ca1474e3
+          version: 1
+          score: 49.2
+          distM: 15.8
+          areaM2: 307.7
+          height: 11.0
+          name: King Block
+          sources: *id007
+          evidence: *id008
+          centroid:
+          - -72.1769363
+          - 44.7494443
+        - gers: 97e0adeb-4664-4dcc-8b96-3e2f0590ddc9
+          version: 1
+          score: 16.6
+          distM: 23.4
+          areaM2: 129.1
+          height: 8.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 23.4m
+          centroid:
+          - -72.1763956
+          - 44.7492066
+        - gers: 9fd03621-8c83-4b2e-a92d-128f4a0b43cd
+          version: 1
+          score: 6.0
+          distM: 34.0
+          areaM2: 79.7
+          height: 6.5
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1762999
+          - 44.7492966
+        - gers: beaa5cc0-9c21-4888-bb6a-baa87209c3b0
+          version: 1
+          score: 0.0
+          distM: 293.2
+          areaM2: 127.0
+          height: 9.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1770798
+          - 44.7465136
+        - gers: 706633d4-564f-44f2-8eeb-a0a33abd0ca7
+          version: 1
+          score: 0.0
+          distM: 293.8
+          areaM2: 210.4
+          height: 11.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1758776
+          - 44.7465614
+        decision: Chosen a40db55e score49.2 name-sim 1.00 dist15.8m, 26.9x11.6m = 12x3-bay tenement; neighbours
+          rejected by name/size.
+        footprintProblem: none
+      review:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        largestDiscrepancy: East front reads as a full-height blank-basement wall with doors raised to 3.1 m and
+          upper windows in only every other of the 12 bays, instead of the two-story front elevation over the slope
+          in photo 1 with regular bay rhythm; rear wall behind the three porch levels is blank on the lower two
+          floors. Long block, southern gable + northern flat roof, four hooded stoops and full-length rear porches
+          otherwise match photos 1-3.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: a40db55e-e6be-448b-8a8d-1a67ca1474e3
+      version: 1
+  unmatched-05000949:
+    gersId: null
+    nrhpRefs:
+    - 05000949
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: Crystal Lake State Park; contributing park buildings not individually matched, never forced
+      into one footprint'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 05000949
+      name: Crystal Lake State Park
+      city: Barton
+      county: Orleans
+      address: 96 Bellwater Ave.
+      lon: -72.16822461165654
+      lat: 44.74991686453203
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'site: Crystal Lake State Park; contributing park buildings not individually matched, never
+      forced into one footprint'
+    metadata:
+      nrhp:
+        ref: 05000949
+        name: Crystal Lake State Park
+        resourceType: site
+        address: 96 Bellwater Ave.
+        city: Barton
+        county: Orleans
+        state: VERMONT
+        certDate: 2005-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.16822461165654
+        - 44.74991686453203
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000949.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000949.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000949
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier site
+        chosen: null
+        topCandidates:
+        - gers: 17917cdd-bf96-48ac-843b-db9b6bc214ad
+          version: 1
+          score: 30.0
+          distM: 93.1
+          areaM2: 129.8
+          height: 5.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.169306
+          - 44.749483
+        - gers: b93e381e-ac6d-4838-95e3-c5de1ad57365
+          version: 1
+          score: 30.0
+          distM: 155.2
+          areaM2: 113.1
+          height: 6.3
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1662527
+          - 44.7503903
+        - gers: 79e41a6e-ed36-4076-ab27-751c3eed2e50
+          version: 4
+          score: 30.0
+          distM: 194.6
+          areaM2: 56.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1659412
+          - 44.7506691
+        - gers: cfe34559-6a87-49a2-bf8a-3287714d08ff
+          version: 1
+          score: 29.8
+          distM: 113.4
+          areaM2: 146.9
+          height: 6.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 0.99
+          centroid:
+          - -72.1667271
+          - 44.7501434
+        - gers: a6f1f007-b39d-48f7-8462-4dfae4787ac3
+          version: 1
+          score: 29.6
+          distM: 334.3
+          areaM2: 101.1
+          height: 7.3
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 0.99
+          centroid:
+          - -72.1722415
+          - 44.7489368
+        decision: 'site: Crystal Lake State Park; contributing park buildings not individually matched, never forced
+          into one footprint'
+        footprintProblem: 'site: Crystal Lake State Park; contributing park buildings not individually matched,
+          never forced into one footprint'
+      review: null
+  unmatched-06000898:
+    gersId: null
+    nrhpRefs:
+    - 06000898
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: Newport Downtown Historic District, 121 contributing buildings; district-contributing
+      models later, not forced into one footprint'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 06000898
+      name: Newport Downtown Historic District
+      city: Newport
+      county: Orleans
+      address: Main, Coventry, Central, Secon, Summer, Third, School, Bayview, Eastern, Field, Seymour, Fyfe
+      lon: -72.20937596433608
+      lat: 44.93749116298044
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'district: Newport Downtown Historic District, 121 contributing buildings; district-contributing
+      models later, not forced into one footprint'
+    metadata:
+      nrhp:
+        ref: 06000898
+        name: Newport Downtown Historic District
+        resourceType: district
+        address: Main, Coventry, Central, Secon, Summer, Third, School, Bayview, Eastern, Field, Seymour, Fyfe
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 2006-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 121
+        point:
+        - -72.20937596433608
+        - 44.93749116298044
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000898.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000898.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000898
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f16d7e86-66f4-4cbb-acc1-bc56fba0ddcd
+          version: 1
+          score: 35.1
+          distM: 34.9
+          areaM2: 61.6
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.2089404
+          - 44.937319
+        - gers: 7bcce463-772c-427f-9631-71286e64177c
+          version: 1
+          score: 30.0
+          distM: 313.5
+          areaM2: 558.3
+          height: 10.1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.211319
+          - 44.9348641
+        - gers: a42260e9-7bc6-4a09-aa5f-0fa087087070
+          version: 1
+          score: 30.0
+          distM: 286.9
+          areaM2: 527.5
+          height: 17.8
+          name: Orleans County Courthouse and Jail Complex
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.2107449
+          - 44.9349936
+        - gers: 2484e438-3aca-471d-b4d6-202a3bff0584
+          version: 2
+          score: 30.0
+          distM: 250.8
+          areaM2: 502.1
+          height: 6.203005313873291
+          name: United States Courthouse, Post Office and Customs House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.2102941
+          - 44.9351831
+        - gers: 8b0447ba-a1a4-4bb9-9b43-3f75d9079031
+          version: 2
+          score: 30.0
+          distM: 248.5
+          areaM2: 192.1
+          height: 6.601008892059326
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.208872
+          - 44.9352121
+        decision: 'district: Newport Downtown Historic District, 121 contributing buildings; district-contributing
+          models later, not forced into one footprint'
+        footprintProblem: 'district: Newport Downtown Historic District, 121 contributing buildings; district-contributing
+          models later, not forced into one footprint'
+      review: null
+  013b90f8-b882-4cb8-8458-642a2d479b54:
+    gersId: 013b90f8-b882-4cb8-8458-642a2d479b54
+    nrhpRefs:
+    - '100012409'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted; Nomination Text/Photos
+      remain undigitized placeholder files in cache-orleans, so form is still inferred: storefront, porch, sign
+      band, five-bay sides and chimney are a regularized former-store type with no Sec.7/photo evidence; several
+      coded windows do not render (front right display/centre upper, side bays) and the porch roof now renders as
+      segmented triangular teeth, a small regression from stage 3.'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 100012409/candidate.gltf
+    modelPath: models/vermont/orleans/100012409/candidate.gltf
+    bytes: 132586
+    sha256: 689cfc9bf94f1b5b36868591037be82906f23a29f10cb86002d3ce713348c065
+    web:
+    - ref: '100012409'
+      name: John Woodruff Simpson Memorial Library
+      city: Craftsbury
+      county: Orleans
+      address: 1972 East Craftsbury Road
+      lon: -72.33811560000001
+      lat: 44.639771425
+      gers: 013b90f8-b882-4cb8-8458-642a2d479b54
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -72.33811560000001
+      lat: 44.639771425
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a2b37169a11552c0f6854666e4514640ed139beaa41552c00dd649c7e6514640996ec8f5a51552c09164b1a8e35146404e0e9f74a21552c010d48448e1514640a2b37169a11552c0f6854666e4514640
+      bbox:
+      - -72.3382544
+      - 44.6396876
+      - -72.3379768
+      - 44.6398553
+    footprintProblem: none
+    metadata:
+      nrhp:
+        ref: '100012409'
+        name: John Woodruff Simpson Memorial Library
+        resourceType: building
+        address: 1972 East Craftsbury Road
+        city: Craftsbury
+        county: Orleans
+        state: VERMONT
+        certDate: 2025-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -72.33812599999999
+        - 44.63975800000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012409.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012409.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012409
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (point-in-footprint, name-sim 1.00)
+        chosen:
+          gers: 013b90f8-b882-4cb8-8458-642a2d479b54
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 220.3
+          height: null
+          name: John Woodruff Simpson Memorial Library
+          sources: &id009
+          - OpenStreetMap
+          evidence: &id010
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'John Woodruff Simpson Memorial Library'
+          centroid:
+          - -72.3381156
+          - 44.6397714
+        topCandidates:
+        - gers: 013b90f8-b882-4cb8-8458-642a2d479b54
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 220.3
+          height: null
+          name: John Woodruff Simpson Memorial Library
+          sources: *id009
+          evidence: *id010
+          centroid:
+          - -72.3381156
+          - 44.6397714
+        - gers: 1a7f001d-1621-485a-ae74-e9cf2df3afdf
+          version: 1
+          score: 7.8
+          distM: 32.2
+          areaM2: 417.1
+          height: 8.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3386369
+          - 44.6398028
+        - gers: c1d5550a-a277-4949-af46-52517fc81346
+          version: 1
+          score: 0.0
+          distM: 151.0
+          areaM2: 110.2
+          height: 4.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3372562
+          - 44.6384911
+        - gers: 2bdaceb6-3d51-4641-a562-862ad13cf0c1
+          version: 1
+          score: 0.0
+          distM: 139.3
+          areaM2: 165.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.3362809
+          - 44.6394851
+        - gers: a47a849f-40f0-402f-88b0-644eb27ea4f6
+          version: 1
+          score: 0.0
+          distM: 98.1
+          areaM2: 115.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.3367976
+          - 44.639636
+        decision: Chosen 013b90f8 score115 point-in-footprint name-sim 1.00, 18.9x11.8m rectangle; neighbours >32m
+          rejected.
+        footprintProblem: none
+      review:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.0
+          openings_bays: 2.5
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 4.0
+        largestDiscrepancy: 'Nomination Text/Photos remain undigitized placeholder files in cache-orleans, so form
+          is still inferred: storefront, porch, sign band, five-bay sides and chimney are a regularized former-store
+          type with no Sec.7/photo evidence; several coded windows do not render (front right display/centre upper,
+          side bays) and the porch roof now renders as segmented triangular teeth, a small regression from stage
+          3.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 013b90f8-b882-4cb8-8458-642a2d479b54
+      version: 1
+  72777151-e41a-4d3f-a341-111d9cf4a905:
+    gersId: 72777151-e41a-4d3f-a341-111d9cf4a905
+    nrhpRefs:
+    - '11000516'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Front bays are now polygonal/canted
+      with picture window, but the pediment is a huge near-black accent triangle with only one pediment sash rendering,
+      cross-gable arms are deep full-height towers vs Sec.7 shallow one-bay projections, and side elevations are
+      densified to regular multi-bay rhythms contradicting Sec.7's explicitly sparse west/east fenestration (no
+      upper west windows beyond the cross-gable bay, east entry doors to porches).
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 11000516/candidate.gltf
+    modelPath: models/vermont/orleans/11000516/candidate.gltf
+    bytes: 123509
+    sha256: fe9cf198f4c6c5306542cef117014b8f13c852b9ff71205a2471028d6f7210d3
+    web:
+    - ref: '11000516'
+      name: White, Ai J., Duplex
+      city: Newport
+      county: Orleans
+      address: 543 Main St.
+      lon: -72.21266731666667
+      lat: 44.93438923333334
+      gers: 72777151-e41a-4d3f-a341-111d9cf4a905
+      eave: 7.0
+      total: 10.4
+    anchor:
+      lon: -72.21266731666667
+      lat: 44.93438923333334
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000db6e826f9a0d52c0b299e89898774640d41e40d09b0d52c0e5c814bd9d7746406eda311a9e0d52c0e02582829c774640bc7a15199d0d52c059c4b0c398774640cee8a27c9c0d52c07c9a931799774640bc38961c9c0d52c0d0cc38b297774640db6e826f9a0d52c0b299e89898774640
+      bbox:
+      - -72.2127748
+      - 44.9343169
+      - -72.212551
+      - 44.9345013
+    footprintProblem: none
+    footprintMismatch: "reassigned: NRHP point falls in unnamed neighbour e575339f; chosen named footprint 72777151 matches nomination address 343 Main St and cruciform plan"
+    metadata:
+      nrhp:
+        ref: '11000516'
+        name: White, Ai J., Duplex
+        resourceType: building
+        address: 543 Main St.
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 2011-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.21241346499994
+        - 44.934459838000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000516.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000516.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000516
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned-confident (named footprint; NRHP point/address 543 Main in neighbouring footprint,
+          nomination address 343 Main)
+        chosen:
+          gers: 72777151-e41a-4d3f-a341-111d9cf4a905
+          version: 2
+          score: 42.9
+          distM: 14.7
+          areaM2: 204.1
+          height: 4.908881187438965
+          name: Ai J. White Duplex
+          sources: &id011
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id012
+          - dist 14.7m
+          - name-sim 0.71 'Ai J. White Duplex'
+          centroid:
+          - -72.2126673
+          - 44.9343892
+        topCandidates:
+        - gers: e575339f-ffec-40ec-b350-a58e6092554f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 190.2
+          height: 7.3556060791015625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -72.2124015
+          - 44.9345214
+        - gers: 72777151-e41a-4d3f-a341-111d9cf4a905
+          version: 2
+          score: 42.9
+          distM: 14.7
+          areaM2: 204.1
+          height: 4.908881187438965
+          name: Ai J. White Duplex
+          sources: *id011
+          evidence: *id012
+          centroid:
+          - -72.2126673
+          - 44.9343892
+        - gers: 0ae8fe39-1d0f-4ab5-af76-84972dcb3725
+          version: 1
+          score: 24.6
+          distM: 15.4
+          areaM2: 147.9
+          height: 13.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 15.4m
+          centroid:
+          - -72.2121714
+          - 44.9346026
+        - gers: c1e9471b-5a55-465e-b6e8-9fcc5dd140d2
+          version: 1
+          score: 22.1
+          distM: 17.9
+          areaM2: 141.6
+          height: 13.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 17.9m
+          centroid:
+          - -72.2120961
+          - 44.9344727
+        - gers: 81bab201-71b0-4d59-b938-9d8165642039
+          version: 1
+          score: 19.1
+          distM: 20.9
+          areaM2: 99.9
+          height: 13.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -72.2122148
+          - 44.9342812
+        decision: Chosen 72777151 score42.9 name Ai J. White Duplex dist14.7m, L/cruciform footprint; rejected point-in
+          e575339f (score90) as adjacent tenement described in nomination (east/west apartment buildings).
+        footprintProblem: 'reassigned: NRHP point falls in unnamed neighbour e575339f; chosen named footprint 72777151
+          matches nomination address 343 Main St and cruciform plan'
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 3.5
+        largestDiscrepancy: Front bays are now polygonal/canted with picture window, but the pediment is a huge
+          near-black accent triangle with only one pediment sash rendering, cross-gable arms are deep full-height
+          towers vs Sec.7 shallow one-bay projections, and side elevations are densified to regular multi-bay rhythms
+          contradicting Sec.7's explicitly sparse west/east fenestration (no upper west windows beyond the cross-gable
+          bay, east entry doors to porches).
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 72777151-e41a-4d3f-a341-111d9cf4a905
+      version: 2
+  b21743c9-5772-460c-99f9-43cb1e5cb784:
+    gersId: b21743c9-5772-460c-99f9-43cb1e5cb784
+    nrhpRefs:
+    - '14000608'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 14000608/candidate.gltf
+    modelPath: models/vermont/orleans/14000608/candidate.gltf
+    bytes: 106462
+    sha256: b2d3e4702642f68f2eed2062b87f76765fd074431816ed4bc75e5732197770e9
+    web:
+    - ref: '14000608'
+      name: U.S. Inspection Station--Beebe Plain, Vermont
+      city: Derby
+      county: Orleans
+      address: 3136 Beebe Rd.
+      lon: -72.14095292500001
+      lat: 45.00565461666667
+      gers: b21743c9-5772-460c-99f9-43cb1e5cb784
+      eave: 4.6
+      total: 7.8
+    anchor:
+      lon: -72.14095292500001
+      lat: 45.00565461666667
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000004af89452060952c077966ab0ba8046401ae4897b070952c05f268a90ba8046401ae4897b070952c0a235f570b8804640fd2c3b69060952c0a235f570b8804640fd2c3b69060952c0d2490048b780464033463536050952c0ea8bce43b780464086449039050952c0543c8963b880464081e9b46e030952c03cfaba67b8804640164d6727030952c00ce6af90b98046409f19694e030952c0c461c499ba804640e0c03f00040952c071bf8ddeba80464056bd5708060952c00cb265f9ba8046404af89452060952c077966ab0ba804640
+      bbox:
+      - -72.1410817
+      - 45.0055928
+      - -72.1408175
+      - 45.005706
+    footprintProblem: none
+    footprintMismatch: "complex: footprint merges station and gabled porte-cochere; detached 2-bay garage east is a separate footprint (900f5e0f) and not modelled"
+    metadata:
+      nrhp:
+        ref: '14000608'
+        name: U.S. Inspection Station--Beebe Plain, Vermont
+        resourceType: building
+        address: 3136 Beebe Rd.
+        city: Derby
+        county: Orleans
+        state: VERMONT
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -72.14070717599998
+        - 45.00566958200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000608.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000608.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000608
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive-nearest (score 31.3, 8.7m; station+porte-cochere shape, garage is separate eastern
+          footprint)
+        chosen:
+          gers: b21743c9-5772-460c-99f9-43cb1e5cb784
+          version: 1
+          score: 31.3
+          distM: 8.7
+          areaM2: 186.7
+          height: 6.6
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id014
+          - dist 8.7m
+          centroid:
+          - -72.1409529
+          - 45.0056546
+        topCandidates:
+        - gers: 900f5e0f-3728-4883-ac27-6991881bcf0b
+          version: 1
+          score: 32.3
+          distM: 7.7
+          areaM2: 103.3
+          height: 6.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 7.7m
+          centroid:
+          - -72.140586
+          - 45.0055584
+        - gers: b21743c9-5772-460c-99f9-43cb1e5cb784
+          version: 1
+          score: 31.3
+          distM: 8.7
+          areaM2: 186.7
+          height: 6.6
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid:
+          - -72.1409529
+          - 45.0056546
+        - gers: e7e363be-75f8-467a-96bb-1530dca8e1c6
+          version: 1
+          score: 27.6
+          distM: 12.4
+          areaM2: 117.6
+          height: 6.5
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 12.4m
+          centroid:
+          - -72.1404663
+          - 45.0056508
+        - gers: 10892e4f-809e-42a4-9088-0c15f079eb6b
+          version: 1
+          score: 8.6
+          distM: 31.4
+          areaM2: 111.9
+          height: 7.7
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1408228
+          - 45.005345
+        - gers: 9b8ecfca-2933-4968-8d84-14b77a89f9cc
+          version: 5
+          score: 5.7
+          distM: 34.3
+          areaM2: 97.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.1409005
+          - 45.0059841
+        decision: Chosen b21743c9 score31.3 dist8.7m area186.7 (station block + east porte-cochere tongue); rejected
+          900f5e0f (32.3, 7.7m, 103m2 rectangle SE) as the detached garage and e7e363be as eastern neighbour.
+        footprintProblem: 'complex: footprint merges station and gabled porte-cochere; detached 2-bay garage east
+          is a separate footprint (900f5e0f) and not modelled'
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 4.0
+          features: 3.5
+          materials_color: 4.0
+          footprint_fit: 3.0
+        largestDiscrepancy: 'Stage-5 fixes land: rear dormer is now a 3-bay shed dormer (centre larger, ends smaller)
+          instead of the stage-3 gabled tower, porte-cochere shortened to 5.5 m one-lane on paneled square columns
+          with capitals, small upper 6/6 added flanking both end chimneys, rear rebuilt as documented 4 bays with
+          centre blank; no regression in front paired/single 6/6 rhythm or brick/white materials vs stage-3 render.
+          Remaining: dormer is still a deep boxy projection rather than eaveless clapboard dying into the slope,
+          lettering is a blank band, and side elevations carry a generic 3-window lower rhythm. Photos PDF not digitized,
+          judged on Section 7.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: b21743c9-5772-460c-99f9-43cb1e5cb784
+      version: 1
+  unmatched-14000609:
+    gersId: null
+    nrhpRefs:
+    - '14000609'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building extant (84 Main St, Derby Line) but no defensible footprint among candidates: nearest
+      are Derby Line Village Hall, First Universalist Parish and Irving station; unnamed efbfd92e is too small (193
+      m2) for the documented 7x3-bay 2-story station plus porte-cochere'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000609'
+      name: U.S. Inspection Station--Derby Line, Vermont
+      city: Derby
+      county: Orleans
+      address: 84 Main St.
+      lon: -72.10038131799996
+      lat: 45.00440894900004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'building extant (84 Main St, Derby Line) but no defensible footprint among candidates: nearest
+      are Derby Line Village Hall, First Universalist Parish and Irving station; unnamed efbfd92e is too small (193
+      m2) for the documented 7x3-bay 2-story station plus porte-cochere'
+    metadata:
+      nrhp:
+        ref: '14000609'
+        name: U.S. Inspection Station--Derby Line, Vermont
+        resourceType: building
+        address: 84 Main St.
+        city: Derby
+        county: Orleans
+        state: VERMONT
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -72.10038131799996
+        - 45.00440894900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000609.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000609.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000609
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 6b457257-0c11-4a70-a22d-278cef57b559
+          version: 1
+          score: 17.1
+          distM: 22.9
+          areaM2: 201.6
+          height: 9.8
+          name: Derby Line Village Hall
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -72.1007379
+          - 45.004558
+        - gers: d9627ff6-0da2-4f89-96c7-566ef9082bac
+          version: 3
+          score: 16.3
+          distM: 23.7
+          areaM2: 589.7
+          height: 9.3
+          name: First Universalist Parish of Derby Line
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 23.7m
+          centroid:
+          - -72.1009446
+          - 45.0043537
+        - gers: 68b75146-071d-41d4-8db1-539b12ab0129
+          version: 2
+          score: 13.9
+          distM: 26.1
+          areaM2: 303.0
+          height: 7.9
+          name: Irving
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1000959
+          - 45.0041941
+        - gers: 07ff82f8-e6b7-48e6-a6eb-d00f8d13dbd9
+          version: 1
+          score: 13.0
+          distM: 282.0
+          areaM2: 136.2
+          height: null
+          name: Zone d'inspection secondaire
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'Zone d'inspection secondaire'
+          centroid:
+          - -72.0986116
+          - 45.0066701
+        - gers: efbfd92e-32c6-41a7-9a07-93ccf7cb4324
+          version: 1
+          score: 12.6
+          distM: 27.4
+          areaM2: 193.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.100491
+          - 45.0047323
+        decision: 'building extant (84 Main St, Derby Line) but no defensible footprint among candidates: nearest
+          are Derby Line Village Hall, First Universalist Parish and Irving station; unnamed efbfd92e is too small
+          (193 m2) for the documented 7x3-bay 2-story station plus porte-cochere'
+        footprintProblem: 'building extant (84 Main St, Derby Line) but no defensible footprint among candidates:
+          nearest are Derby Line Village Hall, First Universalist Parish and Irving station; unnamed efbfd92e is
+          too small (193 m2) for the documented 7x3-bay 2-story station plus porte-cochere'
+      review: null
+  360cf45b-1085-4f98-a6cd-5d27babfc572:
+    gersId: 360cf45b-1085-4f98-a6cd-5d27babfc572
+    nrhpRefs:
+    - '14000610'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; White clapboard wings,
+      symmetrical 9 m wing massing and shed dormers fix the stage-3 material/dormer failures with no regression
+      to brick centre/5-bay front, but both wings now carry 4 garage doors where Section 7 says the south wing has
+      three garage bays (north four) - a stage-5 over-symmetrisation; dormers remain protruding boxes, canopy has
+      2 square columns vs documented eight with blank sign band, and rear door/bulkhead/plinth, jack arches/keystones
+      and plaque are absent. Photos PDF not digitized, judged on Section 7.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 14000610/candidate.gltf
+    modelPath: models/vermont/orleans/14000610/candidate.gltf
+    bytes: 104111
+    sha256: b422fa7034bf75d6cc751a6bb5302c6edac51c5864c21316fac0ef529a174967
+    web:
+    - ref: '14000610'
+      name: U.S. Inspection Station--North Troy, Vermont
+      city: Troy
+      county: Orleans
+      address: 743 VT 243
+      lon: -72.41535768
+      lat: 45.00566251
+      gers: 360cf45b-1085-4f98-a6cd-5d27babfc572
+      eave: 4.8
+      total: 8.2
+    anchor:
+      lon: -72.41535768
+      lat: 45.00566251
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000dd240681951a52c06f0f4240be804640543bc3d4961a52c064f1f67bbd80464006b8205b961a52c08843dbd6bb80464000828307971a52c0edf4de73bb804640d12e956d961a52c02aff5a5eb9804640130ab6b6951a52c0d78a36c7b9804640e4d308a2931a52c075255d8eb28046403218c858921a52c0da46f24bb380464032715067931a52c0a2693f08b7804640c62aeff4941a52c0c3b7b06ebc804640dd240681951a52c06f0f4240be804640
+      bbox:
+      - -72.4154681
+      - 45.0054491
+      - -72.4151823
+      - 45.005806
+    footprintProblem: too-big
+    footprintMismatch: "merged complex: footprint merges brick station, both 1-story garage wings and porte-cochere, with oversize south tail; modelled as documented complex (28 m modelled span vs 39.9 m footprint), tail not built as mass"
+    metadata:
+      nrhp:
+        ref: '14000610'
+        name: U.S. Inspection Station--North Troy, Vermont
+        resourceType: building
+        address: 743 VT 243
+        city: Troy
+        county: Orleans
+        state: VERMONT
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.41526539499995
+        - 45.00559297600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000610.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000610.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000610
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (point-in-footprint, name old U.S. Inspection Station)
+        chosen:
+          gers: 360cf45b-1085-4f98-a6cd-5d27babfc572
+          version: 1
+          score: 106.4
+          distM: 0.0
+          areaM2: 300.5
+          height: 6.3
+          name: old U.S. Inspection Station
+          sources: &id015
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id016
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.66 'old U.S. Inspection Station'
+          centroid:
+          - -72.4153577
+          - 45.0056625
+        topCandidates:
+        - gers: 360cf45b-1085-4f98-a6cd-5d27babfc572
+          version: 1
+          score: 106.4
+          distM: 0.0
+          areaM2: 300.5
+          height: 6.3
+          name: old U.S. Inspection Station
+          sources: *id015
+          evidence: *id016
+          centroid:
+          - -72.4153577
+          - 45.0056625
+        - gers: f586a1a3-39b9-4b1c-be27-2d6dd7a1b135
+          version: 1
+          score: 38.9
+          distM: 1.1
+          areaM2: 126.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 1.1m
+          centroid:
+          - -72.4152565
+          - 45.005679
+        - gers: 3aa83772-471c-437c-9066-22407aa3fd4c
+          version: 1
+          score: 17.5
+          distM: 100.9
+          areaM2: 540.1
+          height: 9.2
+          name: U.S. Inspection Station
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - name-sim 0.70 'U.S. Inspection Station'
+          centroid:
+          - -72.4159149
+          - 45.0064723
+        - gers: 3fb340a0-8fc0-45d2-9890-348d2740866d
+          version: 1
+          score: 0.0
+          distM: 84.8
+          areaM2: 219.8
+          height: 10.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.4151474
+          - 45.0047169
+        - gers: fc12743e-7e6d-46f7-8cbe-c85d0a75ea4f
+          version: 1
+          score: 0.0
+          distM: 66.9
+          areaM2: 144.2
+          height: 8.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.4159311
+          - 45.0060851
+        decision: Chosen 360cf45b score106.4 point-in-footprint name-sim 0.66, 39.9m N-S complex = station + flanking
+          garage wings; rejected f586a1a3 (1.1m rectangle) as fragment/neighbour and 3aa83772 (100.9m, current station)
+          as later building north.
+        footprintProblem: 'merged complex: footprint merges brick station, both 1-story garage wings and porte-cochere,
+          with oversize south tail; modelled as documented complex, tail not built as mass'
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: White clapboard wings, symmetrical 9 m wing massing and shed dormers fix the stage-3
+          material/dormer failures with no regression to brick centre/5-bay front, but both wings now carry 4 garage
+          doors where Section 7 says the south wing has three garage bays (north four) - a stage-5 over-symmetrisation;
+          dormers remain protruding boxes, canopy has 2 square columns vs documented eight with blank sign band,
+          and rear door/bulkhead/plinth, jack arches/keystones and plaque are absent. Photos PDF not digitized,
+          judged on Section 7.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 360cf45b-1085-4f98-a6cd-5d27babfc572
+      version: 1
+  unmatched-73000197:
+    gersId: null
+    nrhpRefs:
+    - '73000197'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: Brownington Village Historic District, 5 contributing buildings; not forced into one
+      footprint'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73000197'
+      name: Brownington Village Historic District
+      city: Brownington
+      county: Orleans
+      address: Hinman and Brownington Centers Rd.
+      lon: -72.16904967229011
+      lat: 44.838761188384964
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'district: Brownington Village Historic District, 5 contributing buildings; not forced into
+      one footprint'
+    metadata:
+      nrhp:
+        ref: '73000197'
+        name: Brownington Village Historic District
+        resourceType: district
+        address: Hinman and Brownington Centers Rd.
+        city: Brownington
+        county: Orleans
+        state: VERMONT
+        certDate: 1973-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -72.16904967229011
+        - 44.838761188384964
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000197.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000197.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000197
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ba2e2f3c-0590-4792-a73e-b2a25ff81645
+          version: 1
+          score: 42.9
+          distM: 216.2
+          areaM2: 206.3
+          height: 8.9
+          name: Brownington Congregational Church
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.51 'Brownington Congregational Church'
+          centroid:
+          - -72.1685818
+          - 44.8367529
+        - gers: ffc07973-e4c5-4fbf-a14b-acfce41e214b
+          version: 1
+          score: 30.0
+          distM: 397.3
+          areaM2: 255.3
+          height: 12.2
+          name: Old Stone House
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1663436
+          - 44.8356361
+        - gers: 4f8b7d45-91e8-4156-affa-4122daa8d311
+          version: 1
+          score: 30.0
+          distM: 375.2
+          areaM2: 73.9
+          height: 5.0
+          name: Museum Education Center
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1668794
+          - 44.8356923
+        - gers: c74016bd-a890-40f1-b776-7aad3b0d3912
+          version: 1
+          score: 30.0
+          distM: 397.5
+          areaM2: 206.1
+          height: 8.5
+          name: Old Stone House Museum
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1657258
+          - 44.8360183
+        - gers: a34451eb-7cd2-435f-be1c-99fbac669d59
+          version: 1
+          score: 30.0
+          distM: 404.8
+          areaM2: 51.5
+          height: 2.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1654942
+          - 44.8360822
+        decision: 'district: Brownington Village Historic District, 5 contributing buildings; not forced into one
+          footprint'
+        footprintProblem: 'district: Brownington Village Historic District, 5 contributing buildings; not forced
+          into one footprint'
+      review: null
+  unmatched-74000249:
+    gersId: null
+    nrhpRefs:
+    - '74000249'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: covered bridge, tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000249'
+      name: River Road Covered Bridge
+      city: North Troy
+      county: Orleans
+      address: S of North Troy off VT 101, over Missisquni River
+      lon: -72.39362988399995
+      lat: 44.95605176600003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'structure: covered bridge, tier S, never forced into a building footprint'
+    metadata:
+      nrhp:
+        ref: '74000249'
+        name: River Road Covered Bridge
+        resourceType: structure
+        address: S of North Troy off VT 101, over Missisquni River
+        city: North Troy
+        county: Orleans
+        state: VERMONT
+        certDate: 1974-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -72.39362988399995
+        - 44.95605176600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000249.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000249.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000249
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 7cd19b82-b7ec-4316-8977-9357f0d0caa0
+          version: 1
+          score: 10.7
+          distM: 29.3
+          areaM2: 179.4
+          height: 9.7
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3935072
+          - 44.9563464
+        - gers: 77426bf4-3e1e-46de-a601-3827c04bf5a4
+          version: 1
+          score: 0.0
+          distM: 233.7
+          areaM2: 1139.6
+          height: 7.0
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.392317
+          - 44.9539285
+        - gers: 2f94661b-9afc-4a95-b2cd-d17f9b30f4ae
+          version: 1
+          score: 0.0
+          distM: 168.9
+          areaM2: 106.1
+          height: 2.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3936126
+          - 44.9544769
+        - gers: dc1d2a4a-1d35-4bf8-8047-053a0d87fa4f
+          version: 1
+          score: 0.0
+          distM: 135.8
+          areaM2: 263.1
+          height: 9.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.3932564
+          - 44.9547705
+        - gers: a6667c82-b63e-4ec8-b5e9-7c3c91d6b1ca
+          version: 1
+          score: 0.0
+          distM: 86.0
+          areaM2: 155.4
+          height: 5.8
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.393679
+          - 44.9552083
+        decision: 'structure: covered bridge, tier S, never forced into a building footprint'
+        footprintProblem: 'structure: covered bridge, tier S, never forced into a building footprint'
+      review: null
+  unmatched-74000328:
+    gersId: null
+    nrhpRefs:
+    - '74000328'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: covered bridge, tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000328'
+      name: Orne Covered Bridge
+      city: Coventry
+      county: Orleans
+      address: SW of Coventry off VT 14, over Black River
+      lon: -72.27390427499995
+      lat: 44.860535166000034
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'structure: covered bridge, tier S, never forced into a building footprint'
+    metadata:
+      nrhp:
+        ref: '74000328'
+        name: Orne Covered Bridge
+        resourceType: structure
+        address: SW of Coventry off VT 14, over Black River
+        city: Coventry
+        county: Orleans
+        state: VERMONT
+        certDate: 1974-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -72.27390427499995
+        - 44.860535166000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000328.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000328.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000328
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 360bb94f-2ace-401a-893d-589613591c8f
+          version: 1
+          score: 0.0
+          distM: 256.7
+          areaM2: 216.4
+          height: 8.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2721571
+          - 44.8584745
+        - gers: c0e15b0e-e562-4274-9add-1fcd512030f0
+          version: 1
+          score: 0.0
+          distM: 260.4
+          areaM2: 185.4
+          height: 4.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2709726
+          - 44.8593014
+        - gers: 1db956e0-fbbf-4ee4-afe6-6937679ebe7d
+          version: 1
+          score: 0.0
+          distM: 199.1
+          areaM2: 153.1
+          height: 3.9
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2718415
+          - 44.8593973
+        - gers: ea415127-833b-41d3-ae85-ff93defa8ec2
+          version: 1
+          score: 0.0
+          distM: 108.6
+          areaM2: 100.9
+          height: 3.7
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2734753
+          - 44.859527
+        - gers: 1d7e4dda-a9c2-4a23-b03a-9dfc53564ebb
+          version: 1
+          score: 0.0
+          distM: 192.0
+          areaM2: 46.0
+          height: 2.7
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2718884
+          - 44.8595354
+        decision: 'structure: covered bridge, tier S, never forced into a building footprint'
+        footprintProblem: 'structure: covered bridge, tier S, never forced into a building footprint'
+      review: null
+  12dbcd27-0854-4ffc-ae76-a297d5140f9c:
+    gersId: 12dbcd27-0854-4ffc-ae76-a297d5140f9c
+    nrhpRefs:
+    - '75000144'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Documented-scale depot
+      (13.4x6.7 m), smaller freighthouse, 9.1 m canopy gap, three-sided agent bay and platforms fix the stage-3
+      oversize composition with no massing regression, but openings/features remain generic: depot south elevation
+      gets 2 doors + 2 windows vs documented end doors with infilled centre window and small square window, freighthouse
+      has two loading doors north and windows south vs one large loading door on each of north and south, half-timbering
+      is only gable verticals plus a frieze band (no wall-division timbering/trefoil detail as in photo 1), an undocumented
+      freighthouse chimney is added and only one of the depot''s two chimneys modelled.'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 75000144/candidate.gltf
+    modelPath: models/vermont/orleans/75000144/candidate.gltf
+    bytes: 159027
+    sha256: 35b3a7a5694a4a6a2a7b104437f1527bd9953dae5329ac7dd7b63647d3de067e
+    web:
+    - ref: '75000144'
+      name: Greensboro Depot
+      city: Greensboro Bend
+      county: Orleans
+      address: W side of Main St. at R.R. track jct.
+      lon: -72.26439241666667
+      lat: 44.546564775
+      gers: 12dbcd27-0854-4ffc-ae76-a297d5140f9c
+      eave: 3.9
+      total: 6.5
+    anchor:
+      lon: -72.26439241666667
+      lat: 44.546564775
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000778604e7e71052c03744cb70f24546400d778945e71052c005e2d0b6f545464011871167ea1052c0e105b6eff6454640f33f5475ea1052c08eab36a4f6454640588c5f1dec1052c0abd84e4af7454640ab73b10eec1052c093f2a496f7454640d841caf4f01052c05dbf057ef9454640de150b8df11052c05ecb7564f64546407bef1417ec1052c0a1dae044f4454640169dd1fbeb1052c04d94ced1f4454640c9eb1c5eeb1052c0dcf29194f4454640c9192f82eb1052c0361081d9f3454640778604e7e71052c03744cb70f2454640
+      bbox:
+      - -72.2647431
+      - 44.5464612
+      - -72.2641157
+      - 44.5466764
+    footprintProblem: too-big
+    footprintMismatch: "merged/oversize: 48.7m footprint merges depot (22x44ft), freighthouse, connecting canopy and platform; modelled at documented building scale centred inside footprint"
+    metadata:
+      nrhp:
+        ref: '75000144'
+        name: Greensboro Depot
+        resourceType: building
+        address: W side of Main St. at R.R. track jct.
+        city: Greensboro Bend
+        county: Orleans
+        state: VERMONT
+        certDate: 1975-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.26437328999998
+        - 44.54658087300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000144.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000144.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000144
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (point-in-footprint, name-sim 1.00)
+        chosen:
+          gers: 12dbcd27-0854-4ffc-ae76-a297d5140f9c
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 527.3
+          height: 7.2
+          name: Greensboro Depot
+          sources: &id017
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: &id018
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Greensboro Depot'
+          centroid:
+          - -72.2643924
+          - 44.5465648
+        topCandidates:
+        - gers: 12dbcd27-0854-4ffc-ae76-a297d5140f9c
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 527.3
+          height: 7.2
+          name: Greensboro Depot
+          sources: *id017
+          evidence: *id018
+          centroid:
+          - -72.2643924
+          - 44.5465648
+        - gers: fd3efa42-3cd2-4fa0-8936-b89af2077e7e
+          version: 2
+          score: 17.4
+          distM: 138.9
+          areaM2: 114.9
+          height: 5.3
+          name: Greensboro Bend Post Office
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - name-sim 0.70 'Greensboro Bend Post Office'
+          centroid:
+          - -72.2633162
+          - 44.5476463
+        - gers: 724dc24e-795e-454f-9118-d338c3b72012
+          version: 2
+          score: 13.5
+          distM: 157.1
+          areaM2: 245.7
+          height: 4.700113773345947
+          name: Greensboro Early Learning Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Greensboro Early Learning Center'
+          centroid:
+          - -72.2653022
+          - 44.5452591
+        - gers: 4a4e0208-a4cb-470c-a739-b67d3b023aed
+          version: 1
+          score: 0.5
+          distM: 39.5
+          areaM2: 189.9
+          height: 9.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.2640654
+          - 44.5462546
+        - gers: eae7bad7-3451-425b-99fb-578c15c8535f
+          version: 1
+          score: 0.0
+          distM: 298.5
+          areaM2: 114.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.2648181
+          - 44.5493121
+        decision: Chosen 12dbcd27 score115 point-in-footprint name-sim 1.00; neighbours >39m rejected.
+        footprintProblem: 'merged/oversize: 48.7m footprint merges depot (22x44ft), freighthouse, connecting canopy
+          and platform; modelled at documented building scale inside footprint'
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: 'Documented-scale depot (13.4x6.7 m), smaller freighthouse, 9.1 m canopy gap, three-sided
+          agent bay and platforms fix the stage-3 oversize composition with no massing regression, but openings/features
+          remain generic: depot south elevation gets 2 doors + 2 windows vs documented end doors with infilled centre
+          window and small square window, freighthouse has two loading doors north and windows south vs one large
+          loading door on each of north and south, half-timbering is only gable verticals plus a frieze band (no
+          wall-division timbering/trefoil detail as in photo 1), an undocumented freighthouse chimney is added and
+          only one of the depot''s two chimneys modelled.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 12dbcd27-0854-4ffc-ae76-a297d5140f9c
+      version: 1
+  5073c16d-8364-4bc7-bb3e-ebc28501c64d:
+    gersId: 5073c16d-8364-4bc7-bb3e-ebc28501c64d
+    nrhpRefs:
+    - '76000143'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted; West 7-bay facade with
+      projecting central pavilion, four-column second-story porch/balustrade and pedimented gable with round window,
+      rear gable, three tower windows per story, three round-arch dormer windows, granite first story all round
+      and opened porches fix the stage-3 largest discrepancy with no south-facade regression; still held because
+      the rear elevation is essentially blank (blind arcade, Palladian window with round window above and narrow
+      first-story windows absent), east opera-house wing is a blank hip-roofed mass without its three tiers of small
+      windows, and granite reads as plain cream trim with lettering/paterae/keystones absent.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 76000143/candidate.gltf
+    modelPath: models/vermont/orleans/76000143/candidate.gltf
+    bytes: 143793
+    sha256: 6eda01980ece70238d97ea09d2a2a58e65be2a28ab534fec4c5cea2e83a4bac3
+    web:
+    - ref: '76000143'
+      name: Haskell Free Library and Opera House
+      city: Derby Line
+      county: Orleans
+      address: Caswell Ave.
+      lon: -72.09772754583334
+      lat: 45.005764329166674
+      gers: 5073c16d-8364-4bc7-bb3e-ebc28501c64d
+      eave: 9.5
+      total: 17.5
+    anchor:
+      lon: -72.09772754583334
+      lat: 45.005764329166674
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001900000045d5af743e0652c05bac4d08c2804640516628933f0652c05b1cdf28c3804640d3551575410652c092f9916cbf8046402ccc8cc8410652c0b6cf74c0bf8046402be0f9a0420652c00aa6f512be804640dea1725d420652c0f20703cfbd804640d221cbdd420652c03487ffcfbc804640d294f837430652c0171230babc80464013b2987d430652c07cc33357bc8046409c508880430652c0535e2ba1bb8046404ffbf72a430652c0be141e34bb80464025db0aab420652c0d051fd39bb80464067cd3406420652c006f52d73ba8046408b30eaff410652c03c50a73cba804640148abecc410652c09b2ace07ba804640d3832799410652c0fa04f5d2b980464050bc1468410652c05f402fdcb98046402ce9cd4d400652c0c50bd8c4b880464009b7c6b13f0652c06018552bb88046405da1b4dc3e0652c0a101abd9b980464046f2f0f93c0652c0f2d9f0aabd8046401bf4a5b73f0652c0c1bfad60c0804640c29437763f0652c09dfd37e5c080464051aedf023f0652c0033972eec080464045d5af743e0652c05bac4d08c2804640
+      bbox:
+      - -72.09787
+      - 45.0056204
+      - -72.0974717
+      - 45.0059558
+    footprintProblem: none
+    footprintMismatch: "complex: footprint includes main block, SW tower, entrance porches and east opera-house wing; modelled as documented complex"
+    metadata:
+      nrhp:
+        ref: '76000143'
+        name: Haskell Free Library and Opera House
+        resourceType: building
+        address: Caswell Ave.
+        city: Derby Line
+        county: Orleans
+        state: VERMONT
+        certDate: 1976-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -72.09771637799997
+        - 45.005773529000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000143.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000143.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000143
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (point-in-footprint, name match)
+        chosen:
+          gers: 5073c16d-8364-4bc7-bb3e-ebc28501c64d
+          version: 4
+          score: 105.1
+          distM: 0.0
+          areaM2: 555.4
+          height: 16.5
+          name: "Haskell Free Library & Opera House;Biblioth\xE8que et salle d'op\xE9ra Haskell"
+          sources: &id019
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          - "name-sim 0.60 'Haskell Free Library & Opera House;Biblioth\xE8que et salle d'op\xE9ra Haskell'"
+          centroid:
+          - -72.0977275
+          - 45.0057643
+        topCandidates:
+        - gers: 5073c16d-8364-4bc7-bb3e-ebc28501c64d
+          version: 4
+          score: 105.1
+          distM: 0.0
+          areaM2: 555.4
+          height: 16.5
+          name: "Haskell Free Library & Opera House;Biblioth\xE8que et salle d'op\xE9ra Haskell"
+          sources: *id019
+          evidence: *id020
+          centroid:
+          - -72.0977275
+          - 45.0057643
+        - gers: 1139bda1-7855-454b-ab98-43943e6b883b
+          version: 3
+          score: 7.0
+          distM: 33.0
+          areaM2: 224.8
+          height: 10.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0978683
+          - 45.0054221
+        - gers: fd5f509c-79e6-4b3a-bc81-d2f8557ef989
+          version: 5
+          score: 1.7
+          distM: 38.3
+          areaM2: 224.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.0978964
+          - 45.0061951
+        - gers: 441762db-b4b0-47a6-8aeb-a6145c686c5b
+          version: 2
+          score: 0.0
+          distM: 297.7
+          areaM2: 62.1
+          height: 5.347383499145508
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -72.098436
+          - 45.0030922
+        - gers: ffe3a80f-dbf2-473d-a993-e32c311d23cb
+          version: 1
+          score: 0.0
+          distM: 297.8
+          areaM2: 190.0
+          height: 5.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0988946
+          - 45.0031433
+        decision: Chosen 5073c16d score105.1 point-in-footprint name Haskell Free Library & Opera House; neighbours
+          >33m rejected.
+        footprintProblem: 'complex: footprint includes main block, SW tower, entrance porches and east opera-house
+          wing; modelled as documented complex'
+      review:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        largestDiscrepancy: West 7-bay facade with projecting central pavilion, four-column second-story porch/balustrade
+          and pedimented gable with round window, rear gable, three tower windows per story, three round-arch dormer
+          windows, granite first story all round and opened porches fix the stage-3 largest discrepancy with no
+          south-facade regression; still held because the rear elevation is essentially blank (blind arcade, Palladian
+          window with round window above and narrow first-story windows absent), east opera-house wing is a blank
+          hip-roofed mass without its three tiers of small windows, and granite reads as plain cream trim with lettering/paterae/keystones
+          absent.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 5073c16d-8364-4bc7-bb3e-ebc28501c64d
+      version: 4
+  2484e438-3aca-471d-b4d6-202a3bff0584:
+    gersId: 2484e438-3aca-471d-b4d6-202a3bff0584
+    nrhpRefs:
+    - '76000144'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 76000144/candidate.gltf
+    modelPath: models/vermont/orleans/76000144/candidate.gltf
+    bytes: 336975
+    sha256: 82f24faaea7a2dd3150c77d51b517dda7e3e4eb0305eca44b7dd754ee6d4710f
+    web:
+    - ref: '76000144'
+      name: U.S. Courthouse, Post Office and Customs House
+      city: Newport
+      county: Orleans
+      address: Main St. at 2nd St.
+      lon: -72.2102941
+      lat: 44.9351831
+      gers: 2484e438-3aca-471d-b4d6-202a3bff0584
+      eave: 15.5
+      total: 18.8
+    anchor:
+      lon: -72.2102941
+      lat: 44.9351831
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b9a981e6730d52c0a207e34cb8774640ec7c89c2780d52c003ee79feb47746409f5b4304770d52c0f93dfbdbaf7746406c883b28720d52c09857642ab3774640b9a981e6730d52c0a207e34cb8774640
+      bbox:
+      - -72.2104956
+      - 44.9350543
+      - -72.2100926
+      - 44.9353119
+    footprintProblem: none
+    footprintMismatch: "reassigned: NRHP point falls near unnamed houses 69c41ded etc.; chosen named footprint 2484e438 at Main/2nd SW corner matches nomination and published coordinates; documented 23.0x17.5 m plan centred in footprint"
+    metadata:
+      nrhp:
+        ref: '76000144'
+        name: U.S. Courthouse, Post Office and Customs House
+        resourceType: building
+        address: Main St. at 2nd St.
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 1976-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.21057179499996
+        - 44.93349664900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000144.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000144.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000144
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned-confident (named footprint at 217 Main St; NRHP point c.190m south in residential block)
+        chosen:
+          gers: 2484e438-3aca-471d-b4d6-202a3bff0584
+          version: 2
+          score: 17.5
+          distM: 22.5
+          areaM2: 502.1
+          height: 6.203005313873291
+          name: United States Courthouse, Post Office and Customs House
+          sources: &id029
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id030
+          - dist 22.5m
+          centroid:
+          - -72.2102941
+          - 44.9351831
+        topCandidates:
+        - gers: 69c41ded-ee19-4891-bf35-a5ce5b9b97a7
+          version: 1
+          score: 35.7
+          distM: 4.3
+          areaM2: 252.3
+          height: 9.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 4.3m
+          centroid:
+          - -72.2104928
+          - 44.9333633
+        - gers: 04af6e25-7cfc-4d8c-a9dd-d0bc066f06cd
+          version: 4
+          score: 30.0
+          distM: 10.0
+          areaM2: 17.3
+          height: 3.8529155254364014
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.0m
+          centroid:
+          - -72.2106364
+          - 44.9333889
+        - gers: a6148935-d647-4a94-a20b-6baf0fe7cd7b
+          version: 1
+          score: 27.4
+          distM: 12.6
+          areaM2: 145.8
+          height: 9.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -72.2108368
+          - 44.9335157
+        - gers: d2625388-dc89-4d7f-b432-f7c06343d47d
+          version: 1
+          score: 24.2
+          distM: 15.8
+          areaM2: 176.2
+          height: 9.9
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -72.2108209
+          - 44.9333753
+        - gers: 958cdd16-b463-4ef3-a1e4-cb5e2d9279dc
+          version: 1
+          score: 23.3
+          distM: 16.7
+          areaM2: 167.5
+          height: 9.7
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -72.2102652
+          - 44.9334208
+        decision: Chosen 2484e438 name United States Courthouse, Post Office and Customs House area502 26x19.5m;
+          rejected top-scored 69c41ded (35.7, 4.3m from erroneous point, 252m2 house-scale) and other point neighbours.
+        footprintProblem: 'reassigned: NRHP point falls near unnamed houses 69c41ded etc.; chosen named footprint
+          2484e438 at Main/2nd SW corner matches nomination and published coordinates'
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        largestDiscrepancy: 'Plan shrunk to documented 23.0x17.5 m, true bull''s-eye dormers housed on the north
+          slope over the centre bays, quoin-framed centre panel with herring-bone aprons, roundels, oculus courtroom
+          glazing, fourth-storey French doors/balconies and rusticated marble/granite bands fix the stage-3 discrepancy
+          with no regression to 5-bay rhythm or materials. Remaining: side facades lack first-storey windows, rear
+          bull''s-eye dormers/elevator penthouse and recessed rear centre bay absent, marquee is a flat slab on
+          columns vs hipped cast-iron/glass marquee in photo, and glazing/keystones/lamp podia are generic.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 2484e438-3aca-471d-b4d6-202a3bff0584
+      version: 2
+  f730401b-6bdc-43fb-a231-a85d320cc015:
+    gersId: f730401b-6bdc-43fb-a231-a85d320cc015
+    nrhpRefs:
+    - '78000238'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Removing the 22 m wing/servants
+      mass to the documented 31x26 ft granite foundation and cellar hole, triangular gable windows, raised granite
+      foundation, pilaster capitals and pseudo-Palladian triple window fix the stage-3 largest discrepancy with
+      no mansion massing/chimney regression; still held because the rear long elevation and west gable-end elevation
+      are blank (no 6/6 sash), the entrance lintel and Ionic columns protrude as a porch instead of the recessed
+      granite posts/lintel with sidelights/transom in Section 7 and photo 1, and the cellar slab reads as a patio.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 78000238/candidate.gltf
+    modelPath: models/vermont/orleans/78000238/candidate.gltf
+    bytes: 164147
+    sha256: b0b2c5148bdd7844cb4a40a5a768e54d5990ba0cdd73b9545bdbf88ee32ccc1b
+    web:
+    - ref: '78000238'
+      name: Hayden, William, House
+      city: Albany
+      county: Orleans
+      address: S of Albany on VT 14
+      lon: -72.39006345909091
+      lat: 44.709853754545456
+      gers: f730401b-6bdc-43fb-a231-a85d320cc015
+      eave: 7.6
+      total: 11.8
+    anchor:
+      lon: -72.39006345909091
+      lat: 44.709853754545456
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000017000000e8830ab3f51852c08a366c00db5a464053510658f51852c0e87aec78dd5a4640893cee00f41852c04d2cf015dd5a46409b937252f31852c0fe4eeed2e15a4640b256a30df61852c04529c69ee25a4640118dee20f61852c03f6c8e18e25a46400b4048bbf61852c0a4d5da45e25a46403a37120df71852c0e1b1440ce05a46402942ea76f61852c0a5c7a5e0df5a4640d55a9885f61852c04c3a257bdf5a464052befb3ef71852c0821fd5b0df5a464063e135f9f71852c0e9e280a7da5a464040c39b35f81852c01f9a1eb9da5a4640e0ba6246f81852c00dd30847da5a464087414fb9f81852c04fc29668da5a464045f30016f91852c02002b3e7d75a464099f4f752f81852c0981ea8aed75a4640ce7d8340f81852c0cd5f7c2cd85a4640ed0f94dbf61852c0b59377c4d75a46402eba06c7f61852c08bcc1253d85a464011001c7bf61852c0d9976c3cd85a4640d0b46911f61852c0bae81a1cdb5a4640e8830ab3f51852c08a366c00db5a4640
+      bbox:
+      - -72.390203
+      - 44.7097071
+      - -72.3898512
+      - 44.7100409
+    footprintProblem: too-big
+    footprintMismatch: "merged/oversize: 487m2 footprint merges mansion (35x48ft), restored wing and outbuildings; modelled mansion at documented scale plus burned-wing foundation/cellar hole only, restored wing and garage not modelled"
+    metadata:
+      nrhp:
+        ref: '78000238'
+        name: Hayden, William, House
+        resourceType: building
+        address: S of Albany on VT 14
+        city: Albany
+        county: Orleans
+        state: VERMONT
+        certDate: 1978-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -72.39017383099997
+        - 44.710216623000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000238.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000238.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000238
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive-named (score 33.6, name match, 22.6m)
+        chosen:
+          gers: f730401b-6bdc-43fb-a231-a85d320cc015
+          version: 1
+          score: 33.6
+          distM: 22.6
+          areaM2: 487.3
+          height: 12.3
+          name: William Hayden House
+          sources: &id021
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id022
+          - dist 22.6m
+          - name-sim 0.65 'William Hayden House'
+          centroid:
+          - -72.3900635
+          - 44.7098538
+        topCandidates:
+        - gers: f730401b-6bdc-43fb-a231-a85d320cc015
+          version: 1
+          score: 33.6
+          distM: 22.6
+          areaM2: 487.3
+          height: 12.3
+          name: William Hayden House
+          sources: *id021
+          evidence: *id022
+          centroid:
+          - -72.3900635
+          - 44.7098538
+        - gers: 085a9108-6f1a-4632-9c2e-cb3b979f3384
+          version: 1
+          score: 16.2
+          distM: 55.9
+          areaM2: 68.1
+          height: null
+          name: William Hayden House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.65 'William Hayden House'
+          centroid:
+          - -72.3900007
+          - 44.709681
+        - gers: 9c734295-96b1-480d-b74b-4aae43a46efc
+          version: 4
+          score: 0.0
+          distM: 140.1
+          areaM2: 29.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -72.3884482
+          - 44.7106298
+        decision: Chosen f730401b score33.6 name William Hayden House dist22.6m; rejected 085a9108 (same name, 68m2,
+          55.9m) as small outbuilding/garage fragment.
+        footprintProblem: 'merged/oversize: 487m2 footprint merges mansion (35x48ft), restored wing and outbuildings;
+          modelled mansion + wing at documented scale, garage not modelled'
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: Removing the 22 m wing/servants mass to the documented 31x26 ft granite foundation and
+          cellar hole, triangular gable windows, raised granite foundation, pilaster capitals and pseudo-Palladian
+          triple window fix the stage-3 largest discrepancy with no mansion massing/chimney regression; still held
+          because the rear long elevation and west gable-end elevation are blank (no 6/6 sash), the entrance lintel
+          and Ionic columns protrude as a porch instead of the recessed granite posts/lintel with sidelights/transom
+          in Section 7 and photo 1, and the cellar slab reads as a patio.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: f730401b-6bdc-43fb-a231-a85d320cc015
+      version: 1
+  bb82330e-bd26-438b-8b9b-824eb486228d:
+    gersId: bb82330e-bd26-438b-8b9b-824eb486228d
+    nrhpRefs:
+    - '83004228'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted; Stage-5 rear/tower fixes
+      land, but the new semicircular disc window and patterned-brick checker band are misplaced between/below the
+      pavilion second-floor pair (disc at 5.7-6.7 m, band at 5.05-5.42 m) instead of the semicircular muntin window
+      in the modillioned pediment tympanum above a patterned band rising through the eaves; radiating voussoirs/dated
+      imposts and corbelled eaves remain plain, and the west pavilion is still a thin slab with one arch window
+      (no small high first-floor pair, narrow side windows or three-window stack grouping).
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 83004228/candidate.gltf
+    modelPath: models/vermont/orleans/83004228/candidate.gltf
+    bytes: 165108
+    sha256: 7acac7dc3df1285c673265548b557302febc95e54bdb3bd417c766fb34dda49b
+    web:
+    - ref: '83004228'
+      name: Goodrich Memorial Library
+      city: Newport
+      county: Orleans
+      address: Main and Field St.
+      lon: -72.21021232105262
+      lat: 44.93578488421053
+      gers: bb82330e-bd26-438b-8b9b-824eb486228d
+      eave: 8.6
+      total: 14.8
+    anchor:
+      lon: -72.21021232105262
+      lat: 44.93578488421053
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000014000000a60a4625750d52c0a46dfc89ca774640dc792cc7750d52c04be07b24ca7746407786a92d750d52c0ed53443cc8774640bea83869750d52c0c3a68416c8774640713c9f01750d52c0710a86cec6774640ac9c07c1740d52c059f6c9f6c6774640b933b852740d52c07da4d299c57746403b12d495740d52c0d7790a6fc57746403b12d495740d52c0248d1bc8c47746403095c84f740d52c02403e55bc4774640a783abf2730d52c0e9184630c4774640002bd1a3730d52c0d1048a58c47746401e447c71730d52c018552bb8c477464014fe56fc700d52c0eecf4543c67746409002fa33720d52c0e09f5225ca774640011764cb720d52c0922ae510cc774640d738f647730d52c0ebd10ac2cb77464095bc9580730d52c0ebb76576cc774640ee2cd560750d52c09e4e6848cb774640a60a4625750d52c0a46dfc89ca774640
+      bbox:
+      - -72.2103136
+      - 44.9356747
+      - -72.2100211
+      - 44.9359272
+    footprintProblem: none
+    footprintMismatch: "reassigned: NRHP point falls in unnamed neighbour 65fece56 east; chosen named footprint bb82330e includes tower/pavilion plan"
+    metadata:
+      nrhp:
+        ref: '83004228'
+        name: Goodrich Memorial Library
+        resourceType: building
+        address: Main and Field St.
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 1983-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.20981907799995
+        - 44.93595378900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004228.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004228.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004228
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned-confident (named footprint; NRHP point in neighbouring commercial block)
+        chosen:
+          gers: bb82330e-bd26-438b-8b9b-824eb486228d
+          version: 1
+          score: 21.6
+          distM: 18.4
+          areaM2: 378.8
+          height: 11.4
+          name: Goodrich Memorial Library
+          sources: &id027
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id028
+          - dist 18.4m
+          centroid:
+          - -72.2102123
+          - 44.9357849
+        topCandidates:
+        - gers: 65fece56-1bd7-4f88-a157-98cec0eb82e8
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 406.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -72.2098152
+          - 44.9358239
+        - gers: bb82330e-bd26-438b-8b9b-824eb486228d
+          version: 1
+          score: 40.7
+          distM: 24.3
+          areaM2: 378.8
+          height: 11.4
+          name: Goodrich Memorial Library
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 24.3m
+          - name-sim 1.00 'Goodrich Memorial Library'
+          centroid:
+          - -72.2102123
+          - 44.9357849
+        - gers: 48e00525-e7d3-432f-a9e9-873e60a34e6e
+          version: 1
+          score: 38.8
+          distM: 1.2
+          areaM2: 446.3
+          height: 11.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 1.2m
+          centroid:
+          - -72.2097128
+          - 44.9359468
+        - gers: 63893fe7-483d-4a44-b200-65d4a695322d
+          version: 2
+          score: 27.7
+          distM: 12.3
+          areaM2: 246.5
+          height: 5.798919677734375
+          name: Jerry E. Dickerman House
+          sources: *id023
+          evidence: *id024
+          centroid:
+          - -72.2100054
+          - 44.9360575
+        - gers: 609de45c-26e1-471c-ae47-82367c04ca8e
+          version: 1
+          score: 27.4
+          distM: 12.6
+          areaM2: 325.8
+          height: 11.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -72.2099956
+          - 44.9358325
+        decision: Chosen bb82330e score40.7 name-sim 1.00 dist24.3m; rejected point-in 65fece56 (score90) and 48e00525
+          as adjacent Main St commercial blocks, 63893fe7 as Dickerman House.
+        footprintProblem: 'reassigned: NRHP point falls in unnamed neighbour 65fece56 east; chosen named footprint
+          bb82330e includes tower/pavilion plan'
+      review:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        largestDiscrepancy: Stage-5 rear/tower fixes land, but the new semicircular disc window and patterned-brick
+          checker band are misplaced between/below the pavilion second-floor pair (disc at 5.7-6.7 m, band at 5.05-5.42
+          m) instead of the semicircular muntin window in the modillioned pediment tympanum above a patterned band
+          rising through the eaves; radiating voussoirs/dated imposts and corbelled eaves remain plain, and the
+          west pavilion is still a thin slab with one arch window (no small high first-floor pair, narrow side windows
+          or three-window stack grouping).
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: bb82330e-bd26-438b-8b9b-824eb486228d
+      version: 1
+  a42260e9-7bc6-4a09-aa5f-0fa087087070:
+    gersId: a42260e9-7bc6-4a09-aa5f-0fa087087070
+    nrhpRefs:
+    - '84000336'
+    status: held
+    publishable: false
+    held: true
+    heldReason: "below judge pass bar (mean 3.1, verdict HELD); ships with quality noted; Only the courthouse is\
+      \ modelled \u2014 the 1903 jail and jailhouse that make this a complex remain absent (explicit partial) \u2014\
+      \ and the tower is still two tall narrow cream stages (arcaded 15.0-20.2 m and clock 20.2-25.4 m on a c.4\
+      \ m plan, oversize 1.9 m clock discs, tiny louver arches) on stepped boxes rather than a bellcast slate taper,\
+      \ so the 104 ft tower still reads as a chimney stack; clock pediments/consoles, butt-shingled tympanum and\
+      \ jerkinhead hood absent."
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 84000336/candidate.gltf
+    modelPath: models/vermont/orleans/84000336/candidate.gltf
+    bytes: 183454
+    sha256: d71c0bc3afef49a2621df0165df8252cbd2bd52bff982ce01fa0499c1d098db1
+    web:
+    - ref: '84000336'
+      name: Orleans County Courthouse and Jail Complex
+      city: Newport
+      county: Orleans
+      address: Main St.
+      lon: -72.210744875
+      lat: 44.934993575
+      gers: a42260e9-7bc6-4a09-aa5f-0fa087087070
+      eave: 8.8
+      total: 31.7
+    anchor:
+      lon: -72.210744875
+      lat: 44.934993575
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000135a208b7e0d52c0ac3022f6ae774640957d57047f0d52c0711871a6ae7746405b8583737c0d52c0998235cea6774640b0613c39790d52c02df41ceca877464020faa4c97b0d52c0464bd4c1b07746400e8c17667c0d52c058fe7c5bb0774640251301987c0d52c0283229f4b077464060819ebc7e0d52c0be254a8caf774640135a208b7e0d52c0ac3022f6ae774640
+      bbox:
+      - -72.2108775
+      - 44.934778
+      - -72.2105239
+      - 44.9350877
+    footprintProblem: too-big
+    footprintMismatch: "complex partial: chosen footprint is courthouse + entrance pavilion; 1903 jail and jailhouse behind are separate masses not in this footprint and not modelled; rejected 77c46083 merged 2922m2 ML blob"
+    metadata:
+      nrhp:
+        ref: '84000336'
+        name: Orleans County Courthouse and Jail Complex
+        resourceType: building
+        address: Main St.
+        city: Newport
+        county: Orleans
+        state: VERMONT
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -72.21015732799998
+        - 44.93551195900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000336.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000336.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000336
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned-named (score 25, name-sim 1.00, 63.2m; merged ML blob rejected)
+        chosen:
+          gers: a42260e9-7bc6-4a09-aa5f-0fa087087070
+          version: 1
+          score: 25.0
+          distM: 63.2
+          areaM2: 527.5
+          height: 17.8
+          name: Orleans County Courthouse and Jail Complex
+          sources: &id025
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id026
+          - name-sim 1.00 'Orleans County Courthouse and Jail Complex'
+          centroid:
+          - -72.2107449
+          - 44.9349936
+        topCandidates:
+        - gers: 77c46083-84ae-49fa-8624-2cd684393a72
+          version: 4
+          score: 28.0
+          distM: 12.0
+          areaM2: 2921.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.0m
+          centroid:
+          - -72.2094855
+          - 44.9352676
+        - gers: a42260e9-7bc6-4a09-aa5f-0fa087087070
+          version: 1
+          score: 25.0
+          distM: 63.2
+          areaM2: 527.5
+          height: 17.8
+          name: Orleans County Courthouse and Jail Complex
+          sources: *id025
+          evidence: *id026
+          centroid:
+          - -72.2107449
+          - 44.9349936
+        - gers: bb82330e-bd26-438b-8b9b-824eb486228d
+          version: 1
+          score: 21.6
+          distM: 18.4
+          areaM2: 378.8
+          height: 11.4
+          name: Goodrich Memorial Library
+          sources: *id027
+          evidence: *id028
+          centroid:
+          - -72.2102123
+          - 44.9357849
+        - gers: 2484e438-3aca-471d-b4d6-202a3bff0584
+          version: 2
+          score: 17.5
+          distM: 22.5
+          areaM2: 502.1
+          height: 6.203005313873291
+          name: United States Courthouse, Post Office and Customs House
+          sources: *id029
+          evidence: *id030
+          centroid:
+          - -72.2102941
+          - 44.9351831
+        - gers: 609de45c-26e1-471c-ae47-82367c04ca8e
+          version: 1
+          score: 16.5
+          distM: 23.5
+          areaM2: 325.8
+          height: 11.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 23.5m
+          centroid:
+          - -72.2099956
+          - 44.9358325
+        decision: Chosen a42260e9 name-sim 1.00 area527 (47x90ft courthouse + pavilion); rejected 77c46083 score28
+          area2921.6 merged downtown blob, bb82330e Goodrich Library, 2484e438 U.S. Courthouse.
+        footprintProblem: 'complex partial: chosen footprint is courthouse + entrance pavilion; 1903 jail and jailhouse
+          behind are separate masses not in this footprint and not modelled; rejected 77c46083 merged 2922m2 ML
+          blob'
+      review:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: "Only the courthouse is modelled \u2014 the 1903 jail and jailhouse that make this a\
+          \ complex remain absent (explicit partial) \u2014 and the tower is still two tall narrow cream stages\
+          \ (arcaded 15.0-20.2 m and clock 20.2-25.4 m on a c.4 m plan, oversize 1.9 m clock discs, tiny louver\
+          \ arches) on stepped boxes rather than a bellcast slate taper, so the 104 ft tower still reads as a chimney\
+          \ stack; clock pediments/consoles, butt-shingled tympanum and jerkinhead hood absent."
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: a42260e9-7bc6-4a09-aa5f-0fa087087070
+      version: 1
+  unmatched-84003468:
+    gersId: null
+    nrhpRefs:
+    - '84003468'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: NRHP point (44.8636,-72.0687) is ~10 km north of Fox Hall Ln off Peene Hill Rd (44.7734,-72.0734);
+      all supplied candidates cluster at the wrong point, none is the gambrel mansion with twin corner towers in
+      the photos
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84003468'
+      name: Fox Hall
+      city: Westmore
+      county: Orleans
+      address: VT 56
+      lon: -72.06870617399994
+      lat: 44.86355191800004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: NRHP point (44.8636,-72.0687) is ~10 km north of Fox Hall Ln off Peene Hill Rd (44.7734,-72.0734);
+      all supplied candidates cluster at the wrong point, none is the gambrel mansion with twin corner towers in
+      the photos
+    metadata:
+      nrhp:
+        ref: '84003468'
+        name: Fox Hall
+        resourceType: building
+        address: VT 56
+        city: Westmore
+        county: Orleans
+        state: VERMONT
+        certDate: 1984-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -72.06870617399994
+        - 44.86355191800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003468.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003468.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003468
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates:
+        - gers: 11929e6c-02a6-4d92-8291-7fa3e2cdd346
+          version: 1
+          score: 0.0
+          distM: 221.6
+          areaM2: 76.2
+          height: 4.0
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0699416
+          - 44.8617314
+        - gers: 40e79487-7428-413c-a4c0-3eec7a3be018
+          version: 1
+          score: 0.0
+          distM: 214.3
+          areaM2: 37.5
+          height: 2.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0701012
+          - 44.8618505
+        - gers: edb5ca28-ff3a-4ea0-a3a9-356867415541
+          version: 1
+          score: 0.0
+          distM: 171.6
+          areaM2: 134.5
+          height: 7.8
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0676371
+          - 44.8621598
+        - gers: 221283d4-b953-4a25-b305-286cb4d008bf
+          version: 1
+          score: 0.0
+          distM: 138.4
+          areaM2: 73.7
+          height: 4.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0675098
+          - 44.8625711
+        - gers: 9d423b91-2651-41f8-a1bc-46674020d974
+          version: 4
+          score: 0.0
+          distM: 249.9
+          areaM2: 12.2
+          height: 3.823085308074951
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -72.0658067
+          - 44.8626071
+        decision: NRHP point (44.8636,-72.0687) is ~10 km north of Fox Hall Ln off Peene Hill Rd (44.7734,-72.0734);
+          all supplied candidates cluster at the wrong point, none is the gambrel mansion with twin corner towers
+          in the photos
+        footprintProblem: NRHP point (44.8636,-72.0687) is ~10 km north of Fox Hall Ln off Peene Hill Rd (44.7734,-72.0734);
+          all supplied candidates cluster at the wrong point, none is the gambrel mansion with twin corner towers
+          in the photos
+      review: null
+  8dbf6ab5-60d9-4649-a7a7-319825a71603:
+    gersId: 8dbf6ab5-60d9-4649-a7a7-319825a71603
+    nrhpRefs:
+    - '86003411'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 86003411/candidate.gltf
+    modelPath: models/vermont/orleans/86003411/candidate.gltf
+    bytes: 86249
+    sha256: 28296edfd87604b0ceac0f45c3327b616da9a19a25eb35eba88fb0f84b51b210
+    web:
+    - ref: '86003411'
+      name: Holland Congregational Church
+      city: Holland
+      county: Orleans
+      address: W. Holland Rd.
+      lon: -72.036812475
+      lat: 44.9695217
+      gers: 8dbf6ab5-60d9-4649-a7a7-319825a71603
+      eave: 6.8
+      total: 19.5
+    anchor:
+      lon: -72.036812475
+      lat: 44.9695217
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a350604b590252c0696e85b01a7c4640b9e2e2a85c0252c0e09ee74f1b7c46401e7a41fa5c0252c0bed474e2177c46403d88539c590252c047a41243177c4640a350604b590252c0696e85b01a7c4640
+      bbox:
+      - -72.0369249
+      - 44.9694599
+      - -72.0367001
+      - 44.9695835
+    footprintProblem: none
+    metadata:
+      nrhp:
+        ref: '86003411'
+        name: Holland Congregational Church
+        resourceType: building
+        address: W. Holland Rd.
+        city: Holland
+        county: Orleans
+        state: VERMONT
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.03668579899994
+        - 44.96939824300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003411.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003411.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003411
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name-sim 1.00, 7.3m)
+        chosen:
+          gers: 8dbf6ab5-60d9-4649-a7a7-319825a71603
+          version: 1
+          score: 57.7
+          distM: 7.3
+          areaM2: 191.7
+          height: 16.0
+          name: Holland Congregational Church
+          sources: &id031
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id032
+          - dist 7.3m
+          - name-sim 1.00 'Holland Congregational Church'
+          centroid:
+          - -72.0368125
+          - 44.9695217
+        topCandidates:
+        - gers: 8dbf6ab5-60d9-4649-a7a7-319825a71603
+          version: 1
+          score: 57.7
+          distM: 7.3
+          areaM2: 191.7
+          height: 16.0
+          name: Holland Congregational Church
+          sources: *id031
+          evidence: *id032
+          centroid:
+          - -72.0368125
+          - 44.9695217
+        - gers: 86f6724d-de4c-40a8-96c5-1a888bfcfb73
+          version: 1
+          score: 35.9
+          distM: 4.1
+          areaM2: 136.5
+          height: 3.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 4.1m
+          centroid:
+          - -72.0368267
+          - 44.9693057
+        - gers: 1e9a7c5f-805c-47d2-85ce-830137adf867
+          version: 1
+          score: 0.0
+          distM: 284.6
+          areaM2: 96.1
+          height: 6.8
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.0373182
+          - 44.966816
+        - gers: 10cf5c40-0766-4762-9aed-fd8a340d2b6e
+          version: 1
+          score: 0.0
+          distM: 140.2
+          areaM2: 63.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -72.0378125
+          - 44.9683176
+        - gers: 25497e74-11d2-405d-839d-896e45e40529
+          version: 4
+          score: 0.0
+          distM: 107.0
+          areaM2: 26.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -72.0373198
+          - 44.9685063
+        decision: Chosen 8dbf6ab5 score57.7 name-sim 1.00 dist7.3m 16.4x11.8m; rejected nearer 86f6724d (4.1m unnamed)
+          as adjacent fragment/neighbour.
+        footprintProblem: none
+      review:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 4.0
+          footprint_fit: 4.0
+        largestDiscrepancy: Steeple is too tall and equal-staged (boxes 8.6-12.2, 12.2-15.6, 15.6-18.2 m, pyramid
+          to 19.9 m over a 10.2 m ridge) where Section 7/photo show a shorter inset steeple with a low base and
+          second stage about three times the base; louvres are only on front/back faces, not the sides.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 8dbf6ab5-60d9-4649-a7a7-319825a71603
+      version: 1
+  1158864e-1e72-4db9-9b8f-ce50b22049ec:
+    gersId: 1158864e-1e72-4db9-9b8f-ce50b22049ec
+    nrhpRefs:
+    - '92000993'
+    status: held
+    publishable: false
+    held: true
+    heldReason: "below judge pass bar (mean 3.1, verdict HELD); ships with quality noted; Barn, livery and hall\
+      \ \u2014 three of the four named resources \u2014 remain unmodelled (explicit partial), so the complex composition\
+      \ in the photos (store + 60x27 ft bank barn with hip cupola four feet away + livery/hall) is still absent;\
+      \ within the store, upper front is three windows with no left-of-centre doorway, side walls are three bays\
+      \ per floor vs four second-floor windows each side, and the third display window by the apartment door is\
+      \ missing."
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 92000993/candidate.gltf
+    modelPath: models/vermont/orleans/92000993/candidate.gltf
+    bytes: 96816
+    sha256: c39da56d34d4faca9b08a94829936b7c16b04f75826167591b062fd0700183ad
+    web:
+    - ref: '92000993'
+      name: Sweeney, J. S., Store, Barn, Livery and Hall
+      city: Charleston
+      county: Orleans
+      address: Jct. of VT 105 and Town Hwy. 3 (Main St.)
+      lon: -71.98981839999999
+      lat: 44.837708
+      gers: 1158864e-1e72-4db9-9b8f-ce50b22049ec
+      eave: 7.0
+      total: 10.6
+    anchor:
+      lon: -71.98981839999999
+      lat: 44.837708
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000002a150aa58ff51c0a5c97b8b3d6b46404ea8f11c5bff51c058607e5d3c6b46404fdc3bb459ff51c055cf937c366b464003d59a4157ff51c0a23891aa376b464002a150aa58ff51c0a5c97b8b3d6b4640
+      bbox:
+      - -71.9899361
+      - 44.8376003
+      - -71.9897007
+      - 44.8378157
+    footprintProblem: none
+    footprintMismatch: "complex partial: footprint is store + rear/east additions (21x12.5m vs documented store 30x49ft); barn/livery/hall are separate masses (2bd3ece5 candidate) and not modelled"
+    metadata:
+      nrhp:
+        ref: '92000993'
+        name: Sweeney, J. S., Store, Barn, Livery and Hall
+        resourceType: building
+        address: Jct. of VT 105 and Town Hwy. 3 (Main St.)
+        city: Charleston
+        county: Orleans
+        state: VERMONT
+        certDate: 1992-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -71.98967299499998
+        - 44.83779821100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000993.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000993.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000993
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name match, 7.9m)
+        chosen:
+          gers: 1158864e-1e72-4db9-9b8f-ce50b22049ec
+          version: 1
+          score: 54.5
+          distM: 7.9
+          areaM2: 262.9
+          height: 10.4
+          name: J. S. Sweeney Store, Barn, Livery and Hall
+          sources: &id033
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id034
+          - dist 7.9m
+          - name-sim 0.89 'J. S. Sweeney Store, Barn, Livery and Hall'
+          centroid:
+          - -71.9898184
+          - 44.837708
+        topCandidates:
+        - gers: 1158864e-1e72-4db9-9b8f-ce50b22049ec
+          version: 1
+          score: 54.5
+          distM: 7.9
+          areaM2: 262.9
+          height: 10.4
+          name: J. S. Sweeney Store, Barn, Livery and Hall
+          sources: *id033
+          evidence: *id034
+          centroid:
+          - -71.9898184
+          - 44.837708
+        - gers: 2bd3ece5-75c1-4cb0-86cf-acf2704eb2dd
+          version: 1
+          score: 9.0
+          distM: 31.0
+          areaM2: 210.9
+          height: 20.9
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.9898906
+          - 44.8381146
+        - gers: a47980f4-ef1c-4547-ab73-ec2f7bc65d9e
+          version: 1
+          score: 0.0
+          distM: 247.9
+          areaM2: 136.4
+          height: 9.4
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.9865142
+          - 44.8374029
+        - gers: 3d7b5320-de49-4ee7-9240-c9b0dbc42a92
+          version: 1
+          score: 0.0
+          distM: 45.3
+          areaM2: 19.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -71.9890682
+          - 44.8377173
+        - gers: db1e2518-9b6b-42f3-8c7d-f4f23481f68a
+          version: 1
+          score: 0.0
+          distM: 148.4
+          areaM2: 76.2
+          height: 4.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -71.9876784
+          - 44.8378869
+        decision: Chosen 1158864e score54.5 name-sim 0.89 dist7.9m; rejected 2bd3ece5 (31m) as barn/livery mass.
+        footprintProblem: 'complex partial: footprint is store + rear/east additions (21x12.5m vs documented store
+          30x49ft); barn/livery/hall are separate masses (2bd3ece5 candidate) and not modelled'
+      review:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: "Barn, livery and hall \u2014 three of the four named resources \u2014 remain unmodelled\
+          \ (explicit partial), so the complex composition in the photos (store + 60x27 ft bank barn with hip cupola\
+          \ four feet away + livery/hall) is still absent; within the store, upper front is three windows with no\
+          \ left-of-centre doorway, side walls are three bays per floor vs four second-floor windows each side,\
+          \ and the third display window by the apartment door is missing."
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 1158864e-1e72-4db9-9b8f-ce50b22049ec
+      version: 1
+  unmatched-94000699:
+    gersId: null
+    nrhpRefs:
+    - '94000699'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: Crystal Lake Falls Historic District, 41 contributing buildings; not forced into one
+      footprint'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000699'
+      name: Crystal Lake Falls Historic District
+      city: Barton
+      county: Orleans
+      address: Roughly, Water St. from Church St. to Main St., Main from Water to Duck Pond Rd. and West St. from
+        Cemetery Rd. to Main
+      lon: -72.17674926233244
+      lat: 44.74707039617128
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    footprintProblem: 'district: Crystal Lake Falls Historic District, 41 contributing buildings; not forced into
+      one footprint'
+    metadata:
+      nrhp:
+        ref: '94000699'
+        name: Crystal Lake Falls Historic District
+        resourceType: district
+        address: Roughly, Water St. from Church St. to Main St., Main from Water to Duck Pond Rd. and West St. from
+          Cemetery Rd. to Main
+        city: Barton
+        county: Orleans
+        state: VERMONT
+        certDate: 1994-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 41
+        point:
+        - -72.17674926233244
+        - 44.74707039617128
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000699.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000699.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000699
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 72df0e56-2c8b-4954-84c2-5a9fcb7fdedd
+          version: 1
+          score: 54.0
+          distM: 16.0
+          areaM2: 77.3
+          height: 8.8
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 16.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1768596
+          - 44.7472331
+        - gers: 88446e7c-8719-4fc9-a5ae-a141a0f091e9
+          version: 1
+          score: 43.5
+          distM: 49.1
+          areaM2: 422.5
+          height: 11.5
+          name: Crystal Lake Dam
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.54 'Crystal Lake Dam'
+          centroid:
+          - -72.1761427
+          - 44.746677
+        - gers: 160fbc7b-914d-488c-8c23-44c755158b32
+          version: 1
+          score: 43.0
+          distM: 27.0
+          areaM2: 126.0
+          height: 6.3
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1771396
+          - 44.7469536
+        - gers: 3a23c28b-5090-4f68-81ae-59d1aebefdf0
+          version: 1
+          score: 41.9
+          distM: 28.1
+          areaM2: 637.0
+          height: 12.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1762274
+          - 44.7471102
+        - gers: 76bd6d16-3086-4651-a364-0d788944101d
+          version: 1
+          score: 30.0
+          distM: 298.0
+          areaM2: 81.2
+          height: 5.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -72.1739279
+          - 44.7451916
+        decision: 'district: Crystal Lake Falls Historic District, 41 contributing buildings; not forced into one
+          footprint'
+        footprintProblem: 'district: Crystal Lake Falls Historic District, 41 contributing buildings; not forced
+          into one footprint'
+      review: null
+  c20ba5fe-f28c-44b4-a92b-15aeb2f84409:
+    gersId: c20ba5fe-f28c-44b4-a92b-15aeb2f84409
+    nrhpRefs:
+    - '94001334'
+    status: held
+    publishable: false
+    held: true
+    heldReason: "below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Two stage-5 regressions\
+      \ against Section 7/photos: the front porch now has four thin columns where Section 7 says the current late-1940s\
+      \ porch has two Tuscan-like columns (four was the replaced original three-bay porch \u2014 the stage-3 judge\
+      \ note inverted this), and the new rear ell is centred with two windows on its east face where Section 7 puts\
+      \ a 12x15 ft ell on the north side of the rear facade enclosing the chimney base, east face unfenestrated,\
+      \ door on the south face; side fenestration was irregularised by omission to 5/5 and 5/4 vs documented 6+6\
+      \ (north) and 6+7 (south) bays."
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 94001334/candidate.gltf
+    modelPath: models/vermont/orleans/94001334/candidate.gltf
+    bytes: 182973
+    sha256: 51aa00b541227d2b18b822d9eaf9b31bb11bdeff7737f235044faa9c0e1ed155
+    web:
+    - ref: '94001334'
+      name: Irasburg Town Hall
+      city: Irasburg
+      county: Orleans
+      address: Jct. of VT 14 and VT 58, E of Creek Rd.
+      lon: -72.2781245
+      lat: 44.80254635
+      gers: c20ba5fe-f28c-44b4-a92b-15aeb2f84409
+      eave: 7.4
+      total: 11.0
+    anchor:
+      lon: -72.2781245
+      lat: 44.80254635
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b7685c93c91152c09bcea9bfb96646409ce337e0ce1152c0bdc62e51bd664640fb720b02d01152c095f7ccedb966464015f82fb5ca1152c073ff475cb6664640b7685c93c91152c09bcea9bfb9664640
+      bbox:
+      - -72.2783208
+      - 44.8024402
+      - -72.2779282
+      - 44.8026525
+    footprintProblem: none
+    footprintMismatch: "oversize: 28.4m footprint length exceeds documented 40x80ft (12.2x24.4m); modelled at documented scale inside footprint"
+    metadata:
+      nrhp:
+        ref: '94001334'
+        name: Irasburg Town Hall
+        resourceType: building
+        address: Jct. of VT 14 and VT 58, E of Creek Rd.
+        city: Irasburg
+        county: Orleans
+        state: VERMONT
+        certDate: 1994-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.27828059399997
+        - 44.80257618600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001334.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001334.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001334
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (point-in-footprint, name-sim 1.00)
+        chosen:
+          gers: c20ba5fe-f28c-44b4-a92b-15aeb2f84409
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 360.4
+          height: 12.0
+          name: Irasburg Town Hall
+          sources: &id035
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence: &id036
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Irasburg Town Hall'
+          centroid:
+          - -72.2781245
+          - 44.8025464
+        topCandidates:
+        - gers: c20ba5fe-f28c-44b4-a92b-15aeb2f84409
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 360.4
+          height: 12.0
+          name: Irasburg Town Hall
+          sources: *id035
+          evidence: *id036
+          centroid:
+          - -72.2781245
+          - 44.8025464
+        - gers: 48120e44-84cf-4c42-ae07-d55e0ac46c34
+          version: 1
+          score: 24.2
+          distM: 15.8
+          areaM2: 141.0
+          height: 8.7
+          name: Leach Public Library
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -72.2781189
+          - 44.8027455
+        - gers: efe86f68-e1fa-48f7-8e10-0daf297c2cc4
+          version: 1
+          score: 23.6
+          distM: 16.4
+          areaM2: 694.8
+          height: 8.1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - dist 16.4m
+          centroid:
+          - -72.2783519
+          - 44.802278
+        - gers: c1dc5e28-470b-4fee-b22e-60004d20eaf4
+          version: 1
+          score: 16.3
+          distM: 182.9
+          areaM2: 99.1
+          height: 7.5
+          name: Irasburg Town Clerk's Office
+          sources:
+          - OpenStreetMap
+          - Esri Community Maps
+          evidence:
+          - name-sim 0.65 'Irasburg Town Clerk's Office'
+          centroid:
+          - -72.2764395
+          - 44.8036665
+        - gers: 4905642d-06af-4f25-b29c-746b0889adad
+          version: 2
+          score: 13.1
+          distM: 201.8
+          areaM2: 373.3
+          height: 3.190858840942383
+          name: Irasburg Fire Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Irasburg Fire Department'
+          centroid:
+          - -72.2760263
+          - 44.8036484
+        decision: Chosen c20ba5fe score115 point-in-footprint name-sim 1.00; Leach Library and other neighbours
+          rejected by name.
+        footprintProblem: 'oversize: 28.4m footprint length exceeds documented 40x80ft (12.2x24.4m); modelled at
+          documented scale inside footprint'
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        largestDiscrepancy: "Two stage-5 regressions against Section 7/photos: the front porch now has four thin\
+          \ columns where Section 7 says the current late-1940s porch has two Tuscan-like columns (four was the\
+          \ replaced original three-bay porch \u2014 the stage-3 judge note inverted this), and the new rear ell\
+          \ is centred with two windows on its east face where Section 7 puts a 12x15 ft ell on the north side of\
+          \ the rear facade enclosing the chimney base, east face unfenestrated, door on the south face; side fenestration\
+          \ was irregularised by omission to 5/5 and 5/4 vs documented 6+6 (north) and 6+7 (south) bays."
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: c20ba5fe-f28c-44b4-a92b-15aeb2f84409
+      version: 2
+  91b2f048-f26e-4801-9ae2-7f6d4892aadf:
+    gersId: 91b2f048-f26e-4801-9ae2-7f6d4892aadf
+    nrhpRefs:
+    - '98001150'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted; Mansard and south-wall
+      fixes land, but the front (east) porch wall is still only two windows + door below and two windows above (no
+      centre upper door/window, no Queen Anne pane subdivision), the main block is 11.5x12 m vs documented 45x40
+      ft (13.7x12.2 m), porch posts are five front / four side vs five unadorned posts on each side, and the enlarged
+      rear ell has only single-floor regular windows with a single-window wall dormer vs the documented irregular
+      3x3-bay fenestration and paired wall-dormer surround.
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 98001150/candidate.gltf
+    modelPath: models/vermont/orleans/98001150/candidate.gltf
+    bytes: 193046
+    sha256: 50b13e80f143a371e72b8cf32786bd888aab2597d6d159af424ec9d6c7913124
+    web:
+    - ref: '98001150'
+      name: Derby House Hotel
+      city: Derby
+      county: Orleans
+      address: Jct. of VT 105 (Main St.) and West St.
+      lon: -72.13408461666667
+      lat: 44.947528049999995
+      gers: 91b2f048-f26e-4801-9ae2-7f6d4892aadf
+      eave: 6.8
+      total: 10.2
+    anchor:
+      lon: -72.13408461666667
+      lat: 44.947528049999995
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000008cedff2d920852c0c81869f349794640e3ca34f5950852c0f72004e44b794640187f36cd960852c0edc67196487946404e531564950852c070630edd47794640a27f828b950852c0e1f0dd4147794640de2dda2d930852c0c40b7d0b467946408cedff2d920852c0c81869f349794640
+      bbox:
+      - -72.1342042
+      - 44.9474501
+      - -72.1339221
+      - 44.9476285
+    footprintProblem: none
+    footprintMismatch: "reassigned: nearest unnamed 3c9bfdca is neighbour/fragment; chosen named footprint area257m2 matches 45x40ft main + 35x28ft ell"
+    metadata:
+      nrhp:
+        ref: '98001150'
+        name: Derby House Hotel
+        resourceType: building
+        address: Jct. of VT 105 (Main St.) and West St.
+        city: Derby
+        county: Orleans
+        state: VERMONT
+        certDate: 1998-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.13400421699998
+        - 44.947938340000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001150.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001150.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001150
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned-named (name-sim 1.00, 36.4m; area matches documented main+ell)
+        chosen:
+          gers: 91b2f048-f26e-4801-9ae2-7f6d4892aadf
+          version: 2
+          score: 33.4
+          distM: 6.6
+          areaM2: 257.1
+          height: 4.396273612976074
+          name: Derby House Hotel
+          sources: &id039
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id040
+          - dist 6.6m
+          centroid:
+          - -72.1340846
+          - 44.947528
+        topCandidates:
+        - gers: 3c9bfdca-14a5-4725-a536-5ecd1243dace
+          version: 1
+          score: 32.3
+          distM: 7.7
+          areaM2: 189.7
+          height: 7.6
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 7.7m
+          centroid:
+          - -72.1338795
+          - 44.9477918
+        - gers: 91b2f048-f26e-4801-9ae2-7f6d4892aadf
+          version: 2
+          score: 28.6
+          distM: 36.4
+          areaM2: 257.1
+          height: 4.396273612976074
+          name: Derby House Hotel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Derby House Hotel'
+          centroid:
+          - -72.1340846
+          - 44.947528
+        - gers: b8ccbc5d-3c6d-4a00-80ff-428e02c3764d
+          version: 1
+          score: 18.3
+          distM: 21.7
+          areaM2: 182.3
+          height: 10.5
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 21.7m
+          centroid:
+          - -72.133935
+          - 44.9476481
+        - gers: a25ebdbf-c43f-43d4-9aa9-dd3b138804db
+          version: 1
+          score: 11.9
+          distM: 28.1
+          areaM2: 180.5
+          height: 7.2
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1337977
+          - 44.9481809
+        - gers: 216b44df-fe19-4c52-9bc0-5e2a867a6ba0
+          version: 1
+          score: 1.2
+          distM: 38.8
+          areaM2: 155.8
+          height: 6.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1344354
+          - 44.9476452
+        decision: Chosen 91b2f048 name-sim 1.00 dist36.4m; rejected 3c9bfdca (32.3, 7.7m, 190m2) and b8ccbc5d/a25ebdbf
+          fragments as neighbours, noting 91b2f048 also appears as Jenne candidate and is claimed here only.
+        footprintProblem: 'reassigned: nearest unnamed 3c9bfdca is neighbour/fragment; chosen named footprint area257m2
+          matches 45x40ft main + 35x28ft ell'
+      review:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: Mansard and south-wall fixes land, but the front (east) porch wall is still only two
+          windows + door below and two windows above (no centre upper door/window, no Queen Anne pane subdivision),
+          the main block is 11.5x12 m vs documented 45x40 ft (13.7x12.2 m), porch posts are five front / four side
+          vs five unadorned posts on each side, and the enlarged rear ell has only single-floor regular windows
+          with a single-window wall dormer vs the documented irregular 3x3-bay fenestration and paired wall-dormer
+          surround.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 91b2f048-f26e-4801-9ae2-7f6d4892aadf
+      version: 2
+  f0e0ae6e-9d4e-4ca2-b771-afeaed844e13:
+    gersId: f0e0ae6e-9d4e-4ca2-b771-afeaed844e13
+    nrhpRefs:
+    - '98001151'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted; Rear addition is lower/narrower
+      than stage 3 but still a 7.0x12.6 m block flush with neither main-block wall (Section 7: south wall flush),
+      its eight-sash shed dormer is an evenly spaced protruding box vs three pairs flanked by singles, the left
+      tripartite window overlaps the left front doorway, upper front is four windows with no central door vs three
+      left + door + two right, both side walls are regularised to 4x2 vs the documented asymmetric north/south rhythms,
+      and the new breezeway/fire escape are an open canopy and floating stair on the east face vs the enclosed windowed
+      breezeway at the southwest corner and west-end ladder/fire escape.'
+    heldRefs: []
+    county: Orleans
+    countySlug: orleans
+    alsoInCounties: []
+    modelFile: 98001151/candidate.gltf
+    modelPath: models/vermont/orleans/98001151/candidate.gltf
+    bytes: 128782
+    sha256: 80dd707c8f2b55d62915aac08d45325c264a1ca94898318b84d68f302ad6725d
+    web:
+    - ref: '98001151'
+      name: Jenne, L.P., Block
+      city: Derby
+      county: Orleans
+      address: Jct. of VT 105 (Main St.) and West St.
+      lon: -72.1342503
+      lat: 44.94723283333334
+      gers: f0e0ae6e-9d4e-4ca2-b771-afeaed844e13
+      eave: 7.2
+      total: 11.4
+    anchor:
+      lon: -72.1342503
+      lat: 44.94723283333334
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000c948ac7b9a0852c0512745d03d7946401f1494a2950852c070bcf1a43b794640bac4ecc0940852c06ec4ee963f794640ee72b625970852c08c7b3da9407946404dee1c6f970852c00f60915f3f794640c3746be3990852c0d313967840794640c948ac7b9a0852c0512745d03d794640
+      bbox:
+      - -72.1344289
+      - 44.9471327
+      - -72.1340792
+      - 44.9472858
+    footprintProblem: none
+    footprintMismatch: "complex: footprint merges main block (42.5x37.5ft incl. porch) and rear 2.5-story addition; razed barn/one-story section not modelled"
+    metadata:
+      nrhp:
+        ref: '98001151'
+        name: Jenne, L.P., Block
+        resourceType: building
+        address: Jct. of VT 105 (Main St.) and West St.
+        city: Derby
+        county: Orleans
+        state: VERMONT
+        certDate: 1998-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -72.13403107899995
+        - 44.94739889900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001151.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001151.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001151
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident (name match, 16.6m; Derby House footprint rejected here)
+        chosen:
+          gers: f0e0ae6e-9d4e-4ca2-b771-afeaed844e13
+          version: 2
+          score: 41.7
+          distM: 16.6
+          areaM2: 287.0
+          height: 4.262324810028076
+          name: L. P. Jenne Block
+          sources: &id037
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 16.6m
+          - name-sim 0.73 'L. P. Jenne Block'
+          centroid:
+          - -72.1342503
+          - 44.9472328
+        topCandidates:
+        - gers: f0e0ae6e-9d4e-4ca2-b771-afeaed844e13
+          version: 2
+          score: 41.7
+          distM: 16.6
+          areaM2: 287.0
+          height: 4.262324810028076
+          name: L. P. Jenne Block
+          sources: *id037
+          evidence: *id038
+          centroid:
+          - -72.1342503
+          - 44.9472328
+        - gers: 91b2f048-f26e-4801-9ae2-7f6d4892aadf
+          version: 2
+          score: 33.4
+          distM: 6.6
+          areaM2: 257.1
+          height: 4.396273612976074
+          name: Derby House Hotel
+          sources: *id039
+          evidence: *id040
+          centroid:
+          - -72.1340846
+          - 44.947528
+        - gers: b8ccbc5d-3c6d-4a00-80ff-428e02c3764d
+          version: 1
+          score: 13.8
+          distM: 26.2
+          areaM2: 182.3
+          height: 10.5
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.133935
+          - 44.9476481
+        - gers: e37f00de-4841-41cf-9776-2e8fbbc596ce
+          version: 1
+          score: 5.4
+          distM: 34.6
+          areaM2: 147.0
+          height: 6.9
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.134276
+          - 44.9470617
+        - gers: 216b44df-fe19-4c52-9bc0-5e2a867a6ba0
+          version: 1
+          score: 2.5
+          distM: 37.5
+          areaM2: 155.8
+          height: 6.1
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -72.1344354
+          - 44.9476452
+        decision: Chosen f0e0ae6e score41.7 name L. P. Jenne Block dist16.6m; rejected nearer 91b2f048 (6.6m) as
+          Derby House Hotel, claimed by 98001150, duplicate claim resolved.
+        footprintProblem: 'complex: footprint merges main block (42.5x37.5ft incl. porch) and rear 2.5-story addition;
+          razed barn/one-story section not modelled'
+      review:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        largestDiscrepancy: 'Rear addition is lower/narrower than stage 3 but still a 7.0x12.6 m block flush with
+          neither main-block wall (Section 7: south wall flush), its eight-sash shed dormer is an evenly spaced
+          protruding box vs three pairs flanked by singles, the left tripartite window overlaps the left front doorway,
+          upper front is four windows with no central door vs three left + door + two right, both side walls are
+          regularised to 4x2 vs the documented asymmetric north/south rhythms, and the new breezeway/fire escape
+          are an open canopy and floating stair on the east face vs the enclosed windowed breezeway at the southwest
+          corner and west-end ladder/fire escape.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: f0e0ae6e-9d4e-4ca2-b771-afeaed844e13
+      version: 2

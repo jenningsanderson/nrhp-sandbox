@@ -49,7 +49,7 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 held_reason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted,
   iteration continues
-footprint_problem: merged
+footprint_problem: too-big
 ---
 
 # 80003966 — Salina Hospital

@@ -2,12 +2,14 @@
 
 The lists below are older exceptions. They may only shrink: fix one, then delete its entry.
 """
-import ast, re, unittest
+import re, unittest
 from collections import defaultdict
 from functools import cache
 from pathlib import Path
 
 import yaml
+
+from pipeline.footprints import declared
 
 ROOT = Path(__file__).resolve().parents[1]
 REF = re.compile(r"\d{8,9}")
@@ -44,13 +46,19 @@ class SelfContained(unittest.TestCase):
                 self.assertIsNone(READS_DATA.search(script.read_text()), "put the footprint in sculpt.py instead")
                 self.assertEqual(reading_modules(script), frozenset(), "a shared module it uses reads conflation/ or a cache")
 
+    def test_scripts_create_the_rounds_folder_they_write_to(self):
+        # git ignores rounds/, so it's missing in a fresh clone and on GitHub
+        uses = re.compile(r'/ *["\']rounds["\']')
+        broken = {s.parent.name for s in ROOT.glob("models/*/*/*/sculpt.py") if uses.search(t := s.read_text()) and "mkdir" not in t}
+        self.assertEqual(broken, set(), 'add (HERE/"rounds").mkdir(exist_ok=True) before writing')
+
     def test_scripts_and_index_name_the_same_footprint_version(self):
         without = set()
         loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
         scripts = defaultdict(dict)
         for script in ROOT.glob("models/*/*/*/sculpt.py"):
-            m = re.search(r"^FOOTPRINTS=(\[.*?^\])", script.read_text(), re.M | re.S)
-            if m: scripts[script.parents[1]][script.parent.name] = ast.literal_eval(m[1])
+            footprints = declared(script.read_text())
+            if footprints: scripts[script.parents[1]][script.parent.name] = footprints
             else: without.add(script.parent.name)
         self.assertEqual(without - WITHOUT_FOOTPRINT, set(), "these need FOOTPRINTS with gersId, version and outline")
         for county, found in scripts.items():
@@ -60,7 +68,9 @@ class SelfContained(unittest.TestCase):
                     entries = [e for e in models.values() if ref in map(str, e.get("nrhpRefs") or [])]
                     self.assertIn(footprints[0]["gersId"], [e.get("gersId") for e in entries])
                     pairs = lambda fs: {(f["gersId"], f["version"]) for f in fs}
-                    self.assertEqual(pairs(footprints), pairs(f for e in entries for f in e.get("overture") or []))
+                    # buildings that share an entry have a script each, and the entry lists the footprints of them all
+                    refs = {str(r) for e in entries for r in e["nrhpRefs"]} & set(found)
+                    self.assertEqual({p for r in refs for p in pairs(found[r])}, pairs(f for e in entries for f in e.get("overture") or []))
 
 
 if __name__ == "__main__":

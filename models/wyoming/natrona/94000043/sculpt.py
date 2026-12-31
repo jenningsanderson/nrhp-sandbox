@@ -193,6 +193,7 @@ def build5():
 SPEC5=ModelSpec(REF,NAME,GERS,[1.0,0.99,0.95,1],[0.58,0.25,0.15,1],[0.18,0.14,0.10,1],TEXTURE,EAVE,TOTAL,
  "Stage-5 fix: documented 15.5x11.9 m hall + 7.3x3.0 vestibule + north additions; footprint wrong-shape, hall not compressed.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC5,build5().B.g,HERE,"candidate",stage=5,
         wall_color_from_stage=5,wall_color=[1,1,1,1],

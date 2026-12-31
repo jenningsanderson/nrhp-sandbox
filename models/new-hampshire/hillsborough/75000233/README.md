@@ -1,0 +1,92 @@
+---
+nrhp_ref: 75000233
+name: Manchester City Hall
+state: new-hampshire
+county: hillsborough
+city: Manchester
+address: 908 Elm St.
+gers_id: 65babc9e-52ce-43be-8a84-39c4689121d9
+overture_version: 1
+status: finished
+lon: -71.463379645
+lat: 42.991001136
+eave_height_m: 13.0
+total_height_m: 26.5
+materials:
+  nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000233.pdf
+  nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000233.pdf
+  nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000233
+sculpt: sculpt.py
+anchor:
+  lon: -71.463379645
+  lat: 42.991001136
+  method: footprint-ring-vertex-mean (sculpt origin)
+  verified: true
+  footprint_source: overture 2026-12-16.0
+  footprint_wkb_hex: 0103000000010000009c0000004c8c65faa5dd51c005042967de7e454062ed39faa9dd51c047c5a464de7e4540c7287403aadd51c01d46f762de7e454097a4d70baadd51c04dca935ade7e4540df814b11aadd51c0be0fac4fde7e454067203b14aadd51c005d61643de7e454067203b14aadd51c0231dd434de7e4540df814b11aadd51c0d6236827de7e4540cd446c0baadd51c04769801cde7e45409188df03aadd51c00badf314de7e454062ed39faa9dd51c0b8ae9811de7e454062ed39faa9dd51c018192ebcdc7e4540c7287403aadd51c0c51ad3b8dc7e4540cd446c0baadd51c0895e46b1dc7e4540df814b11aadd51c0faa35ea6dc7e454067203b14aadd51c0adaaf298dc7e454067203b14aadd51c0cbf1af8adc7e4540df814b11aadd51c012b81a7edc7e4540cd446c0baadd51c083fd3273dc7e4540c7287403aadd51c04841a66bdc7e454062ed39faa9dd51c060837467dc7e4540978dcef9a9dd51c0d7cd7b52dc7e454062ed39faa9dd51c060f93dfbdb7e45402c4da5faa9dd51c09626a5a0db7e4540978dcef9a9dd51c0aeb02a0cdb7e4540fcc80803aadd51c05ab2cf08db7e454002e5000baadd51c01ff64201db7e45401422e010aadd51c0fb7b84f5da7e45409dc0cf13aadd51c04342efe8da7e45409dc0cf13aadd51c06089acdada7e45401422e010aadd51c0a84f17ceda7e454002e5000baadd51c019952fc3da7e4540fcc80803aadd51c04919ccbada7e4540978dcef9a9dd51c0f51a71b7da7e4540cd2d63f9a9dd51c02c065960d97e454032699d02aadd51c0d807fe5cd97e45403885950aaadd51c09d4b7155d97e45404ac27410aadd51c00e91894ad97e4540d3606413aadd51c0c0971d3dd97e4540d3606413aadd51c0dededa2ed97e45404ac27410aadd51c026a54522d97e45403885950aaadd51c097ea5d17d97e454032699d02aadd51c05b2ed10fd97e4540cd2d63f9a9dd51c073709f0bd97e454002cef7f8a9dd51c03e1b5eb5d77e454032699d02aadd51c0eb1c03b2d77e45403885950aaadd51c01ba19fa9d77e45407f620910aadd51c08ce6b79ed77e4540d3606413aadd51c0d3ac2292d77e4540d3606413aadd51c0f1f3df83d77e45407f620910aadd51c0a4fa7376d77e45403885950aaadd51c015408c6bd77e45409da9c601aadd51c0d983ff63d77e4540cd2d63f9a9dd51c08685a460d77e4540a3aeb5f7a9dd51c0757c0ff2d57e4540732a1900aadd51c0ce7f59ebd57e454050c76306aadd51c0d48448e1d57e45406d252a0aaadd51c01c4bb3d4d57e454002e5000baadd51c0399270c6d57e454044a67c08aadd51c0ec9804b9d57e4540c7287403aadd51c0c81e46add57e45408b6ce7fba9dd51c0f8a2e2a4d57e45402631adf2a9dd51c07b25da9fd57e4540f69507e9a9dd51c07b25da9fd57e4540915acddfa9dd51c0f8a2e2a4d57e4540569e40d8a9dd51c0c81e46add57e4540d92038d3a9dd51c0ec9804b9d57e45405c4aa7bfa8dd51c01618b2bad57e45405c4aa7bfa8dd51c09f718687d57e45407aa86dc3a8dd51c0e637f17ad57e45400f6844c4a8dd51c0993e856dd57e45401b892bc2a8dd51c04b451960d57e4540d3abb7bca8dd51c028cb5a54d57e454098ef2ab5a8dd51c0574ff74bd57e4540fd135caca8dd51c0dad1ee46d57e4540cd78b6a2a8dd51c0dad1ee46d57e4540683d7c99a8dd51c0c38f204bd57e45402d81ef91a8dd51c028cb5a54d57e4540e5a37b8ca8dd51c04b451960d57e4540f1c4628aa8dd51c0993e856dd57e454081f8af62a7dd51c016bc8d72d57e454081f8af62a7dd51c075c4c661d57e4540047ba75da7dd51c0514a0856d57e4540c8be1a56a7dd51c081cea44dd57e45406383e04ca7dd51c004519c48d57e454033e83a43a7dd51c004519c48d57e4540ceac003aa7dd51c0ec0ece4cd57e454093f07332a7dd51c0514a0856d57e45404b13002da7dd51c0e004f060d57e45405734e72aa7dd51c0c2bd326fd57e4540ecf3bd2ba7dd51c0a576757dd57e45400a52842fa7dd51c05db00a8ad57e45400a52842fa7dd51c0c21957b7d57e4540223bca1ca6dd51c057d92db8d57e4540a5bdc117a6dd51c0335f6facd57e45406a013510a6dd51c0ce2335a3d57e454004c6fa06a6dd51c0e665039fd57e4540d52a55fda5dd51c0e665039fd57e45403a4f86f4a5dd51c0ce2335a3d57e4540fe92f9eca5dd51c0335f6facd57e4540b7b585e7a5dd51c057d92db8d57e4540f97601e5a5dd51c0a4d299c5d57e45408d36d8e5a5dd51c0878bdcd3d57e454076f409eaa5dd51c03fc571e0d57e45401cf1bff0a5dd51c039c082ead57e4540ed6c23f9a5dd51c0e0bc38f1d57e4540ed6c23f9a5dd51c07448c55ad77e45408731e9efa5dd51c0c746205ed77e45408115f1e7a5dd51c098c28366d77e454070d811e2a5dd51c0277d6b71d77e4540e73922dfa5dd51c07476d77ed77e4540e73922dfa5dd51c0562f1a8dd77e454070d811e2a5dd51c00f69af99d77e45404c755ce8a5dd51c032e36da5d77e4540529154f0a5dd51c0d9df23acd77e4540b7cc8ef9a5dd51c02cde7eafd77e4540812cfaf9a5dd51c0c76efa0ed97e45401cf1bff0a5dd51c01a6d5512d97e454016d5c7e8a5dd51c05529e219d97e45400498e8e2a5dd51c079a3a025d97e4540b1998ddfa5dd51c0c69c0c33d97e4540b1998ddfa5dd51c014967840d97e45400498e8e2a5dd51c0618fe44dd97e454016d5c7e8a5dd51c0f049cc58d97e45401cf1bff0a5dd51c02c065960d97e4540812cfaf9a5dd51c07f04b463d97e4540812cfaf9a5dd51c0605b9ab6da7e45401cf1bff0a5dd51c0b459f5b9da7e454016d5c7e8a5dd51c084d558c2da7e45400498e8e2a5dd51c0139040cdda7e4540b1998ddfa5dd51c06089acdada7e4540b1998ddfa5dd51c04342efe8da7e45400498e8e2a5dd51c0fb7b84f5da7e454016d5c7e8a5dd51c01ff64201db7e45401cf1bff0a5dd51c05ab2cf08db7e4540812cfaf9a5dd51c019f1530bdb7e45404c8c65faa5dd51c0f4424b68dc7e45401cf1bff0a5dd51c04841a66bdc7e454016d5c7e8a5dd51c083fd3273dc7e45400498e8e2a5dd51c012b81a7edc7e45407cf9f8dfa5dd51c060b1868bdc7e45407cf9f8dfa5dd51c0426ac999dc7e4540cff753e3a5dd51c08f6335a7dc7e4540e13433e9a5dd51c01e1e1db2dc7e4540e7502bf1a5dd51c059daa9b9dc7e45404c8c65faa5dd51c0add804bddc7e45404c8c65faa5dd51c04d6e6f12de7e4540e7502bf1a5dd51c0a06cca15de7e4540e13433e9a5dd51c0dc28571dde7e4540cff753e3a5dd51c06be33e28de7e45407cf9f8dfa5dd51c0b8dcaa35de7e4540465964e0a5dd51c09a95ed43de7e4540cff753e3a5dd51c0e88e5951de7e4540ab949ee9a5dd51c07649415cde7e4540b1b096f1a5dd51c0b205ce63de7e45404c8c65faa5dd51c005042967de7e4540
+  bbox:
+  - -71.4635058
+  - 42.9908837
+  - -71.463249
+  - 42.9911622
+publishable: true
+held_reason: null
+footprint_problem: none
+quality:
+  verdict: PASS
+  score: 3.8
+  scores_massing_openings_features_materials_footprint:
+  - 4.0
+  - 4.0
+  - 3.0
+  - 3.0
+  - 5.0
+  footprint_fit: 5.0
+  held_reason: null
+  sculptor_agent: null
+  judge_agent: null
+  fix_agent: null
+  rejudge_agent: null
+  review_status: independent judge (did not sculpt)
+  note: ship everything, quality noted; iterate up to 10 while improving
+---
+
+# 75000233 — Manchester City Hall
+
+Bespoke `sculpt.py`, no arguments, writes `candidate.gltf` beside itself.
+Rounds `rounds/stage-1.gltf`, `stage-2.gltf`, `stage-3.gltf` (= candidate).
+Status held awaiting independent judge; no judge scores claimed.
+
+## Evidence (Section 7 read; Photos PDF viewed)
+
+1844-45 3-story brick+granite, 5 bays Elm St x 3 bays Market St, Market end center extension tower rising several stories, granite engaged column/sham-buttress bay divisions crenellated midway + half-octagonal above, 1st floor storefronts, crenellated granite coursing above, upper floors red brick each bay one 2-story window of 3 pointed arches under granite label trefoils wood panel at 3rd floor, tower larger 2-story pointed window granite cap crockets finial, quatrefoil wood band around, parapet wooden balustrade squat columns pointed arches, octagonal granite pinnacles at divisions, tower clock each side, granite crenellations, low roof, wooden octagonal lantern pointed arch each face with bell, pinnacles removed. Photo Elm+Market corner viewed.
+
+## Match decision
+
+confident: point-in-footprint score115 dist0 name-sim1.00 Manchester City Hall; tower protrusion at south/Market end in outline. Chosen GERS `65babc9e-52ce-43be-8a84-39c4689121d9` v1, score 115.0,
+dist 0.0 m, area 588.4 m². Anchor = footprint ring vertex-mean
+(-71.463379645, 42.991001136), never the NRHP point [-71.46331667099997, 42.99111877200005].
+
+## Model / stages / palette / heights
+
+1. Massing: footprint-rooted blocks/roof/tower forms per nomination (frame u at 0°).
+2. Openings/features: bay rhythm, doors and windows per Section 7/photos.
+3. Refinement: bands/cornices, chimneys, steps, finials/clocks as documented; lettering not modelled.
+
+Heights eave 13.0 m / total 26.5 m from nomination
+form/story count and photo proportion (documented tower heights where stated).
+Unseen elevations follow the documented rhythm. Mapillary not used — NPS
+text/photos were sufficient.
+
+## Judge reviews
+
+# Judge review — 75000233 Manchester City Hall
+Judge agent: ed95268d-a095-4f70-9066-055bf6d286cd
+Final scores: 4/4/3/3/5 = 3.8
+Verdict: PASS
+Largest discrepancy: Make the lantern an open octagonal colonnette with pointed arches (no solid cylinder/cone cap) and give clocks light faces.
+footprintProblem: none
+
+Five-bay Elm/three-bay Market massing, projecting Market tower, tall Gothic bay windows, clock discs, pinnacle/balustrade hints and confident point-in-footprint match read well against the corner photo.
+Crenellation is reduced to smooth bands/rails, pinnacles appear only on the front, east ground-floor openings are missing, and granite storefront/buttress material is mostly red brick with trim bands.
+Lantern silhouette is the main detail error: solid drum with window decals and cone cap versus wooden open arched lantern with bell and removed pinnacles.

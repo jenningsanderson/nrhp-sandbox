@@ -10,7 +10,7 @@ overture_version: 2
 status: held
 held_reason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted,
   iteration continues
-footprint_problem: offset
+footprint_problem: unsure-match
 lon: -104.6811965
 lat: 34.93601475
 eave_height_m: 5.6
