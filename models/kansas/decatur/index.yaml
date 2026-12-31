@@ -1,0 +1,307 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Decatur
+countySlug: decatur
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.542311
+- 39.809304
+- -100.177623
+- 39.849228
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  unmatched-14000114:
+    gersId: null
+    nrhpRefs:
+    - '14000114'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate within 100m; nearest 122m, point likely offset, cannot identify 40x43.5ft city hall
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000114'
+      name: Norcatur City Hall
+      city: Norcatur
+      county: Decatur
+      address: 107 N. Decatur Ave.
+      lon: -100.19062316199995
+      lat: 39.83922802500007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000114'
+        name: Norcatur City Hall
+        resourceType: building
+        address: 107 N. Decatur Ave.
+        city: Norcatur
+        county: Decatur
+        state: KANSAS
+        certDate: 2014-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.19062316199995
+        - 39.83922802500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000114.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000114.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000114
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 9a3f4a93-1c3b-4539-9b24-3158ed7dc155
+          version: 4
+          score: 0.0
+          distM: 159.5
+          areaM2: 336.3
+          height: 2.8271377086639404
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1908622
+          - 39.8377375
+        - gers: b15642d9-2545-4e1e-9934-119ba5031dad
+          version: 4
+          score: 0.0
+          distM: 176.1
+          areaM2: 136.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1894241
+          - 39.8378602
+        - gers: 2dfe32ba-b0aa-4b8e-b01e-9b6b12530cac
+          version: 4
+          score: 0.0
+          distM: 168.9
+          areaM2: 42.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1896325
+          - 39.8378675
+        - gers: 0ae292ba-a68e-4c01-b676-5fe6789b07c6
+          version: 2
+          score: 0.0
+          distM: 144.1
+          areaM2: 671.8
+          height: 4.101528167724609
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.1900131
+          - 39.8378696
+        - gers: 88c083d9-a46f-44f6-8d15-fc024af35e2d
+          version: 4
+          score: 0.0
+          distM: 152.1
+          areaM2: 167.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.191491
+          - 39.8379362
+      review: null
+  bfad9078-fc3b-44cf-93bb-40eee696e1d1:
+    gersId: bfad9078-fc3b-44cf-93bb-40eee696e1d1
+    nrhpRefs:
+    - '94001418'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture:
+    - gersId: bfad9078-fc3b-44cf-93bb-40eee696e1d1
+      version: 4
+    footprintProblem: merged
+    modelFile: 94001418/candidate.gltf
+    modelPath: models/kansas/decatur/94001418/candidate.gltf
+    bytes: 170393
+    sha256: 9fd93971697737e49e60ebf1ed4787521e9a76af0a6e793ece579a6b37d60472
+    web:
+    - ref: '94001418'
+      name: Bank of Oberlin
+      city: Oberlin
+      county: Decatur
+      address: 187 S. Penn
+      lon: -100.529522525
+      lat: 39.81978654375
+      gers: bfad9078-fc3b-44cf-93bb-40eee696e1d1
+      eave: 7.6
+      total: 8.3
+    anchor:
+      lon: -100.529522525
+      lat: 39.81978654375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000021000000689d4c37e42159c0a116de40dce843408b000231e42159c067d65240dae8434029dda7f4dd2159c021ee450fd7e84340f3f45b85de2159c0e0d4acd804e94340322bca5be42159c01a57b7d507e943405072874de42159c0a51e584403e9434019879fa4e52159c040e31d3b03e94340738ae99de52159c0beae152301e94340447fb273e42159c023ea4f2c01e9434067e2676de42159c07764ac36ffe8434043c13170e52159c03ca81f2fffe84340d2641069e52159c06d4c99e5fce843406e2f0ed3e32159c0d2736616fce843403d015eb0e52159c042be3a7df3e8434073a1f2afe52159c0f596bc4bf3e8434032b89c01e42159c0add05158f3e84340081cae7ae52159c034b3e08fece843409225cee5e12159c05c40c3f6eee84340638a28dce12159c0645122d3ebe8434051f4c0c7e02159c022d85d45ebe84340baac78d9e52159c0f92a9e1febe843401fd1a9d0e52159c0488c9e5be8e84340cdef8f52e42159c0d6468666e8e8434026f3d94be42159c08ac91b60e6e8434043345fcae52159c0fb0e3455e6e84340def824c1e52159c03e0a325de3e8434017f950fdde2159c020f1868fe3e843402f3b1ff9de2159c06e4c4f58e2e843407fc575e7e42159c03362b02ce2e8434038e801e2e42159c063be7273e0e843404b17ac82e22159c099751085e0e84340c87dab75e22159c05a50734ddce84340689d4c37e42159c0a116de40dce84340
+      bbox:
+      - -100.5296539
+      - 39.8190631
+      - -100.5291721
+      - 39.8205516
+    metadata:
+      nrhp:
+        ref: '94001418'
+        name: Bank of Oberlin
+        resourceType: building
+        address: 187 S. Penn
+        city: Oberlin
+        county: Decatur
+        state: KANSAS
+        certDate: 1994-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.52931099399996
+        - 39.81930446400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001418.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001418.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001418
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: bfad9078-fc3b-44cf-93bb-40eee696e1d1
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 4892.2
+          height: 6.198436260223389
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -100.5293852
+          - 39.8198284
+        topCandidates:
+        - gers: bfad9078-fc3b-44cf-93bb-40eee696e1d1
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 4892.2
+          height: 6.198436260223389
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: df5b26f4-4299-46c7-abb3-94b64cccab56
+          version: 4
+          score: 15.6
+          distM: 24.4
+          areaM2: 140.5
+          height: 3.5969882011413574
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.4m
+          centroid:
+          - -100.5296354
+          - 39.8191838
+        - gers: 8a946f35-52a2-41f1-bf60-205de9299db1
+          version: 4
+          score: 0.0
+          distM: 160.8
+          areaM2: 148.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.5296174
+          - 39.8177859
+        - gers: 58a4197b-9973-48fe-8db7-d397df9301ae
+          version: 4
+          score: 0.0
+          distM: 187.9
+          areaM2: 52.0
+          height: 2.8793303966522217
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.5280595
+          - 39.8178518
+        - gers: 4e8eb689-7562-4036-b487-c67ba4a6df51
+          version: 1
+          score: 0.0
+          distM: 135.1
+          areaM2: 670.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.5293828
+          - 39.817866
+      review:
+        sculptorAgent: 80b655de-7ee1-4fe1-b6f0-89ac61886bfc
+        judgeAgent: 070a3a21-6d33-4451-ae3c-0c96046edb16
+        fixAgent: 76c236b9-0b45-455f-90d6-1c51a6a038bd
+        rejudgeAgent: eaa83a2a-5d5a-4113-9574-86edc5d6f978
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Footprint remains a merged whole-block strip, so placement within it (now corrected to the Penn
+          Street edge) rests on the NRHP point/documented size rather than a bank-only outline.
+        judgeRounds: 2

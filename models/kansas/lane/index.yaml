@@ -1,0 +1,284 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Lane
+countySlug: lane
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.47688
+- 38.355777
+- -100.346085
+- 38.49255
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  unmatched-05000978:
+    gersId: null
+    nrhpRefs:
+    - 05000978
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: footprint fragmented strips, no defensible U-plan school footprint
+    heldRefs: []
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 05000978
+      name: Lane County Community High School
+      city: Dighton
+      county: Lane
+      address: 200 S. Wichita Ave.
+      lon: -100.46387986199994
+      lat: 38.48254957700004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 05000978
+        name: Lane County Community High School
+        resourceType: building
+        address: 200 S. Wichita Ave.
+        city: Dighton
+        county: Lane
+        state: KANSAS
+        certDate: 2005-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.46387986199994
+        - 38.48254957700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000978.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000978.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000978
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 81f78cf1-fc20-439c-8cc0-5eb160b74e08
+          version: 1
+          score: 33.0
+          distM: 7.0
+          areaM2: 232.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.0m
+          centroid:
+          - -100.4639601
+          - 38.482378
+        - gers: 838584f1-a7c4-48ed-b005-a103e63b8c0b
+          version: 4
+          score: 27.5
+          distM: 12.5
+          areaM2: 148.0
+          height: 3.4253909587860107
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -100.4639714
+          - 38.4827092
+        - gers: 7060b3d7-a297-474a-bc1d-0f38439fbb42
+          version: 1
+          score: 15.9
+          distM: 24.1
+          areaM2: 417.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -100.4636101
+          - 38.4822799
+        - gers: 4055f317-0662-416c-b6ea-82323095bd55
+          version: 4
+          score: 14.0
+          distM: 26.0
+          areaM2: 37.9
+          height: 5.542320728302002
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.4636238
+          - 38.482735
+        - gers: 3a792ce5-aedd-46ff-95e1-2a929a02f7dd
+          version: 2
+          score: 13.1
+          distM: 160.6
+          areaM2: 540.8
+          height: 6.089284896850586
+          name: Lane County Sheriff's Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Lane County Sheriff's Office'
+          centroid:
+          - -100.4652086
+          - 38.4813436
+      review: null
+  aebd5b6d-22d0-432b-b793-6b0d8cbb045b:
+    gersId: aebd5b6d-22d0-432b-b793-6b0d8cbb045b
+    nrhpRefs:
+    - '14000829'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lane
+    countySlug: lane
+    alsoInCounties: []
+    overture:
+    - gersId: aebd5b6d-22d0-432b-b793-6b0d8cbb045b
+      version: 4
+    footprintProblem: complex
+    modelFile: 14000829/candidate.gltf
+    modelPath: models/kansas/lane/14000829/candidate.gltf
+    bytes: 195970
+    sha256: 4a16e12389b07650448c759ee38b547ebb78bbe138b611a6fd9c8e57d580e76d
+    web:
+    - ref: '14000829'
+      name: Schwartz, Alexander & Anna, Farm
+      city: Dighton
+      county: Lane
+      address: 57 E. Rd. 70
+      lon: -100.3590751
+      lat: 38.3657898
+      gers: aebd5b6d-22d0-432b-b793-6b0d8cbb045b
+      eave: 3.4
+      total: 5.5
+    anchor:
+      lon: -100.3590751
+      lat: 38.3657898
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c07ba246fc1659c0461850b9d32e4340ea11595afc1659c012c946d6d02e4340aa2b9fe5f91659c0951d2cadd02e43408095e8d1f91659c0c96c3590d32e4340c07ba246fc1659c0461850b9d32e4340
+      bbox:
+      - -100.3591524
+      - 38.3657433
+      - -100.3589978
+      - 38.3658363
+    metadata:
+      nrhp:
+        ref: '14000829'
+        name: Schwartz, Alexander & Anna, Farm
+        resourceType: building
+        address: 57 E. Rd. 70
+        city: Dighton
+        county: Lane
+        state: KANSAS
+        certDate: 2014-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -100.35908499999994
+        - 38.36577700000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000829.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000829.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000829
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: aebd5b6d-22d0-432b-b793-6b0d8cbb045b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 128.3
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -100.3590751
+          - 38.3657898
+        topCandidates:
+        - gers: aebd5b6d-22d0-432b-b793-6b0d8cbb045b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 128.3
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d4b5dbc6-cb65-4e0d-b34c-9a80e813bb13
+          version: 4
+          score: 5.2
+          distM: 34.8
+          areaM2: 62.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.3592514
+          - 38.3661147
+        - gers: 4f77b09f-a2fa-4ce8-84d2-4427930ef347
+          version: 4
+          score: 0.0
+          distM: 71.4
+          areaM2: 104.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.3588646
+          - 38.366445
+      review:
+        sculptorAgent: d25f214a-7771-4765-8e16-73aa24455f7c
+        judgeAgent: 8aeb3918-cebe-450b-83a8-64b4b02f9ec3
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: fc733223-fb15-443a-82ec-89ee56b0bb63
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: hipped metal roof still reads steep/dominant and foundation band is dark accent rather than gray
+          stucco, though enlarged south porch now rises above eave on tall plinths and east enclosed porch is full-bay
+        judgeRounds: 2

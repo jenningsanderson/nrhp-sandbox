@@ -1,0 +1,352 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Wallace
+countySlug: wallace
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -101.607352
+- 38.900432
+- -101.570213
+- 38.9255
+counts:
+  entries: 2
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  670ec3ff-f979-440b-9817-aad658a6cd0d:
+    gersId: 670ec3ff-f979-440b-9817-aad658a6cd0d
+    nrhpRefs:
+    - '01000406'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; score 12.2 dist
+      27.8m, size convergence only
+    heldRefs:
+    - '01000406'
+    county: Wallace
+    countySlug: wallace
+    alsoInCounties: []
+    overture:
+    - gersId: 670ec3ff-f979-440b-9817-aad658a6cd0d
+      version: 2
+    footprintProblem: too-big
+    modelFile: 01000406/candidate.gltf
+    modelPath: models/kansas/wallace/01000406/candidate.gltf
+    bytes: 230559
+    sha256: 9ea91439321eeaed94fb778a7ba0e4622a6a7d9107271a64d6a9ceb0dc60df7d
+    web:
+    - ref: '01000406'
+      name: Clark--Robidoux House
+      city: Wallace
+      county: Wallace
+      address: 4th St.
+      lon: -101.59430915
+      lat: 38.91581805
+      gers: 670ec3ff-f979-440b-9817-aad658a6cd0d
+      eave: 4.9
+      total: 8.6
+    anchor:
+      lon: -101.59430915
+      lat: 38.91581805
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006ca862740a6659c017e7b9cf3b7543402afeef880a6659c06720e05a37754340ead21ade076659c00def833d377543402c7d8dc9076659c0beb55db23b7543406ca862740a6659c017e7b9cf3b754340
+      bbox:
+      - -101.594393
+      - 38.9157483
+      - -101.5942253
+      - 38.9158878
+    metadata:
+      nrhp:
+        ref: '01000406'
+        name: Clark--Robidoux House
+        resourceType: building
+        address: 4th St.
+        city: Wallace
+        county: Wallace
+        state: KANSAS
+        certDate: 2001-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -101.59435208199994
+        - 38.91550040900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000406.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000406.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000406
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; score 12.2 dist 27.8m, size convergence only
+        chosen:
+          gers: 670ec3ff-f979-440b-9817-aad658a6cd0d
+          version: 2
+          score: 12.2
+          distM: 27.8
+          areaM2: 213.4
+          height: 4.286931037902832
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -101.5943092
+          - 38.915818
+        topCandidates:
+        - gers: 670ec3ff-f979-440b-9817-aad658a6cd0d
+          version: 2
+          score: 12.2
+          distM: 27.8
+          areaM2: 213.4
+          height: 4.286931037902832
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c974c088-d614-4c1a-a175-1339c0adbcf0
+          version: 2
+          score: 0.0
+          distM: 163.2
+          areaM2: 144.8
+          height: 4.118643760681152
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5946211
+          - 38.9139778
+        - gers: 911503a6-0fc6-4403-b7a5-45f1450d2390
+          version: 4
+          score: 0.0
+          distM: 166.5
+          areaM2: 141.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5937546
+          - 38.9139947
+        - gers: 4fd2dfc3-598d-46a1-a9f9-7432ff9d7dc6
+          version: 2
+          score: 0.0
+          distM: 163.7
+          areaM2: 128.6
+          height: 2.8293535709381104
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5939272
+          - 38.9140143
+        - gers: 4dc53626-ea1b-416b-9511-26a0580653d7
+          version: 1
+          score: 0.0
+          distM: 134.7
+          areaM2: 16.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.5945403
+          - 38.9142755
+      review:
+        sculptorAgent: d25f214a-7771-4765-8e16-73aa24455f7c
+        judgeAgent: 8aeb3918-cebe-450b-83a8-64b4b02f9ec3
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: fc733223-fb15-443a-82ec-89ee56b0bb63
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: gables now break the eave on all elevations with centre arched triple window, but in render they
+          still read as boxy protruding dormer bodies with flat cheeks rather than flush centered gables in the facade plane,
+          under an over-dominant truncated hip
+        judgeRounds: 2
+  8f770a6f-e478-48f1-807d-a82c841180f9:
+    gersId: 8f770a6f-e478-48f1-807d-a82c841180f9
+    nrhpRefs:
+    - '72000528'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wallace
+    countySlug: wallace
+    alsoInCounties: []
+    overture:
+    - gersId: 8f770a6f-e478-48f1-807d-a82c841180f9
+      version: 1
+    footprintProblem: too-big
+    modelFile: 72000528/candidate.gltf
+    modelPath: models/kansas/wallace/72000528/candidate.gltf
+    bytes: 73083
+    sha256: 2e5d5479ca8cbf007abb7b2a7f00c604a06891f3f97292c7de04339a05285fa6
+    web:
+    - ref: '72000528'
+      name: Pond Creek Station
+      city: Wallace
+      county: Wallace
+      address: E of Wallace on U.S. 40
+      lon: -101.58324635
+      lat: 38.9103579
+      gers: 8f770a6f-e478-48f1-807d-a82c841180f9
+      eave: 5.4
+      total: 7.6
+    anchor:
+      lon: -101.58324635
+      lat: 38.9103579
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c9101148536559c009c7873485744340c9101148536559c0b460980288744340ab50ee88546559c0b460980288744340ab50ee88546559c009c7873485744340c9101148536559c009c7873485744340
+      bbox:
+      - -101.5832846
+      - 38.9103151
+      - -101.5832081
+      - 38.9104007
+    metadata:
+      nrhp:
+        ref: '72000528'
+        name: Pond Creek Station
+        resourceType: building
+        address: E of Wallace on U.S. 40
+        city: Wallace
+        county: Wallace
+        state: KANSAS
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.58321264999995
+        - 38.91043194900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000528.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000528.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000528
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8f770a6f-e478-48f1-807d-a82c841180f9
+          version: 1
+          score: 36.5
+          distM: 3.5
+          areaM2: 63.1
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 3.5m
+          centroid: &id006
+          - -101.5832463
+          - 38.9103579
+        topCandidates:
+        - gers: 8f770a6f-e478-48f1-807d-a82c841180f9
+          version: 1
+          score: 36.5
+          distM: 3.5
+          areaM2: 63.1
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: ea63a0d8-87e2-4b35-9c66-cafd56a9aea0
+          version: 4
+          score: 30.3
+          distM: 9.7
+          areaM2: 85.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.7m
+          centroid:
+          - -101.5831639
+          - 38.9105647
+        - gers: c149d385-5fbc-43d3-8ecd-755d9aaa16fb
+          version: 2
+          score: 27.5
+          distM: 12.5
+          areaM2: 1026.7
+          height: 4.443378448486328
+          name: Fort Wallace Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -101.5829474
+          - 38.9105465
+        - gers: 339b0875-7e99-48dd-bc92-5b6943356eda
+          version: 1
+          score: 13.4
+          distM: 26.6
+          areaM2: 135.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.5836106
+          - 38.9103838
+        - gers: 6fdf4f73-fe9e-4f7f-8902-9480986c2097
+          version: 1
+          score: 0.0
+          distM: 86.1
+          areaM2: 115.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.5842592
+          - 38.9102026
+      review:
+        sculptorAgent: d25f214a-7771-4765-8e16-73aa24455f7c
+        judgeAgent: 8aeb3918-cebe-450b-83a8-64b4b02f9ec3
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: fc733223-fb15-443a-82ec-89ee56b0bb63
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: sign board remains blank (lettering not modelled) and rear/side openings are partly inferred,
+          though documented 16 ft front width now reads correctly
+        judgeRounds: 2

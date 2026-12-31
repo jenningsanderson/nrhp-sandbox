@@ -1,0 +1,369 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Norton
+countySlug: norton
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.111748
+- 39.598383
+- -99.874881
+- 39.996988
+counts:
+  entries: 4
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 3
+  publishableRefs: 0
+models:
+  unmatched-03000366:
+    gersId: null
+    nrhpRefs:
+    - '03000366'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Norton
+    countySlug: norton
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '03000366'
+      name: North Fork Solomon River Lattice Truss Bridge
+      city: Lenora
+      county: Norton
+      address: Rd. W&, 0.1 mi. S of int with Rd. BB, 1.5 mi. W of Lenora
+      lon: -100.03036080799995
+      lat: 39.608382978000066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '03000366'
+        name: North Fork Solomon River Lattice Truss Bridge
+        resourceType: structure
+        address: Rd. W&, 0.1 mi. S of int with Rd. BB, 1.5 mi. W of Lenora
+        city: Lenora
+        county: Norton
+        state: KANSAS
+        certDate: 2003-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -100.03036080799995
+        - 39.608382978000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000366.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000366.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000366
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  3f8bb9c8-eeaa-4544-9748-7b904565793a:
+    gersId: 3f8bb9c8-eeaa-4544-9748-7b904565793a
+    nrhpRefs:
+    - 04000684
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 04000684
+    county: Norton
+    countySlug: norton
+    alsoInCounties: []
+    overture:
+    - gersId: 3f8bb9c8-eeaa-4544-9748-7b904565793a
+      version: 4
+    footprintProblem: too-small
+    modelFile: 04000684/candidate.gltf
+    modelPath: models/kansas/norton/04000684/candidate.gltf
+    bytes: 202733
+    sha256: 4c4c93d16850d3220cf973233ade73fe164e37f7816f8b34ffa6568c4cc353f1
+    web:
+    - ref: 04000684
+      name: Barbeau House
+      city: Lenora
+      county: Norton
+      address: 210 E. Washington Ave.
+      lon: -100.00039546666666
+      lat: 39.61079363333334
+      gers: 3f8bb9c8-eeaa-4544-9748-7b904565793a
+      eave: 7.0
+      total: 12.6
+    anchor:
+      lon: -100.00039546666666
+      lat: 39.61079363333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f22b312a040059c03cf4ddad2cce4340f22b312a040059c064c33f1130ce4340d3061676070059c064c33f1130ce4340d3061676070059c0b3f0f5b52ece4340081ad8cf070059c0b3f0f5b52ece4340081ad8cf070059c03cf4ddad2cce4340f22b312a040059c03cf4ddad2cce4340
+      bbox:
+      - -100.0004768
+      - 39.6107385
+      - -100.0002542
+      - 39.6108419
+    metadata:
+      nrhp:
+        ref: 04000684
+        name: Barbeau House
+        resourceType: building
+        address: 210 E. Washington Ave.
+        city: Lenora
+        county: Norton
+        state: KANSAS
+        certDate: 2004-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -100.00022555699996
+        - 39.610808795000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000684.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000684.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000684
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3f8bb9c8-eeaa-4544-9748-7b904565793a
+          version: 4
+          score: 37.5
+          distM: 2.5
+          areaM2: 210.9
+          height: 5.312401294708252
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 2.5m
+          centroid: &id003
+          - -100.0003615
+          - 39.610789
+        topCandidates:
+        - gers: 3f8bb9c8-eeaa-4544-9748-7b904565793a
+          version: 4
+          score: 37.5
+          distM: 2.5
+          areaM2: 210.9
+          height: 5.312401294708252
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: bfd2d837-04a5-4ae5-8c22-7c960e8a01e1
+          version: 4
+          score: 13.2
+          distM: 26.8
+          areaM2: 216.9
+          height: 3.732714891433716
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.9998223
+          - 39.6107753
+        - gers: a16023b9-373b-45af-afdb-8d78438a768d
+          version: 4
+          score: 0.0
+          distM: 163.6
+          areaM2: 54.8
+          height: 5.530192852020264
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.9990656
+          - 39.6095807
+        - gers: 16814a58-e014-4ede-8bbf-bc7008f59638
+          version: 4
+          score: 0.0
+          distM: 180.8
+          areaM2: 499.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0018997
+          - 39.609587
+        - gers: 9ffe7b09-6996-4e84-a24e-092d47923548
+          version: 4
+          score: 0.0
+          distM: 129.5
+          areaM2: 272.0
+          height: 3.1585800647735596
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0005461
+          - 39.609603
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Roof is a plain steep hip with two small dormers; Section 7/photos show the hip intersected by
+          five dominant gables (south centre-bay gable with diamond lattice/sunburst, west formal-entry gable, etc.), so the
+          Queen Anne gabled silhouette is largely missing.
+        judgeRounds: 2
+  unmatched-10001144:
+    gersId: null
+    nrhpRefs:
+    - '10001144'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Norton
+    countySlug: norton
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '10001144'
+      name: Norton Downtown Historic District
+      city: Norton
+      county: Norton
+      address: Generally bounded by E Lincoln St, S 1st St, E Penn St, and S Norton Ave
+      lon: -99.88788085349492
+      lat: 39.82859530433856
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '10001144'
+        name: Norton Downtown Historic District
+        resourceType: district
+        address: Generally bounded by E Lincoln St, S 1st St, E Penn St, and S Norton Ave
+        city: Norton
+        county: Norton
+        state: KANSAS
+        certDate: 2011-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 43
+        point:
+        - -99.88788085349492
+        - 39.82859530433856
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10001144.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10001144.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10001144
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-89002191:
+    gersId: null
+    nrhpRefs:
+    - '89002191'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Norton
+    countySlug: norton
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89002191'
+      name: West Sappa Creek Lattice
+      city: Norton
+      county: Norton
+      address: NW of Norton over West Sappa Creek
+      lon: -100.09874756299996
+      lat: 39.98698803600007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89002191'
+        name: West Sappa Creek Lattice
+        resourceType: structure
+        address: NW of Norton over West Sappa Creek
+        city: Norton
+        county: Norton
+        state: KANSAS
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -100.09874756299996
+        - 39.98698803600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002191.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002191.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002191
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 87ecdd2d-bc9d-4f5f-9049-9ae2e95322b9
+          version: 4
+          score: 0.0
+          distM: 184.1
+          areaM2: 72.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.097588
+          - 39.9884395
+      review: null

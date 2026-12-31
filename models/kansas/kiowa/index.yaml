@@ -1,0 +1,429 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Kiowa
+countySlug: kiowa
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -99.521766
+- 37.516717
+- -99.279399
+- 37.615684
+counts:
+  entries: 3
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  4860904d-2056-4123-89fd-19e4fdd2cb7e:
+    gersId: 4860904d-2056-4123-89fd-19e4fdd2cb7e
+    nrhpRefs:
+    - 09000029
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Kiowa
+    countySlug: kiowa
+    alsoInCounties: []
+    overture:
+    - gersId: 4860904d-2056-4123-89fd-19e4fdd2cb7e
+      version: 1
+    footprintProblem: complex
+    modelFile: 09000029/candidate.gltf
+    modelPath: models/kansas/kiowa/09000029/candidate.gltf
+    bytes: 210641
+    sha256: 48cad5e1e2caa36934ab251508f863cef4a6943818237e36119946dbf94f0b96
+    web:
+    - ref: 09000029
+      name: Robinett, S.D., Building
+      city: Greensburg
+      county: Kiowa
+      address: 148 S. Main
+      lon: -99.2924653
+      lat: 37.60531416
+      gers: 4860904d-2056-4123-89fd-19e4fdd2cb7e
+      eave: 7.9
+      total: 8.7
+    anchor:
+      lon: -99.2924653
+      lat: 37.60531416
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000ba0ace85b6d258c0fcadf8e17bcd4240773a4668bad258c0a9af9dde7bcd4240e27a6f67bad258c00fdda28279cd42408b72c4b5b5d258c063dbfd8579cd424020329bb6b5d258c0916dcfe27bcd4240ba0ace85b6d258c0fcadf8e17bcd4240
+      bbox:
+      - -99.2926274
+      - 37.6052707
+      - -99.2923407
+      - 37.6053432
+    metadata:
+      nrhp:
+        ref: 09000029
+        name: Robinett, S.D., Building
+        resourceType: building
+        address: 148 S. Main
+        city: Greensburg
+        county: Kiowa
+        state: KANSAS
+        certDate: 2009-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.29239869399998
+        - 37.60523668600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000029.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000029.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000029
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4860904d-2056-4123-89fd-19e4fdd2cb7e
+          version: 1
+          score: 56.4
+          distM: 3.8
+          areaM2: 202.1
+          height: null
+          name: S.D. Robinett Building
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 3.8m
+          - name-sim 0.81 'S.D. Robinett Building'
+          centroid: &id003
+          - -99.292484
+          - 37.6053069
+        topCandidates:
+        - gers: 4860904d-2056-4123-89fd-19e4fdd2cb7e
+          version: 1
+          score: 56.4
+          distM: 3.8
+          areaM2: 202.1
+          height: null
+          name: S.D. Robinett Building
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 53c4e5a6-7369-4a13-a4f4-141ee9826952
+          version: 2
+          score: 28.2
+          distM: 11.8
+          areaM2: 1479.8
+          height: 5.225327014923096
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.8m
+          centroid:
+          - -99.2924749
+          - 37.6056822
+        - gers: 3a9602da-c70c-4d9b-af44-7cf9918250bd
+          version: 2
+          score: 19.6
+          distM: 20.4
+          areaM2: 1158.2
+          height: 7.3008832931518555
+          name: Twilight Theatre
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.4m
+          centroid:
+          - -99.2924077
+          - 37.6049196
+        - gers: 73ebcae9-64cf-4d8b-8f0f-7e4f30b24721
+          version: 2
+          score: 0.0
+          distM: 136.7
+          areaM2: 696.2
+          height: 4.702058792114258
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.2924912
+          - 37.603861
+        - gers: 591de334-15bd-4055-a8f4-e7ade9fe13d7
+          version: 4
+          score: 0.0
+          distM: 152.2
+          areaM2: 232.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.2932425
+          - 37.6039385
+      review:
+        sculptorAgent: ac8b3f7d-c7c1-42bf-a9b3-e732096132aa
+        judgeAgent: 8e371bab-1940-432c-9ce6-809441cb9e01
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Text-only evidence with inferred heights/bay spacing; south second-story five paired-window groups
+          read as single sparse windows in render, signboard lettering absent, and one-story east vault protrudes 1.6 m beyond
+          footprint which may already include it.
+        judgeRounds: 1
+  unmatched-72000507:
+    gersId: null
+    nrhpRefs:
+    - '72000507'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kiowa
+    countySlug: kiowa
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '72000507'
+      name: Greensburg Well
+      city: Greensburg
+      county: Kiowa
+      address: Sycamore St.
+      lon: -99.29392992299995
+      lat: 37.60568357400007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '72000507'
+        name: Greensburg Well
+        resourceType: structure
+        address: Sycamore St.
+        city: Greensburg
+        county: Kiowa
+        state: KANSAS
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -99.29392992299995
+        - 37.60568357400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000507.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000507.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000507
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: b44c84f5-8ec3-487b-886c-2c15af277cc3
+          version: 2
+          score: 38.2
+          distM: 1.8
+          areaM2: 996.5
+          height: 4.790165424346924
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.8m
+          centroid:
+          - -99.2937479
+          - 37.6058379
+        - gers: 1d8a8e1c-0b93-45ac-bf1f-cfbba0c9b446
+          version: 1
+          score: 25.0
+          distM: 110.7
+          areaM2: 930.3
+          height: null
+          name: First Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -99.2948594
+          - 37.6066032
+        - gers: f545d97e-8da9-43bf-b07d-58a4279cc2d5
+          version: 2
+          score: 23.4
+          distM: 16.6
+          areaM2: 671.1
+          height: 4.1455230712890625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.6m
+          centroid:
+          - -99.2936592
+          - 37.6054526
+        - gers: 8d69c579-6152-4c3a-83a7-97a1a152a12b
+          version: 1
+          score: 5.6
+          distM: 34.4
+          areaM2: 56.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -99.294359
+          - 37.6055633
+        - gers: 7cbffe6c-6a76-4e8b-8116-fdecdce96f16
+          version: 2
+          score: 0.0
+          distM: 184.3
+          areaM2: 845.3
+          height: 4.925212860107422
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.2924168
+          - 37.6042883
+      review: null
+  92dd62ca-4bb8-4bf9-844b-ffe164ea6a9b:
+    gersId: 92dd62ca-4bb8-4bf9-844b-ffe164ea6a9b
+    nrhpRefs:
+    - '87001253'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; assumptive nearest,
+      clipped rectangle footprint of round barn
+    heldRefs:
+    - '87001253'
+    county: Kiowa
+    countySlug: kiowa
+    alsoInCounties: []
+    overture:
+    - gersId: 92dd62ca-4bb8-4bf9-844b-ffe164ea6a9b
+      version: 4
+    footprintProblem: too-small
+    modelFile: 87001253/candidate.gltf
+    modelPath: models/kansas/kiowa/87001253/candidate.gltf
+    bytes: 246578
+    sha256: 4f2f619bedcc88207e29193c38b042054b89697b0e040ffa0d55425c456f3e90
+    web:
+    - ref: '87001253'
+      name: Fromme-Birney Round Barn
+      city: Mullinville
+      county: Kiowa
+      address: SW of Mullinville
+      lon: -99.508958
+      lat: 37.526795
+      gers: 92dd62ca-4bb8-4bf9-844b-ffe164ea6a9b
+      eave: 3.05
+      total: 15.24
+    anchor:
+      lon: -99.508958
+      lat: 37.526795
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008527f4fa93e058c082c98d226bc342404a5d328e91e058c082c98d226bc342404a5d328e91e058c0c0e8f2e670c342408527f4fa93e058c0c0e8f2e670c342408527f4fa93e058c082c98d226bc34240
+      bbox:
+      - -99.509032
+      - 37.526707
+      - -99.508884
+      - 37.526883
+    metadata:
+      nrhp:
+        ref: '87001253'
+        name: Fromme-Birney Round Barn
+        resourceType: building
+        address: SW of Mullinville
+        city: Mullinville
+        county: Kiowa
+        state: KANSAS
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.50876581399996
+        - 37.52671688500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001253.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001253.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001253
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest, clipped rectangle footprint of round barn
+        chosen:
+          gers: 92dd62ca-4bb8-4bf9-844b-ffe164ea6a9b
+          version: 4
+          score: 29.6
+          distM: 10.4
+          areaM2: 255.4
+          height: 8.998028755187988
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 10.4m
+          centroid: &id006
+          - -99.508958
+          - 37.526795
+        topCandidates:
+        - gers: 92dd62ca-4bb8-4bf9-844b-ffe164ea6a9b
+          version: 4
+          score: 29.6
+          distM: 10.4
+          areaM2: 255.4
+          height: 8.998028755187988
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+      review:
+        sculptorAgent: 74988961-0560-4629-82ff-752afdabcae2
+        judgeAgent: fc733223-fb15-443a-82ec-89ee56b0bb63
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 16-gon is E-W compressed to the clipped rectangular ML footprint (13.07x19.46 m) instead of documented
+          21.34 m-diameter round plan, and double-pitch domical roof reads as a steep cone with only a subtle pitch break
+        judgeRounds: 1

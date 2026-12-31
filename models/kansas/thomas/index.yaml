@@ -1,0 +1,609 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Thomas
+countySlug: thomas
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -101.066662
+- 39.38333
+- -95.041965
+- 39.4089
+counts:
+  entries: 4
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  4e96440a-c652-4230-8cbe-3d60e522fdcd:
+    gersId: 4e96440a-c652-4230-8cbe-3d60e522fdcd
+    nrhpRefs:
+    - 03001259
+    status: held
+    publishable: false
+    held: true
+    heldReason: score30.6 size convergence, nearest rejected fire addition
+    heldRefs:
+    - 03001259
+    county: Thomas
+    countySlug: thomas
+    alsoInCounties: []
+    overture:
+    - gersId: 4e96440a-c652-4230-8cbe-3d60e522fdcd
+      version: 3
+    footprintProblem: none
+    modelFile: 03001259/candidate.gltf
+    modelPath: models/kansas/thomas/03001259/candidate.gltf
+    bytes: 156449
+    sha256: 161ad40243ada040754e700bc502420e686947b47d01ed234aa1867680c307df
+    web:
+    - ref: 03001259
+      name: Colby City Hall
+      city: Colby
+      county: Thomas
+      address: 585 N. Franklin Ave.
+      lon: -101.04552757
+      lat: 39.39882377
+      gers: 4e96440a-c652-4230-8cbe-3d60e522fdcd
+      eave: 5.2
+      total: 7.0
+    anchor:
+      lon: -101.04552757
+      lat: 39.39882377
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000e1a018b4eb4259c048a1d1c20ab34340f9e2e6afeb4259c0d200de0209b34340bf60dcb2e84259c072f8a41309b343401e801eb4e84259c0c680368309b343401f9d5f39e74259c096fc998b09b3434084d89942e74259c029c46d7e0db34340b33ff5b4e84259c0d5c5127b0db343409bfd26b9e84259c0cdc8207711b34340287e8cb9eb4259c0c290306711b343400a20c6b5eb4259c08ddfcac80fb34340abbb687eeb4259c016399f950fb343408841aa72eb4259c072207fc40ab34340e1a018b4eb4259c048a1d1c20ab34340
+      bbox:
+      - -101.0456375
+      - 39.3987125
+      - -101.0453628
+      - 39.3989705
+    metadata:
+      nrhp:
+        ref: 03001259
+        name: Colby City Hall
+        resourceType: building
+        address: 585 N. Franklin Ave.
+        city: Colby
+        county: Thomas
+        state: KANSAS
+        certDate: 2003-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.04527655299995
+        - 39.398899613000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001259.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001259.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001259
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; score30.6 size convergence, nearest rejected fire addition
+        chosen:
+          gers: 4e96440a-c652-4230-8cbe-3d60e522fdcd
+          version: 3
+          score: 30.6
+          distM: 9.4
+          areaM2: 530.4
+          height: 4.823080539703369
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 9.4m
+          centroid: &id003
+          - -101.0455151
+          - 39.3988313
+        topCandidates:
+        - gers: 3163cd0b-23e1-48dc-a1a9-0c73177a35e8
+          version: 1
+          score: 32.9
+          distM: 7.1
+          areaM2: 298.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.1m
+          centroid:
+          - -101.0453596
+          - 39.3989779
+        - gers: 4e96440a-c652-4230-8cbe-3d60e522fdcd
+          version: 3
+          score: 30.6
+          distM: 9.4
+          areaM2: 530.4
+          height: 4.823080539703369
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d5e405c1-fc80-4e2a-b125-b229b242a931
+          version: 3
+          score: 9.8
+          distM: 30.2
+          areaM2: 1250.2
+          height: 5.89612340927124
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0455426
+          - 39.3984014
+        - gers: 753b7c51-16f5-4a2c-9784-b9cc0da5de73
+          version: 3
+          score: 0.0
+          distM: 184.8
+          areaM2: 1439.0
+          height: 3.4447741508483887
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0467345
+          - 39.3973679
+        - gers: 5a8a4ed0-fdf6-40a1-8138-3501fa7f60eb
+          version: 5
+          score: 0.0
+          distM: 197.5
+          areaM2: 458.6
+          height: 4.94970178604126
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0436949
+          - 39.3974168
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: The west facade is flat — Section 7 describes stepped setbacks (centre chevron forward, inner
+          wing segments set back, outer segments far forward), but the model has one facade plane with shallow pilaster boxes,
+          so the Art Deco stepping reads only in the chevron parapet.
+        judgeRounds: 1
+  fc01d13f-8969-4519-8151-cee0bab066cf:
+    gersId: fc01d13f-8969-4519-8151-cee0bab066cf
+    nrhpRefs:
+    - '03001260'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '03001260'
+    county: Thomas
+    countySlug: thomas
+    alsoInCounties: []
+    overture:
+    - gersId: fc01d13f-8969-4519-8151-cee0bab066cf
+      version: 5
+    footprintProblem: merged
+    modelFile: 03001260/candidate.gltf
+    modelPath: models/kansas/thomas/03001260/candidate.gltf
+    bytes: 381966
+    sha256: 72859bda66dc17e367922f4065c4b468880028e323be83c6149cc068685e1978
+    web:
+    - ref: '03001260'
+      name: Colby Community High School
+      city: Colby
+      county: Thomas
+      address: 750 W. Third St.
+      lon: -101.05367532
+      lat: 39.39563034
+      gers: fc01d13f-8969-4519-8151-cee0bab066cf
+      eave: 8.4
+      total: 17.2
+    anchor:
+      lon: -101.05367532
+      lat: 39.39563034
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000004d00000081c0142f604359c0341f2114a5b24340c99d8834604359c01adf1797aab2434087078321614359c05ba09394aab243401cc75922614359c06dc3cd4eabb24340d4b59b85624359c019c5724babb243403ff6c484624359c07f1a52a0aab24340c74961de634359c0975c209caab24340744b06db634359c0fd2d01f8a7b2434079c086f1644359c0aa2fa6f4a7b24340025f76f4644359c0e4f96761aab243400d608033674359c03efdb15aaab24340a21f5734674359c0d2a2e30fabb2434041fadcbf684359c0eae4b10babb24340779a71bf684359c0de228b8faab243406a73524e6a4359c0f664598baab24340a013e74d6a4359c06d252a0aaab24340858ec29a6f4359c0732a1900aab24340858ec29a6f4359c0dec66647aab2434043f8bc87704359c0b547b945aab243406d776a89704359c018d3a7b0adb2434043c472f0714359c08313d1afadb2434000e6b56d734359c05a9423aeadb24340ade75a6a734359c02252d32ea6b24340549c5901744359c08d92fc2da6b24340bfdc8200744359c0fab083efa2b24340ddcd531d724359c0243031f1a2b24340ddcd531d724359c0bf3cae57a2b24340e60709ac774359c000fe2955a2b24340b16774ac774359c0642df477a5b243407c71f3d7754359c0f9ecca78a5b24340a6f0a0d9754359c07823980fadb24340edb36f93764359c07823980fadb24340b7cb2324774359c0e363c10eadb24340ed6bb823774359c0d274d1ebaab243401bfbed467a4359c0a9f523eaaab24340e55a59477a4359c061b9ef62abb24340e55a59477a4359c0e4f32feeabb24340507e41c17b4359c04f3459edabb24340507e41c17b4359c0baea4b80abb24340851ed6c07b4359c0ba3203f0aab243403d0a7cea7d4359c091b355eeaab24340e90b21e77d4359c075bd7ed29ab24340d85b14877d4359c00a7d55d39ab243400dfca8867d4359c0354af2b798b24340e06f0f9d794359c0f38876ba98b243401510a49c794359c0ad10fba996b24340700bf1a3754359c0000f56ad96b243409a8a9ea5754359c0fee208089cb24340b91caf40744359c092a2df089cb24340f4aa2924744359c09879bcda9bb243404e524fd5734359c0c2f869dc9bb2434001b8a349734359c0bc218d0a9cb243404ef9c6c6724359c069f51fe39bb24340ddcd531d724359c0da965c209cb24340de150b8d714359c045d7851f9cb24340de150b8d714359c0d4bf7f4e9cb2434025694826714359c03f00a94d9cb2434043c70e2a714359c0e20918b897b243406482d0306b4359c029d082ab97b2434070a3b72e6b4359c0b193b0259ab24340a529a7e26b4359c0465387269ab24340f20b0ade6b4359c0a13da8d5a1b24340030f67d96e4359c0f53b03d9a1b2434038affbd86e4359c08f705af0a2b24340a964a5ee6f4359c0243031f1a2b24340a964a5ee6f4359c06a4c88b9a4b24340ac06bc276a4359c0ff0b5fbaa4b24340e2a650276a4359c0a3772ae09eb243408933750d694359c0a3772ae09eb243405fb4c70b694359c04639e2da9ab2434079d4f3c9654359c0047866dd9ab24340a253a1cb654359c01af043ef9eb24340a972350d654359c0afaf1af09eb2434026f03d12654359c0ed6c23f9a5b243402c5789c3634359c0ababa7fba5b243409797b2c2634359c064a3bd0ba5b2434081c0142f604359c0341f2114a5b24340
+      bbox:
+      - -101.0545603
+      - 39.3952229
+      - -101.0527456
+      - 39.3959256
+    metadata:
+      nrhp:
+        ref: '03001260'
+        name: Colby Community High School
+        resourceType: building
+        address: 750 W. Third St.
+        city: Colby
+        county: Thomas
+        state: KANSAS
+        certDate: 2003-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.05366209199997
+        - 39.39577862700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001260.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001260.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001260
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fc01d13f-8969-4519-8151-cee0bab066cf
+          version: 5
+          score: 90.0
+          distM: 0.0
+          areaM2: 7233.5
+          height: 7.447694778442383
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -101.0537945
+          - 39.3955817
+        topCandidates:
+        - gers: fc01d13f-8969-4519-8151-cee0bab066cf
+          version: 5
+          score: 90.0
+          distM: 0.0
+          areaM2: 7233.5
+          height: 7.447694778442383
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 350fe72f-b500-4087-b72a-d16fa256df7f
+          version: 5
+          score: 0.0
+          distM: 158.5
+          areaM2: 223.3
+          height: 4.448938846588135
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0544952
+          - 39.394402
+        - gers: 622fa67c-59df-492c-bf12-eab0f144a97f
+          version: 5
+          score: 0.0
+          distM: 173.5
+          areaM2: 488.3
+          height: 4.426494121551514
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.055103
+          - 39.3944898
+        - gers: 926a5c1a-e5e7-49eb-a5f7-407ecfc3e501
+          version: 1
+          score: 0.0
+          distM: 149.5
+          areaM2: 13.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.0542525
+          - 39.3944908
+        - gers: 2a31f068-d85f-4e32-b09f-673effc551c3
+          version: 5
+          score: 0.0
+          distM: 146.2
+          areaM2: 127.9
+          height: 3.6947848796844482
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0545375
+          - 39.3945603
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: Campus modelled as disconnected slabs with voids (e.g. ~19 m gap west merged-addition mass to
+          auditorium) instead of one continuous merged-footprint building; historic core reads as separate gabled blocks,
+          tower squat/lost, not the photo's dominant north-facade tower.
+        judgeRounds: 2
+  unmatched-12001122:
+    gersId: null
+    nrhpRefs:
+    - '12001122'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: NRHP point erroneous ~500km east, needs rematch Colby
+    heldRefs: []
+    county: Thomas
+    countySlug: thomas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '12001122'
+      name: St. Thomas Hospital
+      city: Colby
+      county: Thomas
+      address: 210 S. Range Ave.
+      lon: -95.05496485199996
+      lat: 39.39333023900008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '12001122'
+        name: St. Thomas Hospital
+        resourceType: building
+        address: 210 S. Range Ave.
+        city: Colby
+        county: Thomas
+        state: KANSAS
+        certDate: 2013-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -95.05496485199996
+        - 39.39333023900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12001122.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12001122.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12001122
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: d2bbbcf6-5816-45e7-90ee-51ba75ce129f
+          version: 4
+          score: 0.0
+          distM: 120.2
+          areaM2: 180.0
+          height: 3.15295672416687
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.0546238
+          - 39.3944389
+        - gers: cc8a1567-6705-4053-9b14-440cb87d453c
+          version: 2
+          score: 0.0
+          distM: 174.7
+          areaM2: 410.3
+          height: 5.140286445617676
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.0541518
+          - 39.3949251
+      review: null
+  1b8494cc-da47-4d84-aea8-4858eb980ec6:
+    gersId: 1b8494cc-da47-4d84-aea8-4858eb980ec6
+    nrhpRefs:
+    - '76000842'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76000842'
+    county: Thomas
+    countySlug: thomas
+    alsoInCounties: []
+    overture:
+    - gersId: 1b8494cc-da47-4d84-aea8-4858eb980ec6
+      version: 3
+    footprintProblem: none
+    modelFile: 76000842/candidate.gltf
+    modelPath: models/kansas/thomas/76000842/candidate.gltf
+    bytes: 358618
+    sha256: 98d5e925b52046359bc7f6588ae71db2c6044c8aa7f5470d619f7fec761b5aa7
+    web:
+    - ref: '76000842'
+      name: Thomas County Courthouse
+      city: Colby
+      county: Thomas
+      address: 300 N. Court
+      lon: -101.04286399
+      lat: 39.39609236
+      gers: 1b8494cc-da47-4d84-aea8-4858eb980ec6
+      eave: 10.6
+      total: 24.0
+    anchor:
+      lon: -101.04286399
+      lat: 39.39609236
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000009d2b4a09c14259c07946b64eb7b243407fcd8305c14259c006346cefaeb24340ecbdf8a2bd4259c05932c7f2aeb24340817dcfa3bd4259c04c50c3b7b0b24340e7d2aef8bc4259c0e10f9ab8b0b24340dbb1c7fabc4259c0201b92a4b5b243408d70a47dbd4259c08b5bbba3b5b2434058d00f7ebd4259c06104e852b7b243409d2b4a09c14259c07946b64eb7b24340
+      bbox:
+      - -101.043032
+      - 39.3959636
+      - -101.0427839
+      - 39.3962196
+    metadata:
+      nrhp:
+        ref: '76000842'
+        name: Thomas County Courthouse
+        resourceType: building
+        address: 300 N. Court
+        city: Colby
+        county: Thomas
+        state: KANSAS
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.04286853899998
+        - 39.39596874700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000842.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000842.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000842
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1b8494cc-da47-4d84-aea8-4858eb980ec6
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 568.2
+          height: 11.78922176361084
+          name: Thomas County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Thomas County Courthouse'
+          centroid: &id009
+          - -101.0429146
+          - 39.3960926
+        topCandidates:
+        - gers: 1b8494cc-da47-4d84-aea8-4858eb980ec6
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 568.2
+          height: 11.78922176361084
+          name: Thomas County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: b51246b8-e36b-4e71-98a1-749519964b70
+          version: 1
+          score: 0.0
+          distM: 179.1
+          areaM2: 34.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.0436469
+          - 39.3944157
+        - gers: c4e0acf0-d49a-49d5-b478-d26c33fe3435
+          version: 5
+          score: 0.0
+          distM: 192.1
+          areaM2: 366.3
+          height: 3.903294086456299
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0443208
+          - 39.3944937
+        - gers: 37e3a267-c270-424e-8789-f526bdd8211b
+          version: 1
+          score: 0.0
+          distM: 159.5
+          areaM2: 614.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.0440416
+          - 39.3947282
+        - gers: b42cb8c5-c0b2-411e-8b12-aea1157f9fe3
+          version: 1
+          score: 0.0
+          distM: 131.5
+          areaM2: 35.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.0435296
+          - 39.3948628
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: clock now reads on tower sides and arch/panel moved to tower front, but pale hipped roof still
+          dominates, tower/spire remains squat and boxy-dormered vs photo, and a triangular east roof flap persists in render.
+        judgeRounds: 2

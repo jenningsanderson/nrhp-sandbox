@@ -1,0 +1,247 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Barber
+countySlug: barber
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -98.594044
+- 37.26585
+- -98.549081
+- 37.304809
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-69000059:
+    gersId: null
+    nrhpRefs:
+    - '69000059'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Barber
+    countySlug: barber
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '69000059'
+      name: Medicine Lodge Peace Treaty Site
+      city: Medicine Lodge
+      county: Barber
+      address: SE of Medicine Lodge
+      lon: -98.56208138201637
+      lat: 37.294808938686174
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '69000059'
+        name: Medicine Lodge Peace Treaty Site
+        resourceType: site
+        address: SE of Medicine Lodge
+        city: Medicine Lodge
+        county: Barber
+        state: KANSAS
+        certDate: 1969-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -98.56208138201637
+        - 37.294808938686174
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/69000059.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/69000059.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/69000059
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  5033d8ba-c848-4139-8253-279d2ee1e716:
+    gersId: 5033d8ba-c848-4139-8253-279d2ee1e716
+    nrhpRefs:
+    - '71000303'
+    status: held
+    publishable: false
+    held: true
+    heldReason: named footprint 82.9m from point, nearest rejected wrong
+    heldRefs:
+    - '71000303'
+    county: Barber
+    countySlug: barber
+    alsoInCounties: []
+    overture:
+    - gersId: 5033d8ba-c848-4139-8253-279d2ee1e716
+      version: 1
+    footprintProblem: none
+    modelFile: 71000303/candidate.gltf
+    modelPath: models/kansas/barber/71000303/candidate.gltf
+    bytes: 176776
+    sha256: 3ce787afd4db2e2667a103c7f9aca13534d769ffda12726617dd2967be1f1294
+    web:
+    - ref: '71000303'
+      name: Nation, Carry A., House
+      city: Medicine Lodge
+      county: Barber
+      address: 211 W. Fowler Ave.
+      lon: -98.582035375
+      lat: 37.2755902875
+      gers: 5033d8ba-c848-4139-8253-279d2ee1e716
+      eave: 3.6
+      total: 5.9
+    anchor:
+      lon: -98.582035375
+      lat: 37.2755902875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000081bf4ea03ea558c0646d9dc948a342405cc6f25341a558c06aa09ee348a342402c42565c41a558c065bb8cac46a34240a97ddf6440a558c0008052a346a3424068bc636740a558c0362383dc45a3424045a165dd3fa558c0b9a57ad745a3424062ff2be13fa558c0fb2477d844a342402dd8fcae3ea558c06c6a8fcd44a3424081bf4ea03ea558c0646d9dc948a34240
+      bbox:
+      - -98.5821143
+      - 37.2755372
+      - -98.5819474
+      - 37.2756619
+    metadata:
+      nrhp:
+        ref: '71000303'
+        name: Nation, Carry A., House
+        resourceType: building
+        address: 211 W. Fowler Ave.
+        city: Medicine Lodge
+        county: Barber
+        state: KANSAS
+        certDate: 1971-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.58104380599997
+        - 37.275850157000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000303.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000303.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000303
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; named footprint 82.9m from point, nearest rejected wrong
+        chosen:
+          gers: 5033d8ba-c848-4139-8253-279d2ee1e716
+          version: 1
+          score: 15.4
+          distM: 82.9
+          areaM2: 156.2
+          height: null
+          name: Carrie Nation House
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - name-sim 0.62 'Carrie Nation House'
+          centroid: &id003
+          - -98.5820203
+          - 37.275609
+        topCandidates:
+        - gers: 81b1d8fd-9391-4e40-b2ff-9a4a110e45ba
+          version: 3
+          score: 30.4
+          distM: 9.6
+          areaM2: 928.9
+          height: 3.834465503692627
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.6m
+          centroid:
+          - -98.5812052
+          - 37.2760745
+        - gers: f25297f2-a394-4be0-a7a7-a083b9ac90f2
+          version: 3
+          score: 16.4
+          distM: 23.6
+          areaM2: 284.8
+          height: 2.7333641052246094
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -98.5807713
+          - 37.2755811
+        - gers: f98f3ab8-ab5e-4653-9b69-fb58fab710ac
+          version: 3
+          score: 16.4
+          distM: 23.6
+          areaM2: 359.2
+          height: 3.143066167831421
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -98.5813153
+          - 37.2755757
+        - gers: a2a0a066-ea7d-47f3-b849-4b1a152e70a1
+          version: 3
+          score: 16.0
+          distM: 24.0
+          areaM2: 48.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -98.5807783
+          - 37.2759981
+        - gers: 5033d8ba-c848-4139-8253-279d2ee1e716
+          version: 1
+          score: 15.4
+          distM: 82.9
+          areaM2: 156.2
+          height: null
+          name: Carrie Nation House
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        sculptorAgent: aafbf1bd-dfc5-4b64-93aa-00ec25b45383
+        judgeAgent: 8e371bab-1940-432c-9ce6-809441cb9e01
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: 9c9cc10d-7b99-4eea-9c02-7da7dd4c0550
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Two front doors remain partly obscured by the porch roof in render and the central chimney reads
+          pale brown-grey rather than red brick, though both are present and correctly placed.
+        judgeRounds: 2

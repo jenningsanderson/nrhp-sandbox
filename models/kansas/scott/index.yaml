@@ -1,0 +1,351 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Scott
+countySlug: scott
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -100.93157
+- 38.366798
+- -100.89969
+- 38.683331
+counts:
+  entries: 2
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  3cd88b18-2f0e-4b77-a259-3d540bc3edde:
+    gersId: 3cd88b18-2f0e-4b77-a259-3d540bc3edde
+    nrhpRefs:
+    - '05000553'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; named footprint
+      153m from point, merged additions
+    heldRefs:
+    - '05000553'
+    county: Scott
+    countySlug: scott
+    alsoInCounties: []
+    overture:
+    - gersId: 3cd88b18-2f0e-4b77-a259-3d540bc3edde
+      version: 1
+    footprintProblem: complex
+    modelFile: 05000553/candidate.gltf
+    modelPath: models/kansas/scott/05000553/candidate.gltf
+    bytes: 262187
+    sha256: 08c8e892360387a43f419a13ed23207e76662481b8dfbb5abd1e0fc0dd7f1b9a
+    web:
+    - ref: '05000553'
+      name: Shallow Water School
+      city: Shallow Water
+      county: Scott
+      address: 180 Barclay Ave.
+      lon: -100.91222151666666
+      lat: 38.37527466666666
+      gers: 3cd88b18-2f0e-4b77-a259-3d540bc3edde
+      eave: 4.4
+      total: 8.6
+    anchor:
+      lon: -100.91222151666666
+      lat: 38.37527466666666
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000dc114e0b5e3a59c09f1caace0f3043409f1b3ff9603a59c08ddfcac80f304340ecfda1f4603a59c0e9b23d1f0a3043406694788a663a59c0c5387f130a304340f5375783663a59c01db74e1201304340ee3724ff5d3a59c0536eec2301304340dc114e0b5e3a59c09f1caace0f304340
+      bbox:
+      - -100.9125086
+      - 38.3750327
+      - -100.9119871
+      - 38.3754824
+    metadata:
+      nrhp:
+        ref: '05000553'
+        name: Shallow Water School
+        resourceType: building
+        address: 180 Barclay Ave.
+        city: Shallow Water
+        county: Scott
+        state: KANSAS
+        certDate: 2005-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.91269026099997
+        - 38.37679829600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000553.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000553.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000553
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; named footprint 153m from point, merged additions
+        chosen:
+          gers: 3cd88b18-2f0e-4b77-a259-3d540bc3edde
+          version: 1
+          score: 19.6
+          distM: 153.1
+          areaM2: 1685.0
+          height: null
+          name: Shallow Water Elementary School
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - name-sim 0.78 'Shallow Water Elementary School'
+          centroid: &id003
+          - -100.9122178
+          - 38.3752111
+        topCandidates:
+        - gers: 3cd88b18-2f0e-4b77-a259-3d540bc3edde
+          version: 1
+          score: 19.6
+          distM: 153.1
+          areaM2: 1685.0
+          height: null
+          name: Shallow Water Elementary School
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 37b652c4-df3c-4d50-bef1-aee870731cb2
+          version: 1
+          score: 0.0
+          distM: 140.2
+          areaM2: 489.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.9123812
+          - 38.3754239
+        - gers: 9cb8026b-c6b1-438e-a27b-448ff9c8f1c1
+          version: 1
+          score: 0.0
+          distM: 128.4
+          areaM2: 223.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.9120134
+          - 38.3756798
+        - gers: 813512ef-1db8-4548-b009-c436d4a15dfd
+          version: 4
+          score: 0.0
+          distM: 55.9
+          areaM2: 72.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.913125
+          - 38.3772376
+        - gers: 06cf908d-17f0-49a5-bab0-fe098025ecc2
+          version: 4
+          score: 0.0
+          distM: 63.8
+          areaM2: 125.0
+          height: 3.003856897354126
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9130763
+          - 38.3773681
+      review:
+        sculptorAgent: aafbf1bd-dfc5-4b64-93aa-00ec25b45383
+        judgeAgent: 8e371bab-1940-432c-9ce6-809441cb9e01
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: 9c9cc10d-7b99-4eea-9c02-7da7dd4c0550
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: 'Central gymnasium gable still reads as a low wedge submerged in the large flat-roof planes, with
+          east/west clerestories not legible, versus the raised gable gym behind the parapet in NPS photo #1; footprint remains
+          the merged original + 1962/1964 additions complex.'
+        judgeRounds: 2
+  40c22ac0-3559-46ce-9299-9a282406f666:
+    gersId: 40c22ac0-3559-46ce-9299-9a282406f666
+    nrhpRefs:
+    - '16000406'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '16000406'
+    county: Scott
+    countySlug: scott
+    alsoInCounties: []
+    overture:
+    - gersId: 40c22ac0-3559-46ce-9299-9a282406f666
+      version: 1
+    footprintProblem: too-small
+    modelFile: 16000406/candidate.gltf
+    modelPath: models/kansas/scott/16000406/candidate.gltf
+    bytes: 112234
+    sha256: c9e9ba541eb684fdd7bb878140a40c4d500df65b485336104052198fd6bf5dbf
+    web:
+    - ref: '16000406'
+      name: Steele, Herbert and Eliza, House
+      city: Scott City
+      county: Scott
+      address: W. Scott Lake Dr.
+      lon: -100.91856419999999
+      lat: 38.673325750000004
+      gers: 40c22ac0-3559-46ce-9299-9a282406f666
+      eave: 5.2
+      total: 7.6
+    anchor:
+      lon: -100.91856419999999
+      lat: 38.673325750000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ecf1e780c93a59c0ad05ac0b2e5643400ac67718c93a59c04634cbaf3056434075311702ca3a59c052c8df0731564340575d876aca3a59c0b999c0632e564340ecf1e780c93a59c0ad05ac0b2e564340
+      bbox:
+      - -100.9186045
+      - 38.6732802
+      - -100.9185239
+      - 38.6733713
+    metadata:
+      nrhp:
+        ref: '16000406'
+        name: Steele, Herbert and Eliza, House
+        resourceType: building
+        address: W. Scott Lake Dr.
+        city: Scott City
+        county: Scott
+        state: KANSAS
+        certDate: 2016-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -100.91856999999999
+        - 38.673331000000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000406.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000406.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000406
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 40c22ac0-3559-46ce-9299-9a282406f666
+          version: 1
+          score: 103.5
+          distM: 0.0
+          areaM2: 45.9
+          height: null
+          name: Steele Home Museum
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.54 'Steele Home Museum'
+          centroid: &id006
+          - -100.9185642
+          - 38.6733257
+        topCandidates:
+        - gers: 40c22ac0-3559-46ce-9299-9a282406f666
+          version: 1
+          score: 103.5
+          distM: 0.0
+          areaM2: 45.9
+          height: null
+          name: Steele Home Museum
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 376fbc32-a814-49ec-91bf-ade028bcb565
+          version: 4
+          score: 0.0
+          distM: 138.3
+          areaM2: 148.5
+          height: 3.6398653984069824
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9190595
+          - 38.6720772
+        - gers: c34a7cbf-1182-4d8d-acab-b3c2163f8cda
+          version: 4
+          score: 0.0
+          distM: 129.7
+          areaM2: 134.1
+          height: 2.8033134937286377
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9185885
+          - 38.6720895
+        - gers: 843a7d16-5250-4b08-a7a9-f01290ab3a7b
+          version: 4
+          score: 0.0
+          distM: 110.3
+          areaM2: 29.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.918452
+          - 38.672311
+        - gers: 1ccaacdb-5d9f-4a8b-9327-17ca6b512814
+          version: 4
+          score: 0.0
+          distM: 48.7
+          areaM2: 47.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9186022
+          - 38.6728372
+      review:
+        sculptorAgent: aafbf1bd-dfc5-4b64-93aa-00ec25b45383
+        judgeAgent: 8e371bab-1940-432c-9ce6-809441cb9e01
+        fixAgent: e848a3b1-cd2c-4b5b-b193-53d2331f43e5
+        rejudgeAgent: 9c9cc10d-7b99-4eea-9c02-7da7dd4c0550
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Footprint depth remains about half the nomination 30x30 ft square plan (9.2x5.0 m footprint),
+          compressing the house and deck-on-hip roof; slope condition (west one story / east two stories) is still only weakly
+          legible via small grade wedges.
+        judgeRounds: 2

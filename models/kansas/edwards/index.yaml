@@ -1,0 +1,353 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Edwards
+countySlug: edwards
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -99.509546
+- 37.891545
+- -99.397649
+- 37.946529
+counts:
+  entries: 3
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  878c398c-7000-4223-bee7-9e16b723d565:
+    gersId: 878c398c-7000-4223-bee7-9e16b723d565
+    nrhpRefs:
+    - '05000006'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; merged footprint,
+      NRHP point offset 181m; theatre modelled as east portion
+    heldRefs:
+    - '05000006'
+    county: Edwards
+    countySlug: edwards
+    alsoInCounties: []
+    overture:
+    - gersId: 878c398c-7000-4223-bee7-9e16b723d565
+      version: 3
+    footprintProblem: merged
+    modelFile: 05000006/candidate.gltf
+    modelPath: models/kansas/edwards/05000006/candidate.gltf
+    bytes: 106382
+    sha256: 0638c15ea2b080f1aec98c92c2b5c61d89eba2a94e60b001a3e3a049dfa5a511
+    web:
+    - ref: '05000006'
+      name: Palace Theater
+      city: Kinsley
+      county: Edwards
+      address: 222 E. 6th St.
+      lon: -99.4096819
+      lat: 37.9230994
+      gers: 878c398c-7000-4223-bee7-9e16b723d565
+      eave: 7.8
+      total: 10.4
+    anchor:
+      lon: -99.4096819
+      lat: 37.9230994
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a7d887ab39da58c0b3637ec921f6424031b1f9b836da58c012c8db0022f642408bb443b236da58c0d6e07d552ef64240fa04f5d239da58c07ddd335c2ef64240a7d887ab39da58c0b3637ec921f64240
+      bbox:
+      - -99.4097793
+      - 37.9229061
+      - -99.4095884
+      - 37.9232898
+    metadata:
+      nrhp:
+        ref: '05000006'
+        name: Palace Theater
+        resourceType: building
+        address: 222 E. 6th St.
+        city: Kinsley
+        county: Edwards
+        state: KANSAS
+        certDate: 2005-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.41064855099995
+        - 37.924768836000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000006.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000006.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000006
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged footprint, NRHP point offset 181m; theatre modelled as east portion
+        chosen:
+          gers: 878c398c-7000-4223-bee7-9e16b723d565
+          version: 3
+          score: 0.0
+          distM: 181.0
+          areaM2: 687.1
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002 []
+          centroid: &id003
+          - -99.4096822
+          - 37.9231013
+        topCandidates:
+        - gers: 878c398c-7000-4223-bee7-9e16b723d565
+          version: 3
+          score: 0.0
+          distM: 181.0
+          areaM2: 687.1
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 123aa2bb-12d7-44bd-a2f5-640c3bc3e4f6
+          version: 2
+          score: 0.0
+          distM: 158.9
+          areaM2: 375.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -99.410902
+          - 37.9232832
+        - gers: 3ccdd766-2449-4edd-8920-b95da22fb502
+          version: 2
+          score: 0.0
+          distM: 164.5
+          areaM2: 142.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -99.4101174
+          - 37.9232871
+        - gers: abc54385-9743-486d-8af4-f1963bbc78b5
+          version: 4
+          score: 0.0
+          distM: 162.7
+          areaM2: 267.0
+          height: 4.559543609619141
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.4114959
+          - 37.9233643
+        - gers: 4ba5d468-3df6-439e-ac1f-7a786aa7af4b
+          version: 4
+          score: 0.0
+          distM: 171.6
+          areaM2: 487.5
+          height: 3.6880834102630615
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.4094433
+          - 37.9233808
+      review:
+        sculptorAgent: 51cdd608-4c7e-4f34-97d0-eb1f9e9a299d
+        judgeAgent: 720ef408-ccf7-4751-ab30-250230a175cb
+        fixAgent: 76c236b9-0b45-455f-90d6-1c51a6a038bd
+        rejudgeAgent: eaa83a2a-5d5a-4113-9574-86edc5d6f978
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.0
+        - 2.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'Identity/footprint remains unverified: merged west party-wall neighbour and 181 m offset NRHP
+          point; modelled east slice is inference, not a confirmed match.'
+        judgeRounds: 2
+  unmatched-07001479:
+    gersId: null
+    nrhpRefs:
+    - 07001479
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Edwards
+    countySlug: edwards
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 07001479
+      name: Kinsley Civil War Monument
+      city: Kinsley
+      county: Edwards
+      address: L Rd., Hillside Cemetery
+      lon: -99.44830224399999
+      lat: 37.93652910800006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 07001479
+        name: Kinsley Civil War Monument
+        resourceType: object
+        address: L Rd., Hillside Cemetery
+        city: Kinsley
+        county: Edwards
+        state: KANSAS
+        certDate: 2008-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -99.44830224399999
+        - 37.93652910800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001479.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001479.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001479
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 3fd2326d-f926-4b6a-80cf-1e17670750bc
+          version: 4
+          score: 0.0
+          distM: 140.1
+          areaM2: 142.9
+          height: 3.369112014770508
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.4494265
+          - 37.937536
+        - gers: 26005e7a-f6f1-4bbe-8237-aafa72c89faf
+          version: 4
+          score: 0.0
+          distM: 137.9
+          areaM2: 55.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.4492945
+          - 37.9375555
+      review: null
+  unmatched-93000943:
+    gersId: null
+    nrhpRefs:
+    - '93000943'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Edwards
+    countySlug: edwards
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000943'
+      name: Gano Grain Elevator and Scale House
+      city: Kinsley
+      county: Edwards
+      address: Jct. of US 50 and Co. Rd 9
+      lon: -99.49654621399998
+      lat: 37.90154528800008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000943'
+        name: Gano Grain Elevator and Scale House
+        resourceType: structure
+        address: Jct. of US 50 and Co. Rd 9
+        city: Kinsley
+        county: Edwards
+        state: KANSAS
+        certDate: 1993-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.49654621399998
+        - 37.90154528800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000943.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000943.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000943
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 2d4474a8-384b-465b-8704-90447517e4a5
+          version: 1
+          score: 63.4
+          distM: 0.9
+          areaM2: 102.5
+          height: null
+          name: Gano Frain Elevator and Scale House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 0.9m
+          - name-sim 0.97 'Gano Frain Elevator and Scale House'
+          centroid:
+          - -99.4966266
+          - 37.9015676
+        - gers: c25c38cb-98f1-4bed-9d5c-dc3445bc3a32
+          version: 4
+          score: 31.2
+          distM: 8.8
+          areaM2: 37.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.8m
+          centroid:
+          - -99.496418
+          - 37.9016165
+      review: null
