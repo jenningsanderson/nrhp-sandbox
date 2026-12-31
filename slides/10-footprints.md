@@ -2,9 +2,9 @@
 
 | Problem we've recorded | Buildings |
 |---|---|
-| Footprint too big, often several buildings in one | 933 |
-| Too small, or the wrong shape | 350 |
-| Wrong building, or we can't be sure | 704 |
+| Footprint too big, often several buildings in one | 959 |
+| Too small, or the wrong shape | 356 |
+| Wrong building, or we can't be sure | 716 |
 | No footprint at all | 32 |
 
 A better sculptor can't fix these. A mapper can.

@@ -1,4 +1,4 @@
-## So far: 6,117 models in 14 states
+## So far: 6,225 models in 14 states
 
 | State | Models | State | Models |
 |---|---|---|---|
@@ -6,11 +6,11 @@
 | Washington | 932 | Wyoming | 266 |
 | Montana | 825 | Nevada | 233 |
 | Idaho | 715 | Alaska | 149 |
-| New Hampshire | 469 | Hawaii | 121 |
-| Vermont | 442 | Utah (under way) | 106 |
-| Delaware | 323 | New Mexico (under way) | 26 |
+| New Hampshire | 469 | New Mexico (under way) | 134 |
+| Vermont | 442 | Hawaii | 121 |
+| Delaware | 323 | Utah (under way) | 106 |
 
-Published as one GeoParquet file per state, 93 MB in all. The browser fetches only the buildings in view, so there's no map server to run.
+Published as one GeoParquet file per state, 94 MB in all. The browser fetches only the buildings in view, so there's no map server to run.
 
 Note:
 Counts are from the files published on December 31, 2026. About four in ten are held for more work, and are on the map with that noted in the index.
