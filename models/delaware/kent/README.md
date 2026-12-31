@@ -1,0 +1,151 @@
+# Kent County, Delaware — NRHP models
+
+Code only in GitHub: `index.yaml` (NRHP ref → GERS census) + per-building
+`<NRHP_REF>/sculpt.py` + `README.md`. Actual models/packages are in the
+separate county archive `delaware-kent-models.zip` (download/S3, not git).
+Ship everything with quality noted; iterate up to 10 rounds while improving.
+
+- Census entries: 136 · sculpt scripts: 0 · census refs without sculpt: 136
+- Index counts: `{"entries": 136, "finished": 0, "held": 0, "queued": 68, "unmatched": 68, "publishableRefs": 0}`
+
+| NRHP ref | Building | City | GERS | Status | Quality verdict | Score |
+|---|---|---|---|---|---|---|
+
+## Census refs without a sculpt script yet
+
+- 01001005 Durham--Shores House — status unmatched, held: no defensible footprint: nearest candidate 262.5m score 0.0
+- 01001009 White--Warren Tenant House — status unmatched, held: no defensible footprint: nearest candidate 291.5m score 0.0
+- 02001491 St. Joseph's Industrial School — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 100004082 Downtown Harrington Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 100009680 Vincelette Futuro House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 14000825 St. Stephen's P.E. Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 16000726 St. Paul A.M.E. Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 66000258 Dickinson, John, House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 70000170 Aspendale — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 71000217 Octagonal Schoolhouse — status unmatched, held: no defensible footprint: nearest candidate 13.3m score 26.7
+- 71000218 Loockerman Hall — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 71000219 Old Statehouse — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 71000220 Allee House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 71000221 Lowber, Matthew, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 71000222 Thorne, Parson, Mansion — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 71000223 Belmont Hall — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 72000277 Bradford-Loockerman House — status unmatched, held: no defensible footprint: nearest candidate 9.5m score 30.5
+- 72000278 Delaware State Museum Buildings — status unmatched, held: no defensible footprint: nearest candidate 25.5m score 14.5
+- 72000279 Governor's House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 72000280 Town Point — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 72000281 Barratt's Chapel — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 72000282 Duck Creek Village — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 72001500 Christ Church — status unmatched, held: no defensible footprint: nearest candidate 8.6m score 31.4
+- 73000485 Camden Friends Meetinghouse — status unmatched, held: no defensible footprint: nearest candidate 6.9m score 33.1
+- 73000486 Jones, Enoch, House — status unmatched, held: no defensible footprint: nearest candidate 30.0m score 26.1
+- 73000487 Eden Hill — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000488 Greenwold — status unmatched, held: no defensible footprint: nearest candidate 12.8m score 27.2
+- 73000489 Great Geneva — status unmatched, held: no defensible footprint: nearest candidate 16.0m score 24.0
+- 73000490 Tyn Head Court — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000491 Tharp House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000492 Barratt Hall — status unmatched, held: no defensible footprint: nearest candidate 6.1m score 33.9
+- 73000493 Bonwell House — status unmatched, held: no defensible footprint: nearest candidate 21.0m score 19.0
+- 73000494 Mordington — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000495 Cooper House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000496 Ruth Mansion House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000497 Snowland — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 73000498 Wheel of Fortune — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000499 Old Stone Tavern — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000500 Reed, Jehu, House — status unmatched, held: no defensible footprint: nearest candidate 33.3m score 6.7
+- 73000502 Christ Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000503 Bannister Hall and Baynard House — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 73000504 Ivy Dale Farm — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73000505 Sutton, Thomas, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 73002231 Lindale,John B.,House — status unmatched, held: no defensible footprint: nearest candidate 295.1m score 0.0
+- 74000595 Camden Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 74000596 Brecknock — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 74000597 Macomb Farm — status unmatched, held: no defensible footprint: nearest candidate 16.5m score 23.5
+- 74000598 Cheyney Clow's Rebellion, Scene of — status unmatched, held: site: tier S, never forced into a building footprint
+- 74000599 Somerville — status unmatched, held: no defensible footprint: nearest candidate 156.0m score 30.0
+- 75000542 Bullen, John, House — status unmatched, held: no defensible footprint: nearest candidate 7.0m score 33.0
+- 75002101 Delaware Boundary Markers — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 76000570 Vogl House — status unmatched, held: no defensible footprint: nearest candidate 245.5m score 0.0
+- 76000571 Cow Marsh Old School Baptist Church — status unmatched, held: no defensible footprint: nearest candidate 27.0m score 13.0
+- 77000383 Dover Green Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 77000385 Frederica Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 78000888 Cherbourg Round Barn — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 78000889 Truitt, Gov. George, House — status unmatched, held: no defensible footprint: nearest candidate 6.7m score 33.3
+- 78000890 Bank House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 78000891 Golden Mine — status unmatched, held: no defensible footprint: nearest candidate 16.6m score 23.4
+- 78000892 Wilkerson, J. H., & Son Brickworks — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 79000622 Victorian Dover Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 79000624 Port Mahon Lighthouse — status unmatched, held: site: tier S, never forced into a building footprint
+- 79003231 Logan School House K-834 — status unmatched, held: no defensible footprint: nearest candidate 6.7m score 33.3
+- 80000930 Smyrna Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80000931 Wyoming Railroad Station — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 81000191 Felton Railroad Station — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82001022 Moore House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82001023 Byrd's AME Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82001025 Walnut Farm — status unmatched, held: no defensible footprint: nearest candidate 82.8m score 25.0
+- 82001026 Raymond Neck Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 82001027 Peterson and Mustard's Hermitage Farm — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82001862 George Farmhouse — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82001863 Woodlawn — status unmatched, held: no defensible footprint: nearest candidate 9.9m score 30.1
+- 82002313 Coombe Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 82002314 Fennimore Store — status unmatched, held: no defensible footprint: nearest candidate 25.2m score 39.8
+- 82002315 Sipple House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82002316 Little Creek Methodist Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82002317 Stubbs, Elizabeth, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82002318 Woodley, Jonathan, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82002321 Lofland, Peter, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82002322 Milford New Century Club — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 82002323 Watson, Gov. William T., Mansion — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001349 Lewis, Jefferson, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001350 Poinsett House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001351 Reed House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001352 Rawley House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001353 McClary House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001354 McColley, James, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001357 North Milford Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 83001360 Arnold, George, House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 83001361 Attix, Thomas, House — status unmatched, held: no defensible footprint: nearest candidate 123.9m score 46.7
+- 83001362 Betz, J. F., House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001363 Blackiston, Benjamin, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001364 Burrows, W. D., House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001365 Clark-Pratt House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 83001366 Davis, Thomas, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001367 Denny, T. H., House — status unmatched, held: no defensible footprint: nearest candidate 15.8m score 24.2
+- 83001368 Downs, N. C., House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001369 Green Mansion House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 83001370 Griffith's Chapel — status unmatched, held: no defensible footprint: nearest candidate 7.2m score 32.8
+- 83001371 Hill, Robert, House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 83001372 Hoffecker-Lockwood House — status unmatched, held: no defensible footprint: nearest candidate 375.4m score 30.0
+- 83001373 Hudson, Alfred L., House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001374 Lamb, Thomas, Farm — status unmatched, held: no defensible footprint: nearest candidate 22.0m score 18.0
+- 83001375 KATHERINE M. LEE (Schooner) — status unmatched, held: structure: tier S, never forced into a building footprint
+- 83001376 Kenton Post Office — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001377 Laws, Alexander, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001378 MAGGIE S. MYERS (schooner) — status unmatched, held: structure: tier S, never forced into a building footprint
+- 83001379 McDaniel, Delaplane, House — status unmatched, held: no defensible footprint: nearest candidate 375.4m score 30.0
+- 83001380 Mill House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001381 Old Fire House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001382 Williams, James, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001383 Wright-Carry House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001385 Lamb, Thomas, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83001396 Kenton Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 83001406 Stevens, William, House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 83003504 Cummins, David J., House — status unmatched, held: no defensible footprint: nearest candidate 286.6m score 2.5
+- 83003505 Cummins, Timothy, House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83003506 Short's Landing Hotel Complex — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 83003507 Voshell, John M., House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 84000269 Mifflin-Marim Agricultural Complex — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 84000286 Little Creek Hundred Rural Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 86001506 Lewis Family Tenant Agricultural Complex — status unmatched, held: no defensible footprint: nearest candidate 108.5m score 30.0
+- 86003037 Wyoming Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 86003066 Clayton Railroad Station — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 87002433 Felton Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 88001443 Palmer Home — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 89000286 Fourteen Foot Bank Light — status unmatched, held: structure: tier S, never forced into a building footprint
+- 90001069 Coursey, Thomas B., House — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 90001070 Saxton United Methodist Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 93001516 Thomas' Methodist Episcopal Chapel — status unmatched, held: no defensible footprint: nearest candidate 13.2m score 26.8
+- 94001388 Zion African Methodist Episcopal Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 94001389 Star Hill AME Church — status unmatched, held: no defensible footprint: nearest candidate 23.0m score 17.0
+- 96000107 Woodside Methodist Episcopal Church — status queued, held: matched (score>=34), sculpt queued in index order; state wave in progress
+- 98001093 Bethel Methodist Protestant Church — status unmatched, held: no defensible footprint: nearest candidate 220.1m score 13.8
+- 98001094 Todd's Chapel — status unmatched, held: no defensible footprint: nearest candidate 212.0m score 0.0
