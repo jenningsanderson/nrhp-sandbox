@@ -1,0 +1,151 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Hooker
+countySlug: hooker
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.058711
+- 42.032631
+- -101.032711
+- 42.052631
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-89002218:
+    gersId: null
+    nrhpRefs:
+    - '89002218'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Hooker
+    countySlug: hooker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89002218'
+      name: Hooker County Courthouse
+      city: Mullen
+      county: Hooker
+      address: Cleveland Ave. between Railroad and 1st Sts.
+      lon: -101.04571055399998
+      lat: 42.04263100800006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89002218'
+        name: Hooker County Courthouse
+        resourceType: district
+        address: Cleveland Ave. between Railroad and 1st Sts.
+        city: Mullen
+        county: Hooker
+        state: NEBRASKA
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.04571055399998
+        - 42.04263100800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002218.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002218.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002218
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 35442513-452f-463e-a493-960d210e1fd8
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 401.3
+          height: 4.379724025726318
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -101.0456214
+          - 42.0426001
+        - gers: d3372275-6b14-4138-9357-4216b524e833
+          version: 2
+          score: 27.6
+          distM: 12.4
+          areaM2: 88.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.4m
+          centroid:
+          - -101.0458192
+          - 42.0427832
+        - gers: 874b7c7b-5f5a-41a5-b06c-165e036044e4
+          version: 1
+          score: 24.7
+          distM: 15.3
+          areaM2: 54.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.3m
+          centroid:
+          - -101.0457978
+          - 42.0424643
+        - gers: 64115e4c-a5a3-483d-94f9-3b8b8639173b
+          version: 3
+          score: 19.6
+          distM: 37.1
+          areaM2: 292.5
+          height: 3.3394062519073486
+          name: Hooker County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'Hooker County Library'
+          centroid:
+          - -101.0452135
+          - 42.0423727
+        - gers: 92dffe89-d919-44d6-b828-cf226af58c29
+          version: 2
+          score: 16.4
+          distM: 185.4
+          areaM2: 238.2
+          height: null
+          name: Hooker County Historical Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.65 'Hooker County Historical Museum'
+          centroid:
+          - -101.0434848
+          - 42.0431638
+      review: null

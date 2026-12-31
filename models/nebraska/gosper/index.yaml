@@ -1,0 +1,184 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Gosper
+countySlug: gosper
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.874008
+- 40.577758
+- -99.848008
+- 40.597758
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  737d5e4a-cd98-445e-9a06-b671e86f55c5:
+    gersId: 737d5e4a-cd98-445e-9a06-b671e86f55c5
+    nrhpRefs:
+    - '90000961'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Gosper
+    countySlug: gosper
+    alsoInCounties: []
+    overture:
+    - gersId: 737d5e4a-cd98-445e-9a06-b671e86f55c5
+      version: 1
+    footprintProblem: none
+    modelFile: 90000961/candidate.gltf
+    modelPath: models/nebraska/gosper/90000961/candidate.gltf
+    bytes: 229279
+    sha256: a7845c325c8df65aa4ace66bfdfadd92ebf5126c92dd4e9054a9be98ebb1a0ae
+    web:
+    - ref: '90000961'
+      name: Gosper County Courthouse
+      city: Elwood
+      county: Gosper
+      address: 507 Smith Ave.
+      lon: -99.8609602
+      lat: 40.58782002
+      gers: 737d5e4a-cd98-445e-9a06-b671e86f55c5
+      eave: 8.2
+      total: 8.9
+    anchor:
+      lon: -99.8609602
+      lat: 40.58782002
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005f6d7b7118f758c05bc3561a424b444033cb54771bf758c0977fe321424b4440cea623801bf758c0ef2bc544394b4440f9484a7a18f758c0482f0f3e394b44405f6d7b7118f758c05bc3561a424b4440
+      bbox:
+      - -99.8610535
+      - 40.5876844
+      - -99.8608669
+      - 40.5879557
+    metadata:
+      nrhp:
+        ref: '90000961'
+        name: Gosper County Courthouse
+        resourceType: building
+        address: 507 Smith Ave.
+        city: Elwood
+        county: Gosper
+        state: NEBRASKA
+        certDate: 1990-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.86100813999997
+        - 40.587758327000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000961.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000961.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000961
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 737d5e4a-cd98-445e-9a06-b671e86f55c5
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 468.8
+          height: null
+          name: Gosper County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Gosper County Courthouse'
+          centroid: &id003
+          - -99.8609602
+          - 40.58782
+        topCandidates:
+        - gers: 737d5e4a-cd98-445e-9a06-b671e86f55c5
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 468.8
+          height: null
+          name: Gosper County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: fcd65da9-09c7-4ae4-a82c-ab5bbd63df44
+          version: 4
+          score: 0.0
+          distM: 296.9
+          areaM2: 167.2
+          height: 3.6502890586853027
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8609786
+          - 40.5850265
+        - gers: 6980f0c2-5a41-4b41-b904-55a9e05a68f6
+          version: 4
+          score: 0.0
+          distM: 293.4
+          areaM2: 340.3
+          height: 3.464918851852417
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8617735
+          - 40.5850628
+        - gers: 0b17757d-3e1e-46b8-9847-5fb997bb41ec
+          version: 4
+          score: 0.0
+          distM: 299.3
+          areaM2: 130.3
+          height: 3.856987237930298
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8602288
+          - 40.5850602
+        - gers: 885ae321-dd59-471e-83aa-64bdb74e4e95
+          version: 4
+          score: 0.0
+          distM: 283.4
+          areaM2: 77.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8603745
+          - 40.5852014
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 5.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: east long-facade windows are buried behind the stepped-forward bay boxes, leaving a near-blank
+          east elevation in the render
+        judgeRounds: 1

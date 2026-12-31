@@ -1,0 +1,464 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Cuming
+countySlug: cuming
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.725443
+- 41.831862
+- -96.564542
+- 42.054318
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  c496c7cf-194c-4503-b558-3b90c04f5bf9:
+    gersId: c496c7cf-194c-4503-b558-3b90c04f5bf9
+    nrhpRefs:
+    - 09000904
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 09000904
+    county: Cuming
+    countySlug: cuming
+    alsoInCounties: []
+    overture:
+    - gersId: c496c7cf-194c-4503-b558-3b90c04f5bf9
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 09000904/candidate.gltf
+    modelPath: models/nebraska/cuming/09000904/candidate.gltf
+    bytes: 189797
+    sha256: a30d55e701e543c1fafea68f2f3b90ac8506fa95cf98eee76e397586228ca565
+    web:
+    - ref: 09000904
+      name: West Point City Auditorium
+      city: West Point
+      county: Cuming
+      address: 237 N. Main St.
+      lon: -96.71247417
+      lat: 41.84188472
+      gers: c496c7cf-194c-4503-b558-3b90c04f5bf9
+      eave: 9.5
+      total: 15.2
+    anchor:
+      lon: -96.71247417
+      lat: 41.84188472
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ef022505962d58c06b9505b8c5eb44401b86ea419c2d58c065be28e6c5eb4440451ca1559c2d58c0dfaa460ac0eb44404e397018962d58c050c24cdbbfeb4440ef022505962d58c06b9505b8c5eb4440
+      bbox:
+      - -96.7126669
+      - 41.8417925
+      - -96.7122815
+      - 41.8419769
+    metadata:
+      nrhp:
+        ref: 09000904
+        name: West Point City Auditorium
+        resourceType: building
+        address: 237 N. Main St.
+        city: West Point
+        county: Cuming
+        state: NEBRASKA
+        certDate: 2009-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.71244252399998
+        - 41.841862105000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000904.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000904.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000904
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c496c7cf-194c-4503-b558-3b90c04f5bf9
+          version: 2
+          score: 107.6
+          distM: 0.0
+          areaM2: 628.5
+          height: 3.811743974685669
+          name: West Point Community Theatre
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.70 'West Point Community Theatre'
+          centroid: &id003
+          - -96.7124742
+          - 41.8418847
+        topCandidates:
+        - gers: c496c7cf-194c-4503-b558-3b90c04f5bf9
+          version: 2
+          score: 107.6
+          distM: 0.0
+          areaM2: 628.5
+          height: 3.811743974685669
+          name: West Point Community Theatre
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: e78ff887-387a-4f8d-ba65-17cecf705579
+          version: 2
+          score: 28.2
+          distM: 11.8
+          areaM2: 1626.1
+          height: 4.816054821014404
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.8m
+          centroid:
+          - -96.7124584
+          - 41.8415042
+        - gers: 5f0829ea-5bf4-4f0c-a3ca-3787e58db2c1
+          version: 2
+          score: 0.0
+          distM: 297.6
+          areaM2: 4937.1
+          height: 6.6191229820251465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7131767
+          - 41.8387364
+        - gers: f135ced1-f70c-42e3-8c19-05fb10ab3e13
+          version: 2
+          score: 0.0
+          distM: 298.9
+          areaM2: 2415.9
+          height: 6.49855899810791
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7118357
+          - 41.8388058
+        - gers: dd3da98a-989e-4f69-9242-9f5dde321bc9
+          version: 2
+          score: 0.0
+          distM: 296.7
+          areaM2: 1205.9
+          height: 5.257604598999023
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7125752
+          - 41.8390456
+      review:
+        sculptorAgent: a4c4f479-d114-4831-94ff-11531fc3cd57
+        judgeAgent: 83dfc71f-0236-4fa3-b4ce-aeb8d8f1d7e1
+        fixAgent: c897f948-edaa-41f5-9711-25568de17a12
+        rejudgeAgent: 40be9ec9-1ef6-4ac0-89da-0276ee954ed3
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: footprint remains short/wide vs nomination (32.0x20.4 m vs 120x60 ft) and the dominant gable slope
+          still swallows the east false-front/pediment parapet, with sparse side openings.
+        judgeRounds: 2
+  86681704-4830-4a64-87d6-a5072e6112f9:
+    gersId: 86681704-4830-4a64-87d6-a5072e6112f9
+    nrhpRefs:
+    - '70000369'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; low-margin/reassigned
+      match, see README
+    heldRefs:
+    - '70000369'
+    county: Cuming
+    countySlug: cuming
+    alsoInCounties: []
+    overture:
+    - gersId: 86681704-4830-4a64-87d6-a5072e6112f9
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 70000369/candidate.gltf
+    modelPath: models/nebraska/cuming/70000369/candidate.gltf
+    bytes: 77715
+    sha256: a6669e9ea53da3ae44f2b348c0e41b427f43e1cbc0d5c780b2eb59eebe9508f3
+    web:
+    - ref: '70000369'
+      name: Neihardt, John G., Study
+      city: Bancroft
+      county: Cuming
+      address: NW corner of Washington and Grove Sts.
+      lon: -96.5779285
+      lat: 42.011545
+      gers: 86681704-4830-4a64-87d6-a5072e6112f9
+      eave: 2.9
+      total: 4.55
+    anchor:
+      lon: -96.5779285
+      lat: 42.011545
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000af27ba2efc2458c0f1bdbf417b014540e44ee960fd2458c0f1bdbf417b014540e44ee960fd2458c0bcb0355b79014540af27ba2efc2458c0bcb0355b79014540af27ba2efc2458c0f1bdbf417b014540
+      bbox:
+      - -96.577965
+      - 42.011516
+      - -96.577892
+      - 42.011574
+    metadata:
+      nrhp:
+        ref: '70000369'
+        name: Neihardt, John G., Study
+        resourceType: building
+        address: NW corner of Washington and Grove Sts.
+        city: Bancroft
+        county: Cuming
+        state: NEBRASKA
+        certDate: 1970-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.57754210999997
+        - 42.01137543800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000369.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000369.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000369
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; low-margin/reassigned match, see README
+        chosen:
+          gers: 86681704-4830-4a64-87d6-a5072e6112f9
+          version: 4
+          score: 7.1
+          distM: 32.9
+          areaM2: 39.0
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005 []
+          centroid: &id006
+          - -96.5779285
+          - 42.011545
+        topCandidates:
+        - gers: 8264e9ba-2c94-4a27-9339-3424cc7de1cb
+          version: 4
+          score: 20.6
+          distM: 19.4
+          areaM2: 338.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.4m
+          centroid:
+          - -96.5775078
+          - 42.0116012
+        - gers: 86681704-4830-4a64-87d6-a5072e6112f9
+          version: 4
+          score: 7.1
+          distM: 32.9
+          areaM2: 39.0
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: fb104e33-df14-4d0f-8c50-72b1d16dffaf
+          version: 4
+          score: 0.0
+          distM: 264.7
+          areaM2: 118.2
+          height: 3.4292256832122803
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5761261
+          - 42.0091712
+        - gers: 290ec7f3-fe6d-48cf-8e63-6137d60da55f
+          version: 4
+          score: 0.0
+          distM: 277.6
+          areaM2: 52.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.575698
+          - 42.0092345
+        - gers: 419d82c4-7b6c-4d50-9578-6e0630327a8d
+          version: 4
+          score: 0.0
+          distM: 191.5
+          areaM2: 181.5
+          height: 4.724400997161865
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5784315
+          - 42.009695
+      review:
+        sculptorAgent: a4c4f479-d114-4831-94ff-11531fc3cd57
+        judgeAgent: 83dfc71f-0236-4fa3-b4ce-aeb8d8f1d7e1
+        fixAgent: c897f948-edaa-41f5-9711-25568de17a12
+        rejudgeAgent: 40be9ec9-1ef6-4ac0-89da-0276ee954ed3
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: footprint identity is still unverified — chosen 6.0x6.4 m footprint scored 7.1 at 32.9 m, chosen
+          by size convergence after rejecting the oversize nearest building.
+        judgeRounds: 2
+  unmatched-92000743:
+    gersId: null
+    nrhpRefs:
+    - '92000743'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Cuming
+    countySlug: cuming
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000743'
+      name: Rattlesnake Creek Bridge
+      city: Bancroft
+      county: Cuming
+      address: Co. Rd. over Rattlesnake Cr., 2.8 mi. NW of Bancroft
+      lon: -96.61355135999997
+      lat: 42.04431835300005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000743'
+        name: Rattlesnake Creek Bridge
+        resourceType: structure
+        address: Co. Rd. over Rattlesnake Cr., 2.8 mi. NW of Bancroft
+        city: Bancroft
+        county: Cuming
+        state: NEBRASKA
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -96.61355135999997
+        - 42.04431835300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000743.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000743.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000743
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 1f569f6d-5b50-4941-b87d-50d4e7db0a22
+          version: 4
+          score: 0.0
+          distM: 240.4
+          areaM2: 270.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6130879
+          - 42.0420762
+        - gers: 2fe98eb5-eb55-4280-8eb1-72a642a72709
+          version: 4
+          score: 0.0
+          distM: 187.9
+          areaM2: 40.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6133533
+          - 42.0425936
+        - gers: b3bd6ba4-95e5-4278-bc6e-be31b8e00f5d
+          version: 4
+          score: 0.0
+          distM: 160.8
+          areaM2: 117.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.612862
+          - 42.0428848
+        - gers: 218a532f-1345-46e1-a53e-7da6647d1339
+          version: 4
+          score: 0.0
+          distM: 129.2
+          areaM2: 294.7
+          height: 3.6793930530548096
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6131944
+          - 42.0430943
+      review: null

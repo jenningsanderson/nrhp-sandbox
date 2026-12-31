@@ -1,0 +1,517 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Sherman
+countySlug: sherman
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -98.982082
+- 41.264978
+- -98.953455
+- 41.286103
+counts:
+  entries: 3
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 2
+models:
+  b63df942-3795-4c8a-8a76-234ce80180ad:
+    gersId: b63df942-3795-4c8a-8a76-234ce80180ad
+    nrhpRefs:
+    - '02000770'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; merged 1985.5m2
+      footprint vs 50x80ft hotel; inferred SE sub-rectangle
+    heldRefs:
+    - '02000770'
+    county: Sherman
+    countySlug: sherman
+    alsoInCounties: []
+    overture:
+    - gersId: b63df942-3795-4c8a-8a76-234ce80180ad
+      version: 4
+    footprintProblem: too-big
+    modelFile: 02000770/candidate.gltf
+    modelPath: models/nebraska/sherman/02000770/candidate.gltf
+    bytes: 171717
+    sha256: d56d05ba0647df7496cece390a40e830e274315ced2253a745f832c13c2577d4
+    web:
+    - ref: '02000770'
+      name: Frederick Hotel
+      city: Loup City
+      county: Sherman
+      address: 810 O St.
+      lon: -98.96920815
+      lat: 41.27510713
+      gers: b63df942-3795-4c8a-8a76-234ce80180ad
+      eave: 7.7
+      total: 8.2
+    anchor:
+      lon: -98.96920815
+      lat: 41.27510713
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000006ab05f660ebe58c0ac9223f83aa3444022d3eb600ebe58c06aae89bb30a34440a0c0e03f02be58c0e126a3ca30a34440887e124402be58c08adc1d6338a34440445266de05be58c0a21eec5e38a344406ed113e005be58c03b4d0b033ba344406ab05f660ebe58c0ac9223f83aa34440
+      bbox:
+      - -98.9696289
+      - 41.2749247
+      - -98.9688873
+      - 41.2752384
+    metadata:
+      nrhp:
+        ref: '02000770'
+        name: Frederick Hotel
+        resourceType: building
+        address: 810 O St.
+        city: Loup City
+        county: Sherman
+        state: NEBRASKA
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.96908202699996
+        - 41.27497787100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000770.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000770.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000770
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged 1985.5m2 footprint vs 50x80ft hotel; inferred SE sub-rectangle
+        chosen:
+          gers: b63df942-3795-4c8a-8a76-234ce80180ad
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1985.5
+          height: 4.273472785949707
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -98.9692797
+          - 41.2750721
+        topCandidates:
+        - gers: b63df942-3795-4c8a-8a76-234ce80180ad
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1985.5
+          height: 4.273472785949707
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c72641dc-5f00-4986-b1d1-63c8809cc1b0
+          version: 4
+          score: 2.9
+          distM: 37.1
+          areaM2: 909.4
+          height: 4.772456645965576
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9690915
+          - 41.2744579
+        - gers: e2d782ba-2881-486f-aec6-9f033b20bf25
+          version: 4
+          score: 0.0
+          distM: 279.1
+          areaM2: 217.4
+          height: 4.856897354125977
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9692838
+          - 41.2723716
+        - gers: 187deae7-161c-40ee-ae59-dbcee33d0cc7
+          version: 4
+          score: 0.0
+          distM: 297.8
+          areaM2: 430.9
+          height: 3.5726664066314697
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9676789
+          - 41.2723916
+        - gers: 762aa21c-d6d4-4c23-9ef1-e8be572e7939
+          version: 4
+          score: 0.0
+          distM: 291.2
+          areaM2: 64.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9681724
+          - 41.272398
+      review:
+        sculptorAgent: 27192706-1b02-41a3-a18a-6f9c2ca7877e
+        judgeAgent: cefcbb11-543d-42ab-805c-49ebe6b5e895
+        fixAgent: 0b4f4b25-e00c-497c-b5cb-3bb6a39f01a5
+        rejudgeAgent: ed1158d5-9a73-441e-9d2c-7a9ad7d39432
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: The footprint is still a merged 1,985.5 m2 block and the hotel remains an inferred 24.4x15.2 m
+          sub-rectangle within it; the porch/door fix does not resolve footprint identity.
+        judgeRounds: 2
+  4c8245f3-5a4e-4ebd-8ced-48575d1544e3:
+    gersId: 4c8245f3-5a4e-4ebd-8ced-48575d1544e3
+    nrhpRefs:
+    - '07001326'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Sherman
+    countySlug: sherman
+    alsoInCounties: []
+    overture:
+    - gersId: 4c8245f3-5a4e-4ebd-8ced-48575d1544e3
+      version: 4
+    footprintProblem: none
+    modelFile: 07001326/candidate.gltf
+    modelPath: models/nebraska/sherman/07001326/candidate.gltf
+    bytes: 92449
+    sha256: cdcd8a5d3b58c7e04a0b26b51e96513a0f7619dbe2defd577c6d9f06166a4512
+    web:
+    - ref: '07001326'
+      name: Loup City Township Carnegie Library
+      city: Loup City
+      county: Sherman
+      address: 652 N St.
+      lon: -98.96695487
+      lat: 41.27612025
+      gers: 4c8245f3-5a4e-4ebd-8ced-48575d1544e3
+      eave: 4.9
+      total: 7.1
+    anchor:
+      lon: -98.96695487
+      lat: 41.27612025
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009721e92ee4bd58c0f89f466b56a34440c295fd04e1bd58c080272d5c56a34440e6f8b2fee0bd58c073e3cc6559a34440f0243328e4bd58c0ea5be67459a344409721e92ee4bd58c0f89f466b56a34440
+      bbox:
+      - -98.9670522
+      - 41.276073
+      - -98.9668576
+      - 41.2761675
+    metadata:
+      nrhp:
+        ref: '07001326'
+        name: Loup City Township Carnegie Library
+        resourceType: building
+        address: 652 N St.
+        city: Loup City
+        county: Sherman
+        state: NEBRASKA
+        certDate: 2007-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.96700385499997
+        - 41.27610330500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001326.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001326.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001326
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4c8245f3-5a4e-4ebd-8ced-48575d1544e3
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 166.4
+          height: 4.85492467880249
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -98.9669549
+          - 41.2761202
+        topCandidates:
+        - gers: 4c8245f3-5a4e-4ebd-8ced-48575d1544e3
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 166.4
+          height: 4.85492467880249
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: a0c6a658-a13f-4864-8b9c-c05223652511
+          version: 4
+          score: 22.4
+          distM: 17.6
+          areaM2: 158.4
+          height: 4.65623140335083
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.6m
+          centroid:
+          - -98.9666999
+          - 41.2761156
+        - gers: 79691afd-4540-4e0a-a6fe-aa5be378725a
+          version: 1
+          score: 14.0
+          distM: 166.9
+          areaM2: 540.7
+          height: null
+          name: Loup City Diner
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.56 'Loup City Diner'
+          centroid:
+          - -98.9675374
+          - 41.2745014
+        - gers: 1508d158-e447-4e43-9263-7ed0b13cf868
+          version: 4
+          score: 8.7
+          distM: 31.3
+          areaM2: 1898.1
+          height: 4.295333385467529
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9663445
+          - 41.2762466
+        - gers: f6fa2129-a87d-4ef5-8b84-6399c9f60f64
+          version: 4
+          score: 3.4
+          distM: 36.6
+          areaM2: 185.4
+          height: 4.509352207183838
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9669313
+          - 41.2764783
+      review:
+        sculptorAgent: 27192706-1b02-41a3-a18a-6f9c2ca7877e
+        judgeAgent: cefcbb11-543d-42ab-805c-49ebe6b5e895
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: The closed pediment carried visually by decorative-brick quoins/engaged pilasters is modeled as
+          a projecting gabled portico on freestanding columns with pale full-height trim strips, which overstates the porch
+          and misstates the quoin material.
+        judgeRounds: 1
+  fb66084a-1b19-41aa-bd44-98c2fd12636f:
+    gersId: fb66084a-1b19-41aa-bd44-98c2fd12636f
+    nrhpRefs:
+    - '89002225'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Sherman
+    countySlug: sherman
+    alsoInCounties: []
+    overture:
+    - gersId: fb66084a-1b19-41aa-bd44-98c2fd12636f
+      version: 2
+    footprintProblem: none
+    modelFile: 89002225/candidate.gltf
+    modelPath: models/nebraska/sherman/89002225/candidate.gltf
+    bytes: 255296
+    sha256: 9497e5be7da08b02e021cbfada7c4cdf2c5cc79ac939539eab0e0c998c283ce9
+    web:
+    - ref: '89002225'
+      name: Sherman County Courthouse
+      city: Loup City
+      county: Sherman
+      address: 630 O St.
+      lon: -98.96657935
+      lat: 41.27525101
+      gers: fb66084a-1b19-41aa-bd44-98c2fd12636f
+      eave: 9.6
+      total: 10.3
+    anchor:
+      lon: -98.96657935
+      lat: 41.27525101
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000001db924bddebd58c0393b63a93fa3444076d377c8debd58c077233d563aa3444024ad4214ddbd58c0a7a7d94d3aa344404d2cf015ddbd58c07d42d19739a34440609d19b3dbbd58c0d7451b9139a34440017ed7b1dbbd58c077f52a323aa344408a39083adabd58c03c399e2a3aa3444067bf492edabd58c01bc693933fa344401db924bddebd58c0393b63a93fa34440
+      bbox:
+      - -98.9667226
+      - 41.2751943
+      - -98.9664417
+      - 41.2753803
+    metadata:
+      nrhp:
+        ref: '89002225'
+        name: Sherman County Courthouse
+        resourceType: building
+        address: 630 O St.
+        city: Loup City
+        county: Sherman
+        state: NEBRASKA
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.96645503199994
+        - 41.27524739000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002225.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002225.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002225
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fb66084a-1b19-41aa-bd44-98c2fd12636f
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 439.6
+          height: 7.8446879386901855
+          name: Sherman County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Sherman County Courthouse'
+          centroid: &id009
+          - -98.9665815
+          - 41.2752938
+        topCandidates:
+        - gers: fb66084a-1b19-41aa-bd44-98c2fd12636f
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 439.6
+          height: 7.8446879386901855
+          name: Sherman County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 8f0c0efb-b7c0-44c6-814b-c7181eb633df
+          version: 4
+          score: 0.0
+          distM: 292.6
+          areaM2: 173.3
+          height: 3.72204327583313
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9647172
+          - 41.272871
+        - gers: 4c33f0a3-90b5-4921-9ef5-52e36c0048fd
+          version: 4
+          score: 0.0
+          distM: 267.2
+          areaM2: 68.6
+          height: 7.943408012390137
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9656284
+          - 41.2728777
+        - gers: 171e5055-40b3-4138-90ad-355a98be6ed7
+          version: 2
+          score: 0.0
+          distM: 268.8
+          areaM2: 96.3
+          height: 5.406700134277344
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9653747
+          - 41.2728965
+        - gers: 9f624711-c8f5-49c1-b1fd-fc25cacedef7
+          version: 4
+          score: 0.0
+          distM: 160.7
+          areaM2: 328.6
+          height: 4.068441867828369
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9676242
+          - 41.2739607
+      review:
+        sculptorAgent: 27192706-1b02-41a3-a18a-6f9c2ca7877e
+        judgeAgent: cefcbb11-543d-42ab-805c-49ebe6b5e895
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 4.5
+        mean: 3.9
+        verdict: PASS
+        largestDiscrepancy: Second-story windows are single wide openings rather than the documented narrow paired recessed
+          windows, and pilasters are modeled only on the south front rather than between bays and at corners on all facades.
+        judgeRounds: 1

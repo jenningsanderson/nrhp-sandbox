@@ -1,0 +1,314 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Grant
+countySlug: grant
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.781552
+- 41.990855
+- -101.749396
+- 42.013615
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  unmatched-100006795:
+    gersId: null
+    nrhpRefs:
+    - '100006795'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100006795'
+      name: Abbott Ranch Headquarters
+      city: Hyannis
+      county: Grant
+      address: 83857 North NE 61
+      lon: -101.7685517286652
+      lat: 42.00361514223199
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100006795'
+        name: Abbott Ranch Headquarters
+        resourceType: district
+        address: 83857 North NE 61
+        city: Hyannis
+        county: Grant
+        state: NEBRASKA
+        certDate: 2021-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 15
+        point:
+        - -101.7685517286652
+        - 42.00361514223199
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006795.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006795.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006795
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 0b53e6d8-cc12-4903-8c54-0fc47e21c7a4
+          version: 4
+          score: 41.7
+          distM: 28.3
+          areaM2: 127.6
+          height: 3.4220080375671387
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -101.7680891
+          - 42.0036158
+        - gers: c0f0f63d-fd29-4517-b856-ef1ccd9d8154
+          version: 4
+          score: 30.0
+          distM: 93.5
+          areaM2: 114.8
+          height: 3.595336437225342
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -101.7674729
+          - 42.0031915
+        - gers: 73e96b47-5069-4bc8-b744-c7d814457347
+          version: 4
+          score: 30.0
+          distM: 49.8
+          areaM2: 250.7
+          height: 4.634876251220703
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -101.7680078
+          - 42.0032394
+        - gers: 0143e9bc-e443-42d9-9b9d-16c2a669d1bb
+          version: 4
+          score: 30.0
+          distM: 49.2
+          areaM2: 88.7
+          height: 3.1403398513793945
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -101.7679088
+          - 42.0035983
+        - gers: 0a2d59fb-cf6d-470b-ab7e-450fd9a5d68b
+          version: 4
+          score: 30.0
+          distM: 77.1
+          areaM2: 48.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -101.7675708
+          - 42.0036507
+      review: null
+  24d86e4b-06fc-4cfe-9e02-a95dafbe315e:
+    gersId: 24d86e4b-06fc-4cfe-9e02-a95dafbe315e
+    nrhpRefs:
+    - '76001132'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    overture:
+    - gersId: 24d86e4b-06fc-4cfe-9e02-a95dafbe315e
+      version: 3
+    footprintProblem: none
+    modelFile: 76001132/candidate.gltf
+    modelPath: models/nebraska/grant/76001132/candidate.gltf
+    bytes: 162011
+    sha256: dfda5cbe50ad0489772d691f127032416a93030a4f48e4dad1ee655c0fae5e41
+    web:
+    - ref: '76001132'
+      name: Hotel DeFair
+      city: Hyannis
+      county: Grant
+      address: NE 2 and Main St.
+      lon: -101.7621289
+      lat: 42.00086635
+      gers: 24d86e4b-06fc-4cfe-9e02-a95dafbe315e
+      eave: 7.4
+      total: 10.6
+    anchor:
+      lon: -101.7621289
+      lat: 42.00086635
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000003d03345bc37059c0b1ec38341b00454072a3c85ac37059c04abf33901d004540d4676215ca7059c009feb7921d0045409fc7cd15ca7059c06f2bbd361b0045403d03345bc37059c0b1ec38341b004540
+      bbox:
+      - -101.7623343
+      - 42.0008302
+      - -101.7619235
+      - 42.0009025
+    metadata:
+      nrhp:
+        ref: '76001132'
+        name: Hotel DeFair
+        resourceType: building
+        address: NE 2 and Main St.
+        city: Hyannis
+        county: Grant
+        state: NEBRASKA
+        certDate: 1976-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.76239605199999
+        - 42.000854580000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001132.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001132.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001132
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 24d86e4b-06fc-4cfe-9e02-a95dafbe315e
+          version: 3
+          score: 34.9
+          distM: 5.1
+          areaM2: 272.3
+          height: 3.515960216522217
+          name: Hyannis Hotel
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 5.1m
+          centroid: &id003
+          - -101.7621289
+          - 42.0008663
+        topCandidates:
+        - gers: 24d86e4b-06fc-4cfe-9e02-a95dafbe315e
+          version: 3
+          score: 34.9
+          distM: 5.1
+          areaM2: 272.3
+          height: 3.515960216522217
+          name: Hyannis Hotel
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 00e9f678-ced4-47cc-a6b8-ad737647b319
+          version: 4
+          score: 27.4
+          distM: 12.6
+          areaM2: 459.4
+          height: 4.774307727813721
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -101.762736
+          - 42.0007334
+        - gers: ac0e3265-e658-4d7d-9b6e-2ccd7a8c6a0d
+          version: 2
+          score: 14.6
+          distM: 25.4
+          areaM2: 69.5
+          height: 2.5967981815338135
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.7623527
+          - 42.0005937
+        - gers: 4df6d333-440f-4778-9dd6-d8544adf2447
+          version: 1
+          score: 13.0
+          distM: 27.0
+          areaM2: 130.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.7627681
+          - 42.0008924
+        - gers: 2d38e40a-a7de-4181-ae24-76e04a3c0670
+          version: 2
+          score: 9.4
+          distM: 30.6
+          areaM2: 166.5
+          height: 3.5721192359924316
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.7620552
+          - 42.0005949
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: mansard roof reads as a steep hip roof, especially over the lower west addition, and east upper
+          facade has a single window versus the 1976 photo
+        judgeRounds: 1
