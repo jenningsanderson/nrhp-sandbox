@@ -1,0 +1,404 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Clark
+countySlug: clark
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -112.240241
+- 44.165406
+- -111.828182
+- 44.394032
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-89001081:
+    gersId: null
+    nrhpRefs:
+    - '89001081'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89001081'
+      name: Camas Meadow Camp and Battle Sites
+      city: Kilgore
+      county: Clark
+      address: E of Kilgore
+      lon: -111.84118181953359
+      lat: 44.38403210672134
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89001081'
+        name: Camas Meadow Camp and Battle Sites
+        resourceType: site
+        address: E of Kilgore
+        city: Kilgore
+        county: Clark
+        state: IDAHO
+        certDate: 1989-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -111.84118181953359
+        - 44.38403210672134
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001081.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001081.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001081
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  61022a7a-6911-426c-a0f8-a077044e6677:
+    gersId: 61022a7a-6911-426c-a0f8-a077044e6677
+    nrhpRefs:
+    - '89001991'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89001991'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 61022a7a-6911-426c-a0f8-a077044e6677
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 89001991/candidate.gltf
+    modelPath: models/idaho/clark/89001991/candidate.gltf
+    bytes: 261411
+    sha256: b66405dc1bb6396812bae33c33a6b48a0142616c355aceabeaaf768725cf738d
+    web:
+    - ref: '89001991'
+      name: Spencer Rock House
+      city: Spencer
+      county: Clark
+      address: Off US 91 at Huntley Canyon
+      lon: -112.18957725
+      lat: 44.36358025
+      gers: 61022a7a-6911-426c-a0f8-a077044e6677
+      eave: 4.4
+      total: 8.6
+    anchor:
+      lon: -112.18957725
+      lat: 44.36358025
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009622f94a200c5cc0895fb1868b2e46402fdb4e5b230c5cc0009013268c2e4640dc662ac4230c5cc01497e315882e46402b6c06b8200c5cc0cdea1d6e872e46409622f94a200c5cc0895fb1868b2e4640
+      bbox:
+      - -112.189697265625
+      - 44.36350631713867
+      - -112.18946838378906
+      - 44.3636589050293
+    metadata:
+      nrhp:
+        ref: '89001991'
+        name: Spencer Rock House
+        resourceType: building
+        address: Off US 91 at Huntley Canyon
+        city: Spencer
+        county: Clark
+        state: IDAHO
+        certDate: 1989-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -112.18937760899996
+        - 44.36370339400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001991.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001991.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001991
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 61022a7a-6911-426c-a0f8-a077044e6677
+          version: 4
+          score: 29.2
+          distM: 10.8
+          areaM2: 208.6
+          height: 3.343384027481079
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 10.8m
+          centroid: &id003
+          - -112.1895771
+          - 44.3635803
+        topCandidates:
+        - gers: 61022a7a-6911-426c-a0f8-a077044e6677
+          version: 4
+          score: 29.2
+          distM: 10.8
+          areaM2: 208.6
+          height: 3.343384027481079
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: db5667f6-3c70-4ed6-b93e-458f82904abe
+          version: 4
+          score: 0.0
+          distM: 479.7
+          areaM2: 57.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.1862616
+          - 44.3599382
+        - gers: ee120500-90bc-4e04-bdfd-9776f1d9dbc8
+          version: 4
+          score: 0.0
+          distM: 476.5
+          areaM2: 121.2
+          height: 3.5641791820526123
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.185963
+          - 44.360084
+        - gers: 695c9035-fefb-4d66-a353-7a75c34c0f00
+          version: 4
+          score: 0.0
+          distM: 427.2
+          areaM2: 144.8
+          height: 3.067812442779541
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.1869105
+          - 44.3601845
+        - gers: bc5dc71a-11a0-4352-8a37-0d6e6fbd3f0c
+          version: 4
+          score: 0.0
+          distM: 371.2
+          areaM2: 99.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.1907935
+          - 44.360442
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Dormers seated with cheeks, ridge lowered, stone coursing/joints added, but walls still smooth
+          vs rough fieldstone and assumptive nearest-footprint identity cap stands
+        judgeRounds: 2
+  58feb47f-5732-48d0-8e45-a3f904ce85c0:
+    gersId: 58feb47f-5732-48d0-8e45-a3f904ce85c0
+    nrhpRefs:
+    - '93000387'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '93000387'
+    county: Clark
+    countySlug: clark
+    alsoInCounties: []
+    overture:
+    - gersId: 58feb47f-5732-48d0-8e45-a3f904ce85c0
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 93000387/candidate.gltf
+    modelPath: models/idaho/clark/93000387/candidate.gltf
+    bytes: 160965
+    sha256: ad03bfec488a14d6fb200d3d139ada49720c1665892299f5dceeac7226dfd03d
+    web:
+    - ref: '93000387'
+      name: St. James' Episcopal Mission Church
+      city: Dubois
+      county: Clark
+      address: Reynolds St. (Old Co. Hwy. 91)
+      lon: -112.2276015
+      lat: 44.1752435
+      gers: 58feb47f-5732-48d0-8e45-a3f904ce85c0
+      eave: 3.9
+      total: 7.1
+    anchor:
+      lon: -112.2276015
+      lat: 44.1752435
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000007558e1968f0e5cc0d95e0b7a6f1646402c2ae274920e5cc0d95e0b7a6f1646402c2ae274920e5cc051f701486d1646407558e1968f0e5cc051f701486d1646407558e1968f0e5cc0d95e0b7a6f164640
+      bbox:
+      - -112.22769165039062
+      - 44.175209045410156
+      - -112.22750091552734
+      - 44.17527770996094
+    metadata:
+      nrhp:
+        ref: '93000387'
+        name: St. James' Episcopal Mission Church
+        resourceType: building
+        address: Reynolds St. (Old Co. Hwy. 91)
+        city: Dubois
+        county: Clark
+        state: IDAHO
+        certDate: 1993-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.22724067399997
+        - 44.17540586700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000387.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000387.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000387
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 58feb47f-5732-48d0-8e45-a3f904ce85c0
+          version: 2
+          score: 13.9
+          distM: 26.1
+          areaM2: 103.5
+          height: 3.5784616470336914
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005 []
+          centroid: &id006
+          - -112.2276015
+          - 44.1752435
+        topCandidates:
+        - gers: 58feb47f-5732-48d0-8e45-a3f904ce85c0
+          version: 2
+          score: 13.9
+          distM: 26.1
+          areaM2: 103.5
+          height: 3.5784616470336914
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: fcae905f-e223-4c64-b0f5-88d4c8fd7220
+          version: 1
+          score: 8.6
+          distM: 31.4
+          areaM2: 87.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -112.2273165
+          - 44.175073
+        - gers: 3d1df0f7-c691-4009-8061-eb285f5b989a
+          version: 4
+          score: 0.0
+          distM: 447.6
+          areaM2: 119.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.2283445
+          - 44.171338
+        - gers: e6023ad8-fff8-43be-83a1-caefdd579db9
+          version: 2
+          score: 0.0
+          distM: 437.4
+          areaM2: 287.0
+          height: 3.9463491439819336
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.2276199
+          - 44.1713436
+        - gers: 997532ad-6f64-41d5-88b5-29103c02efea
+          version: 1
+          score: 0.0
+          distM: 460.3
+          areaM2: 93.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -112.229
+          - 44.1713554
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: Tall steep spire, cream louvered belfry and seated brick chimney now read, but assumptive dimension-convergence
+          identity (26.2 m) cap stands
+        judgeRounds: 2

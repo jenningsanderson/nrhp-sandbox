@@ -60,6 +60,9 @@ class SelfContained(unittest.TestCase):
             footprints = declared(script.read_text())
             if footprints: scripts[script.parents[1]][script.parent.name] = footprints
             else: without.add(script.parent.name)
+        for index in ROOT.glob("models/*/*/index.yaml"):  # a building that's gone has no footprint to declare
+            for e in (yaml.load(index.read_text(), loader)["models"] or {}).values():
+                if e.get("footprintProblem") == "demolished" and not e["gersId"]: without -= set(map(str, e["nrhpRefs"]))
         self.assertEqual(without - WITHOUT_FOOTPRINT, set(), "these need FOOTPRINTS with gersId, version and outline")
         for county, found in scripts.items():
             models = yaml.load((county / "index.yaml").read_text(), loader)["models"]

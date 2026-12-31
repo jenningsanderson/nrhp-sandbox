@@ -1,0 +1,1162 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Caribou
+countySlug: caribou
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -111.920231
+- 42.574932
+- -111.172912
+- 42.891862
+counts:
+  entries: 8
+  finished: 5
+  held: 0
+  queued: 0
+  unmatched: 3
+  publishableRefs: 5
+models:
+  unmatched-75000627:
+    gersId: null
+    nrhpRefs:
+    - '75000627'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000627'
+      name: Lander Road
+      city: Soda Springs
+      county: Caribou
+      address: NE of Soda Springs in Caribou National Forest S of ID 34
+      lon: -111.185912054028
+      lat: 42.88186165401295
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75000627'
+        name: Lander Road
+        resourceType: structure
+        address: NE of Soda Springs in Caribou National Forest S of ID 34
+        city: Soda Springs
+        county: Caribou
+        state: IDAHO
+        certDate: 1975-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -111.185912054028
+        - 42.88186165401295
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000627.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000627.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000627
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  4c149219-77cf-4d44-a23f-14cb729e23ba:
+    gersId: 4c149219-77cf-4d44-a23f-14cb729e23ba
+    nrhpRefs:
+    - '79000787'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture:
+    - gersId: 4c149219-77cf-4d44-a23f-14cb729e23ba
+      version: 1
+    footprintProblem: none
+    modelFile: 79000787/candidate.gltf
+    modelPath: models/idaho/caribou/79000787/candidate.gltf
+    bytes: 85908
+    sha256: 8bae947ddfb5072c48fa67d0811f870cd6e3e2189aed79309ba32707c8fbcb8b
+    web:
+    - ref: '79000787'
+      name: Hopkins, William, House
+      city: Soda Springs
+      county: Caribou
+      address: E. Hooper Ave.
+      lon: -111.593155475
+      lat: 42.659247
+      gers: 4c149219-77cf-4d44-a23f-14cb729e23ba
+      eave: 3.1
+      total: 5.4
+    anchor:
+      lon: -111.593155475
+      lat: 42.659247
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000029bb4f44f5e55bc0c1470e2263544540f39eb93df7e55bc0d384ed27635445407c3da940f7e55bc0b0b4424761544540e8f9d346f5e55bc09f7763416154454029bb4f44f5e55bc0c1470e2263544540
+      bbox:
+      - -111.5932161
+      - 42.659218
+      - -111.5930949
+      - 42.659276
+    metadata:
+      nrhp:
+        ref: '79000787'
+        name: Hopkins, William, House
+        resourceType: building
+        address: E. Hooper Ave.
+        city: Soda Springs
+        county: Caribou
+        state: IDAHO
+        certDate: 1979-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.59314343599999
+        - 42.659154872000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000787.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000787.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000787
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4c149219-77cf-4d44-a23f-14cb729e23ba
+          version: 1
+          score: 48.5
+          distM: 7.0
+          areaM2: 62.5
+          height: null
+          name: William Hopkins House
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 7.0m
+          - name-sim 0.62 'William Hopkins House'
+          centroid: &id003
+          - -111.5931555
+          - 42.659247
+        topCandidates:
+        - gers: 4c149219-77cf-4d44-a23f-14cb729e23ba
+          version: 1
+          score: 48.5
+          distM: 7.0
+          areaM2: 62.5
+          height: null
+          name: William Hopkins House
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: bb74403a-3350-45aa-b8cb-de0d94451764
+          version: 4
+          score: 22.0
+          distM: 18.0
+          areaM2: 182.6
+          height: 4.396047592163086
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.0m
+          centroid:
+          - -111.5929177
+          - 42.6593113
+        - gers: 07f7967c-77e3-4461-a77e-ca1d9215c4fd
+          version: 4
+          score: 15.3
+          distM: 24.7
+          areaM2: 167.3
+          height: 3.465625047683716
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.7m
+          centroid:
+          - -111.5934965
+          - 42.659334
+        - gers: 63e7c11a-8708-4a91-a7e7-7c2973826b23
+          version: 4
+          score: 1.2
+          distM: 38.8
+          areaM2: 91.3
+          height: 3.431034564971924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.5925955
+          - 42.6592695
+        - gers: 9a109df0-7f73-4ddb-8b50-f3d04d9f62c5
+          version: 4
+          score: 0.2
+          distM: 39.8
+          areaM2: 114.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.5934015
+          - 42.659544
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Front/gable-end orientation and porch extent are only partly resolved against the single south
+          photo; rear shed/bathroom extents are text-only.
+        judgeRounds: 1
+  unmatched-80001297:
+    gersId: null
+    nrhpRefs:
+    - '80001297'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80001297'
+      name: Chesterfield Historic District
+      city: Chesterfield
+      county: Caribou
+      address: Town of Chesterfield
+      lon: -111.90723136499997
+      lat: 42.86753886900004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80001297'
+        name: Chesterfield Historic District
+        resourceType: district
+        address: Town of Chesterfield
+        city: Chesterfield
+        county: Caribou
+        state: IDAHO
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 41
+        point:
+        - -111.90723136499997
+        - 42.86753886900004
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001297.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001297.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001297
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 218f247c-4bb5-4ea3-a5b8-00d0249a78f7
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 31.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -111.9072273
+          - 42.8675474
+        - gers: 50d433ff-dc63-42fc-b2e3-bf89644b5332
+          version: 4
+          score: 30.0
+          distM: 403.2
+          areaM2: 188.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -111.9044905
+          - 42.864404
+        - gers: e3b27372-cd4e-4a8b-8d25-ebe356ac92a0
+          version: 4
+          score: 0.0
+          distM: 197.5
+          areaM2: 99.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.909483
+          - 42.8683207
+        - gers: 1dae91eb-9201-4df6-8560-93fa83d95163
+          version: 4
+          score: 0.0
+          distM: 318.8
+          areaM2: 121.4
+          height: 3.6748127937316895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.906415
+          - 42.870426
+        - gers: f2c2fcf9-f4aa-47e0-877d-44989ba0cf27
+          version: 4
+          score: 0.0
+          distM: 388.8
+          areaM2: 93.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.907142
+          - 42.8710925
+      review: null
+  80f06c29-668e-417c-8bf5-f90bb420ec72:
+    gersId: 80f06c29-668e-417c-8bf5-f90bb420ec72
+    nrhpRefs:
+    - '87001582'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture:
+    - gersId: 80f06c29-668e-417c-8bf5-f90bb420ec72
+      version: 1
+    footprintProblem: none
+    modelFile: 87001582/candidate.gltf
+    modelPath: models/idaho/caribou/87001582/candidate.gltf
+    bytes: 189181
+    sha256: d54092b62cae12a7e36721b3728bfb456855483dcce56068a01e2e262b5a3093
+    web:
+    - ref: '87001582'
+      name: Caribou County Courthouse
+      city: Soda Springs
+      county: Caribou
+      address: 159 S. Main
+      lon: -111.603294425
+      lat: 42.6556628
+      gers: 80f06c29-668e-417c-8bf5-f90bb420ec72
+      eave: 9.3
+      total: 10.4
+    anchor:
+      lon: -111.603294425
+      lat: 42.6556628
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000044a09f4e9ee65bc0f1d187d3ee534540cd5598639ee65bc01a14724ae55345406a1261689ae65bc0791cab39e5534540e15c68539ae65bc050dac0c2ee5345406321df4a9be65bc03898f2c6ee5345407b63ad469be65bc050a6762bf0534540d3461a819de65bc0b5e1b034f0534540d3461a819de65bc09ed32cd0ee53454044a09f4e9ee65bc0f1d187d3ee534540
+      bbox:
+      - -111.6034173
+      - 42.6554329
+      - -111.6031693
+      - 42.655768
+    metadata:
+      nrhp:
+        ref: '87001582'
+        name: Caribou County Courthouse
+        resourceType: building
+        address: 159 S. Main
+        city: Soda Springs
+        county: Caribou
+        state: IDAHO
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.60311510899999
+        - 42.65568065400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001582.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001582.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001582
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 80f06c29-668e-417c-8bf5-f90bb420ec72
+          version: 1
+          score: 60.5
+          distM: 4.5
+          areaM2: 692.2
+          height: null
+          name: Caribou County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 4.5m
+          - name-sim 1.00 'Caribou County Courthouse'
+          centroid: &id006
+          - -111.6032935
+          - 42.655592
+        topCandidates:
+        - gers: 80f06c29-668e-417c-8bf5-f90bb420ec72
+          version: 1
+          score: 60.5
+          distM: 4.5
+          areaM2: 692.2
+          height: null
+          name: Caribou County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 84ba8d35-3cf7-4a64-bbce-3b055d814c38
+          version: 2
+          score: 23.9
+          distM: 16.1
+          areaM2: 396.5
+          height: 4.182352066040039
+          name: Soda Springs Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.1m
+          centroid:
+          - -111.6032204
+          - 42.6559142
+        - gers: 847897cc-1c90-4900-b5aa-1e8b24b6d529
+          version: 2
+          score: 13.5
+          distM: 213.8
+          areaM2: 544.4
+          height: 4.871520042419434
+          name: Caribou County Senior Citizen's Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Caribou County Senior Citizen's Center'
+          centroid:
+          - -111.6040595
+          - 42.6576156
+        - gers: 82294294-9d1f-4eb6-b51f-4ff316bbdb55
+          version: 2
+          score: 0.8
+          distM: 39.2
+          areaM2: 593.8
+          height: 4.865045070648193
+          name: U.S. Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.6033418
+          - 42.6551771
+        - gers: 636b25dc-3c9e-488d-9d3b-1c0ecfa7ff05
+          version: 2
+          score: 0.0
+          distM: 461.0
+          areaM2: 157.3
+          height: 4.257440567016602
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.6047626
+          - 42.6516025
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: Rear elevation is blank and side bay counts/basement windows are inferred/simplified.
+        judgeRounds: 1
+  95011a54-b403-4f3b-87bd-99a0c3d63a5c:
+    gersId: 95011a54-b403-4f3b-87bd-99a0c3d63a5c
+    nrhpRefs:
+    - '91001870'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture:
+    - gersId: 95011a54-b403-4f3b-87bd-99a0c3d63a5c
+      version: 1
+    footprintProblem: none
+    modelFile: 91001870/candidate.gltf
+    modelPath: models/idaho/caribou/91001870/candidate.gltf
+    bytes: 76799
+    sha256: 040c7d4d7d2966e25f98470277ad2536ef330b4b01252236986ab6dcccedae6a
+    web:
+    - ref: '91001870'
+      name: Largilliere, Edgar Walter, Sr., House
+      city: Soda Springs
+      county: Caribou
+      address: 30 West Second South St.
+      lon: -111.60450744999999
+      lat: 42.6549767
+      gers: 95011a54-b403-4f3b-87bd-99a0c3d63a5c
+      eave: 3.5
+      total: 7.0
+    anchor:
+      lon: -111.60450744999999
+      lat: 42.6549767
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000008d25ac8db1e65bc068f62fffd75345400aa3b492b1e65bc058699c97d453454058d06a37b0e65bc070ab6a93d4534540d0317b34b0e65bc09852f245d653454029ae2afbaee65bc0b094c041d65345406b6fa6f8aee65bc0977accf6d75345408d25ac8db1e65bc068f62fffd7534540
+      bbox:
+      - -111.6045882
+      - 42.6549248
+      - -111.6044294
+      - 42.6550292
+    metadata:
+      nrhp:
+        ref: '91001870'
+        name: Largilliere, Edgar Walter, Sr., House
+        resourceType: building
+        address: 30 West Second South St.
+        city: Soda Springs
+        county: Caribou
+        state: IDAHO
+        certDate: 1991-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.60445102699998
+        - 42.65504321700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001870.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001870.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001870
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 95011a54-b403-4f3b-87bd-99a0c3d63a5c
+          version: 1
+          score: 54.3
+          distM: 1.6
+          areaM2: 113.1
+          height: null
+          name: Edgar Walter Largilliere Sr. House
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 1.6m
+          - name-sim 0.64 'Edgar Walter Largilliere Sr. House'
+          centroid: &id009
+          - -111.6045215
+          - 42.6549849
+        topCandidates:
+        - gers: 95011a54-b403-4f3b-87bd-99a0c3d63a5c
+          version: 1
+          score: 54.3
+          distM: 1.6
+          areaM2: 113.1
+          height: null
+          name: Edgar Walter Largilliere Sr. House
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: d0e5f219-6be7-471b-a559-c03558994cb6
+          version: 1
+          score: 19.4
+          distM: 20.6
+          areaM2: 481.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -111.6040746
+          - 42.6552309
+        - gers: 9bf931c3-4196-4dc2-83c2-bc86751e986b
+          version: 4
+          score: 9.5
+          distM: 30.5
+          areaM2: 146.9
+          height: 4.8337721824646
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.604012
+          - 42.6549945
+        - gers: 77ed5454-7e12-4fbb-9777-456256f6356c
+          version: 4
+          score: 2.2
+          distM: 37.8
+          areaM2: 80.8
+          height: 4.194805145263672
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.6049583
+          - 42.6550242
+        - gers: d5730a37-70bf-4aac-a35f-d2ac825625fc
+          version: 1
+          score: 0.8
+          distM: 39.2
+          areaM2: 127.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.6040151
+          - 42.6553376
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: A disc window is modelled in the front gable where the nomination describes a diamond shingle
+          pattern; porch wrap to the inside-corner entrance is incomplete.
+        judgeRounds: 1
+  2a8b37f4-9da1-46fd-963d-4af892d73776:
+    gersId: 2a8b37f4-9da1-46fd-963d-4af892d73776
+    nrhpRefs:
+    - '93000384'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture:
+    - gersId: 2a8b37f4-9da1-46fd-963d-4af892d73776
+      version: 1
+    footprintProblem: none
+    modelFile: 93000384/candidate.gltf
+    modelPath: models/idaho/caribou/93000384/candidate.gltf
+    bytes: 151319
+    sha256: c372b20668a46c28f3c54b8d5ca92022b05613063b49612a6d34412f520e052f
+    web:
+    - ref: '93000384'
+      name: Enders Hotel
+      city: Soda Springs
+      county: Caribou
+      address: 76 S. Main St.
+      lon: -111.60405
+      lat: 42.657350825
+      gers: 2a8b37f4-9da1-46fd-963d-4af892d73776
+      eave: 11.0
+      total: 12.3
+    anchor:
+      lon: -111.60405
+      lat: 42.657350825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000007f45c88aabe65bc09031772d215445409369d9ffa5e65bc0ef39b01c215445408d4de1f7a5e65bc0e08dbbf7265445407929d082abe65bc0ecc5ab07275445407f45c88aabe65bc09031772d21544540
+      bbox:
+      - -111.6042201
+      - 42.6572605
+      - -111.6038799
+      - 42.6574411
+    metadata:
+      nrhp:
+        ref: '93000384'
+        name: Enders Hotel
+        resourceType: building
+        address: 76 S. Main St.
+        city: Soda Springs
+        county: Caribou
+        state: IDAHO
+        certDate: 1993-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.60398482
+        - 42.65729708200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000384.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000384.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000384
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2a8b37f4-9da1-46fd-963d-4af892d73776
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 547.0
+          height: null
+          name: Enders Hotel
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Enders Hotel'
+          centroid: &id012
+          - -111.60405
+          - 42.6573508
+        topCandidates:
+        - gers: 2a8b37f4-9da1-46fd-963d-4af892d73776
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 547.0
+          height: null
+          name: Enders Hotel
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 1383ec99-26aa-4136-8d69-1d431001fa41
+          version: 1
+          score: 36.0
+          distM: 4.0
+          areaM2: 435.3
+          height: null
+          name: Porter’s Pub
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.0m
+          centroid:
+          - -111.6040645
+          - 42.6571972
+        - gers: a9a0d2a8-c50b-449c-ab59-7e6c67456106
+          version: 1
+          score: 21.2
+          distM: 18.8
+          areaM2: 432.0
+          height: null
+          name: Stockman's Bar
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.8m
+          centroid:
+          - -111.6040564
+          - 42.6570577
+        - gers: 847897cc-1c90-4900-b5aa-1e8b24b6d529
+          version: 2
+          score: 14.6
+          distM: 25.4
+          areaM2: 544.4
+          height: 4.871520042419434
+          name: Caribou County Senior Citizen's Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.6040595
+          - 42.6576156
+        - gers: b2427ad7-84a9-43c7-965b-4e327c4fdd83
+          version: 4
+          score: 0.0
+          distM: 531.9
+          areaM2: 291.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.600246
+          - 42.6532368
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Upper paired 1/1 sash are modelled as single wide windows and orange-brick side/rear walls are
+          given the light-grey front colour.
+        judgeRounds: 1
+  8cda659f-b8ea-4805-85e6-2ee03be0aa2e:
+    gersId: 8cda659f-b8ea-4805-85e6-2ee03be0aa2e
+    nrhpRefs:
+    - '93000385'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture:
+    - gersId: 8cda659f-b8ea-4805-85e6-2ee03be0aa2e
+      version: 1
+    footprintProblem: none
+    modelFile: 93000385/candidate.gltf
+    modelPath: models/idaho/caribou/93000385/candidate.gltf
+    bytes: 149364
+    sha256: a0e8ee58af9a02f85d82acbd1dab2bac7b0c176cb0ffb74f31826d76ed51e510
+    web:
+    - ref: '93000385'
+      name: Soda Springs City Hall
+      city: Soda Springs
+      county: Caribou
+      address: 109 S. Main St.
+      lon: -111.6032599
+      lat: 42.656630675
+      gers: 8cda659f-b8ea-4805-85e6-2ee03be0aa2e
+      eave: 4.8
+      total: 7.7
+    anchor:
+      lon: -111.6032599
+      lat: 42.656630675
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000003869b429de65bc0827f00080e5445401bc8693e9de65bc0838b70ee0a544540c315ab619ae65bc02a8826f50a5445401c19f55a9ae65bc0a0c6bdf90d54454003869b429de65bc0827f00080e544540
+      bbox:
+      - -111.6033484
+      - 42.6565836
+      - -111.6031711
+      - 42.6566782
+    metadata:
+      nrhp:
+        ref: '93000385'
+        name: Soda Springs City Hall
+        resourceType: building
+        address: 109 S. Main St.
+        city: Soda Springs
+        county: Caribou
+        state: IDAHO
+        certDate: 1993-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.60312468599994
+        - 42.65667122200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000385.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000385.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000385
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8cda659f-b8ea-4805-85e6-2ee03be0aa2e
+          version: 1
+          score: 36.2
+          distM: 3.8
+          areaM2: 148.7
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - dist 3.8m
+          centroid: &id015
+          - -111.6032603
+          - 42.6566308
+        topCandidates:
+        - gers: 89f1eba7-8c06-4156-8b23-ae02e42a4236
+          version: 2
+          score: 104.2
+          distM: 0.0
+          areaM2: 374.5
+          height: 5.18632698059082
+          name: Soda Springs Fire Department Station 1
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.57 'Soda Springs Fire Department Station 1'
+          centroid:
+          - -111.6029829
+          - 42.6566383
+        - gers: 8cda659f-b8ea-4805-85e6-2ee03be0aa2e
+          version: 1
+          score: 36.2
+          distM: 3.8
+          areaM2: 148.7
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 7bed108e-3251-4f33-9d3a-748532362cac
+          version: 2
+          score: 25.0
+          distM: 247.6
+          areaM2: 510.4
+          height: 4.4507975578308105
+          name: Soda Springs City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Soda Springs City Hall'
+          centroid:
+          - -111.604065
+          - 42.6544214
+        - gers: 84ba8d35-3cf7-4a64-bbce-3b055d814c38
+          version: 2
+          score: 16.3
+          distM: 70.6
+          areaM2: 396.5
+          height: 4.182352066040039
+          name: Soda Springs Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Soda Springs Public Library'
+          centroid:
+          - -111.6032204
+          - 42.6559142
+        - gers: 6576c44b-10a2-4fba-9429-5d26a42d3af6
+          version: 2
+          score: 15.2
+          distM: 313.3
+          areaM2: 347.6
+          height: 5.731179714202881
+          name: Soda Springs Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.61 'Soda Springs Post Office'
+          centroid:
+          - -111.6040444
+          - 42.6538228
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Rectangular 1/1 double-hung sash with shallow light segmental brick-arch headers are modelled
+          as tall pointed/round-arch brown openings with no sash division; two further sash are invented on the east rear
+          wall where the 1950 fire addition abuts.
+        judgeRounds: 1
+  unmatched-97000758:
+    gersId: null
+    nrhpRefs:
+    - '97000758'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Caribou
+    countySlug: caribou
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000758'
+      name: Grace Pegram Truss Railroad Bridge
+      city: Grace
+      county: Caribou
+      address: Over the Bear R. 0.5 mi. NNW of jct. of ID 34 and Turner Rd.
+      lon: -111.73563727999999
+      lat: 42.58493196100005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000758'
+        name: Grace Pegram Truss Railroad Bridge
+        resourceType: structure
+        address: Over the Bear R. 0.5 mi. NNW of jct. of ID 34 and Turner Rd.
+        city: Grace
+        county: Caribou
+        state: IDAHO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -111.73563727999999
+        - 42.58493196100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000758.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000758.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000758
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: e3b10c20-0f68-42eb-8907-1dfd467b8bf3
+          version: 4
+          score: 0.0
+          distM: 435.3
+          areaM2: 280.3
+          height: 3.196282386779785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.7331207
+          - 42.5813152
+        - gers: bff4c007-14d4-47e7-9e76-af488a7db7da
+          version: 4
+          score: 0.0
+          distM: 451.8
+          areaM2: 255.3
+          height: 3.090926170349121
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.732081
+          - 42.5816607
+        - gers: fce31c33-1a80-49ce-9352-c838e91ec104
+          version: 4
+          score: 0.0
+          distM: 428.9
+          areaM2: 230.8
+          height: 3.4756429195404053
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.7325464
+          - 42.5817034
+        - gers: 1af22464-7fb7-4601-bbc9-3ca6a289e153
+          version: 4
+          score: 0.0
+          distM: 393.9
+          areaM2: 86.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.7331021
+          - 42.5818278
+        - gers: a8d7e51d-c6cf-4500-8839-ca7c2b547d74
+          version: 4
+          score: 0.0
+          distM: 303.9
+          areaM2: 33.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -111.732236
+          - 42.583723
+      review: null

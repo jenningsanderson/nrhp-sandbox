@@ -1,0 +1,571 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Minidoka
+countySlug: minidoka
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -113.688311
+- 42.565909
+- -113.469073
+- 42.679552
+counts:
+  entries: 4
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 3
+  publishableRefs: 1
+models:
+  unmatched-00001626:
+    gersId: null
+    nrhpRefs:
+    - '00001626'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Minidoka
+    countySlug: minidoka
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '00001626'
+      name: Rupert Town Square Historic District
+      city: Rupert
+      county: Minidoka
+      address: Roughly bounded by 7th St., E St., 5th St. and F St.
+      lon: -113.67531105399996
+      lat: 42.61811311000008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '00001626'
+        name: Rupert Town Square Historic District
+        resourceType: district
+        address: Roughly bounded by 7th St., E St., 5th St. and F St.
+        city: Rupert
+        county: Minidoka
+        state: IDAHO
+        certDate: 2001-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 32
+        point:
+        - -113.67531105399996
+        - 42.61811311000008
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001626.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001626.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001626
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: d678ce5d-1694-4681-86b5-cfafceb4ee9c
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1138.6
+          height: 5.038057327270508
+          name: Historic Wilson Theater
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -113.6753565
+          - 42.6181261
+        - gers: 5dc59362-a5b0-41fe-8491-4c54ffd74e1d
+          version: 2
+          score: 32.9
+          distM: 37.1
+          areaM2: 3526.3
+          height: 5.03065824508667
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.6743177
+          - 42.6178317
+        - gers: 1ed5edc9-a200-411c-91cf-6d3c525a69ab
+          version: 2
+          score: 30.0
+          distM: 171.7
+          areaM2: 49.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.674058
+          - 42.6168212
+        - gers: 50097066-092a-41f6-9d47-a661adaf758f
+          version: 4
+          score: 30.0
+          distM: 120.6
+          areaM2: 39.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.6737941
+          - 42.6181149
+        - gers: 47a69c43-e967-4bb2-a5c8-b5e3f498847c
+          version: 2
+          score: 29.5
+          distM: 39.2
+          areaM2: 1420.5
+          height: 5.390192031860352
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.96 of footprint
+          centroid:
+          - -113.6745914
+          - 42.6183203
+      review: null
+  06bbb872-16de-4539-be93-e06d7042e9d0:
+    gersId: 06bbb872-16de-4539-be93-e06d7042e9d0
+    nrhpRefs:
+    - 01000568
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Minidoka
+    countySlug: minidoka
+    alsoInCounties: []
+    overture:
+    - gersId: 06bbb872-16de-4539-be93-e06d7042e9d0
+      version: 4
+    footprintProblem: none
+    modelFile: 01000568/candidate.gltf
+    modelPath: models/idaho/minidoka/01000568/candidate.gltf
+    bytes: 154696
+    sha256: 84e0ce7ec70302c39389239a88fc8ef8f9d790aff5c4a39f9ad91af42e02e290
+    web:
+    - ref: 01000568
+      name: Empire School
+      city: Rupert
+      county: Minidoka
+      address: 300 South 50 East
+      lon: -113.658017625
+      lat: 42.5759145
+      gers: 06bbb872-16de-4539-be93-e06d7042e9d0
+      eave: 4.7
+      total: 7.6
+    anchor:
+      lon: -113.658017625
+      lat: 42.5759145
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009da3e9471e6a5cc09d989aa9b549454051853fc31b6a5cc0f66dd27eb5494540ced435a41b6a5cc030325c78b9494540509374281e6a5cc0d75c24a3b94945409da3e9471e6a5cc09d989aa9b5494540
+      bbox:
+      - -113.6580982
+      - 42.5758513
+      - -113.6579371
+      - 42.5759777
+    metadata:
+      nrhp:
+        ref: 01000568
+        name: Empire School
+        resourceType: building
+        address: 300 South 50 East
+        city: Rupert
+        county: Minidoka
+        state: IDAHO
+        certDate: 2001-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -113.65792179799996
+        - 42.575909101000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000568.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000568.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000568
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 06bbb872-16de-4539-be93-e06d7042e9d0
+          version: 4
+          score: 38.4
+          distM: 1.6
+          areaM2: 169.2
+          height: 5.125216960906982
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 1.6m
+          centroid: &id003
+          - -113.6580176
+          - 42.5759145
+        topCandidates:
+        - gers: 06bbb872-16de-4539-be93-e06d7042e9d0
+          version: 4
+          score: 38.4
+          distM: 1.6
+          areaM2: 169.2
+          height: 5.125216960906982
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: aeb074c3-e33e-498f-8dce-e22c1f455d5c
+          version: 4
+          score: 27.3
+          distM: 12.7
+          areaM2: 150.3
+          height: 2.9996511936187744
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.7m
+          centroid:
+          - -113.6577179
+          - 42.5759016
+        - gers: 0e130686-ca38-493e-893c-fd4e6e9978aa
+          version: 4
+          score: 21.5
+          distM: 18.5
+          areaM2: 111.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -113.6580975
+          - 42.5757125
+        - gers: 036ed2c3-4712-47d7-a2fe-ef8838189812
+          version: 4
+          score: 2.9
+          distM: 37.1
+          areaM2: 1314.4
+          height: 4.570941925048828
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -113.6576254
+          - 42.5754188
+        - gers: ee535c00-b787-422b-927f-7a8013ec64b2
+          version: 4
+          score: 0.7
+          distM: 39.3
+          areaM2: 125.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -113.657988
+          - 42.575491
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Bell cupola is a solid squat box with pyramid cap, not the open bell chamber in Photo 1, and bracket
+          rows read as regular pegs on every eave; north gable shows two wide windows rather than four distinct paired sash.
+        judgeRounds: 1
+  unmatched-10000074:
+    gersId: null
+    nrhpRefs:
+    - '10000074'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Minidoka
+    countySlug: minidoka
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '10000074'
+      name: Rupert Town Square Historic District (Boundary Increase)
+      city: Rupert
+      county: Minidoka
+      address: 702 E St. and 405 6th St.
+      lon: -113.67300010999998
+      lat: 42.619376352000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '10000074'
+        name: Rupert Town Square Historic District (Boundary Increase)
+        resourceType: district
+        address: 702 E St. and 405 6th St.
+        city: Rupert
+        county: Minidoka
+        state: IDAHO
+        certDate: 2010-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -113.67300010999998
+        - 42.619376352000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000074.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000074.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000074
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 728a72f0-8fc0-4afe-9b87-cf80bf00205e
+          version: 4
+          score: 33.5
+          distM: 6.5
+          areaM2: 42.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.5m
+          centroid:
+          - -113.6729614
+          - 42.6194763
+        - gers: f78d9991-1e0e-4245-9b27-14aa83d598ed
+          version: 4
+          score: 25.6
+          distM: 14.4
+          areaM2: 92.9
+          height: 2.8260996341705322
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.4m
+          centroid:
+          - -113.6728222
+          - 42.6192261
+        - gers: 38347308-6a26-4ae6-8707-fc9574190f63
+          version: 4
+          score: 25.4
+          distM: 14.6
+          areaM2: 226.4
+          height: 5.0540852546691895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.6m
+          centroid:
+          - -113.673293
+          - 42.619435
+        - gers: 7abe823e-dce7-4953-883d-f5e5efadb870
+          version: 4
+          score: 25.3
+          distM: 14.7
+          areaM2: 96.4
+          height: 2.53680682182312
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.7m
+          centroid:
+          - -113.6730007
+          - 42.6192072
+        - gers: bee0135f-fbd3-40db-970c-e02c3dac391f
+          version: 4
+          score: 21.1
+          distM: 18.9
+          areaM2: 173.8
+          height: 3.4017179012298584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.9m
+          centroid:
+          - -113.6732619
+          - 42.6191994
+      review: null
+  unmatched-74000746:
+    gersId: null
+    nrhpRefs:
+    - '74000746'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Minidoka
+    countySlug: minidoka
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000746'
+      name: Minidoka Dam and Power Plant
+      city: Minidoka
+      county: Minidoka
+      address: S of Minidoka
+      lon: -113.48207280666199
+      lat: 42.669551703522
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74000746'
+        name: Minidoka Dam and Power Plant
+        resourceType: structure
+        address: S of Minidoka
+        city: Minidoka
+        county: Minidoka
+        state: IDAHO
+        certDate: 1974-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -113.48207280666199
+        - 42.669551703522
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000746.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000746.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000746
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 9c816732-a42a-4712-9c7a-96c185d77571
+          version: 6
+          score: 30.0
+          distM: 269.6
+          areaM2: 1130.9
+          height: 7.503604888916016
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.4855158
+          - 42.6692385
+        - gers: 441acbf8-16c6-4869-a443-61c2119b17b5
+          version: 4
+          score: 30.0
+          distM: 87.5
+          areaM2: 228.4
+          height: 8.540738105773926
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.4827458
+          - 42.6702928
+        - gers: d7342c9c-5c58-472d-a6bb-c05f70db3e90
+          version: 4
+          score: 30.0
+          distM: 121.3
+          areaM2: 238.1
+          height: 4.604869842529297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.483151
+          - 42.6703926
+        - gers: 7ac9fb77-d67b-472d-853c-557607cd69c6
+          version: 4
+          score: 30.0
+          distM: 158.5
+          areaM2: 275.0
+          height: 21.246408462524414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.4837301
+          - 42.6705261
+        - gers: 014e81e2-334f-4c75-bcf5-ea3f3f89c406
+          version: 4
+          score: 30.0
+          distM: 210.8
+          areaM2: 1061.1
+          height: 14.402812957763672
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -113.4845409
+          - 42.6705905
+      review: null
