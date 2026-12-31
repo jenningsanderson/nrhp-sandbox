@@ -1,0 +1,115 @@
+schema: nrhp-county-index/v1
+state: hawaii
+county: Kalawao
+countySlug: kalawao
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations bbox query 2026-12-29 (State=HAWAII, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -156.969994
+- 21.168795
+- -156.949994
+- 21.186795
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-76002145:
+    gersId: null
+    nrhpRefs:
+    - '76002145'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Kalawao
+    countySlug: kalawao
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76002145'
+      name: Kalaupapa National Historical Park
+      city: Kalaupapa
+      county: Kalawao
+      address: Kalaupapa National Park
+      lon: -156.95999437290533
+      lat: 21.17779457580186
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76002145'
+        name: Kalaupapa National Historical Park
+        resourceType: district
+        address: Kalaupapa National Park
+        city: Kalaupapa
+        county: Kalawao
+        state: HAWAII
+        certDate: 1976-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 10
+        point:
+        - -156.95999437290533
+        - 21.17779457580186
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76002145.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76002145.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76002145
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: fa788cbc-c29d-46f9-9636-efd6df8dcbba
+          score: 30.0
+          distM: 626.1
+          areaM2: 57.7
+          height: 5.0965986251831055
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -156.9657215
+          - 21.175907
+        - gers: d832ac71-c0d9-45e7-bb30-b3297b2bc6bc
+          score: 30
+          distM: 643.9
+          areaM2: 101.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -156.9627723
+          - 21.1830509
+        - gers: 0911abfc-2544-432c-bb0f-99610a10a09c
+          score: 30.0
+          distM: 639.1
+          areaM2: 101.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -156.9625786
+          - 21.1830894
+      review: null
