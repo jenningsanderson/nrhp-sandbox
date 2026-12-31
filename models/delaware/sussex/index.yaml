@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 38.957341
 counts:
   entries: 135
-  finished: 13
-  held: 11
-  queued: 33
-  unmatched: 78
-  publishableRefs: 13
+  finished: 28
+  held: 25
+  queued: 0
+  unmatched: 82
+  publishableRefs: 28
 models:
   unmatched-01000886:
     gersId: null
@@ -7514,34 +7514,46 @@ models:
     gersId: 17da8cfb-b1b5-4b43-ad84-11e77da65d25
     nrhpRefs:
     - '78000928'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78000928'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 17da8cfb-b1b5-4b43-ad84-11e77da65d25
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 78000928/candidate.gltf
+    modelPath: models/delaware/sussex/78000928/candidate.gltf
+    bytes: 132725
+    sha256: 49675ea87cdd85bbb8ede35d5f89c8c885ce230024ed0703767e12c5079fd8d7
     web:
     - ref: '78000928'
       name: Hearn and Rawlins Mill
       city: Seaford
       county: Sussex
       address: N of Seaford on U.S. 13A
-      lon: -75.59382454699994
-      lat: 38.678996281000025
+      lon: -75.59373904
+      lat: 38.67886598
       gers: 17da8cfb-b1b5-4b43-ad84-11e77da65d25
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.8
+      total: 13.2
+    anchor:
+      lon: -75.59373904
+      lat: 38.67886598
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000001814bcd7ffe552c00e3edef5e3564340d7c8096effe552c0343ad67be056434042548616fee552c0ce88d2dee0564340603c8386fee552c02033068ce45643409652e119fee552c038a3e6abe45643409cf80f8efee552c0897b2c7de856434053fbbec900e652c0000eebd7e7564340e8d19edc00e652c00cfe2378e8564340703c444802e652c0cbb2710ee8564340f922ebba01e652c0f743c769e35643401814bcd7ffe552c00e3edef5e3564340
+      bbox:
+      - -75.5938893
+      - 38.6787257
+      - -75.5936333
+      - 38.67897
     metadata:
       nrhp:
         ref: '78000928'
@@ -7565,7 +7577,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000928
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 17da8cfb-b1b5-4b43-ad84-11e77da65d25
           version: 4
@@ -7644,22 +7656,37 @@ models:
           centroid:
           - -75.5931213
           - 38.6771034
-      review: null
-  4061d6df-fa7e-487e-910c-497a712a2c90:
-    gersId: 4061d6df-fa7e-487e-910c-497a712a2c90
+      review:
+        sculptorAgent: 32aa2aba-c63d-415a-9137-d496c17638be
+        judgeAgent: cd9aa44a-f7da-46f0-830a-2b9b51e9172a
+        fixAgent: 53930a0e-a005-4d96-916d-1d2690e7c1e4
+        rejudgeAgent: 246af7cb-60d0-4056-816f-718d7146d3fc
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Merged footprint still forces a bloated 19x17 m main block with sparse invented openings and no
+          distinct second warehouse.
+        judgeRounds: 2
+  unmatched-78000929:
+    gersId: null
     nrhpRefs:
     - '78000929'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: 'no-model: demolished 2015 (DE CRS destroyed), site redeveloped commercial (Nanticoke Primary Care); no defensible
+      footprint'
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
-    overture:
-    - gersId: 4061d6df-fa7e-487e-910c-497a712a2c90
-      version: 2
+    overture: null
     footprintProblem: null
     modelFile: null
     modelPath: null
@@ -7673,7 +7700,7 @@ models:
       address: N of Seaford on U.S. 13A
       lon: -75.60076476599994
       lat: 38.662054556000044
-      gers: 4061d6df-fa7e-487e-910c-497a712a2c90
+      gers: null
       eave: null
       total: null
     anchor: null
@@ -7700,23 +7727,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000929
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
-        chosen:
-          gers: 4061d6df-fa7e-487e-910c-497a712a2c90
-          version: 2
-          score: 38.3
-          distM: 1.7
-          areaM2: 3351.2
-          height: 5.6637282371521
-          name: Nanticoke Primary Care
-          sources: &id073
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence: &id074
-          - dist 1.7m
-          centroid: &id075
-          - -75.6005367
-          - 38.6623698
+        identity: unmatched tier B
+        chosen: null
         topCandidates:
         - gers: 4061d6df-fa7e-487e-910c-497a712a2c90
           version: 2
@@ -7725,9 +7737,14 @@ models:
           areaM2: 3351.2
           height: 5.6637282371521
           name: Nanticoke Primary Care
-          sources: *id073
-          evidence: *id074
-          centroid: *id075
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.7m
+          centroid:
+          - -75.6005367
+          - 38.6623698
         - gers: b6005b7e-5db2-44e7-bf91-ac42501a9768
           version: 2
           score: 0.0
@@ -8040,10 +8057,10 @@ models:
     gersId: 1c595ed0-6ff2-42af-b4ee-08858183a7e5
     nrhpRefs:
     - '79000642'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -8051,23 +8068,34 @@ models:
     overture:
     - gersId: 1c595ed0-6ff2-42af-b4ee-08858183a7e5
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 79000642/candidate.gltf
+    modelPath: models/delaware/sussex/79000642/candidate.gltf
+    bytes: 234240
+    sha256: d24b9e8b8e0b2ba1fa133e5a6dd7ae02cd2be6f25ca60fd3498f5472bf8cbc4f
     web:
     - ref: '79000642'
       name: Fenwick Island Lighthouse Station
       city: Fenwick Island
       county: Sussex
       address: Off DE 54
-      lon: -75.05485234899999
-      lat: 38.45146370600003
+      lon: -75.05494918947369
+      lat: 38.451361626315794
       gers: 1c595ed0-6ff2-42af-b4ee-08858183a7e5
-      eave: null
-      total: null
-    anchor: null
+      eave: 22.9
+      total: 25.7
+    anchor:
+      lon: -75.05494918947369
+      lat: 38.451361626315794
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000140000005d52b5dd84c352c02a5ec026c639434039d8f6d184c352c09542c5ddc5394340fe0461b884c352c06562049ec53943406917789384c352c0adfa5c6dc5394340ce0d976684c352c07d48ae51c5394340e0055b3684c352c0958a7c4dc53943401c7dcc0784c352c089809e61c5394340755204dd83c352c0eee9ea8ec5394340bd0166be83c352c0474959d0c539434010e9b7af83c352c059e25c1ec63943409987a7b283c352c0be79bb6fc63943408d7dc9c683c352c07d1464bac63943402e8c99e983c352c0c436f3f5c639434028b5bc1784c352c0ede3b21bc73943409f5be84a84c352c0115e7127c73943404ba2a87d84c352c07066aa16c739434092ad2ea784c352c047b9eaf0c6394340aa1d0fc784c352c0bed5dfb7c6394340759483d984c352c07db83f72c63943405d52b5dd84c352c02a5ec026c6394340
+      bbox:
+      - -75.0549845
+      - 38.4513337
+      - -75.0549125
+      - 38.4513902
     metadata:
       nrhp:
         ref: '79000642'
@@ -8091,7 +8119,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000642
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 1c595ed0-6ff2-42af-b4ee-08858183a7e5
           version: 2
@@ -8100,13 +8128,13 @@ models:
           areaM2: 30.2
           height: 2.687626838684082
           name: Fenwick Island Lighthouse
-          sources: &id076
+          sources: &id073
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id077
+          evidence: &id074
           - dist 10.9m
           - name-sim 0.86 'Fenwick Island Lighthouse'
-          centroid: &id078
+          centroid: &id075
           - -75.0549484
           - 38.4513619
         topCandidates:
@@ -8117,9 +8145,9 @@ models:
           areaM2: 30.2
           height: 2.687626838684082
           name: Fenwick Island Lighthouse
-          sources: *id076
-          evidence: *id077
-          centroid: *id078
+          sources: *id073
+          evidence: *id074
+          centroid: *id075
         - gers: 9e483b25-43c9-48c5-8f5a-86edef378501
           version: 2
           score: 30.4
@@ -8178,39 +8206,67 @@ models:
           centroid:
           - -75.0550749
           - 38.4515638
-      review: null
+      review:
+        sculptorAgent: 32aa2aba-c63d-415a-9137-d496c17638be
+        judgeAgent: a8b2750a-467a-411f-8e49-3453b373564c
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.5
+        - 4.0
+        - 4.0
+        - 4.5
+        - 5.0
+        mean: 4.4
+        verdict: PASS
+        largestDiscrepancy: Keeper's houses/barn of the station complex are not modelled (tower only); window spiral positions
+          are approximate.
+        judgeRounds: 1
   bbe40712-9df8-4915-94ad-9bbb12bbc7c4:
     gersId: bbe40712-9df8-4915-94ad-9bbb12bbc7c4
     nrhpRefs:
     - '79000643'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79000643'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: bbe40712-9df8-4915-94ad-9bbb12bbc7c4
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 79000643/candidate.gltf
+    modelPath: models/delaware/sussex/79000643/candidate.gltf
+    bytes: 475334
+    sha256: 83fdacf917aa2f55a9e993ed6052713be4bc1f217f12f55bb38545603333312b
     web:
     - ref: '79000643'
       name: Chandler, Capt. Ebe, House
       city: Frankford
       county: Sussex
       address: Main and Reed Sts.
-      lon: -75.23340303599997
-      lat: 38.51712446300007
+      lon: -75.23337073
+      lat: 38.517215625
       gers: bbe40712-9df8-4915-94ad-9bbb12bbc7c4
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 11.8
+    anchor:
+      lon: -75.23337073
+      lat: 38.517215625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000015000000967db2bdf1ce52c045b29135344243402bf5d14ef2ce52c0a508ba073242434025f0e258f2ce52c0c3c5408d31424340662728eaf1ce52c0a550717731424340a9eedb5af0ce52c07c8f4479304243404f029b73f0ce52c0f90c4d7e3042434092f76008efce52c08280c6962f42434039c9a024eece52c0e60bb501334243409ebfbff7edce52c01a75633035424340935c59fdecce52c0cd4de5fe3442434081ac4c9decce52c09d95fe6f3642434087b13b93ecce52c06796a9ee364243409f3825c5ecce52c07f068a0e37424340566c825eeece52c04fde115f37424340154c46dfeece52c0df14fb7035424340d9ba2fc2efce52c0738c1a0236424340e50929e4efce52c0c1cd3d7f35424340ccc4beaef0ce52c04a0d6d00364243401f36470cf1ce52c074c0649934424340e490c316f1ce52c09882da1434424340967db2bdf1ce52c045b2913534424340
+      bbox:
+      - -75.2335417
+      - 38.5170773
+      - -75.2331894
+      - 38.5173148
     metadata:
       nrhp:
         ref: '79000643'
@@ -8234,7 +8290,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000643
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: bbe40712-9df8-4915-94ad-9bbb12bbc7c4
           version: 4
@@ -8243,12 +8299,12 @@ models:
           areaM2: 387.4
           height: 6.687621593475342
           name: null
-          sources: &id079
+          sources: &id076
           - Microsoft ML Buildings
-          evidence: &id080
+          evidence: &id077
           - point-in-footprint
           - dist 0.0m
-          centroid: &id081
+          centroid: &id078
           - -75.2333711
           - 38.5171979
         topCandidates:
@@ -8259,9 +8315,9 @@ models:
           areaM2: 387.4
           height: 6.687621593475342
           name: null
-          sources: *id079
-          evidence: *id080
-          centroid: *id081
+          sources: *id076
+          evidence: *id077
+          centroid: *id078
         - gers: 95d10971-5f9f-4599-8122-28f39ddd2aeb
           version: 4
           score: 19.1
@@ -8315,39 +8371,66 @@ models:
           centroid:
           - -75.233614
           - 38.5143882
-      review: null
-  cf4f57a9-3992-49ec-81c6-dda53ae8cde0:
-    gersId: cf4f57a9-3992-49ec-81c6-dda53ae8cde0
+      review:
+        sculptorAgent: 32aa2aba-c63d-415a-9137-d496c17638be
+        judgeAgent: 90ed14ce-d5d2-47a7-b9ee-fb05cd128dd4
+        fixAgent: e593d711-3acc-4b4b-897d-28d3f84573d2
+        rejudgeAgent: 9d6b4aae-b04b-4cb7-b295-c874ba56c193
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged/oversize footprint's NE lobe remains unbuilt, with the house placed only on the SW/front
+          portion of its rooted outline.
+        judgeRounds: 2
+  823f582e-d576-4ea9-9ef6-bf4dc237c5e3:
+    gersId: 823f582e-d576-4ea9-9ef6-bf4dc237c5e3
     nrhpRefs:
     - '79000644'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
-    - gersId: cf4f57a9-3992-49ec-81c6-dda53ae8cde0
+    - gersId: 823f582e-d576-4ea9-9ef6-bf4dc237c5e3
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 79000644/candidate.gltf
+    modelPath: models/delaware/sussex/79000644/candidate.gltf
+    bytes: 244754
+    sha256: 87d886359f9213201761546e39b432a4f39858bf64acdabb61c3c5b74b4e052c
     web:
     - ref: '79000644'
       name: Brick Hotel
       city: Georgetown
       county: Sussex
       address: The Circle
-      lon: -75.38658453699998
-      lat: 38.689832006000074
-      gers: cf4f57a9-3992-49ec-81c6-dda53ae8cde0
-      eave: null
-      total: null
-    anchor: null
+      lon: -75.386224125
+      lat: 38.6895267
+      gers: 823f582e-d576-4ea9-9ef6-bf4dc237c5e3
+      eave: 7.2
+      total: 10.8
+    anchor:
+      lon: -75.386224125
+      lat: 38.6895267
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f185240eb4d852c0dd81959e445843408b86318eb6d852c082583673485843408210dabcbbd852c027b6cc33405843401eb0613cb9d852c082df2b5f3c584340f185240eb4d852c0dd81959e44584340
+      bbox:
+      - -75.3864586
+      - 38.6893424
+      - -75.3859897
+      - 38.689711
     metadata:
       nrhp:
         ref: '79000644'
@@ -8371,24 +8454,23 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000644
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: cf4f57a9-3992-49ec-81c6-dda53ae8cde0
+          gers: 823f582e-d576-4ea9-9ef6-bf4dc237c5e3
           version: 2
-          score: 90.0
-          distM: 0.0
-          areaM2: 1058.7
-          height: 8.358548164367676
-          name: Family Court
-          sources: &id082
+          score: 24.5
+          distM: 36.7
+          areaM2: 721.7
+          height: 6.124547481536865
+          name: The Brick Hotel
+          sources: &id079
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id083
-          - point-in-footprint
-          - dist 0.0m
-          centroid: &id084
-          - -75.3866474
-          - 38.6897913
+          evidence: &id080
+          - name-sim 0.85 'The Brick Hotel'
+          centroid: &id081
+          - -75.3862241
+          - 38.6895267
         topCandidates:
         - gers: cf4f57a9-3992-49ec-81c6-dda53ae8cde0
           version: 2
@@ -8397,9 +8479,15 @@ models:
           areaM2: 1058.7
           height: 8.358548164367676
           name: Family Court
-          sources: *id082
-          evidence: *id083
-          centroid: *id084
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -75.3866474
+          - 38.6897913
         - gers: 823f582e-d576-4ea9-9ef6-bf4dc237c5e3
           version: 2
           score: 24.5
@@ -8407,14 +8495,9 @@ models:
           areaM2: 721.7
           height: 6.124547481536865
           name: The Brick Hotel
-          sources:
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence:
-          - name-sim 0.85 'The Brick Hotel'
-          centroid:
-          - -75.3862241
-          - 38.6895267
+          sources: *id079
+          evidence: *id080
+          centroid: *id081
         - gers: 45820eeb-c1cd-4163-8878-55256b8e640e
           version: 4
           score: 15.6
@@ -8457,7 +8540,23 @@ models:
           centroid:
           - -75.386801
           - 38.6895362
-      review: null
+      review:
+        sculptorAgent: 32aa2aba-c63d-415a-9137-d496c17638be
+        judgeAgent: 645464d1-6c04-4f44-99cc-0a3729d12ab8
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Merged rectangle footprint forces an inferred main-block/rear-wing split and depth; centre front
+          window overlaps the centre door.
+        judgeRounds: 1
   unmatched-79000645:
     gersId: null
     nrhpRefs:
@@ -8948,34 +9047,46 @@ models:
     gersId: c352b033-5d58-426f-a986-061609760fe9
     nrhpRefs:
     - '79000649'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79000649'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: c352b033-5d58-426f-a986-061609760fe9
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 79000649/candidate.gltf
+    modelPath: models/delaware/sussex/79000649/candidate.gltf
+    bytes: 115218
+    sha256: 6c7006533eaaf690d1d182b4e380cfffb2f88c44f3ea18cf65d2614d62171193
     web:
     - ref: '79000649'
       name: St. Paul's Episcopal Church
       city: Georgetown
       county: Sussex
       address: E. Pine St
-      lon: -75.38242648399995
-      lat: 38.69066574800007
+      lon: -75.38253207307693
+      lat: 38.690521838461535
       gers: c352b033-5d58-426f-a986-061609760fe9
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 19.0
+    anchor:
+      lon: -75.38253207307693
+      lat: 38.690521838461535
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001b000000b9814c7c7fd852c0d0e2d6ee685843409b20ea3e80d852c08f83b7ac675843405fc31db97fd852c084656ce8665843406552431b80d852c04ff685466658434061ccf1657dd852c098b4f34762584340799e2e417cd852c00e83f92b645843401a8288797bd852c0fdd5880563584340d28a6f287cd852c069a620e4615843405c8bbbe67ad852c08192020b60584340385618117bd852c0407562c55f5843406e5809cc79d852c0dce33be75d584340bcf5509179d852c04db38a485e58434016b71b8e78d852c059f1b2cb5c58434010ccd1e377d852c0472465e65d58434034d3629577d852c0a19d78735d58434016026f3777d852c0598f56105e584340d4de967e78d852c0e79f2af05f5843401c63827577d852c0218491a861584340b0027cb779d852c0555dd1f7645843409e21c1f979d852c09794168964584340e5b67d8f7ad852c0eaa6de646558434080ee70e07ad852c04f2ad0dd645843404fda65097cd852c0a2500592665843404948a46d7cd852c08423edeb65584340a719f78b7ed852c06bd5ae0969584340bffc04067fd852c0e2395b4068584340b9814c7c7fd852c0d0e2d6ee68584340
+      bbox:
+      - -75.3828275
+      - 38.6903319
+      - -75.3822764
+      - 38.6907055
     metadata:
       nrhp:
         ref: '79000649'
@@ -8999,7 +9110,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000649
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: c352b033-5d58-426f-a986-061609760fe9
           version: 2
@@ -9008,13 +9119,13 @@ models:
           areaM2: 699.8
           height: 4.832062721252441
           name: St. Paul's Episcopal Church
-          sources: &id085
+          sources: &id082
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id086
+          evidence: &id083
           - dist 9.2m
           - name-sim 1.00 'St. Paul's Episcopal Church'
-          centroid: &id087
+          centroid: &id084
           - -75.3825359
           - 38.6905271
         topCandidates:
@@ -9025,9 +9136,9 @@ models:
           areaM2: 699.8
           height: 4.832062721252441
           name: St. Paul's Episcopal Church
-          sources: *id085
-          evidence: *id086
-          centroid: *id087
+          sources: *id082
+          evidence: *id083
+          centroid: *id084
         - gers: 960c3cd2-c630-4060-b8b7-b3267112e543
           version: 2
           score: 13.3
@@ -9083,7 +9194,23 @@ models:
           centroid:
           - -75.3833166
           - 38.6899726
-      review: null
+      review:
+        sculptorAgent: 32aa2aba-c63d-415a-9137-d496c17638be
+        judgeAgent: e4836605-7cbb-4236-a319-bc27f228e2e3
+        fixAgent: 9bf97223-de78-4d27-98a3-3b3978bd5db3
+        rejudgeAgent: 246af7cb-60d0-4056-816f-718d7146d3fc
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged footprint's SE addition/hall lobe remains unbuilt, and cross-gablets read as chunky roof
+          blocks without belfry tracery.
+        judgeRounds: 2
   unmatched-79000650:
     gersId: null
     nrhpRefs:
@@ -9210,34 +9337,46 @@ models:
     gersId: fd30e443-6c78-4efb-b7f5-30821bedccb7
     nrhpRefs:
     - '79003307'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79003307'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: fd30e443-6c78-4efb-b7f5-30821bedccb7
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 79003307/candidate.gltf
+    modelPath: models/delaware/sussex/79003307/candidate.gltf
+    bytes: 72716
+    sha256: 5e8936160d61bc11cc2e3eba4aa96b6d670fb9e35b8bf344affaff0d57eec267
     web:
     - ref: '79003307'
       name: Indian Mission Church
       city: Millsboro
       county: Sussex
       address: Jct. of Rt. 5 and CR 48
-      lon: -75.23435915899995
-      lat: 38.67371678200004
+      lon: -75.23449274
+      lat: 38.67347151
       gers: fd30e443-6c78-4efb-b7f5-30821bedccb7
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.2
+      total: 11.4
+    anchor:
+      lon: -75.23449274
+      lat: 38.67347151
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000007c18101002cf52c02dd21ff5325643401d6f97a201cf52c0f834272f32564340f4f285da00cf52c02d2e443d33564340e19b018901cf52c033d1d6773456434071cf4e6100cf52c0f009230736564340d591239d01cf52c048ed8f4138564340a57a7c8c03cf52c0eb7afda435564340f331699d02cf52c0eb5223f433564340821a63cc02cf52c0bc7262b433564340d560753f02cf52c0fef15eb5325643407c18101002cf52c02dd21ff532564340
+      bbox:
+      - -75.2345916
+      - 38.6734065
+      - -75.2343982
+      - 38.6735918
     metadata:
       nrhp:
         ref: '79003307'
@@ -9261,7 +9400,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003307
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: fd30e443-6c78-4efb-b7f5-30821bedccb7
           version: 2
@@ -9270,13 +9409,13 @@ models:
           areaM2: 170.0
           height: 2.6746604442596436
           name: Indian Mission Church
-          sources: &id088
+          sources: &id085
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id089
+          evidence: &id086
           - dist 17.0m
           - name-sim 1.00 'Indian Mission Church'
-          centroid: &id090
+          centroid: &id087
           - -75.2344918
           - 38.6735019
         topCandidates:
@@ -9287,9 +9426,9 @@ models:
           areaM2: 170.0
           height: 2.6746604442596436
           name: Indian Mission Church
-          sources: *id088
-          evidence: *id089
-          centroid: *id090
+          sources: *id085
+          evidence: *id086
+          centroid: *id087
         - gers: e15d6863-5985-4984-835f-8ef1b81997f0
           version: 4
           score: 0.0
@@ -9342,39 +9481,67 @@ models:
           centroid:
           - -75.2373681
           - 38.6734561
-      review: null
+      review:
+        sculptorAgent: 29907a9d-62ce-437f-a64f-efed83edde55
+        judgeAgent: 3f2dda6c-67e9-472d-b7b3-71880cc23fa8
+        fixAgent: a6101623-d42a-4164-a1d9-e0c98335a3d1
+        rejudgeAgent: 9d6b4aae-b04b-4cb7-b295-c874ba56c193
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged footprint's excess SE lobe remains unbuilt/unexplained in the model, so the building does
+          not fill its rooted footprint outline.
+        judgeRounds: 2
   38425cf2-e6df-481c-b4a7-317bdf2db495:
     gersId: 38425cf2-e6df-481c-b4a7-317bdf2db495
     nrhpRefs:
     - '79003308'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79003308'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 38425cf2-e6df-481c-b4a7-317bdf2db495
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 79003308/candidate.gltf
+    modelPath: models/delaware/sussex/79003308/candidate.gltf
+    bytes: 100434
+    sha256: 4d406dcd6651244b7fbc9f04192af9e3a1161c3a23e2843e15559e16d98a05fd
     web:
     - ref: '79003308'
       name: Harmony Church
       city: Millsboro
       county: Sussex
       address: Rt. 24, E of CR 313
-      lon: -75.21864517799997
-      lat: 38.60601274600003
+      lon: -75.21872778
+      lat: 38.606057125
       gers: 38425cf2-e6df-481c-b4a7-317bdf2db495
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 9.4
+    anchor:
+      lon: -75.21872778
+      lat: 38.606057125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000150000008446b071fdcd52c074942820924d43402ba226fafccd52c0f1113125924d4340675eb301fdcd52c0b4d9a216944d4340ae7da603fecd52c04f9e680d944d43407ef9090cfecd52c0d705723f964d43400c4ff92100ce52c078cf262c964d43400633011a00ce52c0d8254ffe934d4340b2a7d37000ce52c08527f4fa934d4340f4684f6e00ce52c0de72f563934d4340b8509e1e00ce52c032715067934d4340fa111a1c00ce52c0737a83d4924d4340ff27dab001ce52c0684293c4924d4340a01fa1c101ce52c0e3998697964d434028e66a7503ce52c018231285964d4340e1f1ed5d03ce52c0df92d222914d43408fd1f01c00ce52c0b6413745914d4340fa111a1c00ce52c03f9b0b12914d4340dd0143fbfdcd52c05c10db27914d434072c119fcfdcd52c0d9bbf550914d4340fba7c06efdcd52c0ebf8d456914d43408446b071fdcd52c074942820924d4340
+      bbox:
+      - -75.2189611
+      - 38.6059897
+      - -75.2185655
+      - 38.6061582
     metadata:
       nrhp:
         ref: '79003308'
@@ -9398,7 +9565,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003308
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 38425cf2-e6df-481c-b4a7-317bdf2db495
           version: 2
@@ -9407,14 +9574,14 @@ models:
           areaM2: 444.5
           height: 2.8310978412628174
           name: Marmony United Methodist Church
-          sources: &id091
+          sources: &id088
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id092
+          evidence: &id089
           - point-in-footprint
           - dist 0.0m
           - name-sim 0.58 'Marmony United Methodist Church'
-          centroid: &id093
+          centroid: &id090
           - -75.218774
           - 38.6060636
         topCandidates:
@@ -9425,9 +9592,9 @@ models:
           areaM2: 444.5
           height: 2.8310978412628174
           name: Marmony United Methodist Church
-          sources: *id091
-          evidence: *id092
-          centroid: *id093
+          sources: *id088
+          evidence: *id089
+          centroid: *id090
         - gers: 4df5bd10-168c-46e9-b799-d31fc31f67e7
           version: 1
           score: 11.6
@@ -9480,7 +9647,23 @@ models:
           centroid:
           - -75.2186137
           - 38.6036649
-      review: null
+      review:
+        sculptorAgent: 29907a9d-62ce-437f-a64f-efed83edde55
+        judgeAgent: 3f2dda6c-67e9-472d-b7b3-71880cc23fa8
+        fixAgent: a6101623-d42a-4164-a1d9-e0c98335a3d1
+        rejudgeAgent: 093491e1-f3a8-45a5-bf1b-c55741fe532b
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged modern west hall still dominates the historic church in plan and silhouette, even though
+          its L-shaped roof is now clean and lowered.
+        judgeRounds: 2
   unmatched-79003309:
     gersId: null
     nrhpRefs:
@@ -9734,10 +9917,10 @@ models:
     gersId: 9f2b8acc-bee5-472e-829b-10b5ae29199a
     nrhpRefs:
     - '79003312'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -9745,23 +9928,34 @@ models:
     overture:
     - gersId: 9f2b8acc-bee5-472e-829b-10b5ae29199a
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 79003312/candidate.gltf
+    modelPath: models/delaware/sussex/79003312/candidate.gltf
+    bytes: 79953
+    sha256: 186b41bf115aef58c501284193d4a8d8bf29daaffb149469dd45fb9ecf922024
     web:
     - ref: '79003312'
       name: Indian Mission School
       city: Millsboro
       county: Sussex
       address: Rt. 24 between CR 312A and 313A
-      lon: -75.21163924399997
-      lat: 38.60602560900003
+      lon: -75.21169677500001
+      lat: 38.606056425
       gers: 9f2b8acc-bee5-472e-829b-10b5ae29199a
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.7
+      total: 6.4
+    anchor:
+      lon: -75.21169677500001
+      lat: 38.606056425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f93c354d8ecd52c043c29c45944d4340358930348dcd52c051f28f63904d4340ad80e7838acd52c050487c38924d4340530438bd8bcd52c0d1d27025964d4340f93c354d8ecd52c043c29c45944d4340
+      bbox:
+      - -75.2118104
+      - 38.6059689
+      - -75.2115793
+      - 38.6061446
     metadata:
       nrhp:
         ref: '79003312'
@@ -9785,7 +9979,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003312
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 9f2b8acc-bee5-472e-829b-10b5ae29199a
           version: 2
@@ -9794,13 +9988,13 @@ models:
           areaM2: 221.1
           height: 3.615231990814209
           name: Nanticoke Indian Association
-          sources: &id094
+          sources: &id091
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id095
+          evidence: &id092
           - point-in-footprint
           - dist 0.0m
-          centroid: &id096
+          centroid: &id093
           - -75.2116962
           - 38.6060562
         topCandidates:
@@ -9811,9 +10005,9 @@ models:
           areaM2: 221.1
           height: 3.615231990814209
           name: Nanticoke Indian Association
-          sources: *id094
-          evidence: *id095
-          centroid: *id096
+          sources: *id091
+          evidence: *id092
+          centroid: *id093
         - gers: 70adce00-a5df-474f-a72c-0b0f0d421a62
           version: 1
           score: 32.1
@@ -9869,15 +10063,31 @@ models:
           centroid:
           - -75.2128806
           - 38.6042751
-      review: null
+      review:
+        sculptorAgent: 29907a9d-62ce-437f-a64f-efed83edde55
+        judgeAgent: cd9aa44a-f7da-46f0-830a-2b9b51e9172a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Near-square deep block may swallow a rear addition; side/rear fenestration is inferred from a
+          single facade photo.
+        judgeRounds: 1
   822d8f51-5202-4e61-8641-0b4e41e9613c:
     gersId: 822d8f51-5202-4e61-8641-0b4e41e9613c
     nrhpRefs:
     - '79003313'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -9885,23 +10095,34 @@ models:
     overture:
     - gersId: 822d8f51-5202-4e61-8641-0b4e41e9613c
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 79003313/candidate.gltf
+    modelPath: models/delaware/sussex/79003313/candidate.gltf
+    bytes: 74548
+    sha256: 7589e322f92be3c3f7753cb19c9b2e06d5ddd6a8dfc13fa2bee41a9d27249454
     web:
     - ref: '79003313'
       name: Johnson School
       city: Millsboro
       county: Sussex
       address: Rt. 24 between CR 309 and 310
-      lon: -75.23023824199998
-      lat: 38.60382764000008
+      lon: -75.230177175
+      lat: 38.6038267
       gers: 822d8f51-5202-4e61-8641-0b4e41e9613c
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.9
+      total: 8.0
+    anchor:
+      lon: -75.230177175
+      lat: 38.6038267
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006ab46675bcce52c0f1a54b5a4c4d434088fb2367bcce52c04c1762f5474d43400c70e6fcb9ce52c0ac4dad08484d434024c9bd0abace52c050dc966d4c4d43406ab46675bcce52c0f1a54b5a4c4d4340
+      bbox:
+      - -75.2302526
+      - 38.6037585
+      - -75.2301018
+      - 38.6038949
     metadata:
       nrhp:
         ref: '79003313'
@@ -9925,7 +10146,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003313
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 822d8f51-5202-4e61-8641-0b4e41e9613c
           version: 4
@@ -9934,12 +10155,12 @@ models:
           areaM2: 189.4
           height: 2.157431125640869
           name: null
-          sources: &id097
+          sources: &id094
           - Microsoft ML Buildings
-          evidence: &id098
+          evidence: &id095
           - point-in-footprint
           - dist 0.0m
-          centroid: &id099
+          centroid: &id096
           - -75.2301772
           - 38.6038267
         topCandidates:
@@ -9950,9 +10171,9 @@ models:
           areaM2: 189.4
           height: 2.157431125640869
           name: null
-          sources: *id097
-          evidence: *id098
-          centroid: *id099
+          sources: *id094
+          evidence: *id095
+          centroid: *id096
         - gers: 50015c26-3cfb-44c1-9862-c186c481f5b4
           version: 4
           score: 7.7
@@ -10005,7 +10226,23 @@ models:
           centroid:
           - -75.2306331
           - 38.602164
-      review: null
+      review:
+        sculptorAgent: 29907a9d-62ce-437f-a64f-efed83edde55
+        judgeAgent: a8b2750a-467a-411f-8e49-3453b373564c
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Wall colour too pale/taupe versus the dark wood-shingle walls in the Text p.5 photo; portico is
+          undersized.
+        judgeRounds: 1
   unmatched-79003314:
     gersId: null
     nrhpRefs:
@@ -10134,10 +10371,10 @@ models:
     gersId: 1fddbdf4-821e-4dbf-a77f-b3358fcbede6
     nrhpRefs:
     - '79003315'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -10145,23 +10382,34 @@ models:
     overture:
     - gersId: 1fddbdf4-821e-4dbf-a77f-b3358fcbede6
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 79003315/candidate.gltf
+    modelPath: models/delaware/sussex/79003315/candidate.gltf
+    bytes: 153588
+    sha256: c6b61bafb66791da1619a755d3eadadf9e3f1ef45feca61b2699eaf441f50d9e
     web:
     - ref: '79003315'
       name: Harmon, Isaac, Farmhouse
       city: Millsboro
       county: Sussex
       address: CR 312A
-      lon: -75.19829685299999
-      lat: 38.59892037100008
+      lon: -75.1982705375
+      lat: 38.598878925
       gers: 1fddbdf4-821e-4dbf-a77f-b3358fcbede6
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.7
+      total: 9.2
+    anchor:
+      lon: -75.1982705375
+      lat: 38.598878925
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e6f74729b2cc52c00af65fe7a64c4340fab3c46fafcc52c02885d448a64c43408e45894cafcc52c05d0828c3a74c4340657e24dbafcc52c0757808e3a74c43407171f9b4afcc52c0032db87aa94c43404606b98bb0cc52c0505436aca94c4340dbf3a1b0b0cc52c0921bea1ca84c4340e6c93505b2cc52c00ff5166aa84c4340e6f74729b2cc52c00af65fe7a64c4340
+      bbox:
+      - -75.1983741
+      - 38.5988246
+      - -75.1981994
+      - 38.598928
     metadata:
       nrhp:
         ref: '79003315'
@@ -10185,7 +10433,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003315
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 1fddbdf4-821e-4dbf-a77f-b3358fcbede6
           version: 2
@@ -10194,12 +10442,12 @@ models:
           areaM2: 98.4
           height: 5.243277072906494
           name: null
-          sources: &id100
+          sources: &id097
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id101
+          evidence: &id098
           - dist 1.7m
-          centroid: &id102
+          centroid: &id099
           - -75.1982791
           - 38.5988677
         topCandidates:
@@ -10210,9 +10458,9 @@ models:
           areaM2: 98.4
           height: 5.243277072906494
           name: null
-          sources: *id100
-          evidence: *id101
-          centroid: *id102
+          sources: *id097
+          evidence: *id098
+          centroid: *id099
         - gers: 360741af-baf9-4071-b33b-74ffae462160
           version: 1
           score: 8.2
@@ -10266,7 +10514,23 @@ models:
           centroid:
           - -75.1978597
           - 38.5987857
-      review: null
+      review:
+        sculptorAgent: 29907a9d-62ce-437f-a64f-efed83edde55
+        judgeAgent: 90ed14ce-d5d2-47a7-b9ee-fb05cd128dd4
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Rear ell height/windows are inferred from the footprint only (undescribed in nomination), and
+          cornice medallions are omitted.
+        judgeRounds: 1
   unmatched-79003788:
     gersId: null
     nrhpRefs:
@@ -10397,34 +10661,46 @@ models:
     gersId: 03e59569-4b96-4b1b-bc92-fd1caf5a12c7
     nrhpRefs:
     - '80000940'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000940'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 03e59569-4b96-4b1b-bc92-fd1caf5a12c7
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 80000940/candidate.gltf
+    modelPath: models/delaware/sussex/80000940/candidate.gltf
+    bytes: 258562
+    sha256: c069f58d0644af7c24e1588b1bf6a79ecd7b8c35a0fdee96cfdb415b7c37f6de
     web:
     - ref: '80000940'
       name: Redden Forest Lodge, Forester's House, and Stable
       city: Georgetown
       county: Sussex
       address: Redden State Forest
-      lon: -75.41145925655185
-      lat: 38.74143473920441
+      lon: -75.40830855
+      lat: 38.74106168
       gers: 03e59569-4b96-4b1b-bc92-fd1caf5a12c7
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.4
+      total: 8.4
+    anchor:
+      lon: -75.40830855
+      lat: 38.74106168
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000013584ae020da52c0c2c073efe15e43408985104622da52c03f863364e15e434090bbad9921da52c0be9f1a2fdd5e43402a7dd75622da52c04fdc3bb4d95e4340b800d99024da52c080f67efed65e43408923b48a23da52c0223c35f2d45e4340a7fd7b9521da52c0cd4b0f54d75e4340ef0b9ef820da52c0dffeb7edd65e4340083d9b551fda52c03cef1010dd5e434031d0b52f20da52c07d68d59ddd5e434013584ae020da52c0c2c073efe15e4340
+      bbox:
+      - -75.4084818
+      - 38.7408736
+      - -75.4081625
+      - 38.74127
     metadata:
       nrhp:
         ref: '80000940'
@@ -10448,7 +10724,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000940
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 03e59569-4b96-4b1b-bc92-fd1caf5a12c7
           version: 2
@@ -10457,13 +10733,13 @@ models:
           areaM2: 442.7
           height: 4.935360908508301
           name: Redden Forest Lodge
-          sources: &id103
+          sources: &id100
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id104
+          evidence: &id101
           - polygon-overlap 1.00 of footprint
           - name-sim 0.58 'Redden Forest Lodge'
-          centroid: &id105
+          centroid: &id102
           - -75.408301
           - 38.7410575
         topCandidates:
@@ -10474,9 +10750,9 @@ models:
           areaM2: 442.7
           height: 4.935360908508301
           name: Redden Forest Lodge
-          sources: *id103
-          evidence: *id104
-          centroid: *id105
+          sources: *id100
+          evidence: *id101
+          centroid: *id102
         - gers: 0651d027-2ea8-479c-8c90-b87d72fd4047
           version: 1
           score: 30.0
@@ -10535,7 +10811,23 @@ models:
           centroid:
           - -75.4132111
           - 38.7411783
-      review: null
+      review:
+        sculptorAgent: 29907a9d-62ce-437f-a64f-efed83edde55
+        judgeAgent: 645464d1-6c04-4f44-99cc-0a3729d12ab8
+        fixAgent: a3bd578e-5ca8-4a74-a840-bcc83e9672d1
+        rejudgeAgent: 9d6b4aae-b04b-4cb7-b295-c874ba56c193
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Rear porch now attaches but its oversized flat grey roof slab and sparse timbers read as a separate
+          pavilion, and bar-junction roof intersections remain crude overlapping hips.
+        judgeRounds: 2
   unmatched-80000941:
     gersId: null
     nrhpRefs:
@@ -11228,34 +11520,46 @@ models:
     gersId: a498431d-3151-4ec0-9dad-8a728f1b445f
     nrhpRefs:
     - '82002364'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002364'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: a498431d-3151-4ec0-9dad-8a728f1b445f
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 82002364/candidate.gltf
+    modelPath: models/delaware/sussex/82002364/candidate.gltf
+    bytes: 207174
+    sha256: da27df819a8c1a2f5d92893401fc97b0cb2517d766153c58affe3d0e6b5417f1
     web:
     - ref: '82002364'
       name: Carlisle House
       city: Milford
       county: Sussex
       address: 205 S. Front St.
-      lon: -75.42524270599995
-      lat: 38.91247770000007
+      lon: -75.425352125
+      lat: 38.912444975
       gers: a498431d-3151-4ec0-9dad-8a728f1b445f
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 10.3
+    anchor:
+      lon: -75.425352125
+      lat: 38.912444975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000012ac18737db52c0a3a94313cd744340364bb8463adb52c04a021e62cd74434083893f8a3adb52c099c57a59c9744340012ac18737db52c00b9b012ec8744340012ac18737db52c0a3a94313cd744340
+      bbox:
+      - -75.425448
+      - 38.912359
+      - -75.4252643
+      - 38.9125178
     metadata:
       nrhp:
         ref: '82002364'
@@ -11279,7 +11583,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002364
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: a498431d-3151-4ec0-9dad-8a728f1b445f
           version: 1
@@ -11288,11 +11592,11 @@ models:
           areaM2: 230.8
           height: null
           name: null
-          sources: &id106
+          sources: &id103
           - OpenStreetMap
-          evidence: &id107
+          evidence: &id104
           - dist 1.9m
-          centroid: &id108
+          centroid: &id105
           - -75.4253496
           - 38.9124435
         topCandidates:
@@ -11303,9 +11607,9 @@ models:
           areaM2: 230.8
           height: null
           name: null
-          sources: *id106
-          evidence: *id107
-          centroid: *id108
+          sources: *id103
+          evidence: *id104
+          centroid: *id105
         - gers: 7a1321e6-d12d-4102-b1e6-fc0968661226
           version: 1
           score: 33.1
@@ -11364,15 +11668,31 @@ models:
           centroid:
           - -75.4248795
           - 38.9126491
-      review: null
+      review:
+        sculptorAgent: 69f5baa0-1398-4438-a026-3b667d9e7c99
+        judgeAgent: e4836605-7cbb-4236-a319-bc27f228e2e3
+        fixAgent: 9bf97223-de78-4d27-98a3-3b3978bd5db3
+        rejudgeAgent: af88a8d6-4a4d-447d-92ba-069531a4882a
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'Merged trapezoid footprint: main/side-wing/rear-wing splits and proportions are inferred, and
+          dormers read undersized vs the photo''s large gabled dormers.'
+        judgeRounds: 2
   91da579b-0b0a-4557-8fc3-4238fb0c73a2:
     gersId: 91da579b-0b0a-4557-8fc3-4238fb0c73a2
     nrhpRefs:
     - '82002365'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -11380,23 +11700,34 @@ models:
     overture:
     - gersId: 91da579b-0b0a-4557-8fc3-4238fb0c73a2
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 82002365/candidate.gltf
+    modelPath: models/delaware/sussex/82002365/candidate.gltf
+    bytes: 263067
+    sha256: 4ce6c4adb4bdd9c916fe3e074bf165a5d8803530f9063863e4451f99d725304c
     web:
     - ref: '82002365'
       name: Draper House
       city: Milford
       county: Sussex
       address: 200 Lakeview Ave.
-      lon: -75.43284156099998
-      lat: 38.91019687600004
+      lon: -75.432790875
+      lat: 38.9101571
       gers: 91da579b-0b0a-4557-8fc3-4238fb0c73a2
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 13.2
+    anchor:
+      lon: -75.432790875
+      lat: 38.9101571
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000c1430713b5db52c02497ff907e744340e5643d10b4db52c0e9f417d57d74434021c5a5cfb3db52c05449aeac7e744340eda3ae10b1db52c06d077eaf7c744340f9991f24b0db52c0427c60c77f74434033a9fcc6b2db52c035c86eb081744340fe7e315bb2db52c00a15771783744340d46f157ab3db52c03aad80e783744340c1430713b5db52c02497ff907e744340
+      bbox:
+      - -75.4329269
+      - 38.9100551
+      - -75.4326258
+      - 38.9102754
     metadata:
       nrhp:
         ref: '82002365'
@@ -11420,7 +11751,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002365
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 91da579b-0b0a-4557-8fc3-4238fb0c73a2
           version: 4
@@ -11429,12 +11760,12 @@ models:
           areaM2: 304.7
           height: 5.908131122589111
           name: null
-          sources: &id109
+          sources: &id106
           - Microsoft ML Buildings
-          evidence: &id110
+          evidence: &id107
           - point-in-footprint
           - dist 0.0m
-          centroid: &id111
+          centroid: &id108
           - -75.4327803
           - 38.910153
         topCandidates:
@@ -11445,9 +11776,9 @@ models:
           areaM2: 304.7
           height: 5.908131122589111
           name: null
-          sources: *id109
-          evidence: *id110
-          centroid: *id111
+          sources: *id106
+          evidence: *id107
+          centroid: *id108
         - gers: 5e380922-1933-4424-a8e2-307901e4a74d
           version: 4
           score: 20.0
@@ -11504,7 +11835,23 @@ models:
           centroid:
           - -75.4340461
           - 38.9076698
-      review: null
+      review:
+        sculptorAgent: 69f5baa0-1398-4438-a026-3b667d9e7c99
+        judgeAgent: 3f2dda6c-67e9-472d-b7b3-71880cc23fa8
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Porch roof is fragmented and rear/side elevations are comparatively blank, with turret slightly
+          overscaled.
+        judgeRounds: 1
   unmatched-82002366:
     gersId: null
     nrhpRefs:
@@ -11897,38 +12244,50 @@ models:
           - -75.6088088
           - 38.6415836
       review: null
-  e284cbbe-2665-4025-972c-060ee2fa4eea:
-    gersId: e284cbbe-2665-4025-972c-060ee2fa4eea
+  168e32e7-53d2-437b-9b65-d05978cf0992:
+    gersId: 168e32e7-53d2-437b-9b65-d05978cf0992
     nrhpRefs:
     - '83001355'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83001355'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
-    - gersId: e284cbbe-2665-4025-972c-060ee2fa4eea
+    - gersId: 168e32e7-53d2-437b-9b65-d05978cf0992
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: unsure-match
+    modelFile: 83001355/candidate.gltf
+    modelPath: models/delaware/sussex/83001355/candidate.gltf
+    bytes: 176939
+    sha256: 478ee391f567f70f6602a367762805e6063b53a8d5f826079a8e8f4c11582f6b
     web:
     - ref: '83001355'
       name: Dawson, Dr., House
       city: Milford
       county: Sussex
       address: 200 SE Front St.
-      lon: -75.42581725899998
-      lat: 38.91211514200006
-      gers: e284cbbe-2665-4025-972c-060ee2fa4eea
-      eave: null
-      total: null
-    anchor: null
+      lon: -75.42577502500001
+      lat: 38.9121905
+      gers: 168e32e7-53d2-437b-9b65-d05978cf0992
+      eave: 6.5
+      total: 11.0
+    anchor:
+      lon: -75.42577502500001
+      lat: 38.9121905
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002272fa7a3edb52c037b68df5c37443400eb67d3441db52c0e341695ec47443401a05775641db52c097827f5bc1744340d4a6a0913edb52c0ebf6a3f2c07443402272fa7a3edb52c037b68df5c3744340
+      bbox:
+      - -75.4258629
+      - 38.9121383
+      - -75.4256885
+      - 38.9122427
     metadata:
       nrhp:
         ref: '83001355'
@@ -11952,23 +12311,23 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001355
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: e284cbbe-2665-4025-972c-060ee2fa4eea
+          gers: 168e32e7-53d2-437b-9b65-d05978cf0992
           version: 2
-          score: 37.7
-          distM: 2.3
-          areaM2: 121.8
-          height: 4.213286876678467
+          score: 36.4
+          distM: 3.6
+          areaM2: 148.3
+          height: 3.286700487136841
           name: null
-          sources: &id112
+          sources: &id109
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id113
-          - dist 2.3m
-          centroid: &id114
-          - -75.4257961
-          - 38.9120542
+          evidence: &id110
+          - dist 3.6m
+          centroid: &id111
+          - -75.4257751
+          - 38.9121904
         topCandidates:
         - gers: e284cbbe-2665-4025-972c-060ee2fa4eea
           version: 2
@@ -11977,9 +12336,14 @@ models:
           areaM2: 121.8
           height: 4.213286876678467
           name: null
-          sources: *id112
-          evidence: *id113
-          centroid: *id114
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.3m
+          centroid:
+          - -75.4257961
+          - 38.9120542
         - gers: 168e32e7-53d2-437b-9b65-d05978cf0992
           version: 2
           score: 36.4
@@ -11987,14 +12351,9 @@ models:
           areaM2: 148.3
           height: 3.286700487136841
           name: null
-          sources:
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence:
-          - dist 3.6m
-          centroid:
-          - -75.4257751
-          - 38.9121904
+          sources: *id109
+          evidence: *id110
+          centroid: *id111
         - gers: 1becc5f9-5d63-4625-a8b4-495b01b4820f
           version: 2
           score: 29.1
@@ -12040,15 +12399,31 @@ models:
           centroid:
           - -75.4260952
           - 38.91222
-      review: null
+      review:
+        sculptorAgent: 69f5baa0-1398-4438-a026-3b667d9e7c99
+        judgeAgent: 3f2dda6c-67e9-472d-b7b3-71880cc23fa8
+        fixAgent: a6101623-d42a-4164-a1d9-e0c98335a3d1
+        rejudgeAgent: 15662a14-0e33-4f7f-a157-e9aa592fdb4a
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Reassigned footprint identity remains unproven (NRHP point in gap between houses, 1.3-point match
+          margin, no name/point-in-footprint confirmation).
+        judgeRounds: 2
   c17a631c-e77f-43fb-b460-d8aacc7791da:
     gersId: c17a631c-e77f-43fb-b460-d8aacc7791da
     nrhpRefs:
     - '83001356'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -12056,23 +12431,34 @@ models:
     overture:
     - gersId: c17a631c-e77f-43fb-b460-d8aacc7791da
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 83001356/candidate.gltf
+    modelPath: models/delaware/sussex/83001356/candidate.gltf
+    bytes: 134985
+    sha256: b907218a4e5edf86f830e300b0025d8cb4272aa65db4f071c4d781b0ebfa643d
     web:
     - ref: '83001356'
       name: Milford Railroad Station
       city: Milford
       county: Sussex
       address: DE 36
-      lon: -75.43203692799995
-      lat: 38.910650436000026
+      lon: -75.43214128333334
+      lat: 38.91076213333333
       gers: c17a631c-e77f-43fb-b460-d8aacc7791da
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.3
+      total: 7.6
+    anchor:
+      lon: -75.43214128333334
+      lat: 38.91076213333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000081fb4b9ca6db52c067ccc9309374434044a91842a9db52c0897c975297744340a93ddb59aadb52c060d50fa0957443402de0af13a8db52c0bb5a931392744340397760a5a7db52c05605b4be92744340bc862a46a7db52c0d9cf62299274434081fb4b9ca6db52c067ccc93093744340
+      bbox:
+      - -75.4322724
+      - 38.9107079
+      - -75.4320441
+      - 38.910868
     metadata:
       nrhp:
         ref: '83001356'
@@ -12096,7 +12482,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001356
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: c17a631c-e77f-43fb-b460-d8aacc7791da
           version: 2
@@ -12105,13 +12491,13 @@ models:
           areaM2: 151.7
           height: 3.4111521244049072
           name: Historic Milford Railroad Station
-          sources: &id115
+          sources: &id112
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id116
+          evidence: &id113
           - dist 7.8m
           - name-sim 0.84 'Historic Milford Railroad Station'
-          centroid: &id117
+          centroid: &id114
           - -75.4321611
           - 38.9107832
         topCandidates:
@@ -12122,9 +12508,9 @@ models:
           areaM2: 151.7
           height: 3.4111521244049072
           name: Historic Milford Railroad Station
-          sources: *id115
-          evidence: *id116
-          centroid: *id117
+          sources: *id112
+          evidence: *id113
+          centroid: *id114
         - gers: 7ceee2e5-b9cc-47a4-b35d-e9b8355fb454
           version: 4
           score: 14.2
@@ -12178,7 +12564,23 @@ models:
           centroid:
           - -75.4310275
           - 38.908181
-      review: null
+      review:
+        sculptorAgent: 69f5baa0-1398-4438-a026-3b667d9e7c99
+        judgeAgent: 3f2dda6c-67e9-472d-b7b3-71880cc23fa8
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Center entrance and baggage door overlap adjacent arched windows, and brick walls render tan rather
+          than red brick.
+        judgeRounds: 1
   unmatched-83001358:
     gersId: null
     nrhpRefs:
@@ -12317,10 +12719,10 @@ models:
     gersId: aeb67805-dbe2-4af8-b2ad-e66d7e6b3479
     nrhpRefs:
     - '83001359'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -12328,23 +12730,34 @@ models:
     overture:
     - gersId: aeb67805-dbe2-4af8-b2ad-e66d7e6b3479
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 83001359/candidate.gltf
+    modelPath: models/delaware/sussex/83001359/candidate.gltf
+    bytes: 237430
+    sha256: 0b1db5ff39365d1f1271f7da9b7105b1fd8dca335cda052e3a178c90910916fa
     web:
     - ref: '83001359'
       name: Egglinton Hall
       city: Milford
       county: Sussex
       address: 700 SE 2nd St.
-      lon: -75.42038133499995
-      lat: 38.90961159200003
+      lon: -75.42054393333333
+      lat: 38.90956695
       gers: aeb67805-dbe2-4af8-b2ad-e66d7e6b3479
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.6
+      total: 11.0
+    anchor:
+      lon: -75.42054393333333
+      lat: 38.90956695
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000034e48eedebda52c099396e426b7443401025b5abebda52c08e017e326b744340dbe044f4ebda52c0e86c5c5a68744340a601cd31eada52c054234fed677443401719d302eada52c0a67796c569744340e7ab3f1deada52c04d744ccc697443406ba400ace9da52c0ebfd463b6e74434071c63027e8da52c0ce2c53dd6d744340f5030dece7da52c0afc5b82c707443409a289da3e9da52c085d041977074434077c5e7a9e9da52c07f6f2e5970744340528a0c61ebda52c0c0bae0c27074434034e48eedebda52c099396e426b744340
+      bbox:
+      - -75.4206515
+      - 38.9094216
+      - -75.4204054
+      - 38.9096912
     metadata:
       nrhp:
         ref: '83001359'
@@ -12368,7 +12781,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001359
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: aeb67805-dbe2-4af8-b2ad-e66d7e6b3479
           version: 4
@@ -12377,11 +12790,11 @@ models:
           areaM2: 346.8
           height: 3.7645604610443115
           name: null
-          sources: &id118
+          sources: &id115
           - Microsoft ML Buildings
-          evidence: &id119
+          evidence: &id116
           - dist 3.1m
-          centroid: &id120
+          centroid: &id117
           - -75.4205572
           - 38.9095751
         topCandidates:
@@ -12392,9 +12805,9 @@ models:
           areaM2: 346.8
           height: 3.7645604610443115
           name: null
-          sources: *id118
-          evidence: *id119
-          centroid: *id120
+          sources: *id115
+          evidence: *id116
+          centroid: *id117
         - gers: c15489c2-c170-449f-9d52-8f03a4eb6d73
           version: 4
           score: 30.6
@@ -12451,7 +12864,22 @@ models:
           centroid:
           - -75.4201976
           - 38.909873
-      review: null
+      review:
+        sculptorAgent: 69f5baa0-1398-4438-a026-3b667d9e7c99
+        judgeAgent: cd9aa44a-f7da-46f0-830a-2b9b51e9172a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Rear wing is overlong and its ridge rivals the main block, dwarfing the 5-bay house in the render.
+        judgeRounds: 1
   unmatched-83001409:
     gersId: null
     nrhpRefs:
@@ -12578,34 +13006,46 @@ models:
     gersId: f7973ce0-f805-44e0-91f8-8fb168ed07d0
     nrhpRefs:
     - '83001410'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83001410'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: f7973ce0-f805-44e0-91f8-8fb168ed07d0
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 83001410/candidate.gltf
+    modelPath: models/delaware/sussex/83001410/candidate.gltf
+    bytes: 261597
+    sha256: be0e91bbf59f89042301809e6a8bfb1d18207abb08c7bbfa2d71554c7dbaa767
     web:
     - ref: '83001410'
       name: Grier House
       city: Milford
       county: Sussex
       address: 301 Lakeview Ave.
-      lon: -75.43479515399997
-      lat: 38.909018109000044
+      lon: -75.43482156666667
+      lat: 38.90905205
       gers: f7973ce0-f805-44e0-91f8-8fb168ed07d0
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.5
+      total: 11.8
+    anchor:
+      lon: -75.43482156666667
+      lat: 38.90905205
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000013000000de9623bfd9db52c091ce650f59744340a910340bd9db52c01becf252567443401dc7b4dbd3db52c0a8c87c9b59744340824aa654d3db52c04ae0206b577443409506239bd0db52c091ce650f59744340ca8c124fd1db52c09c429da85b74434030833122d1db52c072f101cb5b74434018cb9992d1db52c0234e82925d74434000862f5dd2db52c00c546b065d744340d0a2d2e3d2db52c0291f27f15e744340cf882d98d3db52c0e7d374875e7443401dc7b4dbd3db52c040193e7d5f744340ec5685bcd4db52c0ffcd8b135f744340ede35762d4db52c08fbcbdb55d744340876066e9d4db52c0e230e24c5d744340524da48fd4db52c0dd5f3dee5b7443406f8e290ed6db52c019da4af95a74434057636424d6db52c05af7ea3e5b744340de9623bfd9db52c091ce650f59744340
+      bbox:
+      - -75.4351652
+      - 38.9088844
+      - -75.4346073
+      - 38.9091641
     metadata:
       nrhp:
         ref: '83001410'
@@ -12629,7 +13069,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001410
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: f7973ce0-f805-44e0-91f8-8fb168ed07d0
           version: 4
@@ -12638,13 +13078,13 @@ models:
           areaM2: 625.6
           height: 5.089695453643799
           name: null
-          sources: &id121
+          sources: &id118
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id122
+          evidence: &id119
           - point-in-footprint
           - dist 0.0m
-          centroid: &id123
+          centroid: &id120
           - -75.4348535
           - 38.9090091
         topCandidates:
@@ -12655,9 +13095,9 @@ models:
           areaM2: 625.6
           height: 5.089695453643799
           name: null
-          sources: *id121
-          evidence: *id122
-          centroid: *id123
+          sources: *id118
+          evidence: *id119
+          centroid: *id120
         - gers: 5884b85f-8e95-4d6c-a320-335943cfbed4
           version: 4
           score: 1.9
@@ -12712,7 +13152,23 @@ models:
           centroid:
           - -75.4349517
           - 38.9066865
-      review: null
+      review:
+        sculptorAgent: 69f5baa0-1398-4438-a026-3b667d9e7c99
+        judgeAgent: a8b2750a-467a-411f-8e49-3453b373564c
+        fixAgent: b7f57bf3-b2af-4284-9dcc-1c9da3cb1f75
+        rejudgeAgent: af88a8d6-4a4d-447d-92ba-069531a4882a
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: 'Merged 625.6m2 footprint with funeral-home additions: house/porch extents still not rooted in
+          a pure house outline, anchor unverified.'
+        judgeRounds: 2
   unmatched-83001411:
     gersId: null
     nrhpRefs:
@@ -12844,21 +13300,19 @@ models:
           - -75.4222404
           - 38.9130349
       review: null
-  e37d5c92-c605-4b08-9de9-c45645dfac58:
-    gersId: e37d5c92-c605-4b08-9de9-c45645dfac58
+  unmatched-83001412:
+    gersId: null
     nrhpRefs:
     - '83001412'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: 'no-model: demolished (reported Apr 2025); footprint at point cannot be defended as store'
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
-    overture:
-    - gersId: e37d5c92-c605-4b08-9de9-c45645dfac58
-      version: 4
+    overture: null
     footprintProblem: null
     modelFile: null
     modelPath: null
@@ -12872,7 +13326,7 @@ models:
       address: NW of Bridgeville on DE 404
       lon: -75.66749570399998
       lat: 38.78040473300007
-      gers: e37d5c92-c605-4b08-9de9-c45645dfac58
+      gers: null
       eave: null
       total: null
     anchor: null
@@ -12899,22 +13353,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001412
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
-        chosen:
-          gers: e37d5c92-c605-4b08-9de9-c45645dfac58
-          version: 4
-          score: 37.4
-          distM: 2.6
-          areaM2: 161.7
-          height: 4.10271692276001
-          name: null
-          sources: &id124
-          - Microsoft ML Buildings
-          evidence: &id125
-          - dist 2.6m
-          centroid: &id126
-          - -75.6675812
-          - 38.7804725
+        identity: unmatched tier B
+        chosen: null
         topCandidates:
         - gers: e37d5c92-c605-4b08-9de9-c45645dfac58
           version: 4
@@ -12923,9 +13363,13 @@ models:
           areaM2: 161.7
           height: 4.10271692276001
           name: null
-          sources: *id124
-          evidence: *id125
-          centroid: *id126
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.6m
+          centroid:
+          - -75.6675812
+          - 38.7804725
         - gers: 800fcd2a-60d9-430b-8ce2-92c565cfe30c
           version: 4
           score: 0.0
@@ -13107,38 +13551,49 @@ models:
           - -75.6348824
           - 38.7846603
       review: null
-  cedbd5d0-76f6-4e88-a75a-a6a11d9910de:
-    gersId: cedbd5d0-76f6-4e88-a75a-a6a11d9910de
+  462618aa-114f-423a-9fb6-5110415bd4dc:
+    gersId: 462618aa-114f-423a-9fb6-5110415bd4dc
     nrhpRefs:
     - '84000856'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
-    - gersId: cedbd5d0-76f6-4e88-a75a-a6a11d9910de
+    - gersId: 462618aa-114f-423a-9fb6-5110415bd4dc
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 84000856/candidate.gltf
+    modelPath: models/delaware/sussex/84000856/candidate.gltf
+    bytes: 158749
+    sha256: 7dab20e0031ddd653a2e0f3146ceedd0841572f3d369791efe2996e99179f772
     web:
     - ref: '84000856'
       name: Old Bridgeville Fire House
       city: Bridgeville
       county: Sussex
       address: 102 William St.
-      lon: -75.60258229999994
-      lat: 38.74164657600005
-      gers: cedbd5d0-76f6-4e88-a75a-a6a11d9910de
-      eave: null
-      total: null
-    anchor: null
+      lon: -75.6011852
+      lat: 38.74293715
+      gers: 462618aa-114f-423a-9fb6-5110415bd4dc
+      eave: 6.4
+      total: 11.0
+    anchor:
+      lon: -75.6011852
+      lat: 38.74293715
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f2f4a51279e652c02efaaf181a5f434062bebc007be652c00539831a195f43407a7654907ae652c095415a08175f43400aad3da278e652c0be028706185f4340f2f4a51279e652c02efaaf181a5f4340
+      bbox:
+      - -75.6012575
+      - 38.7428904
+      - -75.6011129
+      - 38.7429839
     metadata:
       nrhp:
         ref: '84000856'
@@ -13162,23 +13617,10 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000856
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: cedbd5d0-76f6-4e88-a75a-a6a11d9910de
-          version: 2
-          score: 39.8
-          distM: 0.2
-          areaM2: 529.3
-          height: 3.8201727867126465
-          name: Parsell Hardesty Chapel
-          sources: &id127
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence: &id128
-          - dist 0.2m
-          centroid: &id129
-          - -75.6025108
-          - 38.7415627
+          gers: 462618aa-114f-423a-9fb6-5110415bd4dc
+          note: reassigned; see README
         topCandidates:
         - gers: cedbd5d0-76f6-4e88-a75a-a6a11d9910de
           version: 2
@@ -13187,9 +13629,14 @@ models:
           areaM2: 529.3
           height: 3.8201727867126465
           name: Parsell Hardesty Chapel
-          sources: *id127
-          evidence: *id128
-          centroid: *id129
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.2m
+          centroid:
+          - -75.6025108
+          - 38.7415627
         - gers: ef6c243b-a326-4d79-8b35-ae356808622f
           version: 2
           score: 26.8
@@ -13249,39 +13696,67 @@ models:
           centroid:
           - -75.6031537
           - 38.7414106
-      review: null
+      review:
+        sculptorAgent: c8933a37-5816-42f2-8fb5-244dc90ef888
+        judgeAgent: 90ed14ce-d5d2-47a7-b9ee-fb05cd128dd4
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 4.0
+        - 4.5
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: Corner pilasters and molded box cornices are only weakly expressed, so walls read plainer than
+          the rock-faced concrete-brick photo.
+        judgeRounds: 1
   2b0a4ddc-40a2-4baa-8a6c-15dcfa808663:
     gersId: 2b0a4ddc-40a2-4baa-8a6c-15dcfa808663
     nrhpRefs:
     - '85002006'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85002006'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 2b0a4ddc-40a2-4baa-8a6c-15dcfa808663
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-small
+    modelFile: 85002006/candidate.gltf
+    modelPath: models/delaware/sussex/85002006/candidate.gltf
+    bytes: 154545
+    sha256: 952a6418b74878b2ee5cb3cafa98afae49b436ceeed191494db3049db9987dd5
     web:
     - ref: '85002006'
       name: Faucett, Peter S., House
       city: Georgetown
       county: Sussex
       address: W. Laurel St.
-      lon: -75.38793209199997
-      lat: 38.69024209600008
+      lon: -75.3879967
+      lat: 38.690216725
       gers: 2b0a4ddc-40a2-4baa-8a6c-15dcfa808663
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.6
+      total: 8.4
+    anchor:
+      lon: -75.3879967
+      lat: 38.690216725
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001660692ad5d852c0841a74f85a5843405d7f5c2cd6d852c091589c7b59584340465acfb5d4d852c0aa8c351257584340ff3adcb3d3d852c0320ee48f585843401660692ad5d852c0841a74f85a584340
+      bbox:
+      - -75.3880721
+      - 38.6901572
+      - -75.3879213
+      - 38.6902762
     metadata:
       nrhp:
         ref: '85002006'
@@ -13305,7 +13780,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002006
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 2b0a4ddc-40a2-4baa-8a6c-15dcfa808663
           version: 4
@@ -13314,11 +13789,11 @@ models:
           areaM2: 82.2
           height: 5.1523871421813965
           name: null
-          sources: &id130
+          sources: &id121
           - Microsoft ML Buildings
-          evidence: &id131
+          evidence: &id122
           - dist 2.3m
-          centroid: &id132
+          centroid: &id123
           - -75.3879967
           - 38.6902167
         topCandidates:
@@ -13329,9 +13804,9 @@ models:
           areaM2: 82.2
           height: 5.1523871421813965
           name: null
-          sources: *id130
-          evidence: *id131
-          centroid: *id132
+          sources: *id121
+          evidence: *id122
+          centroid: *id123
         - gers: 1360559b-7504-4ee7-bb46-899f0e251d81
           version: 4
           score: 28.6
@@ -13388,39 +13863,67 @@ models:
           centroid:
           - -75.3884572
           - 38.6900566
-      review: null
+      review:
+        sculptorAgent: c8933a37-5816-42f2-8fb5-244dc90ef888
+        judgeAgent: 645464d1-6c04-4f44-99cc-0a3729d12ab8
+        fixAgent: a3bd578e-5ca8-4a74-a840-bcc83e9672d1
+        rejudgeAgent: 093491e1-f3a8-45a5-bf1b-c55741fe532b
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 4.0
+        - 4.0
+        - 2.5
+        mean: 3.6
+        verdict: HELD
+        largestDiscrepancy: Two-story rear wing and both lean-tos still sit beyond the Overture footprint, which covers only
+          the front core, so their extent remains inferred.
+        judgeRounds: 2
   9a1fd48d-1798-4b4f-851f-273db5e605c5:
     gersId: 9a1fd48d-1798-4b4f-851f-273db5e605c5
     nrhpRefs:
     - '85002007'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85002007'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 9a1fd48d-1798-4b4f-851f-273db5e605c5
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 85002007/candidate.gltf
+    modelPath: models/delaware/sussex/85002007/candidate.gltf
+    bytes: 248706
+    sha256: d9b6f016137fddc915cea6ddf5e096d486f8d20bb6efff26de5b5e17b39d5c26
     web:
     - ref: '85002007'
       name: Sipple, Thomas, House
       city: Georgetown
       county: Sussex
       address: N. Bedford & New Sts.
-      lon: -75.38909684599997
-      lat: 38.692986862000055
+      lon: -75.388940375
+      lat: 38.6930772125
       gers: 9a1fd48d-1798-4b4f-851f-273db5e605c5
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.8
+      total: 8.0
+    anchor:
+      lon: -75.388940375
+      lat: 38.6930772125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000004fcb0f5ce5d852c0d42d967db258434091d7de02e4d852c056d86729b45843409db00e91e4d852c085cc9541b55843405d3d8276e2d852c0babf7adcb758434009ddcab7e3d852c083442454ba5843405c936e4be4d852c0c51f459db95843401a5fc5f3e3d852c001f676f0b8584340c50fdfd3e6d852c09d3c7661b55843404fcb0f5ce5d852c0d42d967db2584340
+      bbox:
+      - -75.3890886
+      - 38.6929471
+      - -75.3888222
+      - 38.6931863
     metadata:
       nrhp:
         ref: '85002007'
@@ -13444,7 +13947,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002007
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 9a1fd48d-1798-4b4f-851f-273db5e605c5
           version: 4
@@ -13453,11 +13956,11 @@ models:
           areaM2: 234.1
           height: 4.47393798828125
           name: null
-          sources: &id133
+          sources: &id124
           - Microsoft ML Buildings
-          evidence: &id134
+          evidence: &id125
           - dist 3.9m
-          centroid: &id135
+          centroid: &id126
           - -75.3889566
           - 38.6930622
         topCandidates:
@@ -13468,9 +13971,9 @@ models:
           areaM2: 234.1
           height: 4.47393798828125
           name: null
-          sources: *id133
-          evidence: *id134
-          centroid: *id135
+          sources: *id124
+          evidence: *id125
+          centroid: *id126
         - gers: f0acde4f-b092-4e0a-b6cf-304a2bdd9d8f
           version: 4
           score: 25.1
@@ -13525,7 +14028,23 @@ models:
           centroid:
           - -75.3893375
           - 38.6933253
-      review: null
+      review:
+        sculptorAgent: c8933a37-5816-42f2-8fb5-244dc90ef888
+        judgeAgent: e4836605-7cbb-4236-a319-bc27f228e2e3
+        fixAgent: 9bf97223-de78-4d27-98a3-3b3978bd5db3
+        rejudgeAgent: c329b9f8-1707-4559-b1fc-d6fe0a06b5ca
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged ML outline forces core/ell/porch/outbuilding splits with inferred depth; end stacks read
+          near-black rather than brick.
+        judgeRounds: 2
   unmatched-85002008:
     gersId: null
     nrhpRefs:
@@ -13894,34 +14413,46 @@ models:
     gersId: de246666-ea92-4f55-9d63-f1202db5acdf
     nrhpRefs:
     - '86002972'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86002972'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: de246666-ea92-4f55-9d63-f1202db5acdf
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 86002972/candidate.gltf
+    modelPath: models/delaware/sussex/86002972/candidate.gltf
+    bytes: 267162
+    sha256: 5ee3ef968d4649989e9e2e10dc2754b34911c83930710a13b9dd4b709e518701
     web:
     - ref: '86002972'
       name: First National Bank of Seaford
       city: Seaford
       county: Sussex
       address: 118 Pine St.
-      lon: -75.61197315499999
-      lat: 38.642017062000036
+      lon: -75.612095475
+      lat: 38.641965524999996
       gers: de246666-ea92-4f55-9d63-f1202db5acdf
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.2
+    anchor:
+      lon: -75.612095475
+      lat: 38.641965524999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000b982b7512ee752c0011eac5a2d5243403b8c497f2fe752c0796eebb82b524340adc090d52de752c08ce54cc928524340e335afea2ce752c08b83f00d2a5243409093782f2de752c0d80693872a5243401f9617aa2ce752c0c0aa1f402b5243400dfd135c2ce752c067ef8cb62a5243408ad9dce22be752c019dc7b5d2b5243408a66af882be752c0386bf0be2a52434073277dc62ae752c043e55fcb2b524340cc6fe2f52ae752c066bb421f2c52434008eaef002ae752c0b35252712d524340a235502a2be752c0a6cc727e2f52434066b8a6e52ce752c0a7be3d192d524340f5ceb2382de752c0d1f533ab2d524340b3f391ef2de752c03cf4ddad2c524340b982b7512ee752c0011eac5a2d524340
+      bbox:
+      - -75.612274
+      - 38.6418697
+      - -75.6119387
+      - 38.6420744
     metadata:
       nrhp:
         ref: '86002972'
@@ -13945,7 +14476,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002972
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: de246666-ea92-4f55-9d63-f1202db5acdf
           version: 2
@@ -13954,13 +14485,13 @@ models:
           areaM2: 275.3
           height: 4.935817241668701
           name: null
-          sources: &id136
+          sources: &id127
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id137
+          evidence: &id128
           - point-in-footprint
           - dist 0.0m
-          centroid: &id138
+          centroid: &id129
           - -75.6121055
           - 38.6419732
         topCandidates:
@@ -13971,9 +14502,9 @@ models:
           areaM2: 275.3
           height: 4.935817241668701
           name: null
-          sources: *id136
-          evidence: *id137
-          centroid: *id138
+          sources: *id127
+          evidence: *id128
+          centroid: *id129
         - gers: 11c7db67-fc93-4e2a-819d-37cb09011e83
           version: 2
           score: 30.1
@@ -14033,39 +14564,66 @@ models:
           centroid:
           - -75.6136613
           - 38.6405358
-      review: null
-  60bc09c3-d147-4599-8ae4-22aff1517bbf:
-    gersId: 60bc09c3-d147-4599-8ae4-22aff1517bbf
+      review:
+        sculptorAgent: c8933a37-5816-42f2-8fb5-244dc90ef888
+        judgeAgent: cd9aa44a-f7da-46f0-830a-2b9b51e9172a
+        fixAgent: 53930a0e-a005-4d96-916d-1d2690e7c1e4
+        rejudgeAgent: af88a8d6-4a4d-447d-92ba-069531a4882a
+        independent: true
+        scores:
+        - 3.5
+        - 4.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.6
+        verdict: HELD
+        largestDiscrepancy: 'Merged footprint: SW neighbour excluded, anchor is merged-ring mean, and documented rear frame
+          addition is now unmodelled.'
+        judgeRounds: 2
+  26ca687d-2713-4ad9-8345-f75ac31d538b:
+    gersId: 26ca687d-2713-4ad9-8345-f75ac31d538b
     nrhpRefs:
     - '86002977'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
-    - gersId: 60bc09c3-d147-4599-8ae4-22aff1517bbf
+    - gersId: 26ca687d-2713-4ad9-8345-f75ac31d538b
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 86002977/candidate.gltf
+    modelPath: models/delaware/sussex/86002977/candidate.gltf
+    bytes: 122557
+    sha256: b32f0a6d6322cef252f93e32c261e649e99fc7398b2e7fac7a716c7585b59b72
     web:
     - ref: '86002977'
       name: Sussex National Bank of Seaford
       city: Seaford
       county: Sussex
       address: 130 High St.
-      lon: -75.61322555499999
-      lat: 38.64065871500003
-      gers: 60bc09c3-d147-4599-8ae4-22aff1517bbf
-      eave: null
-      total: null
-    anchor: null
+      lon: -75.61364221666666
+      lat: 38.6405217
+      gers: 26ca687d-2713-4ad9-8345-f75ac31d538b
+      eave: 4.6
+      total: 6.9
+    anchor:
+      lon: -75.61364221666666
+      lat: 38.6405217
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000c4398f2f46e752c054461273ff514340bebb3a6c47e752c0cb7cac85fe51434071523d3e46e752c03ee8d9acfa514340d74bf84a45e752c0684de262fb514340adb5413745e752c0d3e92faafb51434066c1c41f45e752c0f6bf12fefb514340c4398f2f46e752c054461273ff514340
+      bbox:
+      - -75.6137343
+      - 38.6404625
+      - -75.613594
+      - 38.6406082
     metadata:
       nrhp:
         ref: '86002977'
@@ -14089,23 +14647,22 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002977
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: 60bc09c3-d147-4599-8ae4-22aff1517bbf
+          gers: 26ca687d-2713-4ad9-8345-f75ac31d538b
           version: 1
-          score: 90.0
-          distM: 0.0
-          areaM2: 218.1
+          score: 28.8
+          distM: 36.2
+          areaM2: 103.2
           height: null
-          name: null
-          sources: &id139
+          name: Sussex National Bank of Seaford
+          sources: &id130
           - OpenStreetMap
-          evidence: &id140
-          - point-in-footprint
-          - dist 0.0m
-          centroid: &id141
-          - -75.6132052
-          - 38.6407224
+          evidence: &id131
+          - name-sim 1.00 'Sussex National Bank of Seaford'
+          centroid: &id132
+          - -75.6136613
+          - 38.6405358
         topCandidates:
         - gers: 60bc09c3-d147-4599-8ae4-22aff1517bbf
           version: 1
@@ -14114,9 +14671,14 @@ models:
           areaM2: 218.1
           height: null
           name: null
-          sources: *id139
-          evidence: *id140
-          centroid: *id141
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -75.6132052
+          - 38.6407224
         - gers: 89c5e65f-5554-41ca-920b-c2b2a62f93df
           version: 1
           score: 35.6
@@ -14138,13 +14700,9 @@ models:
           areaM2: 103.2
           height: null
           name: Sussex National Bank of Seaford
-          sources:
-          - OpenStreetMap
-          evidence:
-          - name-sim 1.00 'Sussex National Bank of Seaford'
-          centroid:
-          - -75.6136613
-          - 38.6405358
+          sources: *id130
+          evidence: *id131
+          centroid: *id132
         - gers: 98789c7f-1ebd-4842-9b92-14200451060b
           version: 2
           score: 16.5
@@ -14174,7 +14732,23 @@ models:
           centroid:
           - -75.6130295
           - 38.6403002
-      review: null
+      review:
+        sculptorAgent: c8933a37-5816-42f2-8fb5-244dc90ef888
+        judgeAgent: a8b2750a-467a-411f-8e49-3453b373564c
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Low hipped roof rises too prominently above the cornice; in photos it is barely visible behind
+          the parapet/cornice.
+        judgeRounds: 1
   unmatched-86002981:
     gersId: null
     nrhpRefs:
@@ -14436,10 +15010,10 @@ models:
     gersId: 0d7dab7e-7cf7-4df6-b8fb-c9c49aa3b575
     nrhpRefs:
     - '86002983'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -14447,23 +15021,34 @@ models:
     overture:
     - gersId: 0d7dab7e-7cf7-4df6-b8fb-c9c49aa3b575
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 86002983/candidate.gltf
+    modelPath: models/delaware/sussex/86002983/candidate.gltf
+    bytes: 100022
+    sha256: 187d05cbeb511658ce3f10b13ab71e2d081702b3bf231c11ece80cee294660de
     web:
     - ref: '86002983'
       name: Building at 218 High Street
       city: Seaford
       county: Sussex
       address: 218 High St.
-      lon: -75.61185058499996
-      lat: 38.64111651300004
+      lon: -75.61194095
+      lat: 38.641266599999994
       gers: 0d7dab7e-7cf7-4df6-b8fb-c9c49aa3b575
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 8.7
+    anchor:
+      lon: -75.61194095
+      lat: 38.641266599999994
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c1adbb792ae752c0dbe7e73c195243409c16bce82be752c01734e32318524340e5fc039b29e752c0861c5bcf105243400994032c28e752c04ad05fe811524340c1adbb792ae752c0dbe7e73c19524340
+      bbox:
+      - -75.612055
+      - 38.641138
+      - -75.6118269
+      - 38.6413952
     metadata:
       nrhp:
         ref: '86002983'
@@ -14487,7 +15072,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002983
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 0d7dab7e-7cf7-4df6-b8fb-c9c49aa3b575
           version: 2
@@ -14496,12 +15081,12 @@ models:
           areaM2: 232.5
           height: 4.054322242736816
           name: null
-          sources: &id142
+          sources: &id133
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id143
+          evidence: &id134
           - dist 4.6m
-          centroid: &id144
+          centroid: &id135
           - -75.611941
           - 38.6412666
         topCandidates:
@@ -14512,9 +15097,9 @@ models:
           areaM2: 232.5
           height: 4.054322242736816
           name: null
-          sources: *id142
-          evidence: *id143
-          centroid: *id144
+          sources: *id133
+          evidence: *id134
+          centroid: *id135
         - gers: b96b9430-aec1-4dc4-966f-d1b438814df3
           version: 2
           score: 33.4
@@ -14572,22 +15157,36 @@ models:
           centroid:
           - -75.61132
           - 38.6408784
-      review: null
-  edb59240-1597-4f33-aef4-4c8cd4da1b3b:
-    gersId: edb59240-1597-4f33-aef4-4c8cd4da1b3b
+      review:
+        sculptorAgent: 52295190-afce-4a8a-83b8-0cff298aad33
+        judgeAgent: 90ed14ce-d5d2-47a7-b9ee-fb05cd128dd4
+        fixAgent: e593d711-3acc-4b4b-897d-28d3f84573d2
+        rejudgeAgent: 093491e1-f3a8-45a5-bf1b-c55741fe532b
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Split of the plain 8.5x27.6 m rectangle into main block/porch/transverse rear wing remains inferred,
+          so rear proportions are unverified.
+        judgeRounds: 2
+  unmatched-86002985:
+    gersId: null
     nrhpRefs:
     - '86002985'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: 'no-model: store demolished/absorbed; point-in candidate is Mt Olivet UMC wrong building, no defensible footprint'
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
-    overture:
-    - gersId: edb59240-1597-4f33-aef4-4c8cd4da1b3b
-      version: 2
+    overture: null
     footprintProblem: null
     modelFile: null
     modelPath: null
@@ -14601,7 +15200,7 @@ models:
       address: SE corner of High and Cannon Sts.
       lon: -75.61127531299996
       lat: 38.64102940300006
-      gers: edb59240-1597-4f33-aef4-4c8cd4da1b3b
+      gers: null
       eave: null
       total: null
     anchor: null
@@ -14628,24 +15227,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002985
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
-        chosen:
-          gers: edb59240-1597-4f33-aef4-4c8cd4da1b3b
-          version: 2
-          score: 90.0
-          distM: 0.0
-          areaM2: 1246.6
-          height: 6.3138322830200195
-          name: Mt Olivet United Methodist Church
-          sources: &id145
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence: &id146
-          - point-in-footprint
-          - dist 0.0m
-          centroid: &id147
-          - -75.61132
-          - 38.6408784
+        identity: unmatched tier B
+        chosen: null
         topCandidates:
         - gers: edb59240-1597-4f33-aef4-4c8cd4da1b3b
           version: 2
@@ -14654,9 +15237,15 @@ models:
           areaM2: 1246.6
           height: 6.3138322830200195
           name: Mt Olivet United Methodist Church
-          sources: *id145
-          evidence: *id146
-          centroid: *id147
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -75.61132
+          - 38.6408784
         - gers: 172f5cea-9f22-446b-a3de-517f7de45fb1
           version: 1
           score: 1.6
@@ -15260,10 +15849,10 @@ models:
     gersId: a76f6a21-e308-43b4-93aa-07bc99430443
     nrhpRefs:
     - '90001065'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -15271,23 +15860,34 @@ models:
     overture:
     - gersId: a76f6a21-e308-43b4-93aa-07bc99430443
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-small
+    modelFile: 90001065/candidate.gltf
+    modelPath: models/delaware/sussex/90001065/candidate.gltf
+    bytes: 98640
+    sha256: bdf554ae20c6faeb759d059c0c34eb1d1b2276c4853b062b9183adb1ca83f630
     web:
     - ref: '90001065'
       name: Bridgeville Public Library
       city: Bridgeville
       county: Sussex
       address: 210 Market St.
-      lon: -75.60237883699995
-      lat: 38.74344997600008
+      lon: -75.602326725
+      lat: 38.7434243
       gers: a76f6a21-e308-43b4-93aa-07bc99430443
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 10.2
+    anchor:
+      lon: -75.602326725
+      lat: 38.7434243
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000002f59cb538ce652c0e46c95bb2a5f4340ff44c07c8de652c03eb896242a5f4340887082258de652c0b608d682285f4340c9bb348f8de652c08023264d285f4340c415061b8de652c0e1794e1f265f4340cbadff298be652c0e0bbcd1b275f434042823d818be652c0fd2a65be285f43402ab39cdf8be652c0d982948e285f43402f59cb538ce652c0e46c95bb2a5f4340
+      bbox:
+      - -75.6023901
+      - 38.7433509
+      - -75.6022439
+      - 38.7434916
     metadata:
       nrhp:
         ref: '90001065'
@@ -15311,7 +15911,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001065
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: a76f6a21-e308-43b4-93aa-07bc99430443
           version: 2
@@ -15320,12 +15920,12 @@ models:
           areaM2: 116.8
           height: 4.512868881225586
           name: null
-          sources: &id148
+          sources: &id136
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id149
+          evidence: &id137
           - dist 0.2m
-          centroid: &id150
+          centroid: &id138
           - -75.6023256
           - 38.7434166
         topCandidates:
@@ -15336,9 +15936,9 @@ models:
           areaM2: 116.8
           height: 4.512868881225586
           name: null
-          sources: *id148
-          evidence: *id149
-          centroid: *id150
+          sources: *id136
+          evidence: *id137
+          centroid: *id138
         - gers: 5b0fad80-8a0c-4486-bd8c-0a7e4382dfcf
           version: 2
           score: 25.0
@@ -15399,15 +15999,31 @@ models:
           centroid:
           - -75.6023195
           - 38.7411413
-      review: null
+      review:
+        sculptorAgent: 52295190-afce-4a8a-83b8-0cff298aad33
+        judgeAgent: 645464d1-6c04-4f44-99cc-0a3729d12ab8
+        fixAgent: a3bd578e-5ca8-4a74-a840-bcc83e9672d1
+        rejudgeAgent: 15662a14-0e33-4f7f-a157-e9aa592fdb4a
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: T footprint only partly captures west wing/rear additions; portico/tower project beyond outline
+          with splits inferred.
+        judgeRounds: 2
   b89f3233-4863-457c-965c-b9fa70d6eaef:
     gersId: b89f3233-4863-457c-965c-b9fa70d6eaef
     nrhpRefs:
     - '90001071'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -15415,23 +16031,34 @@ models:
     overture:
     - gersId: b89f3233-4863-457c-965c-b9fa70d6eaef
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 90001071/candidate.gltf
+    modelPath: models/delaware/sussex/90001071/candidate.gltf
+    bytes: 89437
+    sha256: 737a654f4ba121c15974fdd15100339e45e28139fec34c9ba6d480e88743c889
     web:
     - ref: '90001071'
       name: St. John's Methodist Church
       city: Georgetown
       county: Sussex
       address: Springfield Crossroads, jct. of SR 30 and Co. Rd. 47
-      lon: -75.30729048499995
-      lat: 38.681875139000056
+      lon: -75.3074493125
+      lat: 38.6819345125
       gers: b89f3233-4863-457c-965c-b9fa70d6eaef
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.3
+      total: 12.8
+    anchor:
+      lon: -75.3074493125
+      lat: 38.6819345125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000002a5206b3aed352c093eb014e4a574340f469ba43afd352c0aba399dd495743405f686446aed352c082305cc246574340ba015592abd352c099243bdb48574340c66757c6abd352c0f812cf7e4957434096879686abd352c0453a4db049574340498b8e3facd352c0c19778f64b5743401e1a16a3aed352c0b004ad1b4a5743402a5206b3aed352c093eb014e4a574340
+      bbox:
+      - -75.3075723
+      - 38.6818469
+      - -75.3073441
+      - 38.6820057
     metadata:
       nrhp:
         ref: '90001071'
@@ -15455,7 +16082,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001071
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: b89f3233-4863-457c-965c-b9fa70d6eaef
           version: 2
@@ -15464,13 +16091,13 @@ models:
           areaM2: 190.1
           height: 4.270501613616943
           name: Saint Johns United Methodist Church
-          sources: &id151
+          sources: &id139
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id152
+          evidence: &id140
           - dist 6.3m
           - name-sim 0.82 'Saint Johns United Methodist Church'
-          centroid: &id153
+          centroid: &id141
           - -75.3074534
           - 38.6819266
         topCandidates:
@@ -15481,9 +16108,9 @@ models:
           areaM2: 190.1
           height: 4.270501613616943
           name: Saint Johns United Methodist Church
-          sources: *id151
-          evidence: *id152
-          centroid: *id153
+          sources: *id139
+          evidence: *id140
+          centroid: *id141
         - gers: e630936d-9600-4dbb-9ea4-1542e69ba15c
           version: 2
           score: 21.9
@@ -15538,7 +16165,23 @@ models:
           centroid:
           - -75.3061456
           - 38.6824058
-      review: null
+      review:
+        sculptorAgent: 52295190-afce-4a8a-83b8-0cff298aad33
+        judgeAgent: e4836605-7cbb-4236-a319-bc27f228e2e3
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: White pyramidal spire is squat/wide and belfry arcade openings are weak versus the slender steeple
+          in Photo 1.
+        judgeRounds: 1
   unmatched-90001691:
     gersId: null
     nrhpRefs:
@@ -15910,10 +16553,10 @@ models:
     gersId: 39ee55fd-b730-47f7-be94-330e6f8b1d33
     nrhpRefs:
     - '90001694'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -15921,23 +16564,34 @@ models:
     overture:
     - gersId: 39ee55fd-b730-47f7-be94-330e6f8b1d33
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 90001694/candidate.gltf
+    modelPath: models/delaware/sussex/90001694/candidate.gltf
+    bytes: 63368
+    sha256: eb0a15435d74ce2630661081aa8ad0c7fba669cd044757c23adcc7aa33f98a16
     web:
     - ref: '90001694'
       name: Hearn Potato House
       city: Laurel
       county: Sussex
       address: .6 mi. N of jct. of DE 74 and DE 62
-      lon: -75.45937123799996
-      lat: 38.58566994200004
+      lon: -75.4595979
+      lat: 38.585656775000004
       gers: 39ee55fd-b730-47f7-be94-330e6f8b1d33
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.5
+      total: 6.4
+    anchor:
+      lon: -75.4595979
+      lat: 38.585656775000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e80a009f69dd52c010560850f84a4340460d011b6bdd52c05e83bef4f64a4340cfdc9e7b6add52c005589a4af54a434071da9dff68dd52c0236b0da5f64a4340e80a009f69dd52c010560850f84a4340
+      bbox:
+      - -75.4596622
+      - 38.5856107
+      - -75.4595336
+      - 38.5857029
     metadata:
       nrhp:
         ref: '90001694'
@@ -15961,7 +16615,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001694
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 39ee55fd-b730-47f7-be94-330e6f8b1d33
           version: 1
@@ -15970,12 +16624,12 @@ models:
           areaM2: 59.1
           height: null
           name: Hearn Potato House
-          sources: &id154
+          sources: &id142
           - OpenStreetMap
-          evidence: &id155
+          evidence: &id143
           - dist 14.2m
           - name-sim 1.00 'Hearn Potato House'
-          centroid: &id156
+          centroid: &id144
           - -75.4595979
           - 38.5856568
         topCandidates:
@@ -15986,9 +16640,9 @@ models:
           areaM2: 59.1
           height: null
           name: Hearn Potato House
-          sources: *id154
-          evidence: *id155
-          centroid: *id156
+          sources: *id142
+          evidence: *id143
+          centroid: *id144
         - gers: 4464d956-1981-4e61-9ef5-7c8a7f343688
           version: 4
           score: 0.0
@@ -16042,7 +16696,23 @@ models:
           centroid:
           - -75.4599287
           - 38.5857509
-      review: null
+      review:
+        sculptorAgent: 52295190-afce-4a8a-83b8-0cff298aad33
+        judgeAgent: cd9aa44a-f7da-46f0-830a-2b9b51e9172a
+        fixAgent: 53930a0e-a005-4d96-916d-1d2690e7c1e4
+        rejudgeAgent: c329b9f8-1707-4559-b1fc-d6fe0a06b5ca
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Model now sits inset within the dilated outline and south lateral fenestration is denser than
+          the near-blank photographed side; clapboard texture stands in for vertical weatherboards.
+        judgeRounds: 2
   unmatched-90001695:
     gersId: null
     nrhpRefs:
@@ -16930,34 +17600,46 @@ models:
     gersId: 0e75786b-e8c9-44a7-9e6f-4263ed5552db
     nrhpRefs:
     - '91000910'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '91000910'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 0e75786b-e8c9-44a7-9e6f-4263ed5552db
       version: 3
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 91000910/candidate.gltf
+    modelPath: models/delaware/sussex/91000910/candidate.gltf
+    bytes: 191166
+    sha256: 3fbf7d784843abef9fe9d571798f1830709498449e160992f7f1416739432353
     web:
     - ref: '91000910'
       name: All Saints' Episcopal Church
       city: Rehoboth Beach
       county: Sussex
       address: 18 Olive Ave., Lewes and Rehoboth Hundred
-      lon: -75.07807353999993
-      lat: 38.71875121800008
+      lon: -75.07800660625
+      lat: 38.7187521875
       gers: 0e75786b-e8c9-44a7-9e6f-4263ed5552db
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.7
+      total: 15.5
+    anchor:
+      lon: -75.07800660625
+      lat: 38.7187521875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000000c3b8c49ffc452c03c4cfbe6fe5b43407d21e4bcffc452c07c8b3d6a025c43402fac76a801c552c01798bad0015c4340c454449701c552c0e85bd548015c4340c33a9f4b02c552c0f437a110015c4340be4f55a101c552c0f08c11e4fb5b43408fa67a32ffc452c0d22bafa6fc5b43405ad8d30effc452c062760591fb5b43405cea7b68fac452c085bc7905fd5b434032b0e99cfac452c03cf0d69efe5b4340f7521d17fac452c04e5bc8c8fe5b4340fd265eaffac452c0638bee6a035c4340386a85e9fbc452c05efcc808035c4340a9ddaf02fcc452c09399c1ce035c43403dae57a2fdc452c0759abb4c035c43405b6bde27fdc452c0d7f61b92ff5b43400c3b8c49ffc452c03c4cfbe6fe5b4340
+      bbox:
+      - -75.0782651
+      - 38.7186147
+      - -75.0777643
+      - 38.7188662
     metadata:
       nrhp:
         ref: '91000910'
@@ -16981,7 +17663,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000910
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 0e75786b-e8c9-44a7-9e6f-4263ed5552db
           version: 3
@@ -16990,13 +17672,13 @@ models:
           areaM2: 741.4
           height: 5.542303562164307
           name: All Saints Episcopal Church
-          sources: &id157
+          sources: &id145
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id158
+          evidence: &id146
           - dist 1.4m
           - name-sim 1.00 'All Saints Episcopal Church'
-          centroid: &id159
+          centroid: &id147
           - -75.0780028
           - 38.7187289
         topCandidates:
@@ -17007,9 +17689,9 @@ models:
           areaM2: 741.4
           height: 5.542303562164307
           name: All Saints Episcopal Church
-          sources: *id157
-          evidence: *id158
-          centroid: *id159
+          sources: *id145
+          evidence: *id146
+          centroid: *id147
         - gers: df14cdbe-2167-4980-a277-bb9e2ee2ac51
           version: 1
           score: 13.4
@@ -17064,15 +17746,31 @@ models:
           centroid:
           - -75.0778478
           - 38.7184531
-      review: null
+      review:
+        sculptorAgent: 52295190-afce-4a8a-83b8-0cff298aad33
+        judgeAgent: a8b2750a-467a-411f-8e49-3453b373564c
+        fixAgent: b7f57bf3-b2af-4284-9dcc-1c9da3cb1f75
+        rejudgeAgent: c329b9f8-1707-4559-b1fc-d6fe0a06b5ca
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged 741.4 m2 footprint spanning church+aisle+parish house+neighbour lobes; modelled masses
+          still do not fill/root in the outline (west/NE lobes unmodelled).
+        judgeRounds: 2
   076b5f70-f939-4458-94fb-0929ee728761:
     gersId: 076b5f70-f939-4458-94fb-0929ee728761
     nrhpRefs:
     - '91000911'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: null
     heldRefs: []
     county: Sussex
     countySlug: sussex
@@ -17080,23 +17778,34 @@ models:
     overture:
     - gersId: 076b5f70-f939-4458-94fb-0929ee728761
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 91000911/candidate.gltf
+    modelPath: models/delaware/sussex/91000911/candidate.gltf
+    bytes: 131515
+    sha256: 3174e38ec6955e57ef2ae1401f98cbfe268a028a46d5173ba1a3f3bac81ba9ce
     web:
     - ref: '91000911'
       name: Teddy's Tavern
       city: Ellendale
       county: Sussex
       address: E side Du Pont Blvd., 0.6 mi. N of jct. with DE 16, Cedar Creek Hundred
-      lon: -75.43813802099999
-      lat: 38.81483362700004
+      lon: -75.43842892857143
+      lat: 38.814861771428575
       gers: 076b5f70-f939-4458-94fb-0929ee728761
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.6
+      total: 5.0
+    anchor:
+      lon: -75.43842892857143
+      lat: 38.814861771428575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f37c618d0edc52c0f51494fd4e684340fd7acf9211dc52c0e9dca3ed4e684340983f958911dc52c0750069a44a6843402e5393e00ddc52c069f68ab84a684340d54f49e70ddc52c0de3422bd4d6843406ade718a0edc52c0f676f0b84d684340f37c618d0edc52c0f51494fd4e684340
+      bbox:
+      - -75.4385726
+      - 38.8147779
+      - -75.438347
+      - 38.8149106
     metadata:
       nrhp:
         ref: '91000911'
@@ -17120,7 +17829,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000911
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 076b5f70-f939-4458-94fb-0929ee728761
           version: 2
@@ -17129,13 +17838,13 @@ models:
           areaM2: 265.2
           height: 3.2667198181152344
           name: Teddy's Tavern
-          sources: &id160
+          sources: &id148
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id161
+          evidence: &id149
           - dist 18.2m
           - name-sim 1.00 'Teddy's Tavern'
-          centroid: &id162
+          centroid: &id150
           - -75.4384648
           - 38.8148419
         topCandidates:
@@ -17146,9 +17855,9 @@ models:
           areaM2: 265.2
           height: 3.2667198181152344
           name: Teddy's Tavern
-          sources: *id160
-          evidence: *id161
-          centroid: *id162
+          sources: *id148
+          evidence: *id149
+          centroid: *id150
         - gers: d7f685a0-8e28-41ee-8700-2ab5d2766a7f
           version: 4
           score: 0.0
@@ -17201,7 +17910,23 @@ models:
           centroid:
           - -75.4375049
           - 38.815389
-      review: null
+      review:
+        sculptorAgent: 2e1bea4b-3f0f-43ef-8757-472be3629216
+        judgeAgent: 90ed14ce-d5d2-47a7-b9ee-fb05cd128dd4
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Low gable roof plane dominates from rear/SE views and the stepped Mission parapet is only legible
+          from the west, so the parapet-masked roof effect is weaker than in Photos 4-6.
+        judgeRounds: 1
   unmatched-91000912:
     gersId: null
     nrhpRefs:
@@ -17659,34 +18384,46 @@ models:
     gersId: 48c94c82-2867-48f2-9005-b1af1b768e8a
     nrhpRefs:
     - '97001118'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97001118'
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
     overture:
     - gersId: 48c94c82-2867-48f2-9005-b1af1b768e8a
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-small
+    modelFile: 97001118/candidate.gltf
+    modelPath: models/delaware/sussex/97001118/candidate.gltf
+    bytes: 235000
+    sha256: 408398d2dc5281ceae7a0f1d1cc64747f01581e0f79e5a443caa7c541e5b2b2b
     web:
     - ref: '97001118'
       name: Ross, Edgar and Rachel, House
       city: Seaford
       county: Sussex
       address: 413 High St.
-      lon: -75.60968809499997
-      lat: 38.643561023000075
+      lon: -75.60972256
+      lat: 38.64356354
       gers: 48c94c82-2867-48f2-9005-b1af1b768e8a
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 9.4
+    anchor:
+      lon: -75.60972256
+      lat: 38.64356354
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000056197c5006e752c0a6400bae5e524340c248d4b004e752c0057756c15e524340571fb4c304e752c0983e2ab462524340ebef5b6306e752c0cec7b5a16252434056197c5006e752c0a6400bae5e524340
+      bbox:
+      - -75.6097649
+      - 38.6435144
+      - -75.6096613
+      - 38.6436372
     metadata:
       nrhp:
         ref: '97001118'
@@ -17710,7 +18447,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001118
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 48c94c82-2867-48f2-9005-b1af1b768e8a
           version: 4
@@ -17719,12 +18456,12 @@ models:
           areaM2: 114.5
           height: 4.120187759399414
           name: null
-          sources: &id163
+          sources: &id151
           - Microsoft ML Buildings
-          evidence: &id164
+          evidence: &id152
           - point-in-footprint
           - dist 0.0m
-          centroid: &id165
+          centroid: &id153
           - -75.6097131
           - 38.6435758
         topCandidates:
@@ -17735,9 +18472,9 @@ models:
           areaM2: 114.5
           height: 4.120187759399414
           name: null
-          sources: *id163
-          evidence: *id164
-          centroid: *id165
+          sources: *id151
+          evidence: *id152
+          centroid: *id153
         - gers: 0f3e8516-b199-4071-abf9-40d75b866bd7
           version: 4
           score: 34.0
@@ -17793,22 +18530,37 @@ models:
           centroid:
           - -75.6096146
           - 38.6438438
-      review: null
-  4dfa3b76-47fa-4b17-a58a-23c8766c6137:
-    gersId: 4dfa3b76-47fa-4b17-a58a-23c8766c6137
+      review:
+        sculptorAgent: 2e1bea4b-3f0f-43ef-8757-472be3629216
+        judgeAgent: cd9aa44a-f7da-46f0-830a-2b9b51e9172a
+        fixAgent: b7f57bf3-b2af-4284-9dcc-1c9da3cb1f75
+        rejudgeAgent: 246af7cb-60d0-4056-816f-718d7146d3fc
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: East one-story brick office addition remains omitted outside the too-small footprint, and rear
+          ells still rival the main block in render.
+        judgeRounds: 2
+  unmatched-98001092:
+    gersId: null
     nrhpRefs:
     - '98001092'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: matched (score>=34), sculpt queued in index order; state wave in progress
+    heldReason: 'no-model: no small house footprint within 150m in Overture 2026-12-16.0, candidates 237-1049m2 commercial;
+      demolished/replaced or merged beyond recognition, rematch future release'
     heldRefs: []
     county: Sussex
     countySlug: sussex
     alsoInCounties: []
-    overture:
-    - gersId: 4dfa3b76-47fa-4b17-a58a-23c8766c6137
-      version: 1
+    overture: null
     footprintProblem: null
     modelFile: null
     modelPath: null
@@ -17822,7 +18574,7 @@ models:
       address: 12 E. Pine St.
       lon: -75.38383359799997
       lat: 38.69146320200008
-      gers: 4dfa3b76-47fa-4b17-a58a-23c8766c6137
+      gers: null
       eave: null
       total: null
     anchor: null
@@ -17849,23 +18601,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001092
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
-        chosen:
-          gers: 4dfa3b76-47fa-4b17-a58a-23c8766c6137
-          version: 1
-          score: 90.0
-          distM: 0.0
-          areaM2: 618.4
-          height: null
-          name: null
-          sources: &id166
-          - OpenStreetMap
-          evidence: &id167
-          - point-in-footprint
-          - dist 0.0m
-          centroid: &id168
-          - -75.3837018
-          - 38.6912938
+        identity: unmatched tier B
+        chosen: null
         topCandidates:
         - gers: 4dfa3b76-47fa-4b17-a58a-23c8766c6137
           version: 1
@@ -17874,9 +18611,14 @@ models:
           areaM2: 618.4
           height: null
           name: null
-          sources: *id166
-          evidence: *id167
-          centroid: *id168
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -75.3837018
+          - 38.6912938
         - gers: 68aac403-0520-43ab-8fc9-f3954e52a303
           version: 1
           score: 39.2
