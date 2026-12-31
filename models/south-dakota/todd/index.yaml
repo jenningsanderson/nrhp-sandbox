@@ -3,7 +3,8 @@ state: south-dakota
 county: Todd
 countySlug: todd
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -100.86359758099998
 - 43.22227029000003
@@ -12,19 +13,19 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 2
-  unmatched: 2
+  held: 1
+  queued: 0
+  unmatched: 3
   publishableRefs: 0
 models:
   unmatched-100005331:
     gersId: null
     nrhpRefs:
     - '100005331'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: no Overture candidate within search radius
     heldRefs: []
     county: Todd
     countySlug: todd
@@ -67,7 +68,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005331
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
         topCandidates: []
@@ -78,7 +79,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'district: census entry only, no single defensible building footprint forced'
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Todd
     countySlug: todd
@@ -121,25 +123,28 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001723
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier district
         footprints: []
         chosen: null
         topCandidates: []
-  unmatched-80003734:
-    gersId: null
+  e3870120-e79c-4854-b218-9a7430fdeaab:
+    gersId: e3870120-e79c-4854-b218-9a7430fdeaab
     nrhpRefs:
     - '80003734'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: footprint oversize/merged vs documented square plan - identity unverified
+    heldRefs:
+    - '80003734'
     county: Todd
     countySlug: todd
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: e3870120-e79c-4854-b218-9a7430fdeaab
+      version: 2
+    modelFile: 80003734/candidate.gltf
+    modelPath: 80003734/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -148,12 +153,16 @@ models:
       city: Rosebud
       county: Todd
       address: 7 Circle Dr.
-      lon: -100.85359758099997
-      lat: 43.23227029000003
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.85358698
+      lat: 43.23246282
+      gers: e3870120-e79c-4854-b218-9a7430fdeaab
+      eave: 6.5
+      total: 9.6
+    anchor:
+      lon: -100.85358698
+      lat: 43.23246282
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '80003734'
@@ -177,10 +186,104 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003734
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: e3870120-e79c-4854-b218-9a7430fdeaab
+          version: 2
+        chosen:
+          gers: e3870120-e79c-4854-b218-9a7430fdeaab
+          version: 2
+          score: 31.1
+          distM: 8.9
+          areaM2: 341.5
+          height: 4.1906867027282715
+          name: RST Communications Program
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 8.9m
+          centroid: &id003
+          - -100.8536042
+          - 43.2324581
+        topCandidates:
+        - gers: e3870120-e79c-4854-b218-9a7430fdeaab
+          version: 2
+          score: 31.1
+          distM: 8.9
+          areaM2: 341.5
+          height: 4.1906867027282715
+          name: RST Communications Program
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 2e96d0e8-ff2b-4e05-9a44-c8a258ca1156
+          version: 2
+          score: 6.7
+          distM: 33.3
+          areaM2: 853.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.8540108
+          - 43.2318914
+        - gers: 2bfa59db-3e98-4e80-ba11-162fc9676daa
+          version: 4
+          score: 0.0
+          distM: 242.8
+          areaM2: 516.3
+          height: 5.1187944412231445
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.854655
+          - 43.23006
+        - gers: dcd650cb-3fae-484f-ba5e-1f8f3d3e03e1
+          version: 4
+          score: 0.0
+          distM: 194.6
+          areaM2: 594.4
+          height: 4.136320114135742
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8524214
+          - 43.2305277
+        - gers: 1f64f034-d839-49d0-b0f4-0bfdcee058d6
+          version: 4
+          score: 0.0
+          distM: 197.0
+          areaM2: 360.4
+          height: 3.9635074138641357
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8554757
+          - 43.2309377
+      review:
+        quality:
+          verdict: HELD
+          score: 3.3
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials: 3.5
+          held_reason: footprint oversize/merged vs documented square plan - identity unverified
+          note: ship everything, quality noted; iterate up to 10 while improving
+          review_status: independent re-judge 81a3f36f-e636-4b00-9e32-1efbeb6546a0 2026-12-31 (stage 5,
+            see JUDGE.md)
+        status: held
+        buildingReadme: 80003734/README.md
   unmatched-80003735:
     gersId: null
     nrhpRefs:
@@ -188,7 +291,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'site: census entry only, no single defensible building footprint forced'
+    heldReason: 'site: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Todd
     countySlug: todd
@@ -233,7 +337,72 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80003735
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier site
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: d75a6650-5a2c-472c-bd47-4a3505ba6596
+          version: 4
+          score: 0.0
+          distM: 293.2
+          areaM2: 306.7
+          height: 3.252232789993286
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8555039
+          - 43.2392405
+        - gers: 51b2ec19-0560-4487-80fc-8aee3f53baed
+          version: 4
+          score: 0.0
+          distM: 285.2
+          areaM2: 310.7
+          height: 3.665398120880127
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8557775
+          - 43.2395195
+        - gers: 3da766f6-b3d3-42ea-88c5-12f38f037132
+          version: 4
+          score: 0.0
+          distM: 292.3
+          areaM2: 167.0
+          height: 4.690914154052734
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.856188
+          - 43.2397185
+        - gers: f156c81e-3ae5-4cc1-9ffe-ce1977068576
+          version: 4
+          score: 0.0
+          distM: 275.8
+          areaM2: 125.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8562925
+          - 43.240122
+        - gers: 8d74f451-a7eb-4076-a827-de618b8ad582
+          version: 4
+          score: 0.0
+          distM: 256.9
+          areaM2: 132.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8562405
+          - 43.2404302

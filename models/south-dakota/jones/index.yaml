@@ -3,7 +3,8 @@ state: south-dakota
 county: Jones
 countySlug: jones
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -100.94664383399994
 - 43.85806170800003
@@ -11,20 +12,21 @@ boundsEnvelopePlus1km:
 - 44.10582017400004
 counts:
   entries: 5
-  finished: 0
-  held: 0
-  queued: 4
-  unmatched: 1
-  publishableRefs: 0
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 2
 models:
   unmatched-12000486:
     gersId: null
     nrhpRefs:
     - '12000486'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 258 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Jones
     countySlug: jones
@@ -69,25 +71,94 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000486
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
-  unmatched-14001178:
-    gersId: null
+        topCandidates:
+        - gers: ec0b5b46-f142-44ba-8abd-07ba8e2afe76
+          version: 4
+          score: 0.0
+          distM: 258.4
+          areaM2: 182.7
+          height: 4.179564952850342
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6687621
+          - 43.8657076
+        - gers: 5977966f-741e-4773-962f-71416eaa1cfe
+          version: 4
+          score: 0.0
+          distM: 234.6
+          areaM2: 20.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6698992
+          - 43.8659421
+        - gers: a8918927-4e0e-4a54-95bf-eceb634630f4
+          version: 4
+          score: 0.0
+          distM: 227.3
+          areaM2: 52.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6686285
+          - 43.866066
+        - gers: b8b67355-5122-4c32-b720-02dd9c6fb33c
+          version: 4
+          score: 0.0
+          distM: 224.1
+          areaM2: 294.3
+          height: 3.7539408206939697
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.668289
+          - 43.8661115
+        - gers: 2d5fc066-f437-455a-9d6a-a688484faf02
+          version: 4
+          score: 0.0
+          distM: 205.7
+          areaM2: 404.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6691285
+          - 43.866127
+  ad5472f9-f979-4b30-bf33-e3e1152c52f9:
+    gersId: ad5472f9-f979-4b30-bf33-e3e1152c52f9
     nrhpRefs:
     - '14001178'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: L-shaped outline vs rectangular bank/south common wall unverified (stage-5 bands/hood/north
+      bays fixed)
+    heldRefs:
+    - '14001178'
     county: Jones
     countySlug: jones
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: ad5472f9-f979-4b30-bf33-e3e1152c52f9
+      version: 4
+    modelFile: 14001178/candidate.gltf
+    modelPath: 14001178/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -96,12 +167,16 @@ models:
       city: Murdo
       county: Jones
       address: 205 Main
-      lon: -100.71356158399999
-      lat: 43.88953379700007
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.71365099999998
+      lat: 43.889824000000004
+      gers: ad5472f9-f979-4b30-bf33-e3e1152c52f9
+      eave: 5.2
+      total: 6.0
+    anchor:
+      lon: -100.71365099999998
+      lat: 43.889824000000004
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '14001178'
@@ -125,25 +200,123 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001178
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
-  unmatched-88000022:
-    gersId: null
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: ad5472f9-f979-4b30-bf33-e3e1152c52f9
+          version: 4
+        chosen:
+          gers: ad5472f9-f979-4b30-bf33-e3e1152c52f9
+          version: 4
+          score: 15.2
+          distM: 24.8
+          areaM2: 421.7
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 24.8m
+          centroid: &id003
+          - -100.7136049
+          - 43.889833
+        topCandidates:
+        - gers: ad5472f9-f979-4b30-bf33-e3e1152c52f9
+          version: 4
+          score: 15.2
+          distM: 24.8
+          areaM2: 421.7
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 3932527a-348e-48dd-9bcd-36318bd54b36
+          version: 1
+          score: 14.3
+          distM: 285.0
+          areaM2: 198.7
+          height: null
+          name: First National Bank
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'First National Bank'
+          centroid:
+          - -100.7128065
+          - 43.8869383
+        - gers: 275169f5-9ee8-4a0e-b623-e1a00b76cab9
+          version: 2
+          score: 13.6
+          distM: 64.8
+          areaM2: 267.5
+          height: null
+          name: Murdo Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.55 'Murdo Post Office'
+          centroid:
+          - -100.7129399
+          - 43.8890147
+        - gers: 204e9d03-720a-43e3-a995-0a2b44bac86e
+          version: 4
+          score: 0.8
+          distM: 39.2
+          areaM2: 60.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.713904
+          - 43.88985
+        - gers: 5658e97c-851e-4394-957e-0bce0da379bb
+          version: 1
+          score: 0.0
+          distM: 294.4
+          areaM2: 442.9
+          height: null
+          name: Ireland Inn
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.7121461
+          - 43.8869394
+      review:
+        quality:
+          verdict: HELD
+          score: 3.3
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials: 3.5
+          held_reason: L-shaped outline vs rectangular bank/south common wall unverified (stage-5 bands/hood/north
+            bays fixed)
+          review_status: independent re-judge 81a3f36f-e636-4b00-9e32-1efbeb6546a0 2026-12-31 (stage 5,
+            see JUDGE.md)
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 14001178/README.md
+  4f59ad15-5cc2-4761-8018-8d8f78b4656c:
+    gersId: 4f59ad15-5cc2-4761-8018-8d8f78b4656c
     nrhpRefs:
     - '88000022'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: null
     heldRefs: []
     county: Jones
     countySlug: jones
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 4f59ad15-5cc2-4761-8018-8d8f78b4656c
+      version: 4
+    modelFile: 88000022/candidate.gltf
+    modelPath: 88000022/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -152,12 +325,16 @@ models:
       city: Murdo
       county: Jones
       address: 14 mi. N of I-90
-      lon: -100.72688687299996
-      lat: 44.09582017400004
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.726739925
+      lat: 44.0958417
+      gers: 4f59ad15-5cc2-4761-8018-8d8f78b4656c
+      eave: 4.6
+      total: 10.6
+    anchor:
+      lon: -100.726739925
+      lat: 44.0958417
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '88000022'
@@ -181,10 +358,103 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000022
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 4f59ad15-5cc2-4761-8018-8d8f78b4656c
+          version: 4
+        chosen:
+          gers: 4f59ad15-5cc2-4761-8018-8d8f78b4656c
+          version: 4
+          score: 35.2
+          distM: 4.8
+          areaM2: 112.4
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 4.8m
+          centroid: &id006
+          - -100.7267399
+          - 44.0958417
+        topCandidates:
+        - gers: 4f59ad15-5cc2-4761-8018-8d8f78b4656c
+          version: 4
+          score: 35.2
+          distM: 4.8
+          areaM2: 112.4
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 0b11b7d9-89cc-464d-b5e5-8d70f0e7d7f7
+          version: 4
+          score: 0.0
+          distM: 290.5
+          areaM2: 163.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.7276881
+          - 44.0932182
+        - gers: 61b72ce8-890f-4d73-8638-05e9b7b6ae9f
+          version: 4
+          score: 0.0
+          distM: 279.2
+          areaM2: 89.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.7272719
+          - 44.0932732
+        - gers: bb786038-0955-454a-ae9a-ebe469bda60e
+          version: 4
+          score: 0.0
+          distM: 235.0
+          areaM2: 395.1
+          height: 3.022434711456299
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.7268482
+          - 44.0935873
+        - gers: 39ac094c-7374-4b4a-8fb3-94abf7019dcc
+          version: 4
+          score: 0.0
+          distM: 144.9
+          areaM2: 57.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.728463
+          - 44.0965515
+      review:
+        quality:
+          verdict: PASS
+          score: 3.7
+          footprint_fit: 4.0
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials: 3.5
+          held_reason: null
+          review_status: independent judge 12a58003-bb72-4c4f-97bf-e39eb45559d5 2026-12-31 (stage 3, see
+            JUDGE.md)
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: finished
+        buildingReadme: 88000022/README.md
   unmatched-93001295:
     gersId: null
     nrhpRefs:
@@ -192,7 +462,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Jones
     countySlug: jones
@@ -237,25 +508,27 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001295
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
         topCandidates: []
-  unmatched-95001471:
-    gersId: null
+  9d707288-47e0-4252-a4c1-8fd8c2a2954b:
+    gersId: 9d707288-47e0-4252-a4c1-8fd8c2a2954b
     nrhpRefs:
     - '95001471'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: null
     heldRefs: []
     county: Jones
     countySlug: jones
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 9d707288-47e0-4252-a4c1-8fd8c2a2954b
+      version: 4
+    modelFile: 95001471/candidate.gltf
+    modelPath: 95001471/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -264,12 +537,16 @@ models:
       city: Draper
       county: Jones
       address: 2 mi. N and 2 mi. E of Draper
-      lon: -100.48294031499995
-      lat: 43.952044089000026
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.4829776
+      lat: 43.9519488125
+      gers: 9d707288-47e0-4252-a4c1-8fd8c2a2954b
+      eave: 5.6
+      total: 9.3
+    anchor:
+      lon: -100.4829776
+      lat: 43.9519488125
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '95001471'
@@ -293,7 +570,100 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001471
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 9d707288-47e0-4252-a4c1-8fd8c2a2954b
+          version: 4
+        chosen:
+          gers: 9d707288-47e0-4252-a4c1-8fd8c2a2954b
+          version: 4
+          score: 35.5
+          distM: 4.5
+          areaM2: 250.6
+          height: 9.265048027038574
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 4.5m
+          centroid: &id009
+          - -100.4830076
+          - 43.9519253
+        topCandidates:
+        - gers: 9d707288-47e0-4252-a4c1-8fd8c2a2954b
+          version: 4
+          score: 35.5
+          distM: 4.5
+          areaM2: 250.6
+          height: 9.265048027038574
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 9925d365-89c4-41bf-9a0d-276d0b5ce44f
+          version: 4
+          score: 0.0
+          distM: 72.7
+          areaM2: 136.5
+          height: 3.023726463317871
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.4839234
+          - 43.9518991
+        - gers: d174c16a-3639-4b66-96c3-e65f135e3c45
+          version: 4
+          score: 0.0
+          distM: 46.1
+          areaM2: 182.8
+          height: 3.5223124027252197
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.4836188
+          - 43.9520143
+        - gers: dff16209-4175-48f2-9816-32766c8b39fb
+          version: 4
+          score: 0.0
+          distM: 111.3
+          areaM2: 86.0
+          height: 2.5365257263183594
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.4843786
+          - 43.9521489
+        - gers: 6b9dcc13-492c-444c-9c70-1697be576113
+          version: 4
+          score: 0.0
+          distM: 105.8
+          areaM2: 380.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.4842233
+          - 43.9525672
+      review:
+        quality:
+          verdict: PASS
+          score: 3.6
+          footprint_fit: 3.0
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials: 4.0
+          held_reason: null
+          review_status: independent judge 12a58003-bb72-4c4f-97bf-e39eb45559d5 2026-12-31 (stage 3, see
+            JUDGE.md)
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: finished
+        buildingReadme: 95001471/README.md

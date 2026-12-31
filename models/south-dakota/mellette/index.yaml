@@ -3,7 +3,8 @@ state: south-dakota
 county: Mellette
 countySlug: mellette
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -101.04929785799995
 - 43.564715999000036
@@ -24,7 +25,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Mellette
     countySlug: mellette
@@ -69,7 +71,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001304
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
         topCandidates: []
@@ -80,7 +82,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Mellette
     countySlug: mellette
@@ -125,7 +128,59 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001305
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: 6d216321-b1d5-48c5-85f0-7af0f87b9172
+          version: 4
+          score: 0.0
+          distM: 268.2
+          areaM2: 102.3
+          height: 6.4271979331970215
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.764373
+          - 43.575649
+        - gers: 4af94313-9955-442e-af6f-2eb3aa870973
+          version: 4
+          score: 0.0
+          distM: 150.8
+          areaM2: 159.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.7597657
+          - 43.5756949
+        - gers: a6d193b6-2fc9-40a3-a98a-7a5344f637ea
+          version: 4
+          score: 0.0
+          distM: 137.5
+          areaM2: 25.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.7601195
+          - 43.575705
+        - gers: 8b0a95d3-6000-4414-b2c6-d8519c17a8a0
+          version: 4
+          score: 0.0
+          distM: 218.0
+          areaM2: 36.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.7599795
+          - 43.5764975

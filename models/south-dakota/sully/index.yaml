@@ -3,7 +3,8 @@ state: south-dakota
 county: Sully
 countySlug: sully
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -100.07604386699997
 - 44.69538443100003
@@ -12,26 +13,29 @@ boundsEnvelopePlus1km:
 counts:
   entries: 3
   finished: 0
-  held: 0
-  queued: 3
-  unmatched: 0
+  held: 2
+  queued: 0
+  unmatched: 1
   publishableRefs: 0
 models:
-  unmatched-01000414:
-    gersId: null
+  ef812c78-c010-4bed-becf-ceafde045851:
+    gersId: ef812c78-c010-4bed-becf-ceafde045851
     nrhpRefs:
     - '01000414'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: candidate
+    heldRefs:
+    - '01000414'
     county: Sully
     countySlug: sully
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: ef812c78-c010-4bed-becf-ceafde045851
+      version: 4
+    modelFile: 01000414/candidate.gltf
+    modelPath: 01000414/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -40,12 +44,16 @@ models:
       city: Onida
       county: Sully
       address: Main and Ash Sts.
-      lon: -100.06604386699996
-      lat: 44.705919779000055
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.06654906666667
+      lat: 44.70592005
+      gers: ef812c78-c010-4bed-becf-ceafde045851
+      eave: 11.0
+      total: 17.2
+    anchor:
+      lon: -100.06654906666667
+      lat: 44.70592005
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '01000414'
@@ -69,18 +77,114 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000414
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: reassigned by sculptor on size/address/name convergence; see building README
+        footprints:
+        - gersId: ef812c78-c010-4bed-becf-ceafde045851
+          version: 4
+        chosen:
+          gers: ef812c78-c010-4bed-becf-ceafde045851
+          version: 4
+          score: 14.1
+          distM: 25.9
+          areaM2: 330.7
+          height: 3.170597791671753
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -100.0665047
+          - 44.7059218
+        topCandidates:
+        - gers: 44942f2f-e411-41a0-8258-ac4092dc7f77
+          version: 4
+          score: 36.3
+          distM: 3.7
+          areaM2: 80.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.7m
+          centroid:
+          - -100.0659225
+          - 44.7059608
+        - gers: 2ce6cc83-610b-4985-b02e-4f082dc97450
+          version: 2
+          score: 16.7
+          distM: 23.3
+          areaM2: 152.8
+          height: 2.63643741607666
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -100.0658583
+          - 44.7056782
+        - gers: ef812c78-c010-4bed-becf-ceafde045851
+          version: 4
+          score: 14.1
+          distM: 25.9
+          areaM2: 330.7
+          height: 3.170597791671753
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 753ee8e4-f0e8-4fcb-93d3-74d3878f642c
+          version: 4
+          score: 9.4
+          distM: 30.6
+          areaM2: 325.7
+          height: 3.6679978370666504
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0665845
+          - 44.7057172
+        - gers: d24a4fce-291c-4bb1-8504-bce52792087f
+          version: 4
+          score: 7.3
+          distM: 32.7
+          areaM2: 240.2
+          height: 3.9072046279907227
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0665087
+          - 44.7061282
+      review:
+        quality:
+          verdict: HELD
+          score: 3.6
+          footprint_fit: 2.5
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials: 4.0
+          held_reason: candidate
+          note: ship everything, quality noted; iterate up to 10 while improving
+          review_status: independent re-judge 81a3f36f-e636-4b00-9e32-1efbeb6546a0 2026-12-31 (stage 5,
+            see JUDGE.md)
+        status: held
+        buildingReadme: 01000414/README.md
   unmatched-92001853:
     gersId: null
     nrhpRefs:
     - '92001853'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 187 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Sully
     countySlug: sully
@@ -125,25 +229,67 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001853
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
-  unmatched-93000784:
-    gersId: null
+        topCandidates:
+        - gers: bad9ef69-0205-4312-a206-7c476f691688
+          version: 4
+          score: 0.0
+          distM: 187.4
+          areaM2: 37.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0248533
+          - 44.7081946
+        - gers: 4a64ed5a-8a1c-4100-b606-fada4ae1437d
+          version: 1
+          score: 0.0
+          distM: 129.4
+          areaM2: 371.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.0242048
+          - 44.7083783
+        - gers: dcef009a-9345-4556-b319-47b2b34d5f42
+          version: 4
+          score: 0.0
+          distM: 217.6
+          areaM2: 37.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0256932
+          - 44.7100205
+  d5973ebb-0a13-4769-8d44-fc1d48bea025:
+    gersId: d5973ebb-0a13-4769-8d44-fc1d48bea025
     nrhpRefs:
     - '93000784'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: merged house+garage footprint - identity/split unverified
+    heldRefs:
+    - '93000784'
     county: Sully
     countySlug: sully
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: d5973ebb-0a13-4769-8d44-fc1d48bea025
+      version: 2
+    modelFile: 93000784/candidate.gltf
+    modelPath: 93000784/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -152,12 +298,16 @@ models:
       city: Onida
       county: Sully
       address: Jct. of Cedar and Sixth Sts.
-      lon: -100.06552910999994
-      lat: 44.70538443100003
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.065634925
+      lat: 44.7052329
+      gers: d5973ebb-0a13-4769-8d44-fc1d48bea025
+      eave: 6.6
+      total: 9.4
+    anchor:
+      lon: -100.065634925
+      lat: 44.7052329
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '93000784'
@@ -181,7 +331,105 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000784
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: reassigned by sculptor on size/address/name convergence; see building README
+        footprints:
+        - gersId: d5973ebb-0a13-4769-8d44-fc1d48bea025
+          version: 2
+        chosen:
+          gers: d5973ebb-0a13-4769-8d44-fc1d48bea025
+          version: 2
+          score: 29.9
+          distM: 10.1
+          areaM2: 291.5
+          height: 2.6187386512756348
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 10.1m
+          centroid: &id006
+          - -100.0656349
+          - 44.7052329
+        topCandidates:
+        - gers: 0efa4f17-e75c-4b4b-b8c7-22f8eee86055
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 254.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -100.0655618
+          - 44.7053815
+        - gers: d5973ebb-0a13-4769-8d44-fc1d48bea025
+          version: 2
+          score: 29.9
+          distM: 10.1
+          areaM2: 291.5
+          height: 2.6187386512756348
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 00fe4b4b-1842-488e-b729-064bec443354
+          version: 4
+          score: 15.1
+          distM: 24.9
+          areaM2: 177.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.9m
+          centroid:
+          - -100.0654015
+          - 44.7050511
+        - gers: b8002a25-9e09-40fe-8646-31188c303f2b
+          version: 4
+          score: 12.9
+          distM: 27.1
+          areaM2: 69.9
+          height: 2.9872066974639893
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0651309
+          - 44.7053513
+        - gers: 2ce6cc83-610b-4985-b02e-4f082dc97450
+          version: 2
+          score: 6.8
+          distM: 33.2
+          areaM2: 152.8
+          height: 2.63643741607666
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.0658583
+          - 44.7056782
+      review:
+        quality:
+          verdict: HELD
+          score: 3.4
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials: 4.0
+          held_reason: merged house+garage footprint - identity/split unverified
+          note: ship everything, quality noted; iterate up to 10 while improving
+          review_status: independent re-judge 81a3f36f-e636-4b00-9e32-1efbeb6546a0 2026-12-31 (stage 5,
+            see JUDGE.md)
+        status: held
+        buildingReadme: 93000784/README.md

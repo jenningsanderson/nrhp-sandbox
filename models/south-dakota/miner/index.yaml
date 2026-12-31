@@ -3,7 +3,8 @@ state: south-dakota
 county: Miner
 countySlug: miner
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -97.72994994399996
 - 43.911827182000074
@@ -13,18 +14,19 @@ counts:
   entries: 4
   finished: 0
   held: 0
-  queued: 3
-  unmatched: 1
+  queued: 0
+  unmatched: 4
   publishableRefs: 0
 models:
   unmatched-06000460:
     gersId: null
     nrhpRefs:
     - '06000460'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 295 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Miner
     countySlug: miner
@@ -69,18 +71,84 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000460
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: c017a0a1-e0e2-4edd-b89f-eb245be12d04
+          version: 4
+          score: 0.0
+          distM: 294.6
+          areaM2: 164.8
+          height: 4.873945236206055
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.7203452
+          - 44.1707698
+        - gers: 739823da-8ea8-426f-a6f8-f652cb63f369
+          version: 4
+          score: 0.0
+          distM: 286.5
+          areaM2: 111.7
+          height: 3.9050166606903076
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.7195602
+          - 44.1708432
+        - gers: 1b2e738f-44cd-4419-b5c3-5ccb8fa2df1c
+          version: 4
+          score: 0.0
+          distM: 291.4
+          areaM2: 224.5
+          height: 3.4917027950286865
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.7185741
+          - 44.1709005
+        - gers: 62f5ffdc-5998-45dc-bfa0-41b6b8c1252e
+          version: 4
+          score: 0.0
+          distM: 275.4
+          areaM2: 114.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.7203593
+          - 44.1709521
+        - gers: 8062ec5c-bb02-4652-8e1b-7c35c123d660
+          version: 4
+          score: 0.0
+          distM: 295.7
+          areaM2: 46.9
+          height: 9.6666841506958
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.7213902
+          - 44.1709577
   unmatched-14000033:
     gersId: null
     nrhpRefs:
     - '14000033'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 222 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Miner
     countySlug: miner
@@ -125,18 +193,84 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000033
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: 4d2ab5a6-32fe-48dc-af90-9f5ae660303a
+          version: 4
+          score: 0.0
+          distM: 222.2
+          areaM2: 182.9
+          height: 3.514848470687866
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.4675297
+          - 44.0804855
+        - gers: 02a9745e-5234-4e0f-a2bf-8009ce821fcc
+          version: 4
+          score: 0.0
+          distM: 152.4
+          areaM2: 160.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.4674743
+          - 44.0811486
+        - gers: fdc403e9-202a-45a1-8ed2-6155287e6306
+          version: 4
+          score: 0.0
+          distM: 121.1
+          areaM2: 922.0
+          height: 5.472718238830566
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.4674128
+          - 44.0813562
+        - gers: 06dcbce3-53b8-4c59-b000-fe3ad7b55016
+          version: 4
+          score: 0.0
+          distM: 124.8
+          areaM2: 134.5
+          height: 3.8116228580474854
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.4684958
+          - 44.0814053
+        - gers: d7d45c64-d807-4a94-9d13-85f60932cdbf
+          version: 4
+          score: 0.0
+          distM: 128.0
+          areaM2: 195.7
+          height: 2.94333553314209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.4687209
+          - 44.0814366
   unmatched-85001353:
     gersId: null
     nrhpRefs:
     - '85001353'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: demolished; removed from NRHP 2018 (removal sheet in NPS cache); footprint on site is
+      successor/other building; no-model per SKILL.md
     heldRefs: []
     county: Miner
     countySlug: miner
@@ -181,10 +315,79 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001353
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'no-model: demolished'
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: 0fcb9323-f154-46cf-af43-f38a9cec781f
+          version: 4
+          score: 20.4
+          distM: 19.6
+          areaM2: 367.3
+          height: 3.87980580329895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.6m
+          centroid:
+          - -97.5272769
+          - 44.0117597
+        - gers: becf81d5-757d-4118-88ce-d77e749d7b0e
+          version: 4
+          score: 15.8
+          distM: 24.2
+          areaM2: 313.4
+          height: 4.379878520965576
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.2m
+          centroid:
+          - -97.5265701
+          - 44.0117822
+        - gers: 1d2ffe0c-0d60-48fb-82f4-1ae6da34e29b
+          version: 2
+          score: 13.5
+          distM: 26.5
+          areaM2: 544.3
+          height: 4.863071441650391
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5274088
+          - 44.0114103
+        - gers: 185a8187-5ef8-47fa-9494-c86833d6b5a3
+          version: 2
+          score: 9.7
+          distM: 30.3
+          areaM2: 220.8
+          height: 4.396034240722656
+          name: Howard Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.526516
+          - 44.0113686
+        - gers: 59126e86-4745-4b8c-b8a3-8a694172e0e4
+          version: 4
+          score: 0.0
+          distM: 278.8
+          areaM2: 155.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5264484
+          - 44.0090372
   unmatched-93001306:
     gersId: null
     nrhpRefs:
@@ -192,7 +395,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Miner
     countySlug: miner
@@ -237,7 +441,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001306
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
         topCandidates: []

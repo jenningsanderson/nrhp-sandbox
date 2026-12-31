@@ -3,7 +3,8 @@ state: south-dakota
 county: Tripp
 countySlug: tripp
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -99.86456290099996
 - 43.004689954000064
@@ -12,19 +13,19 @@ boundsEnvelopePlus1km:
 counts:
   entries: 5
   finished: 0
-  held: 0
-  queued: 3
-  unmatched: 2
+  held: 1
+  queued: 0
+  unmatched: 4
   publishableRefs: 0
 models:
   unmatched-03001533:
     gersId: null
     nrhpRefs:
     - '03001533'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: no Overture candidate within search radius
     heldRefs: []
     county: Tripp
     countySlug: tripp
@@ -69,7 +70,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001533
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
         topCandidates: []
@@ -80,7 +81,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'object: census entry only, no single defensible building footprint forced'
+    heldReason: 'object: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Tripp
     countySlug: tripp
@@ -125,25 +127,99 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000947
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier object
         footprints: []
         chosen: null
-        topCandidates: []
-  unmatched-10000952:
-    gersId: null
+        topCandidates:
+        - gers: db1be3dc-99fa-4c80-b8ba-a81b42a89e0c
+          version: 4
+          score: 26.6
+          distM: 13.4
+          areaM2: 143.3
+          height: 4.1527252197265625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.4m
+          centroid:
+          - -99.8545584
+          - 43.3774546
+        - gers: 9856c500-75fa-447f-abb1-5761151052de
+          version: 4
+          score: 23.3
+          distM: 16.7
+          areaM2: 150.4
+          height: 3.6541879177093506
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -99.8545377
+          - 43.3778187
+        - gers: 252a1ab5-13b8-4790-934f-fb51a4dce55c
+          version: 4
+          score: 17.4
+          distM: 22.6
+          areaM2: 43.7
+          height: 2.9886634349823
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.6m
+          centroid:
+          - -99.8543625
+          - 43.377825
+        - gers: ae1760d6-2f18-4b58-a157-8e705de63bc3
+          version: 2
+          score: 17.1
+          distM: 22.9
+          areaM2: 446.8
+          height: 5.374192237854004
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -99.8542326
+          - 43.3773818
+        - gers: ded45a69-12f8-4078-8361-5781e98db1e6
+          version: 4
+          score: 16.0
+          distM: 24.0
+          areaM2: 159.6
+          height: 3.5651872158050537
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -99.8548866
+          - 43.3774497
+  78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2:
+    gersId: 78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2
     nrhpRefs:
     - '10000952'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: candidate identity/orientation unverified - rotated vs nomination compass
+    heldRefs:
+    - '10000952'
     county: Tripp
     countySlug: tripp
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2
+      version: 4
+    modelFile: 10000952/candidate.gltf
+    modelPath: 10000952/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -152,12 +228,16 @@ models:
       city: Wewela
       county: Tripp
       address: Lots 3 and 4, Block 34, Government Townsite of Wewela
-      lon: -99.78459854299996
-      lat: 43.01468995400006
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -99.78435015
+      lat: 43.0143975
+      gers: 78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2
+      eave: 3.7
+      total: 5.6
+    anchor:
+      lon: -99.78435015
+      lat: 43.0143975
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '10000952'
@@ -181,18 +261,112 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000952
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: reassigned by sculptor on size/address/name convergence; see building README
+        footprints:
+        - gersId: 78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2
+          version: 4
+        chosen:
+          gers: 78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2
+          version: 4
+          score: 9.3
+          distM: 30.7
+          areaM2: 131.3
+          height: 3.413705587387085
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -99.7843502
+          - 43.0143975
+        topCandidates:
+        - gers: 27348aed-6fcd-4798-a26d-b422004cae2d
+          version: 4
+          score: 25.1
+          distM: 14.9
+          areaM2: 65.8
+          height: 5.243125915527344
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.9m
+          centroid:
+          - -99.7848011
+          - 43.0148004
+        - gers: 78cfa32b-e4dd-46e5-a286-e7b6bf6aa8c2
+          version: 4
+          score: 9.3
+          distM: 30.7
+          areaM2: 131.3
+          height: 3.413705587387085
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 2fe1bc26-d2ec-4bfe-9d21-07a99da53c96
+          version: 4
+          score: 0.0
+          distM: 253.3
+          areaM2: 60.0
+          height: 2.0667195320129395
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.7853883
+          - 43.0124445
+        - gers: fa6d6f58-b331-44da-91b5-52f0471587d8
+          version: 4
+          score: 0.0
+          distM: 234.4
+          areaM2: 24.4
+          height: 2.206627607345581
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.7854131
+          - 43.01264
+        - gers: 7726613b-a4b1-4930-8efd-67ebaacfcc9f
+          version: 4
+          score: 0.0
+          distM: 255.1
+          areaM2: 45.4
+          height: 1.8786920309066772
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.7862007
+          - 43.0126661
+      review:
+        quality:
+          verdict: HELD
+          score: 3.2
+          footprint_fit: 2.0
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials: 3.5
+          held_reason: candidate identity/orientation unverified - rotated vs nomination compass
+          note: ship everything, quality noted; iterate up to 10 while improving
+          review_status: independent re-judge 81a3f36f-e636-4b00-9e32-1efbeb6546a0 2026-12-31 (stage 5,
+            see JUDGE.md)
+        status: held
+        buildingReadme: 10000952/README.md
   unmatched-83003020:
     gersId: null
     nrhpRefs:
     - '83003020'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 195 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Tripp
     countySlug: tripp
@@ -237,10 +411,23 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003020
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: 2ae5537b-58a9-424a-9d14-812c6c7be6bd
+          version: 4
+          score: 0.0
+          distM: 194.9
+          areaM2: 585.5
+          height: 3.574692487716675
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8364606
+          - 43.339357
   unmatched-93001321:
     gersId: null
     nrhpRefs:
@@ -248,7 +435,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Tripp
     countySlug: tripp
@@ -293,7 +481,46 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001321
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: 7e4a947d-598e-42fc-a7b8-610a9fddd915
+          version: 4
+          score: 0.0
+          distM: 242.8
+          areaM2: 206.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8117458
+          - 43.0389025
+        - gers: c0ad07b2-1759-4742-9dc3-fedc54e47579
+          version: 4
+          score: 0.0
+          distM: 247.4
+          areaM2: 115.6
+          height: 3.3970699310302734
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8111039
+          - 43.0390679
+        - gers: f4f41390-5da8-4ece-ab87-a1406aead04d
+          version: 4
+          score: 0.0
+          distM: 295.3
+          areaM2: 84.5
+          height: 3.126777172088623
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.8114464
+          - 43.0394351

@@ -1,7 +1,16 @@
-# Shannon County, South Dakota — NRHP models
+# Shannon County, South-Dakota — NRHP models
 
-Census: 1 records (0 buildings queued for Overture matching/sculpting, 1 non-building census entries). State in progress; models land county by county, smallest first.
+Code only in GitHub: `index.yaml` (NRHP ref → GERS census) + per-building
+`<NRHP_REF>/sculpt.py` + `README.md`. Actual models/packages are in the
+separate county archive `south-dakota-shannon-models.zip` (download/S3, not git).
+Ship everything with quality noted; iterate up to 10 rounds while improving.
 
-| Ref | Name | Type | City | Status |
-|---|---|---|---|---|
-| 66000719 | Wounded Knee Battlefield | site | Batesland | unmatched |
+- Census entries: 1 · sculpt scripts: 0 · packages built: 0 · package failures: 0 · census refs without sculpt: 1
+- Index counts: `{"entries": 1, "finished": 0, "held": 0, "queued": 0, "unmatched": 1, "publishableRefs": 0}`
+
+| NRHP ref | Building | City | GERS | Status | Quality verdict | Score |
+|---|---|---|---|---|---|---|
+
+## Census refs without a sculpt script yet
+
+- 66000719 Wounded Knee Battlefield — status unmatched, held: site: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
