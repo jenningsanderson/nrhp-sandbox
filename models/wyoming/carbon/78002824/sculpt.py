@@ -145,6 +145,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,8.2,8.52,
  "Stage 5: eave 8.2 m, total 8.52 m, thin parapet cap per judge (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,
         extras={"held":True,"heldReason":"stage-5-fix-pending-rejudge"}))

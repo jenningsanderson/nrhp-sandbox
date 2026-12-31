@@ -137,6 +137,7 @@ def build(stage=5):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Raised basement + 2-story wings (parapet 10.0 m) and 3-story centre (13.2 m) from photos/footprint height 10.04 m; finials to ~14.6 m, gym chimney 17.6 m, total 18.9 m at finial over centre; pending judge.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC,build(5).B.g,HERE,"candidate",stage=5,
         extras={"held":True,"heldReason":"stage-5 fix pending re-judge"}))

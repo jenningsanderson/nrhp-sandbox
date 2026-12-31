@@ -192,6 +192,7 @@ SPEC5=ModelSpec(REF,NAME,GERS,[0.60,0.46,0.32,1],[0.38,0.36,0.33,1],
  [0.52,0.31,0.23,1],TEXTURE,EAVE,TOTAL,
  "Stage 5: lodge only of the Vee Bar district; eave 6.4 m, ridge 9.2 m, chimneys 10.0 m photo-estimated; back addition fills NW L outline, identity still plan-fit only; pending re-judge (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

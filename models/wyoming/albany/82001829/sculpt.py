@@ -188,6 +188,7 @@ def build(stage=3):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Heights photo-estimated: eave 7.2 m, ridge 10.6 m, west chimney 11.4 m (Overture height 5.78 m reads low for 2.5 stories); rectangle footprint wrong-shape vs documented 43x27 ft plan with porch/bay (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

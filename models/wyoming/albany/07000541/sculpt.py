@@ -61,6 +61,7 @@ def build(stage=3):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Heights photo-estimated (2-story + attic gable); icehouse unmodelled; pending judge.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for stage in (1,2,3):
         print(write_model(SPEC,build(stage).B.g,HERE,f"rounds/stage-{stage}",stage=stage))

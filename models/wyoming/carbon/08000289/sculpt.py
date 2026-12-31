@@ -236,6 +236,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Stage 5 judge fix: low wing walls, bone/sandstone coursing; cabin eave 3.0 m ridge 4.35 m, house eave 3.6 m ridge 6.2 m; chicken house unmodelled, one-of-several (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,
         extras={"held":True,"heldReason":"stage-5-fix-pending-rejudge"}))

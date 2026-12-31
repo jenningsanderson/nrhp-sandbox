@@ -261,6 +261,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Stage 5 judge fix: true clipped gables front/rear/NE, faceted SW bay, hipped porch; eave 6.4 m ridge 9.6 m; log barn unmodelled, one-of-several (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,
         extras={"held":True,"heldReason":"stage-5-fix-pending-rejudge"}))

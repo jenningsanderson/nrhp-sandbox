@@ -152,6 +152,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,[1.0,0.99,0.96,1],ROOF,ACCENT,"stucco",EAVE,7.6,
  "Stage-5 fix: compact main block, small low shed additions, pediment peak 7.6 m; white stamped metal, dark roof (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

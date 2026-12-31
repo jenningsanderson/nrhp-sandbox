@@ -163,6 +163,7 @@ def build(stage=5):
     return s
 
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     # Stage-5 fix candidate only; judged rounds/stage-1..3 not rewritten.
     print(write_model(SPEC,build(5).B.g,HERE,"candidate",stage=5,

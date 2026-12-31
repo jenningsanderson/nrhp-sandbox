@@ -156,6 +156,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,[0.72,0.65,0.55,1],ROOF,ACCENT,TEXTURE,EAVE,16.6,
  "Stage-5 fix: slim stone tower, slender white belfry with gabled louvre faces, narrow spire to 16.6 m (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

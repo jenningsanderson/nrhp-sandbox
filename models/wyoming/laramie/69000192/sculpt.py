@@ -101,6 +101,7 @@ def build(stage=3):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Three floors from nomination/photo; eave 10.8 m, hip top 14.2 m estimated (Overture ML height 6.48 m rejected); reassigned to named footprint, NRHP point ~200 m off (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

@@ -171,6 +171,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,WALL5,ROOF5,ACCENT5,TEXTURE,EAVE,TOTAL,
  "Single-story white clapboard hall; eave 3.5 m, ridge 6.1 m, slim brick chimneys 7.1 m estimated from photos. Stage-5 fix: whitened coursed clapboard, bracketed arched overdoor, COMMUNITY HALL lettering.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import json, shutil
     # Stages 1-3 retained untouched; candidate is the stage-5 fix.
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,

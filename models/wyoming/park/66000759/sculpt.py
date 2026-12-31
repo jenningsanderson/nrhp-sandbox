@@ -117,6 +117,7 @@ SPEC5=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Heights photo-estimated (see README); held pending independent judge.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     # Stages 1-3 are frozen (judged); no-arg run writes stage 5 = candidate.
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,

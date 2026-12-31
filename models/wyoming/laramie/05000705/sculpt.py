@@ -111,6 +111,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "One-story parapet 5.2 m, auditorium arch 7.1 m, chimneys 9.2 m estimated from photos (footprint height 5.56 m); pending judge (see README).")
 
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

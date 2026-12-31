@@ -216,6 +216,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,[0.60,0.44,0.35,1],ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Stage-5 fix: two-story eave 7.6 m/cornice 8.2 m; one-story false-front parapet 7.4 m over subordinate 6.0 m gable; later attachments low/plain (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

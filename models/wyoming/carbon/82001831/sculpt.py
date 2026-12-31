@@ -219,6 +219,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,WALL5,ROOF5,ACCENT5,TEXTURE,EAVE,TOTAL,
  "2-1/2 story Queen Anne; eave 8.6 m, main ridge 12.2 m, tower cone/finial 15.6 m estimated from photos (no documented height). Stage-5 fix: projecting round tower, green glazed tile, red sandstone, 1/1 sash; carriage house unmodelled (one-of-several).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     # Stages 1-3 retained untouched; candidate is the stage-5 fix.
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,

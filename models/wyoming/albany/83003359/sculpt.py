@@ -218,6 +218,7 @@ def build(stage=3):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Heights photo-estimated: centre parapet 8.6 m, towers 9.3/9.6 m, chimney 10.2 m (Overture height 6.32 m reads low); mansion footprint too-big vs documented 64x46 ft plan, subdivided; squash court-garage modelled at true north offset (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

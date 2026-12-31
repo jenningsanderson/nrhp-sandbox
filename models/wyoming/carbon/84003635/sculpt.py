@@ -159,6 +159,7 @@ SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
 SPEC5=ModelSpec(REF,NAME,GERS,WALL5,ROOF5,ACCENT5,TEXTURE,EAVE,TOTAL,
  "Main cabin 1 story + finished attic; eave 2.9 m, steep ridge 5.7 m, stovepipe 6.3 m estimated from photo (footprint height 3.41 m). Stage-5 fix: log coursing/notches, herringbone gable, small sliders, screen framing; identity provisional, other structures unmodelled (one-of-several).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import json, shutil
     # Stages 1-3 retained untouched; candidate is the stage-5 fix.
     print(write_model(SPEC5,build(5).B.g,HERE,"candidate",stage=5,

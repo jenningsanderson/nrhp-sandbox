@@ -246,6 +246,7 @@ SPEC5=ModelSpec(REF,NAME,GERS,[0.77,0.61,0.44,1],[0.41,0.33,0.26,1],
  [0.43,0.56,0.54,1],TEXTURE,EAVE,TOTAL,
  "Stage 5: documented 168 ft wide x 63 ft high, modelled 48.0 m wide to the 48.1 m outline (inset from documented 51.2 m); eave 13.5 m, mansard top 17.7 m, pinnacles 19.2 m; tower removed 1916 not modelled; pending re-judge (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,

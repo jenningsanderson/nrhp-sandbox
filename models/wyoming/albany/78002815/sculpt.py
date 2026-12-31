@@ -145,6 +145,7 @@ def build(stage=3):
 
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,"Wing eave 7.0 m, central ridge 12.2 m from photo proportions; Overture ML height 5.20 m below eave, not used. Held pending independent judge.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for stage in (1,2,3):
         print(write_model(SPEC,build(stage).B.g,HERE,f"rounds/stage-{stage}",stage=stage))

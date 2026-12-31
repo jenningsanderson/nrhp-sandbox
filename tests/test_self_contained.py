@@ -46,6 +46,12 @@ class SelfContained(unittest.TestCase):
                 self.assertIsNone(READS_DATA.search(script.read_text()), "put the footprint in sculpt.py instead")
                 self.assertEqual(reading_modules(script), frozenset(), "a shared module it uses reads conflation/ or a cache")
 
+    def test_scripts_create_the_rounds_folder_they_write_to(self):
+        # git ignores rounds/, so it's missing in a fresh clone and on GitHub
+        uses = re.compile(r'/ *["\']rounds["\']')
+        broken = {s.parent.name for s in ROOT.glob("models/*/*/*/sculpt.py") if uses.search(t := s.read_text()) and "mkdir" not in t}
+        self.assertEqual(broken, set(), 'add (HERE/"rounds").mkdir(exist_ok=True) before writing')
+
     def test_scripts_and_index_name_the_same_footprint_version(self):
         without = set()
         loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)

@@ -125,6 +125,7 @@ SPEC5=ModelSpec(REF,NAME,GERS,[0.48,0.28,0.18,1],[0.42,0.34,0.24,1],
  [0.56,0.43,0.22,1],TEXTURE,EAVE,TOTAL,
  "Stage-5 fix: documented 14x16 ft cabin + 7 ft porch cover, no porch floor (makeshift boards); yellow-brick chimney to 5.05 m (see README).")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,
