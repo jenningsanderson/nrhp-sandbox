@@ -1,0 +1,633 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Woodward
+countySlug: woodward
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.573357
+- 36.415469
+- -99.361349
+- 36.586421
+counts:
+  entries: 5
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  eb4b4c37-af46-4e52-8f27-e49e3c713273:
+    gersId: eb4b4c37-af46-4e52-8f27-e49e3c713273
+    nrhpRefs:
+    - 07000915
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 07000915
+    county: Woodward
+    countySlug: woodward
+    alsoInCounties: []
+    overture:
+    - gersId: eb4b4c37-af46-4e52-8f27-e49e3c713273
+      version: 1
+    footprintProblem: none
+    modelFile: 07000915/candidate.gltf
+    modelPath: models/oklahoma/woodward/07000915/candidate.gltf
+    bytes: 220317
+    sha256: 1c8103769e594ae5dea9a6c8b59711aa5497c5160e839d0351a46b1d13d583b9
+    web:
+    - ref: 07000915
+      name: Woodward Federal Courthouse and Post Office
+      city: Woodward
+      county: Woodward
+      address: 1023 10th St.
+      lon: -99.3922165
+      lat: 36.436251
+      gers: eb4b4c37-af46-4e52-8f27-e49e3c713273
+      eave: 8.7
+      total: 11.3
+    anchor:
+      lon: -99.3922165
+      lat: 36.436251
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006519e25817d958c0d55c6e30d43742406519e25817d958c0137cd3f4d9374240682096cd1cd958c0137cd3f4d9374240682096cd1cd958c0d55c6e30d43742406519e25817d958c0d55c6e30d4374240
+      bbox:
+      - -99.392383
+      - 36.436163
+      - -99.39205
+      - 36.436339
+    metadata:
+      nrhp:
+        ref: 07000915
+        name: Woodward Federal Courthouse and Post Office
+        resourceType: building
+        address: 1023 10th St.
+        city: Woodward
+        county: Woodward
+        state: OKLAHOMA
+        certDate: 2007-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.39232634099994
+        - 36.43622925200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000915.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000915.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000915
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eb4b4c37-af46-4e52-8f27-e49e3c713273
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 580.2
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -99.3922165
+          - 36.436251
+        topCandidates:
+        - gers: eb4b4c37-af46-4e52-8f27-e49e3c713273
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 580.2
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 508f4db4-6b0c-4cdf-b180-0db7803ac3de
+          version: 4
+          score: 16.1
+          distM: 23.9
+          areaM2: 845.8
+          height: 5.611239433288574
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.9m
+          centroid:
+          - -99.3928224
+          - 36.4362486
+        - gers: 38ac831d-514d-48bc-877f-469a66b6265b
+          version: 1
+          score: 0.0
+          distM: 320.9
+          areaM2: 601.0
+          height: null
+          name: Downtown Motel Woodward
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -99.394893
+          - 36.4339635
+        - gers: 22fc362b-d4e7-4d61-8a2a-a55823080fb1
+          version: 2
+          score: 0.0
+          distM: 262.5
+          areaM2: 1182.8
+          height: 4.460013389587402
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3939861
+          - 36.4339711
+        - gers: 34486846-037a-4fff-bc2d-432441d24c53
+          version: 4
+          score: 0.0
+          distM: 236.6
+          areaM2: 1815.4
+          height: 6.526060581207275
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3911927
+          - 36.4339311
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: south seven-bay/five-arch rhythm improved but diagonal wall planes still obscure bays; roof pitch
+          shallow/slab-like and side elevations undifferentiated
+        judgeRounds: 2
+  4e14fa32-daad-48ce-95b3-1e5d992ce04b:
+    gersId: 4e14fa32-daad-48ce-95b3-1e5d992ce04b
+    nrhpRefs:
+    - 08001153
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 08001153
+    county: Woodward
+    countySlug: woodward
+    alsoInCounties: []
+    overture:
+    - gersId: 4e14fa32-daad-48ce-95b3-1e5d992ce04b
+      version: 4
+    footprintProblem: too-small
+    modelFile: 08001153/candidate.gltf
+    modelPath: models/oklahoma/woodward/08001153/candidate.gltf
+    bytes: 160527
+    sha256: 1dfa79cc86114f783e3b2aa2df25c227e77ebe77c3919127927c603caa0057d7
+    web:
+    - ref: 08001153
+      name: Woodward Theater, The
+      city: Woodward
+      county: Woodward
+      address: 818 Main
+      lon: -99.38919552
+      lat: 36.4378961
+      gers: 4e14fa32-daad-48ce-95b3-1e5d992ce04b
+      eave: 8.6
+      total: 12.0
+    anchor:
+      lon: -99.38919552
+      lat: 36.4378961
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000009cec551ae7d858c0abca63720f38424070784144ead858c028486c770f384240f9163147ead858c04845ad7a0a384240a7abe05ce8d858c0f54652770a3842407d2c335be8d858c0b2c11d030d384240c56b031ce7d858c0884270010d3842409cec551ae7d858c0abca63720f384240
+      bbox:
+      - -99.3892992
+      - 36.4378194
+      - -99.3891054
+      - 36.437972
+    metadata:
+      nrhp:
+        ref: 08001153
+        name: Woodward Theater, The
+        resourceType: building
+        address: 818 Main
+        city: Woodward
+        county: Woodward
+        state: OKLAHOMA
+        certDate: 2008-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.38931121799999
+        - 36.43792496300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001153.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001153.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001153
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4e14fa32-daad-48ce-95b3-1e5d992ce04b
+          version: 4
+          score: 38.9
+          distM: 1.1
+          areaM2: 232.4
+          height: 3.4034745693206787
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 1.1m
+          centroid: &id006
+          - -99.389217
+          - 36.437905
+        topCandidates:
+        - gers: 4e14fa32-daad-48ce-95b3-1e5d992ce04b
+          version: 4
+          score: 38.9
+          distM: 1.1
+          areaM2: 232.4
+          height: 3.4034745693206787
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 5d669bc2-a21e-416f-a388-a573fe02ce63
+          version: 4
+          score: 14.6
+          distM: 25.4
+          areaM2: 1056.2
+          height: 4.812501907348633
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3890643
+          - 36.4382636
+        - gers: b1ca9c82-d45e-4fb9-8184-7fa34e55aa82
+          version: 2
+          score: 0.0
+          distM: 242.9
+          areaM2: 3300.6
+          height: 4.883493900299072
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3879087
+          - 36.4356179
+        - gers: f1bf601b-7dab-4b73-99c1-733217567841
+          version: 2
+          score: 0.0
+          distM: 267.1
+          areaM2: 2773.6
+          height: 5.295361518859863
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3911873
+          - 36.4356368
+        - gers: c33438d7-b7c8-4f54-9546-1843a5a89611
+          version: 2
+          score: 0.0
+          distM: 236.2
+          areaM2: 2525.0
+          height: 5.67616081237793
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3889324
+          - 36.4356258
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 3.0
+        - 3.0
+        - 1.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: footprint is only front portion of documented 48x150 ft theater (232 m2 vs ~668 m2); stage house
+          blank oversized block, 3x3 windows/storefronts/parapet still garbled
+        judgeRounds: 2
+  unmatched-71000675:
+    gersId: null
+    nrhpRefs:
+    - '71000675'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Woodward
+    countySlug: woodward
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '71000675'
+      name: Fort Supply Historic District
+      city: Fort Supply
+      county: Woodward
+      address: Western State Hospital grounds
+      lon: -99.56035747999994
+      lat: 36.576420883000026
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '71000675'
+        name: Fort Supply Historic District
+        resourceType: district
+        address: Western State Hospital grounds
+        city: Fort Supply
+        county: Woodward
+        state: OKLAHOMA
+        certDate: 1971-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -99.56035747999994
+        - 36.576420883000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000675.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000675.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000675
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  4ccb2ce9-f1d9-4aac-a9e7-f9ed89da3470:
+    gersId: 4ccb2ce9-f1d9-4aac-a9e7-f9ed89da3470
+    nrhpRefs:
+    - '83004225'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83004225'
+    county: Woodward
+    countySlug: woodward
+    alsoInCounties: []
+    overture:
+    - gersId: 4ccb2ce9-f1d9-4aac-a9e7-f9ed89da3470
+      version: 4
+    footprintProblem: complex
+    modelFile: 83004225/candidate.gltf
+    modelPath: models/oklahoma/woodward/83004225/candidate.gltf
+    bytes: 230697
+    sha256: afcc878227b1b20eadbe928fa6d816f370d51972537d741cd4a230aa10103af5
+    web:
+    - ref: '83004225'
+      name: Stein, L. L., House
+      city: Woodward
+      county: Woodward
+      address: 1001 10th St.
+      lon: -99.3934516
+      lat: 36.43685518
+      gers: 4ccb2ce9-f1d9-4aac-a9e7-f9ed89da3470
+      eave: 8.9
+      total: 12.8
+    anchor:
+      lon: -99.3934516
+      lat: 36.43685518
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004255f1eb2cd958c09e49f663ee374240d66718882fd958c0bcbec579ee3742405f1d119d2fd958c0543a58ffe7374240e834666d2ed958c0effe1df6e7374240ad78d9652ed958c0175eee38ea374240904e5df92cd958c0f3e32f2dea3742404255f1eb2cd958c09e49f663ee374240
+      bbox:
+      - -99.3935311
+      - 36.4367664
+      - -99.3933668
+      - 36.4369652
+    metadata:
+      nrhp:
+        ref: '83004225'
+        name: Stein, L. L., House
+        resourceType: building
+        address: 1001 10th St.
+        city: Woodward
+        county: Woodward
+        state: OKLAHOMA
+        certDate: 1983-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.39332226399995
+        - 36.43681197500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004225.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004225.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004225
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4ccb2ce9-f1d9-4aac-a9e7-f9ed89da3470
+          version: 4
+          score: 35.1
+          distM: 4.9
+          areaM2: 252.5
+          height: 4.910265922546387
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 4.9m
+          centroid: &id009
+          - -99.3934571
+          - 36.4368803
+        topCandidates:
+        - gers: 4ccb2ce9-f1d9-4aac-a9e7-f9ed89da3470
+          version: 4
+          score: 35.1
+          distM: 4.9
+          areaM2: 252.5
+          height: 4.910265922546387
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 59a52c78-4583-4c98-971e-f9d94b782724
+          version: 4
+          score: 17.2
+          distM: 22.8
+          areaM2: 161.8
+          height: 5.892452239990234
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -99.3929714
+          - 36.4366992
+        - gers: eace17f1-e7b1-43d4-ac34-e9f8cbba3296
+          version: 4
+          score: 7.7
+          distM: 32.3
+          areaM2: 11.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3936336
+          - 36.4366241
+        - gers: 42d62920-5df1-4d6e-a1f2-5f4308980e42
+          version: 2
+          score: 6.7
+          distM: 33.3
+          areaM2: 291.6
+          height: 3.86401104927063
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.393768
+          - 36.4368335
+        - gers: 545eff0c-b55f-4142-a7f7-cfdb1ded6bf7
+          version: 4
+          score: 0.0
+          distM: 279.2
+          areaM2: 81.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3924479
+          - 36.4343188
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'front fenestration behind paired columns still weak: four sash windows, double doors, balcony
+          and Palladian gable window barely read; rear L leg dominates'
+        judgeRounds: 2
+  unmatched-88001359:
+    gersId: null
+    nrhpRefs:
+    - '88001359'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Woodward
+    countySlug: woodward
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88001359'
+      name: Woodward Crystal Beach Park
+      city: Woodward
+      county: Woodward
+      address: Jim Ben and Temple Houston Sts.
+      lon: -99.37434891399997
+      lat: 36.425468510666725
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88001359'
+        name: Woodward Crystal Beach Park
+        resourceType: district
+        address: Jim Ben and Temple Houston Sts.
+        city: Woodward
+        county: Woodward
+        state: OKLAHOMA
+        certDate: 1988-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.37434891399997
+        - 36.425468510666725
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001359.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001359.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001359
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
