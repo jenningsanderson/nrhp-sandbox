@@ -1,0 +1,853 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Adair
+countySlug: adair
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -94.777952
+- 35.803847
+- -94.555209
+- 36.04577
+counts:
+  entries: 6
+  finished: 3
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 3
+models:
+  unmatched-04001334:
+    gersId: null
+    nrhpRefs:
+    - '04001334'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Adair
+    countySlug: adair
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '04001334'
+      name: Bushyhead, Rev. Jesse, Grave
+      city: Westville
+      county: Adair
+      address: OK 59
+      lon: -94.58297998599994
+      lat: 36.03577044700006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '04001334'
+        name: Bushyhead, Rev. Jesse, Grave
+        resourceType: site
+        address: OK 59
+        city: Westville
+        county: Adair
+        state: OKLAHOMA
+        certDate: 2004-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -94.58297998599994
+        - 36.03577044700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001334.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001334.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001334
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  9365eae6-8cc7-4a34-8289-4a236cac58fa:
+    gersId: 9365eae6-8cc7-4a34-8289-4a236cac58fa
+    nrhpRefs:
+    - '15000577'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Adair
+    countySlug: adair
+    alsoInCounties: []
+    overture:
+    - gersId: 9365eae6-8cc7-4a34-8289-4a236cac58fa
+      version: 2
+    footprintProblem: too-big
+    modelFile: 15000577/candidate.gltf
+    modelPath: models/oklahoma/adair/15000577/candidate.gltf
+    bytes: 237330
+    sha256: 2315e7c52296e4cf58285e6f8af91285db2d2fb8d957d6878b8655bf2ad9f15a
+    web:
+    - ref: '15000577'
+      name: KCS Railway Depot
+      city: Stilwell
+      county: Adair
+      address: 1 S. US 59
+      lon: -94.62582932
+      lat: 35.81391341
+      gers: 9365eae6-8cc7-4a34-8289-4a236cac58fa
+      eave: 4.0
+      total: 6.6
+    anchor:
+      lon: -94.62582932
+      lat: 35.81391341
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000080000003ae7a7380ea857c04b75012f33e8414004fcbf8f0fa857c08185820827e84140b7088cf50da857c0f240649126e84140ed1eea880da857c06f905a7226e8414053a5773b0ca857c0b1f8f2a732e841401700f4450ca857c06f3777aa32e84140e2e995b20ca857c0c868d3c732e841403ae7a7380ea857c04b75012f33e84140
+      bbox:
+      - -94.6259498
+      - 35.8136733
+      - -94.6257466
+      - 35.814062
+    metadata:
+      nrhp:
+        ref: '15000577'
+        name: KCS Railway Depot
+        resourceType: building
+        address: 1 S. US 59
+        city: Stilwell
+        county: Adair
+        state: OKLAHOMA
+        certDate: 2015-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.62585899999999
+        - 35.81384700000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000577.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000577.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000577
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9365eae6-8cc7-4a34-8289-4a236cac58fa
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 468.3
+          height: 3.063502788543701
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -94.6258477
+          - 35.8138674
+        topCandidates:
+        - gers: 9365eae6-8cc7-4a34-8289-4a236cac58fa
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 468.3
+          height: 3.063502788543701
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: e48422be-bbf6-43e0-8ab4-5dbb79570db7
+          version: 5
+          score: 0.0
+          distM: 305.9
+          areaM2: 184.9
+          height: 2.6044881343841553
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6281377
+          - 35.8116781
+        - gers: 214b6766-6cb6-40cc-b268-878b1d56a782
+          version: 5
+          score: 0.0
+          distM: 248.7
+          areaM2: 420.8
+          height: 2.967945098876953
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6270846
+          - 35.8116828
+        - gers: fdda5396-4f43-4c3e-9166-3b353f11864c
+          version: 5
+          score: 0.0
+          distM: 313.8
+          areaM2: 252.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.6283335
+          - 35.8117169
+        - gers: 40fee678-3e84-4296-a549-9076819dcdcf
+          version: 4
+          score: 0.0
+          distM: 222.5
+          areaM2: 5286.6
+          height: 5.83640193939209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.623683
+          - 35.8118281
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: footprint width includes overhang/platform; projecting bay/visors/vents/parapets now read.
+        judgeRounds: 2
+  unmatched-72001049:
+    gersId: null
+    nrhpRefs:
+    - '72001049'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 121.4m score 0.0'
+    heldRefs: []
+    county: Adair
+    countySlug: adair
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '72001049'
+      name: Golda's Mill
+      city: Stilwell
+      county: Adair
+      address: 12 mi. NW of Stilwell
+      lon: -94.76495225999997
+      lat: 35.85952661300007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '72001049'
+        name: Golda's Mill
+        resourceType: building
+        address: 12 mi. NW of Stilwell
+        city: Stilwell
+        county: Adair
+        state: OKLAHOMA
+        certDate: 1972-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.76495225999997
+        - 35.85952661300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001049.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001049.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001049
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 092a4246-f35e-48b9-9391-92889398fd3d
+          version: 4
+          score: 0.0
+          distM: 121.4
+          areaM2: 188.3
+          height: 4.136018753051758
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7635703
+          - 35.8592308
+        - gers: fc014938-797d-49be-8994-c2e4ee5dca65
+          version: 4
+          score: 0.0
+          distM: 234.1
+          areaM2: 50.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7671212
+          - 35.860773
+        - gers: 42006673-8805-49b5-9a56-37f6bdb98de7
+          version: 4
+          score: 0.0
+          distM: 225.8
+          areaM2: 95.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7668927
+          - 35.8609121
+        - gers: 1e728c3c-6551-4a46-b4a1-5f994ebf7d00
+          version: 4
+          score: 0.0
+          distM: 205.3
+          areaM2: 224.8
+          height: 2.8010380268096924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7664361
+          - 35.8610841
+      review: null
+  7a3e4c02-3651-4807-909e-277477cfda87:
+    gersId: 7a3e4c02-3651-4807-909e-277477cfda87
+    nrhpRefs:
+    - '84002927'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84002927'
+    county: Adair
+    countySlug: adair
+    alsoInCounties: []
+    overture:
+    - gersId: 7a3e4c02-3651-4807-909e-277477cfda87
+      version: 1
+    footprintProblem: none
+    modelFile: 84002927/candidate.gltf
+    modelPath: models/oklahoma/adair/84002927/candidate.gltf
+    bytes: 255805
+    sha256: dca8e3c5bbe3bbecab2c6811688475f692905c9d236106a3cc1ead9371fe2fca
+    web:
+    - ref: '84002927'
+      name: Adair County Courthouse
+      city: Stilwell
+      county: Adair
+      address: Division St.
+      lon: -94.62918156
+      lat: 35.81424867
+      gers: 7a3e4c02-3651-4807-909e-277477cfda87
+      eave: 10.6
+      total: 11.6
+    anchor:
+      lon: -94.62918156
+      lat: 35.81424867
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000004113bc7c46a857c09029c4c837e84140207af76c42a857c0f6f46cb136e84140eaab504942a857c066063b0f38e841401abdbfe641a857c060d339f537e84140cd391d6d41a857c088403f9d3ce84140593e816646a857c0bd9580f33de841405fe4afda46a857c0364e548039e84140c467a15346a857c0a1606b5b39e841404113bc7c46a857c09029c4c837e84140
+      bbox:
+      - -94.6293246
+      - 35.8141691
+      - -94.6289933
+      - 35.8143906
+    metadata:
+      nrhp:
+        ref: '84002927'
+        name: Adair County Courthouse
+        resourceType: building
+        address: Division St.
+        city: Stilwell
+        county: Adair
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.62887564599998
+        - 35.814287458000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002927.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002927.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002927
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7a3e4c02-3651-4807-909e-277477cfda87
+          version: 1
+          score: 53.4
+          distM: 11.6
+          areaM2: 546.4
+          height: null
+          name: Adair County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 11.6m
+          - name-sim 1.00 'Adair County Courthouse'
+          centroid: &id006
+          - -94.6291618
+          - 35.8142814
+        topCandidates:
+        - gers: 7a3e4c02-3651-4807-909e-277477cfda87
+          version: 1
+          score: 53.4
+          distM: 11.6
+          areaM2: 546.4
+          height: null
+          name: Adair County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 7d9e9dd5-ec60-4f65-8d96-2e0ca349c171
+          version: 4
+          score: 39.6
+          distM: 0.4
+          areaM2: 241.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.4m
+          centroid:
+          - -94.6288175
+          - 35.8143248
+        - gers: dc20371f-263d-416c-9a1a-3826c26fa9db
+          version: 1
+          score: 25.0
+          distM: 40.5
+          areaM2: 289.7
+          height: null
+          name: Stilwell
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -94.6288671
+          - 35.8138318
+        - gers: 0962c011-1cf2-4b26-8e6f-434e7cf3ea75
+          version: 2
+          score: 2.2
+          distM: 37.8
+          areaM2: 883.7
+          height: 3.4042768478393555
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6294782
+          - 35.8143384
+        - gers: 214b6766-6cb6-40cc-b268-878b1d56a782
+          version: 5
+          score: 0.0
+          distM: 314.9
+          areaM2: 420.7
+          height: 2.967945098876953
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6270846
+          - 35.8116828
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: front orientation assumed unchanged; glass-brick lights/rosettes/carved panels now present.
+        judgeRounds: 2
+  440a6eed-79a7-4a5d-942e-0110a1e2dbc9:
+    gersId: 440a6eed-79a7-4a5d-942e-0110a1e2dbc9
+    nrhpRefs:
+    - '84002929'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Adair
+    countySlug: adair
+    alsoInCounties: []
+    overture:
+    - gersId: 440a6eed-79a7-4a5d-942e-0110a1e2dbc9
+      version: 2
+    footprintProblem: none
+    modelFile: 84002929/candidate.gltf
+    modelPath: models/oklahoma/adair/84002929/candidate.gltf
+    bytes: 156556
+    sha256: 7670680e598911d7be8841f587ef2004f0f9dc883d901f1b9ace31a5773f3e0c
+    web:
+    - ref: '84002929'
+      name: Buffington Hotel
+      city: Westville
+      county: Adair
+      address: Main St.
+      lon: -94.56833904
+      lat: 35.99367476
+      gers: 440a6eed-79a7-4a5d-942e-0110a1e2dbc9
+      eave: 7.8
+      total: 8.7
+    anchor:
+      lon: -94.56833904
+      lat: 35.99367476
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000051f1248e61a457c07bffd59931ff41404546072461a457c0fafe17192eff4140898c58d55ca457c02f54596f2fff41405f97e13f5da457c0b05417f032ff414051f1248e61a457c07bffd59931ff4140
+      bbox:
+      - -94.5684543
+      - 35.9935943
+      - -94.5681661
+      - 35.993742
+    metadata:
+      nrhp:
+        ref: '84002929'
+        name: Buffington Hotel
+        resourceType: building
+        address: Main St.
+        city: Westville
+        county: Adair
+        state: OKLAHOMA
+        certDate: 1984-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.56832490199997
+        - 35.99354705500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002929.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002929.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002929
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 440a6eed-79a7-4a5d-942e-0110a1e2dbc9
+          version: 2
+          score: 58.1
+          distM: 6.9
+          areaM2: 290.0
+          height: 4.988888740539551
+          name: Buffington Hotel
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 6.9m
+          - name-sim 1.00 'Buffington Hotel'
+          centroid: &id009
+          - -94.5683102
+          - 35.9936681
+        topCandidates:
+        - gers: 440a6eed-79a7-4a5d-942e-0110a1e2dbc9
+          version: 2
+          score: 58.1
+          distM: 6.9
+          areaM2: 290.0
+          height: 4.988888740539551
+          name: Buffington Hotel
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: f16ac188-7fc3-4677-b4d4-816cdf5730fc
+          version: 2
+          score: 25.0
+          distM: 159.5
+          areaM2: 605.7
+          height: 4.205761909484863
+          name: Westville
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -94.5685782
+          - 35.9919964
+        - gers: b3148f18-e213-4f60-8937-f6e7c4168ac2
+          version: 4
+          score: 23.5
+          distM: 16.5
+          areaM2: 464.2
+          height: 3.949063777923584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.5m
+          centroid:
+          - -94.5682231
+          - 35.9933302
+        - gers: 12eec4e0-3ec1-4953-a86d-9736c2617c85
+          version: 4
+          score: 0.0
+          distM: 266.5
+          areaM2: 77.0
+          height: 1.6320542097091675
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5684671
+          - 35.9910685
+        - gers: 4707026e-ae67-45f0-b26b-a5b5e29993b0
+          version: 4
+          score: 0.0
+          distM: 288.8
+          areaM2: 137.8
+          height: 2.896972179412842
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.569615
+          - 35.9910768
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: cutaway SE corner plate glass and corbelled corner pilaster/arcading simplified; north block correctly
+          excluded.
+        judgeRounds: 1
+  b3148f18-e213-4f60-8937-f6e7c4168ac2:
+    gersId: b3148f18-e213-4f60-8937-f6e7c4168ac2
+    nrhpRefs:
+    - '84002934'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Adair
+    countySlug: adair
+    alsoInCounties: []
+    overture:
+    - gersId: b3148f18-e213-4f60-8937-f6e7c4168ac2
+      version: 4
+    footprintProblem: none
+    modelFile: 84002934/candidate.gltf
+    modelPath: models/oklahoma/adair/84002934/candidate.gltf
+    bytes: 353301
+    sha256: 4de1fff1481d899e922259cc0720b88bdef1d8a8f5010d4c2a7747603dd7fdfc
+    web:
+    - ref: '84002934'
+      name: Opera Block
+      city: Westville
+      county: Adair
+      address: Main St.
+      lon: -94.56819038
+      lat: 35.99331898
+      gers: b3148f18-e213-4f60-8937-f6e7c4168ac2
+      eave: 8.2
+      total: 9.4
+    anchor:
+      lon: -94.56819038
+      lat: 35.99331898
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a8ab3b165ba457c0353c629923ff41400167ce9f5ba457c062388da328ff4140cffe9b7260a457c06fa4c74a27ff4140764309e95fa457c042a89c4022ff4140a8ab3b165ba457c0353c629923ff4140
+      bbox:
+      - -94.5683867
+      - 35.9932328
+      - -94.5680595
+      - 35.9934277
+    metadata:
+      nrhp:
+        ref: '84002934'
+        name: Opera Block
+        resourceType: building
+        address: Main St.
+        city: Westville
+        county: Adair
+        state: OKLAHOMA
+        certDate: 1984-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.56820864299999
+        - 35.99327812100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002934.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002934.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002934
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b3148f18-e213-4f60-8937-f6e7c4168ac2
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 464.2
+          height: 3.949063777923584
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -94.5682231
+          - 35.9933302
+        topCandidates:
+        - gers: b3148f18-e213-4f60-8937-f6e7c4168ac2
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 464.2
+          height: 3.949063777923584
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: f16ac188-7fc3-4677-b4d4-816cdf5730fc
+          version: 2
+          score: 25.0
+          distM: 130.9
+          areaM2: 605.7
+          height: 4.205761909484863
+          name: Westville
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -94.5685782
+          - 35.9919964
+        - gers: c62218cf-a81f-4f47-91a7-3ced30d34ec6
+          version: 2
+          score: 19.4
+          distM: 20.6
+          areaM2: 1875.8
+          height: 2.7548844814300537
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -94.5681822
+          - 35.9928353
+        - gers: e4ea542a-a46e-499e-b9cf-3ef27bca059c
+          version: 2
+          score: 10.3
+          distM: 29.7
+          areaM2: 3320.6
+          height: 3.7995359897613525
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5676132
+          - 35.9930485
+        - gers: 440a6eed-79a7-4a5d-942e-0110a1e2dbc9
+          version: 2
+          score: 2.0
+          distM: 38.0
+          areaM2: 290.0
+          height: 4.988888740539551
+          name: Buffington Hotel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5683102
+          - 35.9936681
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: five-bay pilaster front/blind arcading/storefronts now read; orientation reconciled from photos.
+        judgeRounds: 2
