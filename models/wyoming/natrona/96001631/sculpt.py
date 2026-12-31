@@ -281,6 +281,7 @@ def build5():
 SPEC5=ModelSpec(REF,NAME,GERS,[0.46,0.215,0.15,1],[0.25,0.19,0.17,1],[0.13,0.18,0.28,1],TEXTURE,EAVE,21.9,
  "Stage-5 fix: red/charcoal brick texture with white factor (washout fixed), marble entry, corbels/balconets/rose tracery, NW block removed; footprint too-big.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC5,build5().B.g,HERE,"candidate",stage=5,
         wall_color_from_stage=5,wall_color=[1,1,1,1],

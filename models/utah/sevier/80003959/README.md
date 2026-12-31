@@ -49,7 +49,7 @@ quality:
   note: ship everything, quality noted; iterate up to 10 while improving
 held_reason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
   iteration continues; identity assumptive/provisional — see README match decision
-footprint_problem: merged
+footprint_problem: unsure-match
 ---
 
 # 80003959 — Elsinore Sugar Factory
