@@ -1,0 +1,5095 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Washington
+countySlug: washington
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -117.007111
+- 44.185363
+- -116.662238
+- 44.603622
+counts:
+  entries: 31
+  finished: 5
+  held: 23
+  queued: 0
+  unmatched: 3
+  publishableRefs: 5
+models:
+  unmatched-02000013:
+    gersId: null
+    nrhpRefs:
+    - '02000013'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 436.0m score 0.0'
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02000013'
+      name: Edwards--Gillette Barn
+      city: Cambridge
+      county: Washington
+      address: 3059 Rush Creek Rd.
+      lon: -116.70251497599997
+      lat: 44.59362176900004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02000013'
+        name: Edwards--Gillette Barn
+        resourceType: building
+        address: 3059 Rush Creek Rd.
+        city: Cambridge
+        county: Washington
+        state: IDAHO
+        certDate: 2002-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.70251497599997
+        - 44.59362176900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000013.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000013.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000013
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: a53a9d3c-a548-4866-bcf5-6663abafcea0
+          version: 4
+          score: 0.0
+          distM: 436.0
+          areaM2: 369.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.7012602
+          - 44.5896387
+        - gers: 0823dbd2-43dc-4f85-8d13-04a1ace99d9e
+          version: 4
+          score: 0.0
+          distM: 109.7
+          areaM2: 160.6
+          height: 3.3199663162231445
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.7013899
+          - 44.5943864
+        - gers: 67517f85-6282-4112-81aa-21eb7004434e
+          version: 4
+          score: 0.0
+          distM: 122.8
+          areaM2: 51.8
+          height: 4.505190372467041
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.7018845
+          - 44.5946825
+        - gers: 76df93fa-99aa-47ee-a959-77a562d2ccf4
+          version: 4
+          score: 0.0
+          distM: 169.6
+          areaM2: 505.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.7017782
+          - 44.5952299
+        - gers: 15656afa-73c8-47e8-9a2d-284016fa9b25
+          version: 4
+          score: 0.0
+          distM: 241.2
+          areaM2: 136.8
+          height: 5.669642925262451
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.7008435
+          - 44.5955355
+      review: null
+  43fdad7d-5989-4e0a-a810-ae71b4017cf7:
+    gersId: 43fdad7d-5989-4e0a-a810-ae71b4017cf7
+    nrhpRefs:
+    - 03001369
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 03001369
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 43fdad7d-5989-4e0a-a810-ae71b4017cf7
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 03001369/candidate.gltf
+    modelPath: models/idaho/washington/03001369/candidate.gltf
+    bytes: 264196
+    sha256: 39b7e53429eb7d22796181fd105c01aa04e27e3aa2f3e179a46273ca0804258c
+    web:
+    - ref: 03001369
+      name: Wilson House
+      city: Cambridge
+      county: Washington
+      address: 75 N 5th St.
+      lon: -116.68167094285715
+      lat: 44.575884200000004
+      gers: 43fdad7d-5989-4e0a-a810-ae71b4017cf7
+      eave: 3.9
+      total: 7.0
+    anchor:
+      lon: -116.68167094285715
+      lat: 44.575884200000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000080000001fc1e84da02b5dc0dd7bb8e4b84946403673486aa12b5dc06de0b31ab7494640d7677341a22b5dc050cd40c0b5494640496ea873a02b5dc03fb03e79b34946401419671d9f2b5dc0a39d899fb5494640e4045c46a02b5dc019e25817b749464061b312a99f2b5dc01924d813b84946401fc1e84da02b5dc0dd7bb8e4b8494640
+      bbox:
+      - -116.6817783
+      - 44.5757896
+      - -116.6815866
+      - 44.575955
+    metadata:
+      nrhp:
+        ref: 03001369
+        name: Wilson House
+        resourceType: building
+        address: 75 N 5th St.
+        city: Cambridge
+        county: Washington
+        state: IDAHO
+        certDate: 2004-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.68158432699994
+        - 44.57575839800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001369.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001369.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001369
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 43fdad7d-5989-4e0a-a810-ae71b4017cf7
+          version: 1
+          score: 32.7
+          distM: 7.3
+          areaM2: 131.7
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 7.3m
+          centroid: &id003
+          - -116.681679
+          - 44.5758671
+        topCandidates:
+        - gers: 43fdad7d-5989-4e0a-a810-ae71b4017cf7
+          version: 1
+          score: 32.7
+          distM: 7.3
+          areaM2: 131.7
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 506b99a5-1704-45b1-9f2f-db7ab24e4daa
+          version: 2
+          score: 19.3
+          distM: 20.7
+          areaM2: 262.9
+          height: 4.803584098815918
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.7m
+          centroid:
+          - -116.681968
+          - 44.5757923
+        - gers: 10daa948-5f9a-43ee-905b-bf72923e4cf6
+          version: 2
+          score: 11.1
+          distM: 28.9
+          areaM2: 186.4
+          height: 3.372978448867798
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.6814143
+          - 44.5754474
+        - gers: eccdb423-df9d-4c37-8e99-2cea7d72f20e
+          version: 2
+          score: 7.9
+          distM: 32.1
+          areaM2: 105.6
+          height: 4.840909004211426
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.6811153
+          - 44.5756662
+        - gers: b437d2a3-fd06-4338-83f2-ae8ed41ec29b
+          version: 2
+          score: 0.0
+          distM: 465.9
+          areaM2: 251.6
+          height: 6.072492599487305
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.679142
+          - 44.5718088
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.5
+        - 2.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: Side windows are oversized black slabs in invented grids; dormers float tiny on roof and beige
+          wall/chimneys undocumented
+        judgeRounds: 1
+  d9498594-8be2-4d21-bfe3-7dfddb67e16a:
+    gersId: d9498594-8be2-4d21-bfe3-7dfddb67e16a
+    nrhpRefs:
+    - '07000006'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '07000006'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: d9498594-8be2-4d21-bfe3-7dfddb67e16a
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 07000006/candidate.gltf
+    modelPath: models/idaho/washington/07000006/candidate.gltf
+    bytes: 529945
+    sha256: bb63a2d9f32156ac949893ce80dff3909c5c0e9dc04d68bcdff8071cc755e4ed
+    web:
+    - ref: '07000006'
+      name: Weiser Oregon Short Line Railroad Depot
+      city: Weiser
+      county: Washington
+      address: One State St.
+      lon: -116.97205338333333
+      lat: 44.24582216666667
+      gers: d9498594-8be2-4d21-bfe3-7dfddb67e16a
+      eave: 4.8
+      total: 8.6
+    anchor:
+      lon: -116.97205338333333
+      lat: 44.24582216666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000055e30055373e5dc0ff4f0f1b761f464073ce99fe363e5dc099b27856771f46403815a930363e5dc05e6cb5e2761f46409dac0782363e5dc0650113b8751f4640514942c7333e5dc077442a31741f4640ecb1e375333e5dc071afcc5b751f464045590927333e5dc0a005572f751f4640d4ba6823323e5dc057ebc4e5781f4640c0ad60c0373e5dc0e4993c0a7c1f464066ec95c3383e5dc02eb4ce53781f4640e9297288383e5dc0ecc44032781f464001df6dde383e5dc05262d7f6761f464055e30055373e5dc0ff4f0f1b761f4640
+      bbox:
+      - -116.972221
+      - 44.2457334
+      - -116.9718102
+      - 44.2459729
+    metadata:
+      nrhp:
+        ref: '07000006'
+        name: Weiser Oregon Short Line Railroad Depot
+        resourceType: building
+        address: One State St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 2007-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97211834699999
+        - 44.24568786000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000006.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000006.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000006
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d9498594-8be2-4d21-bfe3-7dfddb67e16a
+          version: 1
+          score: 29.3
+          distM: 10.7
+          areaM2: 490.5
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 10.7m
+          centroid: &id006
+          - -116.97202
+          - 44.2458535
+        topCandidates:
+        - gers: 4d78a3b0-ea99-4044-b0ee-5ba98f789a6d
+          version: 1
+          score: 34.1
+          distM: 5.9
+          areaM2: 54.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.9m
+          centroid:
+          - -116.9722468
+          - 44.2456833
+        - gers: d9498594-8be2-4d21-bfe3-7dfddb67e16a
+          version: 1
+          score: 29.3
+          distM: 10.7
+          areaM2: 490.5
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 110f4c17-415a-4859-92fb-4469e047b343
+          version: 2
+          score: 26.6
+          distM: 13.4
+          areaM2: 511.4
+          height: 4.4311699867248535
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.4m
+          centroid:
+          - -116.9724626
+          - 44.2457866
+        - gers: a355042d-ca8c-4c67-b754-4202e5591942
+          version: 2
+          score: 17.8
+          distM: 22.2
+          areaM2: 208.0
+          height: 3.7727761268615723
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -116.9724971
+          - 44.2455806
+        - gers: 0924817c-ceba-43cd-b033-ca1d28724d33
+          version: 1
+          score: 1.9
+          distM: 38.1
+          areaM2: 167.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9722145
+          - 44.2452887
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Narrowed canopy/platform, panel freight doors and slimmed tower bay improve low flared-hip depot
+          and dense sash grid removed; openings still irregular black slabs, bay windows/quoins/belt courses read only as
+          pale dashes
+        judgeRounds: 2
+  290f27d9-3a1b-49f7-8159-a27cf5ab0c3d:
+    gersId: 290f27d9-3a1b-49f7-8159-a27cf5ab0c3d
+    nrhpRefs:
+    - '100000958'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100000958'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 290f27d9-3a1b-49f7-8159-a27cf5ab0c3d
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 100000958/candidate.gltf
+    modelPath: models/idaho/washington/100000958/candidate.gltf
+    bytes: 403981
+    sha256: 2171e6494d3b8f5956e3947f20925fbc5d8360df89c6e778fab24b5b5f8fa371
+    web:
+    - ref: '100000958'
+      name: Institute Canal Company Pump House
+      city: Weiser
+      county: Washington
+      address: S. end of Fairview St. at the Galloway Canal
+      lon: -116.96999285000001
+      lat: 44.256630225
+      gers: 290f27d9-3a1b-49f7-8159-a27cf5ab0c3d
+      eave: 3.6
+      total: 6.2
+    anchor:
+      lon: -116.96999285000001
+      lat: 44.256630225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e9706369163e5dc031a9eb9ada204640cb29a677163e5dc003e9071ad8204640629c6450123e5dc04a8160e9d720464080e32142123e5dc00d011b6bda204640e9706369163e5dc031a9eb9ada204640
+      bbox:
+      - -116.9701213
+      - 44.2565891
+      - -116.9698644
+      - 44.2566713
+    metadata:
+      nrhp:
+        ref: '100000958'
+        name: Institute Canal Company Pump House
+        resourceType: building
+        address: S. end of Fairview St. at the Galloway Canal
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 2017-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96984822899998
+        - 44.256651702000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000958.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000958.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000958
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 290f27d9-3a1b-49f7-8159-a27cf5ab0c3d
+          version: 2
+          score: 38.7
+          distM: 1.3
+          areaM2: 171.0
+          height: 3.394294261932373
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 1.3m
+          centroid: &id009
+          - -116.9699928
+          - 44.2566302
+        topCandidates:
+        - gers: 290f27d9-3a1b-49f7-8159-a27cf5ab0c3d
+          version: 2
+          score: 38.7
+          distM: 1.3
+          areaM2: 171.0
+          height: 3.394294261932373
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 117f87eb-a613-4b11-8fe8-d14e3e994ef0
+          version: 2
+          score: 18.9
+          distM: 21.1
+          areaM2: 341.9
+          height: 3.0520832538604736
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.1m
+          centroid:
+          - -116.9695291
+          - 44.2568738
+        - gers: adce4ce4-4516-4309-854c-32bb7b6cc3a2
+          version: 2
+          score: 12.3
+          distM: 27.7
+          areaM2: 158.2
+          height: 3.1528916358947754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9699462
+          - 44.2563576
+        - gers: 9ac00c1f-2eec-460f-9e18-258d74d06514
+          version: 1
+          score: 0.0
+          distM: 446.4
+          areaM2: 32.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9707018
+          - 44.2526299
+        - gers: 71f5e6cc-a5ab-4aea-a77d-970cf9ccdf97
+          version: 1
+          score: 0.0
+          distM: 476.4
+          areaM2: 188.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9724126
+          - 44.2526387
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: South paired windows and east door now read; north brackets are dots, pipe arches weak and roof
+          too light vs asphalt shingles
+        judgeRounds: 1
+  4a92ee47-efa4-45d6-aaa7-d72de1bf9233:
+    gersId: 4a92ee47-efa4-45d6-aaa7-d72de1bf9233
+    nrhpRefs:
+    - '100011321'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 4a92ee47-efa4-45d6-aaa7-d72de1bf9233
+      version: 2
+    footprintProblem: none
+    modelFile: 100011321/candidate.gltf
+    modelPath: models/idaho/washington/100011321/candidate.gltf
+    bytes: 992057
+    sha256: 0764c97a726532fa509903dbc3546891cb3d4a957b0aba3cba8c590b5a4cb164
+    web:
+    - ref: '100011321'
+      name: Sunnyside School
+      city: Weiser
+      county: Washington
+      address: 446 US-95
+      lon: -116.938765025
+      lat: 44.21649515
+      gers: 4a92ee47-efa4-45d6-aaa7-d72de1bf9233
+      eave: 6.4
+      total: 12.2
+    anchor:
+      lon: -116.938765025
+      lat: 44.21649515
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b4a5587f153c5dc0a6a43d14bb1b4640598231c7173c5dc0b9d3e7b4b81b4640a88aa9f4133c5dc07659a725b11b4640384e65ac113c5dc0632afd84b31b4640b4a5587f153c5dc0a6a43d14bb1b4640
+      bbox:
+      - -116.9389513
+      - 44.2163436
+      - -116.9385787
+      - 44.2166467
+    metadata:
+      nrhp:
+        ref: '100011321'
+        name: Sunnyside School
+        resourceType: building
+        address: 446 US-95
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 2025-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -116.93874775966664
+        - 44.21663227233338
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011321.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011321.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011321
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4a92ee47-efa4-45d6-aaa7-d72de1bf9233
+          version: 2
+          score: 66.8
+          distM: 3.2
+          areaM2: 432.3
+          height: 4.649118900299072
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 3.2m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id012
+          - -116.938765
+          - 44.2164951
+        topCandidates:
+        - gers: 4a92ee47-efa4-45d6-aaa7-d72de1bf9233
+          version: 2
+          score: 66.8
+          distM: 3.2
+          areaM2: 432.3
+          height: 4.649118900299072
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 607cc1be-3b0c-4427-b2aa-e0c4fea3fffa
+          version: 1
+          score: 39.0
+          distM: 31.0
+          areaM2: 18.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.9383497
+          - 44.2165184
+        - gers: f3f11d21-1e44-42ba-9e91-72869c085878
+          version: 1
+          score: 0.0
+          distM: 490.6
+          areaM2: 376.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9418625
+          - 44.2126403
+        - gers: 8b7f8e15-e460-420e-8b20-f1f2c841de49
+          version: 1
+          score: 0.0
+          distM: 502.3
+          areaM2: 25.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9420694
+          - 44.2127353
+        - gers: bff8814d-2780-4ddf-8c65-2f8b4d306501
+          version: 1
+          score: 0.0
+          distM: 470.0
+          areaM2: 265.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9422797
+          - 44.2131033
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Projecting wings, pediment portico, stairs and cupola now read; rear tall-window grid invented
+          and total height excessive
+        judgeRounds: 1
+  70735665-9cfd-4707-9dc4-4a3a86fb1690:
+    gersId: 70735665-9cfd-4707-9dc4-4a3a86fb1690
+    nrhpRefs:
+    - '76000683'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76000683'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 70735665-9cfd-4707-9dc4-4a3a86fb1690
+      version: 3
+    footprintProblem: one-of-several
+    modelFile: 76000683/candidate.gltf
+    modelPath: models/idaho/washington/76000683/candidate.gltf
+    bytes: 716826
+    sha256: 9fab708a5a7b6bf0f81bcbcd4447de93791e522e0e3e53e586c25884a455855d
+    web:
+    - ref: '76000683'
+      name: Knights of Pythias Lodge Hall
+      city: Weiser
+      county: Washington
+      address: 30 E. Idaho St.
+      lon: -116.9692013
+      lat: 44.2464199
+      gers: 70735665-9cfd-4707-9dc4-4a3a86fb1690
+      eave: 9.2
+      total: 11.4
+    anchor:
+      lon: -116.9692013
+      lat: 44.2464199
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000003288b432063e5dc021f5e857841f4640e624ef77033e5dc09ad8d7158e1f46409cd61297083e5dc045a0fa07911f4640e839d8510b3e5dc0cdbc0b4a871f46403288b432063e5dc021f5e857841f4640
+      bbox:
+      - -116.9694409
+      - 44.2462263
+      - -116.9689617
+      - 44.2466135
+    metadata:
+      nrhp:
+        ref: '76000683'
+        name: Knights of Pythias Lodge Hall
+        resourceType: building
+        address: 30 E. Idaho St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1976-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96906198299996
+        - 44.24629028800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000683.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000683.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000683
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 70735665-9cfd-4707-9dc4-4a3a86fb1690
+          version: 3
+          score: 37.7
+          distM: 2.3
+          areaM2: 951.2
+          height: 5.210860729217529
+          name: Zions Bank
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 2.3m
+          centroid: &id015
+          - -116.9692013
+          - 44.2464199
+        topCandidates:
+        - gers: 70735665-9cfd-4707-9dc4-4a3a86fb1690
+          version: 3
+          score: 37.7
+          distM: 2.3
+          areaM2: 951.2
+          height: 5.210860729217529
+          name: Zions Bank
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 2ab4dbcf-9281-4bf4-8161-91c069f583e2
+          version: 1
+          score: 9.8
+          distM: 30.2
+          areaM2: 199.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9694035
+          - 44.2460008
+        - gers: d26b3de0-1c32-42b0-9f20-48c6e7d219c1
+          version: 1
+          score: 8.1
+          distM: 31.9
+          areaM2: 642.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9686635
+          - 44.2465747
+        - gers: a632e614-2192-4539-930a-8a337821a569
+          version: 1
+          score: 7.1
+          distM: 32.9
+          areaM2: 166.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.969288
+          - 44.2459567
+        - gers: a8cba1b6-e06b-448e-8730-bf42b8fcc86c
+          version: 1
+          score: 5.8
+          distM: 34.2
+          areaM2: 289.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9695359
+          - 44.2460348
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Crenellations invented around all sides and long walls blank; castle facade compressed, height
+          excessive for two stories
+        judgeRounds: 1
+  2613f9ae-e78c-4864-93b7-93bc52115ee4:
+    gersId: 2613f9ae-e78c-4864-93b7-93bc52115ee4
+    nrhpRefs:
+    - '77000470'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '77000470'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 2613f9ae-e78c-4864-93b7-93bc52115ee4
+      version: 2
+    footprintProblem: none
+    modelFile: 77000470/candidate.gltf
+    modelPath: models/idaho/washington/77000470/candidate.gltf
+    bytes: 276329
+    sha256: 9c57183d23e0ad633d3a8f2fbdc1d68a47307d9fe8f956edfdc99bb45417cc1d
+    web:
+    - ref: '77000470'
+      name: Baptist Church
+      city: Weiser
+      county: Washington
+      address: E. Main and 8th Sts.
+      lon: -116.9561468
+      lat: 44.245945750000004
+      gers: 2613f9ae-e78c-4864-93b7-93bc52115ee4
+      eave: 4.6
+      total: 13.5
+    anchor:
+      lon: -116.9561468
+      lat: 44.245945750000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e73fff98313d5dc06d63a2f77c1f4640337beaa2323d5dc02ba226fa7c1f46401c391ca7323d5dc063997e89781f4640db7dd81c313d5dc0109b2386781f46407c5e961b313d5dc0cea55df1791f4640dbf3a1b0303d5dc039e686f0791f46405255b2ad303d5dc0900b73277d1f4640e73fff98313d5dc0ba8a20297d1f4640e73fff98313d5dc06d63a2f77c1f4640
+      bbox:
+      - -116.9562166
+      - 44.2458656
+      - -116.9560961
+      - 44.2460071
+    metadata:
+      nrhp:
+        ref: '77000470'
+        name: Baptist Church
+        resourceType: building
+        address: E. Main and 8th Sts.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1977-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.95603634999998
+        - 44.24588086500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000470.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000470.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000470
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2613f9ae-e78c-4864-93b7-93bc52115ee4
+          version: 2
+          score: 34.3
+          distM: 5.7
+          areaM2: 135.9
+          height: 3.3162145614624023
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 5.7m
+          centroid: &id018
+          - -116.956159
+          - 44.2459383
+        topCandidates:
+        - gers: 2613f9ae-e78c-4864-93b7-93bc52115ee4
+          version: 2
+          score: 34.3
+          distM: 5.7
+          areaM2: 135.9
+          height: 3.3162145614624023
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 31fce6f3-bb4b-489a-a1db-a69002a374be
+          version: 1
+          score: 22.4
+          distM: 17.6
+          areaM2: 70.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.6m
+          centroid:
+          - -116.9560846
+          - 44.2461183
+        - gers: d9f0184a-1e81-4b56-8255-da5f99fe681f
+          version: 2
+          score: 20.7
+          distM: 19.3
+          areaM2: 106.1
+          height: 3.5066137313842773
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.3m
+          centroid:
+          - -116.9563259
+          - 44.2459117
+        - gers: 4cc060fb-ff15-45c8-bcec-5ab7685732b4
+          version: 2
+          score: 11.6
+          distM: 28.4
+          areaM2: 210.8
+          height: 3.420248031616211
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9556243
+          - 44.2459578
+        - gers: a0fbd6f0-2d5c-4ef3-817a-87fbf7b062fb
+          version: 1
+          score: 9.7
+          distM: 30.3
+          areaM2: 128.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.956482
+          - 44.2458887
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 4.0
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Steeple still squat with belfry openings and sunburst gable missing; nave sash rhythm improved
+        judgeRounds: 1
+  7f6aeaa8-910c-40ff-827d-11bd36cbc433:
+    gersId: 7f6aeaa8-910c-40ff-827d-11bd36cbc433
+    nrhpRefs:
+    - '78001104'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001104'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 7f6aeaa8-910c-40ff-827d-11bd36cbc433
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 78001104/candidate.gltf
+    modelPath: models/idaho/washington/78001104/candidate.gltf
+    bytes: 353428
+    sha256: 33a8a773e55e5e7064007d0b87898d8f3b550c391a503aff3916fc2762e5f84e
+    web:
+    - ref: '78001104'
+      name: Drake, Col. C. F., House
+      city: Weiser
+      county: Washington
+      address: 516 E. Main St.
+      lon: -116.9604222375
+      lat: 44.246623712499996
+      gers: 7f6aeaa8-910c-40ff-827d-11bd36cbc433
+      eave: 6.4
+      total: 11.2
+    anchor:
+      lon: -116.9604222375
+      lat: 44.246623712499996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000017612fb9763d5dc0bdf039668f1f464082a158b8763d5dc0aa7f10c9901f4640b741edb7763d5dc0c7365fdb911f4640ede181b7763d5dc097f441e0921f4640b79a75c6773d5dc02cb418e1921f464081fae0c6773d5dc05cf635dc911f46407b7c8c03793d5dc0f1b50cdd911f4640da9bce04793d5dc0e66fe7678f1f464017612fb9763d5dc0bdf039668f1f4640
+      bbox:
+      - -116.9605114
+      - 44.2465637
+      - -116.9603709
+      - 44.2466699
+    metadata:
+      nrhp:
+        ref: '78001104'
+        name: Drake, Col. C. F., House
+        resourceType: building
+        address: 516 E. Main St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1978-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96029419999996
+        - 44.24678275000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001104.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001104.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001104
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7f6aeaa8-910c-40ff-827d-11bd36cbc433
+          version: 1
+          score: 26.1
+          distM: 13.9
+          areaM2: 110.3
+          height: null
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          evidence: &id020
+          - dist 13.9m
+          centroid: &id021
+          - -116.9604351
+          - 44.2466098
+        topCandidates:
+        - gers: 7f6aeaa8-910c-40ff-827d-11bd36cbc433
+          version: 1
+          score: 26.1
+          distM: 13.9
+          areaM2: 110.3
+          height: null
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: f791f9b5-b464-4cc2-8980-e373d097d0cf
+          version: 1
+          score: 16.6
+          distM: 23.4
+          areaM2: 108.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.4m
+          centroid:
+          - -116.9601405
+          - 44.2470374
+        - gers: e4d0eb8e-c5b5-4570-ab1b-056335a38b2e
+          version: 2
+          score: 15.5
+          distM: 24.5
+          areaM2: 206.7
+          height: 3.305725574493408
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -116.9604422
+          - 44.2470944
+        - gers: 0637d6eb-e7e4-4dcd-bd23-7c5f88728f40
+          version: 2
+          score: 12.0
+          distM: 28.0
+          areaM2: 141.5
+          height: 4.519187927246094
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9599333
+          - 44.2465804
+        - gers: 240f609f-a6e7-4910-aa51-b578e57159ff
+          version: 2
+          score: 10.1
+          distM: 29.9
+          areaM2: 201.4
+          height: 3.4080188274383545
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9606764
+          - 44.246547
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Centered tower cone squat, curving wrap porch reads as boxes, beige wall and invented rear grid
+        judgeRounds: 1
+  e2826556-24bf-49de-b56b-39843b264557:
+    gersId: e2826556-24bf-49de-b56b-39843b264557
+    nrhpRefs:
+    - '78001105'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001105'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: e2826556-24bf-49de-b56b-39843b264557
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 78001105/candidate.gltf
+    modelPath: models/idaho/washington/78001105/candidate.gltf
+    bytes: 630762
+    sha256: 1904c5d6f4f93ee63559146a8ccc276444c9b4f8f69dc4d5263d4f34782bcb52
+    web:
+    - ref: '78001105'
+      name: Galloway, Thomas C., House
+      city: Weiser
+      county: Washington
+      address: 1120 E. 2nd St.
+      lon: -116.96661615
+      lat: 44.252706475
+      gers: e2826556-24bf-49de-b56b-39843b264557
+      eave: 6.6
+      total: 11.4
+    anchor:
+      lon: -116.96661615
+      lat: 44.252706475
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000041367f02de3d5dc025d0bb0c5a204640ac76a801de3d5dc04992318859204640a6e4e665de3d5dc0b4d25a8759204640be26b561de3d5dc00ac9b8985520464001254fa3da3d5dc0458545a0552046401f8315a7da3d5dc0f08ee78e59204640f428a61cdd3d5dc07311df8959204640bf88111ddd3d5dc04f4f690e5a20464041367f02de3d5dc025d0bb0c5a204640
+      bbox:
+      - -116.9666991
+      - 44.2526122
+      - -116.9664696
+      - 44.2527483
+    metadata:
+      nrhp:
+        ref: '78001105'
+        name: Galloway, Thomas C., House
+        resourceType: building
+        address: 1120 E. 2nd St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1978-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96656594599995
+        - 44.252663847000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001105.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001105.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001105
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e2826556-24bf-49de-b56b-39843b264557
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 249.3
+          height: 7.117753028869629
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id024
+          - -116.9665863
+          - 44.2526747
+        topCandidates:
+        - gers: e2826556-24bf-49de-b56b-39843b264557
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 249.3
+          height: 7.117753028869629
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 73b8ccc4-6f14-424e-a641-7e7b4c0633c9
+          version: 1
+          score: 23.6
+          distM: 16.4
+          areaM2: 67.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.4m
+          centroid:
+          - -116.9663235
+          - 44.2526496
+        - gers: 1b1d8a69-40f6-4001-ba7f-eb38203d7036
+          version: 1
+          score: 1.7
+          distM: 38.3
+          areaM2: 21.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9664335
+          - 44.2530218
+        - gers: d7fa5112-981d-429c-a32e-034013e7e8aa
+          version: 1
+          score: 1.5
+          distM: 38.5
+          areaM2: 62.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9667294
+          - 44.2530333
+        - gers: d0265259-d836-48e8-a166-34d8dbecfa77
+          version: 2
+          score: 0.0
+          distM: 467.5
+          areaM2: 199.9
+          height: 3.306792736053467
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9688236
+          - 44.2486393
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Five-sided dormer and mock-tower bay still do not read; dormer windows float in oversized hip
+          roof
+        judgeRounds: 1
+  a886ddab-200d-414d-961e-5a7d3d401d8f:
+    gersId: a886ddab-200d-414d-961e-5a7d3d401d8f
+    nrhpRefs:
+    - '78001106'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: a886ddab-200d-414d-961e-5a7d3d401d8f
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 78001106/candidate.gltf
+    modelPath: models/idaho/washington/78001106/candidate.gltf
+    bytes: 723912
+    sha256: 9c90bc3a23a158cd5757daaed66a9f1bf1e97e11dd8fc60abf60cc04a8fc5c8c
+    web:
+    - ref: '78001106'
+      name: Haas, Bernard, House
+      city: Weiser
+      county: Washington
+      address: 377 E. Main St.
+      lon: -116.96401976
+      lat: 44.24538086
+      gers: a886ddab-200d-414d-961e-5a7d3d401d8f
+      eave: 6.6
+      total: 10.2
+    anchor:
+      lon: -116.96401976
+      lat: 44.24538086
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000074c300d3b33d5dc01ffc1fbb661f46407539ca66b33d5dc08a3c49ba661f46409eb87768b33d5dc067c8c221651f4640dbc2f352b13d5dc0ea4aba1c651f4640f304c24eb13d5dc0f48aa71e691f46400b613596b03d5dc0ca0bfa1c691f4640ed026f92b03d5dc0e09d7c7a6c1f4640ce3c1460b33d5dc0879a32816c1f464057db0363b33d5dc0d6fb32bd691f464021c5a5cfb33d5dc06bbb09be691f464074c300d3b33d5dc01ffc1fbb661f4640
+      bbox:
+      - -116.9641006
+      - 44.2452732
+      - -116.9639021
+      - 44.2454988
+    metadata:
+      nrhp:
+        ref: '78001106'
+        name: Haas, Bernard, House
+        resourceType: building
+        address: 377 E. Main St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1978-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96392732899994
+        - 44.245343440000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001106.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001106.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001106
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a886ddab-200d-414d-961e-5a7d3d401d8f
+          version: 2
+          score: 38.4
+          distM: 1.6
+          areaM2: 312.9
+          height: 7.923606872558594
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - dist 1.6m
+          centroid: &id027
+          - -116.9640048
+          - 44.2453925
+        topCandidates:
+        - gers: a886ddab-200d-414d-961e-5a7d3d401d8f
+          version: 2
+          score: 38.4
+          distM: 1.6
+          areaM2: 312.9
+          height: 7.923606872558594
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: acc70f18-f5ff-4c7f-81b3-12902c50ff18
+          version: 1
+          score: 19.8
+          distM: 20.2
+          areaM2: 77.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.2m
+          centroid:
+          - -116.9642297
+          - 44.245331
+        - gers: 06ac03b9-8d5f-4ee6-9b26-b87ea4e4baca
+          version: 1
+          score: 19.7
+          distM: 20.3
+          areaM2: 95.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -116.964224
+          - 44.2454451
+        - gers: 6f2efb26-8392-4899-a662-87b1e724dedf
+          version: 1
+          score: 12.2
+          distM: 27.8
+          areaM2: 84.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9643311
+          - 44.2452406
+        - gers: 63fc8ede-b7a3-4548-bf4a-1780f39cfb96
+          version: 1
+          score: 8.4
+          distM: 31.6
+          areaM2: 15.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9639993
+          - 44.2450437
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Enlarged protruding-gable dormers/sash now read with wrap porch, pediments and side bays; sash
+          muntins render as irregular triangles and gable dormers slightly overscaled, no regression vs stage-5
+        judgeRounds: 2
+  4c07eafa-9b66-4b91-967b-ab4d4d70d118:
+    gersId: 4c07eafa-9b66-4b91-967b-ab4d4d70d118
+    nrhpRefs:
+    - '78001107'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 4c07eafa-9b66-4b91-967b-ab4d4d70d118
+      version: 2
+    footprintProblem: none
+    modelFile: 78001107/candidate.gltf
+    modelPath: models/idaho/washington/78001107/candidate.gltf
+    bytes: 609561
+    sha256: 847d337e7f2576180b763f504f4652b589a6f985e6f2929f1cd7c991a2b57dc4
+    web:
+    - ref: '78001107'
+      name: St. Agnes Catholic Church
+      city: Weiser
+      county: Washington
+      address: 204 E. Liberty St.
+      lon: -116.96666091666667
+      lat: 44.24820105
+      gers: 4c07eafa-9b66-4b91-967b-ab4d4d70d118
+      eave: 6.2
+      total: 16.2
+    anchor:
+      lon: -116.96666091666667
+      lat: 44.24820105
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000019000000cf04d4e5de3d5dc0c9772975c91f46407041b62cdf3d5dc0c9772975c91f46407041b62cdf3d5dc006402663c61f4640cf04d4e5de3d5dc006402663c61f4640cf04d4e5de3d5dc00d51853fc31f4640ffb3e6c7df3d5dc00d51853fc31f4640ffb3e6c7df3d5dc0fcebcb88c11f4640ed0676a1de3d5dc0fcebcb88c11f4640ed0676a1de3d5dc0613b736ac21f464041086ddedd3d5dc0613b736ac21f464041086ddedd3d5dc0322da006c21f4640d021156bdd3d5dc0322da006c21f4640d021156bdd3d5dc04ab72572c11f4640dd007d6cdc3d5dc04ab72572c11f4640dd007d6cdc3d5dc0322da006c21f464072361d01dc3d5dc0322da006c21f464072361d01dc3d5dc0613b736ac21f46402ae67ba1db3d5dc0613b736ac21f46402ae67ba1db3d5dc09f268e97c91f4640303086cddb3d5dc09f268e97c91f4640303086cddb3d5dc0c2b4b97bca1f46401db924bdde3d5dc0c2b4b97bca1f46401db924bdde3d5dc09f268e97c91f4640cf04d4e5de3d5dc09f268e97c91f4640cf04d4e5de3d5dc0c9772975c91f4640
+      bbox:
+      - -116.9667835
+      - 44.248091
+      - -116.9665302
+      - 44.2483668
+    metadata:
+      nrhp:
+        ref: '78001107'
+        name: St. Agnes Catholic Church
+        resourceType: building
+        address: 204 E. Liberty St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1978-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96655601599997
+        - 44.24804521100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001107.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001107.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001107
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4c07eafa-9b66-4b91-967b-ab4d4d70d118
+          version: 2
+          score: 58.2
+          distM: 5.4
+          areaM2: 492.0
+          height: 4.487745761871338
+          name: Saint Agnes Catholic Church
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - dist 5.4m
+          - name-sim 0.94 'Saint Agnes Catholic Church'
+          centroid: &id030
+          - -116.9666392
+          - 44.2482307
+        topCandidates:
+        - gers: 4c07eafa-9b66-4b91-967b-ab4d4d70d118
+          version: 2
+          score: 58.2
+          distM: 5.4
+          areaM2: 492.0
+          height: 4.487745761871338
+          name: Saint Agnes Catholic Church
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: f6d0540c-6242-4806-80a1-3a7fb8f34cd8
+          version: 2
+          score: 23.5
+          distM: 16.5
+          areaM2: 274.1
+          height: 3.6232500076293945
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.5m
+          centroid:
+          - -116.966288
+          - 44.248217
+        - gers: a08d9121-13a5-4cda-88d5-7536a654360f
+          version: 2
+          score: 16.0
+          distM: 88.7
+          areaM2: 312.9
+          height: 3.8865675926208496
+          name: St. Luke's Episcopal Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.64 'St. Luke's Episcopal Church'
+          centroid:
+          - -116.9678008
+          - 44.2481449
+        - gers: edd35de6-29bf-41fd-aa66-060a246d92a4
+          version: 1
+          score: 7.6
+          distM: 32.4
+          areaM2: 86.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9663534
+          - 44.2483606
+        - gers: a08973d1-bd52-4e69-919f-9d95f7752379
+          version: 1
+          score: 0.0
+          distM: 484.4
+          areaM2: 257.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9691407
+          - 44.2439894
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: True disc circular window seated on gable wall, enlarged portico and bracketed tower cap now read,
+          side round-arch rhythm complete; disc striped and tower sash sparse/irregular, no regression vs stage-5
+        judgeRounds: 2
+  a08d9121-13a5-4cda-88d5-7536a654360f:
+    gersId: a08d9121-13a5-4cda-88d5-7536a654360f
+    nrhpRefs:
+    - '78001108'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001108'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: a08d9121-13a5-4cda-88d5-7536a654360f
+      version: 2
+    footprintProblem: none
+    modelFile: 78001108/candidate.gltf
+    modelPath: models/idaho/washington/78001108/candidate.gltf
+    bytes: 439373
+    sha256: 31b90a4094e2a329f9ed93b8e8071783c3f9787a46ab23060bd6e51be735090e
+    web:
+    - ref: '78001108'
+      name: St. Luke's Episcopal Church
+      city: Weiser
+      county: Washington
+      address: E. 1st and Liberty Sts.
+      lon: -116.96778345625
+      lat: 44.2481492375
+      gers: a08d9121-13a5-4cda-88d5-7536a654360f
+      eave: 4.8
+      total: 15.7
+    anchor:
+      lon: -116.96778345625
+      lat: 44.2481492375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000009d4022b7f03d5dc0eac2595bc21f4640fc5f64b8f03d5dc04a5b012ac11f464027bad342ee3d5dc0381e2224c11f4640687b4f40ee3d5dc060ab048bc31f46404546ac6aee3d5dc0f56adb8bc31f4640e5266a69ee3d5dc006465ed6c41f4640b6018ef3ed3d5dc0728687d5c41f464057e24bf2ed3d5dc0dc3642f5c51f464032a4d46ff03d5dc059b44afac51f4640f0e25872f03d5dc09c679192c31f464055320054f13d5dc0c6e63e94c31f4640f612be52f13d5dc066aabb0dc51f4640135443d1f23d5dc0b9a81611c51f464090d14bd6f23d5dc0f1434a58c01f4640024bae62f13d5dc09e45ef54c01f46400d6c9560f13d5dc07f82305cc21f46409d4022b7f03d5dc0eac2595bc21f4640
+      bbox:
+      - -116.9679466
+      - 44.248057
+      - -116.9676481
+      - 44.2482293
+    metadata:
+      nrhp:
+        ref: '78001108'
+        name: St. Luke's Episcopal Church
+        resourceType: building
+        address: E. 1st and Liberty Sts.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1978-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96743278699995
+        - 44.24804546400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001108.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001108.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001108
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a08d9121-13a5-4cda-88d5-7536a654360f
+          version: 2
+          score: 45.9
+          distM: 19.1
+          areaM2: 312.9
+          height: 3.8865675926208496
+          name: St. Luke's Episcopal Church
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - dist 19.1m
+          - name-sim 1.00 'St. Luke's Episcopal Church'
+          centroid: &id033
+          - -116.9678008
+          - 44.2481449
+        topCandidates:
+        - gers: a08d9121-13a5-4cda-88d5-7536a654360f
+          version: 2
+          score: 45.9
+          distM: 19.1
+          areaM2: 312.9
+          height: 3.8865675926208496
+          name: St. Luke's Episcopal Church
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 4c07eafa-9b66-4b91-967b-ab4d4d70d118
+          version: 2
+          score: 14.2
+          distM: 52.0
+          areaM2: 492.0
+          height: 4.487745761871338
+          name: Saint Agnes Catholic Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Saint Agnes Catholic Church'
+          centroid:
+          - -116.9666392
+          - 44.2482307
+        - gers: 334233a2-fd8a-4316-b1a7-274c8c6045a8
+          version: 1
+          score: 12.7
+          distM: 131.1
+          areaM2: 465.4
+          height: null
+          name: Two Rivers Medical Clinic
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Two Rivers Medical Clinic'
+          centroid:
+          - -116.9659252
+          - 44.2488087
+        - gers: 0a501ad5-0b12-43e8-83f7-b93773e25c10
+          version: 2
+          score: 10.6
+          distM: 29.4
+          areaM2: 402.9
+          height: 3.9676692485809326
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9672566
+          - 44.2476567
+        - gers: a08973d1-bd52-4e69-919f-9d95f7752379
+          version: 1
+          score: 0.0
+          distM: 459.5
+          areaM2: 257.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9691407
+          - 44.2439894
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Taller open belfry/steep spire, seated triangular window and parish-hall gable/triple lancets
+          now read; bargeboards still weak at most rotations, lancets irregular and rear elevations blank
+        judgeRounds: 2
+  unmatched-79000811:
+    gersId: null
+    nrhpRefs:
+    - '79000811'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79000811'
+      name: Intermountain Institute
+      city: Weiser
+      county: Washington
+      address: Paddock Ave.
+      lon: -116.98115853917562
+      lat: 44.26544676073186
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79000811'
+        name: Intermountain Institute
+        resourceType: district
+        address: Paddock Ave.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1979-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -116.98115853917562
+        - 44.26544676073186
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000811.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000811.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000811
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: c0f18441-e4c7-4721-8d6c-6e431368cee4
+          version: 4
+          score: 45.5
+          distM: 24.5
+          areaM2: 56.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.980983
+          - 44.265221
+        - gers: 69f920ad-f14f-487c-8047-12b35181a972
+          version: 2
+          score: 30.0
+          distM: 225.7
+          areaM2: 624.2
+          height: 7.838294982910156
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.9816297
+          - 44.2632983
+        - gers: 9262a8d5-8eeb-4df2-8c1e-bb83b76c131c
+          version: 1
+          score: 30.0
+          distM: 219.8
+          areaM2: 19.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.9807299
+          - 44.2634564
+        - gers: a3ff3411-4117-4fc2-bc06-4fbcfa938f86
+          version: 1
+          score: 30.0
+          distM: 221.7
+          areaM2: 24.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.9804236
+          - 44.2634755
+        - gers: 4a5b7bcd-cd06-45a4-9727-b9a64c4811bd
+          version: 2
+          score: 30.0
+          distM: 158.1
+          areaM2: 585.0
+          height: 7.713662147521973
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -116.9813277
+          - 44.2638422
+      review: null
+  799e8fae-9f71-45c9-b3d8-05bb3dd426b6:
+    gersId: 799e8fae-9f71-45c9-b3d8-05bb3dd426b6
+    nrhpRefs:
+    - '82000373'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000373'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 799e8fae-9f71-45c9-b3d8-05bb3dd426b6
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 82000373/candidate.gltf
+    modelPath: models/idaho/washington/82000373/candidate.gltf
+    bytes: 485726
+    sha256: a1cab006ef4d0ec49490aa3baedde7769cc2853681b4794cb50985abd3282bf9
+    web:
+    - ref: '82000373'
+      name: Anderson-Elwell House
+      city: Weiser
+      county: Washington
+      address: 547 W. 1st St.
+      lon: -116.971044175
+      lat: 44.247458574999996
+      gers: 799e8fae-9f71-45c9-b3d8-05bb3dd426b6
+      eave: 6.2
+      total: 10.2
+    anchor:
+      lon: -116.971044175
+      lat: 44.247458574999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002efdf098263e5dc00c395be5ae1f4640f859c05f273e5dc0e34f5436ac1f46400bff3394243e5dc08b24308caa1f46407742f9cc233e5dc048cd0d3cad1f46402efdf098263e5dc00c395be5ae1f4640
+      bbox:
+      - -116.9711532
+      - 44.2473922
+      - -116.9709351
+      - 44.2475249
+    metadata:
+      nrhp:
+        ref: '82000373'
+        name: Anderson-Elwell House
+        resourceType: building
+        address: 547 W. 1st St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97094022199997
+        - 44.24732615400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000373.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000373.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000373
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 799e8fae-9f71-45c9-b3d8-05bb3dd426b6
+          version: 1
+          score: 32.0
+          distM: 8.0
+          areaM2: 144.5
+          height: null
+          name: null
+          sources: &id034
+          - OpenStreetMap
+          evidence: &id035
+          - dist 8.0m
+          centroid: &id036
+          - -116.9710442
+          - 44.2474586
+        topCandidates:
+        - gers: 799e8fae-9f71-45c9-b3d8-05bb3dd426b6
+          version: 1
+          score: 32.0
+          distM: 8.0
+          areaM2: 144.5
+          height: null
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: f92dc4b8-9522-44cb-9462-aa715b307b95
+          version: 1
+          score: 31.5
+          distM: 8.5
+          areaM2: 159.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.5m
+          centroid:
+          - -116.9711552
+          - 44.24727
+        - gers: 4023f47e-5d87-4818-99d7-03dc45f5852a
+          version: 2
+          score: 23.9
+          distM: 16.1
+          areaM2: 555.7
+          height: 4.117490768432617
+          name: Weiser Fire Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.1m
+          centroid:
+          - -116.9706562
+          - 44.2471853
+        - gers: 18b3abbd-e2d5-4145-8705-065b94a9447c
+          version: 1
+          score: 12.3
+          distM: 27.7
+          areaM2: 113.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9712993
+          - 44.2474722
+        - gers: 65ed74f8-c8c0-4597-96b1-7b839e1a2e79
+          version: 1
+          score: 2.0
+          distM: 38.0
+          areaM2: 550.0
+          height: null
+          name: US Post Office Weiser Idaho
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9714503
+          - 44.2470075
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Diagonal artifact gone and bow bay/porch read, but rear is a blank brick slab, dormers tiny and
+          next-door match ambiguity remains
+        judgeRounds: 1
+  81bb0cc0-ade4-45f3-ac8e-c449c7e9920c:
+    gersId: 81bb0cc0-ade4-45f3-ac8e-c449c7e9920c
+    nrhpRefs:
+    - '82000374'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000374'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 81bb0cc0-ade4-45f3-ac8e-c449c7e9920c
+      version: 2
+    footprintProblem: too-big
+    modelFile: 82000374/candidate.gltf
+    modelPath: models/idaho/washington/82000374/candidate.gltf
+    bytes: 171405
+    sha256: 18d6fd0451859ee7bd7ed15504be0af1091771e036842b5851fbd0592ac936fa
+    web:
+    - ref: '82000374'
+      name: Butterfield Livestock Company House
+      city: Weiser
+      county: Washington
+      address: N of Weiser on Jenkins Creek Rd.
+      lon: -116.994035238
+      lat: 44.258068575
+      gers: 81bb0cc0-ade4-45f3-ac8e-c449c7e9920c
+      eave: 6.2
+      total: 8.6
+    anchor:
+      lon: -116.994035238
+      lat: 44.258068575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000916bf9379e3f5dc04466d3b606214640916bf9379e3f5dc014e236bf06214640f898fedb9b3f5dc04466d3b606214640519c48d59b3f5dc02afeef880a214640790f86f09e3f5dc04e78ae940a2146406dee9ef29e3f5dc07ebacb8f092146402b9db415a03f5dc07ebacb8f092146402b9db415a03f5dc04466d3b606214640916bf9379e3f5dc04466d3b606214640
+      bbox:
+      - -116.9941458
+      - 44.2580174
+      - -116.9938863
+      - 44.2581354
+    metadata:
+      nrhp:
+        ref: '82000374'
+        name: Butterfield Livestock Company House
+        resourceType: building
+        address: N of Weiser on Jenkins Creek Rd.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.99411069899998
+        - 44.258223558000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000374.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000374.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000374
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 81bb0cc0-ade4-45f3-ac8e-c449c7e9920c
+          version: 2
+          score: 29.9
+          distM: 10.1
+          areaM2: 248.1
+          height: 6.345668792724609
+          name: null
+          sources: &id037
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 10.1m
+          centroid: &id039
+          - -116.9940096
+          - 44.258073
+        topCandidates:
+        - gers: 81bb0cc0-ade4-45f3-ac8e-c449c7e9920c
+          version: 2
+          score: 29.9
+          distM: 10.1
+          areaM2: 248.1
+          height: 6.345668792724609
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: cef913c4-e563-46c5-9f3e-6444d3903611
+          version: 2
+          score: 12.4
+          distM: 27.6
+          areaM2: 108.7
+          height: 3.235360622406006
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9944958
+          - 44.2582454
+        - gers: 78c7bc84-1c7c-4088-9cdc-012eb6f3b0bc
+          version: 2
+          score: 7.1
+          distM: 32.9
+          areaM2: 79.4
+          height: 2.5297980308532715
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9941971
+          - 44.2578761
+        - gers: 39f41b2d-d717-499f-8a2c-efa593dcd403
+          version: 1
+          score: 2.1
+          distM: 37.9
+          areaM2: 191.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.994492
+          - 44.2578808
+        - gers: 0500e8dc-58bf-40e7-a5d5-a770a5bf3045
+          version: 1
+          score: 0.0
+          distM: 432.8
+          areaM2: 38.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9949706
+          - 44.2543197
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Stucco/half-timber upper storey and triple-window hip dormers now read with no stage-3 regression,
+          but the oversize assumptive footprint still exceeds the documented 31x55 ft plan plus ell/porch.
+        judgeRounds: 2
+  8681e001-dba4-43e1-be43-0b412fc9f272:
+    gersId: 8681e001-dba4-43e1-be43-0b412fc9f272
+    nrhpRefs:
+    - '82000375'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000375'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 8681e001-dba4-43e1-be43-0b412fc9f272
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 82000375/candidate.gltf
+    modelPath: models/idaho/washington/82000375/candidate.gltf
+    bytes: 255894
+    sha256: be69b68ed1bb363c1eb5974a40e6f9c0609b3815f2fa5b6982ef0b854ea07933
+    web:
+    - ref: '82000375'
+      name: Haas, Herman, House
+      city: Weiser
+      county: Washington
+      address: 253 W. Idaho St.
+      lon: -116.97400845
+      lat: 44.2463418
+      gers: 8681e001-dba4-43e1-be43-0b412fc9f272
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -116.97400845
+      lat: 44.2463418
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b7402729553e5dc0a4d3049b841f4640dbd726ba533e5dc0900eb4a7891f4640d322ec25573e5dc0a1cf91a68b1f4640af8bec94583e5dc0b594e299861f4640b7402729553e5dc0a4d3049b841f4640
+      bbox:
+      - -116.9741566
+      - 44.2462343
+      - -116.9738603
+      - 44.2464493
+    metadata:
+      nrhp:
+        ref: '82000375'
+        name: Haas, Herman, House
+        resourceType: building
+        address: 253 W. Idaho St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97382147799999
+        - 44.24624646400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000375.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000375.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000375
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8681e001-dba4-43e1-be43-0b412fc9f272
+          version: 1
+          score: 31.2
+          distM: 8.8
+          areaM2: 330.6
+          height: null
+          name: null
+          sources: &id040
+          - OpenStreetMap
+          evidence: &id041
+          - dist 8.8m
+          centroid: &id042
+          - -116.9740084
+          - 44.2463418
+        topCandidates:
+        - gers: b0fd35b7-19ac-4ba6-a52b-b11e60652894
+          version: 1
+          score: 34.6
+          distM: 5.4
+          areaM2: 65.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.4m
+          centroid:
+          - -116.9737456
+          - 44.2461646
+        - gers: 8681e001-dba4-43e1-be43-0b412fc9f272
+          version: 1
+          score: 31.2
+          distM: 8.8
+          areaM2: 330.6
+          height: null
+          name: null
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: cd4cd201-64d8-4ca7-a16d-1ddaa32c2f93
+          version: 2
+          score: 29.9
+          distM: 10.1
+          areaM2: 120.9
+          height: 5.211983680725098
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.1m
+          centroid:
+          - -116.97405
+          - 44.246201
+        - gers: 1c6fd766-334d-42c1-a655-9473f3df3aff
+          version: 2
+          score: 21.6
+          distM: 18.4
+          areaM2: 1638.6
+          height: 6.580495357513428
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.4m
+          centroid:
+          - -116.9733252
+          - 44.2461419
+        - gers: 832050f2-ba31-4048-ac9d-c8c486e5730b
+          version: 2
+          score: 13.7
+          distM: 26.3
+          areaM2: 450.2
+          height: 6.2064127922058105
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9742626
+          - 44.2460037
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Curved porch, gazebo turret and brick/shingle two-tone now read, but the huge hip roof and assumptive
+          reassigned footprint cap the verdict.
+        judgeRounds: 2
+  90edd979-3848-4299-aba2-7d29f215a376:
+    gersId: 90edd979-3848-4299-aba2-7d29f215a376
+    nrhpRefs:
+    - '82000376'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000376'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 90edd979-3848-4299-aba2-7d29f215a376
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 82000376/candidate.gltf
+    modelPath: models/idaho/washington/82000376/candidate.gltf
+    bytes: 219307
+    sha256: 3c22de601442cf24e01b956ae9ce751627073a7a2a761919af7999df7e425a95
+    web:
+    - ref: '82000376'
+      name: Kurtz-Van Sicklin House
+      city: Weiser
+      county: Washington
+      address: 439 W. 3rd. St.
+      lon: -116.973304813
+      lat: 44.24704825
+      gers: 90edd979-3848-4299-aba2-7d29f215a376
+      eave: 5.6
+      total: 8.8
+    anchor:
+      lon: -116.973304813
+      lat: 44.24704825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000045c4831c4a3e5dc068efe76f9d1f4640d45059034a3e5dc00943d3c89d1f464057772cb6493e5dc0a3d9869b9d1f4640f9d04f82483e5dc09b38b9dfa11f464080947dfc4a3e5dc0ac414e4ea31f464015dbee2f4c3e5dc0b5e21b0a9f1f4640df991ab24b3e5dc0b586f7c19e1f4640500d45cb4b3e5dc014330c699e1f464045c4831c4a3e5dc068efe76f9d1f4640
+      bbox:
+      - -116.9734001
+      - 44.2469921
+      - -116.9731756
+      - 44.2471712
+    metadata:
+      nrhp:
+        ref: '82000376'
+        name: Kurtz-Van Sicklin House
+        resourceType: building
+        address: 439 W. 3rd. St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -116.97344537199996
+        - 44.24705666800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000376.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000376.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000376
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 90edd979-3848-4299-aba2-7d29f215a376
+          version: 2
+          score: 36.0
+          distM: 4.0
+          areaM2: 212.8
+          height: 6.316591262817383
+          name: null
+          sources: &id043
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id044
+          - dist 4.0m
+          centroid: &id045
+          - -116.9732896
+          - 44.2470805
+        topCandidates:
+        - gers: 90edd979-3848-4299-aba2-7d29f215a376
+          version: 2
+          score: 36.0
+          distM: 4.0
+          areaM2: 212.8
+          height: 6.316591262817383
+          name: null
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: bc6b0499-a075-4680-8fb5-8587b5eb9ea9
+          version: 2
+          score: 32.7
+          distM: 7.3
+          areaM2: 223.5
+          height: 5.976927757263184
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.3m
+          centroid:
+          - -116.9735514
+          - 44.2471619
+        - gers: 86b0e3c4-24f0-48f7-a9dd-e9931d1e9a71
+          version: 2
+          score: 28.4
+          distM: 11.6
+          areaM2: 48.8
+          height: 2.6049647331237793
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -116.9736473
+          - 44.2470204
+        - gers: 2c9a02e1-9f97-4fe6-a788-1e89dbe213b0
+          version: 2
+          score: 17.3
+          distM: 22.7
+          areaM2: 129.5
+          height: 5.97000789642334
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.7m
+          centroid:
+          - -116.9730859
+          - 44.2470503
+        - gers: eb5528a9-211a-4078-88df-295be64db1c8
+          version: 1
+          score: 17.1
+          distM: 22.9
+          areaM2: 33.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -116.9731987
+          - 44.2468852
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Brick/shaped-shingle two-tone and wraparound porch improved over stage 3, but beveled bays barely
+          read under the oversize roof and the match margin is thin.
+        judgeRounds: 2
+  unmatched-82000377:
+    gersId: null
+    nrhpRefs:
+    - '82000377'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 281.7m score 0.0'
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82000377'
+      name: Larsen, Archie, House
+      city: Weiser
+      county: Washington
+      address: S of Weiser on Larsen Rd.
+      lon: -116.93580048799998
+      lat: 44.195362902000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82000377'
+        name: Larsen, Archie, House
+        resourceType: building
+        address: S of Weiser on Larsen Rd.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.93580048799998
+        - 44.195362902000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000377
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 5b619c77-6938-4b1e-8e69-d7481f8b539b
+          version: 1
+          score: 0.0
+          distM: 281.7
+          areaM2: 43.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9393071
+          - 44.1948486
+        - gers: 72995245-dfcc-419a-ad20-eb63b0739896
+          version: 1
+          score: 0.0
+          distM: 216.6
+          areaM2: 285.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9386404
+          - 44.1950629
+        - gers: e2f8cd86-dcda-42c1-93e4-77673c22f1d9
+          version: 2
+          score: 0.0
+          distM: 87.4
+          areaM2: 394.3
+          height: 3.4145188331604004
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9370592
+          - 44.1951058
+        - gers: 3318f529-c745-42f7-862d-3547e1842f65
+          version: 2
+          score: 0.0
+          distM: 274.2
+          areaM2: 321.0
+          height: 3.2266628742218018
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9393109
+          - 44.1951064
+        - gers: d051ba21-6857-43a1-b624-49f032c3a160
+          version: 1
+          score: 0.0
+          distM: 294.5
+          areaM2: 92.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9395401
+          - 44.1951159
+      review: null
+  34971fcd-0611-4313-9ad8-23fb0a631874:
+    gersId: 34971fcd-0611-4313-9ad8-23fb0a631874
+    nrhpRefs:
+    - '82000378'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000378'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 34971fcd-0611-4313-9ad8-23fb0a631874
+      version: 1
+    footprintProblem: too-big
+    modelFile: 82000378/candidate.gltf
+    modelPath: models/idaho/washington/82000378/candidate.gltf
+    bytes: 162861
+    sha256: bfb7457b02c2c9f694215310885c76cdbdf41c09d1bbc7fd4211940f33f3f207
+    web:
+    - ref: '82000378'
+      name: Nesbit, G. V., House
+      city: Weiser
+      county: Washington
+      address: 308 W. Liberty
+      lon: -116.972942738
+      lat: 44.249359875
+      gers: 34971fcd-0611-4313-9ad8-23fb0a631874
+      eave: 6.0
+      total: 9.2
+    anchor:
+      lon: -116.972942738
+      lat: 44.249359875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000d09cf529473e5dc06515db49e91f4640716ce289453e5dc0488c9e5be81f46409beb8f8b453e5dc0364fbf55e81f4640ef1d3526443e5dc04273428de71f46406db87eb0423e5dc0810871e5ec1f4640a2557776433e5dc03fd12b54ed1f4640a23e6e64433e5dc098309a95ed1f46407183eb9b453e5dc098ce3ddaee1f4640d09cf529473e5dc06515db49e91f4640
+      bbox:
+      - -116.9730935
+      - 44.2492539
+      - -116.9728204
+      - 44.2494767
+    metadata:
+      nrhp:
+        ref: '82000378'
+        name: Nesbit, G. V., House
+        resourceType: building
+        address: 308 W. Liberty
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97281813999996
+        - 44.24921729500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000378.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000378.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000378
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 34971fcd-0611-4313-9ad8-23fb0a631874
+          version: 1
+          score: 31.7
+          distM: 8.3
+          areaM2: 314.9
+          height: null
+          name: null
+          sources: &id046
+          - OpenStreetMap
+          evidence: &id047
+          - dist 8.3m
+          centroid: &id048
+          - -116.9729558
+          - 44.2493646
+        topCandidates:
+        - gers: 34971fcd-0611-4313-9ad8-23fb0a631874
+          version: 1
+          score: 31.7
+          distM: 8.3
+          areaM2: 314.9
+          height: null
+          name: null
+          sources: *id046
+          evidence: *id047
+          centroid: *id048
+        - gers: 41fc61a1-abc2-416c-88d2-de918ddeaf75
+          version: 1
+          score: 14.9
+          distM: 25.1
+          areaM2: 169.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9724225
+          - 44.2491703
+        - gers: 41aec1db-c5e6-4033-b120-8285340c81fb
+          version: 2
+          score: 12.4
+          distM: 27.6
+          areaM2: 238.2
+          height: 4.785927772521973
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9730961
+          - 44.2489387
+        - gers: 1e929a83-d8e9-475e-a4bc-9115448c1392
+          version: 1
+          score: 5.1
+          distM: 34.9
+          areaM2: 168.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9729625
+          - 44.2495804
+        - gers: ab3aad23-4a79-4b0a-808d-36b36a04cc35
+          version: 1
+          score: 4.9
+          distM: 35.1
+          areaM2: 99.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9723135
+          - 44.2493308
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Sleeping-porch window band and entry overdoor improved, but cross-wing/hip mass still reads as
+          one wide block with blank walls on an oversize footprint.
+        judgeRounds: 2
+  413cc18c-0b22-4226-b273-2fa4743edb0b:
+    gersId: 413cc18c-0b22-4226-b273-2fa4743edb0b
+    nrhpRefs:
+    - '82000379'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000379'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 413cc18c-0b22-4226-b273-2fa4743edb0b
+      version: 2
+    footprintProblem: none
+    modelFile: 82000379/candidate.gltf
+    modelPath: models/idaho/washington/82000379/candidate.gltf
+    bytes: 181569
+    sha256: b96d919680100a5308967fe3f1cbb4d296199a32036d8c6dde6ce809ef27d2e9
+    web:
+    - ref: '82000379'
+      name: Numbers, Dr. J. R., House
+      city: Weiser
+      county: Washington
+      address: 240 W. Main St.
+      lon: -116.97280425
+      lat: 44.247445
+      gers: 413cc18c-0b22-4226-b273-2fa4743edb0b
+      eave: 6.3
+      total: 9.0
+    anchor:
+      lon: -116.97280425
+      lat: 44.247445
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000df7998ac403e5dc02a1087b6ad1f4640d854ccf7423e5dc01ea44c0faf1f4640961aeb2c443e5dc0de7eafd7aa1f46409d3fb7e1413e5dc0ebeae97ea91f4640df7998ac403e5dc02a1087b6ad1f4640
+      bbox:
+      - -116.9729111
+      - 44.2473601
+      - -116.9726974
+      - 44.2475299
+    metadata:
+      nrhp:
+        ref: '82000379'
+        name: Numbers, Dr. J. R., House
+        resourceType: building
+        address: 240 W. Main St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97281899499995
+        - 44.247326617000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000379.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000379.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000379
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 413cc18c-0b22-4226-b273-2fa4743edb0b
+          version: 2
+          score: 35.1
+          distM: 4.9
+          areaM2: 185.5
+          height: 5.979138374328613
+          name: null
+          sources: &id049
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id050
+          - dist 4.9m
+          centroid: &id051
+          - -116.9728042
+          - 44.247445
+        topCandidates:
+        - gers: 413cc18c-0b22-4226-b273-2fa4743edb0b
+          version: 2
+          score: 35.1
+          distM: 4.9
+          areaM2: 185.5
+          height: 5.979138374328613
+          name: null
+          sources: *id049
+          evidence: *id050
+          centroid: *id051
+        - gers: 59f1193b-3afb-40d0-86ab-3646b0738e56
+          version: 1
+          score: 27.4
+          distM: 12.6
+          areaM2: 255.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -116.9725332
+          - 44.247348
+        - gers: b4c765a1-e635-48b5-a66a-78b0ef05d56a
+          version: 2
+          score: 20.5
+          distM: 19.5
+          areaM2: 209.8
+          height: 6.014580249786377
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.5m
+          centroid:
+          - -116.9730466
+          - 44.2475341
+        - gers: aa88ec64-5df5-4fcd-9406-034965192d9e
+          version: 1
+          score: 16.8
+          distM: 23.2
+          areaM2: 43.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.2m
+          centroid:
+          - -116.9726724
+          - 44.2475469
+        - gers: 68237a06-cf78-41cd-bdaa-18909b40b53a
+          version: 1
+          score: 11.1
+          distM: 28.9
+          areaM2: 113.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9728915
+          - 44.2470041
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Triple-window hip dormers and stone porch now read, but beveled bays and flared shingled second
+          floor remain simplified.
+        judgeRounds: 2
+  9e116b4d-139f-461c-bfdd-68c351380d66:
+    gersId: 9e116b4d-139f-461c-bfdd-68c351380d66
+    nrhpRefs:
+    - '82000380'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000380'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 9e116b4d-139f-461c-bfdd-68c351380d66
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 82000380/candidate.gltf
+    modelPath: models/idaho/washington/82000380/candidate.gltf
+    bytes: 175244
+    sha256: 163680629dad2aba5db43273ef94c0eca4a97b2e326ad9d0d0626fc627b6634e
+    web:
+    - ref: '82000380'
+      name: Sommer, Morris, House
+      city: Weiser
+      county: Washington
+      address: 548 W. 2nd St.
+      lon: -116.972251315
+      lat: 44.247777869
+      gers: 9e116b4d-139f-461c-bfdd-68c351380d66
+      eave: 6.2
+      total: 9.4
+    anchor:
+      lon: -116.972251315
+      lat: 44.247777869
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000e0000009c33a2b4373e5dc05570d3fab61f4640baed8c00383e5dc0251a4927b71f46409c1c99a2373e5dc0e3f6706eb81f4640770fd07d393e5dc07d2bc885b91f4640fad6e2ae393e5dc04ec1d0d9b81f4640c478cdab3a3e5dc0cbf6216fb91f4640ffeca2433b3e5dc0c63f225cb71f4640773a46683a3e5dc03d00f3dab61f4640ca0a8f473a3e5dc0dec9a7c7b61f4640b224e5933a3e5dc0fccee5bcb51f4640ddc0d31a393e5dc0803d70dfb41f4640f5a67dce383e5dc0613832eab51f46403d9e961f383e5dc074ebda83b51f46409c33a2b4373e5dc05570d3fab61f4640
+      bbox:
+      - -116.9723672
+      - 44.2477073
+      - -116.9721457
+      - 44.2478492
+    metadata:
+      nrhp:
+        ref: '82000380'
+        name: Sommer, Morris, House
+        resourceType: building
+        address: 548 W. 2nd St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97231782299997
+        - 44.247686626000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000380.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000380.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000380
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9e116b4d-139f-461c-bfdd-68c351380d66
+          version: 2
+          score: 35.4
+          distM: 4.6
+          areaM2: 174.7
+          height: 4.939297676086426
+          name: null
+          sources: &id052
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id053
+          - dist 4.6m
+          centroid: &id054
+          - -116.9722521
+          - 44.2477831
+        topCandidates:
+        - gers: 9e116b4d-139f-461c-bfdd-68c351380d66
+          version: 2
+          score: 35.4
+          distM: 4.6
+          areaM2: 174.7
+          height: 4.939297676086426
+          name: null
+          sources: *id052
+          evidence: *id053
+          centroid: *id054
+        - gers: 9c1accec-7793-4ccf-ab26-1e3f9ba1bff7
+          version: 1
+          score: 32.7
+          distM: 7.3
+          areaM2: 66.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.3m
+          centroid:
+          - -116.9724236
+          - 44.2476178
+        - gers: d4ce4ef9-9f64-41d6-87a2-ed093323fcc6
+          version: 2
+          score: 21.5
+          distM: 18.5
+          areaM2: 158.4
+          height: 4.003582000732422
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -116.9725645
+          - 44.2478718
+        - gers: 393587a1-5714-449a-be1e-d38636b17b88
+          version: 1
+          score: 17.5
+          distM: 22.5
+          areaM2: 20.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -116.9725862
+          - 44.2475584
+        - gers: 282a5779-2010-4af0-8501-273ce4d54a6a
+          version: 1
+          score: 13.9
+          distM: 26.1
+          areaM2: 169.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9718711
+          - 44.2476759
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Grouped sash, curved bay and flared porch roof improved and the floating trim band is gone, but
+          the dark upper band dominates and the match margin is thin.
+        judgeRounds: 2
+  b47313e9-27a6-4e73-8b56-9fb2a257e12f:
+    gersId: b47313e9-27a6-4e73-8b56-9fb2a257e12f
+    nrhpRefs:
+    - '82000381'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000381'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: b47313e9-27a6-4e73-8b56-9fb2a257e12f
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 82000381/candidate.gltf
+    modelPath: models/idaho/washington/82000381/candidate.gltf
+    bytes: 210112
+    sha256: 4f0bb4f1dc56285ea25427e6ea4ea6ae0192fd47cec7099df4351cd568a4dc47
+    web:
+    - ref: '82000381'
+      name: Sommercamp, Mary Elizabeth, House
+      city: Weiser
+      county: Washington
+      address: 411 W. 3rd St.
+      lon: -116.9742741
+      lat: 44.24693785
+      gers: b47313e9-27a6-4e73-8b56-9fb2a257e12f
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -116.9742741
+      lat: 44.24693785
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000009746825f593e5dc03444ba449a1f46406766c11f593e5dc0999361269b1f46403e46d49f583e5dc0217134ec9c1f4640fb78e8bb5b3e5dc0504bbdb89e1f46405479967b5c3e5dc0631e43119c1f46407295dd825b3e5dc0f825d1819b1f4640ef40f8ab5b3e5dc0ceeedaef9a1f464014f29c88593e5dc0a0cc9ab3991f46409746825f593e5dc03444ba449a1f4640
+      bbox:
+      - -116.9743947
+      - 44.2468781
+      - -116.9741592
+      - 44.2470313
+    metadata:
+      nrhp:
+        ref: '82000381'
+        name: Sommercamp, Mary Elizabeth, House
+        resourceType: building
+        address: 411 W. 3rd St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97419699399995
+        - 44.246786744000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000381.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000381.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000381
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b47313e9-27a6-4e73-8b56-9fb2a257e12f
+          version: 2
+          score: 29.8
+          distM: 10.2
+          areaM2: 180.8
+          height: 5.401232719421387
+          name: null
+          sources: &id055
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id056
+          - dist 10.2m
+          centroid: &id057
+          - -116.9742767
+          - 44.2469559
+        topCandidates:
+        - gers: b47313e9-27a6-4e73-8b56-9fb2a257e12f
+          version: 2
+          score: 29.8
+          distM: 10.2
+          areaM2: 180.8
+          height: 5.401232719421387
+          name: null
+          sources: *id055
+          evidence: *id056
+          centroid: *id057
+        - gers: 83f7c656-fec0-47e2-a2c5-37e389cf1e69
+          version: 2
+          score: 15.7
+          distM: 24.3
+          areaM2: 85.0
+          height: 3.8735451698303223
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.3m
+          centroid:
+          - -116.974222
+          - 44.2470598
+        - gers: 90415264-ef19-474f-9274-bc95b08c2f0d
+          version: 2
+          score: 13.0
+          distM: 27.0
+          areaM2: 317.7
+          height: 5.276223182678223
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9737209
+          - 44.2467848
+        - gers: d0eeeca6-8f0d-4aba-bb34-0939d9204eaa
+          version: 2
+          score: 10.0
+          distM: 30.0
+          areaM2: 164.7
+          height: 5.901979446411133
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9744394
+          - 44.2464877
+        - gers: 93f436e9-6212-4d0c-8e00-7564f0f7b179
+          version: 2
+          score: 4.7
+          distM: 35.3
+          areaM2: 251.5
+          height: 5.590814590454102
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9746316
+          - 44.2470354
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Openings and round gable light improved, but wraparound porch still reads as fragments, small
+          detached bits float at the eaves, and the match is assumptive.
+        judgeRounds: 2
+  2c9a02e1-9f97-4fe6-a788-1e89dbe213b0:
+    gersId: 2c9a02e1-9f97-4fe6-a788-1e89dbe213b0
+    nrhpRefs:
+    - '82000382'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000382'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 2c9a02e1-9f97-4fe6-a788-1e89dbe213b0
+      version: 2
+    footprintProblem: too-small
+    modelFile: 82000382/candidate.gltf
+    modelPath: models/idaho/washington/82000382/candidate.gltf
+    bytes: 157355
+    sha256: c6d1dc47b12688e89c56ef4fa58cb7c8832ff75be3fd3ddf5ca508efba377f7b
+    web:
+    - ref: '82000382'
+      name: Varian, B. S., House
+      city: Weiser
+      county: Washington
+      address: 241 Main St.
+      lon: -116.973085875
+      lat: 44.2470503
+      gers: 2c9a02e1-9f97-4fe6-a788-1e89dbe213b0
+      eave: 4.6
+      total: 8.4
+    anchor:
+      lon: -116.973085875
+      lat: 44.2470503
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000023b2593f473e5dc0bfb277eba11f46402e5adb6f483e5dc0560e2db29d1f46404da7d0d4463e5dc0ce44c7c49c1f4640779fe3a3453e5dc037e911fea01f464023b2593f473e5dc0bfb277eba11f4640
+      bbox:
+      - -116.9731712
+      - 44.2469717
+      - -116.9730005
+      - 44.2471289
+    metadata:
+      nrhp:
+        ref: '82000382'
+        name: Varian, B. S., House
+        resourceType: building
+        address: 241 Main St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97306965899998
+        - 44.246966548000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2c9a02e1-9f97-4fe6-a788-1e89dbe213b0
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 129.5
+          height: 5.97000789642334
+          name: null
+          sources: &id058
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id059
+          - dist 0.6m
+          centroid: &id060
+          - -116.9730859
+          - 44.2470503
+        topCandidates:
+        - gers: 2c9a02e1-9f97-4fe6-a788-1e89dbe213b0
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 129.5
+          height: 5.97000789642334
+          name: null
+          sources: *id058
+          evidence: *id059
+          centroid: *id060
+        - gers: 68237a06-cf78-41cd-bdaa-18909b40b53a
+          version: 1
+          score: 32.3
+          distM: 7.7
+          areaM2: 113.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.7m
+          centroid:
+          - -116.9728915
+          - 44.2470041
+        - gers: 50836c95-f0d3-422b-886c-6c0aafc1c0fd
+          version: 1
+          score: 30.0
+          distM: 10.0
+          areaM2: 20.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.0m
+          centroid:
+          - -116.9730224
+          - 44.2468519
+        - gers: eb5528a9-211a-4078-88df-295be64db1c8
+          version: 1
+          score: 29.7
+          distM: 10.3
+          areaM2: 33.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.3m
+          centroid:
+          - -116.9731987
+          - 44.2468852
+        - gers: 90edd979-3848-4299-aba2-7d29f215a376
+          version: 2
+          score: 25.5
+          distM: 14.5
+          areaM2: 212.8
+          height: 6.316591262817383
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.5m
+          centroid:
+          - -116.9732896
+          - 44.2470805
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Five-sash bay, terrace posts and shingle veneer now read, but inset porch is weak under the huge
+          roof and the footprint is under the documented 36x54 ft perimeter.
+        judgeRounds: 2
+  65ed74f8-c8c0-4597-96b1-7b839e1a2e79:
+    gersId: 65ed74f8-c8c0-4597-96b1-7b839e1a2e79
+    nrhpRefs:
+    - '82000383'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 65ed74f8-c8c0-4597-96b1-7b839e1a2e79
+      version: 1
+    footprintProblem: none
+    modelFile: 82000383/candidate.gltf
+    modelPath: models/idaho/washington/82000383/candidate.gltf
+    bytes: 329041
+    sha256: 8831be56cd5b036adf6097eb8dcaa8f4e49dda2fc357ea8ecdf73ab55af58fb3
+    web:
+    - ref: '82000383'
+      name: Weiser Post Office
+      city: Weiser
+      county: Washington
+      address: Main and W. 1st Sts.
+      lon: -116.971420633
+      lat: 44.247042867
+      gers: 65ed74f8-c8c0-4597-96b1-7b839e1a2e79
+      eave: 8.2
+      total: 9.4
+    anchor:
+      lon: -116.971420633
+      lat: 44.247042867
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000a2bcea5c2c3e5dc0a8d205aba01f46406c5ed5592d3e5dc0548cf337a11f46403c1f54982d3e5dc01fc1e84da01f464000a5468d2e3e5dc0787c7bd7a01f4640d0903bb62f3e5dc0e558839c9c1f4640739d465a2a3e5dc09a999999991f4640d9ad0a79293e5dc0f1be85d09c1f464068f228f0293e5dc0749da1139d1f46407472d06f293e5dc05bb1bfec9e1f4640f03158712a3e5dc031ea5a7b9f1f46408550eff3293e5dc01f03684aa11f4640ded737e62b3e5dc08fb81160a21f4640a2bcea5c2c3e5dc0a8d205aba01f4640
+      bbox:
+      - -116.9716621
+      - 44.246875
+      - -116.9712791
+      - 44.2471428
+    metadata:
+      nrhp:
+        ref: '82000383'
+        name: Weiser Post Office
+        resourceType: building
+        address: Main and W. 1st Sts.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97131619099997
+        - 44.24687608800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000383.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000383.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000383
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 65ed74f8-c8c0-4597-96b1-7b839e1a2e79
+          version: 1
+          score: 53.1
+          distM: 1.4
+          areaM2: 550.0
+          height: null
+          name: US Post Office Weiser Idaho
+          sources: &id061
+          - OpenStreetMap
+          evidence: &id062
+          - dist 1.4m
+          - name-sim 0.58 'US Post Office Weiser Idaho'
+          centroid: &id063
+          - -116.9714503
+          - 44.2470075
+        topCandidates:
+        - gers: 65ed74f8-c8c0-4597-96b1-7b839e1a2e79
+          version: 1
+          score: 53.1
+          distM: 1.4
+          areaM2: 550.0
+          height: null
+          name: US Post Office Weiser Idaho
+          sources: *id061
+          evidence: *id062
+          centroid: *id063
+        - gers: 149b696c-c888-43a0-b97c-4d3a58ec4d53
+          version: 1
+          score: 16.1
+          distM: 23.9
+          areaM2: 428.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.9m
+          centroid:
+          - -116.9714865
+          - 44.246533
+        - gers: eb0e3161-23d3-4764-9b04-d7a881bbe378
+          version: 2
+          score: 14.5
+          distM: 304.9
+          areaM2: 789.0
+          height: 5.48484992980957
+          name: Weiser Senior Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.58 'Weiser Senior Center'
+          centroid:
+          - -116.9677916
+          - 44.2454022
+        - gers: a346fcf9-8617-449d-b058-7abd5dd23f47
+          version: 1
+          score: 13.2
+          distM: 122.8
+          areaM2: 461.9
+          height: null
+          name: Weiser City Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Weiser City Hall'
+          centroid:
+          - -116.9715342
+          - 44.2456034
+        - gers: e4ff608e-61ff-4c7e-9add-2b6d19cd398d
+          version: 2
+          score: 13.2
+          distM: 85.5
+          areaM2: 1105.3
+          height: 4.97507905960083
+          name: Weiser Classic Candy
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.53 'Weiser Classic Candy'
+          centroid:
+          - -116.970331
+          - 44.2462123
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Seven-bay front, arched entry, quoins and perforated parapet now read with no stage-3 regression;
+          rear ell remains plain.
+        judgeRounds: 2
+  e07c9c64-5e01-4b64-8753-bdaa2db8d920:
+    gersId: e07c9c64-5e01-4b64-8753-bdaa2db8d920
+    nrhpRefs:
+    - '86002146'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86002146'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: e07c9c64-5e01-4b64-8753-bdaa2db8d920
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 86002146/candidate.gltf
+    modelPath: models/idaho/washington/86002146/candidate.gltf
+    bytes: 264966
+    sha256: a2a6e4bef2fe17b83be1133e4ea609813e1c63454da68b50f4b45481aab4118c
+    web:
+    - ref: '86002146'
+      name: Fisher, James M., House
+      city: Weiser
+      county: Washington
+      address: 598 Pioneer Rd.
+      lon: -116.97685747
+      lat: 44.25326373
+      gers: e07c9c64-5e01-4b64-8753-bdaa2db8d920
+      eave: 6.6
+      total: 9.8
+    anchor:
+      lon: -116.97685747
+      lat: 44.25326373
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000068565b56863e5dc01bca9aa26d20464032b6c656863e5dc052bbbabe6a2046401ae725b5863e5dc052bbbabe6a204640e54691b5863e5dc000af2a56682046409fa39fba833e5dc06bef535568204640d44334ba833e5dc02351c3126a20464052370653833e5dc08e91ec116a20464087d79a52833e5dc01ca2c0f16b20464081b80611843e5dc01ca2c0f16b204640b6589b10843e5dc0860ac4a16d20464068565b56863e5dc01bca9aa26d204640
+      bbox:
+      - -116.976972
+      - 44.253184
+      - -116.9767653
+      - 44.2533458
+    metadata:
+      nrhp:
+        ref: '86002146'
+        name: Fisher, James M., House
+        resourceType: building
+        address: 598 Pioneer Rd.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1986-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97720052999995
+        - 44.25326968300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002146.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002146.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002146
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e07c9c64-5e01-4b64-8753-bdaa2db8d920
+          version: 2
+          score: 21.7
+          distM: 18.3
+          areaM2: 244.8
+          height: 4.977449417114258
+          name: null
+          sources: &id064
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id065
+          - dist 18.3m
+          centroid: &id066
+          - -116.9768731
+          - 44.2532602
+        topCandidates:
+        - gers: e092b210-05fe-43c3-b541-779ad7b67558
+          version: 2
+          score: 28.0
+          distM: 12.0
+          areaM2: 91.7
+          height: 4.064228057861328
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.0m
+          centroid:
+          - -116.9770422
+          - 44.2533988
+        - gers: e07c9c64-5e01-4b64-8753-bdaa2db8d920
+          version: 2
+          score: 21.7
+          distM: 18.3
+          areaM2: 244.8
+          height: 4.977449417114258
+          name: null
+          sources: *id064
+          evidence: *id065
+          centroid: *id066
+        - gers: 53ef989c-4b43-4593-8441-382f84d59efa
+          version: 1
+          score: 20.9
+          distM: 19.1
+          areaM2: 122.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.1m
+          centroid:
+          - -116.9775191
+          - 44.2533676
+        - gers: b0feded2-c883-429a-b628-9193b6ef57ab
+          version: 1
+          score: 16.8
+          distM: 23.2
+          areaM2: 63.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.2m
+          centroid:
+          - -116.9770707
+          - 44.2535088
+        - gers: eec018da-f511-4bea-ba38-9767fe8df755
+          version: 2
+          score: 6.5
+          distM: 33.5
+          areaM2: 333.1
+          height: 4.087349891662598
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9775944
+          - 44.2535874
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Red brick, cross gables and wraparound porch now read, but sandstone trim and leaded/stained glass
+          are weak and the footprint is an assumptive reassignment.
+        judgeRounds: 2
+  cdd8d088-3d13-4859-80de-00367bc69eb0:
+    gersId: cdd8d088-3d13-4859-80de-00367bc69eb0
+    nrhpRefs:
+    - '87001602'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: cdd8d088-3d13-4859-80de-00367bc69eb0
+      version: 2
+    footprintProblem: none
+    modelFile: 87001602/candidate.gltf
+    modelPath: models/idaho/washington/87001602/candidate.gltf
+    bytes: 144837
+    sha256: f5da0c60ad3a0d14045c488213867ac0dd1ce2f148925cfcaad323608ea15a24
+    web:
+    - ref: '87001602'
+      name: Washington County Courthouse
+      city: Weiser
+      county: Washington
+      address: E. Court St.
+      lon: -116.9663026
+      lat: 44.24745222
+      gers: cdd8d088-3d13-4859-80de-00367bc69eb0
+      eave: 7.8
+      total: 8.6
+    anchor:
+      lon: -116.9663026
+      lat: 44.24745222
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000060000004a0e338fd73d5dc0cce5ab89aa1f4640bd76c47cd43d5dc0556d927aaa1f46402ebcdc71d43d5dc0bef73768af1f464096f8927cdb3d5dc06b27ef88af1f4640ef12e687db3d5dc02c1cf79caa1f46404a0e338fd73d5dc0cce5ab89aa1f4640
+      bbox:
+      - -116.9665241
+      - 44.2473901
+      - -116.9660916
+      - 44.2475444
+    metadata:
+      nrhp:
+        ref: '87001602'
+        name: Washington County Courthouse
+        resourceType: building
+        address: E. Court St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.96618066299999
+        - 44.24732484100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001602.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001602.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001602
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cdd8d088-3d13-4859-80de-00367bc69eb0
+          version: 2
+          score: 51.6
+          distM: 7.3
+          areaM2: 569.6
+          height: 6.696994304656982
+          name: Washington County
+          sources: &id067
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id068
+          - dist 7.3m
+          - name-sim 0.76 'Washington County'
+          centroid: &id069
+          - -116.9663078
+          - 44.2474673
+        topCandidates:
+        - gers: cdd8d088-3d13-4859-80de-00367bc69eb0
+          version: 2
+          score: 51.6
+          distM: 7.3
+          areaM2: 569.6
+          height: 6.696994304656982
+          name: Washington County
+          sources: *id067
+          evidence: *id068
+          centroid: *id069
+        - gers: e3181eba-3fe3-402c-9c61-4ae42b9b960f
+          version: 2
+          score: 40.0
+          distM: 16.4
+          areaM2: 1651.9
+          height: 5.144202709197998
+          name: Washington County Sheriffs Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.4m
+          - name-sim 0.66 'Washington County Sheriffs Office'
+          centroid:
+          - -116.9657449
+          - 44.2474626
+        - gers: 2a6cb08c-ee31-4b7a-901a-e4a4f309c945
+          version: 2
+          score: 16.4
+          distM: 65.4
+          areaM2: 617.8
+          height: 4.226542949676514
+          name: Washington County Magistrate Court/ Ag Ext. Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.66 'Washington County Magistrate Court/ Ag Ext. Office'
+          centroid:
+          - -116.9661139
+          - 44.2465033
+        - gers: d51f023d-cbc0-41eb-94e3-307f964658f7
+          version: 1
+          score: 13.4
+          distM: 26.6
+          areaM2: 156.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9662118
+          - 44.2476065
+        - gers: 4c6e5738-59e0-4225-8eff-1940f1ac0b58
+          version: 1
+          score: 11.9
+          distM: 28.1
+          areaM2: 47.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -116.9664104
+          - 44.247571
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Long flat-roofed Moderne block and bay rhythm read on all elevations; largest gap is streamlined
+          entry detail (lamps, vertical entry windows, steps) simplified to bands and a plain door, with some lower front
+          bays inset.
+        judgeRounds: 1
+  d3fba8e2-5790-4c6e-ac9d-b867b4d5511c:
+    gersId: d3fba8e2-5790-4c6e-ac9d-b867b4d5511c
+    nrhpRefs:
+    - '89002128'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89002128'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: d3fba8e2-5790-4c6e-ac9d-b867b4d5511c
+      version: 1
+    footprintProblem: none
+    modelFile: 89002128/candidate.gltf
+    modelPath: models/idaho/washington/89002128/candidate.gltf
+    bytes: 112718
+    sha256: 985a69586692950045258ffff205fbb72f691bc5bb71d9f1b618ab0940fcd642
+    web:
+    - ref: '89002128'
+      name: Cambridge News Office
+      city: Cambridge
+      county: Washington
+      address: 155 N. Superior St.
+      lon: -116.67515205
+      lat: 44.573218625
+      gers: d3fba8e2-5790-4c6e-ac9d-b867b4d5511c
+      eave: 3.6
+      total: 4.4
+    anchor:
+      lon: -116.67515205
+      lat: 44.573218625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000090436914372b5dc03a4261ab5f4946407a7d9c1f352b5dc018e87f5e5d49464056067a4d342b5dc04133e3c85e4946406dcc4642362b5dc0f84c9b166149464090436914372b5dc03a4261ab5f494640
+      bbox:
+      - -116.6752368
+      - 44.5731619
+      - -116.6750673
+      - 44.5732754
+    metadata:
+      nrhp:
+        ref: '89002128'
+        name: Cambridge News Office
+        resourceType: building
+        address: 155 N. Superior St.
+        city: Cambridge
+        county: Washington
+        state: IDAHO
+        certDate: 1989-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.67523784599996
+        - 44.57319282900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002128.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002128.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002128
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d3fba8e2-5790-4c6e-ac9d-b867b4d5511c
+          version: 1
+          score: 36.6
+          distM: 3.4
+          areaM2: 76.1
+          height: null
+          name: null
+          sources: &id070
+          - OpenStreetMap
+          evidence: &id071
+          - dist 3.4m
+          centroid: &id072
+          - -116.6751521
+          - 44.5732186
+        topCandidates:
+        - gers: d3fba8e2-5790-4c6e-ac9d-b867b4d5511c
+          version: 1
+          score: 36.6
+          distM: 3.4
+          areaM2: 76.1
+          height: null
+          name: null
+          sources: *id070
+          evidence: *id071
+          centroid: *id072
+        - gers: 6a5e2079-23f6-4119-8819-53f19a1588d7
+          version: 4
+          score: 21.4
+          distM: 135.1
+          areaM2: 296.9
+          height: 3.6340036392211914
+          name: Cambridge Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.86 'Cambridge Post Office'
+          centroid:
+          - -116.6735765
+          - 44.573747
+        - gers: 46e78147-42e9-4325-8789-60b7d9368165
+          version: 2
+          score: 20.9
+          distM: 19.1
+          areaM2: 352.1
+          height: 6.362542629241943
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.1m
+          centroid:
+          - -116.6754869
+          - 44.5730268
+        - gers: 661e8b63-32ed-4597-9f26-674c18c0ef12
+          version: 2
+          score: 19.5
+          distM: 20.5
+          areaM2: 118.8
+          height: 4.1480536460876465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.5m
+          centroid:
+          - -116.675045
+          - 44.5734027
+        - gers: 70ac832e-9281-4311-a8f6-be4f8f9e3573
+          version: 2
+          score: 17.0
+          distM: 352.5
+          areaM2: 1460.9
+          height: 4.608781337738037
+          name: Cambridge School Distric Offices
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.68 'Cambridge School Distric Offices'
+          centroid:
+          - -116.6794217
+          - 44.5747059
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Checkered panels, diamond and north windows now read, but the steep roof still buries the 13 ft
+          8 in parapet false front.
+        judgeRounds: 2
+  eff5b9f7-b728-4c17-a59b-1aeba0d1c8ef:
+    gersId: eff5b9f7-b728-4c17-a59b-1aeba0d1c8ef
+    nrhpRefs:
+    - '89002263'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89002263'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: eff5b9f7-b728-4c17-a59b-1aeba0d1c8ef
+      version: 1
+    footprintProblem: none
+    modelFile: 89002263/candidate.gltf
+    modelPath: models/idaho/washington/89002263/candidate.gltf
+    bytes: 140360
+    sha256: d7ace3fdda32c6cd0481185c9465a0ca24bb3e0f01fcbfe79c94c2b66c511b2e
+    web:
+    - ref: '89002263'
+      name: Jewell Building
+      city: Cambridge
+      county: Washington
+      address: 15 N. Superior
+      lon: -116.676789175
+      lat: 44.571991425
+      gers: eff5b9f7-b728-4c17-a59b-1aeba0d1c8ef
+      eave: 5.2
+      total: 7.9
+    anchor:
+      lon: -116.676789175
+      lat: 44.571991425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000030f65e7c512b5dc0a088450c3b494640a0bf756a532b5dc02545bf1138494640a2ce818a4f2b5dc03f0ffffa32494640fc64d69c4d2b5dc050125cf63549464030f65e7c512b5dc0a088450c3b494640
+      bbox:
+      - -116.6769663
+      - 44.5718683
+      - -116.6766121
+      - 44.5721145
+    metadata:
+      nrhp:
+        ref: '89002263'
+        name: Jewell Building
+        resourceType: building
+        address: 15 N. Superior
+        city: Cambridge
+        county: Washington
+        state: IDAHO
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.67678184799996
+        - 44.57186481900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002263.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002263.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002263
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eff5b9f7-b728-4c17-a59b-1aeba0d1c8ef
+          version: 1
+          score: 36.9
+          distM: 3.1
+          areaM2: 348.8
+          height: null
+          name: Cambridge Museum
+          sources: &id073
+          - OpenStreetMap
+          evidence: &id074
+          - dist 3.1m
+          centroid: &id075
+          - -116.6767892
+          - 44.5719914
+        topCandidates:
+        - gers: eff5b9f7-b728-4c17-a59b-1aeba0d1c8ef
+          version: 1
+          score: 36.9
+          distM: 3.1
+          areaM2: 348.8
+          height: null
+          name: Cambridge Museum
+          sources: *id073
+          evidence: *id074
+          centroid: *id075
+        - gers: 21d91427-3dc9-47d5-b10d-0f0856995fc8
+          version: 2
+          score: 21.7
+          distM: 18.3
+          areaM2: 1553.0
+          height: 4.855796813964844
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.3m
+          centroid:
+          - -116.6765389
+          - 44.5722492
+        - gers: 2f5e9a7d-823a-42d3-9b95-1102024107b7
+          version: 1
+          score: 15.5
+          distM: 24.5
+          areaM2: 113.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -116.6771081
+          - 44.5716942
+        - gers: 771b0239-4f2b-4b65-a24e-6ae3a36c34cb
+          version: 2
+          score: 7.3
+          distM: 32.7
+          areaM2: 239.1
+          height: 3.65508770942688
+          name: Bucky's Cafe
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.6762919
+          - 44.571712
+        - gers: a5ff4f1b-ecc5-49b2-988c-3370e4cd8db6
+          version: 2
+          score: 4.9
+          distM: 35.1
+          areaM2: 307.6
+          height: 4.8762593269348145
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.6773769
+          - 44.5718004
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Picture windows, transoms and vertical paneling improved, but two huge steep gable roofs still
+          dominate the stepped false front.
+        judgeRounds: 2
+  beb2f3fe-e9a9-487e-9c19-902374b9fa0b:
+    gersId: beb2f3fe-e9a9-487e-9c19-902374b9fa0b
+    nrhpRefs:
+    - '90000368'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '90000368'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: beb2f3fe-e9a9-487e-9c19-902374b9fa0b
+      version: 2
+    footprintProblem: too-big
+    modelFile: 90000368/candidate.gltf
+    modelPath: models/idaho/washington/90000368/candidate.gltf
+    bytes: 159677
+    sha256: 7186514a7d893ee4ba873c033d512c524083f1e1ef60450293cabea77846ccc6
+    web:
+    - ref: '90000368'
+      name: Salubria Lodge No. 31
+      city: Cambridge
+      county: Washington
+      address: 85 W. Central St.
+      lon: -116.6765948
+      lat: 44.57308285
+      gers: beb2f3fe-e9a9-487e-9c19-902374b9fa0b
+      eave: 6.4
+      total: 10.4
+    anchor:
+      lon: -116.6765948
+      lat: 44.57308285
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000078c201e34f2b5dc07f918609594946401476f63a4e2b5dc027dc2bf356494640ec8f8bc54a2b5dc083143c855c49464050dc966d4c2b5dc0dcc9969b5e49464078c201e34f2b5dc07f91860959494640
+      bbox:
+      - -116.6767509
+      - 44.572966
+      - -116.6764387
+      - 44.5731997
+    metadata:
+      nrhp:
+        ref: '90000368'
+        name: Salubria Lodge No. 31
+        resourceType: building
+        address: 85 W. Central St.
+        city: Cambridge
+        county: Washington
+        state: IDAHO
+        certDate: 1990-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.67664983499998
+        - 44.57295375900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000368.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000368.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000368
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: beb2f3fe-e9a9-487e-9c19-902374b9fa0b
+          version: 2
+          score: 38.6
+          distM: 1.4
+          areaM2: 268.5
+          height: 4.056382179260254
+          name: null
+          sources: &id076
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id077
+          - dist 1.4m
+          centroid: &id078
+          - -116.6765948
+          - 44.5730828
+        topCandidates:
+        - gers: beb2f3fe-e9a9-487e-9c19-902374b9fa0b
+          version: 2
+          score: 38.6
+          distM: 1.4
+          areaM2: 268.5
+          height: 4.056382179260254
+          name: null
+          sources: *id076
+          evidence: *id077
+          centroid: *id078
+        - gers: 2fb51a37-6c3a-4eb6-9961-08839ee86144
+          version: 2
+          score: 28.4
+          distM: 11.6
+          areaM2: 822.6
+          height: 5.727778434753418
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -116.6767788
+          - 44.5726843
+        - gers: ef96d71c-4eaa-42e5-a5b9-16c994f89847
+          version: 1
+          score: 21.4
+          distM: 18.6
+          areaM2: 110.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.6m
+          centroid:
+          - -116.6763146
+          - 44.572946
+        - gers: 7874396b-529a-465f-9bd8-5c001dfabd55
+          version: 2
+          score: 1.1
+          distM: 38.9
+          areaM2: 734.2
+          height: 5.238340854644775
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.6761438
+          - 44.5725438
+        - gers: 6f4f5b32-2afa-4fa4-824c-b51f3bf5d7f2
+          version: 2
+          score: 0.0
+          distM: 446.7
+          areaM2: 180.8
+          height: 3.210383892059326
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.6782616
+          - 44.5689892
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: HELD
+        largestDiscrepancy: Stucco lower storey, brick upper, arched windows and gable vents now read, but the footprint exceeds
+          the documented 76x28 ft lodge, capping the verdict.
+        judgeRounds: 2
+  e62ab3d5-5130-469e-b980-b598b5642fca:
+    gersId: e62ab3d5-5130-469e-b980-b598b5642fca
+    nrhpRefs:
+    - '91000458'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '91000458'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: e62ab3d5-5130-469e-b980-b598b5642fca
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 91000458/candidate.gltf
+    modelPath: models/idaho/washington/91000458/candidate.gltf
+    bytes: 194941
+    sha256: 28635b0b27f77090d4019cddc7ce68e870188b746d0f7d7717130a392e5dd091
+    web:
+    - ref: '91000458'
+      name: Watlington, Benjamin, House
+      city: Weiser
+      county: Washington
+      address: 206 W. Court St.
+      lon: -116.972048667
+      lat: 44.248205183
+      gers: e62ab3d5-5130-469e-b980-b598b5642fca
+      eave: 6.2
+      total: 9.6
+    anchor:
+      lon: -116.972048667
+      lat: 44.248205183
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000d912a8b4343e5dc04230fd01c51f46405c4de83f353e5dc0a7c75b53c51f4640f7b589ee343e5dc0e8f86871c61f4640555c6622363e5dc0531fed24c71f464085f70b2c363e5dc0a6ef3504c71f4640310d1e01373e5dc0b2b15c80c71f464031694249373e5dc089f02f82c61f4640baf3c473363e5dc07d2e0906c61f46407e62ae56373e5dc001bd70e7c21f4640555c6622363e5dc09796ec33c21f46400202e7d6353e5dc07891ae3ec31f464080c7a64b353e5dc013fa4fedc21f4640d912a8b4343e5dc04230fd01c51f4640
+      bbox:
+      - -116.9721276
+      - 44.2481141
+      - -116.9719669
+      - 44.2482758
+    metadata:
+      nrhp:
+        ref: '91000458'
+        name: Watlington, Benjamin, House
+        resourceType: building
+        address: 206 W. Court St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1991-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97206715099998
+        - 44.24804669400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000458.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000458.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000458
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e62ab3d5-5130-469e-b980-b598b5642fca
+          version: 1
+          score: 32.5
+          distM: 7.5
+          areaM2: 135.1
+          height: null
+          name: null
+          sources: &id079
+          - OpenStreetMap
+          evidence: &id080
+          - dist 7.5m
+          centroid: &id081
+          - -116.9720499
+          - 44.2481943
+        topCandidates:
+        - gers: e62ab3d5-5130-469e-b980-b598b5642fca
+          version: 1
+          score: 32.5
+          distM: 7.5
+          areaM2: 135.1
+          height: null
+          name: null
+          sources: *id079
+          evidence: *id080
+          centroid: *id081
+        - gers: 12d36998-cf19-425a-8682-3f3cf982e96d
+          version: 2
+          score: 22.0
+          distM: 18.0
+          areaM2: 160.6
+          height: 2.9562084674835205
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.0m
+          centroid:
+          - -116.97225
+          - 44.2482373
+        - gers: 19b0feff-1187-47fb-8127-1482358df901
+          version: 1
+          score: 15.6
+          distM: 24.4
+          areaM2: 211.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.4m
+          centroid:
+          - -116.9716616
+          - 44.2480197
+        - gers: 9e116b4d-139f-461c-bfdd-68c351380d66
+          version: 2
+          score: 14.0
+          distM: 26.0
+          areaM2: 174.7
+          height: 4.939297676086426
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9722521
+          - 44.2477831
+        - gers: 8138d471-f580-4b21-81c4-b35dfa7110b5
+          version: 2
+          score: 7.0
+          distM: 33.0
+          areaM2: 174.1
+          height: 6.270089626312256
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -116.9724228
+          - 44.2483067
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Oriel with wineglass base and double-banked windows now read, but fishscale/dentil detail is simplified
+          and the match is assumptive.
+        judgeRounds: 2
+  65ba691e-2f15-47ba-b3c4-c58c57c9ded4:
+    gersId: 65ba691e-2f15-47ba-b3c4-c58c57c9ded4
+    nrhpRefs:
+    - '99001413'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '99001413'
+    county: Washington
+    countySlug: washington
+    alsoInCounties: []
+    overture:
+    - gersId: 65ba691e-2f15-47ba-b3c4-c58c57c9ded4
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 99001413/candidate.gltf
+    modelPath: models/idaho/washington/99001413/candidate.gltf
+    bytes: 128144
+    sha256: aaeb85477f2b8ebf993288dcb8a719f8cc04ab0d497ff80834c8fb0ce5299bfb
+    web:
+    - ref: '99001413'
+      name: Star Theater
+      city: Weiser
+      county: Washington
+      address: 342 State St.
+      lon: -116.9704657
+      lat: 44.2448752
+      gers: 65ba691e-2f15-47ba-b3c4-c58c57c9ded4
+      eave: 7.6
+      total: 11.5
+    anchor:
+      lon: -116.9704657
+      lat: 44.2448752
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b6bddd921c3e5dc006741541521f46408e78b29b193e5dc07d3d5fb35c1f46402df477a51b3e5dc0f4250ae35d1f46405639a39c1e3e5dc07c5cc070531f4640b6bddd921c3e5dc006741541521f4640
+      bbox:
+      - -116.9706184
+      - 44.2446977
+      - -116.970313
+      - 44.2450527
+    metadata:
+      nrhp:
+        ref: '99001413'
+        name: Star Theater
+        resourceType: building
+        address: 342 State St.
+        city: Weiser
+        county: Washington
+        state: IDAHO
+        certDate: 1999-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -116.97044032399998
+        - 44.24507521700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001413.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001413.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001413
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 65ba691e-2f15-47ba-b3c4-c58c57c9ded4
+          version: 1
+          score: 37.5
+          distM: 2.5
+          areaM2: 407.4
+          height: null
+          name: null
+          sources: &id082
+          - OpenStreetMap
+          evidence: &id083
+          - dist 2.5m
+          centroid: &id084
+          - -116.9704657
+          - 44.2448752
+        topCandidates:
+        - gers: 65705328-b778-47f5-b458-3e116e82c1b8
+          version: 2
+          score: 37.7
+          distM: 2.3
+          areaM2: 238.5
+          height: 5.401785850524902
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.3m
+          centroid:
+          - -116.9703282
+          - 44.2451102
+        - gers: 65ba691e-2f15-47ba-b3c4-c58c57c9ded4
+          version: 1
+          score: 37.5
+          distM: 2.5
+          areaM2: 407.4
+          height: null
+          name: null
+          sources: *id082
+          evidence: *id083
+          centroid: *id084
+        - gers: e1a5191e-20eb-4a05-b1f0-1d30a1641874
+          version: 1
+          score: 36.9
+          distM: 3.1
+          areaM2: 307.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 3.1m
+          centroid:
+          - -116.9705786
+          - 44.2449036
+        - gers: aa0a8b67-3cc3-4d62-893f-c7920b125b0d
+          version: 1
+          score: 19.6
+          distM: 20.4
+          areaM2: 267.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.4m
+          centroid:
+          - -116.9702163
+          - 44.2452528
+        - gers: b9aa5a40-6561-4b26-a396-a5a27a3ba011
+          version: 1
+          score: 18.5
+          distM: 21.5
+          areaM2: 174.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -116.970391
+          - 44.2447808
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Art Deco tower, marquee and recessed entry now read at the end of the long brick strip, but theatre
+          identity rests on the chosen southern strip.
+        judgeRounds: 2

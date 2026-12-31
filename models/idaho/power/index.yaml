@@ -1,0 +1,1447 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Power
+countySlug: power
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -113.057582
+- 42.642566
+- -112.835945
+- 42.801887
+counts:
+  entries: 12
+  finished: 2
+  held: 4
+  queued: 0
+  unmatched: 6
+  publishableRefs: 2
+models:
+  unmatched-01001480:
+    gersId: null
+    nrhpRefs:
+    - 01001480
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01001480
+      name: American Falls Reservoir Flooded Townsite
+      city: American Falls
+      county: Power
+      address: American Falls Reservoir
+      lon: -112.866070899639
+      lat: 42.79188663691315
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01001480
+        name: American Falls Reservoir Flooded Townsite
+        resourceType: site
+        address: American Falls Reservoir
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 2002-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -112.866070899639
+        - 42.79188663691315
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001480.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001480.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001480
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  3c55dd14-ee06-42cd-a997-81902e34a8c5:
+    gersId: 3c55dd14-ee06-42cd-a997-81902e34a8c5
+    nrhpRefs:
+    - '06000741'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06000741'
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture:
+    - gersId: 3c55dd14-ee06-42cd-a997-81902e34a8c5
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 06000741/candidate.gltf
+    modelPath: models/idaho/power/06000741/candidate.gltf
+    bytes: 151020
+    sha256: 3b0301dce7dc7efa14eca261a1c5d72d7f660de3fdca8a064fe1a72cf313b9e7
+    web:
+    - ref: '06000741'
+      name: Warwas, Richard and Winnie, House
+      city: American Falls
+      county: Power
+      address: 275 Polk St.
+      lon: -112.8538465
+      lat: 42.781396
+      gers: 3c55dd14-ee06-42cd-a997-81902e34a8c5
+      eave: 4.2
+      total: 7.0
+    anchor:
+      lon: -112.8538465
+      lat: 42.781396
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a54a94bda5365cc00e677e350764454069fe98d6a6365cc04644317903644540465c001aa5365cc09ad2fa5b0264454082a8fb00a4365cc062f5471806644540a54a94bda5365cc00e677e3507644540
+      bbox:
+      - -112.853933
+      - 42.781322
+      - -112.85376
+      - 42.78147
+    metadata:
+      nrhp:
+        ref: '06000741'
+        name: Warwas, Richard and Winnie, House
+        resourceType: building
+        address: 275 Polk St.
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 2006-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.85390681899997
+        - 42.781395986000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000741.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000741.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000741
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3c55dd14-ee06-42cd-a997-81902e34a8c5
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 129.7
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -112.8538465
+          - 42.781396
+        topCandidates:
+        - gers: 3c55dd14-ee06-42cd-a997-81902e34a8c5
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 129.7
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 3c9e974d-6b4f-4c27-87a6-aecfb8573a02
+          version: 4
+          score: 27.5
+          distM: 12.5
+          areaM2: 160.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -112.8540945
+          - 42.781468
+        - gers: c38bf485-79aa-4d17-bc00-d4ce7ccf36bf
+          version: 4
+          score: 19.2
+          distM: 20.8
+          areaM2: 53.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -112.8536735
+          - 42.7815505
+        - gers: 0ea18dc0-1b0f-4874-91e5-735d964b8f0d
+          version: 4
+          score: 9.5
+          distM: 30.5
+          areaM2: 179.6
+          height: 5.377158164978027
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.854298
+          - 42.7815503
+        - gers: b26dcfc6-ecbe-47cc-9112-f59b494884ab
+          version: 4
+          score: 6.0
+          distM: 34.0
+          areaM2: 1686.7
+          height: 4.936473369598389
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8539188
+          - 42.7818714
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Side sash and brick chimneys fixed, but oversize ML footprint (129.7 m2 vs 27x39 ft house) and
+          no digitized photo cap identity/footprint
+        judgeRounds: 3
+  630410cf-ecad-4907-b67c-2f52aa0d9894:
+    gersId: 630410cf-ecad-4907-b67c-2f52aa0d9894
+    nrhpRefs:
+    - '07000002'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '07000002'
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture:
+    - gersId: 630410cf-ecad-4907-b67c-2f52aa0d9894
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 07000002/candidate.gltf
+    modelPath: models/idaho/power/07000002/candidate.gltf
+    bytes: 124538
+    sha256: 6d39eab0d304118c146546f2c83a55f3a327c1c23435661facfc20182cbf24f1
+    web:
+    - ref: '07000002'
+      name: Sparks, Walter, House
+      city: American Falls
+      county: Power
+      address: 408 Roosevelt St.
+      lon: -112.8503145
+      lat: 42.78182925
+      gers: 630410cf-ecad-4907-b67c-2f52aa0d9894
+      eave: 4.0
+      total: 7.2
+    anchor:
+      lon: -112.8503145
+      lat: 42.78182925
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005f0d501a6a365cc0ae47e17a14644540f22213f06b365cc0b9c1508715644540e65ab4006d365cc0cdc82077116445405245f12a6b365cc092ca1473106445405f0d501a6a365cc0ae47e17a14644540
+      bbox:
+      - -112.850403
+      - 42.781752
+      - -112.850226
+      - 42.781907
+    metadata:
+      nrhp:
+        ref: '07000002'
+        name: Sparks, Walter, House
+        resourceType: building
+        address: 408 Roosevelt St.
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 2007-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -112.85039738599994
+        - 42.781776953000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000002.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000002.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000002
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 630410cf-ecad-4907-b67c-2f52aa0d9894
+          version: 4
+          score: 39.5
+          distM: 0.5
+          areaM2: 143.4
+          height: 3.987703561782837
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.5m
+          centroid: &id006
+          - -112.8503145
+          - 42.7818293
+        topCandidates:
+        - gers: 630410cf-ecad-4907-b67c-2f52aa0d9894
+          version: 4
+          score: 39.5
+          distM: 0.5
+          areaM2: 143.4
+          height: 3.987703561782837
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 922e6cc8-99f0-4337-b195-3bb54b784388
+          version: 4
+          score: 16.4
+          distM: 23.6
+          areaM2: 143.8
+          height: 3.7716562747955322
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -112.8500027
+          - 42.7817725
+        - gers: e808719a-0b7a-4cfc-ac87-47b7777b2859
+          version: 4
+          score: 13.3
+          distM: 26.7
+          areaM2: 202.3
+          height: 5.30580472946167
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8505019
+          - 42.7814716
+        - gers: eb7c5171-3734-495f-9a36-8d1063ea1313
+          version: 4
+          score: 4.3
+          distM: 35.7
+          areaM2: 150.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8508635
+          - 42.781968
+        - gers: 63fe33d1-1eda-480a-9688-67413573bebc
+          version: 4
+          score: 0.0
+          distM: 439.3
+          areaM2: 227.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8500675
+          - 42.777695
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Side sash added and roof tightened, but ML width/area still exceeds 25x34 ft nomination and cross-gable
+          roof mass remains oversize/jumbled
+        judgeRounds: 3
+  4347df07-3831-4d1c-83de-1a56e3f86ede:
+    gersId: 4347df07-3831-4d1c-83de-1a56e3f86ede
+    nrhpRefs:
+    - '07000004'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture:
+    - gersId: 4347df07-3831-4d1c-83de-1a56e3f86ede
+      version: 4
+    footprintProblem: too-big
+    modelFile: 07000004/candidate.gltf
+    modelPath: models/idaho/power/07000004/candidate.gltf
+    bytes: 183599
+    sha256: 88ac8dc4f86ed6659c1ba19697b9382031f62e2e9e4b4149fbfaac3336b01eaf
+    web:
+    - ref: '07000004'
+      name: St. John's Episcopal Church
+      city: American Falls
+      county: Power
+      address: 328 Roosevelt St.
+      lon: -112.852021
+      lat: 42.782295333
+      gers: 4347df07-3831-4d1c-83de-1a56e3f86ede
+      eave: 5.5
+      total: 13.0
+    anchor:
+      lon: -112.852021
+      lat: 42.782295333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000624ed02687365cc0e109bdfe24644540d28db0a888365cc06aa510c82564454060e63bf889365cc03143e3892064454056d4601a86365cc0bb46cb811e6445403fac376a85365cc0486b0c3a21644540d87e32c687365cc036ccd07822644540624ed02687365cc0e109bdfe24644540
+      bbox:
+      - -112.852171
+      - 42.782181
+      - -112.851893
+      - 42.782403
+    metadata:
+      nrhp:
+        ref: '07000004'
+        name: St. John's Episcopal Church
+        resourceType: building
+        address: 328 Roosevelt St.
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 2007-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.85207206099994
+        - 42.782182119000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000004.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000004.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000004
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4347df07-3831-4d1c-83de-1a56e3f86ede
+          version: 4
+          score: 36.4
+          distM: 3.6
+          areaM2: 273.2
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 3.6m
+          centroid: &id009
+          - -112.8520406
+          - 42.7822798
+        topCandidates:
+        - gers: 4347df07-3831-4d1c-83de-1a56e3f86ede
+          version: 4
+          score: 36.4
+          distM: 3.6
+          areaM2: 273.2
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: cba4e1de-4008-4f3b-99a4-e3b7ff451adc
+          version: 2
+          score: 8.6
+          distM: 31.4
+          areaM2: 1338.7
+          height: 3.3201351165771484
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.852708
+          - 42.7823096
+        - gers: dd6feda8-efb5-40a1-b0e5-dc1fbd8626d2
+          version: 4
+          score: 5.4
+          distM: 34.6
+          areaM2: 251.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8523184
+          - 42.7818379
+        - gers: 62959bcd-3931-4913-95bb-767b689afed8
+          version: 4
+          score: 0.4
+          distM: 39.6
+          areaM2: 373.3
+          height: 4.385873794555664
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8514892
+          - 42.7820641
+        - gers: d03ec244-ed8e-471d-8bbd-f275df291fca
+          version: 4
+          score: 0.0
+          distM: 447.6
+          areaM2: 949.2
+          height: 4.821726322174072
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8505876
+          - 42.7780991
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Merged nave+ells footprint with inferred internal divisions; belfry still reads partly open-posted
+          between cornice and steep spire despite louvered lancets/slats
+        judgeRounds: 2
+  fcf96ada-fdf5-4f35-98a2-94ed63a7c869:
+    gersId: fcf96ada-fdf5-4f35-98a2-94ed63a7c869
+    nrhpRefs:
+    - 08000252
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture:
+    - gersId: fcf96ada-fdf5-4f35-98a2-94ed63a7c869
+      version: 4
+    footprintProblem: none
+    modelFile: 08000252/candidate.gltf
+    modelPath: models/idaho/power/08000252/candidate.gltf
+    bytes: 142329
+    sha256: d5f94676bbad9cf53a5579b962ad4ab6938717d3959d22720fa6a049995e93da
+    web:
+    - ref: 08000252
+      name: Davie, William, House
+      city: American Falls
+      county: Power
+      address: 703 Hutchinson Ave.
+      lon: -112.85470275
+      lat: 42.78122425
+      gers: fcf96ada-fdf5-4f35-98a2-94ed63a7c869
+      eave: 4.2
+      total: 7.4
+    anchor:
+      lon: -112.85470275
+      lat: 42.78122425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009294f430b4365cc0a0c37c79016445408ca37213b5365cc03c66a032fe6345400a1346b3b2365cc00e164ed2fc634540f8c1f9d4b1365cc041ef8d21006445409294f430b4365cc0a0c37c7901644540
+      bbox:
+      - -112.854802
+      - 42.781153
+      - -112.854604
+      - 42.781295
+    metadata:
+      nrhp:
+        ref: 08000252
+        name: Davie, William, House
+        resourceType: building
+        address: 703 Hutchinson Ave.
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 2008-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -112.85464519399994
+        - 42.78114989100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000252.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000252.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000252
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fcf96ada-fdf5-4f35-98a2-94ed63a7c869
+          version: 4
+          score: 39.0
+          distM: 1.0
+          areaM2: 151.2
+          height: null
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 1.0m
+          centroid: &id012
+          - -112.8547027
+          - 42.7812242
+        topCandidates:
+        - gers: fcf96ada-fdf5-4f35-98a2-94ed63a7c869
+          version: 4
+          score: 39.0
+          distM: 1.0
+          areaM2: 151.2
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: d08b83bc-19da-426a-b4b5-2429abb6dfe4
+          version: 4
+          score: 30.8
+          distM: 9.2
+          areaM2: 165.1
+          height: 3.733680009841919
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.2m
+          centroid:
+          - -112.8547858
+          - 42.781053
+        - gers: 826eb3d2-78c2-4a82-9fea-3afaaead7647
+          version: 1
+          score: 18.5
+          distM: 21.5
+          areaM2: 604.4
+          height: null
+          name: Templo Emanuel Asamblea de Dios
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -112.8542286
+          - 42.781062
+        - gers: 2f6e5523-3097-4c95-99cb-b7f8203904f3
+          version: 4
+          score: 12.2
+          distM: 27.8
+          areaM2: 189.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8548763
+          - 42.7808995
+        - gers: 35e2c1f2-0840-4c92-8a55-8785797ef234
+          version: 4
+          score: 1.1
+          distM: 38.9
+          areaM2: 151.8
+          height: 3.4096763134002686
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8541961
+          - 42.7808597
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Front porch pillars/rails and cottage-window detail are simplified; no digitized photo to verify
+          bay rhythm
+        judgeRounds: 1
+  unmatched-73000688:
+    gersId: null
+    nrhpRefs:
+    - '73000688'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73000688'
+      name: Oregon Trail Historic District
+      city: American Falls
+      county: Power
+      address: SW of American Falls along U.S. 30N
+      lon: -113.04458193833842
+      lat: 42.654350510727994
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73000688'
+        name: Oregon Trail Historic District
+        resourceType: district
+        address: SW of American Falls along U.S. 30N
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1973-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -113.04458193833842
+        - 42.654350510727994
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000688.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000688.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000688
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-74002296:
+    gersId: null
+    nrhpRefs:
+    - '74002296'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74002296'
+      name: Oregon Trail Historic District (Boundary Increase)
+      city: American Falls
+      county: Power
+      address: W of American Falls
+      lon: -113.04458193833842
+      lat: 42.654350510727994
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74002296'
+        name: Oregon Trail Historic District (Boundary Increase)
+        resourceType: district
+        address: W of American Falls
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1974-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -113.04458193833842
+        - 42.654350510727994
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74002296.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74002296.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74002296
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-76000680:
+    gersId: null
+    nrhpRefs:
+    - '76000680'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 353.1m score 0.0'
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000680'
+      name: American Falls East Shore Power Plants
+      city: American Falls
+      county: Power
+      address: ID 39
+      lon: -112.87511473899997
+      lat: 42.776052691000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76000680'
+        name: American Falls East Shore Power Plants
+        resourceType: building
+        address: ID 39
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1976-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -112.87511473899997
+        - 42.776052691000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000680.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000680.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000680
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 52154da6-130c-41de-adae-b17f10c14e53
+          version: 4
+          score: 0.0
+          distM: 353.1
+          areaM2: 224.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8719395
+          - 42.7737395
+        - gers: 94b927d5-bd3d-4490-a891-08b7c8d41f03
+          version: 4
+          score: 0.0
+          distM: 343.5
+          areaM2: 105.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.871962
+          - 42.7738945
+        - gers: 7b8c18a3-d7c6-45ee-a062-47cf4f10d5bc
+          version: 4
+          score: 0.0
+          distM: 365.2
+          areaM2: 114.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8715955
+          - 42.7739025
+        - gers: 7e6aaa4e-1232-42a3-82f2-c04d7549de41
+          version: 4
+          score: 0.0
+          distM: 304.7
+          areaM2: 166.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.87237
+          - 42.774066
+        - gers: 42ae7ce1-8414-4799-88db-b846b6049c6a
+          version: 4
+          score: 0.0
+          distM: 358.5
+          areaM2: 242.7
+          height: 3.4458210468292236
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8715315
+          - 42.774067
+      review: null
+  unmatched-78001097:
+    gersId: null
+    nrhpRefs:
+    - '78001097'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78001097'
+      name: Register Rock
+      city: American Falls
+      county: Power
+      address: W of American Falls on U.S. 30
+      lon: -113.01706183199997
+      lat: 42.65256602000005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78001097'
+        name: Register Rock
+        resourceType: object
+        address: W of American Falls on U.S. 30
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1978-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -113.01706183199997
+        - 42.65256602000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001097.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001097.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001097
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 8ed5c00b-336e-4f85-aa29-967d3f44715a
+          version: 4
+          score: 28.2
+          distM: 11.8
+          areaM2: 200.8
+          height: 4.772076606750488
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.8m
+          centroid:
+          - -113.0169128
+          - 42.6526992
+      review: null
+  1d46bdb7-54a9-4919-9f75-4e3c71086d2a:
+    gersId: 1d46bdb7-54a9-4919-9f75-4e3c71086d2a
+    nrhpRefs:
+    - '87001601'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87001601'
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture:
+    - gersId: 1d46bdb7-54a9-4919-9f75-4e3c71086d2a
+      version: 1
+    footprintProblem: too-big
+    modelFile: 87001601/candidate.gltf
+    modelPath: models/idaho/power/87001601/candidate.gltf
+    bytes: 198436
+    sha256: e9bfe961d3dc2b0fc38ef81e8b9c6687fc9a8ebf857db1d0105727c35ee2153d
+    web:
+    - ref: '87001601'
+      name: Power County Courthouse
+      city: American Falls
+      county: Power
+      address: Bannock Ave.
+      lon: -112.84959309
+      lat: 42.78280459
+      gers: 1d46bdb7-54a9-4919-9f75-4e3c71086d2a
+      eave: 8.5
+      total: 9.2
+    anchor:
+      lon: -112.84959309
+      lat: 42.78280459
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000001c6b35da60365cc04d2ec6c03a644540a35c757863365cc00459aa6631644540c8c8fe1e61365cc0474e70fb2f6445408735954561365cc0ee92dd712f644540463536855f365cc0b999c0632e644540f3f1bf4b5f365cc029f345312f64454029081edf5e365cc0d093d7ef2e644540839e72f15c365cc0e4a320d3356445403571bc4c5e365cc03dbbd7a436644540b21f73af5d365cc0c522e1d6386445401c6b35da60365cc04d2ec6c03a644540
+      bbox:
+      - -112.8498212
+      - 42.7826657
+      - -112.8494228
+      - 42.783043
+    metadata:
+      nrhp:
+        ref: '87001601'
+        name: Power County Courthouse
+        resourceType: building
+        address: Bannock Ave.
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.84952639099998
+        - 42.78290767100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001601.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001601.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001601
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1d46bdb7-54a9-4919-9f75-4e3c71086d2a
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 789.7
+          height: null
+          name: Power County Courthouse
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Power County Courthouse'
+          centroid: &id015
+          - -112.8496157
+          - 42.7828492
+        topCandidates:
+        - gers: 1d46bdb7-54a9-4919-9f75-4e3c71086d2a
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 789.7
+          height: null
+          name: Power County Courthouse
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 9b3d0845-fcc7-49d9-a314-8ed67d1e0383
+          version: 2
+          score: 33.5
+          distM: 22.8
+          areaM2: 1013.3
+          height: 4.246325969696045
+          name: Power County Sheriff
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          - name-sim 0.65 'Power County Sheriff'
+          centroid:
+          - -112.8490381
+          - 42.7829076
+        - gers: 1a59f67d-c057-4a95-a494-8ece3521ae08
+          version: 4
+          score: 4.6
+          distM: 35.4
+          areaM2: 99.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8491495
+          - 42.783179
+        - gers: fa9736fd-0282-4f46-8c8c-d4b26517172a
+          version: 4
+          score: 0.0
+          distM: 446.1
+          areaM2: 136.5
+          height: 3.056913375854492
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8487565
+          - 42.778836
+        - gers: 6457034f-d118-4594-8946-6352cfca8933
+          version: 4
+          score: 0.0
+          distM: 461.6
+          areaM2: 85.1
+          height: 3.6885154247283936
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8476325
+          - 42.778913
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 4.0
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: Centred door and west bays now read with regular five-bay front, but L footprint includes side/rear
+          additions as blank slabs (merged cap)
+        judgeRounds: 3
+  unmatched-93000380:
+    gersId: null
+    nrhpRefs:
+    - '93000380'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000380'
+      name: Oneida Milling and Elevator Company Grain Elevator
+      city: American Falls
+      county: Power
+      address: Offshore in American Falls Reservoir
+      lon: -112.86852576999996
+      lat: 42.78458025800006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000380'
+        name: Oneida Milling and Elevator Company Grain Elevator
+        resourceType: structure
+        address: Offshore in American Falls Reservoir
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1993-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -112.86852576999996
+        - 42.78458025800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000380.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000380.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000380
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: e32785dc-20c0-4caf-b3c1-12ae193a55c7
+          version: 1
+          score: 33.7
+          distM: 6.3
+          areaM2: 85.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.3m
+          centroid:
+          - -112.86857
+          - 42.7844818
+      review: null
+  8e2a0f9a-a726-483e-a7f2-77c566a9f43f:
+    gersId: 8e2a0f9a-a726-483e-a7f2-77c566a9f43f
+    nrhpRefs:
+    - '95000507'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95000507'
+    county: Power
+    countySlug: power
+    alsoInCounties: []
+    overture:
+    - gersId: 8e2a0f9a-a726-483e-a7f2-77c566a9f43f
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 95000507/candidate.gltf
+    modelPath: models/idaho/power/95000507/candidate.gltf
+    bytes: 225485
+    sha256: 246dfb64a105468f256a7a22527090667deccf610ccbcab71cb2033e8e688adc
+    web:
+    - ref: '95000507'
+      name: Bethany Deaconess Hospital
+      city: American Falls
+      county: Power
+      address: 500 Pocatello Highway Ave.
+      lon: -112.848790575
+      lat: 42.78395695
+      gers: 8e2a0f9a-a726-483e-a7f2-77c566a9f43f
+      eave: 5.0
+      total: 7.8
+    anchor:
+      lon: -112.848790575
+      lat: 42.78395695
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000846d1f4d50365cc0dcb529c35d644540ce7cbdb156365cc08b259b6159644540f8a57ede54365cc0f302eca353644540e43675794e365cc044937a0558644540846d1f4d50365cc0dcb529c35d644540
+      bbox:
+      - -112.8490414
+      - 42.7838025
+      - -112.8485397
+      - 42.7841114
+    metadata:
+      nrhp:
+        ref: '95000507'
+        name: Bethany Deaconess Hospital
+        resourceType: building
+        address: 500 Pocatello Highway Ave.
+        city: American Falls
+        county: Power
+        state: IDAHO
+        certDate: 1995-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.84894488399999
+        - 42.78390763300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000507.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000507.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000507
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8e2a0f9a-a726-483e-a7f2-77c566a9f43f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 752.0
+          height: 4.322669982910156
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -112.8487906
+          - 42.7839569
+        topCandidates:
+        - gers: 8e2a0f9a-a726-483e-a7f2-77c566a9f43f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 752.0
+          height: 4.322669982910156
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 1fa9a2bb-46cd-4d93-abe3-07b4799de062
+          version: 4
+          score: 11.6
+          distM: 28.4
+          areaM2: 260.1
+          height: 3.0964252948760986
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8492193
+          - 42.7836406
+        - gers: 9489741a-a66d-42a0-a379-f688f448dd0d
+          version: 4
+          score: 0.0
+          distM: 441.6
+          areaM2: 145.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8489235
+          - 42.7798317
+        - gers: 28446b6f-8794-4a3b-9003-2582b2426363
+          version: 4
+          score: 0.0
+          distM: 516.7
+          areaM2: 150.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.852268
+          - 42.77984
+        - gers: 9e51be99-3c53-4bda-893c-46dac1208e8a
+          version: 4
+          score: 0.0
+          distM: 444.2
+          areaM2: 170.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.8477135
+          - 42.7799045
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Three-light Chicago windows and brick basement fixed and H-plan reads, but rectangular ML footprint
+          fills modified-H notches vs 107x57 ft envelope
+        judgeRounds: 3

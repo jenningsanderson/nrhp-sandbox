@@ -1,0 +1,537 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Madison
+countySlug: madison
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -111.797299
+- 43.810887
+- -111.765194
+- 43.837446
+counts:
+  entries: 3
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  ac81f0b9-5b5c-47ff-b638-7c49369fd86b:
+    gersId: ac81f0b9-5b5c-47ff-b638-7c49369fd86b
+    nrhpRefs:
+    - '74000745'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '74000745'
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    overture:
+    - gersId: ac81f0b9-5b5c-47ff-b638-7c49369fd86b
+      version: 2
+    footprintProblem: too-big
+    modelFile: 74000745/candidate.gltf
+    modelPath: models/idaho/madison/74000745/candidate.gltf
+    bytes: 306978
+    sha256: 2a1c7b887c9e0e4dc3b713dc60ef284444d599bc3933f70064f9a33660594bb9
+    web:
+    - ref: '74000745'
+      name: Rexburg Stake Tabernacle
+      city: Rexburg
+      county: Madison
+      address: 25 N. Center St.
+      lon: -111.784313856
+      lat: 43.827415681
+      gers: ac81f0b9-5b5c-47ff-b638-7c49369fd86b
+      eave: 7.8
+      total: 12.6
+    anchor:
+      lon: -111.784313856
+      lat: 43.827415681
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000322a5f8635f25bc0888961e2eae945402545bf1138f25bc0c94adddfeae945403166a60f38f25bc09d0c33d9e4e945407ca64d8b30f25bc0af4912dfe4e945407ca64d8b30f25bc0918c8b59e5e945408352b4722ff25bc0254c625ae5e945404db21f732ff25bc0e95b8bbbe6e945403afcda9f30f25bc0549cb4bae6e94540055c46a030f25bc07d9f60b5e8e9454053e5208d2ff25bc0125f37b6e8e945401d458c8d2ff25bc0418177f2e9e94540523ea99b30f25bc0418177f2e9e945401d9e149c30f25bc0d554bbcbeae9454087318e3633f25bc0acd50dcaeae945401bf1643733f25bc05156c2c9ece94540c7e9358735f25bc028d714c8ece94540322a5f8635f25bc0888961e2eae94540
+      bbox:
+      - -111.7846722
+      - 43.8272964
+      - -111.784146
+      - 43.8275387
+    metadata:
+      nrhp:
+        ref: '74000745'
+        name: Rexburg Stake Tabernacle
+        resourceType: building
+        address: 25 N. Center St.
+        city: Rexburg
+        county: Madison
+        state: IDAHO
+        certDate: 1974-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.78429874099999
+        - 43.827445502000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000745.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000745.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000745
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ac81f0b9-5b5c-47ff-b638-7c49369fd86b
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 859.3
+          height: 7.8263092041015625
+          name: Tabernacle / Civic Center
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -111.7844307
+          - 43.8273978
+        topCandidates:
+        - gers: ac81f0b9-5b5c-47ff-b638-7c49369fd86b
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 859.3
+          height: 7.8263092041015625
+          name: Tabernacle / Civic Center
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b6d3f9e8-dcea-427b-938d-ce7824ffd33d
+          version: 2
+          score: 38.3
+          distM: 390.6
+          areaM2: 320.7
+          height: 4.234536170959473
+          name: Rexburg Vision Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.53 'Rexburg Vision Center'
+          - road-name in building name
+          centroid:
+          - -111.7821627
+          - 43.8241565
+        - gers: 857fdb74-14b3-4413-918f-7b247766873b
+          version: 2
+          score: 38.3
+          distM: 362.5
+          areaM2: 137.1
+          height: 4.38733434677124
+          name: Rexburg Vision Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.53 'Rexburg Vision Center'
+          - road-name in building name
+          centroid:
+          - -111.7835054
+          - 43.8241654
+        - gers: 5ecac5d3-ebf2-4ec4-8c3f-7a2424fbf8a3
+          version: 1
+          score: 13.6
+          distM: 219.0
+          areaM2: 74.6
+          height: null
+          name: Rexburg Computer LLC
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.55 'Rexburg Computer LLC'
+          centroid:
+          - -111.7816109
+          - 43.8280259
+        - gers: 77a8296a-49d7-4716-801e-9adc857f1091
+          version: 3
+          score: 13.4
+          distM: 202.8
+          areaM2: 2025.9
+          height: 5.54506254196167
+          name: Rexburg City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Rexburg City Hall'
+          centroid:
+          - -111.7814813
+          - 43.826909
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Twin towers flank three arches with round windows, but towers squat with flat caps under huge
+          hip slab and sides sparse in merged tabernacle+civic envelope
+        judgeRounds: 3
+  16f4fdf8-9ba8-4ff0-9436-d9933a70d6db:
+    gersId: 16f4fdf8-9ba8-4ff0-9436-d9933a70d6db
+    nrhpRefs:
+    - '87001587'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87001587'
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    overture:
+    - gersId: 16f4fdf8-9ba8-4ff0-9436-d9933a70d6db
+      version: 2
+    footprintProblem: too-big
+    modelFile: 87001587/candidate.gltf
+    modelPath: models/idaho/madison/87001587/candidate.gltf
+    bytes: 277623
+    sha256: f6b76dd2fcfdbdf47fe48016073e63bcb92a0db6484e647ee2416f95c7d97b82
+    web:
+    - ref: '87001587'
+      name: Madison County Courthouse
+      city: Rexburg
+      county: Madison
+      address: E. Main St.
+      lon: -111.778720233
+      lat: 43.826454278
+      gers: 16f4fdf8-9ba8-4ff0-9436-d9933a70d6db
+      eave: 8.6
+      total: 10.0
+    anchor:
+      lon: -111.778720233
+      lat: 43.826454278
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001300000021d73cfdd6f15bc0368bbc51d0e94540ca8f53cfddf15bc01e49ee55d0e9454029af95d0ddf15bc045eff906cbe945403618343eddf15bc045eff906cbe9454000789f3eddf15bc0ffec478ac8e9454055e4c6e3d8f15bc040aec387c8e94540eaa39de4d8f15bc0596c938ac6e9454080249122d7f15bc02fede588c6e945404a84fc22d7f15bc00732f1fdc3e94540469feaebd4f15bc072721afdc3e9454010ff55ecd4f15bc031f9556fc3e945406b0b7492d2f15bc0077aa86dc3e945406b0b7492d2f15bc0fbf900eec3e94540c573b680d0f15bc0d17a53ecc3e9454072755b7dd0f15bc0a3c3e85ecce94540a79f26e9d0f15bc0a3c3e85ecce945407d2079e7d0f15bc0d163ef20d1e9454021d73cfdd6f15bc0b9212125d1e9454021d73cfdd6f15bc0368bbc51d0e94540
+      bbox:
+      - -111.7791635
+      - 43.8262765
+      - -111.7783502
+      - 43.8266951
+    metadata:
+      nrhp:
+        ref: '87001587'
+        name: Madison County Courthouse
+        resourceType: building
+        address: E. Main St.
+        city: Rexburg
+        county: Madison
+        state: IDAHO
+        certDate: 1987-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.77819352299997
+        - 43.82658685800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001587.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001587.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001587
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 16f4fdf8-9ba8-4ff0-9436-d9933a70d6db
+          version: 2
+          score: 51.8
+          distM: 13.2
+          areaM2: 2327.7
+          height: 6.025031089782715
+          name: Madison County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 13.2m
+          - name-sim 1.00 'Madison County Courthouse'
+          centroid: &id006
+          - -111.7787062
+          - 43.8265092
+        topCandidates:
+        - gers: 16f4fdf8-9ba8-4ff0-9436-d9933a70d6db
+          version: 2
+          score: 51.8
+          distM: 13.2
+          areaM2: 2327.7
+          height: 6.025031089782715
+          name: Madison County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 12eba745-b4e1-4389-a7b7-b8f52fc5dd59
+          version: 2
+          score: 20.8
+          distM: 19.2
+          areaM2: 288.2
+          height: 4.976754188537598
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.2m
+          centroid:
+          - -111.7784401
+          - 43.8267994
+        - gers: a9a05018-d27c-4f4d-908d-c9545d878f86
+          version: 2
+          score: 17.0
+          distM: 60.9
+          areaM2: 1946.9
+          height: 5.694456100463867
+          name: Madison County Sheriff
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.68 'Madison County Sheriff'
+          centroid:
+          - -111.7791729
+          - 43.8269373
+        - gers: a4cd24d7-a008-41f7-b1ea-4bc62485f312
+          version: 1
+          score: 14.8
+          distM: 135.1
+          areaM2: 744.1
+          height: null
+          name: Madison County Administration
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.59 'Madison County Administration'
+          centroid:
+          - -111.779701
+          - 43.8257216
+        - gers: cb79dcbc-1763-466e-bb30-40c90975e32a
+          version: 1
+          score: 12.8
+          distM: 257.4
+          areaM2: 371.4
+          height: null
+          name: Community Care
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Community Care'
+          centroid:
+          - -111.781334
+          - 43.8257697
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Centred balustraded entrance and pilasters improved, but seven-bay front still not legible as
+          centred front and sides blank in merged courthouse+expansion envelope
+        judgeRounds: 3
+  a4a812b9-3ac0-46a8-9a94-bfb31b6530ef:
+    gersId: a4a812b9-3ac0-46a8-9a94-bfb31b6530ef
+    nrhpRefs:
+    - '89000329'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000329'
+    county: Madison
+    countySlug: madison
+    alsoInCounties: []
+    overture:
+    - gersId: a4a812b9-3ac0-46a8-9a94-bfb31b6530ef
+      version: 2
+    footprintProblem: none
+    modelFile: 89000329/candidate.gltf
+    modelPath: models/idaho/madison/89000329/candidate.gltf
+    bytes: 486933
+    sha256: 9668bae9e4a45bfe88318573381b7a57ba9325cc06253c549f904cfb862835f1
+    web:
+    - ref: '89000329'
+      name: Spori, Jacob, Building
+      city: Rexburg
+      county: Madison
+      address: 100 E. 2nd South
+      lon: -111.782446843
+      lat: 43.82084693
+      gers: a4a812b9-3ac0-46a8-9a94-bfb31b6530ef
+      eave: 11.4
+      total: 15.2
+    anchor:
+      lon: -111.782446843
+      lat: 43.82084693
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001800000083609f4a17f25bc031b0332a15e94540addf4c4c17f25bc0fda8e1b611e94540addf4c4c17f25bc003c875f810e945401820764b17f25bc00ae7093a10e94540c4211b4817f25bc02fe301c00ce9454049f2012615f25bc017a133c40ce945407e92962515f25bc059aa66310ce94540374591ff13f25bc018e9ea330ce9454073edb02e13f25bc0416898350ce9454020add62e12f25bc0416898350ce94540c206fafa10f25bc018e9ea330ce94540f7a68efa10f25bc04d58d1d50ce945406f6d97ec0ef25bc0f95976d20ce94540f2ef8ee70ef25bc02578431a15e9454003b16ce610f25bc0e3b6c71c15e94540395101e610f25bc084c2fb0516e945401a7ad51412f25bc0ad41a90716e945401a7ad51412f25bc0e9595a5716e9454008686cf912f25bc07d19315816e9454079ef03eb13f25bc012d9075916e94540434f6feb13f25bc01882d20616e945409cf05c2915f25bc0ad41a90716e945406650c82915f25bc07271af2715e9454083609f4a17f25bc031b0332a15e94540
+      bbox:
+      - -111.782672
+      - 43.8206846
+      - -111.7821597
+      - 43.8209945
+    metadata:
+      nrhp:
+        ref: '89000329'
+        name: Spori, Jacob, Building
+        resourceType: building
+        address: 100 E. 2nd South
+        city: Rexburg
+        county: Madison
+        state: IDAHO
+        certDate: 1989-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -111.78222323799997
+        - 43.82088694600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000329.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000329.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000329
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a4a812b9-3ac0-46a8-9a94-bfb31b6530ef
+          version: 2
+          score: 107.5
+          distM: 0.0
+          areaM2: 1268.9
+          height: 10.940678596496582
+          name: Jacob Spori Building
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.70 'Jacob Spori Building'
+          centroid: &id009
+          - -111.7824163
+          - 43.8208341
+        topCandidates:
+        - gers: a4a812b9-3ac0-46a8-9a94-bfb31b6530ef
+          version: 2
+          score: 107.5
+          distM: 0.0
+          areaM2: 1268.9
+          height: 10.940678596496582
+          name: Jacob Spori Building
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: fb6dcafd-2897-45bc-8bae-988b4cb5bcf1
+          version: 2
+          score: 15.2
+          distM: 373.4
+          areaM2: 3619.0
+          height: 8.334396362304688
+          name: Spencer W. Kimball Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.61 'Spencer W. Kimball Building'
+          centroid:
+          - -111.7814966
+          - 43.8170954
+        - gers: 1df7172d-613a-4408-9684-6992cdc5d43a
+          version: 2
+          score: 14.6
+          distM: 25.4
+          areaM2: 918.4
+          height: null
+          name: Visual Arts Studio
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -111.7817084
+          - 43.8208254
+        - gers: 79fe40e8-926e-421f-b379-9032bcc0154c
+          version: 2
+          score: 13.8
+          distM: 393.2
+          areaM2: 3912.3
+          height: 9.416007041931152
+          name: John Taylor Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'John Taylor Building'
+          centroid:
+          - -111.7825005
+          - 43.8169423
+        - gers: 2f0a660e-016b-4780-a199-f5614c01ace4
+          version: 3
+          score: 13.1
+          distM: 41.7
+          areaM2: 2759.4
+          height: 7.018211364746094
+          name: John L. Clarke Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'John L. Clarke Building'
+          centroid:
+          - -111.7817521
+          - 43.8202416
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Entrance pavilion now centred on long front with dormers/string courses, but block and hip roof
+          oversize and pavilion miniaturised vs photo
+        judgeRounds: 3
