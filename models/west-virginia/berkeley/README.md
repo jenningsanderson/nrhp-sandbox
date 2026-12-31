@@ -1,0 +1,137 @@
+# Berkeley County, West Virginia — NRHP models
+
+Code only in GitHub: `index.yaml` (NRHP ref → GERS census) + per-building
+`<NRHP_REF>/sculpt.py` + `README.md`. Actual models/packages are in the
+separate county archive `west-virginia-berkeley-models.zip` (download/S3, not git).
+Ship everything with quality noted; iterate up to 10 rounds while improving.
+
+- Census entries: 122 · sculpt scripts: 0 · census refs without sculpt: 122
+- Index counts: `{"entries": 122, "finished": 0, "held": 0, "queued": 36, "unmatched": 86, "publishableRefs": 0}`
+
+| NRHP ref | Building | City | GERS | Status | Quality verdict | Score |
+|---|---|---|---|---|---|---|
+
+## Census refs without a sculpt script yet
+
+- 00001310 Boggs, William, Farm — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 02001519 Martinsburg, Mining, Manufacturing & Improvement Co. Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 02001520 Hedges Chapel — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 02001522 Ropp, Baker, House — status unmatched, held: no defensible footprint: nearest candidate 24.6m score 15.4
+- 02001523 Ropp, R.C., House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 02001524 Rosemont Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 02001526 Speck, Peter, House — status unmatched, held: no defensible footprint: nearest candidate 8.6m score 31.4
+- 02001527 Turner, Priscilla Strode, House — status unmatched, held: no defensible footprint: nearest candidate 372.9m score 0.0
+- 02001681 Rees, Morris, III House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 02001689 Pitzer, Elias, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 03000347 Colston, Edward, House — status unmatched, held: no defensible footprint: nearest candidate 9.1m score 30.9
+- 03001045 Baltimore and Ohio Railroad Martinsburg Shops — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 04000028 Robinson--Tabb House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 04000029 Snyder, Benjamin H., House — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 04000031 Hollida, George Washington, House — status unmatched, held: no defensible footprint: nearest candidate 9.2m score 30.8
+- 04000032 Nadenbousch, Moses, House — status unmatched, held: no defensible footprint: nearest candidate 515.4m score 0.0
+- 04000033 VanMetre, John, House — status unmatched, held: no defensible footprint: nearest candidate 432.4m score 0.0
+- 04000306 Tabler's Station Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 04000308 Spring Mills Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 04000310 Overlook — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 04000311 Maidstone-on-the-Potomac — status unmatched, held: no defensible footprint: nearest candidate 565.8m score 30.0
+- 04000312 Lee-Throckmorton--McDonald House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 04000314 Clary's Mountain Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 06000167 Miller Tavern and Farm — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 06000168 Evans, John, House — status unmatched, held: no defensible footprint: nearest candidate 441.8m score 0.0
+- 06000169 Marlowe Consolidated School — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 06000170 Newcomer Mansion — status unmatched, held: no defensible footprint: nearest candidate 571.8m score 0.0
+- 06000171 Scrabble Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 06000172 Snodgrass Tavern (Boundary Increase) — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 06000173 Strode--Morrison--Tabler House and Farm — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 06001044 Mason, James, House and Farm — status unmatched, held: no candidate footprint within 300m of NRHP point
+- 07000781 Boyd Avenue Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 07001414 West Martinsburg Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 08000927 Schlack, George, House — status unmatched, held: no defensible footprint: nearest candidate 15.1m score 24.9
+- 08000928 Mt. Pleasant School — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 08001403 Orndoff-Cross House — status unmatched, held: no defensible footprint: nearest candidate 19.7m score 20.3
+- 09001189 Vanmetre, Thomas, House — status unmatched, held: no defensible footprint: nearest candidate 379.8m score 0.0
+- 100009139 Citizens National Bank — status unmatched, held: no defensible footprint: nearest candidate 21.9m score 18.1
+- 100011742 Forest Hill School — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 70000649 Boydville — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 70000650 Stephen, Adam, House — status unmatched, held: no defensible footprint: nearest candidate 535.8m score 0.0
+- 73001896 Snodgrass Tavern — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 74001995 Federal Aviation Administration Records Center — status unmatched, held: no defensible footprint: nearest candidate 8.9m score 31.1
+- 76001929 Ar-Qua Springs — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 76001930 Cunningham, Samuel, House — status unmatched, held: no defensible footprint: nearest candidate 6.5m score 33.5
+- 76001931 Hedges, Samuel, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 77001372 Swan Pond — status unmatched, held: no defensible footprint: nearest candidate 404.1m score 0.0
+- 77001373 Van Metre Ford Stone Bridge — status unmatched, held: structure: tier S, never forced into a building footprint
+- 79002569 Apollo Theatre — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 80004408 Maidstone Manor Farm — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004409 Drinker, John, House — status unmatched, held: site: tier S, never forced into a building footprint
+- 80004410 Darkesville Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004411 Campbellton — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 80004412 Bunker Hill Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004413 Boydville Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004414 Boomtown Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004415 Baltimore and Ohio and Related Industries Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004416 Downtown Martinsburg Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004417 East Martinsburg Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004418 Hedges-Robinson-Myers House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 80004419 Hedgesville Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004420 Mill Creek Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004421 Jones Mill Run Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004422 Mount Zion Baptist Church — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 80004423 Myers House — status unmatched, held: no defensible footprint: nearest candidate 12.9m score 27.1
+- 80004424 Redbud Hollow — status unmatched, held: no defensible footprint: nearest candidate 256.8m score 0.0
+- 80004425 Swan Pond Manor Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004426 Tuscarora Creek Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004427 Watkins Ferry Toll House — status unmatched, held: no defensible footprint: nearest candidate 440.5m score 0.0
+- 80004428 White Bush — status unmatched, held: no defensible footprint: nearest candidate 7.5m score 32.5
+- 80004429 Ridge Road Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004430 South Water Street Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004431 Edgewood — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 80004432 Faraway Farm — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 80004433 Green Hill Cemetery Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004434 French, Teter Myers, House — status unmatched, held: no defensible footprint: nearest candidate 10.4m score 29.6
+- 80004435 Harlan Spring Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004436 Harmony Cemetery — status unmatched, held: site: tier S, never forced into a building footprint
+- 80004437 Power Plant and Dam No. 4 — status unmatched, held: no defensible footprint: nearest candidate 515.9m score 0.0
+- 80004438 Power Plant and Dam No. 5 — status unmatched, held: no defensible footprint: nearest candidate 298.3m score 0.0
+- 80004439 Continental Clay Brick Plant — status unmatched, held: structure: tier S, never forced into a building footprint
+- 80004440 Union Bryarly's Mill — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 80004882 Aspen Hall — status unmatched, held: no defensible footprint: nearest candidate 61.8m score 25.0
+- 84003470 Gold, Washington, House — status unmatched, held: no defensible footprint: nearest candidate 9.2m score 30.8
+- 84003473 Hedges, Decatur, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 84003476 Lick Run Plantation — status unmatched, held: no defensible footprint: nearest candidate 11.7m score 28.3
+- 84003477 McKown, Gilbert and Samuel, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 84003480 Morgan Chapel and Graveyard — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 84003489 Morgan, William G., House — status unmatched, held: no defensible footprint: nearest candidate 12.5m score 27.5
+- 84003495 Rees, John, David, and Jacob, House — status unmatched, held: no defensible footprint: nearest candidate 6.4m score 33.6
+- 84003500 Tabb, Edward, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 84003504 VanDoren, Jacob, House — status unmatched, held: no defensible footprint: nearest candidate 469.0m score 0.0
+- 84003508 Wilson, William, House — status unmatched, held: no defensible footprint: nearest candidate 544.9m score 0.0
+- 85001518 Hughes-Cunningham House — status unmatched, held: no defensible footprint: nearest candidate 6.4m score 33.6
+- 85001519 Morgan-Gold House — status unmatched, held: no defensible footprint: nearest candidate 7.8m score 32.2
+- 85001520 Kearfott-Bane House — status unmatched, held: no defensible footprint: nearest candidate 11.5m score 28.5
+- 85001521 Rush-Miller House — status unmatched, held: no defensible footprint: nearest candidate 6.1m score 33.9
+- 85001524 Wilson, Mary Park, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 85001526 Seibert, Henry J., II, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 85002409 Hays-Gerrard House — status unmatched, held: no defensible footprint: nearest candidate 253.2m score 25.0
+- 86000202 Brown, Thomas, House, — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 91000549 Mulliss, George W. F., House — status unmatched, held: no defensible footprint: nearest candidate 9.8m score 30.2
+- 91000553 Burwell, James Nathanial, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 91000554 Downs, Charles, II, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 91000555 Stuckey House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 91000556 Hedges--Lemen House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 91000557 Kunkel, Elizabeth, House — status unmatched, held: no defensible footprint: nearest candidate 474.6m score 0.0
+- 91001008 Gerrardstown Historic District — status unmatched, held: district: census entry only, no single defensible building footprint forced; contributing buildings not individually matched this run
+- 94001289 VanMetre, Nathan, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 94001290 Abell--Kilbourn House — status unmatched, held: no defensible footprint: nearest candidate 9.0m score 31.0
+- 94001291 Strayer--Couchman House — status unmatched, held: no defensible footprint: nearest candidate 241.0m score 0.0
+- 94001292 Cool Spring Farm — status unmatched, held: no defensible footprint: nearest candidate 6.2m score 33.8
+- 94001293 Hedges, Owen Tudor, House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 94001294 Hays--Pitzer House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 94001295 Thunder Hill Farm — status unmatched, held: no defensible footprint: nearest candidate 24.3m score 15.7
+- 94001296 Baldwin--Grantham House — status unmatched, held: no defensible footprint: nearest candidate 23.5m score 16.5
+- 94001297 Stone House Mansion — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 94001298 Rauch House — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 94001299 Parks's Gap Bridge — status unmatched, held: structure: tier S, never forced into a building footprint
+- 94001344 Tomahawk Spring — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 94001345 Smoketown School — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued
+- 95000417 Opequon Golf Club — status queued, held: matched score>=34 in wave1 Overture part51; sculpt queued

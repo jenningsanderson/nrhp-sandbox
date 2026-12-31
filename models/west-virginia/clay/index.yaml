@@ -1,0 +1,158 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Clay
+countySlug: clay
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.096271
+- 38.450177
+- -81.070271
+- 38.470177
+counts:
+  entries: 1
+  finished: 0
+  held: 0
+  queued: 1
+  unmatched: 0
+  publishableRefs: 0
+models:
+  1225856e-7372-4e12-8d1f-e605550716c4:
+    gersId: 1225856e-7372-4e12-8d1f-e605550716c4
+    nrhpRefs:
+    - '79002573'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Clay
+    countySlug: clay
+    alsoInCounties: []
+    overture:
+    - gersId: 1225856e-7372-4e12-8d1f-e605550716c4
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79002573'
+      name: Old Clay County Courthouse
+      city: Clay
+      county: Clay
+      address: Main St.
+      lon: -81.08327080799995
+      lat: 38.46017746000007
+      gers: 1225856e-7372-4e12-8d1f-e605550716c4
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79002573'
+        name: Old Clay County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Clay
+        county: Clay
+        state: WEST VIRGINIA
+        certDate: 1979-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.08327080799995
+        - 38.46017746000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002573.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002573.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002573
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 1225856e-7372-4e12-8d1f-e605550716c4
+          version: 1
+          score: 35.8
+          distM: 4.2
+          areaM2: 493.9
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 4.2m
+          centroid: &id003
+          - -81.0833956
+          - 38.4602895
+        topCandidates:
+        - gers: 1225856e-7372-4e12-8d1f-e605550716c4
+          version: 1
+          score: 35.8
+          distM: 4.2
+          areaM2: 493.9
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0bf3b746-0c5a-4dcf-b4fb-fb5a40df5e2e
+          version: 1
+          score: 25.0
+          distM: 315.8
+          areaM2: 217.8
+          height: null
+          name: Clay County Public Services Distrist
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.0804783
+          - 38.459221
+        - gers: aae1b854-25b4-4566-bff1-781704d8f5d0
+          version: 1
+          score: 15.5
+          distM: 24.5
+          areaM2: 172.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -81.0830679
+          - 38.4599874
+        - gers: 664ecfe4-d6a2-494d-9a45-6f60be091f10
+          version: 1
+          score: 4.7
+          distM: 35.3
+          areaM2: 129.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.0829665
+          - 38.4599726
+        - gers: 92632517-0b0a-422a-8eb8-204e8b4553f3
+          version: 3
+          score: 2.0
+          distM: 38.0
+          areaM2: 293.3
+          height: 3.467604637145996
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.0836025
+          - 38.4605206
+      review: null

@@ -1,0 +1,479 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Boone
+countySlug: boone
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.835653
+- 37.973875
+- -81.522643
+- 38.165359
+counts:
+  entries: 4
+  finished: 0
+  held: 0
+  queued: 2
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-00000292:
+    gersId: null
+    nrhpRefs:
+    - 00000292
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Boone
+    countySlug: boone
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 00000292
+      name: Nellis Historic District
+      city: Nellis
+      county: Boone
+      address: Off Cty Rte. 1
+      lon: -81.74094127862759
+      lat: 38.15535916232826
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 00000292
+        name: Nellis Historic District
+        resourceType: district
+        address: Off Cty Rte. 1
+        city: Nellis
+        county: Boone
+        state: WEST VIRGINIA
+        certDate: 2000-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 82
+        point:
+        - -81.74094127862759
+        - 38.15535916232826
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000292.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000292.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000292
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  59de5a41-9462-41d4-82ae-f261f84e90d9:
+    gersId: 59de5a41-9462-41d4-82ae-f261f84e90d9
+    nrhpRefs:
+    - 07000779
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Boone
+    countySlug: boone
+    alsoInCounties: []
+    overture:
+    - gersId: 59de5a41-9462-41d4-82ae-f261f84e90d9
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 07000779
+      name: Madison National Bank
+      city: Madison
+      county: Boone
+      address: 375 Main St.
+      lon: -81.82265275899994
+      lat: 38.06401345000006
+      gers: 59de5a41-9462-41d4-82ae-f261f84e90d9
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 07000779
+        name: Madison National Bank
+        resourceType: building
+        address: 375 Main St.
+        city: Madison
+        county: Boone
+        state: WEST VIRGINIA
+        certDate: 2007-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.82265275899994
+        - 38.06401345000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000779.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000779.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000779
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 59de5a41-9462-41d4-82ae-f261f84e90d9
+          version: 1
+          score: 43.3
+          distM: 21.7
+          areaM2: 223.1
+          height: null
+          name: Madison National Bank
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 21.7m
+          - name-sim 1.00 'Madison National Bank'
+          centroid: &id003
+          - -81.822416
+          - 38.0641771
+        topCandidates:
+        - gers: 59de5a41-9462-41d4-82ae-f261f84e90d9
+          version: 1
+          score: 43.3
+          distM: 21.7
+          areaM2: 223.1
+          height: null
+          name: Madison National Bank
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 06c71178-9328-492c-98a7-e3af23867240
+          version: 1
+          score: 26.3
+          distM: 13.7
+          areaM2: 217.6
+          height: null
+          name: Boone-Madison Public Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.7m
+          centroid:
+          - -81.8224457
+          - 38.0641051
+        - gers: ff917baa-fba2-4dde-8382-198344dcc163
+          version: 1
+          score: 8.6
+          distM: 31.4
+          areaM2: 424.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.822342
+          - 38.0642713
+        - gers: d25c06b4-9d37-4368-8db5-2941d2183606
+          version: 3
+          score: 0.0
+          distM: 604.5
+          areaM2: 75.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.8187875
+          - 38.0600639
+        - gers: c0f55eb0-3396-4bf8-8b8d-926d6ace1c37
+          version: 3
+          score: 0.0
+          distM: 488.0
+          areaM2: 76.5
+          height: 6.3560662269592285
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.820545
+          - 38.0600905
+      review: null
+  unmatched-13000955:
+    gersId: null
+    nrhpRefs:
+    - '13000955'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 369.0m score 15.9'
+    heldRefs: []
+    county: Boone
+    countySlug: boone
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000955'
+      name: Whitesville School
+      city: Whitesville
+      county: Boone
+      address: 37949 Coal River Rd.
+      lon: -81.53564328899995
+      lat: 37.983875056000045
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13000955'
+        name: Whitesville School
+        resourceType: building
+        address: 37949 Coal River Rd.
+        city: Whitesville
+        county: Boone
+        state: WEST VIRGINIA
+        certDate: 2013-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.53564328899995
+        - 37.983875056000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000955.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000955.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000955
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: dd272f9e-09ea-47b3-81b1-b80d28136d7e
+          version: 1
+          score: 15.9
+          distM: 369.0
+          areaM2: 160.6
+          height: null
+          name: Whitesville Public Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.64 'Whitesville Public Library'
+          centroid:
+          - -81.5347899
+          - 37.9805768
+        - gers: b6f8e728-51ea-40bc-b0d3-c974150eb63c
+          version: 3
+          score: 0.0
+          distM: 517.7
+          areaM2: 128.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.5330572
+          - 37.9798983
+        - gers: b17c828d-f664-433d-8cc8-a0470ab7dee2
+          version: 3
+          score: 0.0
+          distM: 489.2
+          areaM2: 80.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.5334595
+          - 37.9799125
+        - gers: 9cde3264-bff8-4d82-97b6-f86d109e92bc
+          version: 3
+          score: 0.0
+          distM: 553.7
+          areaM2: 234.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.5323473
+          - 37.979932
+        - gers: e66a20a0-91c6-4d64-ad2c-4b9b8d6a2de7
+          version: 3
+          score: 0.0
+          distM: 476.6
+          areaM2: 98.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.5336943
+          - 37.9799862
+      review: null
+  5ca678da-b856-4c1d-bc1f-19a1c793f2f1:
+    gersId: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
+    nrhpRefs:
+    - '81000596'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Boone
+    countySlug: boone
+    alsoInCounties: []
+    overture:
+    - gersId: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '81000596'
+      name: Boone County Courthouse
+      city: Madison
+      county: Boone
+      address: State St.
+      lon: -81.81880538199994
+      lat: 38.06656389300008
+      gers: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '81000596'
+        name: Boone County Courthouse
+        resourceType: building
+        address: State St.
+        city: Madison
+        county: Boone
+        state: WEST VIRGINIA
+        certDate: 1981-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.81880538199994
+        - 38.06656389300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000596.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000596.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000596
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
+          version: 1
+          score: 55.3
+          distM: 9.7
+          areaM2: 1001.1
+          height: null
+          name: Boone County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 9.7m
+          - name-sim 1.00 'Boone County Courthouse'
+          centroid: &id006
+          - -81.8190827
+          - 38.0665088
+        topCandidates:
+        - gers: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
+          version: 1
+          score: 55.3
+          distM: 9.7
+          areaM2: 1001.1
+          height: null
+          name: Boone County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: d361996c-79f9-401e-b4c0-0ae0b78b4956
+          version: 1
+          score: 35.2
+          distM: 26.9
+          areaM2: 738.7
+          height: null
+          name: Boone County Courthouse Annex
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.88 'Boone County Courthouse Annex'
+          centroid:
+          - -81.8185321
+          - 38.0662384
+        - gers: 72747b2e-bd55-4089-965b-3828a6156d78
+          version: 1
+          score: 16.7
+          distM: 23.3
+          areaM2: 188.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -81.8187395
+          - 38.0668279
+        - gers: ae34b7f2-4bc5-4c03-8a35-b7646ba809cb
+          version: 3
+          score: 0.0
+          distM: 558.1
+          areaM2: 158.7
+          height: 3.1860063076019287
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8155245
+          - 38.0626073
+        - gers: 947049e0-1563-417e-a8d8-f56c912d2ae9
+          version: 3
+          score: 0.0
+          distM: 450.3
+          areaM2: 153.6
+          height: 4.597569465637207
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8201664
+          - 38.0626317
+      review: null

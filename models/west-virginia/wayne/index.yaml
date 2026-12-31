@@ -1,0 +1,997 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Wayne
+countySlug: wayne
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.606724
+- 38.012827
+- -82.418594
+- 38.409972
+counts:
+  entries: 8
+  finished: 0
+  held: 0
+  queued: 3
+  unmatched: 5
+  publishableRefs: 0
+models:
+  unmatched-02001531:
+    gersId: null
+    nrhpRefs:
+    - '02001531'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001531'
+      name: Camp Mad Anthony Wayne
+      city: Huntington
+      county: Wayne
+      address: 2125 Spring Valley Dr.
+      lon: -82.51290960706989
+      lat: 38.36791516058301
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001531'
+        name: Camp Mad Anthony Wayne
+        resourceType: building
+        address: 2125 Spring Valley Dr.
+        city: Huntington
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 2002-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -82.51290960706989
+        - 38.36791516058301
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001531.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001531.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001531
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  6b325ef3-36c2-482d-855e-63fd8830a7c3:
+    gersId: 6b325ef3-36c2-482d-855e-63fd8830a7c3
+    nrhpRefs:
+    - '100001903'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 6b325ef3-36c2-482d-855e-63fd8830a7c3
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100001903'
+      name: Fort Gay High School
+      city: Fort Gay
+      county: Wayne
+      address: 675 Court St.
+      lon: -82.59372429599995
+      lat: 38.11675144700007
+      gers: 6b325ef3-36c2-482d-855e-63fd8830a7c3
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100001903'
+        name: Fort Gay High School
+        resourceType: building
+        address: 675 Court St.
+        city: Fort Gay
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 2017-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -82.59372429599995
+        - 38.11675144700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001903.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001903.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001903
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 6b325ef3-36c2-482d-855e-63fd8830a7c3
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1255.5
+          height: 4.313602447509766
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -82.5937265
+          - 38.1167322
+        topCandidates:
+        - gers: 6b325ef3-36c2-482d-855e-63fd8830a7c3
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1255.5
+          height: 4.313602447509766
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0e02c719-8b64-4043-ab8b-4213219afe0f
+          version: 2
+          score: 14.0
+          distM: 103.6
+          areaM2: 242.6
+          height: 3.3457021713256836
+          name: Fort Gay Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Fort Gay Public Library'
+          centroid:
+          - -82.5939978
+          - 38.1157651
+        - gers: 8f3fd50f-324e-495d-a66c-cb22a719c0ed
+          version: 2
+          score: 13.8
+          distM: 83.5
+          areaM2: 221.2
+          height: 4.920331001281738
+          name: Fort Gay Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Fort Gay Post Office'
+          centroid:
+          - -82.5946065
+          - 38.1166325
+        - gers: af01e37d-cb63-4691-93a4-4b8902c78783
+          version: 2
+          score: 11.2
+          distM: 28.8
+          areaM2: 310.5
+          height: 3.7036776542663574
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5934681
+          - 38.1169448
+        - gers: 40348605-3178-4b22-abaf-1019b35b5b54
+          version: 1
+          score: 0.7
+          distM: 39.3
+          areaM2: 89.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.5932946
+          - 38.1168026
+      review: null
+  119ff51f-4374-447f-8fb2-1cbfca2a1521:
+    gersId: 119ff51f-4374-447f-8fb2-1cbfca2a1521
+    nrhpRefs:
+    - '100005826'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 119ff51f-4374-447f-8fb2-1cbfca2a1521
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100005826'
+      name: First Congregational Church of Ceredo
+      city: Ceredo
+      county: Wayne
+      address: 600 C St.
+      lon: -82.55959999999999
+      lat: 38.396750000000054
+      gers: 119ff51f-4374-447f-8fb2-1cbfca2a1521
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100005826'
+        name: First Congregational Church of Ceredo
+        resourceType: building
+        address: 600 C St.
+        city: Ceredo
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 2021-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.55959999999999
+        - 38.396750000000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005826.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005826.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005826
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 119ff51f-4374-447f-8fb2-1cbfca2a1521
+          version: 2
+          score: 62.2
+          distM: 2.8
+          areaM2: 354.7
+          height: 5.495983123779297
+          name: First Congregational Church of Ceredo
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 2.8m
+          - name-sim 1.00 'First Congregational Church of Ceredo'
+          centroid: &id006
+          - -82.5594072
+          - 38.3967514
+        topCandidates:
+        - gers: 119ff51f-4374-447f-8fb2-1cbfca2a1521
+          version: 2
+          score: 62.2
+          distM: 2.8
+          areaM2: 354.7
+          height: 5.495983123779297
+          name: First Congregational Church of Ceredo
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: eb5f0cfe-b72c-46ea-abe7-af1b44bb2147
+          version: 1
+          score: 19.4
+          distM: 229.3
+          areaM2: 1369.8
+          height: null
+          name: First Baptist Church of Ceredo
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.78 'First Baptist Church of Ceredo'
+          centroid:
+          - -82.5587272
+          - 38.3946099
+        - gers: bc2c1705-876f-438e-b348-fd9424f4dc75
+          version: 1
+          score: 0.0
+          distM: 426.9
+          areaM2: 131.9
+          height: 3.7052762508392334
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5592354
+          - 38.3928431
+        - gers: c2929c95-53fe-47e9-a9e7-ff687b700774
+          version: 1
+          score: 0.0
+          distM: 424.0
+          areaM2: 19.7
+          height: 2.2182321548461914
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5602746
+          - 38.3929591
+        - gers: 301fca30-cf89-403c-9197-a3b1b8047ee3
+          version: 1
+          score: 0.0
+          distM: 414.8
+          areaM2: 97.2
+          height: 3.864577531814575
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5592011
+          - 38.3929612
+      review: null
+  3937820c-c44c-46b2-9596-8e8744c64113:
+    gersId: 3937820c-c44c-46b2-9596-8e8744c64113
+    nrhpRefs:
+    - '100008825'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 3937820c-c44c-46b2-9596-8e8744c64113
+      version: 4
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100008825'
+      name: Dunlow Norfolk & Western Railway Depot
+      city: Dunlow
+      county: Wayne
+      address: 63 Old Railroad Rd.
+      lon: -82.43159383399995
+      lat: 38.02282722900003
+      gers: 3937820c-c44c-46b2-9596-8e8744c64113
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100008825'
+        name: Dunlow Norfolk & Western Railway Depot
+        resourceType: building
+        address: 63 Old Railroad Rd.
+        city: Dunlow
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 2023-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.43159383399995
+        - 38.02282722900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008825.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008825.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008825
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 3937820c-c44c-46b2-9596-8e8744c64113
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 163.8
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -82.431567
+          - 38.0228207
+        topCandidates:
+        - gers: 3937820c-c44c-46b2-9596-8e8744c64113
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 163.8
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: b1b6a1da-3da9-45e8-98b5-4a8c158735b2
+          version: 4
+          score: 12.3
+          distM: 27.7
+          areaM2: 50.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.431821
+          - 38.0226237
+        - gers: 5e35cfe8-e723-4159-93a5-54f668440759
+          version: 4
+          score: 2.8
+          distM: 37.2
+          areaM2: 71.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.4318371
+          - 38.0231507
+        - gers: f76763fa-f538-4896-b809-6e07f62f6e8b
+          version: 4
+          score: 0.0
+          distM: 298.8
+          areaM2: 196.7
+          height: 3.7160263061523438
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.4304596
+          - 38.0202671
+        - gers: 06297219-0c79-45fe-be7e-f096d22d959a
+          version: 4
+          score: 0.0
+          distM: 321.7
+          areaM2: 206.2
+          height: 4.057799339294434
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.4300336
+          - 38.0202914
+      review: null
+  unmatched-100009543:
+    gersId: null
+    nrhpRefs:
+    - '100009543'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 27.9m score 12.1'
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100009543'
+      name: Stark, Henry and Julia Hoard, House
+      city: Ceredo
+      county: Wayne
+      address: 359 B Street
+      lon: -82.56225055699997
+      lat: 38.39767589400003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100009543'
+        name: Stark, Henry and Julia Hoard, House
+        resourceType: building
+        address: 359 B Street
+        city: Ceredo
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 2023-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -82.56225055699997
+        - 38.39767589400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009543.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009543.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009543
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 565ac2c7-55ed-4ee0-a6f4-f1cf277fe436
+          version: 4
+          score: 12.1
+          distM: 27.9
+          areaM2: 46.6
+          height: 1.8856476545333862
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5622121
+          - 38.3973763
+        - gers: 8a403751-2de4-40b0-9e4c-29a6680b449a
+          version: 1
+          score: 0.0
+          distM: 430.4
+          areaM2: 30.8
+          height: 1.869718313217163
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5620185
+          - 38.3937595
+        - gers: 4750ad8c-d7e8-409b-a970-10e2a3e836de
+          version: 4
+          score: 0.0
+          distM: 451.3
+          areaM2: 10.3
+          height: 2.3684210777282715
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5609102
+          - 38.3937987
+        - gers: 79040890-45f1-4c0b-b74b-46194ffb552e
+          version: 2
+          score: 0.0
+          distM: 517.6
+          areaM2: 2782.9
+          height: 4.895110607147217
+          name: Ceredo Elementary School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5586038
+          - 38.3939246
+        - gers: caa034f2-5795-4d2e-a070-72fb7e7e8784
+          version: 4
+          score: 0.0
+          distM: 401.3
+          areaM2: 56.7
+          height: 3.2214765548706055
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.562364
+          - 38.394006
+      review: null
+  unmatched-100010185:
+    gersId: null
+    nrhpRefs:
+    - '100010185'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100010185'
+      name: Wayne County World War I Memorial
+      city: Wayne
+      county: Wayne
+      address: Southwest comer of North Court Street and Hendricks Street
+      lon: -82.44245354399999
+      lat: 38.22122946500008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100010185'
+        name: Wayne County World War I Memorial
+        resourceType: object
+        address: Southwest comer of North Court Street and Hendricks Street
+        city: Wayne
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 2024-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -82.44245354399999
+        - 38.22122946500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010185.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010185.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010185
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 01136fd0-f780-4b36-9e3b-a68916f363c2
+          version: 2
+          score: 31.8
+          distM: 8.2
+          areaM2: 1264.7
+          height: 11.897140502929688
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.2m
+          centroid:
+          - -82.4427112
+          - 38.2210244
+        - gers: ead6c081-169b-414d-b714-a7694d6816fc
+          version: 2
+          score: 15.2
+          distM: 24.8
+          areaM2: 776.5
+          height: 5.214025974273682
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.8m
+          centroid:
+          - -82.4425568
+          - 38.2215768
+        - gers: e49fd0b3-8579-4a9f-a2ae-28487ff677f3
+          version: 2
+          score: 13.9
+          distM: 26.1
+          areaM2: 565.3
+          height: 7.290598392486572
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.4420888
+          - 38.2212823
+        - gers: 679114d1-c592-4e49-839b-d4bed277e4f0
+          version: 2
+          score: 4.7
+          distM: 35.3
+          areaM2: 727.9
+          height: 5.078884124755859
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.4419788
+          - 38.2209892
+        - gers: 2d3698dd-4583-4044-af52-0a5bf7ad4409
+          version: 2
+          score: 4.7
+          distM: 35.3
+          areaM2: 126.1
+          height: 4.333314418792725
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.4427823
+          - 38.2214652
+      review: null
+  unmatched-83003254:
+    gersId: null
+    nrhpRefs:
+    - '83003254'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 11.1m score 28.9'
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83003254'
+      name: Ramsdell, Z. D., House
+      city: Ceredo
+      county: Wayne
+      address: 1108 B St.
+      lon: -82.55496716099998
+      lat: 38.39732844900004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83003254'
+        name: Ramsdell, Z. D., House
+        resourceType: building
+        address: 1108 B St.
+        city: Ceredo
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.55496716099998
+        - 38.39732844900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003254.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003254.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003254
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: aa807f2a-516b-447a-8a94-b5892b4b8e6a
+          version: 1
+          score: 28.9
+          distM: 11.1
+          areaM2: 397.0
+          height: 5.3747429847717285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.1m
+          centroid:
+          - -82.5547824
+          - 38.3974672
+        - gers: 2456c2f5-1265-4871-9dfb-214bdae82916
+          version: 2
+          score: 21.9
+          distM: 78.6
+          areaM2: 137.7
+          height: 4.938502788543701
+          name: Ramsdell House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.88 'Ramsdell House'
+          centroid:
+          - -82.5542292
+          - 38.3971322
+        - gers: b59cdd52-b800-4052-981a-1cf44c5639e5
+          version: 4
+          score: 16.1
+          distM: 23.9
+          areaM2: 198.4
+          height: 4.423287868499756
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.9m
+          centroid:
+          - -82.5552481
+          - 38.3975193
+        - gers: 79040890-45f1-4c0b-b74b-46194ffb552e
+          version: 2
+          score: 0.0
+          distM: 503.9
+          areaM2: 2782.9
+          height: 4.895110607147217
+          name: Ceredo Elementary School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5586038
+          - 38.3939246
+        - gers: eb5f0cfe-b72c-46ea-abe7-af1b44bb2147
+          version: 1
+          score: 0.0
+          distM: 472.8
+          areaM2: 1369.8
+          height: null
+          name: First Baptist Church of Ceredo
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.5587272
+          - 38.3946099
+      review: null
+  unmatched-89000180:
+    gersId: null
+    nrhpRefs:
+    - '89000180'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 33.8m score 6.2'
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89000180'
+      name: Miller, Joseph S., House
+      city: Kenova
+      county: Wayne
+      address: 748 Beech St.
+      lon: -82.56624619599995
+      lat: 38.39997180300003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89000180'
+        name: Miller, Joseph S., House
+        resourceType: building
+        address: 748 Beech St.
+        city: Kenova
+        county: Wayne
+        state: WEST VIRGINIA
+        certDate: 1989-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.56624619599995
+        - 38.39997180300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000180.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000180.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000180
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: e4a2577f-28bd-4c5d-94a0-a2a10db0e976
+          version: 2
+          score: 6.2
+          distM: 33.8
+          areaM2: 261.9
+          height: 4.554401874542236
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.566414
+          - 38.399628
+        - gers: 5dbeb999-ffb4-4b32-8319-5bc8a6db05bf
+          version: 2
+          score: 0.0
+          distM: 556.9
+          areaM2: 5481.2
+          height: 5.81013298034668
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5625129
+          - 38.3958792
+        - gers: 4edf7165-6a3a-4de2-bb5f-b84d4b390c76
+          version: 4
+          score: 0.0
+          distM: 439.8
+          areaM2: 33.0
+          height: 1.8141447305679321
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5662064
+          - 38.3959574
+        - gers: a930e56c-af6c-4481-adec-321507ca738c
+          version: 4
+          score: 0.0
+          distM: 438.6
+          areaM2: 55.5
+          height: 2.8434441089630127
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5660986
+          - 38.3959645
+        - gers: 0c10a74c-01ce-45a5-9312-94496195b291
+          version: 2
+          score: 0.0
+          distM: 534.8
+          areaM2: 102.4
+          height: 2.7367303371429443
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5692403
+          - 38.3960937
+      review: null
