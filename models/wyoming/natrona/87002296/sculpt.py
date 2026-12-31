@@ -127,6 +127,7 @@ def build(stage=5):  # stage 4 was the judge gate (no geometry)
 
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,NOTE)
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     print(write_model(SPEC,build(5).B.g,HERE,"candidate",stage=5,texture_from_stage=3,wall_color_from_stage=3,
         extras={"stage":5,"status":"pending-rejudge","held":True,"heldReason":HELD}))
