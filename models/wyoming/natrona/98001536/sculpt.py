@@ -127,6 +127,7 @@ def build(stage=3):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Heights photo-estimated: three stories + raised basement, cornice 14.6 m, hip ridge 17.6 m; plan documented 158x87 ft.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,
             texture_from_stage=3,wall_color_from_stage=3,

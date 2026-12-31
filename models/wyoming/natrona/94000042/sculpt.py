@@ -212,6 +212,7 @@ def build5():
 SPEC5=ModelSpec(REF,NAME,GERS,[0.95,0.93,0.88,1],[0.56,0.24,0.15,1],[0.30,0.16,0.11,1],TEXTURE,EAVE,8.38,
  "Stage-5 fix: white-painted facade, dark brick above cornice/kickplates only; plan documented 100x114 ft inside too-big merged footprint.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     import shutil
     # Texture carries the wall colour; factor white so glTF texture*factor
     # and texture-only renderers agree (no washout/double-darkening).

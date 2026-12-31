@@ -11,9 +11,7 @@ held_reason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality 
   remains decisive: model is ~22 m deep vs the documented 126 ft (38.4 m) Railroad St facade, so the rear
   third, long SE elevation rhythm and recessed SE porches are missing/compressed even though the mansard
   itself is now correct in form.'
-footprint_problem: "partial/truncated footprint: Overture wedge is ~22m deep vs documented 126ft (38.4m)\
-  \ Railroad St facade; front 40ft facade and angled sides match, rear portion missing from footprint\
-  \ \u2014 modelled to footprint plan, identity confident"
+footprint_problem: too-small
 lon: -72.6811969
 lat: 44.635592700000004
 eave_height_m: 6.4
