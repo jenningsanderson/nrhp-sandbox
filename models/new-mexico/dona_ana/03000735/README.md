@@ -32,7 +32,7 @@ anchor:
   - -106.7744172
   - 32.3155737
 publishable: false
-footprint_problem: merged
+footprint_problem: none
 quality:
   verdict: HELD
   score: 3.4

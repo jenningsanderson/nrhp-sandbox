@@ -67,6 +67,13 @@ class BuildStateParquet(unittest.TestCase):
         self.assertIn("skipped lane/2 2: ran, but wrote no model", self.status)
         self.assertIn("[2/2] lane: 1 built", self.status)
 
+    def test_leaves_off_a_building_the_index_says_to(self):
+        kept, off = (self.building(r, f"lane/{r}/candidate.gltf") for r in "12")
+        off[1]["leaveOffMap"] = "nobody has confirmed the building"
+        rows, skipped = self.build(kept, off)
+        self.assertEqual((set(rows), skipped), ({"1"}, ["2:left-off-map"]))
+        self.assertIn("nobody has confirmed the building", self.status)
+
     def test_has_the_columns_the_map_reads(self):
         rows, _ = self.build(self.building("1", "by-gers/g1/model.gltf", refs=["9", "1"]))
         row = rows["1"]

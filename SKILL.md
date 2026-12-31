@@ -142,6 +142,9 @@ the best model so far:
   doesn't (values in `models/INDEX_SCHEMA.md`). A footprint fit below 3 always
   has a reason. Never use `unchecked` for new work; replace it when you touch
   an older building. `build-mapping-tasks` turns these into mapping tasks.
+- **Not for the map.** Held models are still published, with their reason. If
+  the judge says not to publish one, also set `leaveOffMap: "<why>"` in its
+  index entry; a note in the README doesn't stop it.
 - **No previews.** Render for review with `pipeline/render_gltf_png.py`,
   separately from the script.
 

@@ -84,6 +84,7 @@ def main():
         for bdir in sorted(p for p in county.iterdir() if p.is_dir() and (p/"sculpt.py").exists()):
             ref = bdir.name; e, web = by_ref.get(ref, ({}, {}))
             label = f"{county.name}/{ref} {web.get('name') or ''}".rstrip(); progress.running(label)
+            if e.get("leaveOffMap"): skipped.append(ref+":left-off-map"); progress.finished(label, "left off the map: " + e["leaveOffMap"]); continue
             verdict = None; sj_data = {}
             sj = bdir / "stages.json"
             if sj.exists():
