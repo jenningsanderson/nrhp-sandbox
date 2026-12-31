@@ -8,8 +8,7 @@ address: Church St.
 gers_id: 6f10d52d-87af-4d64-a131-1b36a842c8a4
 status: finished
 held_reason: null
-footprint_problem: footprint includes 1901 rear stage shed (north) and SE ell in one L polygon; main 1826
-  block identified and modelled full height, shed/ell lower
+footprint_problem: none
 lon: -72.83133113333334
 lat: 44.64355415
 eave_height_m: 8.6

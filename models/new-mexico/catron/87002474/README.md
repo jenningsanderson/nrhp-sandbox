@@ -11,7 +11,7 @@ status: held
 held_reason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted,
   iteration continues; assumptive isolated-summit identity, only candidate 37.3m score
   2.7, text not digitized
-footprint_problem: offset
+footprint_problem: unsure-match
 lon: -108.22695525
 lat: 33.378031675
 eave_height_m: 2.8
