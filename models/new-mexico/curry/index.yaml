@@ -1,0 +1,1972 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: Curry
+countySlug: curry
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -103.23899
+- 34.38778
+- -103.175164
+- 34.4197
+counts:
+  entries: 12
+  finished: 1
+  held: 10
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  ce018255-3b68-4623-a4ee-1dd40f19fced:
+    gersId: ce018255-3b68-4623-a4ee-1dd40f19fced
+    nrhpRefs:
+    - '06001253'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06001253'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: ce018255-3b68-4623-a4ee-1dd40f19fced
+      version: 1
+    footprintProblem: none
+    modelFile: 06001253/candidate.gltf
+    modelPath: models/new-mexico/curry/06001253/candidate.gltf
+    bytes: 332065
+    sha256: ffc29b4aafa7576575f6a424c4eb027dd8da54abc6a8a04604bc4204dc48f391
+    web:
+    - ref: '06001253'
+      name: Lyceum Theater
+      city: Clovis
+      county: Curry
+      address: 409 Main St.
+      lon: -103.204965425
+      lat: 34.40226185
+      gers: ce018255-3b68-4623-a4ee-1dd40f19fced
+      eave: 10.0
+      total: 13.2
+    anchor:
+      lon: -103.204965425
+      lat: 34.40226185
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004c9d91521acd59c0d37602507b334140b7c6b13f1acd59c0fa2bbf677f33414054a0601022cd59c00031ae5d7f334140362b91fa21cd59c09187742e7b3341404c9d91521acd59c0d37602507b334140
+      bbox:
+      - -103.2052041
+      - 34.4021967
+      - -103.2047271
+      - 34.4023256
+    metadata:
+      nrhp:
+        ref: '06001253'
+        name: Lyceum Theater
+        resourceType: building
+        address: 409 Main St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -103.20501858099999
+        - 34.40229599200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001253.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001253.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001253
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ce018255-3b68-4623-a4ee-1dd40f19fced
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 609.0
+          height: null
+          name: Lyceum Theater
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Lyceum Theater'
+          centroid: &id003
+          - -103.2049663
+          - 34.4022621
+        topCandidates:
+        - gers: ce018255-3b68-4623-a4ee-1dd40f19fced
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 609.0
+          height: null
+          name: Lyceum Theater
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: e45910f1-c2ba-4be4-91ef-7ad081b30d85
+          version: 1
+          score: 37.1
+          distM: 2.9
+          areaM2: 2031.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.9m
+          centroid:
+          - -103.2049664
+          - 34.4025335
+        - gers: c161feeb-2a11-4c36-835f-806021720757
+          version: 1
+          score: 30.2
+          distM: 9.8
+          areaM2: 1311.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.8m
+          centroid:
+          - -103.2049635
+          - 34.4020613
+        - gers: 100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7
+          version: 1
+          score: 16.7
+          distM: 94.7
+          areaM2: 622.1
+          height: null
+          name: State Theater,
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.67 'State Theater,'
+          centroid:
+          - -103.2057423
+          - 34.4031707
+        - gers: 8fa9236a-f478-480b-ac05-6fd16f1b1a65
+          version: 2
+          score: 2.9
+          distM: 37.1
+          areaM2: 1205.0
+          height: 3.978764772415161
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2044664
+          - 34.4021822
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Vault rib stripes and illegible vertical sign.
+        judgeRounds: 3
+  100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7:
+    gersId: 100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7
+    nrhpRefs:
+    - '06001255'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06001255'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7
+      version: 1
+    footprintProblem: offset
+    modelFile: 06001255/candidate.gltf
+    modelPath: models/new-mexico/curry/06001255/candidate.gltf
+    bytes: 301676
+    sha256: 05f7f1f90bd53558c8020fb427537c5c55106804b12f5b65573057385ef0fe78
+    web:
+    - ref: '06001255'
+      name: State Theater
+      city: Clovis
+      county: Curry
+      address: 504 Main St.
+      lon: -103.20577612
+      lat: 34.40318372
+      gers: 100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7
+      eave: 9.5
+      total: 13.4
+    anchor:
+      lon: -103.20577612
+      lat: 34.40318372
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000600000000d358b12ecd59c05c89e53b9d3341406b1382b02ecd59c0be2dfdf098334140b020281227cd59c0a6eb2ef59833414045e0fe1227cd59c0444717409d334140e93702a72dcd59c0f148bc3c9d33414000d358b12ecd59c05c89e53b9d334140
+      bbox:
+      - -103.2059749
+      - 34.4031049
+      - -103.2055097
+      - 34.4032364
+    metadata:
+      nrhp:
+        ref: '06001255'
+        name: State Theater
+        resourceType: building
+        address: 504 Main St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.20607040099998
+        - 34.40514882200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001255.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001255.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001255
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7
+          version: 1
+          score: 25.0
+          distM: 191.5
+          areaM2: 622.1
+          height: null
+          name: State Theater,
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - name-sim 1.00 'State Theater,'
+          centroid: &id006
+          - -103.2057423
+          - 34.4031707
+        topCandidates:
+        - gers: 95d8abe4-7381-4ab6-8061-1648c2afb01e
+          version: 2
+          score: 38.8
+          distM: 1.2
+          areaM2: 1973.7
+          height: 6.258943557739258
+          name: Curry County Court House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.2m
+          centroid:
+          - -103.2058346
+          - 34.405138
+        - gers: 100ae7f7-5f00-4252-ba68-9bdf1d7b8bf7
+          version: 1
+          score: 25.0
+          distM: 191.5
+          areaM2: 622.1
+          height: null
+          name: State Theater,
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: ce018255-3b68-4623-a4ee-1dd40f19fced
+          version: 1
+          score: 16.7
+          distM: 295.4
+          areaM2: 609.0
+          height: null
+          name: Lyceum Theater
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.67 'Lyceum Theater'
+          centroid:
+          - -103.2049663
+          - 34.4022621
+        - gers: be4f3fc8-c65a-4a04-8212-b97bff88b57e
+          version: 2
+          score: 2.2
+          distM: 37.8
+          areaM2: 198.9
+          height: 4.779799461364746
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2062811
+          - 34.4055671
+        - gers: 70ed46f8-b236-4c94-8e11-d0405e43a08a
+          version: 2
+          score: 0.0
+          distM: 297.7
+          areaM2: 649.5
+          height: 7.0922417640686035
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2063158
+          - 34.4020503
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 2.5
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: STATE disks/portholes illegible; marquee arrow artifact.
+        judgeRounds: 3
+  unmatched-08000573:
+    gersId: null
+    nrhpRefs:
+    - 08000573
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08000573
+      name: Hillcrest Park Archway
+      city: Clovis
+      county: Curry
+      address: Intersection of East 10th and Sycamore St, approximately 2,757' east of intersection of 10th and Prince Sts
+      lon: -103.18816400999998
+      lat: 34.409699584000066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08000573
+        name: Hillcrest Park Archway
+        resourceType: structure
+        address: Intersection of East 10th and Sycamore St, approximately 2,757' east of intersection of 10th and Prince Sts
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 2008-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.18816400999998
+        - 34.409699584000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000573.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000573.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000573
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 786e7e09-ff09-492b-9232-b9c7e9cdd6c7
+          version: 2
+          score: 32.5
+          distM: 7.5
+          areaM2: 447.7
+          height: 6.011420726776123
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.5m
+          centroid:
+          - -103.1882304
+          - 34.4098299
+        - gers: 714a12b1-1c41-451f-831c-43c6444674a1
+          version: 2
+          score: 23.0
+          distM: 17.0
+          areaM2: 485.5
+          height: 6.785512447357178
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.0m
+          centroid:
+          - -103.1879247
+          - 34.4097097
+        - gers: 084d2bb1-a558-422a-b4e0-93eb6c3a1522
+          version: 2
+          score: 14.4
+          distM: 25.6
+          areaM2: 459.0
+          height: 7.287632942199707
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1879327
+          - 34.4093462
+        - gers: c1b66ad3-d17c-4219-b54c-fca81401e518
+          version: 2
+          score: 0.5
+          distM: 39.5
+          areaM2: 212.1
+          height: 4.160912990570068
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1883339
+          - 34.4101405
+        - gers: a601ea8d-d265-47bc-b292-f0c53c220ac8
+          version: 2
+          score: 0.0
+          distM: 285.0
+          areaM2: 199.6
+          height: 3.208750009536743
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1892903
+          - 34.4069869
+      review: null
+  82c33227-f312-4a13-81ea-36c9bd3edbb3:
+    gersId: 82c33227-f312-4a13-81ea-36c9bd3edbb3
+    nrhpRefs:
+    - '100001716'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100001716'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 82c33227-f312-4a13-81ea-36c9bd3edbb3
+      version: 3
+    footprintProblem: merged
+    modelFile: 100001716/candidate.gltf
+    modelPath: models/new-mexico/curry/100001716/candidate.gltf
+    bytes: 510882
+    sha256: da5e4fe48ec5b25c674ae11c2da12397d98e313e485dd0e124cbec4716f56e75
+    web:
+    - ref: '100001716'
+      name: Lincoln Jackson School
+      city: Clovis
+      county: Curry
+      address: 206 Alphon St.
+      lon: -103.22587662999999
+      lat: 34.400285185
+      gers: 82c33227-f312-4a13-81ea-36c9bd3edbb3
+      eave: 4.2
+      total: 8.6
+    anchor:
+      lon: -103.22587662999999
+      lat: 34.400285185
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000015000000f0cb4f6070ce59c0206926ce403341403d7d04fe70ce59c0cd6acbca40334140d858d30671ce59c0ef1a99ec443341408e661b6e76ce59c06c6a8fcd4433414017050b7176ce59c02f7ab82e46334140efdcc5457fce59c0b8d38cfb453341404ee5fe347fce59c09f4ec3013e3341401f251bb47cce59c0810706103e33414008e34cb87cce59c0f7031e18403341400c772e8c74ce59c086ec1747403341401e9d048074ce59c077514f7a3a33414083adc89e73ce59c0f4ce577f3a3341401856968d73ce59c0e6255a4d32334140e3cfa6d972ce59c0cee38b5132334140cb8dd8dd72ce59c07a692f47343341406dea97e370ce59c0092417523433414014e74dea70ce59c08495af7037334140ea3c2afe6fce59c00113b875373341405c994b0570ce59c071d696f03a33414002f2255470ce59c04757e9ee3a334140f0cb4f6070ce59c0206926ce40334140
+      bbox:
+      - -103.2265181
+      - 34.3999726
+      - -103.2255855
+      - 34.4005793
+    metadata:
+      nrhp:
+        ref: '100001716'
+        name: Lincoln Jackson School
+        resourceType: building
+        address: 206 Alphon St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 2017-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -103.22598999999997
+        - 34.40013800000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001716.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001716.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001716
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 82c33227-f312-4a13-81ea-36c9bd3edbb3
+          version: 3
+          score: 24.6
+          distM: 15.4
+          areaM2: 2431.8
+          height: 3.76611328125
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 15.4m
+          centroid: &id009
+          - -103.2259841
+          - 34.4003854
+        topCandidates:
+        - gers: e9e771b1-1299-49c9-8f5b-9aa23d4647e8
+          version: 1
+          score: 28.8
+          distM: 11.2
+          areaM2: 128.5
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 11.2m
+          centroid:
+          - -103.2261561
+          - 34.400174
+        - gers: 82c33227-f312-4a13-81ea-36c9bd3edbb3
+          version: 3
+          score: 24.6
+          distM: 15.4
+          areaM2: 2431.8
+          height: 3.76611328125
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 7ebf7e20-f6b8-4afa-8b5a-e03e724f511a
+          version: 1
+          score: 19.2
+          distM: 20.8
+          areaM2: 567.8
+          height: 4.587676048278809
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -103.2257167
+          - 34.3998688
+        - gers: 9f7790d2-fafa-4b08-bf9a-1cf1e6f75cbb
+          version: 4
+          score: 1.6
+          distM: 38.4
+          areaM2: 172.8
+          height: 3.0814321041107178
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2264269
+          - 34.4002088
+        - gers: 668038d6-fdf2-4391-bb3a-a4fdbc5f00d4
+          version: 1
+          score: 0.0
+          distM: 285.7
+          areaM2: 17.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2277164
+          - 34.3978248
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Merged footprint; flat-slab classroom wings.
+        judgeRounds: 3
+  e5c322a6-983b-4cb8-b5ef-d9e2b204f47d:
+    gersId: e5c322a6-983b-4cb8-b5ef-d9e2b204f47d
+    nrhpRefs:
+    - '82003322'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: e5c322a6-983b-4cb8-b5ef-d9e2b204f47d
+      version: 2
+    footprintProblem: none
+    modelFile: 82003322/candidate.gltf
+    modelPath: models/new-mexico/curry/82003322/candidate.gltf
+    bytes: 388746
+    sha256: a3339c94e46f86089bac69796bac146e3abd0506b37ea721a2f58bc52c06e8b5
+    web:
+    - ref: '82003322'
+      name: Clovis Baptist Hospital
+      city: Clovis
+      county: Curry
+      address: 515 Prince St.
+      lon: -103.1960089
+      lat: 34.4033832
+      gers: e5c322a6-983b-4cb8-b5ef-d9e2b204f47d
+      eave: 7.4
+      total: 10.0
+    anchor:
+      lon: -103.1960089
+      lat: 34.4033832
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006c21c84189cc59c09413ed2aa43341406a9cf28d8dcc59c0f94e2734a43341405e7b0b908dcc59c0eaad26f49f3341406000e14389cc59c08572ecea9f3341406c21c84189cc59c09413ed2aa4334140
+      bbox:
+      - -103.1961403
+      - 34.4033178
+      - -103.1958775
+      - 34.4034486
+    metadata:
+      nrhp:
+        ref: '82003322'
+        name: Clovis Baptist Hospital
+        resourceType: building
+        address: 515 Prince St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1982-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.19615548099995
+        - 34.40333476100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003322.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003322.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003322
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e5c322a6-983b-4cb8-b5ef-d9e2b204f47d
+          version: 2
+          score: 38.5
+          distM: 1.5
+          areaM2: 347.4
+          height: 5.6103057861328125
+          name: null
+          sources: &id010
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 1.5m
+          centroid: &id012
+          - -103.1960089
+          - 34.4033832
+        topCandidates:
+        - gers: e5c322a6-983b-4cb8-b5ef-d9e2b204f47d
+          version: 2
+          score: 38.5
+          distM: 1.5
+          areaM2: 347.4
+          height: 5.6103057861328125
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 00111a77-a2ea-470c-9de3-75017c0c38c8
+          version: 2
+          score: 0.0
+          distM: 280.5
+          areaM2: 1679.7
+          height: 4.765379428863525
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1969348
+          - 34.4001831
+        - gers: 6c6d1007-cd80-439b-942f-3c04af7a1fc5
+          version: 1
+          score: 0.0
+          distM: 299.7
+          areaM2: 155.7
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.1961368
+          - 34.4002768
+        - gers: 78388d8e-cf7a-4117-92be-ea0bad43d88b
+          version: 2
+          score: 0.0
+          distM: 297.6
+          areaM2: 260.9
+          height: 3.933867931365967
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.1954552
+          - 34.4003332
+        - gers: 6c495d08-a6fb-4ef7-bcb1-e3f8c1a90a16
+          version: 1
+          score: 0.0
+          distM: 291.4
+          areaM2: 159.2
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.1956436
+          - 34.4003846
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Side/rear window fragmentation.
+        judgeRounds: 3
+  ae8582b9-9210-48ff-9c76-4a5fb5fdb796:
+    gersId: ae8582b9-9210-48ff-9c76-4a5fb5fdb796
+    nrhpRefs:
+    - '84000571'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000571'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: ae8582b9-9210-48ff-9c76-4a5fb5fdb796
+      version: 2
+    footprintProblem: split
+    modelFile: 84000571/candidate.gltf
+    modelPath: models/new-mexico/curry/84000571/candidate.gltf
+    bytes: 728905
+    sha256: 552bd6d7f791c7b1e08d1a15b2b66680cfd6f1b0a306ce115208898397a3ef42
+    web:
+    - ref: '84000571'
+      name: Hotel Clovis
+      city: Clovis
+      county: Curry
+      address: 210 Main St.
+      lon: -103.21520145
+      lat: 34.3998542
+      gers: ae8582b9-9210-48ff-9c76-4a5fb5fdb796
+      eave: 29.0
+      total: 31.2
+    anchor:
+      lon: -103.21520145
+      lat: 34.3998542
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ca970634c7cd59c0e1f890a6303341400554933bc7cd59c0e96b4c3e2c334140d74e9484c4cd59c03132b7312c3341409b92077dc4cd59c029bffb9930334140ca970634c7cd59c0e1f890a630334140
+      bbox:
+      - -103.2152852
+      - 34.3997862
+      - -103.2151177
+      - 34.3999222
+    metadata:
+      nrhp:
+        ref: '84000571'
+        name: Hotel Clovis
+        resourceType: building
+        address: 210 Main St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1984-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.21515451799996
+        - 34.400007008000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000571.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000571.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000571
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ae8582b9-9210-48ff-9c76-4a5fb5fdb796
+          version: 2
+          score: 31.4
+          distM: 8.6
+          areaM2: 227.6
+          height: 3.844843626022339
+          name: null
+          sources: &id013
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 8.6m
+          centroid: &id015
+          - -103.2152015
+          - 34.3998542
+        topCandidates:
+        - gers: f861a5bf-acf4-40c7-9ae6-bcf312be76ee
+          version: 1
+          score: 31.5
+          distM: 8.5
+          areaM2: 107.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 8.5m
+          centroid:
+          - -103.2151956
+          - 34.4001307
+        - gers: ae8582b9-9210-48ff-9c76-4a5fb5fdb796
+          version: 2
+          score: 31.4
+          distM: 8.6
+          areaM2: 227.6
+          height: 3.844843626022339
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 2a48cb94-121e-4ea3-81d2-dcda249301ce
+          version: 1
+          score: 19.4
+          distM: 20.6
+          areaM2: 152.1
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -103.2151943
+          - 34.4002574
+        - gers: f3c92881-619d-471d-a8a8-6163a1d2d403
+          version: 1
+          score: 8.2
+          distM: 31.8
+          areaM2: 72.5
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2152312
+          - 34.4003676
+        - gers: fd479527-d696-4b45-b805-56ce6a010eed
+          version: 1
+          score: 4.5
+          distM: 35.5
+          areaM2: 203.4
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2147545
+          - 34.4001249
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: Split footprint; detached annex slabs.
+        judgeRounds: 3
+  8a90d587-e006-49d3-89aa-3d4c3a07a1d0:
+    gersId: 8a90d587-e006-49d3-89aa-3d4c3a07a1d0
+    nrhpRefs:
+    - '84000573'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000573'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 8a90d587-e006-49d3-89aa-3d4c3a07a1d0
+      version: 2
+    footprintProblem: merged
+    modelFile: 84000573/candidate.gltf
+    modelPath: models/new-mexico/curry/84000573/candidate.gltf
+    bytes: 365126
+    sha256: 19ac8304105baa407c629b3f521b379f1330b790787eacb0f2e146228f288a89
+    web:
+    - ref: '84000573'
+      name: Old Clovis Post Office
+      city: Clovis
+      county: Curry
+      address: 4th and Mitchell Sts.
+      lon: -103.2175265375
+      lat: 34.40251208125
+      gers: 8a90d587-e006-49d3-89aa-3d4c3a07a1d0
+      eave: 8.0
+      total: 9.85
+    anchor:
+      lon: -103.2175265375
+      lat: 34.40251208125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000006f9ae381edcd59c0fe3beccf8f334140a28790a9f1cd59c09900b2c68f334140250a88a4f1cd59c0a2934a1d89334140f6b93544f0cd59c061d2ce1f8933414050bd7f3df0cd59c0063065e08033414044fb58c1efcd59c09aef3be18033414085bcd4beefcd59c060110d9c7d334140e66e21d9edcd59c049cf3ea07d334140e05229d1edcd59c0c50f841a743341404dd30c4ee9cd59c0bf0a9524743341407d6eb257e9cd59c08fa3def87f3341403d8e3056e5cd59c0f4de180280334140794abd5de5cd59c07e479e35893341409de1bceee3cd59c03d86223889334140f7fb0ffae3cd59c0b82e466e973341404b372e88edcd59c030794d59973341406f9ae381edcd59c0fe3beccf8f334140
+      bbox:
+      - -103.2178749
+      - 34.4019807
+      - -103.2170369
+      - 34.4030588
+    metadata:
+      nrhp:
+        ref: '84000573'
+        name: Old Clovis Post Office
+        resourceType: building
+        address: 4th and Mitchell Sts.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1984-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.21683703199994
+        - 34.40273661500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000573.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000573.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000573
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8a90d587-e006-49d3-89aa-3d4c3a07a1d0
+          version: 2
+          score: 19.9
+          distM: 20.1
+          areaM2: 6107.5
+          height: 5.037330627441406
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 20.1m
+          centroid: &id018
+          - -103.2174386
+          - 34.4025994
+        topCandidates:
+        - gers: 8a90d587-e006-49d3-89aa-3d4c3a07a1d0
+          version: 2
+          score: 19.9
+          distM: 20.1
+          areaM2: 6107.5
+          height: 5.037330627441406
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 3ef4ef11-0737-457f-83d7-dee69b61b275
+          version: 2
+          score: 2.7
+          distM: 37.3
+          areaM2: 328.0
+          height: 3.104642868041992
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2163052
+          - 34.4026813
+        - gers: 0e36df31-bcd2-4b72-a377-4bf50b7f94d8
+          version: 1
+          score: 0.0
+          distM: 294.3
+          areaM2: 22.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2172948
+          - 34.3997978
+        - gers: 79a8d625-dee2-40e2-9c47-09c4b4c4fb50
+          version: 1
+          score: 0.0
+          distM: 289.1
+          areaM2: 90.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2165074
+          - 34.3998207
+        - gers: b8c25ca4-db5e-484c-85f9-502bf8867437
+          version: 2
+          score: 0.0
+          distM: 282.4
+          areaM2: 453.8
+          height: 4.4203033447265625
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2170648
+          - 34.3998416
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: Merged footprint; arched portico openings unclear.
+        judgeRounds: 3
+  95d8abe4-7381-4ab6-8061-1648c2afb01e:
+    gersId: 95d8abe4-7381-4ab6-8061-1648c2afb01e
+    nrhpRefs:
+    - '87000881'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87000881'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 95d8abe4-7381-4ab6-8061-1648c2afb01e
+      version: 2
+    footprintProblem: merged
+    modelFile: 87000881/candidate.gltf
+    modelPath: models/new-mexico/curry/87000881/candidate.gltf
+    bytes: 504397
+    sha256: ef697b484b4de9d8903fef167ccb4867e5418c99dab928437e85c1f7bfc2bd3a
+    web:
+    - ref: '87000881'
+      name: Curry County Courthouse
+      city: Clovis
+      county: Curry
+      address: 700 blk. of Main St.
+      lon: -103.20585592105263
+      lat: 34.405138921052625
+      gers: 95d8abe4-7381-4ab6-8061-1648c2afb01e
+      eave: 11.0
+      total: 14.2
+    anchor:
+      lon: -103.20585592105263
+      lat: 34.405138921052625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000014000000ae6d403a2bcd59c04a534ec5d7334140f89edb9527cd59c038166fbfd7334140a4a0809227cd59c0b85274c9dd3341408742ba8e27cd59c0a3cfa2d2e3334140b4722f302bcd59c0b50c82d8e33341403d111f332bcd59c04c0c1357df334140197dbbdb2bcd59c0e1cbe957df33414084bde4da2bcd59c004b63984e0334140e745370c30cd59c0abb2ef8ae03341403b44920f30cd59c066bcadf4da3341408d3cb59f31cd59c025fb31f7da33414016dba4a231cd59c0ecf42801d6334140231631ec30cd59c057355200d63341404c95deed30cd59c011a96917d33341403c5002f62ccd59c06aacb310d33341408a3265f12ccd59c0018173ebda33414037db81df2bcd59c0d701c6e9da334140a21babde2bcd59c0774f79cfdc3341405b6fe5362bcd59c0e28fa2cedc334140ae6d403a2bcd59c04a534ec5d7334140
+      bbox:
+      - -103.2061545
+      - 34.4048787
+      - -103.2055394
+      - 34.4053908
+    metadata:
+      nrhp:
+        ref: '87000881'
+        name: Curry County Courthouse
+        resourceType: building
+        address: 700 blk. of Main St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1987-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.20579659599997
+        - 34.40523497000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000881.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000881.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000881
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 95d8abe4-7381-4ab6-8061-1648c2afb01e
+          version: 2
+          score: 114.5
+          distM: 0.0
+          areaM2: 1973.7
+          height: 6.258943557739258
+          name: Curry County Court House
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.98 'Curry County Court House'
+          centroid: &id021
+          - -103.2058346
+          - 34.405138
+        topCandidates:
+        - gers: 95d8abe4-7381-4ab6-8061-1648c2afb01e
+          version: 2
+          score: 114.5
+          distM: 0.0
+          areaM2: 1973.7
+          height: 6.258943557739258
+          name: Curry County Court House
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: baa7adf8-26de-4a65-913c-154f540a6719
+          version: 1
+          score: 0.0
+          distM: 297.4
+          areaM2: 662.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.2057378
+          - 34.4021925
+        - gers: ce018255-3b68-4623-a4ee-1dd40f19fced
+          version: 1
+          score: 0.0
+          distM: 297.0
+          areaM2: 609.0
+          height: null
+          name: Lyceum Theater
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.2049663
+          - 34.4022621
+        - gers: f3f8e84f-9c14-4d54-8624-3f7cf57f915e
+          version: 1
+          score: 0.0
+          distM: 291.1
+          areaM2: 300.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.2057382
+          - 34.4022925
+        - gers: 4cf46f4c-fb81-4cc1-a349-6a0fee80e8b5
+          version: 1
+          score: 0.0
+          distM: 276.8
+          areaM2: 670.3
+          height: null
+          name: Levine Space/ Red Door Brewing
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.2057361
+          - 34.4023944
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.5
+        - 3.0
+        - 2.5
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Squat flat slabs vs tall cruciform courthouse; merged footprint.
+        judgeRounds: 3
+  4562d73a-f29e-4ce6-b31f-f87f62099eeb:
+    gersId: 4562d73a-f29e-4ce6-b31f-f87f62099eeb
+    nrhpRefs:
+    - '87001110'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87001110'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 4562d73a-f29e-4ce6-b31f-f87f62099eeb
+      version: 1
+    footprintProblem: none
+    modelFile: 87001110/candidate.gltf
+    modelPath: models/new-mexico/curry/87001110/candidate.gltf
+    bytes: 291569
+    sha256: 4c6d411134fea5386d8cac6e05fae5610eb3c201483c455655d8bce486021995
+    web:
+    - ref: '87001110'
+      name: 1908 Clovis City Hall and Fire Station
+      city: Clovis
+      county: Curry
+      address: 308 Pile St.
+      lon: -103.20102717500001
+      lat: 34.401008974999996
+      gers: 4562d73a-f29e-4ce6-b31f-f87f62099eeb
+      eave: 7.6
+      total: 8.2
+    anchor:
+      lon: -103.20102717500001
+      lat: 34.401008974999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b3220fe9dccc59c0f1c869995633414053e68b62decc59c0ce4eab8d56334140234be658decc59c04dde5bec513341404ee7d4dfdccc59c00618f1f851334140b3220fe9dccc59c0f1c8699956334140
+      bbox:
+      - -103.2010733
+      - 34.4009376
+      - -103.2009811
+      - 34.4010803
+    metadata:
+      nrhp:
+        ref: '87001110'
+        name: 1908 Clovis City Hall and Fire Station
+        resourceType: building
+        address: 308 Pile St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.20099063699996
+        - 34.40106167400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001110.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001110.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001110
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4562d73a-f29e-4ce6-b31f-f87f62099eeb
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 129.8
+          height: null
+          name: null
+          sources: &id022
+          - Esri Community Maps
+          evidence: &id023
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id024
+          - -103.2010272
+          - 34.401009
+        topCandidates:
+        - gers: 4562d73a-f29e-4ce6-b31f-f87f62099eeb
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 129.8
+          height: null
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: f94a741b-7988-4134-b028-575fb11ade95
+          version: 2
+          score: 28.4
+          distM: 11.6
+          areaM2: 101.7
+          height: 4.12435245513916
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -103.2011497
+          - 34.4010004
+        - gers: adacb1a5-2a99-4978-854e-fc9b31cae355
+          version: 2
+          score: 17.4
+          distM: 22.6
+          areaM2: 122.9
+          height: 3.387586832046509
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.6m
+          centroid:
+          - -103.2012446
+          - 34.4012259
+        - gers: c321e794-1c89-4707-b33e-84876f7ad930
+          version: 2
+          score: 14.8
+          distM: 25.2
+          areaM2: 118.4
+          height: 4.285825252532959
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2012996
+          - 34.4010002
+        - gers: c726a9ec-5ad4-4406-b489-d20eb0cc18d1
+          version: 4
+          score: 14.3
+          distM: 25.7
+          areaM2: 54.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2013001
+          - 34.4011315
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Segmental arches warped/fragmented.
+        judgeRounds: 3
+  c5ac15ca-35c9-4a72-ba5c-0a5358574c23:
+    gersId: c5ac15ca-35c9-4a72-ba5c-0a5358574c23
+    nrhpRefs:
+    - '87001111'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87001111'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: c5ac15ca-35c9-4a72-ba5c-0a5358574c23
+      version: 1
+    footprintProblem: merged
+    modelFile: 87001111/candidate.gltf
+    modelPath: models/new-mexico/curry/87001111/candidate.gltf
+    bytes: 304484
+    sha256: 69a3e2ba544841d660e83c9e7755c1ef114ced1e6453158261736558960c05e9
+    web:
+    - ref: '87001111'
+      name: Clovis Central Fire Station
+      city: Clovis
+      county: Curry
+      address: 320 Mitchell St.
+      lon: -103.20702217857142
+      lat: 34.401564564285714
+      gers: c5ac15ca-35c9-4a72-ba5c-0a5358574c23
+      eave: 8.0
+      total: 11.2
+    anchor:
+      lon: -103.20702217857142
+      lat: 34.401564564285714
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000d56421953dcd59c0a3e6abe4633341409f0c44053dcd59c0e48d8296643341401c8a4c0a3dcd59c0b36d07d968334140e6cf12bf3dcd59c089ee59d768334140104fc0c03dcd59c0f3284b636a334140f2d3b8373fcd59c00b6b195f6a334140fdf49f353fcd59c0e8c880a268334140c0e4ebd742cd59c0308feb95683341401f042ed942cd59c0118aada069334140437b50ab43cd59c0be8b529d693341409c7e9aa443cd59c00e97660465334140e5daabea40cd59c09d514e0f65334140ebdf9ae040cd59c0ff1543835e334140cf48298d3dcd59c04d0faf905e334140d56421953dcd59c0a3e6abe463334140
+      bbox:
+      - -103.2072552
+      - 34.4013218
+      - -103.2068494
+      - 34.4016842
+    metadata:
+      nrhp:
+        ref: '87001111'
+        name: Clovis Central Fire Station
+        resourceType: building
+        address: 320 Mitchell St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.20696206199995
+        - 34.40160027400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001111.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001111.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001111
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c5ac15ca-35c9-4a72-ba5c-0a5358574c23
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 938.0
+          height: null
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id027
+          - -103.2070172
+          - 34.4015131
+        topCandidates:
+        - gers: c5ac15ca-35c9-4a72-ba5c-0a5358574c23
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 938.0
+          height: null
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: e1eb1746-d291-4b6e-9292-119bf3e2ff61
+          version: 1
+          score: 8.0
+          distM: 32.0
+          areaM2: 36.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.207179
+          - 34.4013071
+        - gers: 9462efd1-a28e-49ea-bfa0-985641bfaea2
+          version: 1
+          score: 2.7
+          distM: 37.3
+          areaM2: 231.1
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.207432
+          - 34.4016431
+        - gers: 7e3ce00e-0950-42b1-8ac0-15d1ec9160b8
+          version: 2
+          score: 0.0
+          distM: 288.7
+          areaM2: 951.0
+          height: 5.125455379486084
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2083125
+          - 34.3988378
+        - gers: a6125233-2120-4d33-9bd8-7506ec44a483
+          version: 1
+          score: 0.0
+          distM: 273.8
+          areaM2: 270.2
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2062103
+          - 34.3988391
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Low flat masses vs two-storey station; merged footprint.
+        judgeRounds: 3
+  65a5c5c0-b001-43c3-a78d-289d32ef1ea6:
+    gersId: 65a5c5c0-b001-43c3-a78d-289d32ef1ea6
+    nrhpRefs:
+    - '87001112'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '87001112'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 65a5c5c0-b001-43c3-a78d-289d32ef1ea6
+      version: 2
+    footprintProblem: merged
+    modelFile: 87001112/candidate.gltf
+    modelPath: models/new-mexico/curry/87001112/candidate.gltf
+    bytes: 330943
+    sha256: ab0f6eaba041b7a20baf17d20887467e30e72b139d176ca73de74b853d608bf7
+    web:
+    - ref: '87001112'
+      name: First Methodist Church of Clovis
+      city: Clovis
+      county: Curry
+      address: 622 Main St.
+      lon: -103.20577895
+      lat: 34.40441197
+      gers: 65a5c5c0-b001-43c3-a78d-289d32ef1ea6
+      eave: 9.5
+      total: 11.6
+    anchor:
+      lon: -103.20577895
+      lat: 34.40441197
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000001f6d1a92bcd59c05fcda6c8c6334140a2d68fa82bcd59c04d762277c73341409bc530cc2ecd59c0c4ee3b86c73341405f20add62ecd59c0a9ed7085c1334140ddd49bac2ccd59c0aff25f7bc13341403cf4ddad2ccd59c08bc058dfc03341400949b08229cd59c014483fd0c03341404a0a2c8029cd59c0378eb344c23341404408d9c328cd59c04fd08140c2334140094c4cbc28cd59c011d43abbc633414001f6d1a92bcd59c05fcda6c8c6334140
+      bbox:
+      - -103.2059838
+      - 34.4043217
+      - -103.2056113
+      - 34.4045265
+    metadata:
+      nrhp:
+        ref: '87001112'
+        name: First Methodist Church of Clovis
+        resourceType: building
+        address: 622 Main St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.20581489199998
+        - 34.40437864300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001112.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001112.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001112
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 65a5c5c0-b001-43c3-a78d-289d32ef1ea6
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 679.8
+          height: 5.873070240020752
+          name: null
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id030
+          - -103.2058033
+          - 34.4044246
+        topCandidates:
+        - gers: 65a5c5c0-b001-43c3-a78d-289d32ef1ea6
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 679.8
+          height: 5.873070240020752
+          name: null
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: c0e37703-f685-4bb4-b1f0-7a45482def10
+          version: 2
+          score: 30.8
+          distM: 9.2
+          areaM2: 1246.5
+          height: 6.819836139678955
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.2m
+          centroid:
+          - -103.2057512
+          - 34.4041526
+        - gers: 45a4dac3-341f-43fb-adb4-7b9a320998f9
+          version: 4
+          score: 16.2
+          distM: 23.8
+          areaM2: 169.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.8m
+          centroid:
+          - -103.2061578
+          - 34.4044689
+        - gers: 4651f1f2-8584-446f-b560-ede885a7d79e
+          version: 4
+          score: 13.2
+          distM: 26.8
+          areaM2: 580.6
+          height: 3.715045928955078
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2062903
+          - 34.4043559
+        - gers: 82bdfeaf-a5d6-4bd4-8359-dca27dc90a32
+          version: 2
+          score: 7.5
+          distM: 32.5
+          areaM2: 201.5
+          height: 5.12503719329834
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2061109
+          - 34.4040745
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Pediment token; merged low-slab massing.
+        judgeRounds: 3
+  27d97099-e046-4989-b792-22179d108214:
+    gersId: 27d97099-e046-4989-b792-22179d108214
+    nrhpRefs:
+    - '95001451'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95001451'
+    county: Curry
+    countySlug: curry
+    alsoInCounties: []
+    overture:
+    - gersId: 27d97099-e046-4989-b792-22179d108214
+      version: 1
+    footprintProblem: too-big
+    modelFile: 95001451/candidate.gltf
+    modelPath: models/new-mexico/curry/95001451/candidate.gltf
+    bytes: 731409
+    sha256: 256dca44429c7228d54d75250b89f47a8cdc6cb4e162ff2723e37645ec0ca9b8
+    web:
+    - ref: '95001451'
+      name: Santa Fe Passenger Depot--Clovis
+      city: Clovis
+      county: Curry
+      address: 221 W. First St.
+      lon: -103.207657575
+      lat: 34.397821199999996
+      gers: 27d97099-e046-4989-b792-22179d108214
+      eave: 4.6
+      total: 9.4
+    anchor:
+      lon: -103.207657575
+      lat: 34.397821199999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006d7940344ecd59c00b822271ea32414083d4377a46cd59c017789384e93241409be8f35146cd59c0c225112bed324140ba2d910b4ecd59c0b62fa017ee3241406d7940344ecd59c00b822271ea324140
+      bbox:
+      - -103.2078982
+      - 34.3977514
+      - -103.207417
+      - 34.397891
+    metadata:
+      nrhp:
+        ref: '95001451'
+        name: Santa Fe Passenger Depot--Clovis
+        resourceType: building
+        address: 221 W. First St.
+        city: Clovis
+        county: Curry
+        state: NEW MEXICO
+        certDate: 1995-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.20775066899995
+        - 34.39777970100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001451.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001451.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001451
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 27d97099-e046-4989-b792-22179d108214
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 539.2
+          height: null
+          name: null
+          sources: &id031
+          - Esri Community Maps
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id033
+          - -103.2076576
+          - 34.3978212
+        topCandidates:
+        - gers: 27d97099-e046-4989-b792-22179d108214
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 539.2
+          height: null
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 16667c5a-b3f9-49fc-9f7a-3a7b36079cf9
+          version: 4
+          score: 0.0
+          distM: 262.9
+          areaM2: 518.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.210483
+          - 34.3969431
+        - gers: 096753b7-c4c2-493e-a655-27f66fca08b0
+          version: 2
+          score: 0.0
+          distM: 289.7
+          areaM2: 153.6
+          height: 5.352941036224365
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2106662
+          - 34.3983631
+        - gers: 1d8d448b-ec84-4c67-a404-ad854ce00dd4
+          version: 1
+          score: 0.0
+          distM: 250.9
+          areaM2: 81.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -103.2102348
+          - 34.3984212
+        - gers: f1fd7b28-3f1d-4c59-9e0e-aba7a88165ec
+          version: 2
+          score: 0.0
+          distM: 197.2
+          areaM2: 246.4
+          height: 6.323873519897461
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2084855
+          - 34.3958621
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: CLOVIS lettering illegible; too-big platform footprint.
+        judgeRounds: 3

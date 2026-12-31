@@ -1,0 +1,1366 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: Quay
+countySlug: quay
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -104.236669
+- 35.057948
+- -103.028361
+- 35.624155
+counts:
+  entries: 13
+  finished: 0
+  held: 4
+  queued: 1
+  unmatched: 8
+  publishableRefs: 0
+models:
+  unmatched-06000154:
+    gersId: null
+    nrhpRefs:
+    - '06000154'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: named candidate Roadrunner Lodge 282.5m; nearer complex unproven'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '06000154'
+      name: Cactus Motor Lodge
+      city: Tucumcari
+      county: Quay
+      address: 1316 E. Tucumcari Blvd.
+      lon: -103.71087161199995
+      lat: 35.17343724800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '06000154'
+        name: Cactus Motor Lodge
+        resourceType: building
+        address: 1316 E. Tucumcari Blvd.
+        city: Tucumcari
+        county: Quay
+        state: NEW MEXICO
+        certDate: 2006-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -103.71087161199995
+        - 35.17343724800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000154.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000154.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000154
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: f4a160a6-1839-496e-a1d1-b42c97de1f34
+          version: 2
+          score: 13.2
+          distM: 282.5
+          areaM2: 1410.0
+          height: null
+          name: Roadrunner Lodge
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Roadrunner Lodge'
+          centroid:
+          - -103.7140499
+          - 35.1722422
+        - gers: 30b40781-5a7c-4577-a4c9-8550eb9b15f1
+          version: 2
+          score: 1.9
+          distM: 38.1
+          areaM2: 1085.6
+          height: 4.399513244628906
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.711419
+          - 35.1731023
+        - gers: f07bc07b-e1df-4aa3-8f67-71e3800915ad
+          version: 2
+          score: 0.0
+          distM: 292.9
+          areaM2: 65.8
+          height: 2.8211679458618164
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7078961
+          - 35.1733493
+        - gers: a6f78b64-071a-4438-9e3a-1cb12d56684c
+          version: 2
+          score: 0.0
+          distM: 248.4
+          areaM2: 185.1
+          height: 2.809014320373535
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7082826
+          - 35.173352
+        - gers: a5fcdf6e-dc93-404f-8eb4-677e096b5bac
+          version: 4
+          score: 0.0
+          distM: 273.9
+          areaM2: 188.3
+          height: 5.339592456817627
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7095719
+          - 35.1709165
+      review: null
+  6b71a901-8dd7-4c4a-8979-360292110031:
+    gersId: 6b71a901-8dd7-4c4a-8979-360292110031
+    nrhpRefs:
+    - '06001254'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06001254'
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture:
+    - gersId: 6b71a901-8dd7-4c4a-8979-360292110031
+      version: 2
+    footprintProblem: offset
+    modelFile: 06001254/candidate.gltf
+    modelPath: models/new-mexico/quay/06001254/candidate.gltf
+    bytes: 254611
+    sha256: 526316f014cfdf97e2591789b601ace8b3454becce1a541e4755f526a00072d1
+    web:
+    - ref: '06001254'
+      name: Odeon Theater
+      city: Tucumcari
+      county: Quay
+      address: 123 South Second St.
+      lon: -103.72649038333333
+      lat: 35.178208649999995
+      gers: 6b71a901-8dd7-4c4a-8979-360292110031
+      eave: 8.6
+      total: 11.0
+    anchor:
+      lon: -103.72649038333333
+      lat: 35.178208649999995
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000c368b16f82ee59c09d5c9dadcd9641402c0483b57bee59c061a010a6cd9641409744acb47bee59c0904c874ecf964140cde440b47bee59c0fa8678dad0964140f4098fec80ee59c00cc457e0d096414064496f6e82ee59c0364305e2d0964140c368b16f82ee59c09d5c9dadcd964140
+      bbox:
+      - -103.7267112
+      - 35.1781509
+      - -103.7263003
+      - 35.1782496
+    metadata:
+      nrhp:
+        ref: '06001254'
+        name: Odeon Theater
+        resourceType: building
+        address: 123 South Second St.
+        city: Tucumcari
+        county: Quay
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.72749467199998
+        - 35.179924637000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001254.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001254.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001254
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6b71a901-8dd7-4c4a-8979-360292110031
+          version: 2
+          score: 25.0
+          distM: 184.9
+          areaM2: 410.1
+          height: null
+          name: Odeon Theater
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - name-sim 1.00 'Odeon Theater'
+          centroid: &id003
+          - -103.7265057
+          - 35.1782003
+        topCandidates:
+        - gers: 06b8f038-def3-4676-850e-5a9c6b9d717d
+          version: 4
+          score: 30.2
+          distM: 9.8
+          areaM2: 146.8
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.8m
+          centroid:
+          - -103.7273284
+          - 35.1799248
+        - gers: 6b71a901-8dd7-4c4a-8979-360292110031
+          version: 2
+          score: 25.0
+          distM: 184.9
+          areaM2: 410.1
+          height: null
+          name: Odeon Theater
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a82f2a68-03dc-4c6a-b722-0da26f8637c7
+          version: 2
+          score: 16.0
+          distM: 24.0
+          areaM2: 391.5
+          height: 4.84326696395874
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -103.7277098
+          - 35.1796938
+        - gers: 534e4284-d8d1-4619-a36d-3e435446ee4a
+          version: 4
+          score: 0.0
+          distM: 269.9
+          areaM2: 114.0
+          height: 3.1101160049438477
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7280917
+          - 35.1772016
+        - gers: 1864ca0d-e541-4a50-b1c0-082f6ebe4136
+          version: 4
+          score: 0.0
+          distM: 267.3
+          areaM2: 135.9
+          height: 3.1572186946868896
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7278902
+          - 35.1772111
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Sign lettering illegible; footprint offset.
+        judgeRounds: 3
+  unmatched-06001259:
+    gersId: null
+    nrhpRefs:
+    - 06001259
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 06001259
+      name: Glenrio Historic District
+      city: Glenrio
+      county: Quay
+      address: TX loop 504/NM 1578
+      lon: -103.04136133524118
+      lat: 35.18008954041069
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 06001259
+        name: Glenrio Historic District
+        resourceType: district
+        address: TX loop 504/NM 1578
+        city: Glenrio
+        county: Quay
+        state: NEW MEXICO
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 12
+        point:
+        - -103.04136133524118
+        - 35.18008954041069
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001259.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001259.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001259
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  3ee4d5c6-aed3-499b-9d1d-969b2f3d1927:
+    gersId: 3ee4d5c6-aed3-499b-9d1d-969b2f3d1927
+    nrhpRefs:
+    - '100011238'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched point-in-footprint but nomination text+photos not digitized; no evidence for form, not invented
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture:
+    - gersId: 3ee4d5c6-aed3-499b-9d1d-969b2f3d1927
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100011238'
+      name: Hurley, Arch and Ola, House
+      city: Tucumcari
+      county: Quay
+      address: 117 West High Street
+      lon: -103.72703999999999
+      lat: 35.17622000000006
+      gers: 3ee4d5c6-aed3-499b-9d1d-969b2f3d1927
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100011238'
+        name: Hurley, Arch and Ola, House
+        resourceType: building
+        address: 117 West High Street
+        city: Tucumcari
+        county: Quay
+        state: NEW MEXICO
+        certDate: 2025-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -103.72703999999999
+        - 35.17622000000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011238.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011238.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011238
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 3ee4d5c6-aed3-499b-9d1d-969b2f3d1927
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 190.5
+          height: 6.411616325378418
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -103.7270337
+          - 35.1762091
+        topCandidates:
+        - gers: 3ee4d5c6-aed3-499b-9d1d-969b2f3d1927
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 190.5
+          height: 6.411616325378418
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 28c49c30-57d5-47f6-b68e-ccdfb716b03f
+          version: 2
+          score: 28.2
+          distM: 11.8
+          areaM2: 223.1
+          height: 3.3074851036071777
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.8m
+          centroid:
+          - -103.7271239
+          - 35.1763914
+        - gers: a6339114-a190-4560-872d-300c9dcc6a69
+          version: 2
+          score: 15.4
+          distM: 24.6
+          areaM2: 126.1
+          height: 4.029061317443848
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.6m
+          centroid:
+          - -103.7267711
+          - 35.1763978
+        - gers: 32289b9a-b0a9-4dc4-aa9c-8c96f5b00a02
+          version: 1
+          score: 4.3
+          distM: 35.7
+          areaM2: 319.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.7272202
+          - 35.175766
+        - gers: a84068f3-bbdd-435a-9936-ede4cb955fe4
+          version: 2
+          score: 2.7
+          distM: 37.3
+          areaM2: 134.8
+          height: 3.4423162937164307
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7269414
+          - 35.175784
+      review: null
+  a830be86-850f-45f9-823b-726913236492:
+    gersId: a830be86-850f-45f9-823b-726913236492
+    nrhpRefs:
+    - '78001819'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001819'
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture:
+    - gersId: a830be86-850f-45f9-823b-726913236492
+      version: 4
+    footprintProblem: none
+    modelFile: 78001819/candidate.gltf
+    modelPath: models/new-mexico/quay/78001819/candidate.gltf
+    bytes: 214657
+    sha256: aeb60d018139fa934e199d51101bc4f4050068cbc8fe4c37b82ddd858356ea2d
+    web:
+    - ref: '78001819'
+      name: Richardson Store
+      city: Montoya
+      county: Quay
+      address: Off I-40
+      lon: -104.065250025
+      lat: 35.0953804375
+      gers: a830be86-850f-45f9-823b-726913236492
+      eave: 4.2
+      total: 4.6
+    anchor:
+      lon: -104.065250025
+      lat: 35.0953804375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000003c4aca822e045ac043c0c69a368c4140ee7e70992e045ac0d87f9d9b368c41405fdb91a02e045ac00a8cab80318c4140555689682a045ac0ff53bb70318c4140d8d880632a045ac0f7cc9200358c414037efeeb72c045ac05c08cd09358c4140ba71e6b22c045ac02a02f797388c4140b3abda7f2e045ac0d1feac9e388c41403c4aca822e045ac043c0c69a368c4140
+      bbox:
+      - -104.0653459
+      - 35.0952588
+      - -104.0650872
+      - 35.0954779
+    metadata:
+      nrhp:
+        ref: '78001819'
+        name: Richardson Store
+        resourceType: building
+        address: Off I-40
+        city: Montoya
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1978-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.06513838699999
+        - 35.095412716000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001819.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001819.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001819
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a830be86-850f-45f9-823b-726913236492
+          version: 4
+          score: 35.5
+          distM: 4.5
+          areaM2: 410.3
+          height: 4.266540050506592
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 4.5m
+          centroid: &id009
+          - -104.0652373
+          - 35.095347
+        topCandidates:
+        - gers: a830be86-850f-45f9-823b-726913236492
+          version: 4
+          score: 35.5
+          distM: 4.5
+          areaM2: 410.3
+          height: 4.266540050506592
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: e5d311bd-9ec5-42a8-a101-4b7de970a162
+          version: 1
+          score: 0.0
+          distM: 258.6
+          areaM2: 85.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.0625989
+          - 35.0947035
+        - gers: e2414463-8f90-4379-8163-1256ec41cf96
+          version: 4
+          score: 0.0
+          distM: 221.9
+          areaM2: 81.1
+          height: 4.107646465301514
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.0629527
+          - 35.0947666
+        - gers: 00ec5f0c-1398-47b7-be41-5b9ce328e365
+          version: 1
+          score: 0.0
+          distM: 215.9
+          areaM2: 179.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.0630321
+          - 35.0961588
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Painted lettering illegible; wall colour too red-brown.
+        judgeRounds: 3
+  unmatched-83004151:
+    gersId: null
+    nrhpRefs:
+    - '83004151'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: no candidate'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83004151'
+      name: Nara Visa School
+      city: Nara Visa
+      county: Quay
+      address: US 54
+      lon: -103.09859194899997
+      lat: 35.614154909000035
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83004151'
+        name: Nara Visa School
+        resourceType: building
+        address: US 54
+        city: Nara Visa
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1983-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -103.09859194899997
+        - 35.614154909000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004151.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004151.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004151
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-93001207:
+    gersId: null
+    nrhpRefs:
+    - '93001207'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001207'
+      name: Locally Maintained Route 66--Glenrio to San Jon
+      city: San Jon
+      county: Quay
+      address: Texas border W to San Jon
+      lon: -103.16065074035416
+      lat: 35.1367328814874
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001207'
+        name: Locally Maintained Route 66--Glenrio to San Jon
+        resourceType: structure
+        address: Texas border W to San Jon
+        city: San Jon
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1994-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.16065074035416
+        - 35.1367328814874
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001207.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001207.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001207
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-93001208:
+    gersId: null
+    nrhpRefs:
+    - '93001208'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001208'
+      name: State Maintained Route 66--Palomas to Montoya
+      city: Montoya
+      county: Quay
+      address: State frontage rd. from SE of Palomas W to Montoya
+      lon: -103.96859494799995
+      lat: 35.11210003700004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001208'
+        name: State Maintained Route 66--Palomas to Montoya
+        resourceType: structure
+        address: State frontage rd. from SE of Palomas W to Montoya
+        city: Montoya
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1994-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.96859494799995
+        - 35.11210003700004
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001208.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001208.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001208
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  3e969a9e-8a70-4b77-aa0c-6684ef7ef723:
+    gersId: 3e969a9e-8a70-4b77-aa0c-6684ef7ef723
+    nrhpRefs:
+    - '93001210'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '93001210'
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture:
+    - gersId: 3e969a9e-8a70-4b77-aa0c-6684ef7ef723
+      version: 1
+    footprintProblem: split
+    modelFile: 93001210/candidate.gltf
+    modelPath: models/new-mexico/quay/93001210/candidate.gltf
+    bytes: 484509
+    sha256: 8e4317e6542dca98909b20b0ffd2c69e1680db10b008b4b7777fc14a95b5813a
+    web:
+    - ref: '93001210'
+      name: Blue Swallow Motel
+      city: Tucumcari
+      county: Quay
+      address: 815 E. Tucumcari Blvd.
+      lon: -103.71641905
+      lat: 35.17201768333333
+      gers: 3e969a9e-8a70-4b77-aa0c-6684ef7ef723
+      eave: 3.8
+      total: 6.9
+    anchor:
+      lon: -103.71641905
+      lat: 35.17201768333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000008a22ff27daed59c0f72ae8ac05964140377d2c33dbed59c0dfe819b105964140bf1b1c36dbed59c09f758d9603964140cc9bc3b5daed59c075f6df94039641408ada47b8daed59c0528259fc01964140bb641c23d9ed59c0ac85a3f501964140c6850321d9ed59c0fe7dc6850396414062084a1bd8ed59c016c09481039641401a2bd615d8ed59c0c772011e07964140c60f3a8dd9ed59c0d9afe02307964140262f7c8ed9ed59c098ace52906964140f6622827daed59c056eb692c069641408a22ff27daed59c0f72ae8ac05964140
+      bbox:
+      - -103.7165046
+      - 35.1719348
+      - -103.7163138
+      - 35.1720929
+    metadata:
+      nrhp:
+        ref: '93001210'
+        name: Blue Swallow Motel
+        resourceType: building
+        address: 815 E. Tucumcari Blvd.
+        city: Tucumcari
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1993-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -103.71638586799997
+        - 35.171926976000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001210
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3e969a9e-8a70-4b77-aa0c-6684ef7ef723
+          version: 1
+          score: 39.2
+          distM: 0.8
+          areaM2: 219.7
+          height: null
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 0.8m
+          centroid: &id012
+          - -103.7164037
+          - 35.1720146
+        topCandidates:
+        - gers: 3e969a9e-8a70-4b77-aa0c-6684ef7ef723
+          version: 1
+          score: 39.2
+          distM: 0.8
+          areaM2: 219.7
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: cf7c505b-786f-456c-9a36-5f382aa5f23c
+          version: 2
+          score: 14.3
+          distM: 25.7
+          areaM2: 531.0
+          height: 3.2259457111358643
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7165026
+          - 35.1721773
+        - gers: a3b00977-e8f3-464e-a69a-3e6897606b56
+          version: 2
+          score: 9.7
+          distM: 30.3
+          areaM2: 913.0
+          height: 3.027282953262329
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7164216
+          - 35.1715348
+        - gers: b3597336-d695-4639-88a9-7a1a06c27979
+          version: 2
+          score: 0.0
+          distM: 282.5
+          areaM2: 112.2
+          height: 2.9443552494049072
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7174525
+          - 35.1692345
+        - gers: 6b34d126-1c54-4243-a5ce-899d9957e5c6
+          version: 2
+          score: 0.0
+          distM: 298.0
+          areaM2: 51.3
+          height: 2.984759569168091
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7178275
+          - 35.1692646
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Sign lettering/swallows illegible; split footprints.
+        judgeRounds: 3
+  529a6074-ff2a-458b-b6d8-6b4931bd61f5:
+    gersId: 529a6074-ff2a-458b-b6d8-6b4931bd61f5
+    nrhpRefs:
+    - '94001403'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '94001403'
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture:
+    - gersId: 529a6074-ff2a-458b-b6d8-6b4931bd61f5
+      version: 2
+    footprintProblem: merged
+    modelFile: 94001403/candidate.gltf
+    modelPath: models/new-mexico/quay/94001403/candidate.gltf
+    bytes: 411928
+    sha256: 19019a114177ac9efbd1000e48a315604c9bed0194d49456546ae17052ff0a52
+    web:
+    - ref: '94001403'
+      name: Hurley, Arch, Conservancy District Office Building
+      city: Tucumcari
+      county: Quay
+      address: 101 E. High St.
+      lon: -103.72581342999999
+      lat: 35.17617481
+      gers: 529a6074-ff2a-458b-b6d8-6b4931bd61f5
+      eave: 4.4
+      total: 5.1
+    anchor:
+      lon: -103.72581342999999
+      lat: 35.17617481
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000cf108e5976ee59c0c39904148f964140760d446076ee59c0f4cdeca98b9641401739550875ee59c0b91160a28b9641407758970975ee59c02a9f2f078b96414096f0df1772ee59c01e673ff78a96414037d19d1672ee59c00c10bba58b96414067ce9fdb70ee59c06513059f8b964140c0d1e9d470ee59c0fe55911b8f9641407156444d74ee59c0c9cc052e8f9641403cb6af4d74ee59c034df1c098f964140cf108e5976ee59c0c39904148f964140
+      bbox:
+      - -103.7259751
+      - 35.1761159
+      - -103.7256367
+      - 35.1762445
+    metadata:
+      nrhp:
+        ref: '94001403'
+        name: Hurley, Arch, Conservancy District Office Building
+        resourceType: building
+        address: 101 E. High St.
+        city: Tucumcari
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1994-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.72609112999999
+        - 35.17626722500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001403.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001403.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001403
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 529a6074-ff2a-458b-b6d8-6b4931bd61f5
+          version: 2
+          score: 28.0
+          distM: 12.0
+          areaM2: 400.3
+          height: 4.934354782104492
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 12.0m
+          centroid: &id015
+          - -103.7258048
+          - 35.1761838
+        topCandidates:
+        - gers: 6ee3d7d6-65fb-4a58-9f5e-2804c523d4af
+          version: 2
+          score: 29.3
+          distM: 10.7
+          areaM2: 340.3
+          height: 4.064949035644531
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.7m
+          centroid:
+          - -103.7258778
+          - 35.1763966
+        - gers: 529a6074-ff2a-458b-b6d8-6b4931bd61f5
+          version: 2
+          score: 28.0
+          distM: 12.0
+          areaM2: 400.3
+          height: 4.934354782104492
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 2474d521-fb7c-4a5c-8472-39aac8e0824b
+          version: 2
+          score: 19.1
+          distM: 20.9
+          areaM2: 517.3
+          height: 3.6603598594665527
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -103.7264733
+          - 35.1761868
+        - gers: ee0f3d23-3d4a-48f6-b7bb-b5b1fa5250d7
+          version: 2
+          score: 18.5
+          distM: 21.5
+          areaM2: 145.8
+          height: 3.033486843109131
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -103.7263895
+          - 35.176378
+        - gers: 85379aa4-0146-423f-93e1-cbcda8870d34
+          version: 2
+          score: 7.8
+          distM: 32.2
+          areaM2: 572.9
+          height: 4.593635559082031
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7265314
+          - 35.1765802
+      review:
+        sculptorAgent: fea427d9-b94a-4beb-a8ca-85e2497a4d75
+        judgeAgent: 61726d9a-05f9-49db-a9e5-48cff4cddc9d
+        fixAgent: bc91fb1e-81a6-40a9-ac05-c23f8ebab0a1
+        rejudgeAgent: be8fec9c-48ee-4fac-8834-d463b0bc1642
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Merged portal/furnace-room footprint caps fit.
+        judgeRounds: 3
+  unmatched-96000268:
+    gersId: null
+    nrhpRefs:
+    - '96000268'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96000268'
+      name: Metropolitan Park Bathhouse and Pool Historic District
+      city: Tucumcari
+      county: Quay
+      address: S Frontage Rd. of I-40, 1.5 mi. W of Tucumcari_W interstate exit
+      lon: -103.80088867099994
+      lat: 35.145382948000076
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96000268'
+        name: Metropolitan Park Bathhouse and Pool Historic District
+        resourceType: district
+        address: S Frontage Rd. of I-40, 1.5 mi. W of Tucumcari_W interstate exit
+        city: Tucumcari
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.80088867099994
+        - 35.145382948000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000268.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000268.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000268
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 6eb19e36-6e61-4b47-abfe-81aa8e282d1d
+          version: 2
+          score: 0.0
+          distM: 295.4
+          areaM2: 105.6
+          height: 6.269275188446045
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7989829
+          - 35.1477144
+        - gers: 2b416278-90c4-4875-beee-2ba245716330
+          version: 4
+          score: 0.0
+          distM: 282.7
+          areaM2: 143.4
+          height: 2.695688486099243
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.7999702
+          - 35.1481288
+      review: null
+  unmatched-97001395:
+    gersId: null
+    nrhpRefs:
+    - '97001395'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97001395'
+      name: Route 66, State maintained from Montoya to Cuervo
+      city: Cuervo
+      county: Quay
+      address: Along Rte. 66, from W of Montoya to Cuervo
+      lon: -104.22366926131829
+      lat: 35.06794795885204
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97001395'
+        name: Route 66, State maintained from Montoya to Cuervo
+        resourceType: structure
+        address: Along Rte. 66, from W of Montoya to Cuervo
+        city: Cuervo
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1997-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.22366926131829
+        - 35.06794795885204
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001395.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001395.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001395
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-97001399:
+    gersId: null
+    nrhpRefs:
+    - '97001399'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Quay
+    countySlug: quay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97001399'
+      name: Route 66, State maintained from San Jon to Tucumari
+      city: San Jon
+      county: Quay
+      address: Rte. 66, from E of San Jon to E of I-40 exit at Tucumari
+      lon: -103.42627040559995
+      lat: 35.150835590095895
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97001399'
+        name: Route 66, State maintained from San Jon to Tucumari
+        resourceType: structure
+        address: Rte. 66, from E of San Jon to E of I-40 exit at Tucumari
+        city: San Jon
+        county: Quay
+        state: NEW MEXICO
+        certDate: 1997-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.42627040559995
+        - 35.150835590095895
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001399.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001399.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001399
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
