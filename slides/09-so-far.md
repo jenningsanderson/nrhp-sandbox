@@ -1,14 +1,16 @@
-## So far
+## So far: 6,117 models in 14 states
 
-| State | Models on the map |
-|---|---|
-| Montana | 825 |
-| Oregon | 1,196 |
-| Washington | 932 |
-| Wyoming (under way) | 56 |
-| **Total** | **3,009** |
+| State | Models | State | Models |
+|---|---|---|---|
+| Oregon | 1,196 | North Dakota | 314 |
+| Washington | 932 | Wyoming | 266 |
+| Montana | 825 | Nevada | 233 |
+| Idaho | 715 | Alaska | 149 |
+| New Hampshire | 469 | Hawaii | 121 |
+| Vermont | 442 | Utah (under way) | 106 |
+| Delaware | 323 | New Mexico (under way) | 26 |
 
-Published as one GeoParquet file per state, 40 MB in all. The browser fetches only the buildings in view, so there's no map server to run.
+Published as one GeoParquet file per state, 93 MB in all. The browser fetches only the buildings in view, so there's no map server to run.
 
 Note:
-Counts are from the files published on December 30, 2026. Some of these are held for more work, and are on the map with that noted in the index.
+Counts are from the files published on December 31, 2026. About four in ten are held for more work, and are on the map with that noted in the index.

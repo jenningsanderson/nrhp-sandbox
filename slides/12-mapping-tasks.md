@@ -6,7 +6,7 @@
 | Find | 455 | Work out which building is the listed one |
 | Redraw | 458 | Correct an outline that doesn't fit |
 
-Ready for MapRoulette, where people improve OpenStreetMap one small task at a time.
+These cover Montana, Oregon and Washington. Ready for MapRoulette, where people improve OpenStreetMap one small task at a time.
 
 Note:
 None of these have been posted yet. OpenStreetMap's guidelines ask us to tell the community first.
