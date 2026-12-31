@@ -11,7 +11,7 @@ status: held
 held_reason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted,
   iteration continues; text+photos not digitized; minimal cabin inferred from name+footprint
   only
-footprint_problem: split
+footprint_problem: unsure-match
 lon: -108.66813107499999
 lat: 33.44946825
 eave_height_m: 2.9
