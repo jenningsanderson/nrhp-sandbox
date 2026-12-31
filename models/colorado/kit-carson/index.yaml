@@ -1,0 +1,992 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Kit Carson
+countySlug: kit-carson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -103.092541
+- 39.28333
+- -102.250109
+- 39.318978
+counts:
+  entries: 7
+  finished: 0
+  held: 4
+  queued: 0
+  unmatched: 3
+  publishableRefs: 0
+models:
+  unmatched-02001143:
+    gersId: null
+    nrhpRefs:
+    - '02001143'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001143'
+      name: Spring Creek Bridge
+      city: Vona
+      county: Kit Carson
+      address: US 24 at milepost 430.32
+      lon: -102.72864285799994
+      lat: 39.30016585300007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001143'
+        name: Spring Creek Bridge
+        resourceType: structure
+        address: US 24 at milepost 430.32
+        city: Vona
+        county: Kit Carson
+        state: COLORADO
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -102.72864285799994
+        - 39.30016585300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001143.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001143.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001143
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  b669bc6a-44fa-40ec-83fd-c4dfd03d3d2a:
+    gersId: b669bc6a-44fa-40ec-83fd-c4dfd03d3d2a
+    nrhpRefs:
+    - 07001149
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 07001149
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture:
+    - gersId: b669bc6a-44fa-40ec-83fd-c4dfd03d3d2a
+      version: 5
+    footprintProblem: too-big
+    modelFile: 07001149/candidate.gltf
+    modelPath: models/colorado/kit-carson/07001149/candidate.gltf
+    bytes: 134028
+    sha256: 340fc3225e1253d05b781c6403e1e6d8b33d2d68625115076d4355216f05547c
+    web:
+    - ref: 07001149
+      name: Hudson, Sim, Motor Company
+      city: Burlington
+      county: Kit Carson
+      address: 1332 Senter Ave.
+      lon: -102.26701205714286
+      lat: 39.304931800000006
+      gers: b669bc6a-44fa-40ec-83fd-c4dfd03d3d2a
+      eave: 5.4
+      total: 6.2
+    anchor:
+      lon: -102.26701205714286
+      lat: 39.304931800000006
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000186bc9f4159159c0fc99305008a74340fc4685fb129159c09d63e53c08a743401a8e42ed129159c06480fa850da743401ca08f8d1b9159c058a42ebe0da74340fe6fdbad1b9159c04c7d6a0602a743404e226706169159c0b88f81e101a74340186bc9f4159159c0fc99305008a74340
+      bbox:
+      - -102.2673144
+      - 39.3047449
+      - -102.2667802
+      - 39.3051069
+    metadata:
+      nrhp:
+        ref: 07001149
+        name: Hudson, Sim, Motor Company
+        resourceType: building
+        address: 1332 Senter Ave.
+        city: Burlington
+        county: Kit Carson
+        state: COLORADO
+        certDate: 2007-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -102.26709825099994
+        - 39.304891127000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001149.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001149.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001149
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b669bc6a-44fa-40ec-83fd-c4dfd03d3d2a
+          version: 5
+          score: 90.0
+          distM: 0.0
+          areaM2: 1463.2
+          height: 3.773299217224121
+          name: Frank's Cars
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -102.2670871
+          - 39.3049441
+        topCandidates:
+        - gers: b669bc6a-44fa-40ec-83fd-c4dfd03d3d2a
+          version: 5
+          score: 90.0
+          distM: 0.0
+          areaM2: 1463.2
+          height: 3.773299217224121
+          name: Frank's Cars
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 690314c8-6632-4f88-9efc-cf5c2d4ff799
+          version: 2
+          score: 11.8
+          distM: 28.2
+          areaM2: 2820.5
+          height: 4.0254106521606445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2676486
+          - 39.3051333
+        - gers: 1adc05d4-9dea-4cfe-a612-282b5fd633b5
+          version: 4
+          score: 8.8
+          distM: 31.2
+          areaM2: 1038.1
+          height: 3.350940227508545
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2669721
+          - 39.3053205
+        - gers: e5f6aa78-e6b7-4b6d-9e53-fc348a410d11
+          version: 5
+          score: 0
+          distM: 256.3
+          areaM2: 114.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.2682215
+          - 39.307093
+        - gers: 0767b50e-46cc-45fe-8d76-3dbc44d17366
+          version: 5
+          score: 0
+          distM: 247.4
+          areaM2: 143.9
+          height: 4.06751823425293
+          name: Patricia Jo Stone Attorneys at Law
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2677701
+          - 39.3071238
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.5
+        - 2.5
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Deco pilasters rising above parapet, display windows/showroom entrances and east barrel roof absent;
+          plain flat slab on oversize merged footprint
+        judgeRounds: 1
+  a81c1c58-d6ac-4471-b91b-ad912ac2ffca:
+    gersId: a81c1c58-d6ac-4471-b91b-ad912ac2ffca
+    nrhpRefs:
+    - 07001249
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 07001249
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture:
+    - gersId: a81c1c58-d6ac-4471-b91b-ad912ac2ffca
+      version: 4
+    footprintProblem: too-big
+    modelFile: 07001249/candidate.gltf
+    modelPath: models/colorado/kit-carson/07001249/candidate.gltf
+    bytes: 186139
+    sha256: d3d1bdd34478d9ca576debf51cc751a17293df389a9015c220aa61891aa9656a
+    web:
+    - ref: 07001249
+      name: Burlington Gymnasium
+      city: Burlington
+      county: Kit Carson
+      address: 450 11th St.
+      lon: -102.26337436
+      lat: 39.3052319875
+      gers: a81c1c58-d6ac-4471-b91b-ad912ac2ffca
+      eave: 8.6
+      total: 10.6
+    anchor:
+      lon: -102.26337436
+      lat: 39.3052319875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000028000000e16fc50fdf9059c0c6d4a76620a74340f771d98de39059c09c55fa6420a7434044543c89e39059c07a23a93b05a7434068305750e29059c0e663d23a05a743407a6d3656e29059c047ee44a401a74340669f6c6fdc9059c059fd118601a7434030ffd76fdc9059c05739590f04a743402fab0bd3d29059c081b8061104a74340052c5ed1d29059c0ad52d55f0aa7434019ac38d5da9059c00784317d0aa74340c6c4e6e3da9059c0802260be06a7434030ffd76fdc9059c0bbdeecc506a743403c20bf6ddc9059c0329985d107a7434094765902df9059c0fc0ffae307a74340a08037eede9059c0b7eee6a90ea74340e807bf1edd9059c010f230a30ea74340a7d6b100dc9059c0d48b907010a74340fb78e8bbdb9059c08736001b10a74340fba99619db9059c03338a51710a74340dd4bd015db9059c04bf03ca70fa74340088c9a54d99059c0bc35559c0fa743400ea8925cd99059c0da345b1e10a74340d938acbad89059c02d33b62110a743404a84fc22d79059c08b49247612a74340983be933d69059c08cd9925511a74340a62089a8d39059c09cf05c2915a7434020eba9d5d79059c02df477a51ba743406a508fc8d29059c00a7ab9991ba74340e2b19fc5d29059c04352b06b20a7434014de2fb0d89059c0bacac97a20a74340c7fbccb4d89059c0e62d0db21ba74340f077de7cd99059c0f2f56ba11aa74340fb952941da9059c09e95b4e21ba743401f69705bdb9059c01c19f55a1aa74340a8357282db9059c0164218891aa74340774f79cfdc9059c0ac7df09018a743403660ebaddc9059c08eda0e5718a74340ed3488c5de9059c084807c0915a743400bd869ffde9059c0c641f80615a74340e16fc50fdf9059c0c6d4a76620a74340
+      bbox:
+      - -102.2638888
+      - 39.304734
+      - -102.2628645
+      - 39.3056787
+    metadata:
+      nrhp:
+        ref: 07001249
+        name: Burlington Gymnasium
+        resourceType: building
+        address: 450 11th St.
+        city: Burlington
+        county: Kit Carson
+        state: COLORADO
+        certDate: 2007-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.26310907099997
+        - 39.30489646400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001249.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001249.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001249
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a81c1c58-d6ac-4471-b91b-ad912ac2ffca
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 5886.9
+          height: 5.73654842376709
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -102.2634452
+          - 39.3052119
+        topCandidates:
+        - gers: a81c1c58-d6ac-4471-b91b-ad912ac2ffca
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 5886.9
+          height: 5.73654842376709
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 8de3cb39-4fbb-4f19-a197-bd0288d2341a
+          version: 4
+          score: 0
+          distM: 292.8
+          areaM2: 163.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2598315
+          - 39.3058081
+        - gers: a65dbe63-aee4-4d3c-9574-47f973b80eb2
+          version: 4
+          score: 0
+          distM: 177.9
+          areaM2: 160.9
+          height: 3.377976179122925
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2611445
+          - 39.3056185
+        - gers: 6655e50b-f8dd-46be-816f-4efbc05bd5f3
+          version: 4
+          score: 0
+          distM: 197.1
+          areaM2: 269.2
+          height: 3.0328097343444824
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2611439
+          - 39.3059951
+        - gers: a19e7abb-d3b0-4663-931b-52abe865a624
+          version: 4
+          score: 0
+          distM: 253.8
+          areaM2: 93.7
+          height: 3.0310909748077393
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2604055
+          - 39.305962
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 3.5
+        - 2.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: barrel roof rendered as gable and pilasters/Deco ziggurat crenellation absent; footprint is whole
+          5887m2 school complex, anchor is complex vertex-mean
+        judgeRounds: 1
+  unmatched-78000861:
+    gersId: null
+    nrhpRefs:
+    - '78000861'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78000861'
+      name: Elitch Gardens Carousel
+      city: Burlington
+      county: Kit Carson
+      address: Kit Carson County Fairgrounds
+      lon: -102.27078925199999
+      lat: 39.30897769000006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78000861'
+        name: Elitch Gardens Carousel
+        resourceType: object
+        address: Kit Carson County Fairgrounds
+        city: Burlington
+        county: Kit Carson
+        state: COLORADO
+        certDate: 1978-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.27078925199999
+        - 39.30897769000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000861.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000861.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000861
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 9cfdcef4-9394-4b38-a7a8-75a111ecfb2e
+          version: 1
+          score: 33.0
+          distM: 7.0
+          areaM2: 219.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.0m
+          centroid:
+          - -102.2706979
+          - 39.3090963
+        - gers: 02e91376-1768-478b-b29a-92d208ce7895
+          version: 4
+          score: 11.8
+          distM: 28.2
+          areaM2: 937.5
+          height: 3.310346841812134
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2703408
+          - 39.3090818
+        - gers: db341dad-526a-4ff4-99f9-7e288de1ae92
+          version: 1
+          score: 0.8
+          distM: 39.2
+          areaM2: 1271.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.2713192
+          - 39.3093939
+        - gers: 63c92b1c-450b-49ed-9b9f-6972580fa397
+          version: 4
+          score: 0
+          distM: 285.5
+          areaM2: 191.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.267917
+          - 39.310417
+        - gers: 30c6c370-b3f6-404e-857f-67a48b718e39
+          version: 4
+          score: 0
+          distM: 221.9
+          areaM2: 177.9
+          height: 5.452153205871582
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.268987
+          - 39.3105225
+      review: null
+  5a4a3604-91bd-42b7-aaea-c6c2dd2a9029:
+    gersId: 5a4a3604-91bd-42b7-aaea-c6c2dd2a9029
+    nrhpRefs:
+    - '84000859'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000859'
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture:
+    - gersId: 5a4a3604-91bd-42b7-aaea-c6c2dd2a9029
+      version: 5
+    footprintProblem: none
+    modelFile: 84000859/candidate.gltf
+    modelPath: models/colorado/kit-carson/84000859/candidate.gltf
+    bytes: 160076
+    sha256: cf1d3bedf23b299409e2531a96209b291c4479c8c507b4878e3392e88b560384
+    web:
+    - ref: '84000859'
+      name: Burlington State Armory
+      city: Burlington
+      county: Kit Carson
+      address: 191 14th St.
+      lon: -102.26841808
+      lat: 39.3020835
+      gers: 5a4a3604-91bd-42b7-aaea-c6c2dd2a9029
+      eave: 9.2
+      total: 10.4
+    anchor:
+      lon: -102.26841808
+      lat: 39.3020835
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000007fd29a302b9159c0c85cbe9aa8a64340f633ab2d2b9159c066cc13beada64340f87cde9e319159c0364877c6ada64340b7bb62a1319159c003194ba2a8a643407fd29a302b9159c0c85cbe9aa8a64340
+      bbox:
+      - -102.2686542
+      - 39.3020204
+      - -102.2682604
+      - 39.3021782
+    metadata:
+      nrhp:
+        ref: '84000859'
+        name: Burlington State Armory
+        resourceType: building
+        address: 191 14th St.
+        city: Burlington
+        county: Kit Carson
+        state: COLORADO
+        certDate: 1984-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.26861877199997
+        - 39.30217011800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000859.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000859.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000859
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5a4a3604-91bd-42b7-aaea-c6c2dd2a9029
+          version: 5
+          score: 115.0
+          distM: 0.0
+          areaM2: 590.9
+          height: 4.6092681884765625
+          name: Burlington State Armory
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Burlington State Armory'
+          centroid: &id009
+          - -102.2684573
+          - 39.3020993
+        topCandidates:
+        - gers: 5a4a3604-91bd-42b7-aaea-c6c2dd2a9029
+          version: 5
+          score: 115.0
+          distM: 0.0
+          areaM2: 590.9
+          height: 4.6092681884765625
+          name: Burlington State Armory
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 80a3773c-91db-4dbf-85bc-2ffadfaf67cd
+          version: 4
+          score: 17.2
+          distM: 22.8
+          areaM2: 99.7
+          height: 4.033297538757324
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -102.268934
+          - 39.302137
+        - gers: 114e6d7c-eb3c-40c6-b157-dfe4da788f3f
+          version: 5
+          score: 15.9
+          distM: 299.1
+          areaM2: 378.8
+          height: 4.357037544250488
+          name: Burlington City Clerk
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.64 'Burlington City Clerk'
+          centroid:
+          - -102.2695744
+          - 39.3048782
+        - gers: e2849b78-d10c-4e40-bad4-423d194918fd
+          version: 5
+          score: 15.6
+          distM: 46.1
+          areaM2: 889.5
+          height: 3.753369092941284
+          name: Burlington Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.62 'Burlington Post Office'
+          centroid:
+          - -102.2685389
+          - 39.3027798
+        - gers: d3d7117f-979c-4dcd-b9d4-a0543875fcbb
+          version: 4
+          score: 14.3
+          distM: 25.7
+          areaM2: 179.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2683762
+          - 39.3019128
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 2.0
+        - 3.5
+        - 4.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: twin polygonal towers, battlement roofline and segmental-arch granite entrance with double stairway
+          barely token-sized on plain flat block
+        judgeRounds: 1
+  174c8e98-d239-468e-8d98-d7ed62962447:
+    gersId: 174c8e98-d239-468e-8d98-d7ed62962447
+    nrhpRefs:
+    - '86001123'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86001123'
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture:
+    - gersId: 174c8e98-d239-468e-8d98-d7ed62962447
+      version: 4
+    footprintProblem: none
+    modelFile: 86001123/candidate.gltf
+    modelPath: models/colorado/kit-carson/86001123/candidate.gltf
+    bytes: 186346
+    sha256: 72464c84bb01353a9ad48fb7443edd88aeb830c70e224023035ed78a333db641
+    web:
+    - ref: '86001123'
+      name: Winegar Building
+      city: Burlington
+      county: Kit Carson
+      address: 494--498 Fourteenth St.
+      lon: -102.26767219999999
+      lat: 39.3056378
+      gers: 174c8e98-d239-468e-8d98-d7ed62962447
+      eave: 7.8
+      total: 8.8
+    anchor:
+      lon: -102.26767219999999
+      lat: 39.3056378
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c00303081f9159c0569bff571da74340c00303081f9159c0a759a0dd21a743401d226e4e259159c0d7dd3cd521a743401d226e4e259159c0861f9c4f1da74340c00303081f9159c0569bff571da74340
+      bbox:
+      - -102.267902
+      - 39.305582
+      - -102.267519
+      - 39.305721
+    metadata:
+      nrhp:
+        ref: '86001123'
+        name: Winegar Building
+        resourceType: building
+        address: 494--498 Fourteenth St.
+        city: Burlington
+        county: Kit Carson
+        state: COLORADO
+        certDate: ''
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.26789947399999
+        - 39.30575677500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001123.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001123.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001123
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 174c8e98-d239-468e-8d98-d7ed62962447
+          version: 4
+          score: 35.9
+          distM: 4.1
+          areaM2: 506.4
+          height: null
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 4.1m
+          centroid: &id012
+          - -102.2677105
+          - 39.3056515
+        topCandidates:
+        - gers: 174c8e98-d239-468e-8d98-d7ed62962447
+          version: 4
+          score: 35.9
+          distM: 4.1
+          areaM2: 506.4
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 7c880771-774b-4960-8a5f-5f785addeb21
+          version: 5
+          score: 21.9
+          distM: 18.1
+          areaM2: 1811.3
+          height: 3.875333547592163
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.1m
+          centroid:
+          - -102.2676212
+          - 39.3061841
+        - gers: 75daf261-9f7f-4b12-a59a-f39601554e2a
+          version: 2
+          score: 13.6
+          distM: 26.4
+          areaM2: 120.6
+          height: null
+          name: Viaero Wireless
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.2682264
+          - 39.3059358
+        - gers: 690314c8-6632-4f88-9efc-cf5c2d4ff799
+          version: 2
+          score: 12.3
+          distM: 27.7
+          areaM2: 2820.5
+          height: 4.0254106521606445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2676486
+          - 39.3051333
+        - gers: 6943b475-be0b-4e5d-91df-2c16a23b9a75
+          version: 2
+          score: 9.2
+          distM: 30.8
+          areaM2: 2973.4
+          height: 4.147165298461914
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2683779
+          - 39.305215
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: central parapet pediment, Ionic pilasters/cornice and 1920 portico/balustrade not legible; regular
+          2-story flat block only
+        judgeRounds: 1
+  unmatched-90001421:
+    gersId: null
+    nrhpRefs:
+    - '90001421'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 28.8m score 11.2'
+    heldRefs: []
+    county: Kit Carson
+    countySlug: kit-carson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90001421'
+      name: Flagler Hospital
+      city: Flagler
+      county: Kit Carson
+      address: 311 Main Ave., P.O. Box 126
+      lon: -103.07954065399997
+      lat: 39.293329690000064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90001421'
+        name: Flagler Hospital
+        resourceType: building
+        address: 311 Main Ave., P.O. Box 126
+        city: Flagler
+        county: Kit Carson
+        state: COLORADO
+        certDate: 1991-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -103.07954065399997
+        - 39.293329690000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001421.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001421.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001421
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 71acc507-9f24-4372-9fe0-57db62df0f46
+          version: 4
+          score: 11.2
+          distM: 28.8
+          areaM2: 224.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0795759
+          - 39.2936787
+        - gers: cf378d15-98ab-4e5a-beda-fa1b3410d2be
+          version: 4
+          score: 0
+          distM: 289.0
+          areaM2: 316.3
+          height: 3.4195382595062256
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0760855
+          - 39.2927945
+        - gers: f825602b-db62-4dd6-9c93-5158e8140089
+          version: 4
+          score: 0
+          distM: 193.0
+          areaM2: 536.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0771865
+          - 39.2928425
+        - gers: 8e43d6f0-ee09-4802-8f06-d9de6f3ffe86
+          version: 4
+          score: 0
+          distM: 204.1
+          areaM2: 421.2
+          height: 3.9638919830322266
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.0770889
+          - 39.2934767
+        - gers: eb73e5e0-4979-412c-b967-e583d18a335e
+          version: 4
+          score: 0
+          distM: 214.1
+          areaM2: 223.4
+          height: 3.467287540435791
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.077128
+          - 39.2940385
+      review: null

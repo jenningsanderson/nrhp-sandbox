@@ -12,42 +12,56 @@ boundsEnvelopePlus1km:
 - 38.830958
 counts:
   entries: 2
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
-  unmatched-88000758:
-    gersId: null
+  0c273114-2bdf-41c8-bc91-840a2805faaf:
+    gersId: 0c273114-2bdf-41c8-bc91-840a2805faaf
     nrhpRefs:
     - '88000758'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88000758'
     county: Cheyenne
     countySlug: cheyenne
     alsoInCounties: []
-    overture: null
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    overture:
+    - gersId: 0c273114-2bdf-41c8-bc91-840a2805faaf
+      version: 2
+    footprintProblem: none
+    modelFile: 88000758/candidate.gltf
+    modelPath: models/colorado/cheyenne/88000758/candidate.gltf
+    bytes: 201980
+    sha256: 0f8ceca283e5849883aa88c76676ca0763fdf449600967f782985d301a116351
     web:
     - ref: '88000758'
       name: Cheyenne County Jail
       city: Cheyenne Wells
       county: Cheyenne
       address: 85 W. Second St.
-      lon: -102.35127311599996
-      lat: 38.82059953800007
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -102.35118875555555
+      lat: 38.82060953333333
+      gers: 0c273114-2bdf-41c8-bc91-840a2805faaf
+      eave: 6.4
+      total: 7.2
+    anchor:
+      lon: -102.35118875555555
+      lat: 38.82060953333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000c3d265d6779659c01288d7f50b694340f797384d7a9659c02ffda60b0c694340df556a517a9659c0124658f90a6943405c2cfb647b9659c0778192020b694340f607ca6d7b9659c08ab03ca308694340860a69e87a9659c00d33349e0869434020e637f17a9659c0b521b53f0669434016e8c9eb779659c01b2fdd2406694340c3d265d6779659c01288d7f50b694340
+      bbox:
+      - -102.3512835
+      - 38.8205
+      - -102.3510643
+      - 38.8206801
     metadata:
       nrhp:
         ref: '88000758'
@@ -71,40 +85,153 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000758
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-        chosen: null
-        topCandidates: []
-      review: null
-  unmatched-89000997:
-    gersId: null
+        identity: see README match decision
+        chosen:
+          gers: 0c273114-2bdf-41c8-bc91-840a2805faaf
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 327.3
+          height: 4.049596309661865
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -102.3511639
+          - 38.8205894
+        topCandidates:
+        - gers: 0c273114-2bdf-41c8-bc91-840a2805faaf
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 327.3
+          height: 4.049596309661865
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 7b20bafd-932b-4744-b31d-b98809c73b42
+          version: 1
+          score: 34.4
+          distM: 5.6
+          areaM2: 131.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.6m
+          centroid:
+          - -102.3513948
+          - 38.8206334
+        - gers: b234cc90-5a6d-4d25-b23f-09aeb1facf39
+          version: 2
+          score: 25.2
+          distM: 14.8
+          areaM2: 94.7
+          height: 2.93002986907959
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          centroid:
+          - -102.3511675
+          - 38.8204261
+        - gers: d5ae8218-61c7-494d-8183-46c1ad1f3b15
+          version: 1
+          score: 19.5
+          distM: 20.5
+          areaM2: 76.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.5m
+          centroid:
+          - -102.3514116
+          - 38.8203805
+        - gers: cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de
+          version: 2
+          score: 17.4
+          distM: 171.7
+          areaM2: 648.2
+          height: 6.450294017791748
+          name: Cheyenne County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.70 'Cheyenne County Courthouse'
+          centroid:
+          - -102.349206
+          - 38.8209896
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: irregular 1/1.5/2-story massing and 2-story octagonal tower bay lost in a uniform flat-roof square
+          block; recessed round-arch entrance not legible
+        judgeRounds: 1
+  cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de:
+    gersId: cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de
     nrhpRefs:
     - '89000997'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
+    heldReason: null
     heldRefs: []
     county: Cheyenne
     countySlug: cheyenne
     alsoInCounties: []
-    overture: null
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    overture:
+    - gersId: cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de
+      version: 2
+    footprintProblem: none
+    modelFile: 89000997/candidate.gltf
+    modelPath: models/colorado/cheyenne/89000997/candidate.gltf
+    bytes: 185640
+    sha256: b160413bfcdce73b637834af9cfbee6f1bf9f29b45e7753824b5b25eb008e977
     web:
     - ref: '89000997'
       name: Cheyenne County Courthouse
       city: Cheyenne Wells
       county: Cheyenne
       address: 51 S. 1st St.
-      lon: -102.34918681899995
-      lat: 38.820957632000045
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -102.34923565
+      lat: 38.82102345
+      gers: cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de
+      eave: 8.2
+      total: 11.0
+    anchor:
+      lon: -102.34923565
+      lat: 38.82102345
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000080000009080762c5b9659c09483d90418694340dda458245c9659c0a13193a81769434060fcd9345b9659c0aa7c748f11694340bc28d599569659c04fa10447136943403ed6427f579659c0edf6b41e196943409230c2ca579659c00ac270091b694340e9dfe46d5b9659c058ef26ae196943409080762c5b9659c09483d90418694340
+      bbox:
+      - -102.3493739
+      - 38.8208484
+      - -102.3490357
+      - 38.8211376
     metadata:
       nrhp:
         ref: '89000997'
@@ -128,7 +255,106 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000997
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-        chosen: null
-        topCandidates: []
-      review: null
+        identity: see README match decision
+        chosen:
+          gers: cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 648.2
+          height: 6.450294017791748
+          name: Cheyenne County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Cheyenne County Courthouse'
+          centroid: &id006
+          - -102.349206
+          - 38.8209896
+        topCandidates:
+        - gers: cfb4d3fc-0735-4ebd-9ac8-2e237ab7c2de
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 648.2
+          height: 6.450294017791748
+          name: Cheyenne County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 26477c03-0edb-4d1f-b394-2063b105541d
+          version: 2
+          score: 13.0
+          distM: 121.6
+          areaM2: 771.7
+          height: 4.362804412841797
+          name: Cheyenne Wells Town Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Cheyenne Wells Town Hall'
+          centroid:
+          - -102.3506142
+          - 38.8204022
+        - gers: ea0c2695-d05c-458b-acc4-ff84d024efa2
+          version: 2
+          score: 4.1
+          distM: 35.9
+          areaM2: 379.1
+          height: 3.782546043395996
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3489158
+          - 38.8213574
+        - gers: fb6e365c-680f-45b8-9834-5ac9f63a58f2
+          version: 1
+          score: 0
+          distM: 254.3
+          areaM2: 438.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.3505609
+          - 38.8187843
+        - gers: 3d5185a7-3943-4ec7-ba65-839bbf462873
+          version: 2
+          score: 0
+          distM: 290.9
+          areaM2: 213.1
+          height: 3.2383363246917725
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3518023
+          - 38.8191761
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: near-square block and sparse grouped windows understate rectangular plan/rear addition and pilastered
+          central entrance; dormer token-sized
+        judgeRounds: 1

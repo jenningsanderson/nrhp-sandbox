@@ -12,42 +12,55 @@ boundsEnvelopePlus1km:
 - 38.204764
 counts:
   entries: 1
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
-  unmatched-99000897:
-    gersId: null
+  5b70223d-e51c-4f4a-82a4-c472f8aa18c6:
+    gersId: 5b70223d-e51c-4f4a-82a4-c472f8aa18c6
     nrhpRefs:
     - '99000897'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
+    heldReason: null
     heldRefs: []
     county: Crowley
     countySlug: crowley
     alsoInCounties: []
-    overture: null
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    overture:
+    - gersId: 5b70223d-e51c-4f4a-82a4-c472f8aa18c6
+      version: 1
+    footprintProblem: none
+    modelFile: 99000897/candidate.gltf
+    modelPath: models/colorado/crowley/99000897/candidate.gltf
+    bytes: 131130
+    sha256: 16b60052ea16b97183a24a154114309e7d7c009d17cb3b9164f40b9055baada2
     web:
     - ref: '99000897'
       name: Crowley School
       city: Crowley
       county: Crowley
       address: 301 Main St.
-      lon: -103.85340316399999
-      lat: 38.19476436600007
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -103.85336582
+      lat: 38.194737020000005
+      gers: 5b70223d-e51c-4f4a-82a4-c472f8aa18c6
+      eave: 5.2
+      total: 7.6
+    anchor:
+      lon: -103.85336582
+      lat: 38.194737020000005
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008681f80a9cf659c0df94a8cdee1843406d020ccb9ff659c0329303d1ee1843409681b9cc9ff659c04167d2a6ea184340b000a60c9cf659c0ed6877a3ea1843408681f80a9cf659c0df94a8cdee184340
+      bbox:
+      - -103.8535034
+      - 38.1946606
+      - -103.8532741
+      - 38.1947881
     metadata:
       nrhp:
         ref: '99000897'
@@ -71,7 +84,100 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000897
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-        chosen: null
-        topCandidates: []
-      review: null
+        identity: see README match decision
+        chosen:
+          gers: 5b70223d-e51c-4f4a-82a4-c472f8aa18c6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 282.7
+          height: null
+          name: The Heritage Center
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -103.8533888
+          - 38.1947243
+        topCandidates:
+        - gers: 5b70223d-e51c-4f4a-82a4-c472f8aa18c6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 282.7
+          height: null
+          name: The Heritage Center
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9d8b28c3-08cc-466c-b47b-3b7801eb4ad4
+          version: 4
+          score: 0
+          distM: 274.1
+          areaM2: 170.6
+          height: 3.045255184173584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8563842
+          - 38.1937962
+        - gers: 12e8fc86-3167-46a3-8c7a-fd846cbc89d9
+          version: 4
+          score: 0
+          distM: 231.8
+          areaM2: 199.9
+          height: 3.454091787338257
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8559176
+          - 38.1938446
+        - gers: e1305a7c-caef-4cd2-96a0-41908ff262b7
+          version: 4
+          score: 0
+          distM: 151.8
+          areaM2: 133.9
+          height: 4.496301174163818
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8548155
+          - 38.1938488
+        - gers: 3fd955c6-c9fe-49ca-a8b3-16ce18074355
+          version: 4
+          score: 0
+          distM: 163.6
+          areaM2: 65.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.8547426
+          - 38.1936793
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: ornate cupola is undersized/sunken into hip roof and projecting entrance bay with curved-wall
+          stairs barely reads; trios of round-arch windows simplified to single arches
+        judgeRounds: 1

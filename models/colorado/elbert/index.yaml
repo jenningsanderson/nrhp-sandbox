@@ -13,24 +13,26 @@ boundsEnvelopePlus1km:
 counts:
   entries: 2
   finished: 0
-  held: 0
-  queued: 2
+  held: 1
+  queued: 1
   unmatched: 0
   publishableRefs: 0
 models:
-  unmatched-100008713:
-    gersId: null
+  6e63715b-cf6e-40af-a8d4-8cdd82840557:
+    gersId: 6e63715b-cf6e-40af-a8d4-8cdd82840557
     nrhpRefs:
     - '100008713'
     status: queued
     publishable: false
     held: false
-    heldReason: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
+    heldReason: matched strong candidate, sculpt queued (wave continues); identity/evidence check at sculpt time
     heldRefs: []
     county: Elbert
     countySlug: elbert
     alsoInCounties: []
-    overture: null
+    overture:
+    - gersId: 6e63715b-cf6e-40af-a8d4-8cdd82840557
+      version: 2
     footprintProblem: null
     modelFile: null
     modelPath: null
@@ -44,7 +46,7 @@ models:
       address: 188 South Main St.
       lon: -104.59522999999996
       lat: 39.361050000000034
-      gers: null
+      gers: 6e63715b-cf6e-40af-a8d4-8cdd82840557
       eave: null
       total: null
     anchor: null
@@ -71,40 +73,138 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008713
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-        chosen: null
-        topCandidates: []
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 6e63715b-cf6e-40af-a8d4-8cdd82840557
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 544.1
+          height: 4.912654399871826
+          name: Olde Hotel Square
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -104.5951903
+          - 39.3610531
+        topCandidates:
+        - gers: 6e63715b-cf6e-40af-a8d4-8cdd82840557
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 544.1
+          height: 4.912654399871826
+          name: Olde Hotel Square
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d6cdea15-fb10-4aa1-8df1-27456f609f42
+          version: 2
+          score: 24.6
+          distM: 15.4
+          areaM2: 127.2
+          height: 5.668671131134033
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.4m
+          centroid:
+          - -104.5952482
+          - 39.3608707
+        - gers: 942e4325-a727-4558-bc69-d335e76c4c5c
+          version: 1
+          score: 23.6
+          distM: 16.4
+          areaM2: 50.3
+          height: null
+          name: Colorado in Bloom
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.4m
+          centroid:
+          - -104.5953434
+          - 39.3612081
+        - gers: 6317f032-1673-4805-94fe-6aa67cb86d85
+          version: 2
+          score: 18.2
+          distM: 21.8
+          areaM2: 282.6
+          height: 4.382395267486572
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.8m
+          centroid:
+          - -104.595309
+          - 39.3613176
+        - gers: 7b29b7d4-4831-41d2-b6f7-4428f9814fa0
+          version: 2
+          score: 14.8
+          distM: 25.2
+          areaM2: 362.5
+          height: 3.170854091644287
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.5948838
+          - 39.3610421
       review: null
-  unmatched-80000899:
-    gersId: null
+  a811492e-afee-44b5-8966-9a80378a5051:
+    gersId: a811492e-afee-44b5-8966-9a80378a5051
     nrhpRefs:
     - '80000899'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000899'
     county: Elbert
     countySlug: elbert
     alsoInCounties: []
-    overture: null
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    overture:
+    - gersId: a811492e-afee-44b5-8966-9a80378a5051
+      version: 2
+    footprintProblem: too-big
+    modelFile: 80000899/candidate.gltf
+    modelPath: models/colorado/elbert/80000899/candidate.gltf
+    bytes: 62321
+    sha256: a193bd1d322c19407c14a040f6bb6aaca7ac0d70441f3b754cd7d0180fe47af3
     web:
     - ref: '80000899'
       name: St. Mark United Presbyterian Church
       city: Elbert
       county: Elbert
       address: 225 Main St.
-      lon: -104.53773883499997
-      lat: 39.22031132500007
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -104.537738475
+      lat: 39.22053495
+      gers: a811492e-afee-44b5-8966-9a80378a5051
+      eave: 4.6
+      total: 8.8
+    anchor:
+      lon: -104.537738475
+      lat: 39.22053495
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000008000000d5511f926b225ac08d599b6b3d9c4340702dee9a6b225ac04f3a36a7379c4340e23323cd69225ac0a83d80a0379c43400c885ae468225ac0553f259d379c4340596abddf68225ac09b9dfb613a9c43401730dc146a225ac0835b2d663a9c43409ab2d30f6a225ac07b1cbc653d9c4340d5511f926b225ac08d599b6b3d9c4340
+      bbox:
+      - -104.5378177
+      - 39.2204472
+      - -104.537651
+      - 39.2206244
     metadata:
       nrhp:
         ref: '80000899'
@@ -128,7 +228,101 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000899
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'census batch: Overture match/sculpt queued (smallest-counties-first); draft PR opened preemptively'
-        chosen: null
-        topCandidates: []
-      review: null
+        identity: see README match decision
+        chosen:
+          gers: a811492e-afee-44b5-8966-9a80378a5051
+          version: 2
+          score: 24.9
+          distM: 15.1
+          areaM2: 214.8
+          height: 3.743317127227783
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 15.1m
+          centroid: &id006
+          - -104.5377478
+          - 39.2205232
+        topCandidates:
+        - gers: a811492e-afee-44b5-8966-9a80378a5051
+          version: 2
+          score: 24.9
+          distM: 15.1
+          areaM2: 214.8
+          height: 3.743317127227783
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: b3346487-c453-4280-b001-ed2d7367e120
+          version: 2
+          score: 5.3
+          distM: 34.7
+          areaM2: 298.4
+          height: 4.852591514587402
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.5372436
+          - 39.2202875
+        - gers: 78c5839a-7b64-4f66-afa2-46a7ef964b11
+          version: 1
+          score: 0
+          distM: 231.6
+          areaM2: 21.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.5380443
+          - 39.2224053
+        - gers: 86bd55af-c8d6-4b6b-bc2c-35c96c9b74c0
+          version: 1
+          score: 0
+          distM: 262.4
+          areaM2: 21.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.5379383
+          - 39.2227113
+        - gers: 8362a891-76b2-4cea-9ef7-f8a3b817d19e
+          version: 1
+          score: 0
+          distM: 258.8
+          areaM2: 124.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.5376549
+          - 39.2226926
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.0
+        - 3.5
+        - 2.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: projecting tower is a boxy shaft with shallow cap, not the open belfry with steep spire in photo;
+          lancets sparse and footprint larger than nave+tower
+        judgeRounds: 1

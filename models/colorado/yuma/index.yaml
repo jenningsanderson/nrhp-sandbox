@@ -1,0 +1,718 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Yuma
+countySlug: yuma
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -102.738431
+- 39.773158
+- -102.174771
+- 40.134068
+counts:
+  entries: 5
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  unmatched-05000652:
+    gersId: null
+    nrhpRefs:
+    - '05000652'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Yuma
+    countySlug: yuma
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '05000652'
+      name: Zion, Walter and Anna, Homestead
+      city: Idalia
+      county: Yuma
+      address: off Cty Rd. 15
+      lon: -102.38785906099997
+      lat: 39.78315771700005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '05000652'
+        name: Zion, Walter and Anna, Homestead
+        resourceType: district
+        address: off Cty Rd. 15
+        city: Idalia
+        county: Yuma
+        state: COLORADO
+        certDate: 2005-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -102.38785906099997
+        - 39.78315771700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000652.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000652.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000652
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 0e6a86eb-f97b-4c2c-a9b7-e3dfb33ce699
+          version: 4
+          score: 0
+          distM: 53.4
+          areaM2: 112.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3872148
+          - 39.7833208
+      review: null
+  6952abfa-605a-4282-9975-45ee939ebf65:
+    gersId: 6952abfa-605a-4282-9975-45ee939ebf65
+    nrhpRefs:
+    - '13000577'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '13000577'
+    county: Yuma
+    countySlug: yuma
+    alsoInCounties: []
+    overture:
+    - gersId: 6952abfa-605a-4282-9975-45ee939ebf65
+      version: 1
+    footprintProblem: none
+    modelFile: 13000577/candidate.gltf
+    modelPath: models/colorado/yuma/13000577/candidate.gltf
+    bytes: 103464
+    sha256: 348af0977ff53fc8c81dd85f2dcd3abd5bb99d1b916b92e7929cd7ce4397e37d
+    web:
+    - ref: '13000577'
+      name: Cliff Theater
+      city: Wray
+      county: Yuma
+      address: 420 Main St.
+      lon: -102.22164832000001
+      lat: 40.07739452
+      gers: 6952abfa-605a-4282-9975-45ee939ebf65
+      eave: 7.8
+      total: 9.2
+    anchor:
+      lon: -102.22164832000001
+      lat: 40.07739452
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a28ed8382c8e59c041af8916ea094440217dee5f348e59c005f3fc0eea094440a4ffe55a348e59c0a972350de50944403d6aa7412c8e59c02cf52c08e5094440a28ed8382c8e59c041af8916ea094440
+      bbox:
+      - -102.2219467
+      - 40.077302
+      - -102.2214491
+      - 40.0774563
+    metadata:
+      nrhp:
+        ref: '13000577'
+        name: Cliff Theater
+        resourceType: building
+        address: 420 Main St.
+        city: Wray
+        county: Yuma
+        state: COLORADO
+        certDate: 2013-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.22183406899995
+        - 40.07733066900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000577.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000577.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000577
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6952abfa-605a-4282-9975-45ee939ebf65
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 721.7
+          height: null
+          name: Cliff Theater
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Cliff Theater'
+          centroid: &id003
+          - -102.2216977
+          - 40.0773792
+        topCandidates:
+        - gers: 6952abfa-605a-4282-9975-45ee939ebf65
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 721.7
+          height: null
+          name: Cliff Theater
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 5d37bfc4-ac76-4ee9-8267-06a0dc0574cc
+          version: 2
+          score: 36.9
+          distM: 3.1
+          areaM2: 1201.6
+          height: 5.423563480377197
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.1m
+          centroid:
+          - -102.2216986
+          - 40.077174
+        - gers: 3b87d874-0990-4026-8a66-60e76f804ab4
+          version: 2
+          score: 11.3
+          distM: 28.7
+          areaM2: 1226.7
+          height: 4.786791801452637
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2217136
+          - 40.0777078
+        - gers: 84eda980-cff7-422b-b715-5b2152a0a8a7
+          version: 2
+          score: 5.8
+          distM: 34.2
+          areaM2: 2506.2
+          height: 4.191624641418457
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2224466
+          - 40.0775658
+        - gers: 5bdb2334-8f6e-4b76-b36d-6d1926d0d2c7
+          version: 2
+          score: 0
+          distM: 297.7
+          areaM2: 247.9
+          height: 4.819839000701904
+          name: The Space
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.2217677
+          - 40.0800752
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.5
+        - 4.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 2-story Permastone facade, neon canopied marquee, recessed glass doors/poster cases not legible;
+          reads as plain shed-roof auditorium block
+        judgeRounds: 1
+  unmatched-76000569:
+    gersId: null
+    nrhpRefs:
+    - '76000569'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Yuma
+    countySlug: yuma
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76000569'
+      name: Beecher Island Battleground
+      city: Wray
+      county: Yuma
+      address: 16.5 mi. SE of Wray on Beecher Rd.
+      lon: -102.18777135186632
+      lat: 39.87242442703542
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76000569'
+        name: Beecher Island Battleground
+        resourceType: site
+        address: 16.5 mi. SE of Wray on Beecher Rd.
+        city: Wray
+        county: Yuma
+        state: COLORADO
+        certDate: 1976-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -102.18777135186632
+        - 39.87242442703542
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000569.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000569.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000569
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: df5da9c2-20a1-4f84-8271-11dcc6f1555a
+          version: 2
+          score: 30
+          distM: 178.5
+          areaM2: 281.0
+          height: 5.0709710121154785
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.1856494
+          - 39.8719022
+        - gers: 31eb954e-727d-47be-b50d-1a48a2de08d6
+          version: 2
+          score: 30.0
+          distM: 109.1
+          areaM2: 604.9
+          height: 7.584672451019287
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.186333
+          - 39.8721118
+        - gers: b7cc1a88-abb7-429a-9f5d-24087426aa10
+          version: 1
+          score: 30.0
+          distM: 172.2
+          areaM2: 102.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.1856975
+          - 39.8723995
+        - gers: cd6a6834-b90f-4ccd-a566-64f64c189e32
+          version: 2
+          score: 29.8
+          distM: 208.9
+          areaM2: 499.5
+          height: 3.5362436771392822
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.99
+          centroid:
+          - -102.1851681
+          - 39.8725824
+        - gers: de295c7f-b2f5-4742-a48f-7c35c29fa139
+          version: 1
+          score: 0
+          distM: 214.1
+          areaM2: 116.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.1852312
+          - 39.872038
+      review: null
+  2295b68a-ff4c-437a-b910-b4a39af19439:
+    gersId: 2295b68a-ff4c-437a-b910-b4a39af19439
+    nrhpRefs:
+    - '85000086'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000086'
+    county: Yuma
+    countySlug: yuma
+    alsoInCounties: []
+    overture:
+    - gersId: 2295b68a-ff4c-437a-b910-b4a39af19439
+      version: 4
+    footprintProblem: none
+    modelFile: 85000086/candidate.gltf
+    modelPath: models/colorado/yuma/85000086/candidate.gltf
+    bytes: 191990
+    sha256: 17ca82611585f850e1673e8e634354fc6995389862e3d0cc4ce323fefce0221e
+    web:
+    - ref: '85000086'
+      name: Boggs Lumber and Hardware Building
+      city: Eckley
+      county: Yuma
+      address: 125 N. Main St.
+      lon: -102.48912160769231
+      lat: 40.11328356153846
+      gers: 2295b68a-ff4c-437a-b910-b4a39af19439
+      eave: 7.4
+      total: 8.2
+    anchor:
+      lon: -102.48912160769231
+      lat: 40.11328356153846
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000e5e088a44c9f59c01e92109b7e0e4440f16030244c9f59c0b351e79b7e0e4440508072254c9f59c05223997a820e4440a79f26e9509f59c0ff243e77820e444012e04fe8509f59c012de1e84800e4440318fa1084e9f59c03b5dcc85800e4440672f36084e9f59c0b984e8b57e0e44407fd0c4854d9f59c0b984e8b57e0e4440493030864d9f59c024bfd941800e4440d85d45eb4d9f59c024bfd941800e4440a3bdb0eb4d9f59c0acd0f69e800e44407aa05fa54c9f59c04190cd9f800e4440e5e088a44c9f59c01e92109b7e0e4440
+      bbox:
+      - -102.4893134
+      - 40.1132387
+      - -102.4890223
+      - 40.1133569
+    metadata:
+      nrhp:
+        ref: '85000086'
+        name: Boggs Lumber and Hardware Building
+        resourceType: building
+        address: 125 N. Main St.
+        city: Eckley
+        county: Yuma
+        state: COLORADO
+        certDate: 1985-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.48890288299998
+        - 40.11332387600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000086.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000086.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000086
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2295b68a-ff4c-437a-b910-b4a39af19439
+          version: 4
+          score: 29.8
+          distM: 10.2
+          areaM2: 193.1
+          height: 3.531825542449951
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 10.2m
+          centroid: &id006
+          - -102.4891539
+          - 40.1133176
+        topCandidates:
+        - gers: 2295b68a-ff4c-437a-b910-b4a39af19439
+          version: 4
+          score: 29.8
+          distM: 10.2
+          areaM2: 193.1
+          height: 3.531825542449951
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 1d958f48-89df-49a1-9c71-2394231109dc
+          version: 4
+          score: 2.5
+          distM: 37.5
+          areaM2: 62.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.4892194
+          - 40.1130159
+        - gers: c00b334c-57ac-4414-bac0-6dcf5cb0e4f7
+          version: 4
+          score: 0
+          distM: 292.1
+          areaM2: 566.7
+          height: 4.5698957443237305
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.4890342
+          - 40.1105723
+        - gers: c34fc007-9272-4d5f-a337-ef0620bedef3
+          version: 4
+          score: 0
+          distM: 265.7
+          areaM2: 109.0
+          height: 3.528602123260498
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.4898766
+          - 40.111001
+        - gers: f768a134-814e-4fe6-a799-8483ee56b4c4
+          version: 4
+          score: 0
+          distM: 270.3
+          areaM2: 32.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.4887994
+          - 40.110863
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: symmetrical west facade with central recessed entrance and large display windows absent; small
+          arch windows and side canopy instead
+        judgeRounds: 1
+  f4899dea-8910-422f-89e6-b95cbb54bc91:
+    gersId: f4899dea-8910-422f-89e6-b95cbb54bc91
+    nrhpRefs:
+    - '89002378'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Yuma
+    countySlug: yuma
+    alsoInCounties: []
+    overture:
+    - gersId: f4899dea-8910-422f-89e6-b95cbb54bc91
+      version: 4
+    footprintProblem: none
+    modelFile: 89002378/candidate.gltf
+    modelPath: models/colorado/yuma/89002378/candidate.gltf
+    bytes: 171147
+    sha256: fe94c21a12a0810766ec54db490dcb193b35f492b2f0d12dbc1f74ee2c1ebddd
+    web:
+    - ref: '89002378'
+      name: Lett Hotel
+      city: Yuma
+      county: Yuma
+      address: 204 S. Ash
+      lon: -102.72565305714285
+      lat: 40.1240584
+      gers: f4899dea-8910-422f-89e6-b95cbb54bc91
+      eave: 7.2
+      total: 9.4
+    anchor:
+      lon: -102.72565305714285
+      lat: 40.1240584
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000efc517ed71ae59c0c94164ecdf0f4440330c699e6dae59c046bf6cf1df0f44405d8b16a06dae59c0b0c513e6e20f44408451a45673ae59c09e8834e0e20f4440ef91cd5573ae59c0995b6b39e10f4440ba2583ed71ae59c0c2da183be10f4440efc517ed71ae59c0c94164ecdf0f4440
+      bbox:
+      - -102.7257897
+      - 40.1240211
+      - -102.7254406
+      - 40.1241119
+    metadata:
+      nrhp:
+        ref: '89002378'
+        name: Lett Hotel
+        resourceType: building
+        address: 204 S. Ash
+        city: Yuma
+        county: Yuma
+        state: COLORADO
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.72543121599995
+        - 40.12406782100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002378.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002378.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002378
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f4899dea-8910-422f-89e6-b95cbb54bc91
+          version: 4
+          score: 39.2
+          distM: 0.8
+          areaM2: 265.5
+          height: 3.9825963973999023
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 0.8m
+          centroid: &id009
+          - -102.7255992
+          - 40.1240695
+        topCandidates:
+        - gers: f4899dea-8910-422f-89e6-b95cbb54bc91
+          version: 4
+          score: 39.2
+          distM: 0.8
+          areaM2: 265.5
+          height: 3.9825963973999023
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: ed9e703d-7419-49f6-9fbe-08bdf7afb19b
+          version: 4
+          score: 31.0
+          distM: 9.0
+          areaM2: 315.6
+          height: 4.048354148864746
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.0m
+          centroid:
+          - -102.7255278
+          - 40.1241998
+        - gers: e1132e10-572e-437c-a88f-1bf493dda5be
+          version: 4
+          score: 30.7
+          distM: 9.3
+          areaM2: 174.3
+          height: 3.956362009048462
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.3m
+          centroid:
+          - -102.7255386
+          - 40.1239338
+        - gers: b9b87c15-f469-4235-a2a0-e39b227ebb24
+          version: 4
+          score: 17.1
+          distM: 22.9
+          areaM2: 221.6
+          height: 4.39192533493042
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -102.7255456
+          - 40.1237904
+        - gers: 564074d4-1eac-43e5-be92-b91d174b49f8
+          version: 4
+          score: 11.4
+          distM: 28.6
+          areaM2: 65.3
+          height: 5.345207214355469
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.7257591
+          - 40.123889
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: wraparound porch columns/steps simplified and brown trim/cornices weak; hipped 2-story frame massing
+          and porch rhythm match photo
+        judgeRounds: 1
