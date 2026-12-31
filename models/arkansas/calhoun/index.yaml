@@ -1,0 +1,1167 @@
+schema: nrhp-county-index/v1
+state: arkansas
+county: Calhoun
+countySlug: calhoun
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=ARKANSAS, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -92.734612
+- 33.291029
+- -92.448434
+- 33.640138
+counts:
+  entries: 9
+  finished: 2
+  held: 3
+  queued: 0
+  unmatched: 4
+  publishableRefs: 2
+models:
+  unmatched-06000909:
+    gersId: null
+    nrhpRefs:
+    - 06000909
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 06000909
+      name: Hampton Waterworks
+      city: Hampton
+      county: Calhoun
+      address: Hunt St., W of Lee St.
+      lon: -92.47057814699997
+      lat: 33.53938725800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 06000909
+        name: Hampton Waterworks
+        resourceType: structure
+        address: Hunt St., W of Lee St.
+        city: Hampton
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 2006-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -92.47057814699997
+        - 33.53938725800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000909.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000909.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000909
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 1395b292-43aa-4ae0-aba7-ff750abc6bad
+          version: 4
+          score: 31.0
+          distM: 9.0
+          areaM2: 172.1
+          height: 2.953197956085205
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.0m
+          centroid:
+          - -92.4707312
+          - 33.53941
+        - gers: c482ebd1-df76-4c3e-a9d0-643da583aa89
+          version: 4
+          score: 11.8
+          distM: 28.2
+          areaM2: 96.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4706969
+          - 33.5396654
+        - gers: f86673cb-d12a-4458-a511-87d2b8489722
+          version: 4
+          score: 11.6
+          distM: 28.4
+          areaM2: 280.9
+          height: 4.183682441711426
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4702041
+          - 33.5394183
+        - gers: b1155449-1a2a-4bcb-ba80-5ac17e2a9303
+          version: 4
+          score: 1.9
+          distM: 38.1
+          areaM2: 41.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4710485
+          - 33.5394418
+        - gers: eafd9877-8698-4cb9-a0a3-c0e56a2cd3d0
+          version: 4
+          score: 0.0
+          distM: 43.2
+          areaM2: 142.2
+          height: 2.555769920349121
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4706293
+          - 33.5398226
+      review: null
+  0b186a9f-6ca3-4b27-a37b-7d8e740680f4:
+    gersId: 0b186a9f-6ca3-4b27-a37b-7d8e740680f4
+    nrhpRefs:
+    - 08000433
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - 08000433
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: 0b186a9f-6ca3-4b27-a37b-7d8e740680f4
+      version: 4
+    footprintProblem: merged
+    modelFile: 08000433/candidate.gltf
+    modelPath: models/arkansas/calhoun/08000433/candidate.gltf
+    bytes: 153220
+    sha256: 9d580b87db736695586b9b01a528840b9606cc8693e9fdce29e7f44d61434871
+    web:
+    - ref: 08000433
+      name: Hampton Masonic Lodge Building
+      city: Hampton
+      county: Calhoun
+      address: 115 S. 2nd St.
+      lon: -92.4718545
+      lat: 33.53941258333334
+      gers: 0b186a9f-6ca3-4b27-a37b-7d8e740680f4
+      eave: 7.6
+      total: 8.3
+    anchor:
+      lon: -92.4718545
+      lat: 33.53941258333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000045fa48a5331e57c04d86e3f90cc540402db87aa9331e57c07df612190cc54040155c0762341e57c077f123230cc54040aa32e774341e57c01ae1ed4108c540403f3d111f331e57c0e429503008c54040c8db0022331e57c008beb38707c5404028bc5f60311e57c0c1c9367007c54040bd642d4f311e57c0cb7fed050bc540404c9242b4311e57c0ddbccc0b0bc540408720bd97311e57c098874cf910c54040991249f4321e57c0ce3eea0a11c54040c2a8ff07331e57c011ca56f20cc5404045fa48a5331e57c04d86e3f90cc54040
+      bbox:
+      - -92.4719517
+      - 33.5392895
+      - -92.4717596
+      - 33.5395826
+    metadata:
+      nrhp:
+        ref: 08000433
+        name: Hampton Masonic Lodge Building
+        resourceType: building
+        address: 115 S. 2nd St.
+        city: Hampton
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 2008-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.47179297499997
+        - 33.53976225800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000433.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000433.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000433
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: 0b186a9f-6ca3-4b27-a37b-7d8e740680f4
+          version: 4
+          score: 20.0
+          distM: 20.0
+          areaM2: 384.2
+          height: 3.7913451194763184
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 20.0m
+          centroid: &id003
+          - -92.4718438
+          - 33.5394137
+        topCandidates:
+        - gers: 0b186a9f-6ca3-4b27-a37b-7d8e740680f4
+          version: 4
+          score: 20.0
+          distM: 20.0
+          areaM2: 384.2
+          height: 3.7913451194763184
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0ea2d733-e70c-4708-9b82-df3f6b3bd3c8
+          version: 4
+          score: 9.7
+          distM: 30.3
+          areaM2: 91.7
+          height: 3.2561819553375244
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4720305
+          - 33.5394961
+        - gers: a76d8b5b-8e92-4fa2-b7e6-f4a8355bfefe
+          version: 4
+          score: 3.1
+          distM: 36.9
+          areaM2: 208.3
+          height: 3.5011491775512695
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4713433
+          - 33.5397734
+        - gers: ea286f70-447f-482d-90bc-af16b12be130
+          version: 4
+          score: 0.0
+          distM: 66.9
+          areaM2: 44.8
+          height: 3.398458957672119
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4720071
+          - 33.5391463
+        - gers: b1155449-1a2a-4bcb-ba80-5ac17e2a9303
+          version: 4
+          score: 0.0
+          distM: 71.0
+          areaM2: 41.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4710485
+          - 33.5394418
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: west front second-floor single+pair+pair+single 6/6 rhythm and storefront are not legible; only
+          two upper windows read on the modelled front
+        judgeRounds: 1
+  unmatched-09000340:
+    gersId: null
+    nrhpRefs:
+    - 09000340
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000340
+      name: Hampton Cemetery
+      city: Hampton
+      county: Calhoun
+      address: S. of the jct of US 278 W. and 1st St.
+      lon: -92.47320103699997
+      lat: 33.538469484000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000340
+        name: Hampton Cemetery
+        resourceType: site
+        address: S. of the jct of US 278 W. and 1st St.
+        city: Hampton
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 2009-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -92.47320103699997
+        - 33.538469484000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000340.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000340.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000340
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 5c0318d8-3a7d-43a1-bb05-6ec24060a37c
+          version: 4
+          score: 32.3
+          distM: 7.7
+          areaM2: 661.9
+          height: 4.826168537139893
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.7m
+          centroid:
+          - -92.4729645
+          - 33.5383203
+        - gers: fcf646b3-620a-4142-a48d-5bb5f15ea2d4
+          version: 4
+          score: 0.0
+          distM: 62.3
+          areaM2: 214.8
+          height: 4.750889778137207
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4724922
+          - 33.5382696
+        - gers: 016e0cd9-9678-47c2-b983-82d8e98b8827
+          version: 4
+          score: 0.0
+          distM: 73.1
+          areaM2: 166.4
+          height: 4.535863399505615
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4739647
+          - 33.5388329
+        - gers: ea143da5-9603-428d-b1f1-e730c9adffd6
+          version: 4
+          score: 0.0
+          distM: 92.5
+          areaM2: 79.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4721882
+          - 33.5382566
+        - gers: 97c1c8c5-02bf-42c1-b16d-5ec5b90da3e5
+          version: 4
+          score: 0.0
+          distM: 102.3
+          areaM2: 157.1
+          height: 5.409438610076904
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4733249
+          - 33.5375076
+      review: null
+  5e7fe8ea-77f6-4f5f-9785-1687f38924a9:
+    gersId: 5e7fe8ea-77f6-4f5f-9785-1687f38924a9
+    nrhpRefs:
+    - '100002448'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - '100002448'
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: 5e7fe8ea-77f6-4f5f-9785-1687f38924a9
+      version: 4
+    footprintProblem: complex
+    modelFile: 100002448/candidate.gltf
+    modelPath: models/arkansas/calhoun/100002448/candidate.gltf
+    bytes: 393454
+    sha256: 5c7efa8538f54f143b8e3f7ba7420ca13f37314d22d126b869a463e3a64dbcf9
+    web:
+    - ref: '100002448'
+      name: Shumaker Naval Ammunition Depot (NAD) 500-Man Barracks
+      city: East Camden
+      county: Calhoun
+      address: S side of AR 274 between Spellman Rd. & AR 203
+      lon: -92.71580998888889
+      lat: 33.627718288888886
+      gers: 5e7fe8ea-77f6-4f5f-9785-1687f38924a9
+      eave: 6.2
+      total: 7.9
+    anchor:
+      lon: -92.71580998888889
+      lat: 33.627718288888886
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a000000c4e9245bdd2d57c088c2c2a453d040401ed9017cdc2d57c07eca8c124fd040409b70afccdb2d57c0721cd36e4fd04040ce5fd7e5ca2d57c06e6e4c4f58d04040c2df2f66cb2d57c0c6dbeff55ad04040d7964bf4c32d57c05ea8b2de5ed040407e795cafc42d57c0aa7b09ba62d040401a225d22cd2d57c00bf20e4b5ed04040fc5069c4cc2d57c0b36ac6585cd04040c4e9245bdd2d57c088c2c2a453d04040
+      bbox:
+      - -92.7166355
+      - 33.6274131
+      - -92.7150851
+      - 33.6280129
+    metadata:
+      nrhp:
+        ref: '100002448'
+        name: Shumaker Naval Ammunition Depot (NAD) 500-Man Barracks
+        resourceType: building
+        address: S side of AR 274 between Spellman Rd. & AR 203
+        city: East Camden
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 2018-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -92.71624672499996
+        - 33.62781226300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002448.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002448.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002448
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: 5e7fe8ea-77f6-4f5f-9785-1687f38924a9
+          version: 4
+          score: 23.4
+          distM: 16.6
+          areaM2: 2330.0
+          height: 5.991515159606934
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 16.6m
+          centroid: &id006
+          - -92.7158732
+          - 33.6276978
+        topCandidates:
+        - gers: 5e7fe8ea-77f6-4f5f-9785-1687f38924a9
+          version: 4
+          score: 23.4
+          distM: 16.6
+          areaM2: 2330.0
+          height: 5.991515159606934
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 59bfef96-86e8-492a-8ea3-c1c637f600e4
+          version: 1
+          score: 0.0
+          distM: 50.8
+          areaM2: 51.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -92.7165407
+          - 33.6273641
+        - gers: 07a6c300-7d0c-403c-b433-08bb1152d64c
+          version: 5
+          score: 0.0
+          distM: 73.8
+          areaM2: 2893.9
+          height: 5.497456073760986
+          name: Lockheed-Martin
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7172828
+          - 33.6284443
+        - gers: bfb189c0-3199-42f8-bc67-c8eb3a81af55
+          version: 6
+          score: 0.0
+          distM: 188.1
+          areaM2: 2659.1
+          height: 4.729321479797363
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7161573
+          - 33.6299177
+        - gers: 6abde3c2-a226-42c8-82c9-e3b49cccc140
+          version: 5
+          score: 0.0
+          distM: 135.3
+          areaM2: 2812.6
+          height: 4.069665908813477
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7168701
+          - 33.6291731
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: only one of the two contributing Z-plan barracks (18-A/18-B) is modelled, and the red glass-wall
+          entry protrusion/sun shades read as small accents at this length
+        judgeRounds: 1
+  acbedc21-fad7-4a24-a3f9-4b6a6059ba0f:
+    gersId: acbedc21-fad7-4a24-a3f9-4b6a6059ba0f
+    nrhpRefs:
+    - '100002449'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: acbedc21-fad7-4a24-a3f9-4b6a6059ba0f
+      version: 6
+    footprintProblem: none
+    modelFile: 100002449/candidate.gltf
+    modelPath: models/arkansas/calhoun/100002449/candidate.gltf
+    bytes: 509100
+    sha256: 9c6041730b6b89971aeeec52b32f6855d42fde1c61d2f3a865a620a43e9d358d
+    web:
+    - ref: '100002449'
+      name: Shumaker Naval Ammunition Depot (NAD) Administration Building
+      city: East Camden
+      county: Calhoun
+      address: 6415 Spellman Rd.
+      lon: -92.72163083333334
+      lat: 33.62849863333333
+      gers: acbedc21-fad7-4a24-a3f9-4b6a6059ba0f
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -92.72163083333334
+      lat: 33.62849863333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000087037c12332e57c0e54350357ad04040031c8c22352e57c0508479347ad04040d3c5014f352e57c098d1d9136ed04040d9e1f956352e57c0cfa854e46bd04040e8be9cd92e2e57c0103cbebd6bd0404015281884282e57c01cea77616bd04040398bcd7d282e57c0f292a4106dd0404074023f4f282e57c0aafd8cc179d04040081566eb2a2e57c045f064dc79d04040fc2191112b2e57c06214048f6fd04040aa0a0dc4322e57c0086ddedd6fd04040815d4d9e322e57c0df104f1b7ad0404087037c12332e57c0e54350357ad04040
+      bbox:
+      - -92.7220056
+      - 33.628277
+      - -92.7212103
+      - 33.6287295
+    metadata:
+      nrhp:
+        ref: '100002449'
+        name: Shumaker Naval Ammunition Depot (NAD) Administration Building
+        resourceType: building
+        address: 6415 Spellman Rd.
+        city: East Camden
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 2018-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.72161192199997
+        - 33.62833064600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002449.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002449.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002449
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: acbedc21-fad7-4a24-a3f9-4b6a6059ba0f
+          version: 6
+          score: 90.0
+          distM: 0.0
+          areaM2: 1992.1
+          height: 5.622488021850586
+          name: Manning Hall
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -92.7216069
+          - 33.6284582
+        topCandidates:
+        - gers: acbedc21-fad7-4a24-a3f9-4b6a6059ba0f
+          version: 6
+          score: 90.0
+          distM: 0.0
+          areaM2: 1992.1
+          height: 5.622488021850586
+          name: Manning Hall
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 67dd28ed-0d1c-466f-b138-45e8eacb3e26
+          version: 2
+          score: 0.0
+          distM: 127.3
+          areaM2: 3098.7
+          height: 5.115220546722412
+          name: REL Tech Engineering Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7204919
+          - 33.6295484
+        - gers: aecc8ef0-b1c6-4893-8e13-af11966f59ea
+          version: 2
+          score: 0.0
+          distM: 140.5
+          areaM2: 1306.4
+          height: 5.096185207366943
+          name: Dr. George J. Brown Rocket Success Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7198744
+          - 33.6286069
+        - gers: 0e8be508-ea04-45df-a8e9-db8c8e25b690
+          version: 5
+          score: 0.0
+          distM: 142.3
+          areaM2: 519.3
+          height: 3.8019165992736816
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7199853
+          - 33.6279388
+        - gers: bbf366db-b50f-4f83-8afd-9cb419ff7600
+          version: 1
+          score: 0.0
+          distM: 155.9
+          areaM2: 24.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -92.7199617
+          - 33.6287563
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: central south gabled bay/eagle medallion and flat porch are understated relative to the dense
+          window field
+        judgeRounds: 1
+  d9df94c2-a376-4a37-893d-a73dbe42f321:
+    gersId: d9df94c2-a376-4a37-893d-a73dbe42f321
+    nrhpRefs:
+    - '76000390'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76000390'
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: d9df94c2-a376-4a37-893d-a73dbe42f321
+      version: 4
+    footprintProblem: none
+    modelFile: 76000390/candidate.gltf
+    modelPath: models/arkansas/calhoun/76000390/candidate.gltf
+    bytes: 172327
+    sha256: 3bfcb2e9fae6abb3a5e0c27445a48590b6576fefdff55857a86f6e3f701be11b
+    web:
+    - ref: '76000390'
+      name: Calhoun County Courthouse
+      city: Hampton
+      county: Calhoun
+      address: Courthouse Sq.
+      lon: -92.4721901625
+      lat: 33.5376052125
+      gers: d9df94c2-a376-4a37-893d-a73dbe42f321
+      eave: 8.0
+      total: 17.5
+    anchor:
+      lon: -92.4721901625
+      lat: 33.5376052125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000be2b27463b1e57c03f694d98d5c44040ff03ac553b1e57c0a19dd32cd0c44040a21eec5e381e57c05aa95615d0c44040c598aa6a381e57c0d3eb600eccc44040b433f1b3361e57c0f1321e00ccc440404ff8b6aa361e57c0d10d034ccfc4404037401f1b371e57c0250c5e4fcfc4404002898109371e57c0fe79bf76d5c44040be2b27463b1e57c03f694d98d5c44040
+      bbox:
+      - -92.4723715
+      - 33.5374756
+      - -92.4720866
+      - 33.5377684
+    metadata:
+      nrhp:
+        ref: '76000390'
+        name: Calhoun County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Hampton
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 1976-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.47219370999994
+        - 33.53762637500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000390.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000390.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000390
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d9df94c2-a376-4a37-893d-a73dbe42f321
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 564.6
+          height: 7.050041675567627
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -92.4722184
+          - 33.5376507
+        topCandidates:
+        - gers: d9df94c2-a376-4a37-893d-a73dbe42f321
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 564.6
+          height: 7.050041675567627
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 847fb918-2ad8-48ae-a71f-35ecf615730d
+          version: 4
+          score: 0.0
+          distM: 62.4
+          areaM2: 595.1
+          height: 7.413698673248291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4719953
+          - 33.5383036
+        - gers: ea143da5-9603-428d-b1f1-e730c9adffd6
+          version: 4
+          score: 0.0
+          distM: 63.5
+          areaM2: 79.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4721882
+          - 33.5382566
+        - gers: b05ea046-08d4-49aa-b38a-e109d5e564ab
+          version: 4
+          score: 0.0
+          distM: 50.0
+          areaM2: 1186.8
+          height: 4.479275226593018
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4714872
+          - 33.5376484
+        - gers: fcf646b3-620a-4142-a48d-5bb5f15ea2d4
+          version: 4
+          score: 0.0
+          distM: 63.5
+          areaM2: 214.8
+          height: 4.750889778137207
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.4724922
+          - 33.5382696
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: NE clock tower is squat and wide versus the tall, narrow three-and-a-half-storey tower with pyramidal
+          cupola and four-faced clock in photos
+        judgeRounds: 1
+  f186d271-cc3e-4642-a547-655708da3c58:
+    gersId: f186d271-cc3e-4642-a547-655708da3c58
+    nrhpRefs:
+    - '76000391'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: f186d271-cc3e-4642-a547-655708da3c58
+      version: 4
+    footprintProblem: none
+    modelFile: 76000391/candidate.gltf
+    modelPath: models/arkansas/calhoun/76000391/candidate.gltf
+    bytes: 190441
+    sha256: 36de4161280d1c1d2961195c129b6bea5e8db9323c3076e19d5c4971817b9509
+    web:
+    - ref: '76000391'
+      name: Dunn House
+      city: Hampton
+      county: Calhoun
+      address: W of Hampton on AR 4
+      lon: -92.519505225
+      lat: 33.53609245
+      gers: f186d271-cc3e-4642-a547-655708da3c58
+      eave: 3.6
+      total: 7.4
+    anchor:
+      lon: -92.519505225
+      lat: 33.53609245
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d4ee57013e2157c0c7c90e3b9dc44040ab86b3113e2157c01fc1e84da0c44040027e8d24412157c02598c51fa0c440406286c613412157c0cda0eb0c9dc44040d4ee57013e2157c0c7c90e3b9dc44040
+      bbox:
+      - -92.519601
+      - 33.5360428
+      - -92.5194095
+      - 33.5361421
+    metadata:
+      nrhp:
+        ref: '76000391'
+        name: Dunn House
+        resourceType: building
+        address: W of Hampton on AR 4
+        city: Hampton
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 1976-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.51948499599996
+        - 33.536105715000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000391.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000391.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000391
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f186d271-cc3e-4642-a547-655708da3c58
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 180.7
+          height: 4.3830437660217285
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -92.5195052
+          - 33.5360925
+        topCandidates:
+        - gers: f186d271-cc3e-4642-a547-655708da3c58
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 180.7
+          height: 4.3830437660217285
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: roof is over-complex with intersecting triangular planes versus the documented medium gables and
+          large central front gable dormer
+        judgeRounds: 1
+  unmatched-83003458:
+    gersId: null
+    nrhpRefs:
+    - '83003458'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83003458'
+      name: Ouachita River Lock and Dam No. 8
+      city: Calion
+      county: Calhoun
+      address: SE of Calion
+      lon: -92.46143446367108
+      lat: 33.30102938009452
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83003458'
+        name: Ouachita River Lock and Dam No. 8
+        resourceType: structure
+        address: SE of Calion
+        city: Calion
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 1983-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -92.46143446367108
+        - 33.30102938009452
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003458.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003458.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003458
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-95000610:
+    gersId: null
+    nrhpRefs:
+    - '95000610'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '95000610'
+      name: State Highway 274 Bridge
+      city: Thornton
+      county: Calhoun
+      address: AR 274 over Little Cypress Cr.
+      lon: -92.70905054799994
+      lat: 33.63013823600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95000610'
+        name: State Highway 274 Bridge
+        resourceType: structure
+        address: AR 274 over Little Cypress Cr.
+        city: Thornton
+        county: Calhoun
+        state: ARKANSAS
+        certDate: 1995-05-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -92.70905054799994
+        - 33.63013823600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000610.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000610.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000610
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: da2c913b-4d88-414a-a1c9-0482652bfdc5
+          version: 4
+          score: 0.0
+          distM: 170.7
+          areaM2: 123.8
+          height: 9.153983116149902
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7106953
+          - 33.6293142
+      review: null
