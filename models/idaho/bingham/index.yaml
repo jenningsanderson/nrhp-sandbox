@@ -1,0 +1,2290 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Bingham
+countySlug: bingham
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -112.647753
+- 43.010146
+- -112.089985
+- 43.272714
+counts:
+  entries: 17
+  finished: 1
+  held: 11
+  queued: 0
+  unmatched: 5
+  publishableRefs: 1
+models:
+  unmatched-01000864:
+    gersId: null
+    nrhpRefs:
+    - 01000864
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000864
+      name: Eastern Idaho District Fair Historic District
+      city: Blackfoot
+      county: Bingham
+      address: 97 Park Dr.
+      lon: -112.34061537505283
+      lat: 43.19580773121544
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01000864
+        name: Eastern Idaho District Fair Historic District
+        resourceType: district
+        address: 97 Park Dr.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 2001-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -112.34061537505283
+        - 43.19580773121544
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000864.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000864.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000864
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 6247b82c-e123-4413-a757-0e3252c0bb93
+          version: 4
+          score: 48.3
+          distM: 21.7
+          areaM2: 41.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3408164
+          - 43.1956312
+        - gers: 30584bad-ebd1-417d-b200-fcd06231b26e
+          version: 4
+          score: 47.4
+          distM: 22.6
+          areaM2: 80.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3407553
+          - 43.1960474
+        - gers: ea0bb392-3b9a-404a-8716-09f5507be7b0
+          version: 2
+          score: 30.0
+          distM: 183.1
+          areaM2: 146.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3390723
+          - 43.1945164
+        - gers: 6dcafb4d-ee81-432f-9185-8dd49fc630c6
+          version: 3
+          score: 30.0
+          distM: 71.7
+          areaM2: 1491.0
+          height: 8.52717399597168
+          name: Grand Stand
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3405058
+          - 43.1949645
+        - gers: fd2c6d1c-0d24-4321-9894-297576d4e2d9
+          version: 1
+          score: 30.0
+          distM: 92.4
+          areaM2: 116.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3415698
+          - 43.1952482
+      review: null
+  26722128-b86a-429e-8117-5d85d410fb58:
+    gersId: 26722128-b86a-429e-8117-5d85d410fb58
+    nrhpRefs:
+    - '10000174'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '10000174'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: 26722128-b86a-429e-8117-5d85d410fb58
+      version: 4
+    footprintProblem: none
+    modelFile: 10000174/candidate.gltf
+    modelPath: models/idaho/bingham/10000174/candidate.gltf
+    bytes: 95754
+    sha256: 954b200b23caef57874c4d08187167260478f76ff5df1ef0db001b989f6f5ddb
+    web:
+    - ref: '10000174'
+      name: Lincoln Creek Day School
+      city: Fort Hall
+      county: Bingham
+      address: Rich Ln., eight mi. SE of St. Hwy. 91
+      lon: -112.2038919
+      lat: 43.188634333
+      gers: 26722128-b86a-429e-8117-5d85d410fb58
+      eave: 3.6
+      total: 6.35
+    anchor:
+      lon: -112.2038919
+      lat: 43.188634333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f99e91080d0d5cc0fe1c305926984540f234aa1d0f0d5cc0521b8b5c26984540e613c31f0f0d5cc0b28b587a23984540cb9c2e8b090d5cc04d501e7123984540a21d8189090d5cc0f931e6ae25984540c4fefc080d0d5cc00a6fc5b425984540f99e91080d0d5cc0fe1c305926984540
+      bbox:
+      - -112.2040481
+      - 43.1885816
+      - -112.2037071
+      - 43.1886707
+    metadata:
+      nrhp:
+        ref: '10000174'
+        name: Lincoln Creek Day School
+        resourceType: building
+        address: Rich Ln., eight mi. SE of St. Hwy. 91
+        city: Fort Hall
+        county: Bingham
+        state: IDAHO
+        certDate: 2010-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -112.20384657499994
+        - 43.188596748000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000174.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000174.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000174
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 26722128-b86a-429e-8117-5d85d410fb58
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 231.4
+          height: 4.6967973709106445
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -112.2038879
+          - 43.1886206
+        topCandidates:
+        - gers: 26722128-b86a-429e-8117-5d85d410fb58
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 231.4
+          height: 4.6967973709106445
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a54c2750-d9eb-47a3-944c-046a91eba8f4
+          version: 4
+          score: 0.0
+          distM: 336.2
+          areaM2: 10.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.2000333
+          - 43.1873564
+        - gers: 4ec3799e-ee0f-4d95-b736-ee9d6f9e2c2d
+          version: 4
+          score: 0.0
+          distM: 261.5
+          areaM2: 109.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.2009855
+          - 43.1873582
+        - gers: f8bede9e-8e2f-4925-a70f-97935e75873d
+          version: 4
+          score: 0.0
+          distM: 342.0
+          areaM2: 27.6
+          height: 4.80501127243042
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.1999105
+          - 43.1873916
+        - gers: 1686a15b-df03-46fc-bc8f-0fbdbf54c3cd
+          version: 4
+          score: 0.0
+          distM: 135.6
+          areaM2: 101.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.2053103
+          - 43.187879
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Long-face sash/boarded rhythm fuller and eyebrow dormers wider vs stage-5, but roofs still over-broad,
+          setbacks/porches/stairs weak and openings partly triangular/sparse
+        judgeRounds: 3
+  f30f5f10-9951-4885-918a-d5c8d45baffb:
+    gersId: f30f5f10-9951-4885-918a-d5c8d45baffb
+    nrhpRefs:
+    - '100005363'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100005363'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: f30f5f10-9951-4885-918a-d5c8d45baffb
+      version: 4
+    footprintProblem: none
+    modelFile: 100005363/candidate.gltf
+    modelPath: models/idaho/bingham/100005363/candidate.gltf
+    bytes: 51261
+    sha256: 5d414ffc1352ffc145f353d65687f714c9185ca0a64fb44b8d79a41fd79432a9
+    web:
+    - ref: '100005363'
+      name: Just, Nels and Emma, House
+      city: Firth
+      county: Bingham
+      address: 995 Reid Rd.
+      lon: -112.102989
+      lat: 43.2624075
+      gers: f30f5f10-9951-4885-918a-d5c8d45baffb
+      eave: 3.4
+      total: 6.85
+    anchor:
+      lon: -112.102989
+      lat: 43.2624075
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a1d80a9a96065cc04d309c6b98a14540e2934e2498065cc04d309c6b98a14540e2934e2498065cc05589b2b794a14540a1d80a9a96065cc05589b2b794a14540a1d80a9a96065cc04d309c6b98a14540
+      bbox:
+      - -112.103036
+      - 43.262351
+      - -112.102942
+      - 43.262464
+    metadata:
+      nrhp:
+        ref: '100005363'
+        name: Just, Nels and Emma, House
+        resourceType: building
+        address: 995 Reid Rd.
+        city: Firth
+        county: Bingham
+        state: IDAHO
+        certDate: 2020-07-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -112.10298478164542
+        - 43.26271419976252
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005363.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005363.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005363
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f30f5f10-9951-4885-918a-d5c8d45baffb
+          version: 4
+          score: 42.3
+          distM: 27.7
+          areaM2: 95.2
+          height: 3.478325128555298
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - polygon-overlap 1.00 of footprint
+          centroid: &id006
+          - -112.102989
+          - 43.2624075
+        topCandidates:
+        - gers: f30f5f10-9951-4885-918a-d5c8d45baffb
+          version: 4
+          score: 42.3
+          distM: 27.7
+          areaM2: 95.2
+          height: 3.478325128555298
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 7d12cd6b-8cce-40b6-882c-382ac0a5694b
+          version: 4
+          score: 0.0
+          distM: 115.2
+          areaM2: 401.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.104023
+          - 43.2618275
+        - gers: e62490c0-595f-4db8-bf65-b52d4fb8c093
+          version: 4
+          score: 0.0
+          distM: 64.3
+          areaM2: 256.3
+          height: 4.93056058883667
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.1030459
+          - 43.2620508
+        - gers: fc4b6096-2e87-4504-99ad-a20183228710
+          version: 4
+          score: 0.0
+          distM: 54.0
+          areaM2: 213.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.103596
+          - 43.262374
+        - gers: fc8ea418-0474-4cc4-ba06-c74b4368f281
+          version: 4
+          score: 0.0
+          distM: 53.3
+          areaM2: 173.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.103684
+          - 43.2625825
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Front door/sash enlarged under raised porch and side rhythm fuller vs stage-5, but overscaled
+          steep roof dominates, dormer barely legible and gable/side sash sparse (exterior judged from Section 7; cache photos
+          portraits/cabin)
+        judgeRounds: 3
+  7f0f5619-677e-4eb7-9298-1e700fa75ee7:
+    gersId: 7f0f5619-677e-4eb7-9298-1e700fa75ee7
+    nrhpRefs:
+    - '74000731'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '74000731'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: 7f0f5619-677e-4eb7-9298-1e700fa75ee7
+      version: 2
+    footprintProblem: too-big
+    modelFile: 74000731/candidate.gltf
+    modelPath: models/idaho/bingham/74000731/candidate.gltf
+    bytes: 215074
+    sha256: eec9bc4620a0a5f2535b609d02ea36fbe51005625c22bfb5771fce2a7a104645
+    web:
+    - ref: '74000731'
+      name: Blackfoot Railway Depot
+      city: Blackfoot
+      county: Bingham
+      address: Main St., NW
+      lon: -112.343684633
+      lat: 43.189564817
+      gers: 7f0f5619-677e-4eb7-9298-1e700fa75ee7
+      eave: 4.3
+      total: 7.3
+    anchor:
+      lon: -112.343684633
+      lat: 43.189564817
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000009032a77fa155cc02f3201bf46984540b46e2821fd155cc06fe70cd649984540427c60c7ff155cc03c1405fa4498454018b8978fff155cc078746db94498454028bbf48a02165cc0216f5e413f984540a713bf1800165cc03a19c16b3c98454009032a77fa155cc02f3201bf46984540
+      bbox:
+      - -112.3439052
+      - 43.1893439
+      - -112.3434122
+      - 43.1897533
+    metadata:
+      nrhp:
+        ref: '74000731'
+        name: Blackfoot Railway Depot
+        resourceType: building
+        address: Main St., NW
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1974-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34377656199996
+        - 43.18924426400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000731
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7f0f5619-677e-4eb7-9298-1e700fa75ee7
+          version: 2
+          score: 28.9
+          distM: 11.1
+          areaM2: 717.9
+          height: 6.641571998596191
+          name: Idaho Potato Museum
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 11.1m
+          centroid: &id009
+          - -112.3436583
+          - 43.18955
+        topCandidates:
+        - gers: 7f0f5619-677e-4eb7-9298-1e700fa75ee7
+          version: 2
+          score: 28.9
+          distM: 11.1
+          areaM2: 717.9
+          height: 6.641571998596191
+          name: Idaho Potato Museum
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 994dce92-14a1-418c-99ab-34f0cc0affa4
+          version: 2
+          score: 16.2
+          distM: 161.6
+          areaM2: 948.5
+          height: 6.6391143798828125
+          name: Blackfoot Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Blackfoot Library'
+          centroid:
+          - -112.3453233
+          - 43.1904279
+        - gers: 69e57f35-24c9-48f9-8dc0-25b80b543a5c
+          version: 4
+          score: 0.0
+          distM: 451.4
+          areaM2: 176.2
+          height: 4.913171291351318
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.342495
+          - 43.1851823
+        - gers: 1e78f23a-57c9-4e64-a8dc-0f0eca2c5841
+          version: 4
+          score: 0.0
+          distM: 438.4
+          areaM2: 712.1
+          height: 4.330358982086182
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3433299
+          - 43.1851063
+        - gers: 3a20fa47-5635-4b5f-ad60-9c851d866f1f
+          version: 4
+          score: 0.0
+          distM: 455.0
+          areaM2: 204.3
+          height: 3.564976930618286
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3451212
+          - 43.1851413
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Sash rhythm either side of gabled ell and seated platform improved vs stage-5, but roof still
+          overscaled slab, ell/finials/name block token, documented depot inset in merged museum footprint
+        judgeRounds: 3
+  unmatched-74000732:
+    gersId: null
+    nrhpRefs:
+    - '74000732'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000732'
+      name: Fort Hall Site
+      city: Fort Hall
+      county: Bingham
+      address: 16 mi. N of Fort Hall
+      lon: -112.63475284099997
+      lat: 43.020146210000064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74000732'
+        name: Fort Hall Site
+        resourceType: site
+        address: 16 mi. N of Fort Hall
+        city: Fort Hall
+        county: Bingham
+        state: IDAHO
+        certDate: 1974-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.63475284099997
+        - 43.020146210000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000732.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000732.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000732
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 66366392-990a-4e34-a268-baae4b94f2fb
+          version: 4
+          score: 3.6
+          distM: 36.4
+          areaM2: 33.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.6347036
+          - 43.0197862
+      review: null
+  dfd13ffa-baa4-48b3-b1f5-047b50cdcf37:
+    gersId: dfd13ffa-baa4-48b3-b1f5-047b50cdcf37
+    nrhpRefs:
+    - '77000456'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '77000456'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: dfd13ffa-baa4-48b3-b1f5-047b50cdcf37
+      version: 4
+    footprintProblem: none
+    modelFile: 77000456/candidate.gltf
+    modelPath: models/idaho/bingham/77000456/candidate.gltf
+    bytes: 449338
+    sha256: 43d3cfa1e8270fbfdc68516a8907ffcb892453a50cf0f7538040812e40a4a813
+    web:
+    - ref: '77000456'
+      name: Blackfoot LDS Tabernacle
+      city: Blackfoot
+      county: Bingham
+      address: 120 S. Shilling St.
+      lon: -112.343638286
+      lat: 43.186296
+      gers: dfd13ffa-baa4-48b3-b1f5-047b50cdcf37
+      eave: 8.6
+      total: 9.35
+    anchor:
+      lon: -112.343638286
+      lat: 43.186296
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000001f813ffcfc155cc0360186e5cf974540a98427f4fa155cc0a01b9ab2d3974540baa1293bfd155cc0ec504d49d697454044a51133fb155cc0556b6116da974540073f7100fd155cc09be3dc26dc974540d31742cefb155cc0f3c64961de974540d31742cefb155cc0881057cede9745408b37328ffc155cc0b1a371a8df9745400c94145800165cc011acaa97df974540c37fba8102165cc0f52ede8fdb974540f303577902165cc05116bebed69745405340daff00165cc0cf6bec12d59745405340daff00165cc0e10a28d4d3974540253e7782fd155cc0360186e5cf9745401f813ffcfc155cc0360186e5cf974540
+      bbox:
+      - -112.343903
+      - 43.186032
+      - -112.343442
+      - 43.186513
+    metadata:
+      nrhp:
+        ref: '77000456'
+        name: Blackfoot LDS Tabernacle
+        resourceType: building
+        address: 120 S. Shilling St.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1977-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34359232799994
+        - 43.18645495900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000456.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000456.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000456
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: dfd13ffa-baa4-48b3-b1f5-047b50cdcf37
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1333.3
+          height: 5.3843793869018555
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -112.3436782
+          - 43.1862938
+        topCandidates:
+        - gers: dfd13ffa-baa4-48b3-b1f5-047b50cdcf37
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1333.3
+          height: 5.3843793869018555
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 994dce92-14a1-418c-99ab-34f0cc0affa4
+          version: 2
+          score: 15.9
+          distM: 438.2
+          areaM2: 948.6
+          height: 6.6391143798828125
+          name: Blackfoot Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Blackfoot Library'
+          centroid:
+          - -112.3453233
+          - 43.1904279
+        - gers: 2eae2a13-1a73-4dda-b1de-9f7eb3fbfd0c
+          version: 4
+          score: 14.4
+          distM: 25.6
+          areaM2: 206.1
+          height: 5.5165486335754395
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3432081
+          - 43.1862439
+        - gers: ae81d806-36fd-4550-b809-aa4169b5b351
+          version: 2
+          score: 1.7
+          distM: 38.3
+          areaM2: 3715.5
+          height: 5.467584609985352
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3428401
+          - 43.1867189
+        - gers: c85d0083-c31e-4e81-8ef8-d69d176a9f2c
+          version: 4
+          score: 0.0
+          distM: 503.5
+          areaM2: 141.4
+          height: 3.9440932273864746
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3404135
+          - 43.182457
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Semicircular dark-brick mass, projecting entries, pilasters and full-size oval windows improved
+          vs stage-5, but height low vs photo, scroll finials/story delineation weak and rear blank
+        judgeRounds: 3
+  d591de8c-dcc1-42f0-8112-3916029496ae:
+    gersId: d591de8c-dcc1-42f0-8112-3916029496ae
+    nrhpRefs:
+    - '78001049'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001049'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: d591de8c-dcc1-42f0-8112-3916029496ae
+      version: 1
+    footprintProblem: none
+    modelFile: 78001049/candidate.gltf
+    modelPath: models/idaho/bingham/78001049/candidate.gltf
+    bytes: 121364
+    sha256: 4e44bc17594b1de316dc127c22adb67d8e6fe7dc4d2a0fa3d9883020b7c722ef
+    web:
+    - ref: '78001049'
+      name: Nuart Theater
+      city: Blackfoot
+      county: Bingham
+      address: 195 N. Broadway
+      lon: -112.344931925
+      lat: 43.190795625
+      gers: d591de8c-dcc1-42f0-8112-3916029496ae
+      eave: 9.4
+      total: 10.75
+    anchor:
+      lon: -112.344931925
+      lat: 43.190795625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e2db059417165cc04b68dce56c9845404ad05fe811165cc0cc457c27669845408d1079260f165cc0c98ff8156b984540ef7b8ad214165cc0b4f281d371984540e2db059417165cc04b68dce56c984540
+      bbox:
+      - -112.3451891
+      - 43.1906175
+      - -112.3446747
+      - 43.1909737
+    metadata:
+      nrhp:
+        ref: '78001049'
+        name: Nuart Theater
+        resourceType: building
+        address: 195 N. Broadway
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1978-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34479441099995
+        - 43.190763107000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001049.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001049.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001049
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d591de8c-dcc1-42f0-8112-3916029496ae
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 777.8
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -112.3449319
+          - 43.1907956
+        topCandidates:
+        - gers: d591de8c-dcc1-42f0-8112-3916029496ae
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 777.8
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: a4775c6c-2fb6-4892-b5d2-1af3208b49f4
+          version: 4
+          score: 9.8
+          distM: 30.2
+          areaM2: 235.5
+          height: 4.3865814208984375
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3446964
+          - 43.1911147
+        - gers: 69d3a736-a4b7-4259-8836-d632aad0f25b
+          version: 2
+          score: 2.9
+          distM: 37.1
+          areaM2: 319.0
+          height: 3.204793691635132
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3443417
+          - 43.1904766
+        - gers: 98ddc051-4855-44b0-ab97-f229bb995b81
+          version: 2
+          score: 2.1
+          distM: 37.9
+          areaM2: 270.3
+          height: 3.0308051109313965
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3445605
+          - 43.190314
+        - gers: e3231d1c-3fa2-4655-a144-41119f1859a8
+          version: 4
+          score: 0.0
+          distM: 480.4
+          areaM2: 2325.9
+          height: 5.181906700134277
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3476317
+          - 43.1863967
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Tall front block/lower auditorium and larger marquee/checker parapet improved vs stage-5, but
+          facade bays incomplete, marquee still small and auditorium a blank overscaled slab
+        judgeRounds: 3
+  bfbc164f-1aba-4aa6-a2c6-36765b7443dc:
+    gersId: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+    nrhpRefs:
+    - '79000775'
+    - '79000779'
+    - '82000319'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79000775'
+    - '79000779'
+    - '82000319'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+      version: 2
+    footprintProblem: too-big
+    modelFile: 79000775/candidate.gltf
+    modelPath: models/idaho/bingham/79000775/candidate.gltf
+    bytes: 95457
+    sha256: b6e073acec77f5276c15cf17339e142f1d49d65f6f32bc9fda96dcd85516e9bd
+    web:
+    - ref: '79000775'
+      name: Blackfoot I.O.O.F. Hall
+      city: Blackfoot
+      county: Bingham
+      address: 57 Bridge St.
+      lon: -112.34505936
+      lat: 43.189339907
+      gers: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+      eave: 7.6
+      total: 8.3
+    - ref: '79000779'
+      name: Standrod Bank
+      city: Blackfoot
+      county: Bingham
+      address: 59 and 75 Main St., NW
+      lon: -112.345129913
+      lat: 43.18922835800004
+      gers: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+      eave: null
+      total: null
+    - ref: '82000319'
+      name: Jones, J. W., Building
+      city: Blackfoot
+      county: Bingham
+      address: 104 Main St., NE
+      lon: -112.34464371299998
+      lat: 43.189504216000046
+      gers: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+      eave: null
+      total: null
+    anchor:
+      lon: -112.34505936
+      lat: 43.189339907
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000100000004ebdc9ca0a165cc0afc1b11d429845405c55f65d11165cc04b6d4eca49984540734c71b012165cc0f960be6147984540b689eeb410165cc05a89d40f459845407a54fcdf11165cc09c983ff04298454091065cfc12165cc001721d3e4498454006e3964517165cc0db10887c3c9845402f489ffb17165cc0b1a547533d98454004920b291a165cc0c5da29673998454053ab54f517165cc025a71bcd36984540be47a23c18165cc0c6e6994d369845402e56d4601a165cc018213cda3898454068db7a971c165cc033a3c453349845404803d3c416165cc066b50aac2d98454084c2fb0516165cc054782ba62d9845404ebdc9ca0a165cc0afc1b11d42984540
+      bbox:
+      - -112.3454951
+      - 43.1888931
+      - -112.3444087
+      - 43.1897519
+    metadata:
+      nrhp:
+        ref: '79000775'
+        name: Blackfoot I.O.O.F. Hall
+        resourceType: building
+        address: 57 Bridge St.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34550098499994
+        - 43.189314041000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000775.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000775.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000775
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+          version: 2
+          score: 25.7
+          distM: 14.3
+          areaM2: 3411.9
+          height: 5.670890808105469
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 14.3m
+          centroid: &id018
+          - -112.3449505
+          - 43.1892979
+        topCandidates:
+        - gers: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+          version: 2
+          score: 25.7
+          distM: 14.3
+          areaM2: 3411.9
+          height: 5.670890808105469
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 688cd6ed-7d61-4f3d-9ad2-f90e660127d5
+          version: 1
+          score: 20.4
+          distM: 19.6
+          areaM2: 259.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.6m
+          centroid:
+          - -112.3457497
+          - 43.1894335
+        - gers: eec16b13-2ecd-4dce-84b3-765b26082747
+          version: 3
+          score: 20.0
+          distM: 20.0
+          areaM2: 1750.6
+          height: 5.264554977416992
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.0m
+          centroid:
+          - -112.3452598
+          - 43.1896882
+        - gers: 4c10c1e8-2a5d-436b-a55a-6a693ca0f99f
+          version: 2
+          score: 16.7
+          distM: 296.1
+          areaM2: 1936.9
+          height: 5.354608535766602
+          name: Blackfoot Movie Mill
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'Blackfoot Movie Mill'
+          centroid:
+          - -112.3484268
+          - 43.1912022
+        - gers: 994dce92-14a1-418c-99ab-34f0cc0affa4
+          version: 2
+          score: 15.4
+          distM: 103.1
+          areaM2: 948.5
+          height: 6.6391143798828125
+          name: Blackfoot Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.62 'Blackfoot Library'
+          centroid:
+          - -112.3453233
+          - 43.1904279
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Round window/flanking sash and shopfront/awning enlarged vs stage-5, but only part of facade rhythm
+          reads, cornice weak, lava-rock side blank, hall inset in merged downtown block
+        judgeRounds: 3
+  284c2b05-e013-4380-b143-21fc71df5cdb:
+    gersId: 284c2b05-e013-4380-b143-21fc71df5cdb
+    nrhpRefs:
+    - '79000776'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79000776'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: 284c2b05-e013-4380-b143-21fc71df5cdb
+      version: 1
+    footprintProblem: too-big
+    modelFile: 79000776/candidate.gltf
+    modelPath: models/idaho/bingham/79000776/candidate.gltf
+    bytes: 94778
+    sha256: 0aa5d5452a389f7214758f14011879b3dfd983d9e68fa5e14215171ea442ae4e
+    web:
+    - ref: '79000776'
+      name: Idaho Republican Building
+      city: Blackfoot
+      county: Bingham
+      address: 167 W. Bridge St.
+      lon: -112.346623033
+      lat: 43.18995935
+      gers: 284c2b05-e013-4380-b143-21fc71df5cdb
+      eave: 4.6
+      total: 6.15
+    anchor:
+      lon: -112.346623033
+      lat: 43.18995935
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000003fb03e7933165cc0d7570d784f984540e3edf77a2d165cc0e1bc93aa489845408625790929165cc036882018519845408341e3d32d165cc0808351a4569845405e8da2bd30165cc07d7c9d2f51984540f2bc0adf31165cc065d87278529845403fb03e7933165cc0d7570d784f984540
+      bbox:
+      - -112.3468917
+      - 43.1897176
+      - -112.3462547
+      - 43.1901441
+    metadata:
+      nrhp:
+        ref: '79000776'
+        name: Idaho Republican Building
+        resourceType: building
+        address: 167 W. Bridge St.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1979-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34637803599998
+        - 43.19002410100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000776.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000776.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000776
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 284c2b05-e013-4380-b143-21fc71df5cdb
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 1186.2
+          height: 4.8567070960998535
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -112.3465587
+          - 43.1899322
+        topCandidates:
+        - gers: 284c2b05-e013-4380-b143-21fc71df5cdb
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 1186.2
+          height: 4.8567070960998535
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 588a7bd0-c64e-4eae-9fa2-fe01cbc01bc9
+          version: 1
+          score: 38.1
+          distM: 1.9
+          areaM2: 735.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 1.9m
+          centroid:
+          - -112.3463551
+          - 43.190159
+        - gers: 8a0a95be-5fef-4d86-a9c7-6c669de04a7b
+          version: 1
+          score: 20.8
+          distM: 19.2
+          areaM2: 1032.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.2m
+          centroid:
+          - -112.3461912
+          - 43.189666
+        - gers: f986ad49-d895-4f5e-b8eb-31f9b47e6bcc
+          version: 1
+          score: 15.0
+          distM: 25.0
+          areaM2: 665.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 25.0m
+          centroid:
+          - -112.3459543
+          - 43.1898214
+        - gers: a5412cb3-d385-414e-b469-17d20653e84b
+          version: 2
+          score: 6.7
+          distM: 33.3
+          areaM2: 399.9
+          height: 4.91251802444458
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3461822
+          - 43.1904216
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Arched pairs more even and recessed entry/marquee improved vs stage-5, but cartouche/cornice/pent
+          arch weak, red roof slab dominates, documented building inset in merged footprint
+        judgeRounds: 3
+  unmatched-79000777:
+    gersId: null
+    nrhpRefs:
+    - '79000777'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79000777'
+      name: North Shilling Historic District
+      city: Blackfoot
+      county: Bingham
+      address: N. Shilling Ave.
+      lon: -112.34183098199998
+      lat: 43.18844166566671
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79000777'
+        name: North Shilling Historic District
+        resourceType: district
+        address: N. Shilling Ave.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1979-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -112.34183098199998
+        - 43.18844166566671
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000777.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000777.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000777
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 27a154c1-716e-4030-836d-8b421acc89d8
+          version: 4
+          score: 33.0
+          distM: 15.9
+          areaM2: 204.3
+          height: 4.107834339141846
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.9m
+          - polygon-overlap 0.30 of footprint
+          centroid:
+          - -112.341507
+          - 43.1884355
+        - gers: 487a85b3-2bbb-4cc2-b2e8-0e3977e60760
+          version: 4
+          score: 21.6
+          distM: 18.4
+          areaM2: 172.2
+          height: 4.706590175628662
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.4m
+          centroid:
+          - -112.3415885
+          - 43.188273
+        - gers: 9b268964-78c5-4fb2-a242-3d0b8ce0744c
+          version: 4
+          score: 9.2
+          distM: 30.8
+          areaM2: 285.8
+          height: 5.0915679931640625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3423176
+          - 43.1886058
+        - gers: 9ec07e13-f485-49ad-ab2b-0c1b73ab2df3
+          version: 4
+          score: 8.2
+          distM: 31.8
+          areaM2: 187.4
+          height: 5.006025791168213
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3421518
+          - 43.1887326
+        - gers: 08495c36-31ed-495b-b4c7-29af1146348f
+          version: 2
+          score: 2.7
+          distM: 40.7
+          areaM2: 311.0
+          height: 4.825423240661621
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.09 of footprint
+          centroid:
+          - -112.3412461
+          - 43.1885457
+      review: null
+  093a64ff-23de-4add-9811-59f657773a3e:
+    gersId: 093a64ff-23de-4add-9811-59f657773a3e
+    nrhpRefs:
+    - '79000778'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: 093a64ff-23de-4add-9811-59f657773a3e
+      version: 4
+    footprintProblem: none
+    modelFile: 79000778/candidate.gltf
+    modelPath: models/idaho/bingham/79000778/candidate.gltf
+    bytes: 49041
+    sha256: 70c708ce94a6dfd25b13c24bb48333fbd9287178afedf9ce8598f3cdfa9d9afb
+    web:
+    - ref: '79000778'
+      name: St. Paul's Episcopal Church
+      city: Blackfoot
+      county: Bingham
+      address: 72 N. Shilling Ave.
+      lon: -112.34203
+      lat: 43.187953667
+      gers: 093a64ff-23de-4add-9811-59f657773a3e
+      eave: 3.6
+      total: 6.4
+    anchor:
+      lon: -112.34203
+      lat: 43.187953667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004337fb03e5155cc03f70952710984540b5de6fb4e3155cc06a6b44300e98454073d53c47e4155cc041d829560d984540f7cdfdd5e3155cc0fa2b64ae0c98454074232c2ae2155cc034f6251b0f9845407f83f6eae3155cc050a73cba119845404337fb03e5155cc03f70952710984540
+      bbox:
+      - -112.342103
+      - 43.187887
+      - -112.341929
+      - 43.188041
+    metadata:
+      nrhp:
+        ref: '79000778'
+        name: St. Paul's Episcopal Church
+        resourceType: building
+        address: 72 N. Shilling Ave.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34215150799997
+        - 43.188092726000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000778.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000778.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000778
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 093a64ff-23de-4add-9811-59f657773a3e
+          version: 4
+          score: 29.4
+          distM: 10.6
+          areaM2: 107.1
+          height: 4.645603179931641
+          name: null
+          sources: &id022
+          - Microsoft ML Buildings
+          evidence: &id023
+          - dist 10.6m
+          centroid: &id024
+          - -112.3420172
+          - 43.187969
+        topCandidates:
+        - gers: 093a64ff-23de-4add-9811-59f657773a3e
+          version: 4
+          score: 29.4
+          distM: 10.6
+          areaM2: 107.1
+          height: 4.645603179931641
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 672f4f01-8d71-4c1b-aef1-3a641013f7d1
+          version: 4
+          score: 13.3
+          distM: 26.7
+          areaM2: 276.4
+          height: 4.7385454177856445
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3419054
+          - 43.1878514
+        - gers: 46dd1c3c-f3bd-40be-9751-81aaf25d34e7
+          version: 4
+          score: 9.7
+          distM: 30.3
+          areaM2: 256.0
+          height: 4.323652744293213
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.342311
+          - 43.1877366
+        - gers: a99d47d4-1a59-403a-9fdf-e905e1d52f52
+          version: 4
+          score: 0.0
+          distM: 514.9
+          areaM2: 286.7
+          height: 4.191531181335449
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3454939
+          - 43.1840272
+        - gers: a1d12791-6732-4577-a116-ee5fcc1c0ae2
+          version: 4
+          score: 0.0
+          distM: 454.0
+          areaM2: 127.9
+          height: 5.528913497924805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3436995
+          - 43.1840675
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Pointed-arch nave windows render as X/diamond shapes and walls are beige rather than white; otherwise
+          nave, porch and spire read correctly
+        judgeRounds: 1
+  unmatched-83000277:
+    gersId: null
+    nrhpRefs:
+    - '83000277'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 0.0m score 90.0'
+    heldRefs: []
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83000277'
+      name: Ross Fork Episcopal Church
+      city: Fort Hall
+      county: Bingham
+      address: Mission Rd.
+      lon: -112.34464371299998
+      lat: 43.189504216000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83000277'
+        name: Ross Fork Episcopal Church
+        resourceType: building
+        address: Mission Rd.
+        city: Fort Hall
+        county: Bingham
+        state: IDAHO
+        certDate: 1983-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34464371299998
+        - 43.189504216000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000277.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000277.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000277
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: bfbc164f-1aba-4aa6-a2c6-36765b7443dc
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 3411.9
+          height: 5.670890808105469
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -112.3449505
+          - 43.1892979
+        - gers: 79392cd6-2f3c-4bc9-8d56-74beab261db8
+          version: 1
+          score: 9.8
+          distM: 30.2
+          areaM2: 267.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -112.3444386
+          - 43.189778
+        - gers: eec16b13-2ecd-4dce-84b3-765b26082747
+          version: 3
+          score: 5.9
+          distM: 34.1
+          areaM2: 1750.6
+          height: 5.264554977416992
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3452598
+          - 43.1896882
+        - gers: d61e0ee7-c9bc-41bd-ac6b-c4d913d234c7
+          version: 1
+          score: 2.6
+          distM: 37.4
+          areaM2: 223.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -112.3443146
+          - 43.1897956
+        - gers: c335aa59-d4c6-4cde-b08a-83aa0349e5dc
+          version: 4
+          score: 0.0
+          distM: 435.8
+          areaM2: 234.1
+          height: 4.980112552642822
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3447862
+          - 43.1854637
+      review: null
+  unmatched-83000278:
+    gersId: null
+    nrhpRefs:
+    - '83000278'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83000278'
+      name: Shilling Avenue Historic District
+      city: Blackfoot
+      county: Bingham
+      address: Shilling Ave. between E. Idaho and Bingham Sts. and Bridge and Judicial Sts. to Stout Ave.
+      lon: -112.34313628740827
+      lat: 43.18685458526601
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83000278'
+        name: Shilling Avenue Historic District
+        resourceType: district
+        address: Shilling Ave. between E. Idaho and Bingham Sts. and Bridge and Judicial Sts. to Stout Ave.
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 26
+        point:
+        - -112.34313628740827
+        - 43.18685458526601
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000278.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000278.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000278
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ae81d806-36fd-4550-b809-aa4169b5b351
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 3715.5
+          height: 5.467584609985352
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3428401
+          - 43.1867189
+        - gers: 4e9d567e-8290-4036-bb56-23357a0286b4
+          version: 4
+          score: 30.0
+          distM: 279.3
+          areaM2: 179.7
+          height: 3.6688482761383057
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3435916
+          - 43.1842399
+        - gers: be279614-3140-4506-9d30-98e896a81a25
+          version: 4
+          score: 30.0
+          distM: 249.8
+          areaM2: 193.3
+          height: 4.8098368644714355
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3432584
+          - 43.1845107
+        - gers: 6b89fc32-87cb-400f-8916-da52edfe2d8a
+          version: 4
+          score: 30.0
+          distM: 259.4
+          areaM2: 113.9
+          height: 5.611983299255371
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3440763
+          - 43.1845505
+        - gers: 768a5658-6925-4d91-9643-f5ff25829f1d
+          version: 4
+          score: 30.0
+          distM: 235.4
+          areaM2: 170.4
+          height: 4.052267551422119
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -112.3431118
+          - 43.1846445
+      review: null
+  b9643611-8751-4e83-91e4-35d6b6246012:
+    gersId: b9643611-8751-4e83-91e4-35d6b6246012
+    nrhpRefs:
+    - '84001019'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84001019'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: b9643611-8751-4e83-91e4-35d6b6246012
+      version: 4
+    footprintProblem: none
+    modelFile: 84001019/candidate.gltf
+    modelPath: models/idaho/bingham/84001019/candidate.gltf
+    bytes: 182754
+    sha256: 9869c932bfc225d434ab40e3235ac13b9577d0343c9cbc629ef7f47a4d88b682
+    web:
+    - ref: '84001019'
+      name: Ross Fork Oregon Short Lines Railroad Depot
+      city: Fort Hall
+      county: Bingham
+      address: Agency Rd.
+      lon: -112.4315635
+      lat: 43.0297325
+      gers: b9643611-8751-4e83-91e4-35d6b6246012
+      eave: 3.9
+      total: 7.05
+    anchor:
+      lon: -112.4315635
+      lat: 43.0297325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002bf9d85da01b5cc09e961fb8ca834540b0592e1b9d1b5cc09e961fb8ca834540b0592e1b9d1b5cc03b8a73d4d18345402bf9d85da01b5cc03b8a73d4d18345402bf9d85da01b5cc09e961fb8ca834540
+      bbox:
+      - -112.431663
+      - 43.029624
+      - -112.431464
+      - 43.029841
+    metadata:
+      nrhp:
+        ref: '84001019'
+        name: Ross Fork Oregon Short Lines Railroad Depot
+        resourceType: building
+        address: Agency Rd.
+        city: Fort Hall
+        county: Bingham
+        state: IDAHO
+        certDate: 1984-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.43173182599998
+        - 43.029512287000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001019.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001019.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001019
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b9643611-8751-4e83-91e4-35d6b6246012
+          version: 4
+          score: 26.4
+          distM: 13.6
+          areaM2: 388.4
+          height: 5.470538139343262
+          name: null
+          sources: &id025
+          - Microsoft ML Buildings
+          evidence: &id026
+          - dist 13.6m
+          centroid: &id027
+          - -112.4315635
+          - 43.0297325
+        topCandidates:
+        - gers: b9643611-8751-4e83-91e4-35d6b6246012
+          version: 4
+          score: 26.4
+          distM: 13.6
+          areaM2: 388.4
+          height: 5.470538139343262
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 80963aa5-9a5a-4cf1-9381-f42605e25a47
+          version: 4
+          score: 0.0
+          distM: 313.0
+          areaM2: 286.0
+          height: 3.7391233444213867
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.4348558
+          - 43.0276569
+        - gers: 7da5528c-e2c2-4dea-9e4e-4c57ad5326fc
+          version: 4
+          score: 0.0
+          distM: 234.0
+          areaM2: 169.0
+          height: 3.4557671546936035
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.4334877
+          - 43.0277221
+        - gers: d8c907c8-eff2-40f4-81eb-2c484688f968
+          version: 4
+          score: 0.0
+          distM: 187.5
+          areaM2: 81.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.431544
+          - 43.0277505
+        - gers: 1cebf78a-4893-4684-a1c9-4296f1c1118a
+          version: 4
+          score: 0.0
+          distM: 194.9
+          areaM2: 176.2
+          height: 4.426960468292236
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.4307745
+          - 43.0278055
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Long gabled depot/bay/platform retained and bracket rows now visible vs stage-5 eave dots, but
+          brackets still small, sash sparse on some faces, medium assumptive match
+        judgeRounds: 3
+  86abf1e9-9b7c-4b2a-9f92-6acc3589a214:
+    gersId: 86abf1e9-9b7c-4b2a-9f92-6acc3589a214
+    nrhpRefs:
+    - '89000128'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000128'
+    county: Bingham
+    countySlug: bingham
+    alsoInCounties: []
+    overture:
+    - gersId: 86abf1e9-9b7c-4b2a-9f92-6acc3589a214
+      version: 2
+    footprintProblem: none
+    modelFile: 89000128/candidate.gltf
+    modelPath: models/idaho/bingham/89000128/candidate.gltf
+    bytes: 132934
+    sha256: 02f408ae3948b31eaebc07f0ad62710d3ceea4df9cdc1fd62c95f21ad3d412bd
+    web:
+    - ref: '89000128'
+      name: US Post Office--Blackfoot Main
+      city: Blackfoot
+      county: Bingham
+      address: 165 W. Pacific
+      lon: -112.345672775
+      lat: 43.190749325
+      gers: 86abf1e9-9b7c-4b2a-9f92-6acc3589a214
+      eave: 8.8
+      total: 9.5
+    anchor:
+      lon: -112.345672775
+      lat: 43.190749325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005700f84c1b165cc099d711876c9845409d723bea1e165cc0aeab13e170984540d02e3ab423165cc08964236b68984540551c621720165cc00850f811649845405700f84c1b165cc099d711876c984540
+      bbox:
+      - -112.3459292
+      - 43.1905539
+      - -112.3454163
+      - 43.1909448
+    metadata:
+      nrhp:
+        ref: '89000128'
+        name: US Post Office--Blackfoot Main
+        resourceType: building
+        address: 165 W. Pacific
+        city: Blackfoot
+        county: Bingham
+        state: IDAHO
+        certDate: 1989-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -112.34589974699998
+        - 43.19066006000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000128.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000128.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000128
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 86abf1e9-9b7c-4b2a-9f92-6acc3589a214
+          version: 2
+          score: 55.5
+          distM: 0.8
+          areaM2: 859.0
+          height: 6.203156471252441
+          name: US Post Office
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - dist 0.8m
+          - name-sim 0.65 'US Post Office'
+          centroid: &id030
+          - -112.3456728
+          - 43.1907493
+        topCandidates:
+        - gers: 86abf1e9-9b7c-4b2a-9f92-6acc3589a214
+          version: 2
+          score: 55.5
+          distM: 0.8
+          areaM2: 859.0
+          height: 6.203156471252441
+          name: US Post Office
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: a5412cb3-d385-414e-b469-17d20653e84b
+          version: 2
+          score: 16.5
+          distM: 23.5
+          areaM2: 399.9
+          height: 4.91251802444458
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.5m
+          centroid:
+          - -112.3461822
+          - 43.1904216
+        - gers: 994dce92-14a1-418c-99ab-34f0cc0affa4
+          version: 2
+          score: 4.6
+          distM: 35.4
+          areaM2: 948.5
+          height: 6.6391143798828125
+          name: Blackfoot Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3453233
+          - 43.1904279
+        - gers: 957ac756-bb3a-48f3-b2ad-8eae7ecb2478
+          version: 1
+          score: 4.0
+          distM: 36.0
+          areaM2: 658.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -112.3462418
+          - 43.1910778
+        - gers: e3231d1c-3fa2-4655-a144-41119f1859a8
+          version: 4
+          score: 0.0
+          distM: 437.9
+          areaM2: 2325.9
+          height: 5.181906700134277
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -112.3476317
+          - 43.1863967
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Wider vertical strips, projecting side salients and eagle panel improved vs stage-5, but front
+          reads three strips not five-bay salient, pilasters/zigzag weak and height low
+        judgeRounds: 3

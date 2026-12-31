@@ -1,0 +1,3144 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Blaine
+countySlug: blaine
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -114.376902
+- 43.41274
+- -113.817469
+- 43.716308
+counts:
+  entries: 21
+  finished: 4
+  held: 10
+  queued: 0
+  unmatched: 7
+  publishableRefs: 4
+models:
+  unmatched-07000005:
+    gersId: null
+    nrhpRefs:
+    - '07000005'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07000005'
+      name: Ketchum Ranger District Administrative Site
+      city: Ketchum
+      county: Blaine
+      address: 131/171 River St.
+      lon: -114.36347573999996
+      lat: 43.678405044000044
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07000005'
+        name: Ketchum Ranger District Administrative Site
+        resourceType: district
+        address: 131/171 River St.
+        city: Ketchum
+        county: Blaine
+        state: IDAHO
+        certDate: 2007-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -114.36347573999996
+        - 43.678405044000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000005.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000005.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000005
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 8dfa0cad-788e-497b-851e-1bc501b25269
+          version: 1
+          score: 37.1
+          distM: 2.9
+          areaM2: 54.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.9m
+          centroid:
+          - -114.3635358
+          - 43.6784527
+        - gers: e1b55ac4-4214-477f-93df-58f1b5de7e39
+          version: 2
+          score: 33.5
+          distM: 6.5
+          areaM2: 71.8
+          height: 6.35696268081665
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.5m
+          centroid:
+          - -114.363459
+          - 43.6782868
+        - gers: 2aaf3fb5-b325-4f57-8d38-12d569b51cbb
+          version: 2
+          score: 31.1
+          distM: 8.9
+          areaM2: 131.8
+          height: 5.47332239151001
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.9m
+          centroid:
+          - -114.3632735
+          - 43.6784269
+        - gers: 0043e8c8-cda5-4be6-b8e2-c55590f52144
+          version: 1
+          score: 8.6
+          distM: 31.4
+          areaM2: 30.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3639127
+          - 43.678379
+        - gers: b2ea3111-eeca-4e0b-a0fd-b2aacb5397d8
+          version: 2
+          score: 6.1
+          distM: 33.9
+          areaM2: 112.0
+          height: 3.453372001647949
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3637981
+          - 43.6786482
+      review: null
+  1c066676-9328-4f85-8ca9-bf55963e8289:
+    gersId: 1c066676-9328-4f85-8ca9-bf55963e8289
+    nrhpRefs:
+    - 08000869
+    status: held
+    publishable: false
+    held: true
+    heldReason: held pending review
+    heldRefs:
+    - 08000869
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 1c066676-9328-4f85-8ca9-bf55963e8289
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 08000869/candidate.gltf
+    modelPath: models/idaho/blaine/08000869/candidate.gltf
+    bytes: 108637
+    sha256: 88a5f88545211d975998f2f32273ab16d4f9fd9ba601d8ff8d496070550ea622
+    web:
+    - ref: 08000869
+      name: Hailey Masonic Lodge
+      city: Hailey
+      county: Blaine
+      address: 100 S. 2nd Ave.
+      lon: -114.313141125
+      lat: 43.522191325
+      gers: 1c066676-9328-4f85-8ca9-bf55963e8289
+      eave: 6.6
+      total: 7.3
+    anchor:
+      lon: -114.313141125
+      lat: 43.522191325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c6f6ff1609945cc0fc0bf3d4d9c245409a3a34d10c945cc0a4422be6d6c245404d2d5beb0b945cc07bb5487fd4c24540ae89bb3008945cc0683ee76ed7c24540c6f6ff1609945cc0fc0bf3d4d9c24540
+      bbox:
+      - -114.3132823
+      - 43.5221099
+      - -114.3129999
+      - 43.5222727
+    metadata:
+      nrhp:
+        ref: 08000869
+        name: Hailey Masonic Lodge
+        resourceType: building
+        address: 100 S. 2nd Ave.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 2008-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31332929999996
+        - 43.52239855900007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000869.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000869.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000869
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1c066676-9328-4f85-8ca9-bf55963e8289
+          version: 2
+          score: 17.2
+          distM: 22.8
+          areaM2: 192.5
+          height: 4.790175437927246
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 22.8m
+          centroid: &id003
+          - -114.3131411
+          - 43.5221913
+        topCandidates:
+        - gers: 74167c00-7440-4a5b-8eca-2f02e407fa42
+          version: 2
+          score: 27.4
+          distM: 12.6
+          areaM2: 273.6
+          height: 4.291003704071045
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -114.3132696
+          - 43.5226207
+        - gers: 1c066676-9328-4f85-8ca9-bf55963e8289
+          version: 2
+          score: 17.2
+          distM: 22.8
+          areaM2: 192.5
+          height: 4.790175437927246
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8caaf8ec-6abf-4208-adb1-51d98569818a
+          version: 4
+          score: 16.5
+          distM: 23.5
+          areaM2: 39.2
+          height: 3.160184144973755
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.5m
+          centroid:
+          - -114.3135259
+          - 43.5221827
+        - gers: 4e06018f-d854-4ba9-aa56-bd3eeff8dc36
+          version: 4
+          score: 5.7
+          distM: 34.3
+          areaM2: 40.7
+          height: 2.840519428253174
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3134379
+          - 43.5220568
+        - gers: e6415157-d91b-4f41-8161-e54e688ff288
+          version: 2
+          score: 4.0
+          distM: 36.0
+          areaM2: 154.4
+          height: 5.687694072723389
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3138359
+          - 43.5222907
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores: null
+        mean: null
+        verdict: null
+        largestDiscrepancy: null
+        judgeRounds: null
+  6d615d05-d35e-455e-90a0-e2d668248aa7:
+    gersId: 6d615d05-d35e-455e-90a0-e2d668248aa7
+    nrhpRefs:
+    - 09000292
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 09000292
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 6d615d05-d35e-455e-90a0-e2d668248aa7
+      version: 2
+    footprintProblem: too-big
+    modelFile: 09000292/candidate.gltf
+    modelPath: models/idaho/blaine/09000292/candidate.gltf
+    bytes: 147358
+    sha256: bf7fa5b877ea9963a7a513e8c8a195980679986ac5559d8809264d89438eb41f
+    web:
+    - ref: 09000292
+      name: Chase, Eben S. and Elizabeth S., House
+      city: Hailey
+      county: Blaine
+      address: 203 E. Bullion St.
+      lon: -114.31375290714286
+      lat: 43.52315727857143
+      gers: 6d615d05-d35e-455e-90a0-e2d668248aa7
+      eave: 6.2
+      total: 8.6
+    anchor:
+      lon: -114.31375290714286
+      lat: 43.52315727857143
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f00000043d9a55714945cc0eae34636fcc24540e92b483316945cc0f74f81ddfac245404fb2d5e514945cc00bb37515f7c24540acdcb01218945cc0e85894c8f4c2454053c5f94017945cc0d1089167f2c24540d795e01e15945cc03c4382f3f3c24540e95f92ca14945cc00d7d66fff2c24540cdc2e80313945cc0f4d83b48f4c2454020065f3d13945cc0a6c52aeff4c2454014a3f84212945cc03b6b5ca4f5c2454008c4904113945cc0047a3c88f8c2454043c5387f13945cc034d0c65bf8c245404f7056e913945cc09276a38ff9c245407f81c58613945cc0fd12f1d6f9c2454043d9a55714945cc0eae34636fcc24540
+      bbox:
+      - -114.3139693
+      - 43.5230226
+      - -114.3136146
+      - 43.5233219
+    metadata:
+      nrhp:
+        ref: 09000292
+        name: Chase, Eben S. and Elizabeth S., House
+        resourceType: building
+        address: 203 E. Bullion St.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 2009-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.31357886499995
+        - 43.52290864400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000292.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000292.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000292
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6d615d05-d35e-455e-90a0-e2d668248aa7
+          version: 2
+          score: 20.1
+          distM: 19.9
+          areaM2: 418.4
+          height: 5.408340930938721
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 19.9m
+          centroid: &id006
+          - -114.3137769
+          - 43.5231526
+        topCandidates:
+        - gers: 6d615d05-d35e-455e-90a0-e2d668248aa7
+          version: 2
+          score: 20.1
+          distM: 19.9
+          areaM2: 418.4
+          height: 5.408340930938721
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 74167c00-7440-4a5b-8eca-2f02e407fa42
+          version: 2
+          score: 13.1
+          distM: 26.9
+          areaM2: 273.6
+          height: 4.291003704071045
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3132696
+          - 43.5226207
+        - gers: 69e0adc9-bd1f-49bf-8359-8788f59d2a46
+          version: 2
+          score: 5.3
+          distM: 34.7
+          areaM2: 81.3
+          height: 5.0439887046813965
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3140811
+          - 43.5229179
+        - gers: 7da5417f-5ee4-4b32-a76c-e650fe67e8a9
+          version: 1
+          score: 0.0
+          distM: 545.5
+          areaM2: 367.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3095897
+          - 43.5188298
+        - gers: a345f2c2-15d4-4396-9007-af2713b4c92f
+          version: 4
+          score: 0.0
+          distM: 530.6
+          areaM2: 94.2
+          height: 5.342789173126221
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3097509
+          - 43.5189468
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Wrap porch with gabled entry and fenestrated ell improve on stage-3 with no regression, but roof
+          pitch/massing remain exaggerated, rear wall near-blank and paired/shuttered sash sparse.
+        judgeRounds: 1
+  ce57677f-8cc6-4376-9d6f-d5bb5749875e:
+    gersId: ce57677f-8cc6-4376-9d6f-d5bb5749875e
+    nrhpRefs:
+    - 09001162
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 09001162
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: ce57677f-8cc6-4376-9d6f-d5bb5749875e
+      version: 3
+    footprintProblem: too-big
+    modelFile: 09001162/candidate.gltf
+    modelPath: models/idaho/blaine/09001162/candidate.gltf
+    bytes: 157116
+    sha256: eaa8742a9ff929b12d34dc3c50e39d9d258c85764e7649fda4f80c5de854dd9d
+    web:
+    - ref: 09001162
+      name: Rialto, Hotel, The
+      city: Hailey
+      county: Blaine
+      address: 201 S. Main St.
+      lon: -114.31530222857143
+      lat: 43.52020041428572
+      gers: ce57677f-8cc6-4376-9d6f-d5bb5749875e
+      eave: 7.4
+      total: 8.1
+    anchor:
+      lon: -114.31530222857143
+      lat: 43.52020041428572
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000004679e6e530945cc0d636c5e3a2c24540de3f715b36945cc07369577c9ec24540fa43334f2e945cc03de2468089c245408c5eb29627945cc06f6d97ec8ec245405029c0c128945cc08ca8e4f791c24540dd19b7e22c945cc0db519ca38ec24540e909f0822d945cc063015d4590c2454006932c712e945cc040a143858fc245405fc1ec542f945cc04ab956d691c2454031d692e92b945cc0d2d8a89894c24540fad005f52d945cc0bd6f7ced99c24540b3b112f32c945cc081c75cbe9ac24540a19c0d9e2e945cc002dc87179fc24540414c1d3f2f945cc0e4dc81959ec245404679e6e530945cc0d636c5e3a2c24540
+      bbox:
+      - -114.3158177
+      - 43.5198212
+      - -114.3149163
+      - 43.520596
+    metadata:
+      nrhp:
+        ref: 09001162
+        name: Rialto, Hotel, The
+        resourceType: building
+        address: 201 S. Main St.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.31556464899995
+        - 43.520263148000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001162.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001162.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001162
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ce57677f-8cc6-4376-9d6f-d5bb5749875e
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 2298.8
+          height: 5.939096450805664
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -114.3154151
+          - 43.5202237
+        topCandidates:
+        - gers: ce57677f-8cc6-4376-9d6f-d5bb5749875e
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 2298.8
+          height: 5.939096450805664
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 452e0c7d-6146-4055-b9c2-69176414402f
+          version: 1
+          score: 6.7
+          distM: 33.3
+          areaM2: 144.9
+          height: 4.855707168579102
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3157342
+          - 43.5205681
+        - gers: 8fd1cbfb-a4a5-4d9d-8c75-f5b1c12c02f2
+          version: 3
+          score: 2.0
+          distM: 38.0
+          areaM2: 1801.2
+          height: 8.054567337036133
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3150405
+          - 43.5205978
+        - gers: 2992159c-3d9b-491d-b5b7-8d74dd538b7c
+          version: 3
+          score: 0.0
+          distM: 528.5
+          areaM2: 107.3
+          height: 6.184597969055176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.311765
+          - 43.5163169
+        - gers: 5d4f1e62-fff1-4bdd-b1c2-fbcb43c8c9ac
+          version: 3
+          score: 0.0
+          distM: 515.1
+          areaM2: 281.7
+          height: 5.085315704345703
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3118105
+          - 43.5164191
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Two-part Deco east facade, daylight-basement band and regular side sash now read vs stage-3 with
+          no regression, but identity is unverified so the model cannot pass.
+        judgeRounds: 1
+  206bb484-f1d3-4f79-88ac-8e3a3584c658:
+    gersId: 206bb484-f1d3-4f79-88ac-8e3a3584c658
+    nrhpRefs:
+    - '100000560'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 206bb484-f1d3-4f79-88ac-8e3a3584c658
+      version: 4
+    footprintProblem: too-big
+    modelFile: 100000560/candidate.gltf
+    modelPath: models/idaho/blaine/100000560/candidate.gltf
+    bytes: 74162
+    sha256: 8df767b6aba76ba2e74159ae3e7b5cbdd42c54e33aa708db5a4ad2ea12bcc4fc
+    web:
+    - ref: '100000560'
+      name: Hailey Methodist Episcopal Church
+      city: Hailey
+      county: Blaine
+      address: 200 2nd ve., S.
+      lon: -114.31181678571429
+      lat: 43.519607535714286
+      gers: 206bb484-f1d3-4f79-88ac-8e3a3584c658
+      eave: 5.2
+      total: 8.8
+    anchor:
+      lon: -114.31181678571429
+      lat: 43.519607535714286
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000480be1e2f2935cc0e5d6ff9485c24540fb6d991df3935cc0214bd52c86c2454046555dd1f7935cc02876d95482c24540e794db51f7935cc08293c89981c24540e04735ecf7935cc0b8921d1b81c2454087d1bd98f7935cc077bd344580c24540db45e22ff7935cc0c412c59a80c245406a7693cef6935cc0830fcaa07fc2454018c627aef4935cc0d030105f81c24540366ca521f4935cc03ca583f57fc2454019bb8e82f1935cc00bd3f71a82c2454078c02b38f2935cc0b72a89ec83c245401900aab8f1935cc063b6645584c24540018d2d5ff2935cc0e560360186c24540480be1e2f2935cc0e5d6ff9485c24540
+      bbox:
+      - -114.312007
+      - 43.5195199
+      - -114.3116156
+      - 43.5197197
+    metadata:
+      nrhp:
+        ref: '100000560'
+        name: Hailey Methodist Episcopal Church
+        resourceType: building
+        address: 200 2nd ve., S.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 2017-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31175879299997
+        - 43.51960449400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000560.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000560.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000560
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 206bb484-f1d3-4f79-88ac-8e3a3584c658
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 382.7
+          height: 4.8513336181640625
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -114.3117964
+          - 43.5196144
+        topCandidates:
+        - gers: 206bb484-f1d3-4f79-88ac-8e3a3584c658
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 382.7
+          height: 4.8513336181640625
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 5f79151f-8764-4388-8fc3-f9936f181676
+          version: 5
+          score: 15.3
+          distM: 24.7
+          areaM2: 88.1
+          height: 6.452593803405762
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.7m
+          centroid:
+          - -114.3115829
+          - 43.5193887
+        - gers: e4410239-3d5c-4f6b-81db-be31672003cc
+          version: 5
+          score: 15.3
+          distM: 24.7
+          areaM2: 37.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.7m
+          centroid:
+          - -114.3114456
+          - 43.5194793
+        - gers: a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca
+          version: 3
+          score: 13.4
+          distM: 233.4
+          areaM2: 227.0
+          height: 4.1700029373168945
+          name: Saint Charles Borromeo Catholic Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Saint Charles Borromeo Catholic Church'
+          centroid:
+          - -114.312656
+          - 43.5174717
+        - gers: 3c88f9da-c9b9-4477-82e7-f85ce7ddbfe1
+          version: 5
+          score: 10.2
+          distM: 29.8
+          areaM2: 253.7
+          height: 5.043770790100098
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3113454
+          - 43.5197652
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Steeple corrected to 8.8 m, lancets densified and additions lightened vs stage-3 with no regression;
+          belfry/ogee now reads small against the dominant main roof and circular vent is weak.
+        judgeRounds: 1
+  f9543bc8-e871-48af-851a-cb0d768d0848:
+    gersId: f9543bc8-e871-48af-851a-cb0d768d0848
+    nrhpRefs:
+    - '11000613'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '11000613'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: f9543bc8-e871-48af-851a-cb0d768d0848
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 11000613/candidate.gltf
+    modelPath: models/idaho/blaine/11000613/candidate.gltf
+    bytes: 170900
+    sha256: 33873a90083cf36dc5926e3bfa01daab0de4338a93f9623f43ddea22fd4e90d1
+    web:
+    - ref: '11000613'
+      name: Fox--Worswick House
+      city: Hailey
+      county: Blaine
+      address: 119 E. Bullion St.
+      lon: -114.314293525
+      lat: 43.522827275
+      gers: f9543bc8-e871-48af-851a-cb0d768d0848
+      eave: 6.1
+      total: 8.4
+    anchor:
+      lon: -114.314293525
+      lat: 43.522827275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000009eee3cf11c945cc0d961a7b3eec245403e6d9e341e945cc04b9352d0edc2454044ff5fd01d945cc093e92ba3ecc2454097fa1e9a1e945cc052706715ecc245404aeaa97a1e945cc0349f73b7ebc24540851964dc1e945cc08841aa72ebc245400e4526851e945cc0b883c76deac24540af9bad171e945cc0a09d1dbaeac2454026cfabf01d945cc0d0978345eac245403882548a1d945cc0cff3a78deac24540a4946b651d945cc0a6eac31feac24540e6e555421c945cc0828472eceac24540922c16751c945cc0bdf84784ebc245403a18fbdc1a945cc093e92ba3ecc24540d4c21b881b945cc0396ae0a2eec2454009d341a81c945cc01b0fb6d8edc245409eee3cf11c945cc0d961a7b3eec24540
+      bbox:
+      - -114.3143836
+      - 43.5227699
+      - -114.3141396
+      - 43.5229096
+    metadata:
+      nrhp:
+        ref: '11000613'
+        name: Fox--Worswick House
+        resourceType: building
+        address: 119 E. Bullion St.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 2011-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.31422882199996
+        - 43.522482731000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000613.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000613.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000613
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f9543bc8-e871-48af-851a-cb0d768d0848
+          version: 2
+          score: 7.8
+          distM: 32.2
+          areaM2: 170.3
+          height: 5.539328098297119
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014 []
+          centroid: &id015
+          - -114.3142653
+          - 43.5228415
+        topCandidates:
+        - gers: e6415157-d91b-4f41-8161-e54e688ff288
+          version: 2
+          score: 9.6
+          distM: 30.4
+          areaM2: 154.4
+          height: 5.687694072723389
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3138359
+          - 43.5222907
+        - gers: f9543bc8-e871-48af-851a-cb0d768d0848
+          version: 2
+          score: 7.8
+          distM: 32.2
+          areaM2: 170.3
+          height: 5.539328098297119
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: e11ea3e1-13a0-48ec-9756-10133e79c635
+          version: 2
+          score: 2.5
+          distM: 37.5
+          areaM2: 53.2
+          height: 3.1421353816986084
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3144943
+          - 43.5221511
+        - gers: c39ccdea-c8a0-4bab-bdc7-f353c6612591
+          version: 5
+          score: 0.0
+          distM: 518.1
+          areaM2: 71.7
+          height: 3.7707595825195312
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3108818
+          - 43.51844
+        - gers: 4c1fe8ef-b900-43ec-8332-34e8642db8d5
+          version: 4
+          score: 0.0
+          distM: 532.3
+          areaM2: 41.8
+          height: 5.234611988067627
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3104434
+          - 43.5184866
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Hipped spindlework porch and denser 2/2 sash improve on stage-3 with no regression, but gable-front-and-wing/T-wing
+          roof massing remains confused and rear elevations near-blank.
+        judgeRounds: 1
+  2a8d37de-9e3a-42d2-9593-6f0864f50677:
+    gersId: 2a8d37de-9e3a-42d2-9593-6f0864f50677
+    nrhpRefs:
+    - '75000624'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75000624'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 2a8d37de-9e3a-42d2-9593-6f0864f50677
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 75000624/candidate.gltf
+    modelPath: models/idaho/blaine/75000624/candidate.gltf
+    bytes: 235437
+    sha256: 4604714c655e0ebc18bc743b648d4e71c7d08926abea34cce407b690c76e73fd
+    web:
+    - ref: '75000624'
+      name: Miller, Henry, House
+      city: Bellevue
+      county: Blaine
+      address: S of Bellevue off U.S. 93
+      lon: -114.25565367499999
+      lat: 43.446285599999996
+      gers: 2a8d37de-9e3a-42d2-9593-6f0864f50677
+      eave: 7.0
+      total: 10.6
+    anchor:
+      lon: -114.25565367499999
+      lat: 43.446285599999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001f9a1eb95a905cc0144a157b1eb945404dfeddf15c905cc0418ef7f422b94540115322895e905cc0e962d34a21b94540ad4ece505c905cc0bc1ef1d01cb945401f9a1eb95a905cc0144a157b1eb94540
+      bbox:
+      - -114.25577
+      - 43.4461919
+      - -114.2555373
+      - 43.4463793
+    metadata:
+      nrhp:
+        ref: '75000624'
+        name: Miller, Henry, House
+        resourceType: building
+        address: S of Bellevue off U.S. 93
+        city: Bellevue
+        county: Blaine
+        state: IDAHO
+        certDate: 1975-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.255201409
+        - 43.44621245600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000624.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000624.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000624
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2a8d37de-9e3a-42d2-9593-6f0864f50677
+          version: 4
+          score: 12.6
+          distM: 27.4
+          areaM2: 180.1
+          height: 4.822587966918945
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017 []
+          centroid: &id018
+          - -114.2556537
+          - 43.4462856
+        topCandidates:
+        - gers: 2a8d37de-9e3a-42d2-9593-6f0864f50677
+          version: 4
+          score: 12.6
+          distM: 27.4
+          areaM2: 180.1
+          height: 4.822587966918945
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 49e95b77-0fa1-4834-8dcb-29b977dd2a63
+          version: 4
+          score: 3.7
+          distM: 36.3
+          areaM2: 275.1
+          height: 6.604780197143555
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.2555744
+          - 43.4464925
+        - gers: ac8aa642-7063-4291-949e-80e5c5ee10cd
+          version: 4
+          score: 0.0
+          distM: 188.6
+          areaM2: 279.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.2543418
+          - 43.4444777
+        - gers: 6d97a35f-1200-40fb-96b8-4f2d215e709f
+          version: 4
+          score: 0.0
+          distM: 194.3
+          areaM2: 275.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.2541525
+          - 43.4444779
+        - gers: 964e67a0-56eb-4a2a-89db-94a0cb13ba63
+          version: 4
+          score: 0.0
+          distM: 61.0
+          areaM2: 141.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.2548002
+          - 43.4456567
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Wraparound porch, polygonal bay, arched coloured-glass lights and side sash improve on stage-3
+          with no regression, but Stick/Eastlake brackets remain unreadable, rear wall near-blank and roof overscaled.
+        judgeRounds: 1
+  0d55ec7c-2911-4cbc-8546-4751b17d6f9c:
+    gersId: 0d55ec7c-2911-4cbc-8546-4751b17d6f9c
+    nrhpRefs:
+    - '77000457'
+    status: held
+    publishable: false
+    held: true
+    heldReason: held pending review
+    heldRefs:
+    - '77000457'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 0d55ec7c-2911-4cbc-8546-4751b17d6f9c
+      version: 5
+    footprintProblem: unsure-match
+    modelFile: 77000457/candidate.gltf
+    modelPath: models/idaho/blaine/77000457/candidate.gltf
+    bytes: 56500
+    sha256: 5f3b2d4b92f4554519a8397363f34d2c0c40ded4560427ed579c99beb665e364
+    web:
+    - ref: '77000457'
+      name: Emmanuel Episcopal Church
+      city: Hailey
+      county: Blaine
+      address: 101 2nd Ave., S.
+      lon: -114.3132070375
+      lat: 43.520253124999996
+      gers: 0d55ec7c-2911-4cbc-8546-4751b17d6f9c
+      eave: 5.4
+      total: 9.2
+    anchor:
+      lon: -114.3132070375
+      lat: 43.520253124999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000beb4f2dc0c945cc01dc06c4c99c24540163c3bcf0e945cc0e20918b897c24540d01fe4060d945cc08b18761893c24540002082050b945cc07e0860b994c24540e8ac05ac0b945cc07d303a6a96c2454073710ae107945cc0d527147d99c245402bbf0cc608945cc075fffdce9bc24540e2d28ca00c945cc064ce8eaf98c24540beb4f2dc0c945cc01dc06c4c99c24540
+      bbox:
+      - -114.3134039
+      - 43.520114
+      - -114.3129809
+      - 43.5203799
+    metadata:
+      nrhp:
+        ref: '77000457'
+        name: Emmanuel Episcopal Church
+        resourceType: building
+        address: 101 2nd Ave., S.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1977-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31302484399998
+        - 43.52033851500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000457.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000457.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000457
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0d55ec7c-2911-4cbc-8546-4751b17d6f9c
+          version: 5
+          score: 90.0
+          distM: 0.0
+          areaM2: 393.6
+          height: 5.566176414489746
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -114.3132082
+          - 43.5202522
+        topCandidates:
+        - gers: 0d55ec7c-2911-4cbc-8546-4751b17d6f9c
+          version: 5
+          score: 90.0
+          distM: 0.0
+          areaM2: 393.6
+          height: 5.566176414489746
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: d6cfeae9-ee8c-4712-b419-8e78a5386716
+          version: 5
+          score: 18.5
+          distM: 21.5
+          areaM2: 170.8
+          height: 6.244462013244629
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -114.3129305
+          - 43.5200938
+        - gers: df2a74f3-37d4-481a-b1f7-11fe94d919d1
+          version: 5
+          score: 3.0
+          distM: 37.0
+          areaM2: 61.8
+          height: 5.130361557006836
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3131429
+          - 43.5199642
+        - gers: dc5826cf-fc80-4f5b-8028-7634635a9bca
+          version: 5
+          score: 1.2
+          distM: 38.8
+          areaM2: 216.7
+          height: 5.117242813110352
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3129317
+          - 43.5199288
+        - gers: 2992159c-3d9b-491d-b5b7-8d74dd538b7c
+          version: 3
+          score: 0.0
+          distM: 450.5
+          areaM2: 107.3
+          height: 6.184597969055176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.311765
+          - 43.5163169
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores: null
+        mean: null
+        verdict: null
+        largestDiscrepancy: null
+        judgeRounds: null
+  a25e8be7-8366-45ff-8260-854ac766f08c:
+    gersId: a25e8be7-8366-45ff-8260-854ac766f08c
+    nrhpRefs:
+    - '78001050'
+    status: held
+    publishable: false
+    held: true
+    heldReason: held pending review
+    heldRefs:
+    - '78001050'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: a25e8be7-8366-45ff-8260-854ac766f08c
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 78001050/candidate.gltf
+    modelPath: models/idaho/blaine/78001050/candidate.gltf
+    bytes: 137725
+    sha256: d2e01e927bdfdb570e6fd43ed544b294aeb689239b529e99495474a2942ef2c2
+    web:
+    - ref: '78001050'
+      name: Blaine County Courthouse
+      city: Hailey
+      county: Blaine
+      address: 1st and Croy Sts.
+      lon: -114.31273965
+      lat: 43.5190238625
+      gers: a25e8be7-8366-45ff-8260-854ac766f08c
+      eave: 9.2
+      total: 12.0
+    anchor:
+      lon: -114.31273965
+      lat: 43.5190238625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000000b04a67801945cc0b6ea84e16dc24540f88fe0a103945cc0899bae8273c245409eb70c9304945cc0a8fc10c072c245405d0d9aa704945cc0dde1c0f572c245400ef1b4a107945cc02095078e70c2454074d99e0f05945cc059ac3cdc69c24540e13c410702945cc0a5b3dd4e6cc24540cf728f5b02945cc0f8c5a52a6dc245400b04a67801945cc0b6ea84e16dc24540
+      bbox:
+      - -114.3129658
+      - 43.5188556
+      - -114.3125898
+      - 43.5191501
+    metadata:
+      nrhp:
+        ref: '78001050'
+        name: Blaine County Courthouse
+        resourceType: building
+        address: 1st and Croy Sts.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1978-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31259236599999
+        - 43.51893274300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001050.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001050.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001050
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a25e8be7-8366-45ff-8260-854ac766f08c
+          version: 2
+          score: 37.4
+          distM: 2.6
+          areaM2: 550.5
+          height: 10.380830764770508
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - dist 2.6m
+          centroid: &id024
+          - -114.3127727
+          - 43.5190065
+        topCandidates:
+        - gers: a25e8be7-8366-45ff-8260-854ac766f08c
+          version: 2
+          score: 37.4
+          distM: 2.6
+          areaM2: 550.5
+          height: 10.380830764770508
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 6642f66b-2daa-4286-94a1-501714e9cc2b
+          version: 2
+          score: 30.9
+          distM: 9.1
+          areaM2: 1236.6
+          height: 4.833385944366455
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.1m
+          centroid:
+          - -114.3122789
+          - 43.5190303
+        - gers: e00e1171-73fa-4f00-9edb-eaecf0285eb2
+          version: 5
+          score: 0.0
+          distM: 439.1
+          areaM2: 201.0
+          height: 4.01239013671875
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3129747
+          - 43.5148805
+        - gers: c5d9de6f-1f20-4817-995a-de91340066b7
+          version: 5
+          score: 0.0
+          distM: 520.6
+          areaM2: 150.7
+          height: 3.307950496673584
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3161552
+          - 43.5149041
+        - gers: eafbaaf1-1e96-4705-bcee-8bfd0c9ccbf4
+          version: 5
+          score: 0.0
+          distM: 484.4
+          areaM2: 207.1
+          height: 4.019585132598877
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3152776
+          - 43.5149172
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores: null
+        mean: null
+        verdict: null
+        largestDiscrepancy: null
+        judgeRounds: null
+  5b9ab153-9e32-400b-b9c0-66823c95ca01:
+    gersId: 5b9ab153-9e32-400b-b9c0-66823c95ca01
+    nrhpRefs:
+    - '78001051'
+    status: held
+    publishable: false
+    held: true
+    heldReason: held pending review
+    heldRefs:
+    - '78001051'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 5b9ab153-9e32-400b-b9c0-66823c95ca01
+      version: 5
+    footprintProblem: unsure-match
+    modelFile: 78001051/candidate.gltf
+    modelPath: models/idaho/blaine/78001051/candidate.gltf
+    bytes: 47535
+    sha256: 14c16744a5ac948556233e98c596b0d2417f6a006e6e17776c248d14add81afb
+    web:
+    - ref: '78001051'
+      name: Pound, Homer, House
+      city: Hailey
+      county: Blaine
+      address: 314 2nd Ave., S.
+      lon: -114.31065956249999
+      lat: 43.518171975
+      gers: 5b9ab153-9e32-400b-b9c0-66823c95ca01
+      eave: 3.4
+      total: 6.2
+    anchor:
+      lon: -114.31065956249999
+      lat: 43.518171975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000051f4c0c7e0935cc09ef820ba56c24540a314be08e4935cc0e7b0564854c24540f72cbe57e3935cc04d68925852c24540b09701c2e2935cc035b0fac852c245407a11120ee2935cc0cbebd2d050c245407b174a81e0935cc0c45675fb51c24540e63dce34e1935cc09a5bc6f253c24540a50cc116e0935cc06ff085c954c2454051f4c0c7e0935cc09ef820ba56c24540
+      bbox:
+      - -114.3107931
+      - 43.5180913
+      - -114.3105523
+      - 43.5182717
+    metadata:
+      nrhp:
+        ref: '78001051'
+        name: Pound, Homer, House
+        resourceType: building
+        address: 314 2nd Ave., S.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1978-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31058698699997
+        - 43.51812023400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001051.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001051.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001051
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5b9ab153-9e32-400b-b9c0-66823c95ca01
+          version: 5
+          score: 39.7
+          distM: 0.3
+          areaM2: 197.2
+          height: 6.44780158996582
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - dist 0.3m
+          centroid: &id027
+          - -114.3106641
+          - 43.5181834
+        topCandidates:
+        - gers: 5b9ab153-9e32-400b-b9c0-66823c95ca01
+          version: 5
+          score: 39.7
+          distM: 0.3
+          areaM2: 197.2
+          height: 6.44780158996582
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: c2ee3ac3-7d9d-49f5-8acb-4f376af51705
+          version: 5
+          score: 36.9
+          distM: 3.1
+          areaM2: 157.8
+          height: 4.816506385803223
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.1m
+          centroid:
+          - -114.3104645
+          - 43.5181218
+        - gers: 5df4ce53-6fc6-4ca5-963b-0ed685335543
+          version: 2
+          score: 17.2
+          distM: 22.8
+          areaM2: 53.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -114.3102754
+          - 43.5181768
+        - gers: 53e1295a-45fe-40af-ab98-f07d8f35809b
+          version: 5
+          score: 16.8
+          distM: 23.2
+          areaM2: 261.0
+          height: 4.955328941345215
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.2m
+          centroid:
+          - -114.3107623
+          - 43.5183605
+        - gers: c526b50c-5654-42fa-a5a9-40fb9ccc80d9
+          version: 2
+          score: 13.7
+          distM: 26.3
+          areaM2: 13.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3105853
+          - 43.5183796
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores: null
+        mean: null
+        verdict: null
+        largestDiscrepancy: null
+        judgeRounds: null
+  unmatched-78003437:
+    gersId: null
+    nrhpRefs:
+    - '78003437'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78003437'
+      name: Fish Creek Dam
+      city: Carey
+      county: Blaine
+      address: NE of Carey
+      lon: -113.83046872299997
+      lat: 43.42274030800007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78003437'
+        name: Fish Creek Dam
+        resourceType: structure
+        address: NE of Carey
+        city: Carey
+        county: Blaine
+        state: IDAHO
+        certDate: 1978-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -113.83046872299997
+        - 43.42274030800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78003437.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78003437.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78003437
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-80001294:
+    gersId: null
+    nrhpRefs:
+    - '80001294'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80001294'
+      name: Proctor Mountain Ski Lift
+      city: Sun Valley
+      county: Blaine
+      address: Trail Creek
+      lon: -114.33594032199994
+      lat: 43.70630789200004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80001294'
+        name: Proctor Mountain Ski Lift
+        resourceType: object
+        address: Trail Creek
+        city: Sun Valley
+        county: Blaine
+        state: IDAHO
+        certDate: 1980-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.33594032199994
+        - 43.70630789200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001294.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001294.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001294
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 9e973a99-2498-411f-9fd6-d2061262d083
+          version: 2
+          score: 0.0
+          distM: 432.6
+          areaM2: 476.7
+          height: 5.501530170440674
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3400131
+          - 43.703629
+        - gers: 826fd714-83e8-4c82-8b52-e4db05b8c7b7
+          version: 2
+          score: 0.0
+          distM: 328.2
+          areaM2: 638.0
+          height: 5.6720290184021
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3397124
+          - 43.7047772
+        - gers: 054ada7d-c0b6-4130-ac67-aa36aec7732a
+          version: 2
+          score: 0.0
+          distM: 302.1
+          areaM2: 433.9
+          height: 5.31368350982666
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3395889
+          - 43.7052879
+        - gers: 728de34c-ff04-4a8f-8ffa-6a2693410575
+          version: 2
+          score: 0.0
+          distM: 281.7
+          areaM2: 554.3
+          height: 3.98822021484375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3395164
+          - 43.7057
+        - gers: 154e9630-23e9-4ea4-927d-fc00828e9632
+          version: 1
+          score: 0.0
+          distM: 310.8
+          areaM2: 10.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3321173
+          - 43.7058052
+      review: null
+  unmatched-82000320:
+    gersId: null
+    nrhpRefs:
+    - '82000320'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 3.2m score 36.8'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82000320'
+      name: Bald Mountain Hot Springs
+      city: Ketchum
+      county: Blaine
+      address: Main and 1st St.
+      lon: -114.36246458799997
+      lat: 43.67883188700006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82000320'
+        name: Bald Mountain Hot Springs
+        resourceType: building
+        address: Main and 1st St.
+        city: Ketchum
+        county: Blaine
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -114.36246458799997
+        - 43.67883188700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000320.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000320.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000320
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 5079a660-f657-4db6-832b-83c3e25ddd95
+          version: 2
+          score: 36.8
+          distM: 3.2
+          areaM2: 2440.7
+          height: 14.907936096191406
+          name: Limelight Hotel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.2m
+          centroid:
+          - -114.3628123
+          - 43.6790611
+        - gers: e2496f5a-cdd7-4cde-8f38-99b1383d50cf
+          version: 1
+          score: 20.5
+          distM: 19.5
+          areaM2: 26.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.5m
+          centroid:
+          - -114.3622109
+          - 43.6787323
+        - gers: 02f5b473-ec39-4a1b-8dcd-a21f02ce8cde
+          version: 4
+          score: 9.7
+          distM: 30.3
+          areaM2: 76.8
+          height: 4.41925048828125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3628015
+          - 43.6786322
+        - gers: 71d71602-617e-4451-ae1c-0064fbe23490
+          version: 2
+          score: 8.8
+          distM: 31.2
+          areaM2: 213.2
+          height: 4.5068206787109375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.361979
+          - 43.6787244
+        - gers: a20ced65-e50f-46eb-93e9-7d41e43def40
+          version: 1
+          score: 6.9
+          distM: 33.1
+          areaM2: 80.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3621183
+          - 43.6785967
+      review: null
+  a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca:
+    gersId: a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca
+    nrhpRefs:
+    - '82000321'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca
+      version: 3
+    footprintProblem: none
+    modelFile: 82000321/candidate.gltf
+    modelPath: models/idaho/blaine/82000321/candidate.gltf
+    bytes: 111378
+    sha256: 9f8fcd4c148e495e8e151859bbd6995ad8cd65419e64d50f70f20a06bc1b338b
+    web:
+    - ref: '82000321'
+      name: St. Charles of the Valley Catholic Church and Rectory
+      city: Hailey
+      county: Blaine
+      address: Pine and S. 1st Sts.
+      lon: -114.3126722
+      lat: 43.51748128333333
+      gers: a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca
+      eave: 5.6
+      total: 9.4
+    anchor:
+      lon: -114.3126722
+      lat: 43.51748128333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000214e716605945cc04124e8d43ac24540756671b504945cc04801fd1939c245407d94111700945cc010525cfa3cc245408237a45101945cc092c8e30e40c245401c2444f902945cc0107a36ab3ec24540c368b16f02945cc01ce670523dc24540214e716605945cc04124e8d43ac24540
+      bbox:
+      - -114.3128296
+      - 43.5173676
+      - -114.3125055
+      - 43.5175799
+    metadata:
+      nrhp:
+        ref: '82000321'
+        name: St. Charles of the Valley Catholic Church and Rectory
+        resourceType: building
+        address: Pine and S. 1st Sts.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -114.31248287499994
+        - 43.51721942900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000321.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000321.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000321
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca
+          version: 3
+          score: 29.7
+          distM: 26.4
+          areaM2: 227.0
+          height: 4.1700029373168945
+          name: Saint Charles Borromeo Catholic Church
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - name-sim 0.64 'Saint Charles Borromeo Catholic Church'
+          centroid: &id030
+          - -114.312656
+          - 43.5174717
+        topCandidates:
+        - gers: b1501637-27af-4e69-bbb5-7d594401b4fb
+          version: 3
+          score: 36.6
+          distM: 3.4
+          areaM2: 371.0
+          height: 5.245791435241699
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.4m
+          centroid:
+          - -114.3125326
+          - 43.5173034
+        - gers: a3e13bd1-bc17-4e23-a2cb-218ee6e8a6ca
+          version: 3
+          score: 29.7
+          distM: 26.4
+          areaM2: 227.0
+          height: 4.1700029373168945
+          name: Saint Charles Borromeo Catholic Church
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 4f84f964-8ea7-49a4-a43f-ab00100d729c
+          version: 3
+          score: 13.3
+          distM: 26.7
+          areaM2: 404.6
+          height: 6.136383533477783
+          name: CK's Real Food
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3130035
+          - 43.5170805
+        - gers: 3e0e394a-b9ee-42c8-bf3c-d01192360f07
+          version: 4
+          score: 5.3
+          distM: 34.7
+          areaM2: 206.5
+          height: 5.330022811889648
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3123486
+          - 43.5168357
+        - gers: 2f78765b-0ba8-4bfc-b654-290fb249da84
+          version: 2
+          score: 0.0
+          distM: 444.6
+          areaM2: 146.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3131604
+          - 43.5131545
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Height corrected to 9.4 m with crossed gables/pinnacles/louvered belfry and buttressed pointed
+          bays vs stage-3; tower now reads squat against the photo steeple and not all four bays are readable in rotation,
+          but no category regresses below bar.
+        judgeRounds: 1
+  unmatched-82002506:
+    gersId: null
+    nrhpRefs:
+    - '82002506'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82002506'
+      name: Bellevue Historic District
+      city: Bellevue
+      county: Blaine
+      address: Roughly bounded by U.S. 93, Cedar, 4th, and Oak Sts.
+      lon: -114.25903925277485
+      lat: 43.46400536663951
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82002506'
+        name: Bellevue Historic District
+        resourceType: district
+        address: Roughly bounded by U.S. 93, Cedar, 4th, and Oak Sts.
+        city: Bellevue
+        county: Blaine
+        state: IDAHO
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 23
+        point:
+        - -114.25903925277485
+        - 43.46400536663951
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002506.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002506.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002506
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e6f00eb3-d04f-41a7-9846-ecfed6906d44
+          version: 4
+          score: 69.5
+          distM: 0.5
+          areaM2: 128.9
+          height: 6.334918022155762
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.2589556
+          - 43.4640162
+        - gers: 7dfdec63-e790-4afc-8dc3-413f922eac0a
+          version: 4
+          score: 57.4
+          distM: 12.6
+          areaM2: 129.7
+          height: 5.363475799560547
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.2588941
+          - 43.4638762
+        - gers: 99561c93-c10b-4e85-b2ae-910af9d06a92
+          version: 4
+          score: 46.6
+          distM: 23.4
+          areaM2: 30.4
+          height: 5.476445198059082
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.2587494
+          - 43.4640958
+        - gers: 622a14c5-fd71-4037-92eb-0b0686a27336
+          version: 4
+          score: 41.2
+          distM: 28.8
+          areaM2: 116.4
+          height: 5.611320495605469
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.2588443
+          - 43.463737
+        - gers: fa58c00c-01f1-4f20-b22b-d4b569838662
+          version: 4
+          score: 40.9
+          distM: 29.1
+          areaM2: 82.1
+          height: 5.040036678314209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -114.2587013
+          - 43.4638003
+      review: null
+  7562de63-97e3-4651-a48a-134747b7d9ed:
+    gersId: 7562de63-97e3-4651-a48a-134747b7d9ed
+    nrhpRefs:
+    - '83000279'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 7562de63-97e3-4651-a48a-134747b7d9ed
+      version: 1
+    footprintProblem: too-big
+    modelFile: 83000279/candidate.gltf
+    modelPath: models/idaho/blaine/83000279/candidate.gltf
+    bytes: 163158
+    sha256: 62dc88fbd4af1e7877b2c4ba29d1e6782d678d30a3dab62fa96f31909d64025b
+    web:
+    - ref: '83000279'
+      name: Fox, J. C., Building
+      city: Hailey
+      county: Blaine
+      address: S. Main St.
+      lon: -114.31510698333334
+      lat: 43.5187842
+      gers: 7562de63-97e3-4651-a48a-134747b7d9ed
+      eave: 7.6
+      total: 8.3
+    anchor:
+      lon: -114.31510698333334
+      lat: 43.5187842
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000002085460b2b945cc0628acd226fc2454023d74d292f945cc022a7afe76bc245400d45cbcb2b945cc0c1470e2263c245401a3b3cdf2a945cc01b1d46f762c2454098dbbddc27945cc0ea78cc4065c245409e84888a27945cc01ffc1fbb66c245402085460b2b945cc0628acd226fc24540
+      bbox:
+      - -114.3153785
+      - 43.5186452
+      - -114.3149134
+      - 43.5190166
+    metadata:
+      nrhp:
+        ref: '83000279'
+        name: Fox, J. C., Building
+        resourceType: building
+        address: S. Main St.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1983-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31513809799998
+        - 43.51872246600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000279.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000279.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000279
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7562de63-97e3-4651-a48a-134747b7d9ed
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 856.8
+          height: null
+          name: null
+          sources: &id031
+          - OpenStreetMap
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id033
+          - -114.3151387
+          - 43.5188245
+        topCandidates:
+        - gers: 7562de63-97e3-4651-a48a-134747b7d9ed
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 856.8
+          height: null
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 4f84f964-8ea7-49a4-a43f-ab00100d729c
+          version: 3
+          score: 15.0
+          distM: 239.5
+          areaM2: 404.6
+          height: 6.136383533477783
+          name: CK's Real Food
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -114.3130035
+          - 43.5170805
+        - gers: 07fa061c-97d6-4653-9b22-89d3a43351b6
+          version: 1
+          score: 11.8
+          distM: 28.2
+          areaM2: 234.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3152949
+          - 43.5189975
+        - gers: 1e005ab2-d906-4fbc-aedf-66878c9317cd
+          version: 1
+          score: 2.8
+          distM: 37.2
+          areaM2: 340.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3154036
+          - 43.5190485
+        - gers: a445e338-759b-4b6b-9c6b-c797675f3c60
+          version: 2
+          score: 1.0
+          distM: 39.0
+          areaM2: 263.1
+          height: 6.094710826873779
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3148489
+          - 43.5183873
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Piers, Chicago windows/transoms, recessed entries, seated awning and geometric cornice blocks
+          now read vs stage-3 with no regression; only part of the four-bay symmetry is legible in any single rotation.
+        judgeRounds: 1
+  0d89ef17-a90f-4f52-b90e-b0533207bfd1:
+    gersId: 0d89ef17-a90f-4f52-b90e-b0533207bfd1
+    nrhpRefs:
+    - '83000280'
+    status: held
+    publishable: false
+    held: true
+    heldReason: held pending review
+    heldRefs:
+    - '83000280'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 0d89ef17-a90f-4f52-b90e-b0533207bfd1
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 83000280/candidate.gltf
+    modelPath: models/idaho/blaine/83000280/candidate.gltf
+    bytes: 85068
+    sha256: ed3beab79659748c6070c442628044102c0154c564fc4bef14d5b2ba6c6b7843
+    web:
+    - ref: '83000280'
+      name: Greenhow and Rumsey Store Building
+      city: Ketchum
+      county: Blaine
+      address: Main Ave.
+      lon: -114.36392105
+      lat: 43.68002965
+      gers: 0d89ef17-a90f-4f52-b90e-b0533207bfd1
+      eave: 5.6
+      total: 6.4
+    anchor:
+      lon: -114.36392105
+      lat: 43.68002965
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000068f3ee7e4b975cc02695df5806d74540ede3b21b47975cc0653e7b890cd745401671958249975cc08d3bef1010d7454008cbd8d04d975cc0cb0f5ce509d7454068f3ee7e4b975cc02695df5806d74540
+      bbox:
+      - -114.3641245
+      - 43.6798812
+      - -114.3637151
+      - 43.6801778
+    metadata:
+      nrhp:
+        ref: '83000280'
+        name: Greenhow and Rumsey Store Building
+        resourceType: building
+        address: Main Ave.
+        city: Ketchum
+        county: Blaine
+        state: IDAHO
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.36390249699997
+        - 43.67999054100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000280.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000280.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000280
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0d89ef17-a90f-4f52-b90e-b0533207bfd1
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 496.8
+          height: null
+          name: null
+          sources: &id034
+          - OpenStreetMap
+          evidence: &id035
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id036
+          - -114.3639206
+          - 43.6800298
+        topCandidates:
+        - gers: 0d89ef17-a90f-4f52-b90e-b0533207bfd1
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 496.8
+          height: null
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: aaa5b22b-586a-425c-b58f-5349446cfb51
+          version: 1
+          score: 27.5
+          distM: 12.5
+          areaM2: 478.3
+          height: null
+          name: Whiskey Jacques
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -114.3640638
+          - 43.6801353
+        - gers: 602bf62f-fa7d-48a2-ac83-c6960ce3cb93
+          version: 1
+          score: 17.1
+          distM: 22.9
+          areaM2: 468.6
+          height: 4.233880519866943
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -114.36361
+          - 43.6798132
+        - gers: b3728b60-99ae-4e30-8b8d-ec91bbe2c92f
+          version: 1
+          score: 4.8
+          distM: 35.2
+          areaM2: 404.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3645187
+          - 43.6801413
+        - gers: 265a90da-18d4-46db-b25d-cc87464bccf0
+          version: 2
+          score: 0.1
+          distM: 39.9
+          areaM2: 165.2
+          height: null
+          name: NourishMe
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3634299
+          - 43.6797539
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores: null
+        mean: null
+        verdict: null
+        largestDiscrepancy: null
+        judgeRounds: null
+  452e0c7d-6146-4055-b9c2-69176414402f:
+    gersId: 452e0c7d-6146-4055-b9c2-69176414402f
+    nrhpRefs:
+    - '83000281'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: 452e0c7d-6146-4055-b9c2-69176414402f
+      version: 1
+    footprintProblem: none
+    modelFile: 83000281/candidate.gltf
+    modelPath: models/idaho/blaine/83000281/candidate.gltf
+    bytes: 208054
+    sha256: 7dc29e8e4510c1aecf685c1ae686f243eca4e29355a97e458934dfec4f55f561
+    web:
+    - ref: '83000281'
+      name: Watt, W. H., Building
+      city: Hailey
+      county: Blaine
+      address: 120 N. Main St.
+      lon: -114.315734275
+      lat: 43.520568125
+      gers: 452e0c7d-6146-4055-b9c2-69176414402f
+      eave: 7.8
+      total: 11.2
+    anchor:
+      lon: -114.315734275
+      lat: 43.520568125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c291f6f532945cc082604491a4c245405b44149337945cc090be49d3a0c2454019cb4f0537945cc0553607639fc24540b7b8c66732945cc0b2182b20a3c24540c291f6f532945cc082604491a4c24540
+      bbox:
+      - -114.315892
+      - 43.5204891
+      - -114.3155765
+      - 43.5206472
+    metadata:
+      nrhp:
+        ref: '83000281'
+        name: Watt, W. H., Building
+        resourceType: building
+        address: 120 N. Main St.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1983-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31548688499998
+        - 43.52062147600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000281.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000281.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000281
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 452e0c7d-6146-4055-b9c2-69176414402f
+          version: 1
+          score: 32.5
+          distM: 7.5
+          areaM2: 144.9
+          height: 4.855707168579102
+          name: null
+          sources: &id037
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 7.5m
+          centroid: &id039
+          - -114.3157342
+          - 43.5205681
+        topCandidates:
+        - gers: ce57677f-8cc6-4376-9d6f-d5bb5749875e
+          version: 3
+          score: 37.2
+          distM: 2.8
+          areaM2: 2298.8
+          height: 5.939096450805664
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.8m
+          centroid:
+          - -114.3154151
+          - 43.5202237
+        - gers: 452e0c7d-6146-4055-b9c2-69176414402f
+          version: 1
+          score: 32.5
+          distM: 7.5
+          areaM2: 144.9
+          height: 4.855707168579102
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: 8fd1cbfb-a4a5-4d9d-8c75-f5b1c12c02f2
+          version: 3
+          score: 26.9
+          distM: 13.1
+          areaM2: 1801.2
+          height: 8.054567337036133
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.1m
+          centroid:
+          - -114.3150405
+          - 43.5205978
+        - gers: f181952b-2560-4959-a64d-1b3da39417ee
+          version: 3
+          score: 3.1
+          distM: 36.9
+          areaM2: 1060.8
+          height: 4.752880573272705
+          name: Sun Valley Brewery
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3159384
+          - 43.5210325
+        - gers: 4230faf8-83bf-4e8d-bdd2-1aad756fcd7a
+          version: 1
+          score: 0.0
+          distM: 514.4
+          areaM2: 37.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3122006
+          - 43.5166017
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Three-bay segmental-arch front, Queen Anne upper lights, gable light and two-story balcony porch
+          now read, rear windows seated with no floating regression vs stage-3; side/rear sash remain sparse.
+        judgeRounds: 1
+  ff9143d7-63fb-492a-93db-2d059f7845d8:
+    gersId: ff9143d7-63fb-492a-93db-2d059f7845d8
+    nrhpRefs:
+    - '85002160'
+    status: held
+    publishable: false
+    held: true
+    heldReason: held pending review
+    heldRefs:
+    - '85002160'
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture:
+    - gersId: ff9143d7-63fb-492a-93db-2d059f7845d8
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 85002160/candidate.gltf
+    modelPath: models/idaho/blaine/85002160/candidate.gltf
+    bytes: 86745
+    sha256: 67fe17465d64bc88336b8d4e125431cef627a78a56ab38d9e3f2a332a5121373
+    web:
+    - ref: '85002160'
+      name: Werthheimer Building
+      city: Hailey
+      county: Blaine
+      address: 101 S. Main St.
+      lon: -114.315588925
+      lat: 43.5193502
+      gers: ff9143d7-63fb-492a-93db-2d059f7845d8
+      eave: 5.0
+      total: 5.7
+    anchor:
+      lon: -114.315588925
+      lat: 43.5193502
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000015e63dce34945cc0c97eccbd76c24540facacd812f945cc09d91521a7bc24540cf5f8d5830945cc037363b527dc24540f6c9f6c635945cc0f8109e1a79c2454015e63dce34945cc0c97eccbd76c24540
+      bbox:
+      - -114.3157823
+      - 43.5192487
+      - -114.3153996
+      - 43.5194495
+    metadata:
+      nrhp:
+        ref: '85002160'
+        name: Werthheimer Building
+        resourceType: building
+        address: 101 S. Main St.
+        city: Hailey
+        county: Blaine
+        state: IDAHO
+        certDate: 1985-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -114.31547696599995
+        - 43.519450738000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002160.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002160.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002160
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ff9143d7-63fb-492a-93db-2d059f7845d8
+          version: 1
+          score: 38.9
+          distM: 1.1
+          areaM2: 268.8
+          height: null
+          name: null
+          sources: &id040
+          - OpenStreetMap
+          evidence: &id041
+          - dist 1.1m
+          centroid: &id042
+          - -114.3155912
+          - 43.5193494
+        topCandidates:
+        - gers: ff9143d7-63fb-492a-93db-2d059f7845d8
+          version: 1
+          score: 38.9
+          distM: 1.1
+          areaM2: 268.8
+          height: null
+          name: null
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: 455d0578-74fb-48f1-b777-b67c9a14e21f
+          version: 1
+          score: 30.3
+          distM: 9.7
+          areaM2: 538.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.7m
+          centroid:
+          - -114.3155095
+          - 43.519244
+        - gers: d338cfe4-7c81-4908-b1b2-09cb90fcc937
+          version: 1
+          score: 12.3
+          distM: 27.7
+          areaM2: 315.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -114.3154471
+          - 43.519129
+        - gers: c10777e7-2df3-478d-aa06-56ded25f923c
+          version: 2
+          score: 8.5
+          distM: 31.5
+          areaM2: 2109.4
+          height: 5.595372676849365
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3161897
+          - 43.5199366
+        - gers: f1bdae8c-0316-4b0c-92e8-6e5507212a47
+          version: 2
+          score: 6.0
+          distM: 34.0
+          areaM2: 597.9
+          height: 5.02672004699707
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3148922
+          - 43.5195269
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores: null
+        mean: null
+        verdict: null
+        largestDiscrepancy: null
+        judgeRounds: null
+  unmatched-97000757:
+    gersId: null
+    nrhpRefs:
+    - '97000757'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000757'
+      name: Gimlet Pegram Truss Railroad Bridge
+      city: Ketchum
+      county: Blaine
+      address: Over the Big Wood R. 0.5 mi. S of jct. of US 93 and E. Fork Wood River Rd.
+      lon: -114.34618385499999
+      lat: 43.59787122900008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000757'
+        name: Gimlet Pegram Truss Railroad Bridge
+        resourceType: structure
+        address: Over the Big Wood R. 0.5 mi. S of jct. of US 93 and E. Fork Wood River Rd.
+        city: Ketchum
+        county: Blaine
+        state: IDAHO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.34618385499999
+        - 43.59787122900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000757.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000757.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000757
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 9a53c9f9-4b66-406b-894d-3dee9bb48ba3
+          version: 2
+          score: 0.0
+          distM: 498.3
+          areaM2: 900.8
+          height: 4.7578325271606445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3494558
+          - 43.5937764
+        - gers: 5dff5986-aa26-40c1-8bac-a026d48dd9dd
+          version: 4
+          score: 0.0
+          distM: 419.5
+          areaM2: 69.7
+          height: 4.469168663024902
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3460829
+          - 43.594019
+        - gers: 8f666793-c727-4472-b6bc-2b2031500233
+          version: 4
+          score: 0.0
+          distM: 421.0
+          areaM2: 267.6
+          height: 5.204569339752197
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3455823
+          - 43.5940225
+        - gers: b72e0909-4d75-4dba-98fd-c6f0928da553
+          version: 4
+          score: 0.0
+          distM: 421.7
+          areaM2: 206.1
+          height: 3.487510919570923
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3467709
+          - 43.5940278
+        - gers: 24d094b6-7646-463f-99e1-dfbe18a831b3
+          version: 4
+          score: 0.0
+          distM: 415.7
+          areaM2: 50.1
+          height: 3.2633988857269287
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3459457
+          - 43.5940592
+      review: null
+  unmatched-97000762:
+    gersId: null
+    nrhpRefs:
+    - '97000762'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Blaine
+    countySlug: blaine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000762'
+      name: Cold Springs Pegram Truss Railroad Bridge
+      city: Ketchum
+      county: Blaine
+      address: Over the Big Wood R.  0.5 mi. S of jct. of US 93 abd ID 367
+      lon: -114.34941412099994
+      lat: 43.654039709000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000762'
+        name: Cold Springs Pegram Truss Railroad Bridge
+        resourceType: structure
+        address: Over the Big Wood R.  0.5 mi. S of jct. of US 93 abd ID 367
+        city: Ketchum
+        county: Blaine
+        state: IDAHO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -114.34941412099994
+        - 43.654039709000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000762.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000762.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000762
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: c35e0279-0ce0-49f3-b11f-74c1deb2c179
+          version: 4
+          score: 0.0
+          distM: 448.6
+          areaM2: 109.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.347879
+          - 43.6500636
+        - gers: a9bdbb1e-c128-4812-9944-564b87337292
+          version: 4
+          score: 0.0
+          distM: 436.9
+          areaM2: 201.0
+          height: 3.8124802112579346
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.348435
+          - 43.6500734
+        - gers: 759b5fb4-ca7e-4593-89a6-99b3120540cb
+          version: 4
+          score: 0.0
+          distM: 441.3
+          areaM2: 94.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3481302
+          - 43.6500691
+        - gers: b71ed7af-db61-4166-8957-4f88a62d1b39
+          version: 4
+          score: 0.0
+          distM: 444.5
+          areaM2: 106.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3480019
+          - 43.6500798
+        - gers: 66d5703a-2f96-4c73-b61e-1978caca297b
+          version: 4
+          score: 0.0
+          distM: 439.1
+          areaM2: 133.7
+          height: 3.74704909324646
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -114.3482727
+          - 43.6500733
+      review: null

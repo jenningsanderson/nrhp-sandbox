@@ -1,0 +1,456 @@
+schema: nrhp-county-index/v1
+state: idaho
+county: Butte
+countySlug: butte
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=IDAHO, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -113.606079
+- 43.437874
+- -112.993424
+- 43.643933
+counts:
+  entries: 4
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  957590a5-c1da-4435-b015-57b07efa2d5a:
+    gersId: 957590a5-c1da-4435-b015-57b07efa2d5a
+    nrhpRefs:
+    - '01001303'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Butte
+    countySlug: butte
+    alsoInCounties: []
+    overture:
+    - gersId: 957590a5-c1da-4435-b015-57b07efa2d5a
+      version: 2
+    footprintProblem: none
+    modelFile: 01001303/candidate.gltf
+    modelPath: models/idaho/butte/01001303/candidate.gltf
+    bytes: 200811
+    sha256: b32f992cb078082539162aa8e713ed30ce01f5babb8d95307d3406d083a6ca1a
+    web:
+    - ref: '01001303'
+      name: Arco Baptist Community Church
+      city: Arco
+      county: Butte
+      address: 402 W. Grand Ave.
+      lon: -113.3046603
+      lat: 43.634031263
+      gers: 957590a5-c1da-4435-b015-57b07efa2d5a
+      eave: 7.0
+      total: 10.5
+    anchor:
+      lon: -113.3046603
+      lat: 43.634031263
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000007f445db57c535cc074d190f128d14540fbbb2d477e535cc0cc3e34982bd1454024bfd94180535cc0eb77bc2429d145400575801681535cc0c1c4c48b2ad14540229c604983535cc00921d6d127d1454029f2da5b80535cc0241928df22d14540f54311f77d535cc0e11d2ad725d1454090c01f7e7e535cc004ac55bb26d145407f445db57c535cc074d190f128d14540
+      bbox:
+      - -113.3048881
+      - 43.6338767
+      - -113.3044866
+      - 43.6341429
+    metadata:
+      nrhp:
+        ref: '01001303'
+        name: Arco Baptist Community Church
+        resourceType: building
+        address: 402 W. Grand Ave.
+        city: Arco
+        county: Butte
+        state: IDAHO
+        certDate: 2001-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -113.30470901099994
+        - 43.63393267300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001303.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001303.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001303
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 957590a5-c1da-4435-b015-57b07efa2d5a
+          version: 2
+          score: 112.6
+          distM: 0.0
+          areaM2: 468.8
+          height: 5.220472812652588
+          name: Baptist Community Church
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.91 'Baptist Community Church'
+          centroid: &id003
+          - -113.3046861
+          - 43.6340166
+        topCandidates:
+        - gers: 957590a5-c1da-4435-b015-57b07efa2d5a
+          version: 2
+          score: 112.6
+          distM: 0.0
+          areaM2: 468.8
+          height: 5.220472812652588
+          name: Baptist Community Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 572be0ca-9e8e-4585-8c63-a9716aba2a9d
+          version: 1
+          score: 14.4
+          distM: 223.7
+          areaM2: 249.8
+          height: null
+          name: Butte County Courthouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Butte County Courthouse'
+          centroid:
+          - -113.3026298
+          - 43.6353486
+        - gers: bbc1f3dc-b7be-40ef-a85a-175b8d34b1a5
+          version: 4
+          score: 10.7
+          distM: 29.3
+          areaM2: 264.6
+          height: 3.190178394317627
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -113.3051014
+          - 43.6338011
+        - gers: e3516d59-8cb2-43a7-8ee9-67ad42f8ec8c
+          version: 4
+          score: 0.0
+          distM: 475.2
+          areaM2: 158.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -113.3070395
+          - 43.6299197
+        - gers: 41e308f3-14d1-4ac4-b653-c5655d1c608c
+          version: 4
+          score: 0.0
+          distM: 460.4
+          areaM2: 73.0
+          height: 3.2736899852752686
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -113.3065848
+          - 43.6299491
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Intersecting gabled roofs still read partly pyramidal in isometric and central tower is dormer-like
+          against sanctuary mass
+        judgeRounds: 2
+  unmatched-100006698:
+    gersId: null
+    nrhpRefs:
+    - '100006698'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Butte
+    countySlug: butte
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100006698'
+      name: Craters of the Moon National Monument Mission 66 Historic District
+      city: Arco
+      county: Butte
+      address: 18 miles west of Arco on US 20/26/93
+      lon: -113.55177909979774
+      lat: 43.44787365987765
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100006698'
+        name: Craters of the Moon National Monument Mission 66 Historic District
+        resourceType: district
+        address: 18 miles west of Arco on US 20/26/93
+        city: Arco
+        county: Butte
+        state: IDAHO
+        certDate: 2022-03-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 10
+        point:
+        - -113.55177909979774
+        - 43.44787365987765
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006698.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006698.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006698
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  23edab1b-7ebe-4f4f-8b51-e7e5438d7bb9:
+    gersId: 23edab1b-7ebe-4f4f-8b51-e7e5438d7bb9
+    nrhpRefs:
+    - '66000307'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '66000307'
+    county: Butte
+    countySlug: butte
+    alsoInCounties: []
+    overture:
+    - gersId: 23edab1b-7ebe-4f4f-8b51-e7e5438d7bb9
+      version: 4
+    footprintProblem: none
+    modelFile: 66000307/candidate.gltf
+    modelPath: models/idaho/butte/66000307/candidate.gltf
+    bytes: 169669
+    sha256: 8511ef9c95f3794b2b9d36c511665d66852602bd8a6b93be23b27be4e6246238
+    web:
+    - ref: '66000307'
+      name: Experimental Breeder Reactor No. 1
+      city: Arco
+      county: Butte
+      address: National Reactor Testing Station
+      lon: -113.006492023
+      lat: 43.511349115
+      gers: 23edab1b-7ebe-4f4f-8b51-e7e5438d7bb9
+      eave: 7.5
+      total: 8.3
+    anchor:
+      lon: -113.006492023
+      lat: 43.511349115
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000e0000004eaeced666405cc0b9a981e673c145405ff9e24169405cc0b819130775c14540e3af24d467405cc0082ea0617bc145407780cc7369405cc0144ceb257cc145401610ff556c405cc0ef9de2827dc145405ce49eae6e405cc0cbd2f31373c1454051e3946f6c405cc0011a000572c14540bc2022356d405cc0804754a86ec145403ae6e1a96c405cc068a961646ec145408d2cf41c6c405cc0510b6f206ec145408e2f90566b405cc025dc758071c145409c7928c066405cc0eb6dd85b6fc145405b8d36d865405cc0bf243a7073c145404eaeced666405cc0b9a981e673c14540
+      bbox:
+      - -113.0067555
+      - 43.5111733
+      - -113.0062161
+      - 43.5116428
+    metadata:
+      nrhp:
+        ref: '66000307'
+        name: Experimental Breeder Reactor No. 1
+        resourceType: building
+        address: National Reactor Testing Station
+        city: Arco
+        county: Butte
+        state: IDAHO
+        certDate: 1966-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -113.00642396229436
+        - 43.51141480345813
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000307.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000307.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000307
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 23edab1b-7ebe-4f4f-8b51-e7e5438d7bb9
+          version: 4
+          score: 143.0
+          distM: 0.0
+          areaM2: 1188.2
+          height: 5.584922790527344
+          name: Experimental Breeder Reactor I
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.92 'Experimental Breeder Reactor I'
+          centroid: &id006
+          - -113.0065073
+          - 43.5114056
+        topCandidates:
+        - gers: 23edab1b-7ebe-4f4f-8b51-e7e5438d7bb9
+          version: 4
+          score: 143.0
+          distM: 0.0
+          areaM2: 1188.2
+          height: 5.584922790527344
+          name: Experimental Breeder Reactor I
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f1106766-a5ee-42ca-bc74-c2b3b7dd37ac
+          version: 1
+          score: 14.2
+          distM: 40.1
+          areaM2: 24.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.47 of footprint
+          centroid:
+          - -113.0060037
+          - 43.5116631
+        - gers: 53e09dfc-867d-4eb9-ab7a-931bd691c251
+          version: 2
+          score: 0.0
+          distM: 59.5
+          areaM2: 37.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -113.0056795
+          - 43.5116305
+        - gers: a7842d0c-4ad9-44df-8bbb-f1fcabbe7314
+          version: 2
+          score: 0.0
+          distM: 113.5
+          areaM2: 16.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -113.0050471
+          - 43.5117341
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.0
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Parapet coping and door surrounds added honestly, but entrance/reactor-hall identity features
+          absent and fenestration unevidenced beyond distant photo of buff-brick sprawl
+        judgeRounds: 3
+  unmatched-74000735:
+    gersId: null
+    nrhpRefs:
+    - '74000735'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Butte
+    countySlug: butte
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74000735'
+      name: Goodale's Cutoff
+      city: Arco
+      county: Butte
+      address: S of Arco off U.S. 20
+      lon: -113.59307852533333
+      lat: 43.469065955666736
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74000735'
+        name: Goodale's Cutoff
+        resourceType: site
+        address: S of Arco off U.S. 20
+        city: Arco
+        county: Butte
+        state: IDAHO
+        certDate: 1974-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -113.59307852533333
+        - 43.469065955666736
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000735.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000735.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000735
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
