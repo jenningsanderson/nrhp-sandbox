@@ -1,0 +1,3025 @@
+schema: nrhp-county-index/v1
+state: alaska
+county: Juneau
+countySlug: juneau
+overtureRelease: 2026-12-16.0
+censusSource: NPS GIS 2026-12-30
+boundsEnvelopePlus1km:
+- -134.9720073455336
+- 58.26611031499518
+- -133.92379002643113
+- 58.554708595004946
+counts:
+  entries: 22
+  finished: 4
+  held: 8
+  queued: 0
+  unmatched: 10
+  publishableRefs: 4
+models:
+  2a11e266-eb24-4c74-aa7b-24ee42502b92:
+    gersId: 2a11e266-eb24-4c74-aa7b-24ee42502b92
+    nrhpRefs:
+    - '00000144'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-small'
+    footprintProblem: too-small
+    heldRefs:
+    - '00000144'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 00000144/candidate.gltf
+    modelPath: models/alaska/juneau/00000144/candidate.gltf
+    bytes: 236784
+    sha256: c58a826a553d219b7c005c57277406eac7b5e401cdaf2f7041f4018e599c1058
+    web:
+    - ref: '00000144'
+      name: MacKinnon Apartments
+      city: Juneau
+      county: Juneau
+      address: 236 Third St.
+      lon: -134.40617325
+      lat: 58.30263975
+      gers: 2a11e266-eb24-4c74-aa7b-24ee42502b92
+      eave: 9.6
+      total: 10.3
+    anchor:
+      lon: -134.40617325
+      lat: 58.30263975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000089a18b3cffcc60c0e9e1ba18b9264d405e031198fdcc60c046de8321bc264d401baf8a81ffcc60c050d6b9b3c0264d40474d052601cd60c0f2d9f0aabd264d4089a18b3cffcc60c0e9e1ba18b9264d40
+      bbox:
+      - -134.4063902
+      - 58.3025237
+      - -134.4059563
+      - 58.3027558
+    overture:
+    - gersId: 2a11e266-eb24-4c74-aa7b-24ee42502b92
+      version: 3
+    metadata:
+      nrhp:
+        ref: '00000144'
+        name: MacKinnon Apartments
+        resourceType: building
+        address: 236 Third St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 2000-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.40632328799995
+        - 58.30248239400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000144.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000144.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000144
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: assumptive nearest pair, size/height convergence, flagged
+        chosen:
+          gers: 2a11e266-eb24-4c74-aa7b-24ee42502b92
+          score: 29.6
+          distM: 10.4
+          areaM2: 323.6
+          height: 7.780447006225586
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 10.4m
+          centroid: &id003
+          - -134.4061732
+          - 58.3026397
+        topCandidates:
+        - gers: 4cab7b7e-6678-43e0-829d-387213403278
+          score: 30.5
+          distM: 9.5
+          areaM2: 234.5
+          height: 5.416938304901123
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.5m
+          centroid:
+          - -134.4066205
+          - 58.3023831
+        - gers: 2a11e266-eb24-4c74-aa7b-24ee42502b92
+          score: 29.6
+          distM: 10.4
+          areaM2: 323.6
+          height: 7.780447006225586
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d1d70ba5-b10e-4b67-b35c-5d72e4c8dc1a
+          score: 23.6
+          distM: 16.4
+          areaM2: 871.8
+          height: 4.388283729553223
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.4m
+          centroid:
+          - -134.4062341
+          - 58.3021406
+        - gers: e60c4134-69a0-487f-95e9-eec92a219d51
+          score: 15.6
+          distM: 24.4
+          areaM2: 214.2
+          height: 4.621879577636719
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.4m
+          centroid:
+          - -134.4064813
+          - 58.302768
+        - gers: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+          score: 11.5
+          distM: 28.5
+          areaM2: 854.2
+          height: 7.58315896987915
+          name: Holy Trinity Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4070205
+          - 58.3026493
+        note: 'Two candidates at 9.5m (235m2 L-shape, h5.4) and 10.4m (324m2 rectangle 20.8x15.8m, h7.78).
+          Chosen 2a11e266: width 15.8m = documented 50ft, rectangular plan and taller height fit the 3-story
+          block; L-shape rejected as neighboring fragment. Footprint shorter than documented 100ft length,
+          footprintProblem=too-small, identity assumptive.'
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: footprint length/identity uncertainty, then over-scaled quoins.
+        judgeRounds: 2
+  unmatched-02001407:
+    gersId: null
+    nrhpRefs:
+    - '02001407'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001407'
+      name: Sentinel Island Light Station
+      city: Juneau
+      county: Juneau
+      address: Sentinel Island
+      lon: -134.92195057299995
+      lat: 58.54566209600006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '02001407'
+        name: Sentinel Island Light Station
+        resourceType: district
+        address: Sentinel Island
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 2002-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -134.92195057299995
+        - 58.54566209600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001407.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001407.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001407
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f2e106ac-0412-4461-9a1d-1c239123a759
+          score: 0.0
+          distM: 111.9
+          areaM2: 9.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.9235631
+          - 58.5462431
+        - gers: ca978434-8201-494e-8115-5004f01fc6a4
+          score: 0.0
+          distM: 96.3
+          areaM2: 51.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.9232781
+          - 58.5462593
+      review: null
+  unmatched-03000529:
+    gersId: null
+    nrhpRefs:
+    - 03000529
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 03000529
+      name: Point Retreat Light Station
+      city: Juneau
+      county: Juneau
+      address: On Mansfield Peninsula at N. end of Admiralty Island near Jct. of Lynn Canal and Stephens
+        Passage
+      lon: -134.95489382499994
+      lat: 58.411085986000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: 03000529
+        name: Point Retreat Light Station
+        resourceType: district
+        address: On Mansfield Peninsula at N. end of Admiralty Island near Jct. of Lynn Canal and Stephens
+          Passage
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 2003-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -134.95489382499994
+        - 58.411085986000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000529.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000529.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000529
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: b89afa90-a649-47b4-902e-d03cba2508b6
+          score: 25.5
+          distM: 35.1
+          areaM2: 17.4
+          height: 15.0
+          name: Point Retreat Light
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.83 'Point Retreat Light'
+          centroid:
+          - -134.9550213
+          - 58.4114158
+        - gers: ba75f145-9a87-4e5b-b0d6-7abb18637164
+          score: 24.8
+          distM: 15.2
+          areaM2: 48.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.2m
+          centroid:
+          - -134.9549342
+          - 58.4112497
+        - gers: 7959c4b1-0248-49a6-9a42-744907f0a540
+          score: 22.5
+          distM: 17.5
+          areaM2: 119.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.5m
+          centroid:
+          - -134.954831
+          - 58.4108752
+        - gers: 9504cb49-f134-4a65-87e5-938fb2a40699
+          score: 7.5
+          distM: 32.5
+          areaM2: 85.6
+          height: 5.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.9550405
+          - 58.4114186
+        - gers: a55d5d50-1d34-4401-8ae5-73f3f8842e1f
+          score: 7.0
+          distM: 33.0
+          areaM2: 83.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.9544922
+          - 58.4108154
+      review: null
+  4f64581e-871a-4feb-a113-4764f1f78246:
+    gersId: 4f64581e-871a-4feb-a113-4764f1f78246
+    nrhpRefs:
+    - '06000463'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-small'
+    footprintProblem: too-small
+    heldRefs:
+    - '06000463'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 06000463/candidate.gltf
+    modelPath: models/alaska/juneau/06000463/candidate.gltf
+    bytes: 83528
+    sha256: 137d9626afebb9bab6d9978e7b706f7dee8571fb4c6e6f5ba2c9a481a50ed594
+    web:
+    - ref: '06000463'
+      name: Juneau Memorial Library
+      city: Juneau
+      county: Juneau
+      address: 114 W. Fourth St.
+      lon: -134.41298383333333
+      lat: 58.30321216666667
+      gers: 4f64581e-871a-4feb-a113-4764f1f78246
+      eave: 4.6
+      total: 6.6
+    anchor:
+      lon: -134.41298383333333
+      lat: 58.30321216666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ccd1e3f736cd60c0f4c308e1d1264d405ab741ed37cd60c0a19dd32cd0264d40f5f1d07737cd60c025b03907cf264d401955867137cd60c0f52b9d0fcf264d404966f50e37cd60c08ba9f413ce264d40a33ec91d36cd60c03cd862b7cf264d40ccd1e3f736cd60c0f4c308e1d1264d40
+      bbox:
+      - -134.413077
+      - 58.303164
+      - -134.412856
+      - 58.30328
+    overture:
+    - gersId: 4f64581e-871a-4feb-a113-4764f1f78246
+      version: 4
+    metadata:
+      nrhp:
+        ref: '06000463'
+        name: Juneau Memorial Library
+        resourceType: building
+        address: 114 W. Fourth St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 2006-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.41293063799998
+        - 58.303258381000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000463.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000463.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000463
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident point-in-footprint (score 90)
+        chosen:
+          gers: 4f64581e-871a-4feb-a113-4764f1f78246
+          score: 90.0
+          distM: 0.0
+          areaM2: 84.1
+          height: 3.970372438430786
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -134.4129662
+          - 58.3032218
+        topCandidates:
+        - gers: 4f64581e-871a-4feb-a113-4764f1f78246
+          score: 90.0
+          distM: 0.0
+          areaM2: 84.1
+          height: 3.970372438430786
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: d7e1de0a-d037-4a8c-8d3f-9422bd7c8330
+          score: 30.9
+          distM: 9.1
+          areaM2: 1072.3
+          height: 4.952219009399414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.1m
+          centroid:
+          - -134.4124718
+          - 58.3030098
+        - gers: 67300a6e-6053-43e8-8cdd-3054da95402d
+          score: 15.9
+          distM: 24.1
+          areaM2: 395.7
+          height: 4.507233619689941
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -134.4131409
+          - 58.3029209
+        - gers: 0f14136e-5f59-48ab-9634-d1a291e61929
+          score: 10.7
+          distM: 29.3
+          areaM2: 112.2
+          height: 5.503625392913818
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.413539
+          - 58.303191
+        - gers: 64b1dd43-e1c6-48a5-ad8a-a569ea6e1453
+          score: 10.7
+          distM: 29.3
+          areaM2: 176.1
+          height: 5.254621982574463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4123585
+          - 58.303332
+        note: Chosen 4f64581e point-in-footprint score 90, but 84m2/10.1x9.3m is small for a two-story
+          library; footprintProblem=too-small. 1,072m2 candidate 9.1m away rejected (merged capitol-area
+          block).
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: too-small footprint compressing massing; missing red marble.
+        judgeRounds: 2
+  07a316e4-f771-4c71-9b15-ed735011e539:
+    gersId: 07a316e4-f771-4c71-9b15-ed735011e539
+    nrhpRefs:
+    - '15000070'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 15000070/candidate.gltf
+    modelPath: models/alaska/juneau/15000070/candidate.gltf
+    bytes: 140555
+    sha256: 230e93219dceee3427abe232cfbf14ae9fc19173994d41f16b6e5348d6e63841
+    web:
+    - ref: '15000070'
+      name: Rudy-Kodzoff House
+      city: Juneau
+      county: Juneau
+      address: 2865 Mendenhall Loop Rd, C-0
+      lon: -134.5817776375
+      lat: 58.3748039
+      gers: 07a316e4-f771-4c71-9b15-ed735011e539
+      eave: 3.7
+      total: 7.3
+    anchor:
+      lon: -134.5817776375
+      lat: 58.3748039
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000086a9d2bb9dd260c080f10c1afa2f4d409dff0d909ed260c0a9e04b3cfb2f4d407f2b7ef89ed260c01b88c0ecf92f4d4082250d249ed260c05dd9aac9f82f4d4062fe65529ed260c0e0a35934f82f4d40151f9f909dd260c02828452bf72f4d404ea2b9a99cd260c01bb6d210fa2f4d4065e1eb6b9dd260c068f1bd1afb2f4d4086a9d2bb9dd260c080f10c1afa2f4d40
+      bbox:
+      - -134.5819056
+      - 58.3747305
+      - -134.5816239
+      - 58.3748546
+    overture:
+    - gersId: 07a316e4-f771-4c71-9b15-ed735011e539
+      version: 2
+    metadata:
+      nrhp:
+        ref: '15000070'
+        name: Rudy-Kodzoff House
+        resourceType: building
+        address: 2865 Mendenhall Loop Rd, C-0
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 2015-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.58191899999997
+        - 58.37483000000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000070.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000070.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000070
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d; Photos not digitized (placeholder),
+          text-only
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident nearest (score 38.4, 1.6m)
+        chosen:
+          gers: 07a316e4-f771-4c71-9b15-ed735011e539
+          score: 38.4
+          distM: 1.6
+          areaM2: 113.6
+          height: 6.020502090454102
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 1.6m
+          centroid: &id009
+          - -134.5817599
+          - 58.3747994
+        topCandidates:
+        - gers: 07a316e4-f771-4c71-9b15-ed735011e539
+          score: 38.4
+          distM: 1.6
+          areaM2: 113.6
+          height: 6.020502090454102
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 83a7e7cb-5ef2-4d2d-b17b-12315ebadf87
+          score: 17.1
+          distM: 22.9
+          areaM2: 102.7
+          height: 4.73603630065918
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -134.5818313
+          - 58.3750658
+        - gers: 703e27ba-29a3-4d35-a20a-084b0491ab2a
+          score: 14.2
+          distM: 25.8
+          areaM2: 41.5
+          height: 3.9102628231048584
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.5823249
+          - 58.3746834
+        - gers: b8975b9f-8b23-4d42-9056-fca1a588dab4
+          score: 11.8
+          distM: 28.2
+          areaM2: 20.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.5820905
+          - 58.3750976
+        - gers: 6bba7990-406d-4021-b550-5c87212f77df
+          score: 6.4
+          distM: 33.6
+          areaM2: 64.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.5823379
+          - 58.3745978
+        note: Chosen 07a316e4 nearest at 1.6m (score 38.4, margin 21 over next), 113m2 vs documented house+porch;
+          footprintProblem=none.
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: opening counts/pattern and knee-brace legibility (text-only evidence).
+        judgeRounds: 2
+  9a2ff207-6733-46a6-86b8-7686b9f44972:
+    gersId: 9a2ff207-6733-46a6-86b8-7686b9f44972
+    nrhpRefs:
+    - '73000377'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: wrong-shape'
+    footprintProblem: wrong-shape
+    heldRefs:
+    - '73000377'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 73000377/candidate.gltf
+    modelPath: models/alaska/juneau/73000377/candidate.gltf
+    bytes: 111800
+    sha256: 4711153b011450c228775b04de4fee3da7bbc32ba69cd6afe650fe718ac13cb4
+    web:
+    - ref: '73000377'
+      name: St. Nicholas Russian Orthodox Church
+      city: Juneau
+      county: Juneau
+      address: 326 5th St.
+      lon: -134.40898243636363
+      lat: 58.30315077272728
+      gers: 9a2ff207-6733-46a6-86b8-7686b9f44972
+      eave: 3.9
+      total: 9.6
+    anchor:
+      lon: -134.40898243636363
+      lat: 58.30315077272728
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c000000c16f438c17cd60c091aee309ce264d4044c4286317cd60c079fc83edcc264d406ea296e616cd60c0f7c14362cc264d40d425885f16cd60c0d9d6aab8cc264d4001570d1d16cd60c03d5464becd264d40c8f0338915cd60c0035c902dcb264d403406e79d14cd60c038279b17cc264d40b48e4f6d15cd60c02b9b83b1cf264d407e02284616cd60c0c046edd9ce264d405424bac216cd60c0d7400466cf264d40eea0c84917cd60c0f52b9d0fcf264d40c16f438c17cd60c091aee309ce264d40
+      bbox:
+      - -134.4091245
+      - 58.3030755
+      - -134.4087667
+      - 58.3032133
+    overture:
+    - gersId: 9a2ff207-6733-46a6-86b8-7686b9f44972
+      version: 2
+    metadata:
+      nrhp:
+        ref: '73000377'
+        name: St. Nicholas Russian Orthodox Church
+        resourceType: building
+        address: 326 5th St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1973-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.409455192
+        - 58.30293700100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000377
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: name-match reassignment
+        chosen:
+          gers: 9a2ff207-6733-46a6-86b8-7686b9f44972
+          score: 32.1
+          distM: 29.6
+          areaM2: 172.4
+          height: null
+          name: St. Nicholas Orthodox Church
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - name-sim 0.87 'St. Nicholas Orthodox Church'
+          centroid: &id012
+          - -134.4089433
+          - 58.3031502
+        topCandidates:
+        - gers: 9a2ff207-6733-46a6-86b8-7686b9f44972
+          score: 32.1
+          distM: 29.6
+          areaM2: 172.4
+          height: null
+          name: St. Nicholas Orthodox Church
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: e54eb3ba-c218-401f-baf6-d1560dda5a4a
+          score: 24.6
+          distM: 15.4
+          areaM2: 358.1
+          height: 10.443288803100586
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.4m
+          centroid:
+          - -134.4090292
+          - 58.3027815
+        - gers: 723ae7ce-9be7-413d-abd9-9df7a3f54f94
+          score: 23.9
+          distM: 16.1
+          areaM2: 365.4
+          height: 5.321245193481445
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.1m
+          centroid:
+          - -134.4095194
+          - 58.3026735
+        - gers: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+          score: 13.9
+          distM: 126.6
+          areaM2: 854.2
+          height: 7.58315896987915
+          name: Holy Trinity Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Holy Trinity Church'
+          centroid:
+          - -134.4070205
+          - 58.3026493
+        - gers: ee6f5f15-d675-4e13-bf6b-ef97b62591c1
+          score: 9.8
+          distM: 30.2
+          areaM2: 86.1
+          height: 5.239828109741211
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4097424
+          - 58.3032107
+        note: Nearest candidates are the Bergmann Hotel footprint and a 355m2 rectangle (rejected). Chosen
+          9a2ff207 by name "St. Nicholas Orthodox Church" (name-sim 0.87, edge 29.6m); ring shows octagon
+          + hall extension, footprintProblem=wrong-shape.
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: onion-dome/belfry silhouette and wrong-shape hall footprint.
+        judgeRounds: 2
+  fc23e489-6395-485e-bf58-8ece8f3b5fba:
+    gersId: fc23e489-6395-485e-bf58-8ece8f3b5fba
+    nrhpRefs:
+    - '76000359'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: wrong-shape'
+    footprintProblem: wrong-shape
+    heldRefs:
+    - '76000359'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 76000359/candidate.gltf
+    modelPath: models/alaska/juneau/76000359/candidate.gltf
+    bytes: 232746
+    sha256: 0b5d342a08b9d848f0735a198939c23c90a9b0f90eadc87d5cccf730eddc23cd
+    web:
+    - ref: '76000359'
+      name: Alaska Governor's Mansion
+      city: Juneau
+      county: Juneau
+      address: 716 Calhoun St.
+      lon: -134.4166129
+      lat: 58.302329375
+      gers: fc23e489-6395-485e-bf58-8ece8f3b5fba
+      eave: 7.6
+      total: 10.8
+    anchor:
+      lon: -134.4166129
+      lat: 58.302329375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000de41470654cd60c0cd36dcecb4264d408335296056cd60c027ca94c5b3264d402195bd0056cd60c0cf76966ab0264d403b3f202b53cd60c0bd056dcdb1264d40de41470654cd60c0cd36dcecb4264d40
+      bbox:
+      - -134.4167939
+      - 58.3022588
+      - -134.4164024
+      - 58.3023964
+    overture:
+    - gersId: fc23e489-6395-485e-bf58-8ece8f3b5fba
+      version: 1
+    metadata:
+      nrhp:
+        ref: '76000359'
+        name: Alaska Governor's Mansion
+        resourceType: building
+        address: 716 Calhoun St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.41646126499995
+        - 58.30230449700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000359.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000359.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000359
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident point-in-footprint (score 90)
+        chosen:
+          gers: fc23e489-6395-485e-bf58-8ece8f3b5fba
+          score: 90.0
+          distM: 0.0
+          areaM2: 223.1
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -134.4166117
+          - 58.3023278
+        topCandidates:
+        - gers: fc23e489-6395-485e-bf58-8ece8f3b5fba
+          score: 90.0
+          distM: 0.0
+          areaM2: 223.1
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 15d23dbe-17ca-4fc0-bc6c-98cd00b3b740
+          score: 25.2
+          distM: 14.8
+          areaM2: 689.3
+          height: 5.870287895202637
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          centroid:
+          - -134.416588
+          - 58.3020248
+        - gers: 4d4e1e23-fba8-462d-a694-774d19340b4d
+          score: 19.1
+          distM: 85.5
+          areaM2: 477.1
+          height: 8.033260345458984
+          name: Alaska Governors House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.77 'Alaska Governors House'
+          centroid:
+          - -134.4149439
+          - 58.3026672
+        - gers: df0a48a3-560f-42c0-86f0-967dabbccc2b
+          score: 16.2
+          distM: 23.8
+          areaM2: 63.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.8m
+          centroid:
+          - -134.416299
+          - 58.3020562
+        - gers: 109ff41e-9fc7-41bd-a5e6-82e83812114f
+          score: 16.0
+          distM: 24.0
+          areaM2: 27.3
+          height: 4.4571685791015625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -134.416034
+          - 58.3024095
+        note: Chosen fc23e489 point-in-footprint score 90; 221m2/21.8x13.1m vs documented 58x60ft (~323m2),
+          footprintProblem=wrong-shape. Named "Alaska Governors House" footprint 85m away rejected (point-in
+          wins; likely duplicate/misplaced OSM name).
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: wrong-shape elongated footprint squeezing the grand south porch.
+        judgeRounds: 2
+  c3e94ff7-fb72-4be0-a9b0-06ea0899b2f1:
+    gersId: c3e94ff7-fb72-4be0-a9b0-06ea0899b2f1
+    nrhpRefs:
+    - '76000360'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 76000360/candidate.gltf
+    modelPath: models/alaska/juneau/76000360/candidate.gltf
+    bytes: 83226
+    sha256: d635f80ed4198d58e434fb9c598631f4c3f57ee578c7c8b42c6c0823f859b5c8
+    web:
+    - ref: '76000360'
+      name: Wickersham House
+      city: Juneau
+      county: Juneau
+      address: 213 7th St.
+      lon: -134.4122115
+      lat: 58.303171
+      gers: c3e94ff7-fb72-4be0-a9b0-06ea0899b2f1
+      eave: 4.3
+      total: 8.4
+    anchor:
+      lon: -134.4122115
+      lat: 58.303171
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002e3718ea30cd60c0b5a4a31ccc264d4082c5e1cc2fcd60c0ba2d910bce264d4011ab3fc230cd60c0c573b680d0264d40bd1c76df31cd60c0c0eac891ce264d402e3718ea30cd60c0b5a4a31ccc264d40
+      bbox:
+      - -134.412338
+      - 58.303104
+      - -134.412085
+      - 58.303238
+    overture:
+    - gersId: c3e94ff7-fb72-4be0-a9b0-06ea0899b2f1
+      version: 2
+    metadata:
+      nrhp:
+        ref: '76000360'
+        name: Wickersham House
+        resourceType: building
+        address: 213 7th St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.41218112599995
+        - 58.30318308500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000360.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000360.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000360
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident point-in-footprint (score 90)
+        chosen:
+          gers: c3e94ff7-fb72-4be0-a9b0-06ea0899b2f1
+          score: 90.0
+          distM: 0.0
+          areaM2: 111.6
+          height: 4.162872791290283
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -134.4122115
+          - 58.303171
+        topCandidates:
+        - gers: c3e94ff7-fb72-4be0-a9b0-06ea0899b2f1
+          score: 90.0
+          distM: 0.0
+          areaM2: 111.6
+          height: 4.162872791290283
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: a1c33ba8-1b6d-44d9-9393-4c0f389951b0
+          score: 32.0
+          distM: 8.0
+          areaM2: 235.5
+          height: 5.077890872955322
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.0m
+          centroid:
+          - -134.411922
+          - 58.303237
+        - gers: 64b1dd43-e1c6-48a5-ad8a-a569ea6e1453
+          score: 29.7
+          distM: 10.3
+          areaM2: 176.1
+          height: 5.254621982574463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.3m
+          centroid:
+          - -134.4123585
+          - 58.303332
+        - gers: d7e1de0a-d037-4a8c-8d3f-9422bd7c8330
+          score: 29.0
+          distM: 11.0
+          areaM2: 1072.3
+          height: 4.952219009399414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.0m
+          centroid:
+          - -134.4124718
+          - 58.3030098
+        - gers: d2b3588c-f4d7-4b0e-81ff-67bbe614bb3d
+          score: 25.6
+          distM: 14.4
+          areaM2: 112.5
+          height: 6.6184210777282715
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.4m
+          centroid:
+          - -134.41208
+          - 58.3033723
+        note: Chosen c3e94ff7 point-in-footprint score 90, 111m2; footprintProblem=none. Sun-porch extends
+          beyond footprint (flagged in gaps).
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: sun-porch outside footprint; minor opening sparsity.
+        judgeRounds: 1
+  723ae7ce-9be7-413d-abd9-9df7a3f54f94:
+    gersId: 723ae7ce-9be7-413d-abd9-9df7a3f54f94
+    nrhpRefs:
+    - '77000217'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 77000217/candidate.gltf
+    modelPath: models/alaska/juneau/77000217/candidate.gltf
+    bytes: 186781
+    sha256: 5be86e26ab7dea49c8d99bc9a6fe3fed7901e1e3c0ae41f509b278a843e26723
+    web:
+    - ref: '77000217'
+      name: Bergmann Hotel
+      city: Juneau
+      county: Juneau
+      address: 434 3rd St.
+      lon: -134.409599
+      lat: 58.302653
+      gers: 723ae7ce-9be7-413d-abd9-9df7a3f54f94
+      eave: 9.6
+      total: 10.4
+    anchor:
+      lon: -134.409599
+      lat: 58.302653
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000074ce4f711ccd60c006f52d73ba264d4086c613411ccd60c0bf4868cbb9264d407c2766bd18cd60c0b0fecf61be264d40705f07ce19cd60c038328ffcc1264d405da626c11bcd60c0bc783f6ebf264d409301a08a1bcd60c0d4d4b2b5be264d40682096cd1ccd60c022a64412bd264d402d95b7231ccd60c0cac2d7d7ba264d4074ce4f711ccd60c006f52d73ba264d40
+      bbox:
+      - -134.409766
+      - 58.302545
+      - -134.40927
+      - 58.302795
+    overture:
+    - gersId: 723ae7ce-9be7-413d-abd9-9df7a3f54f94
+      version: 4
+    metadata:
+      nrhp:
+        ref: '77000217'
+        name: Bergmann Hotel
+        resourceType: building
+        address: 434 3rd St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1977-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.40962939499997
+        - 58.302722241000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000217.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000217.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000217
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident nearest (score 39.8, 0.2m)
+        chosen:
+          gers: 723ae7ce-9be7-413d-abd9-9df7a3f54f94
+          score: 39.8
+          distM: 0.2
+          areaM2: 365.4
+          height: 5.321245193481445
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 0.2m
+          centroid: &id021
+          - -134.4095194
+          - 58.3026735
+        topCandidates:
+        - gers: 723ae7ce-9be7-413d-abd9-9df7a3f54f94
+          score: 39.8
+          distM: 0.2
+          areaM2: 365.4
+          height: 5.321245193481445
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: a794fc3e-4840-4f7b-be38-da426d294441
+          score: 23.4
+          distM: 16.6
+          areaM2: 341.2
+          height: 3.4433436393737793
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.6m
+          centroid:
+          - -134.4099922
+          - 58.3025219
+        - gers: 20c05acd-063e-44f9-a63c-eae796dd2072
+          score: 18.6
+          distM: 21.4
+          areaM2: 97.4
+          height: 4.25
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -134.4092591
+          - 58.3025902
+        - gers: e54eb3ba-c218-401f-baf6-d1560dda5a4a
+          score: 13.4
+          distM: 26.6
+          areaM2: 358.1
+          height: 10.443288803100586
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4090292
+          - 58.3027815
+        - gers: cbbc012e-24d2-4eac-87a7-bfc0d8053275
+          score: 4.2
+          distM: 35.8
+          areaM2: 381.1
+          height: 4.843803405761719
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4097206
+          - 58.302282
+        note: Chosen 723ae7ce nearest at 0.2m (score 39.8, margin 16.4), 362m2; footprintProblem=none.
+          Note same footprint was a rejected candidate for St. Nicholas/Davis.
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: missing fire escapes; shingle facade texture-only.
+        judgeRounds: 1
+  e8fbc61e-ff5e-409b-83c4-e1e482f262d5:
+    gersId: e8fbc61e-ff5e-409b-83c4-e1e482f262d5
+    nrhpRefs:
+    - '78000526'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: wrong-shape'
+    footprintProblem: wrong-shape
+    heldRefs:
+    - '78000526'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 78000526/candidate.gltf
+    modelPath: models/alaska/juneau/78000526/candidate.gltf
+    bytes: 173994
+    sha256: f7c373411a4eb54cb08cbb949a2718fa9a8f69882a75e130a11c4b27b547fedd
+    web:
+    - ref: '78000526'
+      name: Alaskan Hotel
+      city: Juneau
+      county: Juneau
+      address: 167 S. Franklin St.
+      lon: -134.40471997272726
+      lat: 58.30038431818182
+      gers: e8fbc61e-ff5e-409b-83c4-e1e482f262d5
+      eave: 10.2
+      total: 11.0
+    anchor:
+      lon: -134.40471997272726
+      lat: 58.30038431818182
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c0000001ba6118ef4cc60c0d0d1aa9674264d4046cec29ef6cc60c013cda89e71264d40f73fc05af5cc60c0e6400fb56d264d4051a80249f3cc60c0a34511ad70264d40d7f6764bf2cc60c0f50f221972264d409002fa33f2cc60c0f5b3fdd071264d40e490c316f1cc60c0ade75a6a73264d402bdec83cf2cc60c0942353f476264d40bfdf1e3af3cc60c0d618198975264d4087037c12f3cc60c0f4d59f0e75264d40fdd41d30f4cc60c03ca2427573264d401ba6118ef4cc60c0d0d1aa9674264d40
+      bbox:
+      - -134.405105
+      - 58.300223
+      - -134.4044298
+      - 58.3005052
+    overture:
+    - gersId: e8fbc61e-ff5e-409b-83c4-e1e482f262d5
+      version: 1
+    metadata:
+      nrhp:
+        ref: '78000526'
+        name: Alaskan Hotel
+        resourceType: building
+        address: 167 S. Franklin St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1978-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.29688822399999
+        - 58.298002576000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000526.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000526.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000526
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: name-match reassignment from pool; NRHP point erroneous
+        chosen:
+          gers: e8fbc61e-ff5e-409b-83c4-e1e482f262d5
+          score: null
+          distM: null
+          areaM2: null
+          height: null
+          name: Alaskan Hotel & Bar
+          sources:
+          - OpenStreetMap
+          evidence:
+          - pool name match (supplemental)
+          centroid:
+          - -134.4047623
+          - 58.3003616
+        topCandidates: []
+        note: NRHP point (-134.2969,58.2980) is ~6.5km east of 167 S. Franklin St, so matches.json has
+          zero candidates. Chosen e8fbc61e "Alaskan Hotel & Bar" from the same-release Overture pool at
+          the documented address area (520m2, main block 27.4m = 90ft); footprintProblem=wrong-shape (annex
+          included).
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: bay windows not projecting; undocumented annex in footprint.
+        judgeRounds: 2
+  4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e:
+    gersId: 4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e
+    nrhpRefs:
+    - '78000527'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '78000527'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 78000527/candidate.gltf
+    modelPath: models/alaska/juneau/78000527/candidate.gltf
+    bytes: 175340
+    sha256: 794ecc84143b0d43bc123425c1644d398f0d353d8e8ca56ace8a52dc93ced8c7
+    web:
+    - ref: '78000527'
+      name: Alaska Steam Laundry
+      city: Juneau
+      county: Juneau
+      address: 174 S. Franklin St.
+      lon: -134.40528554
+      lat: 58.299916640000006
+      gers: 4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e
+      eave: 9.8
+      total: 14.8
+    anchor:
+      lon: -134.40528554
+      lat: 58.299916640000006
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000d90f0c7bf5cc60c0aed0ac1166264d40c939b187f6cc60c095264ae768264d40b0a3bb35facc60c0f1b73d4162264d4021d56652f9cc60c0107bfc3960264d4039a407f4f8cc60c081a66fe360264d40d90f0c7bf5cc60c0aed0ac1166264d40
+      bbox:
+      - -134.4055432
+      - 58.2998116
+      - -134.4049659
+      - 58.3000764
+    overture:
+    - gersId: 4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e
+      version: 1
+    metadata:
+      nrhp:
+        ref: '78000527'
+        name: Alaska Steam Laundry
+        resourceType: building
+        address: 174 S. Franklin St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1978-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.40498280099996
+        - 58.30000615700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000527.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000527.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000527
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: nearest, width convergence, merged depth flagged
+        chosen:
+          gers: 4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e
+          score: 39.7
+          distM: 0.3
+          areaM2: 364.7
+          height: null
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 0.3m
+          centroid: &id024
+          - -134.4052494
+          - 58.2999431
+        topCandidates:
+        - gers: 4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e
+          score: 39.7
+          distM: 0.3
+          areaM2: 364.7
+          height: null
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: ec1d6146-afa4-4135-9ea3-960d32d6bd06
+          score: 37.2
+          distM: 2.8
+          areaM2: 348.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.8m
+          centroid:
+          - -134.4050208
+          - 58.2998499
+        - gers: 7312a763-d5fc-479e-aa59-5b8e43eb0b53
+          score: 34.8
+          distM: 18.9
+          areaM2: 135.0
+          height: null
+          name: Alaska Fudge Company
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.9m
+          - name-sim 0.55 'Alaska Fudge Company'
+          centroid:
+          - -134.404508
+          - 58.3000089
+        - gers: e8fbc61e-ff5e-409b-83c4-e1e482f262d5
+          score: 30.6
+          distM: 24.2
+          areaM2: 524.7
+          height: null
+          name: Alaskan Hotel & Bar
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.2m
+          - name-sim 0.59 'Alaskan Hotel & Bar'
+          centroid:
+          - -134.4047739
+          - 58.3003633
+        - gers: e5f01ef0-6f10-4314-b087-b605810dcc99
+          score: 29.8
+          distM: 10.2
+          areaM2: 1291.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.2m
+          centroid:
+          - -134.4056563
+          - 58.2998821
+        note: Chosen 4905cf44 nearest at 0.3m; width 12.1m matches documented 39ft front, but 34.5m length
+          vs documented 60ft (18.3m) shows merged depth, footprintProblem=too-big. Documented length modelled
+          at front end; merged remainder excluded.
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: tower form (full-height vs second-storey) and sparse side openings.
+        judgeRounds: 2
+  1120ada8-f147-492e-af7d-88b6aa1d3eb1:
+    gersId: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+    nrhpRefs:
+    - '78000528'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: too-big'
+    footprintProblem: too-big
+    heldRefs:
+    - '78000528'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 78000528/candidate.gltf
+    modelPath: models/alaska/juneau/78000528/candidate.gltf
+    bytes: 84657
+    sha256: c6264ef635a5904a1d5215f04b1ce4cd4232268b30bda5df82bf44f14538f98a
+    web:
+    - ref: '78000528'
+      name: Holy Trinity Church
+      city: Juneau
+      county: Juneau
+      address: 325 Gold St.
+      lon: -134.40706032
+      lat: 58.30265876
+      gers: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+      eave: 5.2
+      total: 11.4
+    anchor:
+      lon: -134.40706032
+      lat: 58.30265876
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000002f01536107cd60c08573b279c1264d40bdb502f908cd60c010632d99be264d400800338408cd60c0cf31207bbd264d4084d95fd108cd60c04cf7dfefbc264d40eee64e5506cd60c0d2bfc9dbb6264d40756671b504cd60c02a8991cab9264d405a89d40f05cd60c0a61a07a8ba264d40c0ca468c03cd60c0873da363bd264d4065be28e605cd60c0de9ed623c3264d406d6fb72407cd60c09dfd37e5c0264d402f01536107cd60c08573b279c1264d40
+      bbox:
+      - -134.4073453
+      - 58.3024554
+      - -134.4066831
+      - 58.3028302
+    overture:
+    - gersId: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+      version: 5
+    metadata:
+      nrhp:
+        ref: '78000528'
+        name: Holy Trinity Church
+        resourceType: building
+        address: 325 Gold St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1978-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.40622468299995
+        - 58.30225739000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000528.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000528.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000528
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: name-match reassignment, complex footprint
+        chosen:
+          gers: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+          score: 25.0
+          distM: 47.6
+          areaM2: 854.2
+          height: 7.58315896987915
+          name: Holy Trinity Church
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - name-sim 1.00 'Holy Trinity Church'
+          centroid: &id027
+          - -134.4070205
+          - 58.3026493
+        topCandidates:
+        - gers: d1d70ba5-b10e-4b67-b35c-5d72e4c8dc1a
+          score: 90.0
+          distM: 0.0
+          areaM2: 871.8
+          height: 4.388283729553223
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -134.4062341
+          - 58.3021406
+        - gers: 1120ada8-f147-492e-af7d-88b6aa1d3eb1
+          score: 25.0
+          distM: 47.6
+          areaM2: 854.2
+          height: 7.58315896987915
+          name: Holy Trinity Church
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 4cab7b7e-6678-43e0-829d-387213403278
+          score: 21.2
+          distM: 18.8
+          areaM2: 234.5
+          height: 5.416938304901123
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.8m
+          centroid:
+          - -134.4066205
+          - 58.3023831
+        - gers: 978d0376-aa7b-40a4-9c44-32b251de4e90
+          score: 19.9
+          distM: 20.1
+          areaM2: 383.2
+          height: 5.084384441375732
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.1m
+          centroid:
+          - -134.4056823
+          - 58.3023041
+        - gers: 9a2ff207-6733-46a6-86b8-7686b9f44972
+          score: 13.0
+          distM: 176.3
+          areaM2: 172.4
+          height: null
+          name: St. Nicholas Orthodox Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'St. Nicholas Orthodox Church'
+          centroid:
+          - -134.4089433
+          - 58.3031502
+        note: Point-in candidate d1d70ba5 (864m2 ML merge spanning church+neighbors) rejected for identity;
+          chosen 1120ada8 named "Holy Trinity Church" (name-sim 1.00, edge 47.6m, 846m2 complex outline),
+          footprintProblem=too-big. Church+hall modelled inside it.
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: too-big complex footprint / church-hall split.
+        judgeRounds: 2
+  unmatched-82002073:
+    gersId: null
+    nrhpRefs:
+    - '82002073'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest 341m2 footprint at 28.1m is closer to the Bergmann Hotel
+      point than to this house; identity not separable from neighboring large buildings'
+    footprintProblem: unsure-match
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82002073'
+      name: Davis, J. M., House
+      city: Juneau
+      county: Juneau
+      address: 202 6th St.
+      lon: -134.41048245399998
+      lat: 58.30272617500003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '82002073'
+        name: Davis, J. M., House
+        resourceType: building
+        address: 202 6th St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1982-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.41048245399998
+        - 58.30272617500003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002073.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002073.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002073
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building, no defensible footprint
+        chosen: null
+        topCandidates:
+        - gers: a794fc3e-4840-4f7b-be38-da426d294441
+          score: 11.9
+          distM: 28.1
+          areaM2: 341.2
+          height: 3.4433436393737793
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4099922
+          - 58.3025219
+        - gers: f35d1ca1-22fb-434e-92ae-6b7eecc7d36a
+          score: 4.2
+          distM: 35.8
+          areaM2: 1047.2
+          height: 7.3869805335998535
+          name: Terry Miller Legislative Office Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4114172
+          - 58.302599
+        - gers: ae8e4d50-6d8b-467b-8a3e-b107f6472f21
+          score: 2.4
+          distM: 37.6
+          areaM2: 1637.3
+          height: null
+          name: Alaska State Capitol
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.4104145
+          - 58.3021135
+        - gers: f9276d32-43b6-43d4-a285-1c85ccbea32a
+          score: 0.0
+          distM: 286.2
+          areaM2: 3647.0
+          height: 6.644152641296387
+          name: Centennial Hall Convention Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4118091
+          - 58.2998841
+        - gers: 43d9cec5-2457-490e-83e3-b7e3eba8de4a
+          score: 0.0
+          distM: 262.5
+          areaM2: 995.2
+          height: 8.086210250854492
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4110483
+          - 58.3002017
+      review: null
+  unmatched-85001187:
+    gersId: null
+    nrhpRefs:
+    - '85001187'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: documented 30x34ft (~95m2) house has no separate Overture footprint;
+      nearest are merged 523m2/464m2 blocks 13-15m either side of the NRHP point'
+    footprintProblem: missing
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85001187'
+      name: Frances House
+      city: Juneau
+      county: Juneau
+      address: 137 6th St.
+      lon: -134.40965183099996
+      lat: 58.30137506800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '85001187'
+        name: Frances House
+        resourceType: building
+        address: 137 6th St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1985-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.40965183099996
+        - 58.30137506800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001187.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001187.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001187
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building, no defensible footprint
+        chosen: null
+        topCandidates:
+        - gers: 619d43f9-1cad-4eba-82a3-c32324d6a394
+          score: 26.8
+          distM: 13.2
+          areaM2: 522.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.2m
+          centroid:
+          - -134.4096064
+          - 58.3016106
+        - gers: 3cb898a7-4166-4ea3-b9a7-fb0a969d2668
+          score: 25.1
+          distM: 14.9
+          areaM2: 464.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.9m
+          centroid:
+          - -134.4097781
+          - 58.3011325
+        - gers: 14515dc3-4147-4de9-b910-d82f2201f7fa
+          score: 9.8
+          distM: 30.2
+          areaM2: 979.7
+          height: null
+          name: Alaska Office Building
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.4105746
+          - 58.3014196
+        - gers: 3b93ce62-1bcb-459e-b593-2f02929f6ee1
+          score: 1.9
+          distM: 38.1
+          areaM2: 269.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.4090907
+          - 58.3010447
+        - gers: 0b0b2158-c1ed-4042-b286-d6d143e35303
+          score: 0.0
+          distM: 293.4
+          areaM2: 3.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.41058
+          - 58.2987742
+      review: null
+  e899a2c7-341f-4ed0-8973-8aa2b14fdf2b:
+    gersId: e899a2c7-341f-4ed0-8973-8aa2b14fdf2b
+    nrhpRefs:
+    - '85001275'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues;
+      footprintProblem: wrong-shape'
+    footprintProblem: wrong-shape
+    heldRefs:
+    - '85001275'
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 85001275/candidate.gltf
+    modelPath: models/alaska/juneau/85001275/candidate.gltf
+    bytes: 228103
+    sha256: 266e624840a4963e95dcf0cf86129d5c885ebdaaa611d324de4b60d92accb285
+    web:
+    - ref: '85001275'
+      name: Valentine Building
+      city: Juneau
+      county: Juneau
+      address: 202 Front St.
+      lon: -134.406007925
+      lat: 58.3006666
+      gers: e899a2c7-341f-4ed0-8973-8aa2b14fdf2b
+      eave: 8.2
+      total: 9.0
+    anchor:
+      lon: -134.406007925
+      lat: 58.3006666
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b52ca924fccc60c04aad9c627a264d40d63b37c8ffcc60c06aef9de282264d404ba654d3ffcc60c02ddca8047a264d4085d61e51fccc60c0e08618af79264d40b52ca924fccc60c04aad9c627a264d40
+      bbox:
+      - -134.4062287
+      - 58.3005885
+      - -134.4057792
+      - 58.3008693
+    overture:
+    - gersId: e899a2c7-341f-4ed0-8973-8aa2b14fdf2b
+      version: 1
+    metadata:
+      nrhp:
+        ref: '85001275'
+        name: Valentine Building
+        resourceType: building
+        address: 202 Front St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1985-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.40582074099996
+        - 58.300908237000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001275.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001275.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001275
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassignment from point-in fragment, size convergence
+        chosen:
+          gers: e899a2c7-341f-4ed0-8973-8aa2b14fdf2b
+          score: 19.6
+          distM: 20.4
+          areaM2: 427.3
+          height: null
+          name: null
+          sources: &id028
+          - OpenStreetMap
+          evidence: &id029
+          - dist 20.4m
+          centroid: &id030
+          - -134.406067
+          - 58.3006859
+        topCandidates:
+        - gers: ab98e38e-6427-452b-acdf-9142dd9ab99d
+          score: 90.0
+          distM: 0.0
+          areaM2: 48.5
+          height: 6.792154788970947
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -134.40583
+          - 58.300898
+        - gers: e899a2c7-341f-4ed0-8973-8aa2b14fdf2b
+          score: 19.6
+          distM: 20.4
+          areaM2: 427.3
+          height: null
+          name: null
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 5a8f248d-b151-4a5c-9634-eee3dc9eae30
+          score: 17.1
+          distM: 157.1
+          areaM2: 1095.9
+          height: null
+          name: Marine View Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.68 'Marine View Building'
+          centroid:
+          - -134.4047606
+          - 58.2994347
+        - gers: 14515dc3-4147-4de9-b910-d82f2201f7fa
+          score: 16.2
+          distM: 257.2
+          areaM2: 979.7
+          height: null
+          name: Alaska Office Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.65 'Alaska Office Building'
+          centroid:
+          - -134.4105746
+          - 58.3014196
+        - gers: 7cbbc243-ce68-415b-919b-0eebd1446d83
+          score: 16.0
+          distM: 24.0
+          areaM2: 562.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -134.4063643
+          - 58.3007728
+        note: 'Point-in candidate ab98e38e is a 48m2 fragment (rejected: too-small for 100x51.5ft building).
+          Chosen e899a2c7 at 20.4m, 423m2 vs documented ~480m2, footprintProblem=wrong-shape (irregular
+          quad).'
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: 6c6bd4a1-43ce-4310-952a-8300edf5e647
+        rejudgeAgent: 38095a8f-44e4-4822-93de-9d174575d9a0
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: applied ornament simplification; irregular plan regularised.
+        judgeRounds: 2
+  unmatched-88000556:
+    gersId: null
+    nrhpRefs:
+    - '88000556'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88000556'
+      name: Twin Glacier Camp
+      city: Juneau
+      county: Juneau
+      address: Along the Taku River
+      lon: -133.9409035469648
+      lat: 58.490226410817705
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '88000556'
+        name: Twin Glacier Camp
+        resourceType: district
+        address: Along the Taku River
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1988-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -133.9409035469648
+        - 58.490226410817705
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000556.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000556.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000556
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-88001347:
+    gersId: null
+    nrhpRefs:
+    - '88001347'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88001347'
+      name: Fries Miners' Cabins
+      city: Juneau
+      county: Juneau
+      address: 500 blk., Kennedy St.
+      lon: -134.40533472199996
+      lat: 58.30445381000004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '88001347'
+        name: Fries Miners' Cabins
+        resourceType: district
+        address: 500 blk., Kennedy St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1988-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -134.40533472199996
+        - 58.30445381000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001347.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001347.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001347
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: b80b92f2-c743-4be8-9c54-c9baf3d3a714
+          score: 39.9
+          distM: 0.1
+          areaM2: 286.4
+          height: 4.0006890296936035
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.1m
+          centroid:
+          - -134.4054313
+          - 58.3044281
+        - gers: c6728523-df80-4a98-8609-2c70bfba9c10
+          score: 18.4
+          distM: 21.6
+          areaM2: 50.0
+          height: 4.5276408195495605
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.6m
+          centroid:
+          - -134.4052308
+          - 58.3046865
+        - gers: d46a8106-f22d-444d-a496-24c9bd55009b
+          score: 17.1
+          distM: 22.9
+          areaM2: 104.6
+          height: 4.676379203796387
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -134.404895
+          - 58.3043415
+        - gers: bc2cba4c-99c3-43d0-9bc9-692c9f1e1e6c
+          score: 13.7
+          distM: 26.3
+          areaM2: 66.6
+          height: 5.5056304931640625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.4055427
+          - 58.3041773
+        - gers: 10c30845-7939-46ac-a2ff-d00bf105f2a8
+          score: 8.6
+          distM: 31.4
+          areaM2: 127.1
+          height: 5.401047706604004
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.404987
+          - 58.304741
+      review: null
+  1db83236-1056-4c37-b3a2-98776ca3c0b1:
+    gersId: 1db83236-1056-4c37-b3a2-98776ca3c0b1
+    nrhpRefs:
+    - '88002534'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    footprintProblem: none
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: 88002534/candidate.gltf
+    modelPath: models/alaska/juneau/88002534/candidate.gltf
+    bytes: 167313
+    sha256: ad7cbc6c7ea4205d7ed14380b1bd53438455a8d85861ff224556be36de9a0338
+    web:
+    - ref: '88002534'
+      name: Mayflower School
+      city: Douglas
+      county: Juneau
+      address: St. Ann's and Savikko Sts.
+      lon: -134.392333675
+      lat: 58.275275225
+      gers: 1db83236-1056-4c37-b3a2-98776ca3c0b1
+      eave: 6.9
+      total: 10.2
+    anchor:
+      lon: -134.392333675
+      lat: 58.275275225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a924fc9c8ccc60c0b35593f139234d401aac938e8dcc60c00feac7cb3f234d400ad39c618fcc60c0aa10ea7d3e234d407ffb3a708ecc60c0e33b8ca438234d40a924fc9c8ccc60c0b35593f139234d40
+      bbox:
+      - -134.3925026
+      - 58.2751661
+      - -134.3921647
+      - 58.2753844
+    overture:
+    - gersId: 1db83236-1056-4c37-b3a2-98776ca3c0b1
+      version: 2
+    metadata:
+      nrhp:
+        ref: '88002534'
+        name: Mayflower School
+        resourceType: building
+        address: St. Ann's and Savikko Sts.
+        city: Douglas
+        county: Juneau
+        state: ALASKA
+        certDate: 1988-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.39235685399996
+        - 58.27515681400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002534.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002534.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002534
+        note: Text+Photos PDFs fetched 2026-12-30, cached tranche-d
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident nearest (score 38.4, 1.6m)
+        chosen:
+          gers: 1db83236-1056-4c37-b3a2-98776ca3c0b1
+          score: 38.4
+          distM: 1.6
+          areaM2: 289.6
+          height: 5.81864595413208
+          name: null
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - dist 1.6m
+          centroid: &id033
+          - -134.3923337
+          - 58.2752752
+        topCandidates:
+        - gers: 1db83236-1056-4c37-b3a2-98776ca3c0b1
+          score: 38.4
+          distM: 1.6
+          areaM2: 289.6
+          height: 5.81864595413208
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 3753eb54-170b-4741-961d-64b536804c8b
+          score: 16.5
+          distM: 23.5
+          areaM2: 102.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.5m
+          centroid:
+          - -134.3928145
+          - 58.2750448
+        - gers: b1ea6a60-d2ce-42d2-9953-21ddf96dd112
+          score: 14.1
+          distM: 25.9
+          areaM2: 106.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.3929441
+          - 58.2751547
+        - gers: 9d42ce63-afe7-4c9f-a317-f215aec1784c
+          score: 7.9
+          distM: 32.1
+          areaM2: 79.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.3928191
+          - 58.2749111
+        - gers: a223fa7e-18c9-41ae-814f-bf8733833a87
+          score: 1.7
+          distM: 38.3
+          areaM2: 136.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -134.3930726
+          - 58.2753377
+        note: Chosen 1db83236 nearest at 1.6m (score 38.4, margin 21.9), 287m2/21.0x13.8m; footprintProblem=none.
+      review:
+        sculptorAgent: tranche-d sculptor
+        judgeAgent: 2e7c0c4f-c372-4fd7-9001-dd0f8d3175c6
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: end-wall openings/shutters and pediment/cupola scale.
+        judgeRounds: 1
+  unmatched-92000633:
+    gersId: null
+    nrhpRefs:
+    - '92000633'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 278m away (11m2); 24x28ft cabin not in Overture
+      near NRHP point'
+    footprintProblem: missing
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000633'
+      name: Gruening, Ernest, Cabin
+      city: Juneau
+      county: Juneau
+      address: Mile 26, Glacier Hwy., NW of Juneau
+      lon: -134.78760852399995
+      lat: 58.49359801700007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '92000633'
+        name: Gruening, Ernest, Cabin
+        resourceType: building
+        address: Mile 26, Glacier Hwy., NW of Juneau
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -134.78760852399995
+        - 58.49359801700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000633.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000633.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000633
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched building, no defensible footprint
+        chosen: null
+        topCandidates:
+        - gers: fbce174a-e177-4fc9-b1c4-93287b5d2a40
+          score: 0.0
+          distM: 297.4
+          areaM2: 189.2
+          height: 4.251580238342285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.7854982
+          - 58.4910585
+        - gers: 737edecc-1f64-4bc2-9f8e-88152491b0f6
+          score: 0.0
+          distM: 290.4
+          areaM2: 20.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.785942
+          - 58.49112
+        - gers: 38d0d680-e860-462c-85fa-0a5121519e91
+          score: 0.0
+          distM: 278.2
+          areaM2: 11.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.786026
+          - 58.491219
+        - gers: 98445b8d-826e-44a7-be28-590ed53dad6e
+          score: 0.0
+          distM: 233.4
+          areaM2: 12.3
+          height: 4.441351890563965
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.7859803
+          - 58.4916658
+        - gers: 94ac9cce-cd99-4347-bbf0-d65656022489
+          score: 0.0
+          distM: 263.8
+          areaM2: 19.4
+          height: 8.916129112243652
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -134.7909925
+          - 58.491983
+      review: null
+  unmatched-93000733:
+    gersId: null
+    nrhpRefs:
+    - '93000733'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000733'
+      name: Jualpa Mining Camp
+      city: Juneau
+      county: Juneau
+      address: 1001 Basin Rd.
+      lon: -134.38620578829307
+      lat: 58.305813442400066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '93000733'
+        name: Jualpa Mining Camp
+        resourceType: district
+        address: 1001 Basin Rd.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1993-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -134.38620578829307
+        - 58.305813442400066
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000733.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000733.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000733
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 870cdf35-a8c7-44ec-8fe8-ba02b2a7e534
+          score: 42.8
+          distM: 81.7
+          areaM2: 660.9
+          height: null
+          name: Last Chance Mining Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.51 'Last Chance Mining Museum'
+          centroid:
+          - -134.3844686
+          - 58.3056041
+      review: null
+  unmatched-94000603:
+    gersId: null
+    nrhpRefs:
+    - '94000603'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000603'
+      name: Juneau Downtown Historic District
+      city: Juneau
+      county: Juneau
+      address: Roughly, Franklin St. from Second St. to S of Ewing Way, Second and First Sts. from Franklin
+        to Main St., and Front St.
+      lon: -134.4057204717162
+      lat: 58.29974240213405
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '94000603'
+        name: Juneau Downtown Historic District
+        resourceType: district
+        address: Roughly, Franklin St. from Second St. to S of Ewing Way, Second and First Sts. from Franklin
+          to Main St., and Front St.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1994-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 42
+        point:
+        - -134.4057204717162
+        - 58.29974240213405
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000603.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000603.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000603
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e5f01ef0-6f10-4314-b087-b605810dcc99
+          score: 120.0
+          distM: 0.0
+          areaM2: 1291.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4056563
+          - 58.2998821
+        - gers: 9bd1850d-2287-41a9-9c76-8c03c1b7bc05
+          score: 64.3
+          distM: 5.7
+          areaM2: 643.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4054718
+          - 58.2996654
+        - gers: 4905cf44-c33d-4ab3-9f01-5ae93b2b6d7e
+          score: 52.5
+          distM: 17.5
+          areaM2: 364.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4052494
+          - 58.2999431
+        - gers: 52c664e4-84db-4d4c-8aef-de7c54a56495
+          score: 46.0
+          distM: 24.0
+          areaM2: 1012.5
+          height: 7.340172290802002
+          name: Juneau City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4063613
+          - 58.299669
+        - gers: ec1d6146-afa4-4135-9ea3-960d32d6bd06
+          score: 44.7
+          distM: 25.3
+          areaM2: 348.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4050208
+          - 58.2998499
+      review: null
+  unmatched-95000420:
+    gersId: null
+    nrhpRefs:
+    - '95000420'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    footprintProblem: one-of-several
+    heldRefs: []
+    county: Juneau
+    countySlug: juneau
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '95000420'
+      name: Chicken Ridge Historic District
+      city: Juneau
+      county: Juneau
+      address: Roughly, along Seventh St., Goldbelt Ave., Dixon St. and Basin Rd.
+      lon: -134.4126191571502
+      lat: 58.304558693998715
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    overture: []
+    metadata:
+      nrhp:
+        ref: '95000420'
+        name: Chicken Ridge Historic District
+        resourceType: district
+        address: Roughly, along Seventh St., Goldbelt Ave., Dixon St. and Basin Rd.
+        city: Juneau
+        county: Juneau
+        state: ALASKA
+        certDate: 1995-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 75
+        point:
+        - -134.4126191571502
+        - 58.304558693998715
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000420.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000420.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000420
+        note: not fetched (unmatched census entry)
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 29171678-f23a-4b1b-b0f8-79f7ff3ef580
+          score: 32.1
+          distM: 37.9
+          areaM2: 67.9
+          height: 3.6013453006744385
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4133415
+          - 58.3044664
+        - gers: 4f64581e-871a-4feb-a113-4764f1f78246
+          score: 30.0
+          distM: 143.8
+          areaM2: 84.1
+          height: 3.970372438430786
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4129662
+          - 58.3032218
+        - gers: 64b1dd43-e1c6-48a5-ad8a-a569ea6e1453
+          score: 30.0
+          distM: 128.1
+          areaM2: 176.1
+          height: 5.254621982574463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4123585
+          - 58.303332
+        - gers: ff0b6283-826e-4b7f-980c-8b6d6ad13532
+          score: 30.0
+          distM: 130.7
+          areaM2: 53.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4144638
+          - 58.3038404
+        - gers: 5c2cf49e-c7ba-4339-bc96-5c12db629795
+          score: 30.0
+          distM: 138.3
+          areaM2: 124.5
+          height: 4.759801864624023
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -134.4147348
+          - 58.3038837
+      review: null
