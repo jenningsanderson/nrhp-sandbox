@@ -11,11 +11,11 @@ boundsEnvelopePlus1km:
 - 42.857298
 counts:
   entries: 3
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-74000804:
     gersId: null
@@ -64,49 +64,49 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000804
       match:
         candidates:
-        - gers: cfd13d39-5688-4dfa-bd14-1cd842849f8d
-          version: 1
-          score: 0.0
-          distM: 172.4
-          areaM2: 178.0
-          name: null
-          evidence: []
-        - gers: 3014aef3-e251-41ae-a910-d8cbee570ef8
-          version: 1
-          score: 0.0
-          distM: 210.0
-          areaM2: 153.6
-          name: null
-          evidence: []
-        - gers: 87ecf216-0973-4651-9c29-e2d58430384a
-          version: 1
-          score: 0.0
-          distM: 226.8
-          areaM2: 55.7
-          name: null
-          evidence: []
-        - gers: 38e44cb6-f449-4a0d-9a20-9e9ee50b76ef
+        - gers: faaea697-2786-4a94-a3b9-4e84ea2b9d75
           version: 4
           score: 0.0
-          distM: 275.9
-          areaM2: 134.3
+          distM: 296.2
+          areaM2: 95.9
           name: null
           evidence: []
-        - gers: 7bdd8b8c-20e7-47f8-86ab-f8b8c868682b
+        - gers: c3daa76f-dc7a-478b-b4e1-32828023d3c1
           version: 4
           score: 0.0
-          distM: 250.6
-          areaM2: 196.8
+          distM: 274.2
+          areaM2: 192.7
+          name: null
+          evidence: []
+        - gers: e8c234aa-8045-400d-93f8-642985c36af9
+          version: 4
+          score: 0.0
+          distM: 265.7
+          areaM2: 166.1
+          name: null
+          evidence: []
+        - gers: 42de2fc4-7818-4ee9-bcf3-fd8524f00834
+          version: 4
+          score: 0.0
+          distM: 267.7
+          areaM2: 130.6
+          name: null
+          evidence: []
+        - gers: b16a05d9-e2df-47b1-9910-180650ec2fdf
+          version: 4
+          score: 0.0
+          distM: 251.5
+          areaM2: 310.1
           name: null
           evidence: []
   78724da5-2887-4d09-89be-f4b538cb9151:
     gersId: 78724da5-2887-4d09-89be-f4b538cb9151
     nrhpRefs:
     - '81000264'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 78724da5-2887-4d09-89be-f4b538cb9151 score 115.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Pocahontas
     countySlug: pocahontas
@@ -114,22 +114,35 @@ models:
     overture:
     - gersId: 78724da5-2887-4d09-89be-f4b538cb9151
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 516221
+    sha256: 5c077b5656185d4a303983f1a207e4b44c77660d0e2402399a5c411c0d7988ff
     web:
     - ref: '81000264'
       name: Pocahontas County Courthouse
       city: Pocahontas
       county: Pocahontas
       address: Court Sq.
-      lon: -94.66899762699995
-      lat: 42.73710654100006
+      lon: -94.66886367
+      lat: 42.7371497
       gers: 78724da5-2887-4d09-89be-f4b538cb9151
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.0
+      total: 14.6
+    anchor:
+      lon: -94.66886367
+      lat: 42.7371497
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000f73aa92fcbaa57c0e12aaad95e5e454023a4c920d2aa57c05ea8b2de5e5e4540ac42b923d2aa57c0b69613fe565e4540b6792d32cbaa57c039190bf9565e4540f73aa92fcbaa57c0e12aaad95e5e4540
+      bbox:
+      - -94.6690759
+      - 42.7370292
+      - -94.6686515
+      - 42.7372702
     metadata:
       nrhp:
         ref: '81000264'
@@ -171,11 +184,11 @@ models:
           areaM2: 126.7
           name: null
           evidence: []
-        - gers: 40548bd5-c24b-428d-88c9-5c166f146302
+        - gers: c827ecca-509f-4f3f-aa3a-eb03930ac9dd
           version: 4
           score: 0.0
-          distM: 272.4
-          areaM2: 610.6
+          distM: 288.7
+          areaM2: 286.2
           name: null
           evidence: []
         - gers: e4aa12b2-3e4a-456d-a0fd-9810d6455d96
@@ -185,37 +198,66 @@ models:
           areaM2: 1331.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   8d0a9f12-4abd-4d1b-8bd5-7826ae1b7b9a:
     gersId: 8d0a9f12-4abd-4d1b-8bd5-7826ae1b7b9a
     nrhpRefs:
     - '94000086'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 8d0a9f12-4abd-4d1b-8bd5-7826ae1b7b9a score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'IDENTITY GATE despite passing scores: outline 627.7 m2 is ~double documented 32x90 ft church (267 m2), merged
+      with eastern neighbour; church placed in west half by inference, east half empty.'
+    heldRefs:
+    - '94000086'
     county: Pocahontas
     countySlug: pocahontas
     alsoInCounties: []
     overture:
     - gersId: 8d0a9f12-4abd-4d1b-8bd5-7826ae1b7b9a
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 233613
+    sha256: 0e855c15e5dbcaecb0fd163b42ebd19e7ac97d4a1acaf4657d6e99ade909f3a7
     web:
     - ref: '94000086'
       name: Saints Peter and Paul Catholic Church
       city: Pocahontas
       county: Pocahontas
       address: 16 Second Ave. NW
-      lon: -94.67119172399998
-      lat: 42.73465216400007
+      lon: -94.671256
+      lat: 42.734695
       gers: 8d0a9f12-4abd-4d1b-8bd5-7826ae1b7b9a
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.8
+      total: 17.5
+    anchor:
+      lon: -94.671256
+      lat: 42.734695
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000002aaa7ea5f3aa57c015580053065e4540b936548cf3aa57c08d4127840e5e45400af5f411f8aa57c0cf30b5a50e5e45407b681f2bf8aa57c056478e74065e45402aaa7ea5f3aa57c015580053065e4540
+      bbox:
+      - -94.671397
+      - 42.734568
+      - -94.671115
+      - 42.734822
     metadata:
       nrhp:
         ref: '94000086'
@@ -271,3 +313,18 @@ models:
           areaM2: 75.0
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.7
+        scores:
+          massing_roof: 4.5
+          openings_bays: 4.0
+          features: 4.0
+          materials_color: 4.0
+          footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'IDENTITY GATE despite passing scores: outline 627.7 m2 is ~double documented 32x90 ft church (267 m2),
+          merged with eastern neighbour; church placed in west half by inference, east half empty.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

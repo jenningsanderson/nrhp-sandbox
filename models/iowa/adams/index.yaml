@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 5
   finished: 0
-  held: 0
-  queued: 2
+  held: 2
+  queued: 0
   unmatched: 3
   publishableRefs: 0
 models:
@@ -156,37 +156,51 @@ models:
           evidence:
           - dist 20.6m
           - polygon-overlap 1.00
-  4e02a377-b9ff-4f04-9c8b-c209d1e1c8f3:
-    gersId: 4e02a377-b9ff-4f04-9c8b-c209d1e1c8f3
+  170193bd-7dcf-4afa-ab96-13c4ccf705b0:
+    gersId: 170193bd-7dcf-4afa-ab96-13c4ccf705b0
     nrhpRefs:
     - '91000119'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4e02a377-b9ff-4f04-9c8b-c209d1e1c8f3 score 37.1 dist 2.9m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.10; see JUDGE.md Re-Judge
+    heldRefs:
+    - '91000119'
     county: Adams
     countySlug: adams
     alsoInCounties: []
     overture:
-    - gersId: 4e02a377-b9ff-4f04-9c8b-c209d1e1c8f3
+    - gersId: 170193bd-7dcf-4afa-ab96-13c4ccf705b0
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 484664
+    sha256: b41819b2ca8f1232e103211ceaf43e0db2933bced958783a67cbe451ac1d344a
     web:
     - ref: '91000119'
       name: Adams County Jail
       city: Corning
       county: Adams
       address: 1000 Benton Ave.
-      lon: -94.73482783699995
-      lat: 40.992111746000035
-      gers: 4e02a377-b9ff-4f04-9c8b-c209d1e1c8f3
-      eave: null
-      total: null
-    anchor: null
+      lon: -94.73480505
+      lat: 40.99203605
+      gers: 170193bd-7dcf-4afa-ab96-13c4ccf705b0
+      eave: 7.2
+      total: 8.7
+    anchor:
+      lon: -94.73480505
+      lat: 40.99203605
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000e40fabe408af57c05580947dfc7e4440de0abcee08af57c027648cb4f97e4440e047da3205af57c0a4b38295f97e4440e64cc92805af57c0d2cf8a5efc7e4440e40fabe408af57c05580947dfc7e4440
+      bbox:
+      - -94.7349202
+      - 40.9919917
+      - -94.7346899
+      - 40.9920804
     metadata:
       nrhp:
         ref: '91000119'
@@ -243,37 +257,67 @@ models:
           areaM2: 865.3
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: independent re-judge mean 3.10; see JUDGE.md
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   c5db4551-9e04-4035-b691-685298c0890d:
     gersId: c5db4551-9e04-4035-b691-685298c0890d
     nrhpRefs:
     - '93000954'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c5db4551-9e04-4035-b691-685298c0890d score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 2.90; see JUDGE.md Re-Judge
+    heldRefs:
+    - '93000954'
     county: Adams
     countySlug: adams
     alsoInCounties: []
     overture:
     - gersId: c5db4551-9e04-4035-b691-685298c0890d
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 939481
+    sha256: c6d3ec6eed35651996ce5039a0ccac4f726ceb71c86d08cf3f037f2a45852887
     web:
     - ref: '93000954'
       name: Corning Opera House
       city: Corning
       county: Adams
       address: 800 Davis Ave.
-      lon: -94.73376579699999
-      lat: 40.99014602300008
+      lon: -94.73391993
+      lat: 40.9902206
       gers: c5db4551-9e04-4035-b691-685298c0890d
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.6
+      total: 13.2
+    anchor:
+      lon: -94.73391993
+      lat: 40.9902206
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000b000000ee71f096f5ae57c03e0fa441c07e444005b4be92f5ae57c05b087250c27e444082148612f7ae57c01a47f652c27e4440cc51369bfdae57c073785270c27e4440cbdb6c07feae57c085b53176c27e4440a273c817feae57c03c50a73cba7e44407cfec57df5ae57c02a13c836ba7e4440059db580f5ae57c09fef0280be7e4440e77dd23ff7ae57c07b754474be7e4440c91f0c3cf7ae57c07acb3049c07e4440ee71f096f5ae57c03e0fa441c07e4440
+      bbox:
+      - -94.7342586
+      - 40.9900578
+      - -94.7337336
+      - 40.9903095
     metadata:
       nrhp:
         ref: '93000954'
@@ -332,6 +376,22 @@ models:
           name: Corning Public Library
           evidence:
           - name-sim 0.54 'Corning Public Library'
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 2.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: independent re-judge mean 2.90; see JUDGE.md
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000774:
     gersId: null
     nrhpRefs:

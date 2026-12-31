@@ -11,43 +11,58 @@ boundsEnvelopePlus1km:
 - 43.188679
 counts:
   entries: 2
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   5c2ac0b1-90dd-4277-ae99-9c3746cf2adc:
     gersId: 5c2ac0b1-90dd-4277-ae99-9c3746cf2adc
     nrhpRefs:
     - '77001504'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 5c2ac0b1-90dd-4277-ae99-9c3746cf2adc score 37.1 dist 2.9m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Pediment/columns now present but pavilion still reads narrow at render edge and side windows are sparse singles
+      vs photographed grouped tall windows; library/garage split estimated in merged L outline.
+    heldRefs:
+    - '77001504'
     county: O Brien
     countySlug: o_brien
     alsoInCounties: []
     overture:
     - gersId: 5c2ac0b1-90dd-4277-ae99-9c3746cf2adc
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 256417
+    sha256: 71690775e03f9a90dedffbd251bb2b26cb8fd4bb0f24213b77f0d57ec160f96b
     web:
     - ref: '77001504'
       name: Carnegie Library
       city: Sheldon
       county: O Brien
       address: 321 10th St.
-      lon: -95.85418870699999
-      lat: 43.17967911200003
+      lon: -95.85418171
+      lat: 43.17981935
       gers: 5c2ac0b1-90dd-4277-ae99-9c3746cf2adc
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 9.4
+    anchor:
+      lon: -95.85418171
+      lat: 43.17981935
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000b00000066005e55acf657c049939c5d089745406c02b111adf657c033d307dc049745401fad20bcacf657c01b6327bc0497454095dd825badf657c0ca9e4ec30197454008180225aaf657c00c66023400974540146a9780a9f657c05e2adb2c039745406ec905c2a9f657c0b75b374a0397454014538e6ea9f657c01b9139e004974540a33b889da9f657c021c43afa04974540afd2382fa9f657c0df86bdf50697454066005e55acf657c049939c5d08974540
+      bbox:
+      - -95.8543309
+      - 43.1796937
+      - -95.8540762
+      - 43.1799428
     metadata:
       nrhp:
         ref: '77001504'
@@ -101,14 +116,29 @@ models:
           areaM2: 562.5
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: Pediment/columns now present but pavilion still reads narrow at render edge and side windows are sparse
+          singles vs photographed grouped tall windows; library/garage split estimated in merged L outline.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   09bb00e9-0bc4-4d38-9e44-91dc3f1108a5:
     gersId: 09bb00e9-0bc4-4d38-9e44-91dc3f1108a5
     nrhpRefs:
     - '81000656'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 09bb00e9-0bc4-4d38-9e44-91dc3f1108a5 score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: O Brien
     countySlug: o_brien
@@ -116,22 +146,35 @@ models:
     overture:
     - gersId: 09bb00e9-0bc4-4d38-9e44-91dc3f1108a5
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 318768
+    sha256: 5a795dfbc633c492db4bfd958c259a711d0fb25a136c2ad2a2a0bba59991fda0
     web:
     - ref: '81000656'
       name: O'Brien County Courthouse
       city: Primghar
       county: O Brien
       address: Fir Ave.
-      lon: -95.62750964799994
-      lat: 43.086784513000055
+      lon: -95.62758428
+      lat: 43.08679685
       gers: 09bb00e9-0bc4-4d38-9e44-91dc3f1108a5
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.2
+      total: 12.0
+    anchor:
+      lon: -95.62758428
+      lat: 43.08679685
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000a441c01028e857c0bfc0070a178b4540b67e9f1628e857c013e2804c218b454031bced9d2ce857c096647847218b4540541fa3972ce857c04243ff04178b4540a441c01028e857c0bfc0070a178b4540
+      bbox:
+      - -95.6277232
+      - 43.08664
+      - -95.6274454
+      - 43.0869537
     metadata:
       nrhp:
         ref: '81000656'
@@ -186,3 +229,17 @@ models:
           areaM2: 320.8
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

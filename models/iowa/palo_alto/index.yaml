@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 2
+  held: 2
+  queued: 0
   unmatched: 2
   publishableRefs: 0
 models:
@@ -186,34 +186,51 @@ models:
     gersId: 98587d09-acaa-4d8d-bc90-e3658930e16a
     nrhpRefs:
     - '77000545'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 98587d09-acaa-4d8d-bc90-e3658930e16a score 31.6 dist 8.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Identity/orientation gate still unverified (assumptive-nearest; photo caption looking-northwest conflicts
+      with front-taken-as-north) and footprint is main-block-only, with porch/solarium/kitchen/rear wings modelled beyond
+      the outline. Candidate geometry now contains the deeper square-pier porch and flat-slab long-glazed solarium with stained-glass
+      band, but the supplied render viewpoint hides the front composition, so that fix is not visually verified against photos
+      1/3 in render.png; rear/kitchen wings and chimneys read in render.
+    heldRefs:
+    - '77000545'
     county: Palo Alto
     countySlug: palo_alto
     alsoInCounties: []
     overture:
     - gersId: 98587d09-acaa-4d8d-bc90-e3658930e16a
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 313247
+    sha256: 3e2f552f759ed706dcedb61230565fbcc2eeb61a7a523c3ff0e289fa99deaa32
     web:
     - ref: '77000545'
       name: Ormsby-Kelly House
       city: Emmetsburg
       county: Palo Alto
       address: 2403 W. 7th St.
-      lon: -94.68408634399998
-      lat: 43.11274624300006
+      lon: -94.68425548
+      lat: 43.11271415
       gers: 98587d09-acaa-4d8d-bc90-e3658930e16a
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 9.6
+    anchor:
+      lon: -94.68425548
+      lat: 43.11271415
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000009e1dbaeacbab57c03ae97de36b8e45404b5645b8c9ab57c00460f2f56b8e45403a306fc4c9ab57c0a92226f26e8e4540c19778f6cbab57c0dfabb1df6e8e45409e1dbaeacbab57c03ae97de36b8e4540
+      bbox:
+      - -94.6843239
+      - 43.1126675
+      - -94.684187
+      - 43.1127608
     metadata:
       nrhp:
         ref: '77000545'
@@ -268,38 +285,74 @@ models:
           areaM2: 182.2
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: 'Front composition does not read as photographed: square-pier porch is barely visible in render and solarium
+          is a small hipped block with small blue windows, not long rectangular glazing topped by square stained-glass panels
+          beside the porch; east kitchen wing and 1890 rear wing protrude beyond a main-block-only outline. Photo caption
+          ''looking north'' also conflicts with README front-taken-as-north, so orientation/solarium-kitchen handedness needs
+          verification. Identity is assumptive-nearest, unverified.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   9d1cbd60-e41c-4513-b7c2-50b88d130813:
     gersId: 9d1cbd60-e41c-4513-b7c2-50b88d130813
     nrhpRefs:
     - '83000397'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 9d1cbd60-e41c-4513-b7c2-50b88d130813 score 25.7 dist 14.3m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Stage-5 improvements verified: centre pavilion is taller/deeper with large arched recess and stepped stone
+      buttresses, main windows are now tall rectangular sash engaging the stringcourse, and round gable window/unevidenced
+      chimney are gone. Still held: pavilion reads as a brown gabled vestibule merging into the main tile roof rather than
+      the photographed shaped-parapet pavilion, buttresses are oversized/pale, and brick walls and roof are too close in tone,
+      flattening the Carnegie-library identity. East-front orientation and vestibule split inside the merged rectangle remain
+      inferred/estimated.'
+    heldRefs:
+    - '83000397'
     county: Palo Alto
     countySlug: palo_alto
     alsoInCounties: []
     overture:
     - gersId: 9d1cbd60-e41c-4513-b7c2-50b88d130813
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 218244
+    sha256: 30d94f31514f309c477b0ab0981971775d7179feb700c02df068b67eca665499
     web:
     - ref: '83000397'
       name: Emmetsburg Public Library
       city: Emmetsburg
       county: Palo Alto
       address: 10th St. on Courthouse Sq.
-      lon: -94.69816975099997
-      lat: 43.08867614700006
+      lon: -94.69841805
+      lat: 43.08870458
       gers: 9d1cbd60-e41c-4513-b7c2-50b88d130813
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.8
+      total: 9.0
+    anchor:
+      lon: -94.69841805
+      lat: 43.08870458
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000c90f4bb9b1ac57c095db51f75c8b4540b6e0a018b4ac57c089a361e75c8b454009c8f209b4ac57c00e661360588b45401cf79caab1ac57c0af5dda70588b4540c90f4bb9b1ac57c095db51f75c8b4540
+      bbox:
+      - -94.6984922
+      - 43.0886345
+      - -94.6983439
+      - 43.0887746
     metadata:
       nrhp:
         ref: '83000397'
@@ -332,3 +385,20 @@ models:
           areaM2: 161.8
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: 'Centre entrance pavilion is understated: render has a low gabled vestibule with round window and token
+          buttresses, while photo shows a taller projecting pavilion with large arched entrance recess, stepped stone corner
+          buttresses/quoins and shaped parapet/gable. Tall windows render strongly arched; photographed windows are tall rectangular
+          sash with stone lintels/stringcourse. Prominent chimney is not evident in photo.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

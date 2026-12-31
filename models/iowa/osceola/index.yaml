@@ -12,43 +12,57 @@ boundsEnvelopePlus1km:
 counts:
   entries: 1
   finished: 0
-  held: 0
-  queued: 1
+  held: 1
+  queued: 0
   unmatched: 0
   publishableRefs: 0
 models:
-  f63bddd5-ab3e-4dcf-9a98-2dabc5f657ed:
-    gersId: f63bddd5-ab3e-4dcf-9a98-2dabc5f657ed
+  5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e:
+    gersId: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
     nrhpRefs:
     - '81000261'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS f63bddd5-ab3e-4dcf-9a98-2dabc5f657ed score 26.9 dist 13.1m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Portico now two storeys but columns read thin/clustered under a small triangular pediment; photos show flat
+      entablature/balustrade with oculi above paired tall sash, which still reads narrow.
+    heldRefs:
+    - '81000261'
     county: Osceola
     countySlug: osceola
     alsoInCounties: []
     overture:
-    - gersId: f63bddd5-ab3e-4dcf-9a98-2dabc5f657ed
-      version: 4
+    - gersId: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
+      version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 374529
+    sha256: db5d1d6b624fdde108e83629f389c7c7e44a525bf6aa3811443c82b287718896
     web:
     - ref: '81000261'
       name: Osceola County Courthouse
       city: Sibley
       county: Osceola
       address: 3rd Ave. and 8th St.
-      lon: -95.74792207299998
-      lat: 43.402063644000066
-      gers: f63bddd5-ab3e-4dcf-9a98-2dabc5f657ed
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.74934854
+      lat: 43.40209264
+      gers: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
+      eave: 11.5
+      total: 13.0
+    anchor:
+      lon: -95.74934854
+      lat: 43.40209264
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000e000000be6081f9f5ef57c00ed76a0f7bb34540b17e7dbef7ef57c0cd71135a7bb3454081841733f8ef57c02f1c638275b34540caaf7a1bf6ef57c023884e2a75b34540bea59c2ff6ef57c03c889d2974b34540ffaecf9cf5ef57c05fd4491174b345401d554d10f5ef57c018e0ccf973b3454041a1f9f7f4ef57c089c3883375b3454090d14bd6f2ef57c053b0c6d974b34540d1089167f2ef57c05cea7b687ab345400c040132f4ef57c04404d2b47ab3454048927b15f4ef57c0550d67237cb345408eaed2ddf5ef57c0a967e66e7cb34540be6081f9f5ef57c00ed76a0f7bb34540
+      bbox:
+      - -95.7495239
+      - 43.4019768
+      - -95.7491702
+      - 43.4022349
     metadata:
       nrhp:
         ref: '81000261'
@@ -104,3 +118,18 @@ models:
           areaM2: 138.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: Portico now two storeys but columns read thin/clustered under a small triangular pediment; photos show
+          flat entablature/balustrade with oculi above paired tall sash, which still reads narrow.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

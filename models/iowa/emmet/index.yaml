@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 3
   finished: 0
-  held: 0
-  queued: 1
+  held: 1
+  queued: 0
   unmatched: 2
   publishableRefs: 0
 models:
@@ -106,33 +106,49 @@ models:
     gersId: 098967fc-e189-4791-bde8-0143642c3530
     nrhpRefs:
     - '86001426'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 098967fc-e189-4791-bde8-0143642c3530 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'IDENTITY GATE: GERS outline is an 8.3x12.5 m rectangle fragment (103.8 m2), not the documented 65-ft-diameter
+      (308 m2) true-round plan; model overflows outline, centre approximate. Cupola correctly removed, but roof cone reads
+      shallow with pale segment gaps at eave.'
+    heldRefs:
+    - '86001426'
     county: Emmet
     countySlug: emmet
     alsoInCounties: []
     overture:
     - gersId: 098967fc-e189-4791-bde8-0143642c3530
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 176165
+    sha256: 4684070639b2bb31145004b8579f978dc31c49703d20c96125559395ff8dd8e4
     web:
     - ref: '86001426'
       name: Thomsen Round Barn
       city: Armstrong
       county: Emmet
       address: Off IA 15
-      lon: -94.49805446999994
-      lat: 43.34611686100004
+      lon: -94.498038
+      lat: 43.3461145
       gers: 098967fc-e189-4791-bde8-0143642c3530
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.5
+      total: 12.2
+    anchor:
+      lon: -94.498038
+      lat: 43.3461145
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000052b5dd04df9f57c07442e8a04bac454052b5dd04df9f57c06ce9d1544fac4540d45fafb0e09f57c06ce9d1544fac4540d45fafb0e09f57c07442e8a04bac454052b5dd04df9f57c07442e8a04bac4540
+      bbox:
+      - -94.498089
+      - 43.346058
+      - -94.497987
+      - 43.346171
     metadata:
       nrhp:
         ref: '86001426'
@@ -190,6 +206,22 @@ models:
           areaM2: 90.9
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 1.5
+        footprint_problem: too-small
+        held_reason: 'IDENTITY GATE: GERS outline is an 8.3x12.5 m rectangle fragment (103.8 m2), not the documented 65-ft-diameter
+          (308 m2) true-round plan; model overflows outline, centre approximate. Cupola correctly removed, but roof cone reads
+          shallow with pale segment gaps at eave.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000869:
     gersId: null
     nrhpRefs:

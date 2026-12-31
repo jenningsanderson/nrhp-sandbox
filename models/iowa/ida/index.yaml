@@ -11,43 +11,57 @@ boundsEnvelopePlus1km:
 - 42.505128
 counts:
   entries: 5
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 1
+  held: 3
+  queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   c4a08efb-c462-49eb-958c-ac25241f29d1:
     gersId: c4a08efb-c462-49eb-958c-ac25241f29d1
     nrhpRefs:
     - '74000787'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c4a08efb-c462-49eb-958c-ac25241f29d1 score 64.6 dist 0.4m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.30; see JUDGE.md Re-Judge
+    heldRefs:
+    - '74000787'
     county: Ida
     countySlug: ida
     alsoInCounties: []
     overture:
     - gersId: c4a08efb-c462-49eb-958c-ac25241f29d1
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 922033
+    sha256: 3e80ebc9360f43bf955e1206dcf121e48b0e6ad6e4f12fd9753295e13158bbd6
     web:
     - ref: '74000787'
       name: Ida County Courthouse
       city: Ida Grove
       county: Ida
       address: 401 Moorehead St.
-      lon: -95.46758333599996
-      lat: 42.342043217000025
+      lon: -95.46778926
+      lat: 42.34204553
       gers: c4a08efb-c462-49eb-958c-ac25241f29d1
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.8
+      total: 21.7
+    anchor:
+      lon: -95.46778926
+      lat: 42.34204553
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000170000004e3ee2fcf2dd57c0c9edf208c92b454030534953f3dd57c0c3e80313c92b4540dd820074f3dd57c0354ef9c6c62b4540011764cbf2dd57c006402663c62b45401f752acff2dd57c0a11e91a5c52b4540b4ad669df1dd57c053252598c52b454067cb03a2f1dd57c00d1d3ba8c42b45406e0a75a2eedd57c0cb2dad86c42b45405ccd959ceedd57c06b9505b8c52b4540f233e48eeddd57c0481b47acc52b45409e35898beddd57c07d8a2d4ec62b45407b1a8b01eddd57c06b4d4e48c62b4540ce01ddf2ecdd57c0f29ab22ec92b454081a9b063eddd57c022a98592c92b4540807566cceedd57c0c3a04ca3c92b4540a4d81bc6eedd57c0150f39c7ca2b45406e07d968efdd57c051cbc5ceca2b4540bb4560acefdd57c080d99832cb2b4540f0cb4f60f0dd57c02d095053cb2b45407203f4b1f1dd57c05d03b6deca2b4540967db2bdf1dd57c0876ef607ca2b454078a686ecf2dd57c0879c082cca2b45404e3ee2fcf2dd57c0c9edf208c92b4540
+      bbox:
+      - -95.4679842
+      - 42.341935
+      - -95.4675872
+      - 42.3421425
     metadata:
       nrhp:
         ref: '74000787'
@@ -103,37 +117,67 @@ models:
           areaM2: 165.3
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.3
+        mean: 3.3
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: independent re-judge mean 3.30; see JUDGE.md
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   b296d762-3a0b-4ead-9ac6-cd46c657308e:
     gersId: b296d762-3a0b-4ead-9ac6-cd46c657308e
     nrhpRefs:
     - '74000788'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS b296d762-3a0b-4ead-9ac6-cd46c657308e score 35.4 dist 4.6m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.10; see JUDGE.md Re-Judge
+    heldRefs:
+    - '74000788'
     county: Ida
     countySlug: ida
     alsoInCounties: []
     overture:
     - gersId: b296d762-3a0b-4ead-9ac6-cd46c657308e
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 498812
+    sha256: b80e9d0c8fa6bbc4d5f8177ca177f029dfe29c2eac0a81f21a2a2a812a19c3a8
     web:
     - ref: '74000788'
       name: Moorehead Stagecoach Inn
       city: Ida Grove
       county: Ida
       address: Off U.S. 59
-      lon: -95.47922982799997
-      lat: 42.35421940400005
+      lon: -95.4792715
+      lat: 42.35431283
       gers: b296d762-3a0b-4ead-9ac6-cd46c657308e
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.7
+      total: 6.2
+    anchor:
+      lon: -95.4792715
+      lat: 42.35431283
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000007000000dec66647aade57c0f6effacc592d45407e703e75acde57c06bb8c83d5d2d45403c33c170aede57c0de9387855a2d4540603dee5badde57c0bbf1eec8582d4540aef4da6cacde57c079ce16105a2d4540d2fe0758abde57c0562c7e53582d4540dec66647aade57c0f6effacc592d4540
+      bbox:
+      - -95.479397
+      - 42.354258
+      - -95.479143
+      - 42.354408
     metadata:
       nrhp:
         ref: '74000788'
@@ -159,6 +203,20 @@ models:
           name: null
           evidence:
           - dist 4.6m
+        - gers: 120bea18-3185-4cb2-af4f-ee7b771d8ad7
+          version: 1
+          score: 0.0
+          distM: 167.2
+          areaM2: 28.0
+          name: null
+          evidence: []
+        - gers: f3e138c9-f571-4c1f-b25c-8559ff9eb567
+          version: 1
+          score: 0.0
+          distM: 164.9
+          areaM2: 108.9
+          name: Pioneer Cabin/Schoolhouse
+          evidence: []
         - gers: 73370200-e993-4862-b4f9-71c76a6e1470
           version: 1
           score: 0.0
@@ -173,20 +231,22 @@ models:
           areaM2: 190.1
           name: null
           evidence: []
-        - gers: e245dafe-b767-4551-a7c3-a44f673be188
-          version: 4
-          score: 0.0
-          distM: 281.6
-          areaM2: 60.2
-          name: null
-          evidence: []
-        - gers: 120bea18-3185-4cb2-af4f-ee7b771d8ad7
-          version: 1
-          score: 0.0
-          distM: 167.2
-          areaM2: 28.0
-          name: null
-          evidence: []
+      footprintNote: unsure-match
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: unsure-match
+        held_reason: independent re-judge mean 3.10; see JUDGE.md
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-83000369:
     gersId: null
     nrhpRefs:
@@ -234,6 +294,13 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000369
       match:
         candidates:
+        - gers: 6dab32ea-e92e-4d11-9f57-fc6a168021c9
+          version: 1
+          score: 0.0
+          distM: 243.5
+          areaM2: 2251.0
+          name: Bomgaars
+          evidence: []
         - gers: ae04806a-7b19-432e-95ee-81279ce89140
           version: 2
           score: 0.0
@@ -248,58 +315,65 @@ models:
           areaM2: 44.9
           name: null
           evidence: []
-        - gers: 6dab32ea-e92e-4d11-9f57-fc6a168021c9
+        - gers: 9692c051-b5c3-4168-8395-3ec377d3ab29
           version: 1
           score: 0.0
-          distM: 243.5
-          areaM2: 2251.0
-          name: Bomgaars
+          distM: 211.3
+          areaM2: 1705.2
+          name: Food Pride
           evidence: []
-        - gers: 6e84e3d0-1542-4269-ad64-79cf4cfa25af
+        - gers: 291184dc-7618-4d49-b957-faf3af95c53b
           version: 2
           score: 0.0
-          distM: 299.6
-          areaM2: 466.0
-          name: null
-          evidence: []
-        - gers: d07a9da4-35a8-48dd-b39c-81095dc0e67a
-          version: 2
-          score: 0.0
-          distM: 239.5
-          areaM2: 1413.0
+          distM: 136.6
+          areaM2: 843.6
           name: null
           evidence: []
   aeda8320-7c4a-45ec-b1ce-9561c4526e1f:
     gersId: aeda8320-7c4a-45ec-b1ce-9561c4526e1f
     nrhpRefs:
     - '86001438'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS aeda8320-7c4a-45ec-b1ce-9561c4526e1f score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.00; see JUDGE.md Re-Judge
+    heldRefs:
+    - '86001438'
     county: Ida
     countySlug: ida
     alsoInCounties: []
     overture:
     - gersId: aeda8320-7c4a-45ec-b1ce-9561c4526e1f
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 415407
+    sha256: 498f78f3542bd651c83b170220da2ad869c123a30a905f6beb47c389505ee36b
     web:
     - ref: '86001438'
       name: Waveland Round Barn
       city: Cushing
       county: Ida
       address: Off US 20
-      lon: -95.70289277199998
-      lat: 42.49612768700007
+      lon: -95.702972
+      lat: 42.49607875
       gers: aeda8320-7c4a-45ec-b1ce-9561c4526e1f
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.0
+      total: 11.2
+    anchor:
+      lon: -95.702972
+      lat: 42.49607875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000efaeb321ffec57c0ae9ae7887c3f4540e48233f8fbec57c06dab59677c3f45408b51d7dafbec57c0ff243e77823f4540957d5704ffec57c011902fa1823f4540efaeb321ffec57c0ae9ae7887c3f4540
+      bbox:
+      - -95.703072
+      - 42.495984
+      - -95.702872
+      - 42.496174
     metadata:
       nrhp:
         ref: '86001438'
@@ -355,15 +429,30 @@ models:
           areaM2: 49.0
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 3.0
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: independent re-judge mean 3.00; see JUDGE.md
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   de808470-e0a0-4c7b-84e3-f1aaf3cb6acb:
     gersId: de808470-e0a0-4c7b-84e3-f1aaf3cb6acb
     nrhpRefs:
     - '88001945'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS de808470-e0a0-4c7b-84e3-f1aaf3cb6acb score 24.2 dist 15.8m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Ida
     countySlug: ida
@@ -371,22 +460,35 @@ models:
     overture:
     - gersId: de808470-e0a0-4c7b-84e3-f1aaf3cb6acb
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 701430
+    sha256: a23619fcbe52a08284f68147b7fded62446861829418d8666c79d664c06289e8
     web:
     - ref: '88001945'
       name: Warnock, Dr. Francis B., House
       city: Battle Creek
       county: Ida
       address: 201 Maple St.
-      lon: -95.60062634199994
-      lat: 42.31559850700006
+      lon: -95.6006372
+      lat: 42.31580047
       gers: de808470-e0a0-4c7b-84e3-f1aaf3cb6acb
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.9
+      total: 15.6
+    anchor:
+      lon: -95.6006372
+      lat: 42.31580047
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000ebe3a1ef6ee657c00917f2086e284540a8e507ae72e657c0dfc5562b6e2845407e7d63be72e657c0707841446a284540c17bfdff6ee657c0050a06216a284540ebe3a1ef6ee657c00917f2086e284540
+      bbox:
+      - -95.6007534
+      - 42.3157388
+      - -95.600521
+      - 42.3158621
     metadata:
       nrhp:
         ref: '88001945'
@@ -440,3 +542,19 @@ models:
           areaM2: 327.1
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

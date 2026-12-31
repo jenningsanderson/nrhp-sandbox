@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 3
+  held: 3
+  queued: 0
   unmatched: 1
   publishableRefs: 0
 models:
@@ -21,33 +21,49 @@ models:
     gersId: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
     nrhpRefs:
     - '100004426'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS b04dbb22-c65a-4a28-a17d-7bec71cb91c3 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Substitute evidence only (nomination not digitized): hotel red brick/frieze/cornice now read, but adjacent
+      bank renders as a whole cream block (only its cornice should be tan) and porch columns read dark/thin; outline merges
+      hotel+bank, split estimated, porch outside outline.'
+    heldRefs:
+    - '100004426'
     county: Wayne
     countySlug: wayne
     alsoInCounties: []
     overture:
     - gersId: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
       version: 1
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 390433
+    sha256: b4efeb0e3a3d17e183fa1a83392be2109d7a3b6a96603483c03aa3ce5d7232a7
     web:
     - ref: '100004426'
       name: Hotel Rea
       city: Corydon
       county: Wayne
       address: 207 W. State St.
-      lon: -93.31937899999997
-      lat: 40.75791700000008
+      lon: -93.3193974
+      lat: 40.75799887
       gers: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.8
+      total: 9.4
+    anchor:
+      lon: -93.3193974
+      lat: 40.75799887
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000090000005b96afcb705457c03db7d09508614440fa6afde3735457c0193d128a086144407dedf4de735457c0c245387705614440eed34c52745457c02d866176056144409bd5f14e745457c0e1acd22703614440e7d6b5076b5457c08ddc894803614440f913950d6b5457c06265d938076144409d572bc9705457c06d6fb724076144405b96afcb705457c03db7d09508614440
+      bbox:
+      - -93.3195997
+      - 40.7579088
+      - -93.3190326
+      - 40.7580745
     metadata:
       nrhp:
         ref: '100004426'
@@ -104,6 +120,22 @@ models:
           areaM2: 79.2
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Substitute evidence only (nomination not digitized): hotel red brick/frieze/cornice now read, but adjacent
+          bank renders as a whole cream block (only its cornice should be tan) and porch columns read dark/thin; outline merges
+          hotel+bank, split estimated, porch outside outline.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-75000701:
     gersId: null
     nrhpRefs:
@@ -162,33 +194,51 @@ models:
     gersId: 69807a95-9ba8-453f-8dcd-c9716d31ec15
     nrhpRefs:
     - '79000947'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 69807a95-9ba8-453f-8dcd-c9716d31ec15 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Stage-5 fix verified in render: 1918 SW addition is now pale clapboard with a flat wide-eaved slab roof and
+      five-window band tight below the eaves, restoring brick-vs-frame contrast vs nomination photo 5. Still held: addition
+      slab/volume is oversized and cream-dominant, east porch spindle/frieze and blind triangular dormers/deck balustrade
+      remain token vs photos 1/3, and the unexplained SE lobe of the merged outline remains unmodelled, so footprint fit stays
+      below gate.'
+    heldRefs:
+    - '79000947'
     county: Wayne
     countySlug: wayne
     alsoInCounties: []
     overture:
     - gersId: 69807a95-9ba8-453f-8dcd-c9716d31ec15
       version: 4
+    footprintProblem: one-of-several
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 477137
+    sha256: 266c118ba5405e194a640aa2d55e904407bce7428b08b71a4b91436560095884
     web:
     - ref: '79000947'
       name: Tedford, W. H., House
       city: Corydon
       county: Wayne
       address: 312 S. West St.
-      lon: -93.32362482399998
-      lat: 40.75681490900007
+      lon: -93.32363563
+      lat: 40.75680206
       gers: 69807a95-9ba8-453f-8dcd-c9716d31ec15
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 10.2
+    anchor:
+      lon: -93.32363563
+      lat: 40.75680206
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000d000000f10cbf40b55457c06420cf2edf6044402194f771b45457c04cde0033df604440f10f5b7ab45457c003209331e360444085af54bcb65457c07465ab26e36044407f935cb4b65457c034ca445bdf6044409c470f8db85457c0cf8e0a52df604440546a9b87b85457c030890edcdc60444002898109b75457c0d685c4e2dc604440f6679a0bb75457c0d0f0660dde6044400e373badb65457c0fa6f140fde60444085984baab65457c01e1e1db2dc604440748fb63bb55457c0c51ad3b8dc604440f10cbf40b55457c06420cf2edf604440
+      bbox:
+      - -93.3237641
+      - 40.7567351
+      - -93.3235135
+      - 40.7569334
     metadata:
       nrhp:
         ref: '79000947'
@@ -244,38 +294,72 @@ models:
           areaM2: 206.8
           name: null
           evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: one-of-several
+        held_reason: 1918 SW addition renders as a large brick block with a pyramidal hip roof; nomination/photos show a two-storey
+          frame/clapboard addition with flat roof, wide eaves and a five-window band directly below the eaves. It dominates
+          the west silhouette and erases the brick-vs-frame contrast. Merged outline also has an unexplained SE lobe left
+          unmodelled.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   411cfffe-6b07-4988-be10-361a38b01957:
     gersId: 411cfffe-6b07-4988-be10-361a38b01957
     nrhpRefs:
     - '86003189'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 411cfffe-6b07-4988-be10-361a38b01957 score 32.6 dist 7.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'IDENTITY/FOOTPRINT GATE still fails: no Overture footprint is this barn; retained GERS is a 6.1x7.2 m (41.2
+      m2) rectangle, wrong for the documented 50-ft-diameter (~182 m2) true-round barn, and the model is centred on the NRHP
+      locator point offset from the footprint anchor. Stage-5 solid white siding now reads correctly (open-framing strips
+      removed), round drum/conical roof/cupola match inventory text, but photos are not digitized (placeholder only) so door/stable-window/loft
+      placement remains regularised invention.'
+    heldRefs:
+    - '86003189'
     county: Wayne
     countySlug: wayne
     alsoInCounties: []
     overture:
     - gersId: 411cfffe-6b07-4988-be10-361a38b01957
       version: 4
+    footprintProblem: missing
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 143194
+    sha256: d807ed9fade445c7de742122a234b78f114a46bff450f291bd450e098d55d3be
     web:
     - ref: '86003189'
       name: Nelson Round Barn
       city: Allerton
       county: Wayne
       address: CR J46
-      lon: -93.34563810399999
-      lat: 40.70666323900008
+      lon: -93.34576118
+      lat: 40.7066261
       gers: 411cfffe-6b07-4988-be10-361a38b01957
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 11.7
+    anchor:
+      lon: -93.34576118
+      lat: 40.7066261
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008a88ac7f215657c0607825c9735a4440ad026b8b215657c01900aab8715a44405b947e67205657c0a28790a9715a44406cba545b205657c0e9ff0bba735a44408a88ac7f215657c0607825c9735a4440
+      bbox:
+      - -93.3457974
+      - 40.7065937
+      - -93.3457249
+      - 40.7066585
     metadata:
       nrhp:
         ref: '86003189'
@@ -329,3 +413,20 @@ models:
           areaM2: 58.5
           name: null
           evidence: []
+      footprintNote: missing
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 4.0
+          openings_bays: 2.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.0
+        footprint_problem: missing
+        held_reason: 'IDENTITY/FOOTPRINT GATE: no Overture footprint is this barn. Retained GERS 411cfffe is a 6.1x7.2 m (41.2
+          m2) rectangle, a wrong building for the documented 50-ft-diameter (~182 m2) true-round barn; model is centred on
+          the NRHP locator point, offset from the footprint anchor, so GERS link/placement are unverified. Nomination photos
+          are not digitized (placeholder only; tiny inventory photo in Text), so door/window placement is regularised invention.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

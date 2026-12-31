@@ -11,20 +11,20 @@ boundsEnvelopePlus1km:
 - 43.498336
 counts:
   entries: 4
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 1
+  held: 3
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   749b0bda-942a-47a9-b120-42ddfe8b5da5:
     gersId: 749b0bda-942a-47a9-b120-42ddfe8b5da5
     nrhpRefs:
     - '78001271'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 749b0bda-942a-47a9-b120-42ddfe8b5da5 score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Winnebago
     countySlug: winnebago
@@ -32,22 +32,35 @@ models:
     overture:
     - gersId: 749b0bda-942a-47a9-b120-42ddfe8b5da5
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 291949
+    sha256: c5f36e4ecfd70a9fcfc24547d5bab312a8a7b42865d7988b7b9fa8a4df589e4a
     web:
     - ref: '78001271'
       name: Thompson, Charles J., House
       city: Forest City
       county: Winnebago
       address: 336 N. Clark St.
-      lon: -93.63847603399995
-      lat: 43.26616515100005
+      lon: -93.63858572
+      lat: 43.2662498
       gers: 749b0bda-942a-47a9-b120-42ddfe8b5da5
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.2
+      total: 11.4
+    anchor:
+      lon: -93.63858572
+      lat: 43.2662498
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000004660ac6fe06857c0b3124e6617a2454051ddb7b5e06857c0560850f811a24540773870bddc6857c0567e198c11a24540361bd077dc6857c0b38817fa16a245404660ac6fe06857c0b3124e6617a24540
+      bbox:
+      - -93.6387152
+      - 43.2661605
+      - -93.6384563
+      - 43.2663391
     metadata:
       nrhp:
         ref: '78001271'
@@ -102,37 +115,72 @@ models:
           areaM2: 103.0
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: Giant pedimented portico is too narrow/low in render, with effectively two main columns and token fanlight,
+          versus photographed pairs of fluted Corinthian columns carrying a full-height pediment over a symmetrical three-stage
+          front. East rectangular bay + smaller polygonal bay and kitchen infill read muddled; dormers are sparse/token against
+          two pedimented dormers each side.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   b4a6e6c7-fccf-45d5-a33a-4b30747bbf79:
     gersId: b4a6e6c7-fccf-45d5-a33a-4b30747bbf79
     nrhpRefs:
     - '81000275'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS b4a6e6c7-fccf-45d5-a33a-4b30747bbf79 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Stage-5 central gabled pavilion with large arched window and enlarged three-arch arcade now read, and the
+      plain 2002 SW addition is lower/less dominant. Still held: NE tower reads as a detached square block with a low pyramid
+      cap and clock/belfry detail is not legible in render vs the photographed five-storey tower with clock faces below belfry
+      arches; arcade placement/identity vs photo, sparse tall windows, and the estimated historic/addition split inside the
+      merged outline dilute the Romanesque courthouse identity.'
+    heldRefs:
+    - '81000275'
     county: Winnebago
     countySlug: winnebago
     alsoInCounties: []
     overture:
     - gersId: b4a6e6c7-fccf-45d5-a33a-4b30747bbf79
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 575682
+    sha256: 4b831d05ec46ae67021648d22c76f6eed3584c58445684bde6346f39b97786d7
     web:
     - ref: '81000275'
       name: Winnebago County Courthouse
       city: Forest City
       county: Winnebago
       address: J St.
-      lon: -93.63893495099995
-      lat: 43.26292091200003
+      lon: -93.63902108
+      lat: 43.26294142
       gers: b4a6e6c7-fccf-45d5-a33a-4b30747bbf79
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 19.8
+    anchor:
+      lon: -93.63902108
+      lat: 43.26294142
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000007000000611ff873e56857c07bc5ae48a7a145402cb64945e36857c0ce67e503a7a14540df49b0dde26857c065283806aea14540fa64202ae86857c0181527adaea14540e80d9cd8e86857c0adb717e2a2a1454037fc6ebae56857c03ce8c880a2a14540611ff873e56857c07bc5ae48a7a14540
+      bbox:
+      - -93.6392118
+      - 43.2627717
+      - -93.6388468
+      - 43.2631432
     metadata:
       nrhp:
         ref: '81000275'
@@ -187,37 +235,69 @@ models:
           areaM2: 79.1
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: 'Historic identity is diluted: central gabled pavilion with large arched window in photo is absent (plain
+          hip roof in render), NE clock tower reads detached with low wide pyramid cap, token clock discs and weak belfry
+          arches, and three-arch entrance arcade is a small porch-like appendage. Plain 2002 SW addition is oversized/dominant
+          in render and historic/addition split inside merged outline is estimated.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   eac0e01c-5129-4cb0-b3ca-5eec98e6ecde:
     gersId: eac0e01c-5129-4cb0-b3ca-5eec98e6ecde
     nrhpRefs:
     - '84001609'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS eac0e01c-5129-4cb0-b3ca-5eec98e6ecde score 55.5 dist 5.4m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: delisted (removed 2016) and razed gate + mean below bar; successor footprint, coordinator decide demolished-record
+      handling
+    heldRefs:
+    - '84001609'
     county: Winnebago
     countySlug: winnebago
     alsoInCounties: []
     overture:
     - gersId: eac0e01c-5129-4cb0-b3ca-5eec98e6ecde
       version: 2
+    footprintProblem: demolished
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 284321
+    sha256: 1b4706e69770b2c6e9d51204fcff49a8f456a996ea287fca511a805df5c97992
     web:
     - ref: '84001609'
       name: Forest City Public Library
       city: Forest City
       county: Winnebago
       address: E. I St. and Clark
-      lon: -93.63773016099998
-      lat: 43.26553897900004
+      lon: -93.63767545
+      lat: 43.26566793
       gers: eac0e01c-5129-4cb0-b3ca-5eec98e6ecde
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 8.6
+    anchor:
+      lon: -93.63767545
+      lat: 43.26566793
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000500000006eaded4d16857c09323f83a04a245408395f9fdd16857c0d710c1ddfea1454020b18284cd6857c042f5c594fea14540a305685bcd6857c093c7d3f203a2454006eaded4d16857c09323f83a04a24540
+      bbox:
+      - -93.6378169
+      - 43.2655817
+      - -93.637534
+      - 43.2657541
     metadata:
       nrhp:
         ref: '84001609'
@@ -274,38 +354,74 @@ models:
           areaM2: 74.3
           name: null
           evidence: []
+      footprintNote: 'CHECKED delisted+RAZED gate (stage-5 re-judge): SHPO 2015-10-29 letter in cached Text PDF states the
+        property was razed; 2016-01-12 SHPO delisting request and NPS REMOVED sheet follow. The modelled eac0e01c footprint
+        named ''Forest City Municipal Library'' is therefore a successor/site footprint, not the extant historic building
+        (prior ''delisted-but-extant'' reading corrected); west front assumed, Photos PDF not digitized. Do not publish as
+        listed/extant NRHP; coordinator to decide demolished-record handling.'
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_problem: 'CHECKED delisted+RAZED gate (stage-5 re-judge): SHPO 2015-10-29 letter in cached Text PDF states
+          the property was razed; 2016-01-12 SHPO delisting request and NPS REMOVED sheet follow. The modelled eac0e01c footprint
+          named ''Forest City Municipal Library'' is therefore a successor/site footprint, not the extant historic building
+          (prior ''delisted-but-extant'' reading corrected); west front assumed, Photos PDF not digitized. Do not publish
+          as listed/extant NRHP; coordinator to decide demolished-record handling.'
+        held_reason: delisted (removed 2016) and razed gate + mean below bar; successor footprint, coordinator decide demolished-record
+          handling
+        review_status: independent RE-judge stage 5 (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   414c6a94-2828-406b-8241-45aef97f04f5:
     gersId: 414c6a94-2828-406b-8241-45aef97f04f5
     nrhpRefs:
     - '87000507'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 414c6a94-2828-406b-8241-45aef97f04f5 score 33.5 dist 6.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: severe footprint mismatch + extancy unverified; rematch/verify before publish
+    heldRefs:
+    - '87000507'
     county: Winnebago
     countySlug: winnebago
     alsoInCounties: []
     overture:
     - gersId: 414c6a94-2828-406b-8241-45aef97f04f5
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 244303
+    sha256: 7af08a0dcd752ce664365fcdd66cb967921f259ee079bcb8a43f926bf2e62f07
     web:
     - ref: '87000507'
       name: Round Barn, Norway Township
       city: Scarville
       county: Winnebago
       address: Off CR R60
-      lon: -93.59778587099999
-      lat: 43.489336319000074
+      lon: -93.597882
+      lat: 43.489425
       gers: 414c6a94-2828-406b-8241-45aef97f04f5
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.8
+      total: 12.6
+    anchor:
+      lon: -93.597882
+      lat: 43.489425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000060eae74d456657c08dee2076a6be454060eae74d456657c0b8e9cf7ea4be45409d84d217426657c0b8e9cf7ea4be45409d84d217426657c08dee2076a6be454060eae74d456657c08dee2076a6be4540
+      bbox:
+      - -93.59798
+      - 43.489395
+      - -93.597784
+      - 43.489455
     metadata:
       nrhp:
         ref: '87000507'
@@ -360,3 +476,22 @@ models:
           areaM2: 174.7
           name: null
           evidence: []
+      footprintNote: 'CHECKED SEVERE extancy/footprint gate (stage-5 re-judge, unchanged): neither near ML rectangle (105.6/118.5m2)
+        is round/barn-sized; modelled 16.4m-diameter true-round barn centred on 414c6a94 anchor exceeds ML outline; extancy
+        unverified, possible demolition/ML split. Coordinator rematch/verify extancy with current imagery before publish.'
+      quality:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 1.5
+        footprint_problem: 'CHECKED SEVERE extancy/footprint gate (stage-5 re-judge, unchanged): neither near ML rectangle
+          (105.6/118.5m2) is round/barn-sized; modelled 16.4m-diameter true-round barn centred on 414c6a94 anchor exceeds
+          ML outline; extancy unverified, possible demolition/ML split. Coordinator rematch/verify extancy with current imagery
+          before publish.'
+        held_reason: severe footprint mismatch + extancy unverified; rematch/verify before publish
+        review_status: independent RE-judge stage 5 (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

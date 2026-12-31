@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 2
+  held: 2
+  queued: 0
   unmatched: 2
   publishableRefs: 0
 models:
@@ -78,13 +78,6 @@ models:
           areaM2: 72.9
           name: null
           evidence: []
-        - gers: 7792f1f0-1096-4d9f-b17f-b123831db978
-          version: 4
-          score: 0.0
-          distM: 296.0
-          areaM2: 191.7
-          name: null
-          evidence: []
         - gers: 17cf9c9a-293a-4492-8870-1294736660fa
           version: 4
           score: 0.0
@@ -99,37 +92,59 @@ models:
           areaM2: 196.9
           name: null
           evidence: []
+        - gers: b60b67ad-387b-4aa3-8cde-0a2c1ea6dd9f
+          version: 4
+          score: 0.0
+          distM: 206.8
+          areaM2: 108.1
+          name: null
+          evidence: []
   1b252152-1774-400b-ba03-004021681f13:
     gersId: 1b252152-1774-400b-ba03-004021681f13
     nrhpRefs:
     - '79000889'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 1b252152-1774-400b-ba03-004021681f13 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Dark brick and wrap porch now read, but south porch is an awning-like roof with weak posts, bedmold cornice
+      still understated; simplified rectangle outline omits polygonal bay, so bay/porch project beyond GERS outline.
+    heldRefs:
+    - '79000889'
     county: Chickasaw
     countySlug: chickasaw
     alsoInCounties: []
     overture:
     - gersId: 1b252152-1774-400b-ba03-004021681f13
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 355604
+    sha256: a3bb262aba94092a01585d176abfb9c928629be075d5913016fcde2a81d4e61c
     web:
     - ref: '79000889'
       name: Foley, John, House
       city: New Hampton
       county: Chickasaw
       address: 511 N. Locust St.
-      lon: -92.31365835599996
-      lat: 43.06455477700007
+      lon: -92.31369685
+      lat: 43.0645466
       gers: 1b252152-1774-400b-ba03-004021681f13
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 10.6
+    anchor:
+      lon: -92.31369685
+      lat: 43.0645466
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000629f008a111457c0a782401d45884540e38519bf151457c05456d3f544884540782ee7ad151457c0c18eff0241884540f747ce78111457c014bb6c2a41884540629f008a111457c0a782401d45884540
+      bbox:
+      - -92.3138273
+      - 43.064484
+      - -92.3135664
+      - 43.0646092
     metadata:
       nrhp:
         ref: '79000889'
@@ -184,6 +199,21 @@ models:
           areaM2: 47.5
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: Dark brick and wrap porch now read, but south porch is an awning-like roof with weak posts, bedmold cornice
+          still understated; simplified rectangle outline omits polygonal bay, so bay/porch project beyond GERS outline.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-81000228:
     gersId: null
     nrhpRefs:
@@ -235,33 +265,49 @@ models:
     gersId: 890654d2-7d33-4fb3-a515-501306fb835a
     nrhpRefs:
     - '86001421'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 890654d2-7d33-4fb3-a515-501306fb835a score 38.4 dist 1.6m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'IDENTITY GATE: listing Removed, barn likely demolished/altered; GERS candidate is a 118.7 m2 L fragment (19.5x6.7
+      m), not the 64-ft round barn, so footprint does not verify form/siting. Diamond tile pattern not legible in render and
+      small apex finial remains.'
+    heldRefs:
+    - '86001421'
     county: Chickasaw
     countySlug: chickasaw
     alsoInCounties: []
     overture:
     - gersId: 890654d2-7d33-4fb3-a515-501306fb835a
       version: 4
+    footprintProblem: demolished
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 103588
+    sha256: 9a3625505e9cd4a7d07768265bcb5b5ec99758155aaba2bfa0658f6af7f1934f
     web:
     - ref: '86001421'
       name: Darrow, George, Round Barn
       city: Alta Vista
       county: Chickasaw
       address: Cty. Rd. T76
-      lon: -92.49632470799997
-      lat: 43.16428657500006
+      lon: -92.4964773
+      lat: 43.16431493
       gers: 890654d2-7d33-4fb3-a515-501306fb835a
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 15.2
+    anchor:
+      lon: -92.4964773
+      lat: 43.16431493
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000070000003537f0b4c61f57c02b0428fc08954540d5cc5a0ac81f57c0c6c8edf208954540c38f7b04c81f57c0d981ceff069545402bc3b81bc41f57c0dfb4cf1907954540a840c120c41f57c0d8d7bad408954540a07719b4c61f57c037e0f3c3089545403537f0b4c61f57c02b0428fc08954540
+      bbox:
+      - -92.4965845
+      - 43.1642761
+      - -92.4963445
+      - 43.1643367
     metadata:
       nrhp:
         ref: '86001421'
@@ -316,3 +362,19 @@ models:
           areaM2: 177.7
           name: null
           evidence: []
+      footprintNote: demolished
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.0
+        footprint_problem: demolished
+        held_reason: 'IDENTITY GATE: listing Removed, barn likely demolished/altered; GERS candidate is a 118.7 m2 L fragment
+          (19.5x6.7 m), not the 64-ft round barn, so footprint does not verify form/siting. Diamond tile pattern not legible
+          in render and small apex finial remains.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
