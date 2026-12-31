@@ -31,7 +31,7 @@ anchor:
 publishable: false
 held_reason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted,
   iteration continues
-footprint_problem: merged
+footprint_problem: too-big
 quality:
   verdict: HELD
   score: 3.0

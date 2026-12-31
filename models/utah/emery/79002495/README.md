@@ -49,7 +49,7 @@ quality:
   rejudge_agent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
   review_status: independent judge (did not sculpt) + fix round + independent re-judge
   note: ship everything, quality noted; iterate up to 10 while improving
-footprint_problem: merged
+footprint_problem: unsure-match
 ---
 
 # 79002495 — Huntington Roller Mill and Miller's House

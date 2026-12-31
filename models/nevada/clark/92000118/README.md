@@ -31,7 +31,7 @@ anchor:
   - -114.4473809
   - 36.5423742
 publishable: false
-footprint_problem: merged-campus
+footprint_problem: too-big
 quality:
   verdict: HELD
   score: 3.0
