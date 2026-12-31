@@ -1,0 +1,2429 @@
+schema: nrhp-county-index/v1
+state: utah
+county: Uintah
+countySlug: uintah
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=UTAH, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -109.876723
+- 40.292539
+- -109.16302
+- 40.733935
+counts:
+  entries: 17
+  finished: 0
+  held: 10
+  queued: 0
+  unmatched: 7
+  publishableRefs: 0
+models:
+  unmatched-00000354:
+    gersId: null
+    nrhpRefs:
+    - '00000354'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '00000354'
+      name: Carter Road
+      city: Ashley National Forest
+      county: Uintah
+      address: Ashley National Forest
+      lon: -109.72668750174472
+      lat: 40.72393508110018
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '00000354'
+        name: Carter Road
+        resourceType: district
+        address: Ashley National Forest
+        city: Ashley National Forest
+        county: Uintah
+        state: UTAH
+        certDate: 2001-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -109.72668750174472
+        - 40.72393508110018
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000354.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000354.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000354
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  ed0af209-69ab-4643-b012-f1cb4a44b78f:
+    gersId: ed0af209-69ab-4643-b012-f1cb4a44b78f
+    nrhpRefs:
+    - '01000317'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity assumptive/provisional
+      — see README match decision
+    heldRefs:
+    - '01000317'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: ed0af209-69ab-4643-b012-f1cb4a44b78f
+      version: 5
+    footprintProblem: unsure-match
+    modelFile: 01000317/candidate.gltf
+    modelPath: models/utah/uintah/01000317/candidate.gltf
+    bytes: 175833
+    sha256: 630d274d90b828a17c12e2fcb125ebd3d42fcb2c87e08abc0bfca56ce7b5a61a
+    web:
+    - ref: '01000317'
+      name: Smith, Francis 'Frank' and Eunice, House
+      city: Vernal
+      county: Uintah
+      address: 1847 N 3000 W
+      lon: -109.58708921666668
+      lat: 40.47322568333333
+      gers: ed0af209-69ab-4643-b012-f1cb4a44b78f
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -109.58708921666668
+      lat: 40.47322568333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000b53bffd192655bc0ba201109953c4440b407b53a94655bc055e5d6ff943c4440fccd1f2e94655bc0e6835440903c4440b0986c9791655bc0877b1b51903c444098569e9b91655bc0204e16ad923c4440af1f07ca92655bc0204e16ad923c4440b53bffd192655bc0ba201109953c4440
+      bbox:
+      - -109.5871722
+      - 40.4731522
+      - -109.5870112
+      - 40.4732982
+    metadata:
+      nrhp:
+        ref: '01000317'
+        name: Smith, Francis 'Frank' and Eunice, House
+        resourceType: building
+        address: 1847 N 3000 W
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 2001-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -109.58724049599999
+        - 40.47326357900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000317.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000317.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000317
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity assumptive/provisional — see README match decision
+        chosen:
+          gers: ed0af209-69ab-4643-b012-f1cb4a44b78f
+          version: 5
+          score: 32.4
+          distM: 7.6
+          areaM2: 165.8
+          height: 3.320497512817383
+          name: null
+          sources: &id001
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 7.6m
+          centroid: &id003
+          - -109.5871041
+          - 40.4732148
+        topCandidates:
+        - gers: ed0af209-69ab-4643-b012-f1cb4a44b78f
+          version: 5
+          score: 32.4
+          distM: 7.6
+          areaM2: 165.8
+          height: 3.320497512817383
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 22536769-704b-429b-ba04-13d5001decca
+          version: 5
+          score: 21.5
+          distM: 18.5
+          areaM2: 163.8
+          height: 3.2384495735168457
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -109.5870722
+          - 40.4734666
+        - gers: b297f943-2366-4d0c-9240-43c0b7a5d0dd
+          version: 5
+          score: 0.0
+          distM: 43.1
+          areaM2: 541.1
+          height: 4.2490739822387695
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5867486
+          - 40.4730663
+        - gers: 0c6370ec-7258-40ca-b3c1-e8a86e28e190
+          version: 5
+          score: 0.0
+          distM: 48.4
+          areaM2: 180.8
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5875252
+          - 40.4728161
+        - gers: 5844ec3c-90df-4e12-8591-a751b43f3763
+          version: 5
+          score: 0.0
+          distM: 57.0
+          areaM2: 100.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5868627
+          - 40.4728122
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 4.0
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Wrap-around single-story hipped portion reads, but full-width east porch on four brick columns/box
+          bay and Prairie dentils/grooved eaves/stringcourse remain token.
+        judgeRounds: 2
+  88c5d696-2c2f-4551-9938-ef71685e8781:
+    gersId: 88c5d696-2c2f-4551-9938-ef71685e8781
+    nrhpRefs:
+    - '04001422'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity assumptive/provisional
+      — see README match decision
+    heldRefs:
+    - '04001422'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: 88c5d696-2c2f-4551-9938-ef71685e8781
+      version: 5
+    footprintProblem: merged
+    modelFile: 04001422/candidate.gltf
+    modelPath: models/utah/uintah/04001422/candidate.gltf
+    bytes: 122006
+    sha256: e4553d4f01e3002e0e6d7a06329e33a46b501aa0b2be0535532e2bca20a087b1
+    web:
+    - ref: '04001422'
+      name: Martin, Manfred and Ethel, House
+      city: Vernal
+      county: Uintah
+      address: 163 N. Vernal Ave.
+      lon: -109.5290772
+      lat: 40.457741516666665
+      gers: 88c5d696-2c2f-4551-9938-ef71685e8781
+      eave: 5.4
+      total: 8.8
+    anchor:
+      lon: -109.5290772
+      lat: 40.457741516666665
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000d2020f67d9615bc04d028a47983a4440bac0406bd9615bc0c9bbd9d59a3a4440941a35bade615bc028c412c59a3a4440c49ed1b1de615bc0c145ddbd923a4440fa2d9512dd615bc091c140c6923a4440e2ebc616dd615bc0e8c64f3e983a4440d2020f67d9615bc04d028a47983a4440
+      bbox:
+      - -109.5292192
+      - 40.4576032
+      - -109.5288942
+      - 40.4578502
+    metadata:
+      nrhp:
+        ref: '04001422'
+        name: Martin, Manfred and Ethel, House
+        resourceType: building
+        address: 163 N. Vernal Ave.
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 2004-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -109.52883236699995
+        - 40.457760789000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001422.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001422.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001422
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity assumptive/provisional — see README match decision
+        chosen:
+          gers: 88c5d696-2c2f-4551-9938-ef71685e8781
+          version: 5
+          score: 33.0
+          distM: 7.0
+          areaM2: 391.4
+          height: 4.060225486755371
+          name: null
+          sources: &id004
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 7.0m
+          centroid: &id006
+          - -109.5291009
+          - 40.4577615
+        topCandidates:
+        - gers: 88c5d696-2c2f-4551-9938-ef71685e8781
+          version: 5
+          score: 33.0
+          distM: 7.0
+          areaM2: 391.4
+          height: 4.060225486755371
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 235fafdf-404f-4354-9557-4ff809f4e201
+          version: 5
+          score: 15.2
+          distM: 24.8
+          areaM2: 199.1
+          height: 5.458959102630615
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.8m
+          centroid:
+          - -109.5290734
+          - 40.4579907
+        - gers: 49c1833e-6d83-4a18-bb3d-f14ed2130936
+          version: 1
+          score: 7.1
+          distM: 32.9
+          areaM2: 257.7
+          height: 4.107064723968506
+          name: 7-Eleven
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5291193
+          - 40.4574626
+        - gers: 77c52c6c-316d-4a49-b073-adc15e316a6a
+          version: 1
+          score: 0.0
+          distM: 50.2
+          areaM2: 114.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.529341
+          - 40.4578827
+        - gers: 708ef927-99b0-4bea-acd9-fa1d7b466576
+          version: 5
+          score: 0.0
+          distM: 62.3
+          areaM2: 131.8
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5282252
+          - 40.4579737
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: 391 m2 merged/oversize trace with model in eastern portion; brick-first/shingle-upper two-tone
+          and three-sided side bays are not distinct, upper story merges with roof.
+        judgeRounds: 2
+  cf9c3d86-699d-4906-ae61-3bf6af33a47b:
+    gersId: cf9c3d86-699d-4906-ae61-3bf6af33a47b
+    nrhpRefs:
+    - '04001423'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity assumptive/provisional
+      — see README match decision
+    heldRefs:
+    - '04001423'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: cf9c3d86-699d-4906-ae61-3bf6af33a47b
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 04001423/candidate.gltf
+    modelPath: models/utah/uintah/04001423/candidate.gltf
+    bytes: 98514
+    sha256: 3dc3ce27406e99bda7fbfec6296245e3f8715875d12499dbfbfe8d63f7c2af69
+    web:
+    - ref: '04001423'
+      name: Washington School--Vernal LDS Relief Society Hall
+      city: Vernal
+      county: Uintah
+      address: 270 North 500 West
+      lon: -109.53749920000001
+      lat: 40.459516550000004
+      gers: cf9c3d86-699d-4906-ae61-3bf6af33a47b
+      eave: 4.4
+      total: 7.2
+    anchor:
+      lon: -109.53749920000001
+      lat: 40.459516550000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a36d461765625bc0298f13cbd23a44408462d0ae67625bc0ca86dadbd23a44408462d0ae67625bc08a2df30cd03a4440a36d461765625bc08a2df30cd03a4440a36d461765625bc0298f13cbd23a4440
+      bbox:
+      - -109.5375783
+      - 40.4594742
+      - -109.5374201
+      - 40.4595599
+    metadata:
+      nrhp:
+        ref: '04001423'
+        name: Washington School--Vernal LDS Relief Society Hall
+        resourceType: building
+        address: 270 North 500 West
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 2004-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -109.53752608799999
+        - 40.45931248800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001423.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001423.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001423
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity assumptive/provisional — see README match decision
+        chosen:
+          gers: cf9c3d86-699d-4906-ae61-3bf6af33a47b
+          version: 1
+          score: 22.1
+          distM: 17.9
+          areaM2: 125.5
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 17.9m
+          centroid: &id009
+          - -109.5374995
+          - 40.4595166
+        topCandidates:
+        - gers: 3d0a52d3-525f-4dc8-bee9-e85ebc4249de
+          version: 1
+          score: 33.1
+          distM: 6.9
+          areaM2: 279.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.9m
+          centroid:
+          - -109.5376889
+          - 40.4593409
+        - gers: cf9c3d86-699d-4906-ae61-3bf6af33a47b
+          version: 1
+          score: 22.1
+          distM: 17.9
+          areaM2: 125.5
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: e7585479-a1d4-4c29-975c-0bc793ddc328
+          version: 1
+          score: 0.0
+          distM: 40.9
+          areaM2: 110.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5376789
+          - 40.4597112
+        - gers: b57425d8-4bdb-4f8c-8009-2dcfb783dfb4
+          version: 4
+          score: 0.0
+          distM: 53.3
+          areaM2: 55.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5371373
+          - 40.4589412
+        - gers: b2412e85-3242-4775-94c4-68241cf15a23
+          version: 1
+          score: 0.0
+          distM: 66.7
+          areaM2: 78.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5370765
+          - 40.458818
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: Reassigned footprint identity held; four arched openings per long side are not accurately counted
+          (about three legible) and roof mass dominates the temple-form block.
+        judgeRounds: 2
+  3cf0c22a-7e9b-43e5-ae93-baa9b23e4913:
+    gersId: 3cf0c22a-7e9b-43e5-ae93-baa9b23e4913
+    nrhpRefs:
+    - '06000231'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '06000231'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: 3cf0c22a-7e9b-43e5-ae93-baa9b23e4913
+      version: 4
+    footprintProblem: none
+    modelFile: 06000231/candidate.gltf
+    modelPath: models/utah/uintah/06000231/candidate.gltf
+    bytes: 173323
+    sha256: 59d47d7a2caa593c75c34a3f70dd4a1b02ff260a32ed0719e1b9d5ac4250fc51
+    web:
+    - ref: '06000231'
+      name: Siddoway, William and Emily, House
+      city: Vernal
+      county: Uintah
+      address: 1055 N. Vernal Ave.
+      lon: -109.529488025
+      lat: 40.471143525
+      gers: 3cf0c22a-7e9b-43e5-ae93-baa9b23e4913
+      eave: 6.2
+      total: 10.2
+    anchor:
+      lon: -109.529488025
+      lat: 40.471143525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000063b83a00e2615bc01e8e098c503c4440f66e3d54e4615bc06c596375503c44408b170b43e4615bc08c6a11514c3c4440c2c073efe1615bc0a9dfe0664c3c444063b83a00e2615bc01e8e098c503c4440
+      bbox:
+      - -109.5295611
+      - 40.471079
+      - -109.529415
+      - 40.4712081
+    metadata:
+      nrhp:
+        ref: '06000231'
+        name: Siddoway, William and Emily, House
+        resourceType: building
+        address: 1055 N. Vernal Ave.
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 2006-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -109.52948486399998
+        - 40.471101849000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000231.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000231.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000231
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3cf0c22a-7e9b-43e5-ae93-baa9b23e4913
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 168.2
+          height: 4.612083435058594
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -109.529488
+          - 40.4711435
+        topCandidates:
+        - gers: 3cf0c22a-7e9b-43e5-ae93-baa9b23e4913
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 168.2
+          height: 4.612083435058594
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 065d7b58-26f8-4aeb-a5cd-44c39a398f05
+          version: 5
+          score: 11.0
+          distM: 29.0
+          areaM2: 281.1
+          height: 3.7737479209899902
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5294588
+          - 40.4714314
+        - gers: 39643186-23db-4d0b-8070-e4434e1771fb
+          version: 5
+          score: 0.0
+          distM: 63.3
+          areaM2: 92.8
+          height: 3.1855952739715576
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5292753
+          - 40.471724
+        - gers: 75f1e5e6-7cf0-4349-8d68-a0a756b5c850
+          version: 5
+          score: 0.0
+          distM: 69.5
+          areaM2: 128.6
+          height: 3.4560394287109375
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5297582
+          - 40.4717417
+        - gers: 42bf2ea2-0ac4-41e9-908f-64ea635ef785
+          version: 1
+          score: 0.0
+          distM: 110.9
+          areaM2: 111.7
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5300737
+          - 40.4720072
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Octagonal tower wing with pyramidal roof and wrap porch now read, but bay rhythm is replaced by
+          sparse dark token windows and Eastlake porch detail is thin.
+        judgeRounds: 2
+  178ac209-712f-4919-9a4c-00062d9f33aa:
+    gersId: 178ac209-712f-4919-9a4c-00062d9f33aa
+    nrhpRefs:
+    - 08001155
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 08001155
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: 178ac209-712f-4919-9a4c-00062d9f33aa
+      version: 3
+    footprintProblem: merged
+    modelFile: 08001155/candidate.gltf
+    modelPath: models/utah/uintah/08001155/candidate.gltf
+    bytes: 314201
+    sha256: 2608307802d04d2222128e9fce425408b6a40e6e27351642c91cf41305ef0e10
+    web:
+    - ref: 08001155
+      name: Bank of Vernal
+      city: Vernal
+      county: Uintah
+      address: 3 W. Main St.
+      lon: -109.52892945714287
+      lat: 40.45544642857143
+      gers: 178ac209-712f-4919-9a4c-00062d9f33aa
+      eave: 8.2
+      total: 9.0
+    anchor:
+      lon: -109.52892945714287
+      lat: 40.45544642857143
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000800000054c14debdb615bc027abd84e4a3a4440957f2dafdc615bc0aa2dd0494a3a444024230ca8dc615bc0a6be87a6473a4440c25bd6b3d6615bc076960ff7473a4440f1df72abd6615bc0b4dd4e6c4f3a4440b0d63f3ed7615bc0182df64d503a4440bf1880fcdb615bc0f50e5c8a503a444054c14debdb615bc027abd84e4a3a4440
+      bbox:
+      - -109.5290945
+      - 40.4553116
+      - -109.5287274
+      - 40.4555829
+    metadata:
+      nrhp:
+        ref: 08001155
+        name: Bank of Vernal
+        resourceType: building
+        address: 3 W. Main St.
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 2008-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -109.52888345599996
+        - 40.45541919500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001155.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001155.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001155
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 178ac209-712f-4919-9a4c-00062d9f33aa
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 817.1
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -109.5288988
+          - 40.4554437
+        topCandidates:
+        - gers: 178ac209-712f-4919-9a4c-00062d9f33aa
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 817.1
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: d44c52d2-e048-4e42-8a83-8ceb0208f17b
+          version: 3
+          score: 21.8
+          distM: 18.2
+          areaM2: 1204.1
+          height: 5.218172550201416
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.2m
+          centroid:
+          - -109.5292828
+          - 40.4554361
+        - gers: 2a778c85-ca3c-49fc-b638-b1568e4092ab
+          version: 3
+          score: 16.2
+          distM: 115.9
+          areaM2: 460.7
+          height: 3.51493239402771
+          name: Auto Value of Vernal
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Auto Value of Vernal'
+          centroid:
+          - -109.5281198
+          - 40.4544655
+        - gers: 3bea8b16-f076-4eb7-9f06-6b3622832158
+          version: 2
+          score: 0.0
+          distM: 68.2
+          areaM2: 422.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5295776
+          - 40.4554288
+        - gers: 20031875-89f0-46c2-9ba8-3baf802107ea
+          version: 2
+          score: 0.0
+          distM: 48.4
+          areaM2: 567.4
+          height: null
+          name: Neighboorhood thrift
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5288313
+          - 40.4560289
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 3.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: Flat slab still merges 1916 bank and 1975 annex; decorative parapet/metal cornice, dentils, pilasters,
+          angled corner entrance and storefront bays are token (text-only evidence, no photo).
+        judgeRounds: 2
+  unmatched-100009526:
+    gersId: null
+    nrhpRefs:
+    - '100009526'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100009526'
+      name: Dine-A-Ville Dinosaur
+      city: Vernal
+      county: Uintah
+      address: 905 E. Main Street
+      lon: -109.51152099999996
+      lat: 40.45598200000006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100009526'
+        name: Dine-A-Ville Dinosaur
+        resourceType: object
+        address: 905 E. Main Street
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 2023-11-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -109.51152099999996
+        - 40.45598200000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009526.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009526.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009526
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 97c5e681-3584-4113-90dc-251625448985
+          version: 2
+          score: 0.0
+          distM: 46.0
+          areaM2: 674.5
+          height: 5.213819980621338
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5119984
+          - 40.456392
+        - gers: ccd92830-8944-44d1-b63f-f2664f83598c
+          version: 1
+          score: 0.0
+          distM: 52.5
+          areaM2: 277.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5114834
+          - 40.4565725
+        - gers: 6ea21024-3e77-40a9-94bb-2e0ef228e14c
+          version: 1
+          score: 0.0
+          distM: 85.2
+          areaM2: 307.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.510681
+          - 40.4557045
+        - gers: 27f71c2d-c4d1-40e4-ac1c-feb9826a77ed
+          version: 1
+          score: 0.0
+          distM: 99.0
+          areaM2: 235.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5124954
+          - 40.4561361
+        - gers: d42e6cf5-ccd2-4ff7-ab47-14b3f8e58cf1
+          version: 4
+          score: 0.0
+          distM: 127.8
+          areaM2: 43.5
+          height: 3.1436593532562256
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5126918
+          - 40.4562312
+      review: null
+  680d9bad-ced0-499c-a010-1310392f0b36:
+    gersId: 680d9bad-ced0-499c-a010-1310392f0b36
+    nrhpRefs:
+    - '100010522'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues; identity assumptive/provisional
+      — see README match decision
+    heldRefs:
+    - '100010522'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: 680d9bad-ced0-499c-a010-1310392f0b36
+      version: 1
+    footprintProblem: none
+    modelFile: 100010522/candidate.gltf
+    modelPath: models/utah/uintah/100010522/candidate.gltf
+    bytes: 13719
+    sha256: 0354b27e6129d41c545cecf74b2365e2b21e2062b2d5df0d22ec34e720620fe9
+    web:
+    - ref: '100010522'
+      name: Wong Sing Warehouse
+      city: Fort Duchesne
+      county: Uintah
+      address: 7267 E. US-40/191
+      lon: -109.8637835
+      lat: 40.302557275
+      gers: 680d9bad-ced0-499c-a010-1310392f0b36
+      eave: 4.6
+      total: 6.8
+    anchor:
+      lon: -109.8637835
+      lat: 40.302557275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000076f5cf7847775bc023eefb81bc264440934d5e0949775bc023eefb81bc2644408d1a5def48775bc0c0f27bf6b726444076f5cf7847775bc06cc60ecfb726444076f5cf7847775bc023eefb81bc264440
+      bbox:
+      - -109.8638328
+      - 40.3024844
+      - -109.8637373
+      - 40.3026278
+    metadata:
+      nrhp:
+        ref: '100010522'
+        name: Wong Sing Warehouse
+        resourceType: building
+        address: 7267 E. US-40/191
+        city: Fort Duchesne
+        county: Uintah
+        state: UTAH
+        certDate: 2024-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -109.863723
+        - 40.302539000000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010522.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010522.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010522
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity assumptive/provisional — see README match decision
+        chosen:
+          gers: 680d9bad-ced0-499c-a010-1310392f0b36
+          version: 1
+          score: 38.4
+          distM: 1.6
+          areaM2: 122.2
+          height: null
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          evidence: &id017
+          - dist 1.6m
+          centroid: &id018
+          - -109.8637833
+          - 40.3025581
+        topCandidates:
+        - gers: 680d9bad-ced0-499c-a010-1310392f0b36
+          version: 1
+          score: 38.4
+          distM: 1.6
+          areaM2: 122.2
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 8f95e95f-69db-44a8-b0cf-0e3fba484235
+          version: 1
+          score: 30.9
+          distM: 9.1
+          areaM2: 420.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.1m
+          centroid:
+          - -109.8636436
+          - 40.3023111
+        - gers: caf0bb80-6fd1-4f61-9c89-afc51fc74992
+          version: 1
+          score: 0.0
+          distM: 53.0
+          areaM2: 343.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.8631673
+          - 40.3024249
+        - gers: 6b14b9bd-b8ae-43d5-85b8-d95a6e7897be
+          version: 1
+          score: 0.0
+          distM: 63.6
+          areaM2: 196.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.8637114
+          - 40.3032235
+        - gers: 6e393ea8-3226-45f7-829f-25c1eacd491b
+          version: 1
+          score: 0.0
+          distM: 81.2
+          areaM2: 209.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.8632288
+          - 40.3031935
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 1.0
+        - 2.0
+        - 4.0
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: 'No digitized nomination text/photos: gable warehouse form, loading door, windows and materials
+          remain invented inference, however strong the footprint match.'
+        judgeRounds: 2
+  unmatched-75001828:
+    gersId: null
+    nrhpRefs:
+    - '75001828'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001828'
+      name: McConkie Ranch Petroglyphs
+      city: Vernal
+      county: Uintah
+      address: SE of Dry Fork
+      lon: -109.63880115599994
+      lat: 40.54865422300003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001828'
+        name: McConkie Ranch Petroglyphs
+        resourceType: site
+        address: SE of Dry Fork
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 1975-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -109.63880115599994
+        - 40.54865422300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001828.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001828.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001828
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: c866f5db-9580-4cdb-ad0a-d7da1df8db9a
+          version: 1
+          score: 0.0
+          distM: 168.6
+          areaM2: 174.2
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.6383782
+          - 40.5470882
+        - gers: a8729dbd-7c6d-4b36-96f5-b804daaa3f72
+          version: 5
+          score: 0.0
+          distM: 239.1
+          areaM2: 174.0
+          height: 4.13289737701416
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.6378687
+          - 40.5466109
+        - gers: ab41a2ad-b02e-4126-aa50-002ef549d518
+          version: 5
+          score: 0.0
+          distM: 265.1
+          areaM2: 39.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.6372332
+          - 40.5467847
+        - gers: ac505c10-37af-4f72-8701-25071bef82ad
+          version: 5
+          score: 0.0
+          distM: 282.0
+          areaM2: 102.5
+          height: 2.608884572982788
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.6375167
+          - 40.5463903
+        - gers: b1ad5b70-3551-484a-a46d-fd3a01f946d3
+          version: 4
+          score: 0.0
+          distM: 287.3
+          areaM2: 16.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.6375896
+          - 40.546325
+      review: null
+  bc951fee-3ab6-448e-8f64-2bfdd942727a:
+    gersId: bc951fee-3ab6-448e-8f64-2bfdd942727a
+    nrhpRefs:
+    - '82004166'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity assumptive/provisional
+      — see README match decision
+    heldRefs:
+    - '82004166'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: bc951fee-3ab6-448e-8f64-2bfdd942727a
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 82004166/candidate.gltf
+    modelPath: models/utah/uintah/82004166/candidate.gltf
+    bytes: 88441
+    sha256: 4e2794523906b6aee0c40b51fa75f64f63f6835af1bc66b3a340d2110037b429
+    web:
+    - ref: '82004166'
+      name: Curry, Lewis, House
+      city: Vernal
+      county: Uintah
+      address: 189 S. Vernal Ave.
+      lon: -109.527966075
+      lat: 40.444141275
+      gers: bc951fee-3ab6-448e-8f64-2bfdd942727a
+      eave: 6.4
+      total: 9.0
+    anchor:
+      lon: -109.527966075
+      lat: 40.444141275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005ec4d21bc9615bc0188ff74fdc384440b08b474ecb615bc04e469561dc384440b08b474ecb615bc00f8354e5d638444004aa7f10c9615bc00f8354e5d63844405ec4d21bc9615bc0188ff74fdc384440
+      bbox:
+      - -109.5280338
+      - 40.4440581
+      - -109.527897
+      - 40.4442255
+    metadata:
+      nrhp:
+        ref: '82004166'
+        name: Curry, Lewis, House
+        resourceType: building
+        address: 189 S. Vernal Ave.
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 1982-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -109.52818790899994
+        - 40.44405945300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004166.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004166.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004166
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity assumptive/provisional — see README match decision
+        chosen:
+          gers: bc951fee-3ab6-448e-8f64-2bfdd942727a
+          version: 1
+          score: 23.0
+          distM: 17.0
+          areaM2: 211.0
+          height: null
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          evidence: &id020
+          - dist 17.0m
+          centroid: &id021
+          - -109.5279662
+          - 40.444141
+        topCandidates:
+        - gers: bc951fee-3ab6-448e-8f64-2bfdd942727a
+          version: 1
+          score: 23.0
+          distM: 17.0
+          areaM2: 211.0
+          height: null
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 9710ce1f-c998-4458-b140-4a0fffa3a4a7
+          version: 1
+          score: 18.4
+          distM: 21.6
+          areaM2: 208.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.6m
+          centroid:
+          - -109.5279822
+          - 40.443831
+        - gers: e860c049-ba59-4ec5-8bc8-fa8f37780ed2
+          version: 1
+          score: 0.0
+          distM: 47.1
+          areaM2: 123.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.527856
+          - 40.4444427
+        - gers: 29bea204-faf9-452f-bcc2-8eb18c19a6e5
+          version: 1
+          score: 0.0
+          distM: 42.9
+          areaM2: 238.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5279869
+          - 40.4435958
+        - gers: 3f5e63a3-56e4-4239-aa86-cee8c9f0302e
+          version: 1
+          score: 0.0
+          distM: 63.3
+          areaM2: 39.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5277229
+          - 40.4444669
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Offset T-plan projecting facades and regular windows now read, but rectangular facade bay and
+          brick-enclosed front porch with pediment remain weak/absent; identity held vs similar southern house.
+        judgeRounds: 2
+  e8c6ef31-f00c-44e0-8eb4-83888db3e941:
+    gersId: e8c6ef31-f00c-44e0-8eb4-83888db3e941
+    nrhpRefs:
+    - '85000049'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000049'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: e8c6ef31-f00c-44e0-8eb4-83888db3e941
+      version: 1
+    footprintProblem: none
+    modelFile: 85000049/candidate.gltf
+    modelPath: models/utah/uintah/85000049/candidate.gltf
+    bytes: 103782
+    sha256: 0f1727474a1f2942468e300f2d65e543107ee63e5f366f124c7fc72cc8c251d0
+    web:
+    - ref: '85000049'
+      name: St. Paul's Episcopal Church and Lodge
+      city: Vernal
+      county: Uintah
+      address: 226 W. Main St.
+      lon: -109.533039175
+      lat: 40.45593295
+      gers: e8c6ef31-f00c-44e0-8eb4-83888db3e941
+      eave: 5.6
+      total: 11.0
+    anchor:
+      lon: -109.533039175
+      lat: 40.45593295
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006f8445451c625bc0464c3f975f3a444079573d601e625bc0464c3f975f3a444079573d601e625bc068976f7d583a44403fe99f3b1c625bc079a63c5f583a44406f8445451c625bc0464c3f975f3a4440
+      bbox:
+      - -109.533104
+      - 40.4558219
+      - -109.5329732
+      - 40.4560422
+    metadata:
+      nrhp:
+        ref: '85000049'
+        name: St. Paul's Episcopal Church and Lodge
+        resourceType: building
+        address: 226 W. Main St.
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 1985-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -109.53311808999996
+        - 40.45592344100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000049.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000049.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000049
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e8c6ef31-f00c-44e0-8eb4-83888db3e941
+          version: 1
+          score: 38.4
+          distM: 1.6
+          areaM2: 265.2
+          height: null
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 1.6m
+          centroid: &id024
+          - -109.533039
+          - 40.4559326
+        topCandidates:
+        - gers: e8c6ef31-f00c-44e0-8eb4-83888db3e941
+          version: 1
+          score: 38.4
+          distM: 1.6
+          areaM2: 265.2
+          height: null
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: db521e3d-7232-48fb-86d8-0428054b1886
+          version: 1
+          score: 31.7
+          distM: 8.3
+          areaM2: 358.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.3m
+          centroid:
+          - -109.5332668
+          - 40.4559941
+        - gers: 7e3f72bc-1ec6-4f0c-a2a5-9bfc22fca2ba
+          version: 1
+          score: 19.2
+          distM: 20.8
+          areaM2: 336.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -109.5328055
+          - 40.4560267
+        - gers: 15af4fb5-51a3-4560-84e8-a0b21312fb3d
+          version: 1
+          score: 0.0
+          distM: 41.8
+          areaM2: 62.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5331887
+          - 40.4563257
+        - gers: 1d9176d3-626a-4ea5-a79e-29500b3b1b89
+          version: 1
+          score: 0.0
+          distM: 55.8
+          areaM2: 55.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5325758
+          - 40.456028
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Large pointed-arch stained-glass south window is present but distorted/small and side buttresses
+          remain token; rear shingle wall/block addition unclear.
+        judgeRounds: 2
+  unmatched-85000286:
+    gersId: null
+    nrhpRefs:
+    - '85000286'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: Point-in footprint de0e5e3b is 833 m2 merged temple-grounds complex, far larger than one-story stone temple-form
+      tithing office; no separate small footprint identifiable (278 m2 N-S and 143 m2 candidates north ambiguous/other buildings).
+      No defensible footprint.
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000286'
+      name: Vernal Tithing Office
+      city: Vernal
+      county: Uintah
+      address: NW Corner of 500 West and 200 South
+      lon: -109.53836824499996
+      lat: 40.453107180000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000286'
+        name: Vernal Tithing Office
+        resourceType: building
+        address: NW Corner of 500 West and 200 South
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 1985-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -109.53836824499996
+        - 40.453107180000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000286.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000286.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000286
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier A
+        chosen: null
+        topCandidates:
+        - gers: de0e5e3b-6a3c-4b4e-bfeb-7be1c949942e
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 832.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -109.5384944
+          - 40.4530855
+        - gers: b55a4de3-f2b7-46a4-af22-5f1aeb5d941d
+          version: 1
+          score: 24.1
+          distM: 15.9
+          areaM2: 277.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.9m
+          centroid:
+          - -109.5383277
+          - 40.4533485
+        - gers: 5554f731-7bc0-4232-80b0-9d7864d4dc18
+          version: 1
+          score: 12.8
+          distM: 89.9
+          areaM2: 1925.7
+          height: null
+          name: Vernal Utah Temple
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Vernal Utah Temple'
+          centroid:
+          - -109.5371216
+          - 40.4532205
+        - gers: 974f9e84-84b8-4b89-9aab-0df7f91d43f8
+          version: 1
+          score: 0.0
+          distM: 43.6
+          areaM2: 143.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5383132
+          - 40.4535428
+        - gers: b540828a-bccb-4a1d-951e-a870fa9c9ab9
+          version: 1
+          score: 0.0
+          distM: 55.9
+          areaM2: 360.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5390103
+          - 40.4530122
+      review: null
+  unmatched-86003394:
+    gersId: null
+    nrhpRefs:
+    - '86003394'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86003394'
+      name: Morris, Josie Bassett, Ranch Complex
+      city: Dinosaur National Monument
+      county: Uintah
+      address: US 40
+      lon: -109.17601978400737
+      lat: 40.425346134915344
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86003394'
+        name: Morris, Josie Bassett, Ranch Complex
+        resourceType: district
+        address: US 40
+        city: Dinosaur National Monument
+        county: Uintah
+        state: UTAH
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -109.17601978400737
+        - 40.425346134915344
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003394.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003394.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003394
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-86003400:
+    gersId: null
+    nrhpRefs:
+    - '86003400'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: Only candidate within 25 m is Quarry Exhibit Hall (1aa9caac), the Quarry Visitor Center footprint (duplicate
+      GERS, sculpted under 86003401); square stone flat-roof workshop has no Overture footprint (next candidate 98.7 m).
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86003400'
+      name: Douglass, Earl, Workshop--Laboratory
+      city: Dinosaur National Monument
+      county: Uintah
+      address: US 40
+      lon: -109.30182358499997
+      lat: 40.44064048100006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86003400'
+        name: Douglass, Earl, Workshop--Laboratory
+        resourceType: building
+        address: US 40
+        city: Dinosaur National Monument
+        county: Uintah
+        state: UTAH
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -109.30182358499997
+        - 40.44064048100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003400.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003400.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003400
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier A
+        chosen: null
+        topCandidates:
+        - gers: 1aa9caac-40f8-4418-8a13-712f82e0f2e8
+          version: 3
+          score: 16.7
+          distM: 23.3
+          areaM2: 1499.5
+          height: 4.024220943450928
+          name: Quarry Exhibit Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -109.3012537
+          - 40.4405485
+        - gers: a9ec0634-9e2b-42c8-95a8-a5a3cfd2b5b7
+          version: 3
+          score: 0.0
+          distM: 98.7
+          areaM2: 58.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.3009544
+          - 40.4402437
+        - gers: f183a2aa-4c78-4bf8-84bf-e589ab03d6df
+          version: 2
+          score: 0.0
+          distM: 115.2
+          areaM2: 25.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.300895
+          - 40.440085
+        - gers: 69daafc1-8db8-4cd5-9c75-02f7c0203df9
+          version: 1
+          score: 0.0
+          distM: 322.1
+          areaM2: 88.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.304668
+          - 40.441477
+        - gers: fffdb77d-411b-4f89-bdfe-6f7aa7ef1bec
+          version: 4
+          score: 0.0
+          distM: 354.1
+          areaM2: 109.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.3049939
+          - 40.4415518
+      review: null
+  1aa9caac-40f8-4418-8a13-712f82e0f2e8:
+    gersId: 1aa9caac-40f8-4418-8a13-712f82e0f2e8
+    nrhpRefs:
+    - '86003401'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86003401'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: 1aa9caac-40f8-4418-8a13-712f82e0f2e8
+      version: 3
+    footprintProblem: none
+    modelFile: 86003401/candidate.gltf
+    modelPath: models/utah/uintah/86003401/candidate.gltf
+    bytes: 294325
+    sha256: 25780e166fda57b0c905a88e69f2ff772e12a66c83888d79cf2f5345948f24b5
+    web:
+    - ref: '86003401'
+      name: Quarry Visitor Center
+      city: Dinosaur National Monument
+      county: Uintah
+      address: US 40
+      lon: -109.30113525
+      lat: 40.440522816666665
+      gers: 1aa9caac-40f8-4418-8a13-712f82e0f2e8
+      eave: 11.6
+      total: 19.5
+    anchor:
+      lon: -109.30113525
+      lat: 40.440522816666665
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000008b61985d41535bc0614d0a98653844401a3966344d535bc0d643ea2c6938444085a4051e4e535bc0e67f4d3162384440f6cc374742535bc0dcc9969b5e3844400292fafc41535bc0e0aea8d26038444038047dd841535bc00fa3d6ea613844408b61985d41535bc0614d0a9865384440
+      bbox:
+      - -109.3016429
+      - 40.4403872
+      - -109.3008646
+      - 40.4407097
+    metadata:
+      nrhp:
+        ref: '86003401'
+        name: Quarry Visitor Center
+        resourceType: building
+        address: US 40
+        city: Dinosaur National Monument
+        county: Uintah
+        state: UTAH
+        certDate: 1986-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -109.30133231699995
+        - 40.44055471300004
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003401.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003401.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003401
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1aa9caac-40f8-4418-8a13-712f82e0f2e8
+          version: 3
+          score: 133.8
+          distM: 0.0
+          areaM2: 1499.5
+          height: 4.024220943450928
+          name: Quarry Exhibit Hall
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.55 'Quarry Exhibit Hall'
+          centroid: &id027
+          - -109.3012537
+          - 40.4405485
+        topCandidates:
+        - gers: 1aa9caac-40f8-4418-8a13-712f82e0f2e8
+          version: 3
+          score: 133.8
+          distM: 0.0
+          areaM2: 1499.5
+          height: 4.024220943450928
+          name: Quarry Exhibit Hall
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: a9ec0634-9e2b-42c8-95a8-a5a3cfd2b5b7
+          version: 3
+          score: 30.0
+          distM: 47.2
+          areaM2: 58.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -109.3009544
+          - 40.4402437
+        - gers: 0f7eded2-2ad9-4323-a770-02c3db2c3b84
+          version: 3
+          score: 13.7
+          distM: 657.0
+          areaM2: 1034.5
+          height: 4.408578395843506
+          name: Dinosaur National Monument Visitor Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Dinosaur National Monument Visitor Center'
+          centroid:
+          - -109.3070289
+          - 40.4381273
+        - gers: f183a2aa-4c78-4bf8-84bf-e589ab03d6df
+          version: 2
+          score: 0.1
+          distM: 67.2
+          areaM2: 25.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.00 of footprint
+          centroid:
+          - -109.300895
+          - 40.440085
+        - gers: 69daafc1-8db8-4cd5-9c75-02f7c0203df9
+          version: 1
+          score: 0.0
+          distM: 377.0
+          areaM2: 88.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.304668
+          - 40.441477
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 4.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Butterfly roof still reads as a single shed slope, 40 ft diameter cylinder is undersized against
+          the shed, and the S-curve ramp is absent; glazed wall is only partly mullioned.
+        judgeRounds: 2
+  unmatched-97001465:
+    gersId: null
+    nrhpRefs:
+    - '97001465'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: Nearest footprint 38.2 m south (156 m2) and another house-size 105 m2 at 50.4 m north; no candidate <=25 m
+      and no address/size convergence to choose between them.
+    heldRefs: []
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97001465'
+      name: Gibson--Sowards House
+      city: Vernal
+      county: Uintah
+      address: 3110 N 250 W
+      lon: -109.53366131799999
+      lat: 40.50142378500004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97001465'
+        name: Gibson--Sowards House
+        resourceType: building
+        address: 3110 N 250 W
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 1997-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -109.53366131799999
+        - 40.50142378500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001465.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001465.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001465
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 56f5ac2f-13d7-4290-b0fc-98e073251d56
+          version: 5
+          score: 1.8
+          distM: 38.2
+          areaM2: 155.9
+          height: 3.6583893299102783
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5337832
+          - 40.5010226
+        - gers: c54db290-da45-47e4-8370-76ee281054e1
+          version: 5
+          score: 0.0
+          distM: 50.4
+          areaM2: 105.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5339652
+          - 40.5018557
+        - gers: 73b27a27-b27c-49b6-8f1a-5c0e9843682e
+          version: 5
+          score: 0.0
+          distM: 62.0
+          areaM2: 26.2
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -109.5339779
+          - 40.5009174
+        - gers: d6873bb9-2d78-4153-9bc1-0cf2c3db22ca
+          version: 5
+          score: 0.0
+          distM: 224.7
+          areaM2: 204.0
+          height: 3.4761531352996826
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5336205
+          - 40.5035251
+        - gers: f4083cd1-5441-4f17-8772-7d8dea9ae207
+          version: 5
+          score: 0.0
+          distM: 236.4
+          areaM2: 231.1
+          height: 3.9332311153411865
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -109.5332002
+          - 40.5036112
+      review: null
+  a58979a9-94be-4ca4-8d19-c6dc40f4ca8d:
+    gersId: a58979a9-94be-4ca4-8d19-c6dc40f4ca8d
+    nrhpRefs:
+    - '99000401'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '99000401'
+    county: Uintah
+    countySlug: uintah
+    alsoInCounties: []
+    overture:
+    - gersId: a58979a9-94be-4ca4-8d19-c6dc40f4ca8d
+      version: 1
+    footprintProblem: none
+    modelFile: 99000401/candidate.gltf
+    modelPath: models/utah/uintah/99000401/candidate.gltf
+    bytes: 139551
+    sha256: 436f0e42edafda737507ca69d347488580f5b3d0faa4155b0225162fc9bf54ad
+    web:
+    - ref: '99000401'
+      name: Fenn--Bullock House
+      city: Vernal
+      county: Uintah
+      address: 388 W 100 N
+      lon: -109.53589790000001
+      lat: 40.45725768333333
+      gers: a58979a9-94be-4ca4-8d19-c6dc40f4ca8d
+      eave: 4.8
+      total: 7.8
+    anchor:
+      lon: -109.53589790000001
+      lat: 40.45725768333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000a3acdf4c4c625bc0431b800d883a4440b573f5be4c625bc085dcfb0a883a44409d3127c34c625bc021ad31e8843a4440c2df2f664b625bc05131cedf843a4440c2df2f664b625bc043b92352893a4440a3acdf4c4c625bc043b92352893a4440a3acdf4c4c625bc0431b800d883a4440
+      bbox:
+      - -109.5359352
+      - 40.45718
+      - -109.535852
+      - 40.4573157
+    metadata:
+      nrhp:
+        ref: '99000401'
+        name: Fenn--Bullock House
+        resourceType: building
+        address: 388 W 100 N
+        city: Vernal
+        county: Uintah
+        state: UTAH
+        certDate: 1999-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -109.53592231299996
+        - 40.45713011400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000401.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000401.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000401
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a58979a9-94be-4ca4-8d19-c6dc40f4ca8d
+          version: 1
+          score: 34.4
+          distM: 5.6
+          areaM2: 94.6
+          height: null
+          name: null
+          sources: &id028
+          - OpenStreetMap
+          evidence: &id029
+          - dist 5.6m
+          centroid: &id030
+          - -109.5358904
+          - 40.4572429
+        topCandidates:
+        - gers: a58979a9-94be-4ca4-8d19-c6dc40f4ca8d
+          version: 1
+          score: 34.4
+          distM: 5.6
+          areaM2: 94.6
+          height: null
+          name: null
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 143bf7be-8bfa-4c75-82af-520d5fe566a4
+          version: 1
+          score: 21.4
+          distM: 18.6
+          areaM2: 172.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.6m
+          centroid:
+          - -109.5361385
+          - 40.4572758
+        - gers: f565815a-3bd5-4c98-b10b-c950b7a44d06
+          version: 1
+          score: 21.3
+          distM: 18.7
+          areaM2: 91.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.7m
+          centroid:
+          - -109.5357104
+          - 40.4572422
+        - gers: edebfd6f-69dd-45c6-9381-b77f77a6d4f5
+          version: 1
+          score: 10.1
+          distM: 29.9
+          areaM2: 29.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.535778
+          - 40.4574046
+        - gers: d574dc98-aac4-4a6b-b9fd-cee0ce82f66a
+          version: 1
+          score: 6.2
+          distM: 33.8
+          areaM2: 200.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -109.5355116
+          - 40.4572493
+      review:
+        sculptorAgent: 22149ed7-b996-4296-a226-e206bb9c3d8a
+        judgeAgent: f7fa4ac1-d8b8-441b-bdca-45f4138d63f7
+        fixAgent: b67cdabb-f4f4-48ad-8174-ee9d536158e1
+        rejudgeAgent: 0cf56786-5d2b-461d-8f39-fd170f3317cc
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Stepped south facade (hipped octagonal bay then gabled bay with pediment/coupled window) remains
+          token and openings are sparse, despite improved Eastlake porch frieze/balustrade.
+        judgeRounds: 2
