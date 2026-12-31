@@ -9,7 +9,7 @@ gers_id: 875d6250-fbff-4c7c-9b3e-01a5624ea4bd
 overture_version: 3
 status: finished
 held_reason: null
-footprint_problem: merged
+footprint_problem: none
 lon: -108.70795518461539
 lat: 32.348112376923076
 eave_height_m: 7.8

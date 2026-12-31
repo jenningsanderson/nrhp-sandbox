@@ -149,6 +149,7 @@ def build(stage=3):
 SPEC=ModelSpec(REF,NAME,GERS,WALL,ROOF,ACCENT,TEXTURE,EAVE,TOTAL,
  "Heights photo-estimated: parapet 15.6 m (pilaster caps 15.85 m), penthouses to 17.0 m; Overture height 11.18 m reads low for four stories; documented plan 178x141 ft.")
 if __name__=="__main__":
+    (HERE/"rounds").mkdir(exist_ok=True)
     for st in (1,2):
         print(write_model(SPEC,build(st).B.g,HERE/"rounds",f"stage-{st}",stage=st,
             texture_from_stage=3,wall_color_from_stage=3,
