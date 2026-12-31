@@ -1,0 +1,1460 @@
+schema: nrhp-county-index/v1
+state: arkansas
+county: Montgomery
+countySlug: montgomery
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=ARKANSAS, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -93.918119
+- 34.425994
+- -93.397469
+- 34.6025
+counts:
+  entries: 13
+  finished: 1
+  held: 4
+  queued: 0
+  unmatched: 8
+  publishableRefs: 1
+models:
+  914fff58-c983-43d2-a46d-decd3ce79230:
+    gersId: 914fff58-c983-43d2-a46d-decd3ce79230
+    nrhpRefs:
+    - '01001230'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '01001230'
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture:
+    - gersId: 914fff58-c983-43d2-a46d-decd3ce79230
+      version: 4
+    footprintProblem: complex
+    modelFile: 01001230/candidate.gltf
+    modelPath: models/arkansas/montgomery/01001230/candidate.gltf
+    bytes: 29804
+    sha256: a21252def9e44d781ac42d02769dc9e1e2e1332f70c4c0870263383460cd24e2
+    web:
+    - ref: '01001230'
+      name: Mount Ida Cities Service Filling Station
+      city: Mount Ida
+      county: Montgomery
+      address: 204 Whittington
+      lon: -93.63378343
+      lat: 34.55651325
+      gers: 914fff58-c983-43d2-a46d-decd3ce79230
+      eave: 3.7
+      total: 5.4
+    anchor:
+      lon: -93.63378343
+      lat: 34.55651325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005781b5c5906857c02411757a394741405859db148f6857c02a166470394741405e5eca0a8f6857c045798b2c3e47414027e60fbc906857c03f749c363e4741405781b5c5906857c02411757a39474140
+      bbox:
+      - -93.6338362
+      - 34.5564404
+      - -93.6337306
+      - 34.5565861
+    metadata:
+      nrhp:
+        ref: '01001230'
+        name: Mount Ida Cities Service Filling Station
+        resourceType: building
+        address: 204 Whittington
+        city: Mount Ida
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 2001-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.63381307699996
+        - 34.55645709500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01001230.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01001230.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001230
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 914fff58-c983-43d2-a46d-decd3ce79230
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 151.2
+          height: 5.48353385925293
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -93.6337834
+          - 34.5565133
+        topCandidates:
+        - gers: 914fff58-c983-43d2-a46d-decd3ce79230
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 151.2
+          height: 5.48353385925293
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 5f1bf1ef-7861-4dc4-ad60-1915ed871d85
+          version: 4
+          score: 27.6
+          distM: 12.4
+          areaM2: 302.8
+          height: 4.40608024597168
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.4m
+          centroid:
+          - -93.634045
+          - 34.556542
+        - gers: 4432b632-bd85-49fe-8299-1c588b33f7ae
+          version: 4
+          score: 22.5
+          distM: 17.5
+          areaM2: 101.1
+          height: 2.8512582778930664
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.5m
+          centroid:
+          - -93.6335465
+          - 34.5564478
+        - gers: fb1db255-ebf9-46e4-bdc3-f2355fa59b17
+          version: 4
+          score: 21.0
+          distM: 19.0
+          areaM2: 74.4
+          height: 3.1171467304229736
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.0m
+          centroid:
+          - -93.6336907
+          - 34.5566541
+        - gers: fd0bfcc3-3345-4421-a300-caa3ecfcd578
+          version: 1
+          score: 18.9
+          distM: 21.1
+          areaM2: 244.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.1m
+          centroid:
+          - -93.6335352
+          - 34.5566499
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: one hipped roof spans the whole bbox including the car canopy, so canopy and pentagonal building
+          merge into a single roof mass; pentagon is approximated within a rectangular ML footprint
+        judgeRounds: 1
+  unmatched-02000485:
+    gersId: null
+    nrhpRefs:
+    - 02000485
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 02000485
+      name: Caddo Valley Academy Complex
+      city: Norman
+      county: Montgomery
+      address: 234 Hettie St.
+      lon: -93.67930861799994
+      lat: 34.45590576700005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 02000485
+        name: Caddo Valley Academy Complex
+        resourceType: district
+        address: 234 Hettie St.
+        city: Norman
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 2002-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -93.67930861799994
+        - 34.45590576700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000485.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000485.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000485
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: d78f5418-31ca-4ffc-b2c6-7109a1a488fa
+          version: 4
+          score: 25.1
+          distM: 14.9
+          areaM2: 77.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.9m
+          centroid:
+          - -93.6790793
+          - 34.4558728
+        - gers: e5ceb23b-ca7c-4c0c-bbc7-fb8df9d82277
+          version: 4
+          score: 17.5
+          distM: 22.5
+          areaM2: 584.7
+          height: 5.5799946784973145
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -93.6793432
+          - 34.4562538
+        - gers: 78a87065-d8f9-48ea-b126-ccca339a3b66
+          version: 4
+          score: 11.9
+          distM: 28.1
+          areaM2: 1128.6
+          height: 5.584483623504639
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6794485
+          - 34.4554513
+        - gers: 4db046e7-cc61-4b66-b2a4-5350e06133a3
+          version: 4
+          score: 3.3
+          distM: 36.7
+          areaM2: 290.8
+          height: 2.874973773956299
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6788234
+          - 34.4557043
+        - gers: e0d18e60-5748-43be-ac66-e4f1b7ea73b4
+          version: 4
+          score: 0.0
+          distM: 52.1
+          areaM2: 144.7
+          height: 4.219814777374268
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6789693
+          - 34.456379
+      review: null
+  unmatched-06000465:
+    gersId: null
+    nrhpRefs:
+    - '06000465'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '06000465'
+      name: Guinn Dipping Vat
+      city: Mauldin
+      county: Montgomery
+      address: S of Forest Serive Rd. 37 W of US 70
+      lon: -93.67472878199999
+      lat: 34.59250040100005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '06000465'
+        name: Guinn Dipping Vat
+        resourceType: structure
+        address: S of Forest Serive Rd. 37 W of US 70
+        city: Mauldin
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 2006-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -93.67472878199999
+        - 34.59250040100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000465.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000465.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000465
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-06000467:
+    gersId: null
+    nrhpRefs:
+    - '06000467'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '06000467'
+      name: Cogburn Dipping Vat
+      city: Black Spring
+      county: Montgomery
+      address: W of Forest Service Rd. 73, E of Montgomery County Rd 1 S of its jct. with AR 8
+      lon: -93.78340944399997
+      lat: 34.445618747000026
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '06000467'
+        name: Cogburn Dipping Vat
+        resourceType: structure
+        address: W of Forest Service Rd. 73, E of Montgomery County Rd 1 S of its jct. with AR 8
+        city: Black Spring
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 2006-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -93.78340944399997
+        - 34.445618747000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000467.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000467.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000467
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: a4eb97b6-2d42-4151-80f0-546724772dd6
+          version: 4
+          score: 0.0
+          distM: 130.6
+          areaM2: 253.5
+          height: 4.5561137199401855
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.7820252
+          - 34.4461897
+        - gers: 4efa3a81-fa09-4767-9f89-b4d9a390223f
+          version: 4
+          score: 0.0
+          distM: 253.8
+          areaM2: 195.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.7816802
+          - 34.4475191
+        - gers: 69db2f96-d2bc-4e27-8800-61064405e23b
+          version: 4
+          score: 0.0
+          distM: 263.1
+          areaM2: 51.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.7817433
+          - 34.4476187
+        - gers: d7eaac21-6cb0-40c1-af75-6bd146a6b4ec
+          version: 4
+          score: 0.0
+          distM: 375.1
+          areaM2: 291.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.7805006
+          - 34.4481563
+      review: null
+  unmatched-07000201:
+    gersId: null
+    nrhpRefs:
+    - '07000201'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07000201'
+      name: CCC Company 741 Powder Magazine Historic District
+      city: Norman
+      county: Montgomery
+      address: Forest Service Rd. 177M NE of Norman
+      lon: -93.60844923782386
+      lat: 34.483918168839985
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07000201'
+        name: CCC Company 741 Powder Magazine Historic District
+        resourceType: structure
+        address: Forest Service Rd. 177M NE of Norman
+        city: Norman
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 2007-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -93.60844923782386
+        - 34.483918168839985
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000201.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000201.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000201
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  9740c114-b7ed-40e1-a2f0-147b3e5f9406:
+    gersId: 9740c114-b7ed-40e1-a2f0-147b3e5f9406
+    nrhpRefs:
+    - '76000441'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture:
+    - gersId: 9740c114-b7ed-40e1-a2f0-147b3e5f9406
+      version: 4
+    footprintProblem: none
+    modelFile: 76000441/candidate.gltf
+    modelPath: models/arkansas/montgomery/76000441/candidate.gltf
+    bytes: 97458
+    sha256: cc8423e4a4067451e01ae6d32b9ccec08ee5ffd9d6a0edb7cc5c80103b277c42
+    web:
+    - ref: '76000441'
+      name: Montgomery County Courthouse
+      city: Mount Ida
+      county: Montgomery
+      address: Court Sq.
+      lon: -93.63240323
+      lat: 34.55786595
+      gers: 9740c114-b7ed-40e1-a2f0-147b3e5f9406
+      eave: 7.4
+      total: 10.2
+    anchor:
+      lon: -93.63240323
+      lat: 34.55786595
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d3beb9bf7a6857c07cb031546a4741403e2df5e27a6857c0d2787d416647414058923cd7776857c0d21c59f96547414022c495b3776857c07c540d0c6a474140d3beb9bf7a6857c07cb031546a474140
+      bbox:
+      - -93.6325004
+      - 34.5577995
+      - -93.632306
+      - 34.5579324
+    metadata:
+      nrhp:
+        ref: '76000441'
+        name: Montgomery County Courthouse
+        resourceType: building
+        address: Court Sq.
+        city: Mount Ida
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1976-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.63239666499999
+        - 34.557970424000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000441.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000441.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000441
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9740c114-b7ed-40e1-a2f0-147b3e5f9406
+          version: 4
+          score: 35.3
+          distM: 4.7
+          areaM2: 235.0
+          height: 3.673109292984009
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 4.7m
+          centroid: &id006
+          - -93.6324032
+          - 34.557866
+        topCandidates:
+        - gers: 9740c114-b7ed-40e1-a2f0-147b3e5f9406
+          version: 4
+          score: 35.3
+          distM: 4.7
+          areaM2: 235.0
+          height: 3.673109292984009
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: fe23befc-b636-44d8-8578-7f634e1f63da
+          version: 4
+          score: 27.7
+          distM: 12.3
+          areaM2: 1004.6
+          height: 4.2446136474609375
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.3m
+          centroid:
+          - -93.6326771
+          - 34.5577713
+        - gers: 6ba26cac-d3ea-41d3-8e35-4d1b1e0210dd
+          version: 4
+          score: 21.1
+          distM: 18.9
+          areaM2: 45.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.9m
+          centroid:
+          - -93.6326583
+          - 34.5579555
+        - gers: cda9c4f6-2895-4185-92a3-3d8a2f9a5e6d
+          version: 4
+          score: 8.0
+          distM: 32.0
+          areaM2: 244.3
+          height: 3.817023992538452
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6322046
+          - 34.5583244
+        - gers: d1943dab-6ce3-48b3-9b1b-cd3ee6c33665
+          version: 4
+          score: 0.2
+          distM: 39.8
+          areaM2: 38.4
+          height: 2.9598968029022217
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6327864
+          - 34.557731
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: fieldstone random pattern is generic ashlar and the truncated hip/oculus-oriel are simplified
+          to a hip and disc
+        judgeRounds: 1
+  261356cd-e0cb-4f2f-8024-80d18618d9b2:
+    gersId: 261356cd-e0cb-4f2f-8024-80d18618d9b2
+    nrhpRefs:
+    - '84000007'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - '84000007'
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture:
+    - gersId: 261356cd-e0cb-4f2f-8024-80d18618d9b2
+      version: 2
+    footprintProblem: complex
+    modelFile: 84000007/candidate.gltf
+    modelPath: models/arkansas/montgomery/84000007/candidate.gltf
+    bytes: 81339
+    sha256: 875e17c8b554bf90935cd37a5cad2604a5d5369d8e464d4b5c5640141129d3e2
+    web:
+    - ref: '84000007'
+      name: Huddleston Store and McKinzie Store
+      city: Pine Ridge
+      county: Montgomery
+      address: AR 88
+      lon: -93.90265562
+      lat: 34.58308135
+      gers: 261356cd-e0cb-4f2f-8024-80d18618d9b2
+      eave: 4.0
+      total: 6.8
+    anchor:
+      lon: -93.90265562
+      lat: 34.58308135
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000e00000048f36cfbc37957c0a6da029da44a4140d18ec0c4c47957c0ff0b5fbaa44a4140d1a5c9d6c47957c05971056fa34a4140b3b794f3c57957c06bdcf698a34a414041727cfec57957c0f47d82d5a24a414094111780c67957c053b4cde8a24a4140596c938ac67957c072153026a24a414011024ddfc67957c02a4fc532a24a41401d514601c77957c008c7d1c19f4a414031105f81c37957c0c0481e3e9f4a414019a07e61c37957c04ee3288aa14a4140c61451b8c37957c0071dbe96a14a414031e24c5dc37957c0830a58bca24a414048f36cfbc37957c0a6da029da44a4140
+      bbox:
+      - -93.9027713
+      - 34.5829847
+      - -93.9025491
+      - 34.5831521
+    metadata:
+      nrhp:
+        ref: '84000007'
+        name: Huddleston Store and McKinzie Store
+        resourceType: building
+        address: AR 88
+        city: Pine Ridge
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1984-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -93.90511906799998
+        - 34.58335851600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000007.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000007.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000007
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: 261356cd-e0cb-4f2f-8024-80d18618d9b2
+          version: 2
+          score: 0.0
+          distM: 218.2
+          areaM2: 267.0
+          height: 3.2204887866973877
+          name: Lum and Abner Museum and Gift Shop
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008 []
+          centroid: &id009
+          - -93.9026498
+          - 34.5830567
+        topCandidates:
+        - gers: c73e5ac6-0b80-4bc7-b74b-e595c18529e6
+          version: 4
+          score: 0.0
+          distM: 198.8
+          areaM2: 248.0
+          height: 4.452793121337891
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9028669
+          - 34.5834791
+        - gers: 261356cd-e0cb-4f2f-8024-80d18618d9b2
+          version: 2
+          score: 0.0
+          distM: 218.2
+          areaM2: 267.0
+          height: 3.2204887866973877
+          name: Lum and Abner Museum and Gift Shop
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: d9c57434-7c7d-4618-893a-709abd066d80
+          version: 4
+          score: 0.0
+          distM: 252.7
+          areaM2: 27.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9023464
+          - 34.5832763
+        - gers: 147ad08a-eefb-489d-b929-b1c0960c1d44
+          version: 1
+          score: 0.0
+          distM: 275.8
+          areaM2: 562.4
+          height: 4.25520133972168
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9032272
+          - 34.581242
+        - gers: 3f84f29f-e4bb-4dca-8ee4-56193c6cc27e
+          version: 4
+          score: 0.0
+          distM: 273.6
+          areaM2: 111.1
+          height: 2.614135265350342
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9020899
+          - 34.5832424
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: rear joining addition/lean-to feed room is missing (only a degenerate trim box) and McKinzie stepped
+          false front is flat; both stores share one merged footprint
+        judgeRounds: 1
+  b21169ec-20e5-4b40-b1fd-922f1c7dd933:
+    gersId: b21169ec-20e5-4b40-b1fd-922f1c7dd933
+    nrhpRefs:
+    - '85003069'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85003069'
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture:
+    - gersId: b21169ec-20e5-4b40-b1fd-922f1c7dd933
+      version: 4
+    footprintProblem: complex
+    modelFile: 85003069/candidate.gltf
+    modelPath: models/arkansas/montgomery/85003069/candidate.gltf
+    bytes: 82594
+    sha256: 64d93e1c8b114939ad25229df1ca981512c89af87ad03bdacea5ec8de3d7d3bf
+    web:
+    - ref: '85003069'
+      name: Reeves-Melson House
+      city: Bonnerdale
+      county: Montgomery
+      address: SE of Montgomery adjacent to branch of Mazarn Creek
+      lon: -93.41045363
+      lat: 34.4360171
+      gers: b21169ec-20e5-4b40-b1fd-922f1c7dd933
+      eave: 3.4
+      total: 5.8
+    anchor:
+      lon: -93.41045363
+      lat: 34.4360171
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ca3e7e25465a57c0ad174339d1374140ade3535b455a57c07fd360bfcc3741407804dc98435a57c07fe7cd97cd37414060bf7163445a57c0ac2bb011d2374140ca3e7e25465a57c0ad174339d1374140
+      bbox:
+      - -93.4105314
+      - 34.4359359
+      - -93.4103758
+      - 34.4360983
+    metadata:
+      nrhp:
+        ref: '85003069'
+        name: Reeves-Melson House
+        resourceType: building
+        address: SE of Montgomery adjacent to branch of Mazarn Creek
+        city: Bonnerdale
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1985-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.41046941299999
+        - 34.43599384300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003069.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003069.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003069
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b21169ec-20e5-4b40-b1fd-922f1c7dd933
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 161.5
+          height: 4.656499862670898
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -93.4104536
+          - 34.4360171
+        topCandidates:
+        - gers: b21169ec-20e5-4b40-b1fd-922f1c7dd933
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 161.5
+          height: 4.656499862670898
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 23463549-e9ae-4012-b1c8-4733da184944
+          version: 4
+          score: 0.0
+          distM: 97.8
+          areaM2: 297.5
+          height: 5.17221212387085
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.411592
+          - 34.4357205
+        - gers: 34e7e406-5297-401d-bf50-8f8cb15ace3d
+          version: 4
+          score: 0.0
+          distM: 122.5
+          areaM2: 180.4
+          height: 3.2367866039276123
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4114996
+          - 34.4368235
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: west porch columns/deck have no extending porch roof slope, and the east lean-tos are one solid
+          block with a zigzag shed roof rather than separate pen additions
+        judgeRounds: 1
+  unmatched-93000092:
+    gersId: null
+    nrhpRefs:
+    - '93000092'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000092'
+      name: Norman Town Square
+      city: Norman
+      county: Montgomery
+      address: Bounded by AR 8 and 8th, Gurdon and 7th Sts.
+      lon: -93.68038918199994
+      lat: 34.45490780400007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000092'
+        name: Norman Town Square
+        resourceType: site
+        address: Bounded by AR 8 and 8th, Gurdon and 7th Sts.
+        city: Norman
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1993-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.68038918199994
+        - 34.45490780400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000092.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000092.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000092
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 2e13fe7d-afa0-4a0b-847f-d371fbb4e9a7
+          version: 4
+          score: 37.8
+          distM: 2.2
+          areaM2: 40.0
+          height: 4.2421746253967285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.2m
+          centroid:
+          - -93.6803907
+          - 34.4549565
+        - gers: f19fe449-3bc4-4de9-abcb-d680c419fb2d
+          version: 4
+          score: 0.0
+          distM: 59.6
+          areaM2: 179.6
+          height: 4.17776346206665
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6799433
+          - 34.4554133
+        - gers: ea6f5781-4816-4526-9af2-95692d3f358f
+          version: 4
+          score: 0.0
+          distM: 67.6
+          areaM2: 288.2
+          height: 2.9339077472686768
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.679611
+          - 34.4551123
+        - gers: 78a87065-d8f9-48ea-b126-ccca339a3b66
+          version: 4
+          score: 0.0
+          distM: 88.6
+          areaM2: 1128.6
+          height: 5.584483623504639
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6794485
+          - 34.4554513
+        - gers: 9a77014b-c78b-46f2-ac00-c8628724166c
+          version: 4
+          score: 0.0
+          distM: 72.9
+          areaM2: 76.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6797376
+          - 34.4544428
+      review: null
+  unmatched-93001083:
+    gersId: null
+    nrhpRefs:
+    - '93001083'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001083'
+      name: Collier Springs Shelter
+      city: Norman
+      county: Montgomery
+      address: FS Rd. 177 NE of Norman, Ouachita NF
+      lon: -93.59262954099995
+      lat: 34.48376882400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001083'
+        name: Collier Springs Shelter
+        resourceType: building
+        address: FS Rd. 177 NE of Norman, Ouachita NF
+        city: Norman
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1993-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.59262954099995
+        - 34.48376882400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001083.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001083.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001083
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-93001087:
+    gersId: null
+    nrhpRefs:
+    - '93001087'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001087'
+      name: Crystal Springs Camp Shelter
+      city: Norman
+      county: Montgomery
+      address: FS Rd. 177 E of AR 27, Ouachita NF
+      lon: -93.63833651599998
+      lat: 34.47948205600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001087'
+        name: Crystal Springs Camp Shelter
+        resourceType: building
+        address: FS Rd. 177 E of AR 27, Ouachita NF
+        city: Norman
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1993-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.63833651599998
+        - 34.47948205600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001087.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001087.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001087
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-93001088:
+    gersId: null
+    nrhpRefs:
+    - '93001088'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001088'
+      name: Crystal Springs Dam
+      city: Norman
+      county: Montgomery
+      address: FS Rd. 177 E of AR 27, Ouachita NF
+      lon: -93.63778998299995
+      lat: 34.479214349000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001088'
+        name: Crystal Springs Dam
+        resourceType: structure
+        address: FS Rd. 177 E of AR 27, Ouachita NF
+        city: Norman
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1993-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -93.63778998299995
+        - 34.479214349000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001088.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001088.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001088
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  e21e382d-ed91-4c1a-9362-4c22df63353a:
+    gersId: e21e382d-ed91-4c1a-9362-4c22df63353a
+    nrhpRefs:
+    - '93001101'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - '93001101'
+    county: Montgomery
+    countySlug: montgomery
+    alsoInCounties: []
+    overture:
+    - gersId: e21e382d-ed91-4c1a-9362-4c22df63353a
+      version: 4
+    footprintProblem: none
+    modelFile: 93001101/candidate.gltf
+    modelPath: models/arkansas/montgomery/93001101/candidate.gltf
+    bytes: 47072
+    sha256: 107a1a1592012624d5c1f510b049fd0436912134e94cc0ef65e6b9772a2bcfef
+    web:
+    - ref: '93001101'
+      name: Womble District Administration House No. 1
+      city: Mt. Ida
+      county: Montgomery
+      address: US 270 N side, E of Mt. Ida
+      lon: -93.60281547
+      lat: 34.53972755
+      gers: e21e382d-ed91-4c1a-9362-4c22df63353a
+      eave: 4.6
+      total: 7.2
+    anchor:
+      lon: -93.60281547
+      lat: 34.53972755
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009bedc0ef956657c02578431a154541401f1acc15946657c08586b47c1345414067b5c01e936657c0e9876c7b16454140aee820f9946657c08979fb18184541409bedc0ef956657c02578431a15454140
+      bbox:
+      - -93.6029014
+      - 34.5396572
+      - -93.6027295
+      - 34.5397979
+    metadata:
+      nrhp:
+        ref: '93001101'
+        name: Womble District Administration House No. 1
+        resourceType: building
+        address: US 270 N side, E of Mt. Ida
+        city: Mt. Ida
+        county: Montgomery
+        state: ARKANSAS
+        certDate: 1993-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -93.60272488299995
+        - 34.53963244500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001101.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001101.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001101
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: e21e382d-ed91-4c1a-9362-4c22df63353a
+          version: 4
+          score: 33.6
+          distM: 6.4
+          areaM2: 134.1
+          height: 5.791140556335449
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 6.4m
+          centroid: &id015
+          - -93.6028155
+          - 34.5397276
+        topCandidates:
+        - gers: e21e382d-ed91-4c1a-9362-4c22df63353a
+          version: 4
+          score: 33.6
+          distM: 6.4
+          areaM2: 134.1
+          height: 5.791140556335449
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 6de6fbea-b52c-461c-8e6f-b0c971e9d4bf
+          version: 4
+          score: 0.0
+          distM: 80.0
+          areaM2: 119.5
+          height: 4.183187007904053
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6027919
+          - 34.5388431
+        - gers: 556f81b3-fb5d-496e-9917-c32e345d7e97
+          version: 4
+          score: 0.0
+          distM: 233.3
+          areaM2: 267.9
+          height: 5.132505893707275
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6039612
+          - 34.5415929
+        - gers: 71bebf96-e600-443f-97ff-3cf52532fa18
+          version: 4
+          score: 0.0
+          distM: 272.6
+          areaM2: 158.6
+          height: 9.669147491455078
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.604665
+          - 34.5416127
+        - gers: 328a4a9e-a738-4a1a-8c76-437e342f6477
+          version: 4
+          score: 0.0
+          distM: 263.8
+          areaM2: 256.9
+          height: 7.21167516708374
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6057303
+          - 34.5395865
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: identity is assumptive nearest-footprint; wall ladders, screened rear porch and novelty-siding/board-and-batten
+          pediment detail are absent
+        judgeRounds: 1

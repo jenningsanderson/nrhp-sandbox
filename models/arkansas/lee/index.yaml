@@ -1,0 +1,1630 @@
+schema: nrhp-county-index/v1
+state: arkansas
+county: Lee
+countySlug: lee
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=ARKANSAS, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -91.064511
+- 34.636762
+- -90.744115
+- 34.791254
+counts:
+  entries: 11
+  finished: 1
+  held: 6
+  queued: 0
+  unmatched: 4
+  publishableRefs: 1
+models:
+  unmatched-00001559:
+    gersId: null
+    nrhpRefs:
+    - 00001559
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 00001559
+      name: Marianna Commercial Historic District
+      city: Marianna
+      county: Lee
+      address: Portions of Chestnut, Liberty, East Columbia, Mississippi, Poplar, Main, Court and Church Sts.
+      lon: -90.75736189466666
+      lat: 34.77363912033339
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 00001559
+        name: Marianna Commercial Historic District
+        resourceType: district
+        address: Portions of Chestnut, Liberty, East Columbia, Mississippi, Poplar, Main, Court and Church Sts.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 2001-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 51
+        point:
+        - -90.75736189466666
+        - 34.77363912033339
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001559.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001559.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001559
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: c09eab1c-4b14-440e-89a5-71061ce4d3e7
+          version: 4
+          score: 45.6
+          distM: 24.4
+          areaM2: 709.9
+          height: 4.722620964050293
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.7569844
+          - 34.7733845
+        - gers: 976391a1-1c88-46dc-b858-6e15bcd04cfb
+          version: 1
+          score: 43.7
+          distM: 26.3
+          areaM2: 235.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.7578195
+          - 34.7737582
+        - gers: 9c6db732-5f55-4842-abda-bbf640733354
+          version: 1
+          score: 40.4
+          distM: 29.6
+          areaM2: 472.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.7578007
+          - 34.7738545
+        - gers: a4fbd1da-1798-41f5-843c-ed3d46c15ea3
+          version: 1
+          score: 37.1
+          distM: 32.9
+          areaM2: 230.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.7578177
+          - 34.7734212
+        - gers: c53a4b05-3b51-497b-88fc-bf634564c902
+          version: 1
+          score: 32.2
+          distM: 37.8
+          areaM2: 351.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -90.7578172
+          - 34.7733379
+      review: null
+  8b6340ad-6c3b-425f-888d-d782ce5dcac2:
+    gersId: 8b6340ad-6c3b-425f-888d-d782ce5dcac2
+    nrhpRefs:
+    - '06001267'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - '06001267'
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: 8b6340ad-6c3b-425f-888d-d782ce5dcac2
+      version: 4
+    footprintProblem: wrong-building
+    modelFile: 06001267/candidate.gltf
+    modelPath: models/arkansas/lee/06001267/candidate.gltf
+    bytes: 165266
+    sha256: 8ea4675e25e021cf4458541fa888f9bf460d53e8de26677552c77c10dfc80cc5
+    web:
+    - ref: '06001267'
+      name: Marianna National Guard Armory
+      city: Marianna
+      county: Lee
+      address: 45 W. Mississippi St.
+      lon: -90.75897248
+      lat: 34.77329042
+      gers: 8b6340ad-6c3b-425f-888d-d782ce5dcac2
+      eave: 7.5
+      total: 8.6
+    anchor:
+      lon: -90.75897248
+      lat: 34.77329042
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000000e9b6d1393b056c0f58590f3fe624140fb6bc37295b056c0d10bd2e7fe6241409014916195b056c05956f54df5624140868f882991b056c0e20bee62f5624140ebcac23291b056c02c7de882fa624140d3f8855792b056c01b40097dfa624140e535655d92b056c037058df4fd6241401abc541193b056c0e30632f1fd6241400e9b6d1393b056c0f58590f3fe624140
+      bbox:
+      - -90.7591216
+      - 34.7731111
+      - -90.75886
+      - 34.7734055
+    metadata:
+      nrhp:
+        ref: '06001267'
+        name: Marianna National Guard Armory
+        resourceType: building
+        address: 45 W. Mississippi St.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.75912841799999
+        - 34.77295947500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001267.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001267.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001267
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: 8b6340ad-6c3b-425f-888d-d782ce5dcac2
+          version: 4
+          score: 23.2
+          distM: 16.8
+          areaM2: 653.0
+          height: 6.06412935256958
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 16.8m
+          centroid: &id003
+          - -90.7590052
+          - 34.7732445
+        topCandidates:
+        - gers: c22bc93e-5b5c-430e-964a-e96272c49e4e
+          version: 4
+          score: 38.1
+          distM: 1.9
+          areaM2: 504.2
+          height: 7.433254718780518
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.9m
+          centroid:
+          - -90.758966
+          - 34.7729809
+        - gers: 8b6340ad-6c3b-425f-888d-d782ce5dcac2
+          version: 4
+          score: 23.2
+          distM: 16.8
+          areaM2: 653.0
+          height: 6.06412935256958
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9daa77b1-8895-49b9-8e71-15bba6804a86
+          version: 4
+          score: 22.7
+          distM: 17.3
+          areaM2: 20.4
+          height: 5.082111358642578
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.3m
+          centroid:
+          - -90.7589711
+          - 34.7730921
+        - gers: 8b6cd86d-cc91-434c-b18c-b81b74d5d084
+          version: 3
+          score: 14.2
+          distM: 62.6
+          areaM2: 443.8
+          height: 5.877664566040039
+          name: Marianna Regional Chamber of Commerce
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Marianna Regional Chamber of Commerce'
+          centroid:
+          - -90.7598887
+          - 34.7732343
+        - gers: 56b2f65d-2492-44af-9772-e26b35c87f29
+          version: 4
+          score: 6.5
+          distM: 33.5
+          areaM2: 715.2
+          height: 5.090683937072754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7595875
+          - 34.7732151
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: unverified reassigned footprint identity (chosen candidate score 23.2 at 16.8 m, NPS point outside
+          it; nearest rejected on size/lot reasoning alone) — model may sit on the wrong building
+        judgeRounds: 1
+  9792cddf-9bb0-4e58-84ff-98e276ef14fd:
+    gersId: 9792cddf-9bb0-4e58-84ff-98e276ef14fd
+    nrhpRefs:
+    - 06001281
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - 06001281
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: 9792cddf-9bb0-4e58-84ff-98e276ef14fd
+      version: 4
+    footprintProblem: complex
+    modelFile: 06001281/candidate.gltf
+    modelPath: models/arkansas/lee/06001281/candidate.gltf
+    bytes: 66767
+    sha256: e98949a4dd9475210c539c0b87a05ec5c426afc60785c23f57e5608b07775f73
+    web:
+    - ref: 06001281
+      name: Marianna Waterworks
+      city: Marianna
+      county: Lee
+      address: 252 US 79
+      lon: -90.76562
+      lat: 34.77716183
+      gers: 9792cddf-9bb0-4e58-84ff-98e276ef14fd
+      eave: 3.6
+      total: 8.2
+    anchor:
+      lon: -90.76562
+      lat: 34.77716183
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000be24dfb600b156c0cc8580327c634140359df8c500b156c09365d2f07763414030702f1fffb056c0872de2e077634140b9f71510ffb056c0550d67237c634140be24dfb600b156c0cc8580327c634140
+      bbox:
+      - -90.7656722
+      - 34.7770959
+      - -90.7655678
+      - 34.7772277
+    metadata:
+      nrhp:
+        ref: 06001281
+        name: Marianna Waterworks
+        resourceType: building
+        address: 252 US 79
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 2007-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.76561008199997
+        - 34.776910212000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001281.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001281.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001281
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: 9792cddf-9bb0-4e58-84ff-98e276ef14fd
+          version: 4
+          score: 19.4
+          distM: 20.6
+          areaM2: 132.5
+          height: 2.8425800800323486
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 20.6m
+          centroid: &id006
+          - -90.76562
+          - 34.7771618
+        topCandidates:
+        - gers: 9792cddf-9bb0-4e58-84ff-98e276ef14fd
+          version: 4
+          score: 19.4
+          distM: 20.6
+          areaM2: 132.5
+          height: 2.8425800800323486
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 5ecc3c68-0035-4a3a-a7e6-247787c39642
+          version: 4
+          score: 18.2
+          distM: 21.8
+          areaM2: 218.5
+          height: 2.443138360977173
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.8m
+          centroid:
+          - -90.7654362
+          - 34.7771564
+        - gers: 58e17494-6223-4054-924e-4f9eae3a8698
+          version: 4
+          score: 14.3
+          distM: 25.7
+          areaM2: 100.5
+          height: 3.0130720138549805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7657813
+          - 34.7771776
+        - gers: 9fc101ca-1964-40f5-b227-f28c320dee0e
+          version: 4
+          score: 6.7
+          distM: 33.3
+          areaM2: 174.6
+          height: 1.931623935699463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7657819
+          - 34.7765678
+        - gers: 65107d03-d413-4b81-bcd9-15b5cd19b878
+          version: 4
+          score: 4.7
+          distM: 35.3
+          areaM2: 123.9
+          height: 7.759053707122803
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7653735
+          - 34.7765701
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: middle section modelled with a gable roof where Section 7 and the photo show a two-story section
+          under a flat metal roof (only the tallest north section is gabled)
+        judgeRounds: 1
+  unmatched-72000206:
+    gersId: null
+    nrhpRefs:
+    - '72000206'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '72000206'
+      name: Louisiana Purchase Survey Marker
+      city: Blackton
+      county: Lee
+      address: SE of Blackton at corner of Monroe and Phillips counties
+      lon: -91.05151141799996
+      lat: 34.646762086000024
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '72000206'
+        name: Louisiana Purchase Survey Marker
+        resourceType: site
+        address: SE of Blackton at corner of Monroe and Phillips counties
+        city: Blackton
+        county: Lee
+        state: ARKANSAS
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -91.05151141799996
+        - 34.646762086000024
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000206.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000206.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000206
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: d3576fec-0bd8-416e-8cbb-56504ecc0d63
+          version: 1
+          score: 0.0
+          distM: 246.5
+          areaM2: 11.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -91.0539979
+          - 34.6458527
+      review: null
+  unmatched-77000261:
+    gersId: null
+    nrhpRefs:
+    - '77000261'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 33.5m score 6.5'
+    heldRefs: []
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000261'
+      name: McClintock House
+      city: Marianna
+      county: Lee
+      address: 82 W. Main St.
+      lon: -90.76020812399997
+      lat: 34.76535233100003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '77000261'
+        name: McClintock House
+        resourceType: building
+        address: 82 W. Main St.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1977-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.76020812399997
+        - 34.76535233100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000261.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000261.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000261
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: fc80e798-dd43-4ff8-aa51-b951f566ba4f
+          version: 4
+          score: 6.5
+          distM: 33.5
+          areaM2: 53.7
+          height: 7.511111259460449
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7598796
+          - 34.7651328
+        - gers: ad66fc5c-ede5-4f18-8d48-357f579a5f12
+          version: 4
+          score: 0.0
+          distM: 42.2
+          areaM2: 182.5
+          height: 3.083742141723633
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7597943
+          - 34.7656845
+        - gers: 66fd49da-95d7-4c3f-b446-98151d405a3d
+          version: 4
+          score: 0.0
+          distM: 45.7
+          areaM2: 98.6
+          height: 5.301212310791016
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7607522
+          - 34.7653515
+        - gers: d6f92536-d548-471d-97d7-7ae432e08a97
+          version: 4
+          score: 0.0
+          distM: 57.2
+          areaM2: 147.4
+          height: 6.672609329223633
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7607387
+          - 34.7657545
+        - gers: 1cbb168f-8520-4a45-9fcf-ede584ca55e7
+          version: 4
+          score: 0.0
+          distM: 48.6
+          areaM2: 95.5
+          height: 3.1532206535339355
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7607874
+          - 34.7655125
+      review: null
+  8b6cd86d-cc91-434c-b18c-b81b74d5d084:
+    gersId: 8b6cd86d-cc91-434c-b18c-b81b74d5d084
+    nrhpRefs:
+    - '79000445'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: 8b6cd86d-cc91-434c-b18c-b81b74d5d084
+      version: 3
+    footprintProblem: none
+    modelFile: 79000445/candidate.gltf
+    modelPath: models/arkansas/lee/79000445/candidate.gltf
+    bytes: 114566
+    sha256: 3150967be5059d1277267c61e6d36f6b89a3b5c85d773a02e2162228bee33036
+    web:
+    - ref: '79000445'
+      name: Elks Club
+      city: Marianna
+      county: Lee
+      address: 67 W. Main St.
+      lon: -90.75989041
+      lat: 34.77323796
+      gers: 8b6cd86d-cc91-434c-b18c-b81b74d5d084
+      eave: 7.4
+      total: 9.0
+    anchor:
+      lon: -90.75989041
+      lat: 34.77323796
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000000c642c89a2b056c03739d78bfc62414035af8ff3a3b056c0fc7c4a84fc624140a6f4a7e8a3b056c0d5cdc5dff6624140f4f0af2fa3b056c028cc20e3f66241400012972da3b056c08e97c9cbf5624140d1dbe918a1b056c01d52b1d6f5624140fb5a971aa1b056c04613ded4f6624140ae1fac10a0b056c05850bddaf6624140d2996a1ca0b056c085324399fc624140e990e56ea1b056c04976b691fc62414054d10e6ea1b056c038afa01ffc62414077a45588a2b056c02672c119fc6241400c642c89a2b056c03739d78bfc624140
+      bbox:
+      - -90.7600068
+      - 34.7731261
+      - -90.7597696
+      - 34.7733337
+    metadata:
+      nrhp:
+        ref: '79000445'
+        name: Elks Club
+        resourceType: building
+        address: 67 W. Main St.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1979-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.75999375799995
+        - 34.77328193100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000445.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000445.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000445
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8b6cd86d-cc91-434c-b18c-b81b74d5d084
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 443.8
+          height: 5.877664566040039
+          name: Marianna Regional Chamber of Commerce
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -90.7598887
+          - 34.7732343
+        topCandidates:
+        - gers: 8b6cd86d-cc91-434c-b18c-b81b74d5d084
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 443.8
+          height: 5.877664566040039
+          name: Marianna Regional Chamber of Commerce
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: a0cc17d9-2428-42dc-bcdd-032bebf07621
+          version: 2
+          score: 25.5
+          distM: 14.5
+          areaM2: 430.5
+          height: 4.20229434967041
+          name: Lee County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.5m
+          centroid:
+          - -90.7602409
+          - 34.773288
+        - gers: 56b2f65d-2492-44af-9772-e26b35c87f29
+          version: 4
+          score: 13.8
+          distM: 26.2
+          areaM2: 715.2
+          height: 5.090683937072754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7595875
+          - 34.7732151
+        - gers: 7ca65000-a46f-4425-bf6d-363b3f81d0ef
+          version: 4
+          score: 2.0
+          distM: 38.0
+          areaM2: 156.9
+          height: 4.6283860206604
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7604733
+          - 34.7732542
+        - gers: b510e8a4-d30b-48ba-918c-b5117a86b784
+          version: 4
+          score: 0.0
+          distM: 44.6
+          areaM2: 362.8
+          height: 3.60860276222229
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7598434
+          - 34.7737647
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: front bay rhythm is simplified (four outer windows plus centre) and the south stained-glass elk
+          window is a plain large opening with no elk/glass colour
+        judgeRounds: 1
+  4d943c67-ce06-482a-8ab9-60ac80140536:
+    gersId: 4d943c67-ce06-482a-8ab9-60ac80140536
+    nrhpRefs:
+    - '82000857'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82000857'
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: 4d943c67-ce06-482a-8ab9-60ac80140536
+      version: 4
+    footprintProblem: merged
+    modelFile: 82000857/candidate.gltf
+    modelPath: models/arkansas/lee/82000857/candidate.gltf
+    bytes: 90929
+    sha256: fb7c21c1ef0a115e5422f8215f0f1c64a7e53d8508b5916ddb06e96f30182b23
+    web:
+    - ref: '82000857'
+      name: McClintock House
+      city: Marianna
+      county: Lee
+      address: 43 Magnolia
+      lon: -90.76048558
+      lat: 34.7750356
+      gers: 4d943c67-ce06-482a-8ab9-60ac80140536
+      eave: 3.6
+      total: 6.4
+    anchor:
+      lon: -90.76048558
+      lat: 34.7750356
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000096c91583acb056c06433d13131634140683d7c99a8b056c034af343a31634140f1db6b9ca8b056c0af06280d35634140d2297e42acb056c0744a9b05356341403149c043acb056c06191baf836634140a7a498cdadb056c00e935ff536634140b3c57fcbadb056c03fada23f346341408aa82e85acb056c0fdeb26423463414096c91583acb056c06433d13131634140
+      bbox:
+      - -90.7606081
+      - 34.7749388
+      - -90.7602905
+      - 34.7751151
+    metadata:
+      nrhp:
+        ref: '82000857'
+        name: McClintock House
+        resourceType: building
+        address: 43 Magnolia
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1982-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.76049227399994
+        - 34.775049108000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000857.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000857.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000857
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4d943c67-ce06-482a-8ab9-60ac80140536
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 356.4
+          height: 3.8414082527160645
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -90.7604422
+          - 34.7750139
+        topCandidates:
+        - gers: 4d943c67-ce06-482a-8ab9-60ac80140536
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 356.4
+          height: 3.8414082527160645
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 59aab39b-8395-4686-b49d-588a2f9ed1b8
+          version: 4
+          score: 28.2
+          distM: 11.8
+          areaM2: 309.2
+          height: 6.252800464630127
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.8m
+          centroid:
+          - -90.7604434
+          - 34.7752177
+        - gers: 4dd3e73d-f6af-41f9-8bb4-6e3559ce20a2
+          version: 4
+          score: 13.4
+          distM: 26.6
+          areaM2: 251.5
+          height: 4.626837253570557
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7604036
+          - 34.7747487
+        - gers: 981fc922-a8eb-4556-9515-2e8a3010d211
+          version: 4
+          score: 10.7
+          distM: 29.3
+          areaM2: 44.8
+          height: 4.500667572021484
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7605688
+          - 34.7747585
+        - gers: fa34db76-9d8d-44bb-94ac-b5b24e394fb1
+          version: 4
+          score: 0.0
+          distM: 41.0
+          areaM2: 420.1
+          height: 5.094112873077393
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7605123
+          - 34.775487
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: oversize/merged footprint (356 m2, 28.9x19.5 m) with a 16x13 m house centred in it — placement/scale
+          within the polygon is unverified
+        judgeRounds: 1
+  cd91b32e-56ca-4a14-a7f3-164cf84027dc:
+    gersId: cd91b32e-56ca-4a14-a7f3-164cf84027dc
+    nrhpRefs:
+    - '94000827'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '94000827'
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: cd91b32e-56ca-4a14-a7f3-164cf84027dc
+      version: 4
+    footprintProblem: none
+    modelFile: 94000827/candidate.gltf
+    modelPath: models/arkansas/lee/94000827/candidate.gltf
+    bytes: 186655
+    sha256: 010fb4e1f4a7279712fe2e144106192f23426b61f7ed2bfdfafd066b13abcb14
+    web:
+    - ref: '94000827'
+      name: Marianna Missouri--Pacific Depot
+      city: Marianna
+      county: Lee
+      address: Carolina St. S.
+      lon: -90.76104607
+      lat: 34.77081623
+      gers: cd91b32e-56ca-4a14-a7f3-164cf84027dc
+      eave: 4.3
+      total: 6.6
+    anchor:
+      lon: -90.76104607
+      lat: 34.77081623
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000cf488446b0b056c0c90c0a39a56241408a80f91ab8b056c0e75608abb1624140307777aeb9b056c0e8ecaefdae624140409f6ddab1b056c036e3d98aa2624140cf488446b0b056c0c90c0a39a5624140
+      bbox:
+      - -90.7613331
+      - 34.7705854
+      - -90.760759
+      - 34.771047
+    metadata:
+      nrhp:
+        ref: '94000827'
+        name: Marianna Missouri--Pacific Depot
+        resourceType: building
+        address: Carolina St. S.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1994-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -90.76093801099995
+        - 34.77068484700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000827.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000827.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000827
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cd91b32e-56ca-4a14-a7f3-164cf84027dc
+          version: 4
+          score: 104.8
+          distM: 0.0
+          areaM2: 764.4
+          height: 3.9450247287750244
+          name: Mariana Depot
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.59 'Mariana Depot'
+          centroid: &id015
+          - -90.761046
+          - 34.7708162
+        topCandidates:
+        - gers: cd91b32e-56ca-4a14-a7f3-164cf84027dc
+          version: 4
+          score: 104.8
+          distM: 0.0
+          areaM2: 764.4
+          height: 3.9450247287750244
+          name: Mariana Depot
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 102858d8-4a35-4334-9296-90ca4e175b00
+          version: 4
+          score: 0.0
+          distM: 46.6
+          areaM2: 12.9
+          height: 1.465116262435913
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7606037
+          - 34.7710321
+        - gers: 834eb83c-99c6-4bdd-bbd6-1f7b4c4b25bf
+          version: 4
+          score: 0.0
+          distM: 48.1
+          areaM2: 93.1
+          height: 2.489102602005005
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7606123
+          - 34.7711081
+        - gers: b6b07ca1-751e-475b-ac38-2c388f608188
+          version: 4
+          score: 0.0
+          distM: 55.9
+          areaM2: 232.9
+          height: 3.597639322280884
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7604833
+          - 34.7711704
+        - gers: 92589151-bb4d-432b-9292-da5bbd781ef2
+          version: 4
+          score: 0.0
+          distM: 61.3
+          areaM2: 19.1
+          height: 1.763239860534668
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7612876
+          - 34.7701775
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 2.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: projecting telegrapher/front bays are unroofed wall boxes and the enclosed end porches are solid
+          cream accent boxes spanning the full width, flattening the cruciform silhouette
+        judgeRounds: 1
+  aad6a852-1858-4b0e-baca-1d2a9574431d:
+    gersId: aad6a852-1858-4b0e-baca-1d2a9574431d
+    nrhpRefs:
+    - '95001090'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95001090'
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: aad6a852-1858-4b0e-baca-1d2a9574431d
+      version: 4
+    footprintProblem: complex
+    modelFile: 95001090/candidate.gltf
+    modelPath: models/arkansas/lee/95001090/candidate.gltf
+    bytes: 163185
+    sha256: cc5120968e93a0e861746f5372c2403c6d7f2614e8e809f193d63428f51f659e
+    web:
+    - ref: '95001090'
+      name: Lee County Courthouse
+      city: Marianna
+      county: Lee
+      address: 15 E. Chestnut St.
+      lon: -90.75698522
+      lat: 34.77479958
+      gers: aad6a852-1858-4b0e-baca-1d2a9574431d
+      eave: 8.6
+      total: 9.3
+    anchor:
+      lon: -90.75698522
+      lat: 34.77479958
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001b0000004df0f21975b056c01c391ca732634140b8b7b64b76b056c0a5ee14bc32634140acc4e17176b056c090204bd52c63414029fdce4076b056c03c22f0d12c634140059a194776b056c01f99b3e32b634140825fd9bb75b056c0ba5d79da2b63414011d5a59075b056c0fb1ef5d72b63414071c6d56d75b056c03de070d52b634140881fad7b75b056c0d3ed36b929634140f420f3b773b056c0503d2d9a296341401ea0a0b973b056c0cd5e1157296341404839f30673b056c015257c4a296341404853985272b056c05cebe63d296341404f2d115e71b056c0bbf31f2d296341406111685570b056c0f17cab1a296341403892ba5370b056c0df9bf05c29634140867a55c26eb056c0afe941412963414003e154b56eb056c02beb483f2b634140a4ada5db6db056c0b4722f302b634140c8105bd56db056c0a277cf262c6341406fc8f5a56db056c04f7974232c634140e6fbf37e6db056c02ebeb21c326341405bc4c1ef70b056c00aa0185932634140d23cdbfe70b056c0ff8705083063414036fc130173b056c06af6402b30634140bf83faf172b056c0f28b5c81326341404df0f21975b056c01c391ca732634140
+      bbox:
+      - -90.7572293
+      - 34.7746919
+      - -90.7566831
+      - 34.7749858
+    metadata:
+      nrhp:
+        ref: '95001090'
+        name: Lee County Courthouse
+        resourceType: building
+        address: 15 E. Chestnut St.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1995-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -90.75711543799997
+        - 34.77467137200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001090.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001090.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001090
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: aad6a852-1858-4b0e-baca-1d2a9574431d
+          version: 4
+          score: 60.9
+          distM: 4.1
+          areaM2: 1324.2
+          height: 4.004611492156982
+          name: Lee County Courthouse
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 4.1m
+          - name-sim 1.00 'Lee County Courthouse'
+          centroid: &id018
+          - -90.7569581
+          - 34.7748381
+        topCandidates:
+        - gers: aad6a852-1858-4b0e-baca-1d2a9574431d
+          version: 4
+          score: 60.9
+          distM: 4.1
+          areaM2: 1324.2
+          height: 4.004611492156982
+          name: Lee County Courthouse
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 1e88ef70-a0ef-43cf-a45e-8bd0b062a64b
+          version: 1
+          score: 5.0
+          distM: 35.0
+          areaM2: 59.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.7572113
+          - 34.7743225
+        - gers: 33634e89-798c-4ae6-acef-ace03cacb882
+          version: 1
+          score: 4.8
+          distM: 35.2
+          areaM2: 457.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.7566804
+          - 34.7743747
+        - gers: 736ac700-a12c-423a-9be0-3b31379a89e8
+          version: 1
+          score: 0.0
+          distM: 66.4
+          areaM2: 49.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.7568838
+          - 34.7752834
+        - gers: c872d5c3-5356-4078-a2d8-1f1944577208
+          version: 4
+          score: 0.0
+          distM: 63.5
+          areaM2: 588.7
+          height: 3.333508253097534
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7564978
+          - 34.7751935
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: complex footprint including 1965 rear additions and 1936 jail is reduced to crude secondary blocks
+          with an open courtyard gap; main-block limestone first story and panelled parapet with paterae are not modelled
+        judgeRounds: 1
+  unmatched-96000450:
+    gersId: null
+    nrhpRefs:
+    - '96000450'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96000450'
+      name: Gen. Robert E. Lee Monument
+      city: Marianna
+      county: Lee
+      address: City Park, roughly bounded by Court, Chestnut, and Main Sts.
+      lon: -90.75713617599996
+      lat: 34.77390544800005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96000450'
+        name: Gen. Robert E. Lee Monument
+        resourceType: object
+        address: City Park, roughly bounded by Court, Chestnut, and Main Sts.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1996-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -90.75713617599996
+        - 34.77390544800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000450.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000450.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000450
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: f9b1a099-50e0-491d-a0b5-5b8ba9aebe7a
+          version: 3
+          score: 29.3
+          distM: 25.7
+          areaM2: 407.8
+          height: null
+          name: Marianna City Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - house-number in building name
+          centroid:
+          - -90.7567008
+          - 34.7739702
+        - gers: 41cb8a07-6768-46b5-993a-9b2567e0c6f4
+          version: 1
+          score: 14.3
+          distM: 25.7
+          areaM2: 389.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.756714
+          - 34.7738396
+        - gers: 7f761c26-0af7-4a95-b754-5f71bf6ee6b2
+          version: 2
+          score: 10.7
+          distM: 29.3
+          areaM2: 855.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.7566993
+          - 34.7741709
+        - gers: b51d7db4-f1bb-407e-ba76-90f7b0bd5b44
+          version: 4
+          score: 9.9
+          distM: 30.1
+          areaM2: 352.1
+          height: 3.5169477462768555
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.756731
+          - 34.7736965
+        - gers: 1e88ef70-a0ef-43cf-a45e-8bd0b062a64b
+          version: 1
+          score: 0.0
+          distM: 42.1
+          areaM2: 59.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -90.7572113
+          - 34.7743225
+      review: null
+  d844a0e7-cd84-4e89-9a17-b82e91397c1a:
+    gersId: d844a0e7-cd84-4e89-9a17-b82e91397c1a
+    nrhpRefs:
+    - '98000646'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity held:
+      see README match decision'
+    heldRefs:
+    - '98000646'
+    county: Lee
+    countySlug: lee
+    alsoInCounties: []
+    overture:
+    - gersId: d844a0e7-cd84-4e89-9a17-b82e91397c1a
+      version: 4
+    footprintProblem: wrong-building
+    modelFile: 98000646/candidate.gltf
+    modelPath: models/arkansas/lee/98000646/candidate.gltf
+    bytes: 196748
+    sha256: 27e33875a3d7e711f05783e7349e90d7c5900871ddaa641818e9df0b247fd4ce
+    web:
+    - ref: '98000646'
+      name: Plummer, John A., House
+      city: Marianna
+      county: Lee
+      address: 269 Pearl St.
+      lon: -90.7620115
+      lat: 34.78114457
+      gers: d844a0e7-cd84-4e89-9a17-b82e91397c1a
+      eave: 7.0
+      total: 9.6
+    anchor:
+      lon: -90.7620115
+      lat: 34.78114457
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000007347a412c3b056c012cd4de5fe634140785d64a7c4b056c09b8246fafe6341401e5a1aaec4b056c096b1a19bfd6341401821e120c6b056c0f5e7ecaefd634140be1d9727c6b056c05b57714ffc6341403ccc4d8ac5b056c0209be447fc6341400c48b192c5b056c05c01857afa634140a1aeff84c4b056c07a48426cfa634140ef906280c4b056c08bc7a06efb634140de9ed623c3b056c05610035dfb6341407347a412c3b056c012cd4de5fe634140
+      bbox:
+      - -90.7620944
+      - 34.7810798
+      - -90.7619063
+      - 34.7812188
+    metadata:
+      nrhp:
+        ref: '98000646'
+        name: Plummer, John A., House
+        resourceType: building
+        address: 269 Pearl St.
+        city: Marianna
+        county: Lee
+        state: ARKANSAS
+        certDate: 1998-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -90.76207280299997
+        - 34.781253727000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000646.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000646.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000646
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: see README match decision'
+        chosen:
+          gers: d844a0e7-cd84-4e89-9a17-b82e91397c1a
+          version: 4
+          score: 32.5
+          distM: 7.5
+          areaM2: 175.2
+          height: 5.817252159118652
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 7.5m
+          centroid: &id021
+          - -90.7619897
+          - 34.7811517
+        topCandidates:
+        - gers: d844a0e7-cd84-4e89-9a17-b82e91397c1a
+          version: 4
+          score: 32.5
+          distM: 7.5
+          areaM2: 175.2
+          height: 5.817252159118652
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 2354cf3a-4778-4800-9349-3f43722c4a24
+          version: 4
+          score: 26.4
+          distM: 13.6
+          areaM2: 188.5
+          height: 3.583465337753296
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.6m
+          centroid:
+          - -90.7619928
+          - 34.7814633
+        - gers: ecb699e7-ba05-4301-96be-c5b871e10ac7
+          version: 4
+          score: 15.2
+          distM: 24.8
+          areaM2: 319.1
+          height: 6.084815502166748
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.8m
+          centroid:
+          - -90.7620416
+          - 34.7809691
+        - gers: 0a622ce3-d06b-4c19-8bcf-4d0d358aa5a6
+          version: 4
+          score: 4.5
+          distM: 35.5
+          areaM2: 232.0
+          height: 4.0231781005859375
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7619868
+          - 34.7816614
+        - gers: ab19ce7b-2d3c-4e68-bba3-42de8101f0ed
+          version: 4
+          score: 0.0
+          distM: 50.8
+          areaM2: 31.4
+          height: 7.218216419219971
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -90.7623524
+          - 34.7816891
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: beveled bay projections with brackets and the small gingerbread gables (east elevation and over
+          south bay) are missing; hip dormers with louvered vents are modelled as glazed dormers
+        judgeRounds: 1

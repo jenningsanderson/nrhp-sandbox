@@ -1,0 +1,1545 @@
+schema: nrhp-county-index/v1
+state: arkansas
+county: Lafayette
+countySlug: lafayette
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=ARKANSAS, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -93.697069
+- 33.093185
+- -93.475211
+- 33.372557
+counts:
+  entries: 10
+  finished: 2
+  held: 6
+  queued: 0
+  unmatched: 2
+  publishableRefs: 2
+models:
+  unmatched-04001500:
+    gersId: null
+    nrhpRefs:
+    - '04001500'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest 65.9m2 far too small for H-shaped Rosenwald Plan 6-A school; largest candidate
+      irregular non-H; rematch later Overture'
+    heldRefs: []
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '04001500'
+      name: Lafayette County Training School
+      city: Stamps
+      county: Lafayette
+      address: 1046 Berry St.
+      lon: -93.48821108999994
+      lat: 33.35323623800008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '04001500'
+        name: Lafayette County Training School
+        resourceType: building
+        address: 1046 Berry St.
+        city: Stamps
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 2005-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.48821108999994
+        - 33.35323623800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001500.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001500.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001500
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 08e1e26c-a189-49a7-a877-58cf31f4d464
+          version: 4
+          score: 27.9
+          distM: 12.1
+          areaM2: 65.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.1m
+          centroid:
+          - -93.4881424
+          - 33.3533618
+        - gers: b8b7b647-f1f2-4549-864e-e07bd1cf856a
+          version: 4
+          score: 7.3
+          distM: 32.7
+          areaM2: 163.6
+          height: 7.174744129180908
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4879049
+          - 33.3529647
+        - gers: 42c1b3ef-e30c-4a41-be21-862f0192a010
+          version: 3
+          score: 0.0
+          distM: 76.7
+          areaM2: 120.7
+          height: 3.8185648918151855
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4887334
+          - 33.3538624
+        - gers: 27ff50da-5dff-40fb-afc6-37a6516d3519
+          version: 4
+          score: 0.0
+          distM: 56.4
+          areaM2: 274.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4889293
+          - 33.3530741
+        - gers: cab10dc3-99ed-475e-956f-efcb8b0d7dae
+          version: 3
+          score: 0.0
+          distM: 106.6
+          areaM2: 152.1
+          height: 3.362063407897949
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4877278
+          - 33.3542122
+      review: null
+  0190812c-48f0-4e17-afde-c374e239a046:
+    gersId: 0190812c-48f0-4e17-afde-c374e239a046
+    nrhpRefs:
+    - '100003331'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100003331'
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: 0190812c-48f0-4e17-afde-c374e239a046
+      version: 4
+    footprintProblem: merged
+    modelFile: 100003331/candidate.gltf
+    modelPath: models/arkansas/lafayette/100003331/candidate.gltf
+    bytes: 140737
+    sha256: 1f9733b1b2cdead51a8455295b7891f422e8ff2e9748a6bbfae713564e4c021a
+    web:
+    - ref: '100003331'
+      name: Gulf Oil Company Filling Station
+      city: Stamps
+      county: Lafayette
+      address: 131 Main St.
+      lon: -93.50018321
+      lat: 33.36251418
+      gers: 0190812c-48f0-4e17-afde-c374e239a046
+      eave: 3.6
+      total: 4.75
+    anchor:
+      lon: -93.50018321
+      lat: 33.36251418
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000046ff1543036057c048d1b99168ae40409f8c96a8036057c0708cae1c6bae40405d97d013056057c023dbf97e6aae40408100be80036057c08d26176360ae4040dbf236db016057c0e00acd1a61ae4040bdbfe6c1026057c048a9dfe066ae4040b87878cf016057c08af4914a67ae40402315c616026057c065d0bf1369ae404046ff1543036057c048d1b99168ae4040
+      bbox:
+      - -93.5003099
+      - 33.3623165
+      - -93.5001105
+      - 33.3626438
+    metadata:
+      nrhp:
+        ref: '100003331'
+        name: Gulf Oil Company Filling Station
+        resourceType: building
+        address: 131 Main St.
+        city: Stamps
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 2019-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.50025599399999
+        - 33.36255743000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003331.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003331.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003331
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0190812c-48f0-4e17-afde-c374e239a046
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 362.8
+          height: 3.0921571254730225
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -93.5002058
+          - 33.3624839
+        topCandidates:
+        - gers: 0190812c-48f0-4e17-afde-c374e239a046
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 362.8
+          height: 3.0921571254730225
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9661c57b-ea55-4c3c-8dd8-6abaf7d9982c
+          version: 4
+          score: 29.8
+          distM: 10.2
+          areaM2: 56.6
+          height: 4.798957824707031
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.2m
+          centroid:
+          - -93.5004026
+          - 33.3624903
+        - gers: 645ea0ed-9c2a-40a5-9897-f33e48fee1a1
+          version: 4
+          score: 17.3
+          distM: 22.7
+          areaM2: 108.9
+          height: 4.4689812660217285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.7m
+          centroid:
+          - -93.5005505
+          - 33.3626593
+        - gers: 92a148ab-8afe-47fd-b02d-744df180ceac
+          version: 4
+          score: 12.4
+          distM: 27.6
+          areaM2: 36.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.499992
+          - 33.3627324
+        - gers: a383320a-7e07-4b37-9837-33ceadfb8f98
+          version: 4
+          score: 0.0
+          distM: 40.3
+          areaM2: 163.4
+          height: 4.295729160308838
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.500089
+          - 33.3629855
+      review:
+        sculptorAgent: 2678b1e5-7222-416c-bdad-dc553b07aa6d
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Uniform saturated orange parapet now rings all elevations (including rear/SE), whereas the photos
+          show a faded stuccoed canopy parapet with bright orange mainly on the service front, and the Gulf blue survives
+          only as a dark slate base/glass tone rather than blue.
+        judgeRounds: 2
+  unmatched-77000259:
+    gersId: null
+    nrhpRefs:
+    - '77000259'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000259'
+      name: Conway Cemetery
+      city: Bradley
+      county: Lafayette
+      address: W of Bradley
+      lon: -93.68406866499998
+      lat: 33.103185118000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '77000259'
+        name: Conway Cemetery
+        resourceType: site
+        address: W of Bradley
+        city: Bradley
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1977-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -93.68406866499998
+        - 33.103185118000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000259.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000259.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000259
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: e571885e-2ff6-48f7-ad38-bea8ec3321c3
+          version: 4
+          score: 0.0
+          distM: 268.8
+          areaM2: 62.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.6868449
+          - 33.1023931
+      review: null
+  c44ea7dc-0e18-4b45-932b-1c75961b98e1:
+    gersId: c44ea7dc-0e18-4b45-932b-1c75961b98e1
+    nrhpRefs:
+    - '78000603'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; chosen merged
+      L footprint score 35.9 vs rejected southern candidate 37.7 across 2nd St; negative margin, NW corner convergence
+    heldRefs:
+    - '78000603'
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: c44ea7dc-0e18-4b45-932b-1c75961b98e1
+      version: 1
+    footprintProblem: merged
+    modelFile: 78000603/candidate.gltf
+    modelPath: models/arkansas/lafayette/78000603/candidate.gltf
+    bytes: 127500
+    sha256: 99e4b95f7733f8b195529a33e28dad848a243e14581d49ce7c11a9b1a04dd8da
+    web:
+    - ref: '78000603'
+      name: King-Whatley Building
+      city: Lewisville
+      county: Lafayette
+      address: 2nd and Maple Sts.
+      lon: -93.57738082
+      lat: 33.3566205
+      gers: c44ea7dc-0e18-4b45-932b-1c75961b98e1
+      eave: 5.4
+      total: 6.45
+    anchor:
+      lon: -93.57738082
+      lat: 33.3566205
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000003adbedc4f66457c006a1bc8fa3ad40404956348cf16457c06bf69be4a2ad40400767a66af16457c0f948efc0a5ad404066f3dd52f36457c09369d9ffa5ad40407e1ea33cf36457c0f2f510e8a7ad404046b7b98cf66457c0f17f4754a8ad40403adbedc4f66457c006a1bc8fa3ad4040
+      bbox:
+      - -93.5775616
+      - 33.3565336
+      - -93.5772349
+      - 33.3566995
+    metadata:
+      nrhp:
+        ref: '78000603'
+        name: King-Whatley Building
+        resourceType: building
+        address: 2nd and Maple Sts.
+        city: Lewisville
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1978-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.57740549899995
+        - 33.356506730000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000603.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000603.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000603
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; chosen merged L footprint score 35.9 vs rejected southern candidate 37.7 across
+          2nd St; negative margin, NW corner convergence
+        chosen:
+          gers: c44ea7dc-0e18-4b45-932b-1c75961b98e1
+          version: 1
+          score: 35.9
+          distM: 4.1
+          areaM2: 409.4
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 4.1m
+          centroid: &id006
+          - -93.5774136
+          - 33.3566102
+        topCandidates:
+        - gers: d3f503e2-3edf-444a-b5b8-ae1e7c90f521
+          version: 1
+          score: 37.7
+          distM: 2.3
+          areaM2: 379.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.3m
+          centroid:
+          - -93.577402
+          - 33.3564199
+        - gers: c44ea7dc-0e18-4b45-932b-1c75961b98e1
+          version: 1
+          score: 35.9
+          distM: 4.1
+          areaM2: 409.4
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: c434f23e-20b3-4c3a-b521-cac1b9bddc55
+          version: 1
+          score: 8.3
+          distM: 31.7
+          areaM2: 680.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -93.5779211
+          - 33.3564686
+        - gers: a7f11e80-3448-4f2f-88f3-0e085b9f212c
+          version: 2
+          score: 3.5
+          distM: 36.5
+          areaM2: 886.7
+          height: 3.623601198196411
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5774027
+          - 33.3560435
+        - gers: 1ca5e705-b69d-4104-8070-0317e22a582a
+          version: 4
+          score: 2.7
+          distM: 37.3
+          areaM2: 1055.6
+          height: 4.150687217712402
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5769715
+          - 33.3569995
+      review:
+        sculptorAgent: 2678b1e5-7222-416c-bdad-dc553b07aa6d
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Footprint identity remains unresolved — the model is a documented-length strip trimmed from a
+          merged L-shaped footprint (negative match margin, identity_held), so the west-end trim point is inferred from the
+          documented 75 ft length rather than verified against a footprint edge.
+        judgeRounds: 2
+  4148c9ea-db89-4bc9-b2e5-059950118476:
+    gersId: 4148c9ea-db89-4bc9-b2e5-059950118476
+    nrhpRefs:
+    - '93000085'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: 4148c9ea-db89-4bc9-b2e5-059950118476
+      version: 2
+    footprintProblem: none
+    modelFile: 93000085/candidate.gltf
+    modelPath: models/arkansas/lafayette/93000085/candidate.gltf
+    bytes: 256272
+    sha256: bc3dc5b6f9e8c897e0eb6fc5895d737cd66e6598c7e9a5828246977a248ced09
+    web:
+    - ref: '93000085'
+      name: Lafayette County Courthouse
+      city: Lewisville
+      county: Lafayette
+      address: Bounded by Third, Spruce, Fourth and Maple Sts.
+      lon: -93.57702803
+      lat: 33.35748168
+      gers: 4148c9ea-db89-4bc9-b2e5-059950118476
+      eave: 9.2
+      total: 9.6
+    anchor:
+      lon: -93.57702803
+      lat: 33.35748168
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000008ebc62fcea6457c0faab110bc6ad40406e63fdb0ef6457c071523d3ec6ad404044fb58c1ef6457c0496f6e02c2ad4040a3a4d12ef06457c0322da006c2ad4040de605e36f06457c0a41ccc26c0ad404032c115f5ee6457c056236019c0ad40405624cbeeee6457c0ded220bbc1ad4040873e0e39ec6457c085a1c49dc1ad4040f89a2f40ec6457c07a41fadcbfad40406a70b614eb6457c0c20765d0bfad40408ebc62fcea6457c0faab110bc6ad4040
+      bbox:
+      - -93.5771614
+      - 33.3574162
+      - -93.5768424
+      - 33.3576124
+    metadata:
+      nrhp:
+        ref: '93000085'
+        name: Lafayette County Courthouse
+        resourceType: building
+        address: Bounded by Third, Spruce, Fourth and Maple Sts.
+        city: Lewisville
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1993-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.57691747999996
+        - 33.35747410400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000085.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000085.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000085
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4148c9ea-db89-4bc9-b2e5-059950118476
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 484.0
+          height: 6.475401878356934
+          name: Lafayette County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Lafayette County Courthouse'
+          centroid: &id009
+          - -93.5769911
+          - 33.3575256
+        topCandidates:
+        - gers: 4148c9ea-db89-4bc9-b2e5-059950118476
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 484.0
+          height: 6.475401878356934
+          name: Lafayette County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 2ececdab-8698-484c-abe5-3009f5b09360
+          version: 2
+          score: 20.1
+          distM: 37.5
+          areaM2: 1158.9
+          height: 4.706722736358643
+          name: Lafayette County Sheriff
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.71 'Lafayette County Sheriff'
+          centroid:
+          - -93.5771333
+          - 33.3580076
+        - gers: 1ca5e705-b69d-4104-8070-0317e22a582a
+          version: 4
+          score: 3.9
+          distM: 36.1
+          areaM2: 1055.6
+          height: 4.150687217712402
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5769715
+          - 33.3569995
+        - gers: 7fd1d25d-5066-4539-9fdc-c9c9b635e310
+          version: 4
+          score: 0.0
+          distM: 42.4
+          areaM2: 47.9
+          height: 4.671814441680908
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5771678
+          - 33.3570941
+        - gers: ead1bbb4-5211-4cd8-881c-2e09a8e514bc
+          version: 4
+          score: 0.0
+          distM: 53.7
+          areaM2: 869.9
+          height: 5.44785213470459
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5761108
+          - 33.3575082
+      review:
+        sculptorAgent: 256234ff-dccd-4ea5-b50a-2eecf90c43fa
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: The modelled ziggurat is asymmetric — the east two-storey flank's front is flush with the main
+          block (v=-0.90) while the west flank is recessed (v=-0.09), and the west flank (4.7 m) is narrower than the east
+          (6.6 m) — where Section 7 describes a symmetric composition of main block, two shorter two-storey flanks, and two
+          one-storey front projections; the asymmetry is modelled literally from the Overture ring and is more likely ML-footprint
+          error than building form.
+        judgeRounds: 1
+  4b4c53ad-8d13-4561-9302-4254b115420a:
+    gersId: 4b4c53ad-8d13-4561-9302-4254b115420a
+    nrhpRefs:
+    - '96000637'
+    status: held
+    publishable: false
+    held: true
+    heldReason: assumptive nearest <=25m matching roads, score 20.2 margin 2.1, identity moderate
+    heldRefs:
+    - '96000637'
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: 4b4c53ad-8d13-4561-9302-4254b115420a
+      version: 4
+    footprintProblem: none
+    modelFile: 96000637/candidate.gltf
+    modelPath: models/arkansas/lafayette/96000637/candidate.gltf
+    bytes: 108977
+    sha256: 002f2ed821adaf78fc0904089b29373514c4a7862c96d3272ea35ec268a8df03
+    web:
+    - ref: '96000637'
+      name: Peoples Bank and Loan Building
+      city: Lewisville
+      county: Lafayette
+      address: Jct. of Spruce and 3rd Sts., SW corner
+      lon: -93.57795972
+      lat: 33.3567563
+      gers: 4b4c53ad-8d13-4561-9302-4254b115420a
+      eave: 5.6
+      total: 5.6
+    anchor:
+      lon: -93.57795972
+      lat: 33.3567563
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f7aba525fb6457c00da1ef13acad40406b71d75cff6457c001c5234cacad40400048b76fff6457c04b83914da8ad404056e2f038fb6457c0575f5d15a8ad4040f7aba525fb6457c00da1ef13acad4040
+      bbox:
+      - -93.5780906
+      - 33.356692
+      - -93.5778288
+      - 33.3568206
+    metadata:
+      nrhp:
+        ref: '96000637'
+        name: Peoples Bank and Loan Building
+        resourceType: building
+        address: Jct. of Spruce and 3rd Sts., SW corner
+        city: Lewisville
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1996-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.57766624399994
+        - 33.35692944400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000637.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000637.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000637
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest <=25m matching roads, score 20.2 margin 2.1, identity moderate
+        chosen:
+          gers: 4b4c53ad-8d13-4561-9302-4254b115420a
+          version: 4
+          score: 20.2
+          distM: 19.8
+          areaM2: 322.6
+          height: 4.66309118270874
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 19.8m
+          centroid: &id012
+          - -93.5779597
+          - 33.3567563
+        topCandidates:
+        - gers: 4b4c53ad-8d13-4561-9302-4254b115420a
+          version: 4
+          score: 20.2
+          distM: 19.8
+          areaM2: 322.6
+          height: 4.66309118270874
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 0bbac49d-f8d1-417c-bdd6-bd7d2c5b9f51
+          version: 2
+          score: 18.1
+          distM: 21.9
+          areaM2: 318.6
+          height: 4.750270366668701
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.9m
+          centroid:
+          - -93.5773532
+          - 33.3571186
+        - gers: c44ea7dc-0e18-4b45-932b-1c75961b98e1
+          version: 1
+          score: 12.3
+          distM: 27.7
+          areaM2: 409.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -93.5774136
+          - 33.3566102
+        - gers: 1ca5e705-b69d-4104-8070-0317e22a582a
+          version: 4
+          score: 0.0
+          distM: 42.1
+          areaM2: 1055.6
+          height: 4.150687217712402
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5769715
+          - 33.3569995
+        - gers: 7fd1d25d-5066-4539-9fdc-c9c9b635e310
+          version: 4
+          score: 0.0
+          distM: 45.7
+          areaM2: 47.9
+          height: 4.671814441680908
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5771678
+          - 33.3570941
+      review:
+        sculptorAgent: 256234ff-dccd-4ea5-b50a-2eecf90c43fa
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Text-only inference remains the limit — the
+        judgeRounds: 2
+  27eb5321-5079-4c46-8006-48b20810b3d8:
+    gersId: 27eb5321-5079-4c46-8006-48b20810b3d8
+    nrhpRefs:
+    - '96000638'
+    status: held
+    publishable: false
+    held: true
+    heldReason: assumptive nearest matching road, score 32.3, strong size convergence
+    heldRefs:
+    - '96000638'
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: 27eb5321-5079-4c46-8006-48b20810b3d8
+      version: 4
+    footprintProblem: none
+    modelFile: 96000638/candidate.gltf
+    modelPath: models/arkansas/lafayette/96000638/candidate.gltf
+    bytes: 195311
+    sha256: d6031c169b718445ce068572cb06e06b20686e70994c057b111daafecfdb6aa7
+    web:
+    - ref: '96000638'
+      name: Triplett Company Building
+      city: Lewisville
+      county: Lafayette
+      address: 2nd St., W of jct. with Spruce St.
+      lon: -93.58023692
+      lat: 33.3566129
+      gers: 27eb5321-5079-4c46-8006-48b20810b3d8
+      eave: 7.2
+      total: 8.2
+    anchor:
+      lon: -93.58023692
+      lat: 33.3566129
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ad307daf216557c0e6eb32fca7ad404018b08971236557c0b062a70ea8ad4040ac866984236557c006e973ffa2ad40400c67c8c2216557c03c72ffeca2ad4040ad307daf216557c0e6eb32fca7ad4040
+      bbox:
+      - -93.5802928
+      - 33.3565346
+      - -93.580181
+      - 33.3566912
+    metadata:
+      nrhp:
+        ref: '96000638'
+        name: Triplett Company Building
+        resourceType: building
+        address: 2nd St., W of jct. with Spruce St.
+        city: Lewisville
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1996-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -93.58024268799994
+        - 33.35646645300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000638.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000638.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000638
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest matching road, score 32.3, strong size convergence
+        chosen:
+          gers: 27eb5321-5079-4c46-8006-48b20810b3d8
+          version: 4
+          score: 32.3
+          distM: 7.7
+          areaM2: 170.3
+          height: 6.375997066497803
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 7.7m
+          centroid: &id015
+          - -93.5802369
+          - 33.3566129
+        topCandidates:
+        - gers: 27eb5321-5079-4c46-8006-48b20810b3d8
+          version: 4
+          score: 32.3
+          distM: 7.7
+          areaM2: 170.3
+          height: 6.375997066497803
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 31ca005a-e805-4710-bc4e-ed1753ca2626
+          version: 4
+          score: 7.8
+          distM: 32.2
+          areaM2: 76.8
+          height: 3.4838449954986572
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5798638
+          - 33.3565951
+        - gers: 4451c5a8-148f-4e92-be1c-079099f91486
+          version: 4
+          score: 4.1
+          distM: 35.9
+          areaM2: 60.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5805381
+          - 33.3561862
+        - gers: ede8d934-4878-42c8-80ad-4532627354e0
+          version: 4
+          score: 2.7
+          distM: 37.3
+          areaM2: 197.2
+          height: 3.964632272720337
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5807392
+          - 33.3565791
+        - gers: e1fa2489-9824-425d-9350-d9a1cba47c2c
+          version: 4
+          score: 0.0
+          distM: 43.3
+          areaM2: 128.2
+          height: 4.750241756439209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.580253
+          - 33.3569044
+      review:
+        sculptorAgent: 256234ff-dccd-4ea5-b50a-2eecf90c43fa
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The panelled cornice still reads as an invented
+        judgeRounds: 2
+  c175ffb3-b045-4662-bd6d-e27d235fb071:
+    gersId: c175ffb3-b045-4662-bd6d-e27d235fb071
+    nrhpRefs:
+    - '96000639'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; complex/merged
+      ML ring footprint, wing division inferred
+    heldRefs:
+    - '96000639'
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: c175ffb3-b045-4662-bd6d-e27d235fb071
+      version: 4
+    footprintProblem: merged
+    modelFile: 96000639/candidate.gltf
+    modelPath: models/arkansas/lafayette/96000639/candidate.gltf
+    bytes: 234786
+    sha256: 2b2a76562d42373792efe0c3ee5d530f69d5db704b4e8ace93e568416682cb41
+    web:
+    - ref: '96000639'
+      name: First Methodist Church
+      city: Lewisville
+      county: Lafayette
+      address: Jct. of Chestnut and 4th Sts., NW corner
+      lon: -93.57908057
+      lat: 33.35856342
+      gers: c175ffb3-b045-4662-bd6d-e27d235fb071
+      eave: 7.6
+      total: 8.4
+    anchor:
+      lon: -93.57908057
+      lat: 33.35856342
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000ce86a17a106557c04167d2a6eaad4040f06ab933136557c01d1b26bfeaad4040325a4755136557c0ab84dd66e0ad4040923aa693116557c09f4ced56e0ad4040c7c33181116557c0c0f68205e6ad4040c23a44920f6557c08a3fe5f3e5ad4040c2514da40f6557c004882760e0ad4040acd6d3580c6557c01697f441e0ad4040771f36470c6557c073a1f2afe5ad4040d0c3bfbe0c6557c05b5f24b4e5ad4040ac4901b30c6557c0b813364de9ad4040ece4677e106557c08fc29a6fe9ad4040ce86a17a106557c04167d2a6eaad4040
+      bbox:
+      - -93.579305
+      - 33.3584063
+      - -93.5788744
+      - 33.3587264
+    metadata:
+      nrhp:
+        ref: '96000639'
+        name: First Methodist Church
+        resourceType: building
+        address: Jct. of Chestnut and 4th Sts., NW corner
+        city: Lewisville
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1996-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.57896612299999
+        - 33.358456741000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000639.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000639.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000639
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; complex/merged ML ring footprint, wing division inferred
+        chosen:
+          gers: c175ffb3-b045-4662-bd6d-e27d235fb071
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1035.7
+          height: 4.883345127105713
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -93.5790931
+          - 33.3585649
+        topCandidates:
+        - gers: c175ffb3-b045-4662-bd6d-e27d235fb071
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1035.7
+          height: 4.883345127105713
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: a2713c10-aa7f-48fb-b289-a9a3a301dee8
+          version: 4
+          score: 6.4
+          distM: 33.6
+          areaM2: 48.8
+          height: 3.759493589401245
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5785458
+          - 33.3584562
+        - gers: f8623699-4bd9-4ca0-8988-e0d69f3019da
+          version: 4
+          score: 0.0
+          distM: 42.8
+          areaM2: 160.8
+          height: 8.05606746673584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5784502
+          - 33.3586956
+        - gers: c30ee3cb-bdbc-4a2d-94aa-ee2f565b143c
+          version: 4
+          score: 0.0
+          distM: 69.8
+          areaM2: 294.4
+          height: 5.148645877838135
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5791038
+          - 33.359141
+        - gers: bfe66d20-1016-4ae5-bbe5-0ef2ad3d6210
+          version: 4
+          score: 0.0
+          distM: 65.7
+          areaM2: 32.3
+          height: 4.162835121154785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5795736
+          - 33.3580842
+      review:
+        sculptorAgent: b46910bf-3c5a-4f68-97aa-69ed04917085
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Stage 5 subordinates but cannot remove the merged-ring plan — the lowered west wing, east connector
+          and open central notch still make the compact 1913 Akron-plan sanctuary-plus-wrap-plus-north-anteroom read as a
+          sprawling flat-roofed complex, and none of that ring geometry is documented in Section 7 or the photos.
+        judgeRounds: 2
+  65170874-2e69-4ab0-b98d-68d0f7c0263f:
+    gersId: 65170874-2e69-4ab0-b98d-68d0f7c0263f
+    nrhpRefs:
+    - '96000640'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: 65170874-2e69-4ab0-b98d-68d0f7c0263f
+      version: 4
+    footprintProblem: none
+    modelFile: 96000640/candidate.gltf
+    modelPath: models/arkansas/lafayette/96000640/candidate.gltf
+    bytes: 152099
+    sha256: 5e57829dc427b54bd9d94ccfea8d054123cf31702d9265a886479ca0be25797d
+    web:
+    - ref: '96000640'
+      name: First Presbyterian Church
+      city: Stamps
+      county: Lafayette
+      address: Jct. of Market and Church Sts., SW corner
+      lon: -93.49468811
+      lat: 33.36169707
+      gers: 65170874-2e69-4ab0-b98d-68d0f7c0263f
+      eave: 5.2
+      total: 13.6
+    anchor:
+      lon: -93.49468811
+      lat: 33.36169707
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000a4833f0da95f57c09c3f5c284fae4040c1e10511a95f57c04fa84cd64dae404044334faea95f57c037667eda4dae4040a96e89b7a95f57c08c4237a04aae40403e8a8400aa5f57c04b81bba24aae4040bb078d05aa5f57c0b76bf8cc48ae404045f70725a75f57c0043752b648ae404010406a13a75f57c090076c184fae4040a4833f0da95f57c09c3f5c284fae4040
+      bbox:
+      - -93.4947523
+      - 33.361594
+      - -93.4945725
+      - 33.3617907
+    metadata:
+      nrhp:
+        ref: '96000640'
+        name: First Presbyterian Church
+        resourceType: building
+        address: Jct. of Market and Church Sts., SW corner
+        city: Stamps
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1996-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -93.49461097299996
+        - 33.36170749300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000640.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000640.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000640
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 65170874-2e69-4ab0-b98d-68d0f7c0263f
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 311.3
+          height: 6.333608150482178
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -93.4946536
+          - 33.3616865
+        topCandidates:
+        - gers: 65170874-2e69-4ab0-b98d-68d0f7c0263f
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 311.3
+          height: 6.333608150482178
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: db4ee8fe-d4ca-4b7d-8036-0b144c023f37
+          version: 4
+          score: 21.9
+          distM: 18.1
+          areaM2: 154.0
+          height: 4.406606197357178
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.1m
+          centroid:
+          - -93.4948704
+          - 33.3617332
+        - gers: 208375f5-4043-462e-a066-1756cccc2525
+          version: 4
+          score: 16.4
+          distM: 23.6
+          areaM2: 168.3
+          height: 7.198282241821289
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -93.4946582
+          - 33.3614374
+        - gers: e4e36eee-e44c-4371-9b11-ec54581fcd6d
+          version: 4
+          score: 0.0
+          distM: 44.3
+          areaM2: 201.3
+          height: 5.49567985534668
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4949305
+          - 33.3621269
+        - gers: a6268087-a333-4824-b675-e5921ef991ea
+          version: 4
+          score: 0.0
+          distM: 58.1
+          areaM2: 233.3
+          height: 2.9436697959899902
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.4941175
+          - 33.3612343
+      review:
+        sculptorAgent: b46910bf-3c5a-4f68-97aa-69ed04917085
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Model extent (16.98 x 22.85 m) still exceeds the 16.7 x 21.7 m footprint bbox in depth from roof
+          overhang and entrance steps, and the monumental windows' tripartite mullions simplify the arched tracery in the
+          photo detail — but the stage-3 roof-junction and rear-shed defects are resolved.
+        judgeRounds: 2
+  51fd1ccb-84cd-4295-b56a-7a7f95e76e8f:
+    gersId: 51fd1ccb-84cd-4295-b56a-7a7f95e76e8f
+    nrhpRefs:
+    - '98000612'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; reassigned by
+      convergence score 8.3 dist31.7m; only large 2-story house footprint W of Chestnut/S of 4th, orientation matches
+    heldRefs:
+    - '98000612'
+    county: Lafayette
+    countySlug: lafayette
+    alsoInCounties: []
+    overture:
+    - gersId: 51fd1ccb-84cd-4295-b56a-7a7f95e76e8f
+      version: 4
+    footprintProblem: too-big
+    modelFile: 98000612/candidate.gltf
+    modelPath: models/arkansas/lafayette/98000612/candidate.gltf
+    bytes: 257903
+    sha256: 5fb94c34b06027c54ccebf32798e455810d834851a1cd7b033b0724b88ed49d2
+    web:
+    - ref: '98000612'
+      name: Burton, P.D., House
+      city: Lewisville
+      county: Lafayette
+      address: 305 Chestnut
+      lon: -93.57910653
+      lat: 33.35775148
+      gers: 51fd1ccb-84cd-4295-b56a-7a7f95e76e8f
+      eave: 6.2
+      total: 9.8
+    anchor:
+      lon: -93.57910653
+      lat: 33.35775148
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000876a4ab20e6557c08dfd1b6acaad4040bdf039660f6557c0f2385673caad4040ce16105a0f6557c0f6a79e16cdad40404a157b1e126557c06116da39cdad404074ab3132126557c05e7fb7e5c8ad4040c326d7b90e6557c0229518bac8ad4040876a4ab20e6557c08dfd1b6acaad4040
+      bbox:
+      - -93.5792356
+      - 33.3576882
+      - -93.579022
+      - 33.3578255
+    metadata:
+      nrhp:
+        ref: '98000612'
+        name: Burton, P.D., House
+        resourceType: building
+        address: 305 Chestnut
+        city: Lewisville
+        county: Lafayette
+        state: ARKANSAS
+        certDate: 1998-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -93.57896373199998
+        - 33.35809596400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000612.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000612.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000612
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; reassigned by convergence score 8.3 dist31.7m; only large 2-story house footprint
+          W of Chestnut/S of 4th, orientation matches
+        chosen:
+          gers: 51fd1ccb-84cd-4295-b56a-7a7f95e76e8f
+          version: 4
+          score: 8.3
+          distM: 31.7
+          areaM2: 252.2
+          height: 6.043382167816162
+          name: null
+          sources: &id022
+          - Microsoft ML Buildings
+          evidence: &id023 []
+          centroid: &id024
+          - -93.5791394
+          - 33.3577535
+        topCandidates:
+        - gers: 51fd1ccb-84cd-4295-b56a-7a7f95e76e8f
+          version: 4
+          score: 8.3
+          distM: 31.7
+          areaM2: 252.2
+          height: 6.043382167816162
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: c175ffb3-b045-4662-bd6d-e27d235fb071
+          version: 4
+          score: 5.5
+          distM: 34.5
+          areaM2: 1035.7
+          height: 4.883345127105713
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5790931
+          - 33.3585649
+        - gers: a2713c10-aa7f-48fb-b289-a9a3a301dee8
+          version: 4
+          score: 0.0
+          distM: 50.4
+          areaM2: 48.8
+          height: 3.759493589401245
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5785458
+          - 33.3584562
+        - gers: e0e7af7a-ae1e-4347-ae7c-b484c831427e
+          version: 4
+          score: 0.0
+          distM: 47.8
+          areaM2: 46.6
+          height: 4.601851940155029
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5794356
+          - 33.3578344
+        - gers: bfe66d20-1016-4ae5-bbe5-0ef2ad3d6210
+          version: 4
+          score: 0.0
+          distM: 53.1
+          areaM2: 32.3
+          height: 4.162835121154785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.5795736
+          - 33.3580842
+      review:
+        sculptorAgent: b46910bf-3c5a-4f68-97aa-69ed04917085
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: The roof silhouette is fixed, so the remaining defect is identity/footprint — the chosen footprint
+          is identity_held (score 8.3, 31.7 m from the NRHP point, below thresholds) and the model extent (20.88 x 17.07 m)
+          still exceeds its 19.9 x 15.2 m bbox, with the documented north porte-cochere extending beyond the truncated ML
+          outline.
+        judgeRounds: 2
