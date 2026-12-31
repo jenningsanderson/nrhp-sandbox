@@ -1,0 +1,5422 @@
+schema: nrhp-county-index/v1
+state: wyoming
+county: Albany
+countySlug: albany
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-30 (State=WYOMING, deduped by ref)
+boundsEnvelopePlus1km:
+- -106.261273
+- 41.006309
+- -105.385508
+- 41.895767
+counts:
+  entries: 39
+  finished: 8
+  held: 15
+  queued: 0
+  unmatched: 16
+  publishableRefs: 8
+models:
+  unmatched-00001226:
+    gersId: null
+    nrhpRefs:
+    - '00001226'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '00001226'
+      name: Flying Horseshoe Ranch
+      city: Centennial
+      county: Albany
+      address: 156 Dinwiddie Rd.
+      lon: -106.1153274477167
+      lat: 41.27031710665618
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '00001226'
+        name: Flying Horseshoe Ranch
+        resourceType: district
+        address: 156 Dinwiddie Rd.
+        city: Centennial
+        county: Albany
+        state: WYOMING
+        certDate: 2000-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 16
+        point:
+        - -106.1153274477167
+        - 41.27031710665618
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001226.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001226.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001226
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: d105abaa-bd33-4ca7-945b-9ce5c5c4c06a
+          version: 5
+          score: 120.0
+          distM: 0.0
+          areaM2: 237.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.1153264
+          - 41.2702837
+        - gers: a8de108d-5518-487d-8d97-6d6af662d260
+          version: 1
+          score: 33.5
+          distM: 36.5
+          areaM2: 31.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.1157935
+          - 41.270301
+        - gers: 4869270e-94f7-44a4-a783-238c5041fe57
+          version: 5
+          score: 30.0
+          distM: 83.2
+          areaM2: 57.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.1163801
+          - 41.2702992
+        - gers: 26a21a04-9699-41e0-bf61-38ae96f6a9d7
+          version: 4
+          score: 30.0
+          distM: 56.5
+          areaM2: 177.9
+          height: 3.7003395557403564
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.1160785
+          - 41.2703195
+        - gers: b36bcd78-10b3-4cad-8f5c-df56d47482e6
+          version: 5
+          score: 30.0
+          distM: 47.4
+          areaM2: 586.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.1150016
+          - 41.2708731
+      review: null
+  59b14554-fade-47ac-8b38-3ec3ec18610a:
+    gersId: 59b14554-fade-47ac-8b38-3ec3ec18610a
+    nrhpRefs:
+    - '03001252'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id001
+    - gersId: 59b14554-fade-47ac-8b38-3ec3ec18610a
+      version: 3
+    modelFile: 03001252/candidate.gltf
+    modelPath: models/wyoming/albany/03001252/candidate.gltf
+    bytes: 513134
+    sha256: fbc1e689c56874a87831d36b5388356c3d1af02f59893c8aceaea15993d0b3e9
+    web:
+    - ref: '03001252'
+      name: Lincoln School
+      city: Laramie
+      county: Albany
+      address: 209 S. Cedar St.
+      lon: -105.60039488333332
+      lat: 41.311964645833335
+      gers: 59b14554-fade-47ac-8b38-3ec3ec18610a
+      eave: 4.4
+      total: 7.15
+    anchor:
+      lon: -105.60039488333332
+      lat: 41.311964645833335
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001900000026b737096f665ac0ac3aab05f6a74440ea7ea9fa70665ac0b29bbe43f6a74440aed689cb71665ac03c122f4fe7a744400251e6d56f665ac0cb70f211e7a7444044fb58c16f665ac018361488e8a7444069f118d46d665ac03c54ae4be8a74440c8e248b16d665ac052d2c3d0eaa74440bcf20f116d665ac05edca1bceaa74440ce2fef166d665ac0b250c653eaa7444017725b116b665ac082700514eaa744406a70b6146b665ac0e84f1bd5e9a7444042e3d3ad68665ac00036c588e9a74440e27e767668665ac00f7ba180eda7444012bef73768665ac0d4be1479eda7444018acdd1b68665ac0df7a0382efa74440c317dcc56a665ac00251e6d5efa74440ffd368cd6a665ac091538550efa74440ec3191d26c665ac0c1334690efa74440330f05d86c665ac03e271829efa74440095fa9786d665ac0321d3a3defa744405dbcc4fd6c665ac0bdfb8804f8a744405ccd959c6e665ac034a2b437f8a74440cd57c9c76e665ac0716ab125f5a744404a31f6146f665ac0d6a5eb2ef5a7444026b737096f665ac0ac3aab05f6a74440
+      bbox:
+      - -105.6006955
+      - 41.3117392
+      - -105.6001043
+      - 41.3122625
+    metadata:
+      nrhp:
+        ref: '03001252'
+        name: Lincoln School
+        resourceType: building
+        address: 209 S. Cedar St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 2003-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.60004606999996
+        - 41.31186216400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001252.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001252.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001252
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id001
+        chosen:
+          gers: 59b14554-fade-47ac-8b38-3ec3ec18610a
+          version: 3
+          score: 45.8
+          distM: 7.3
+          areaM2: 1512.4
+          height: 4.3297295570373535
+          name: Lincoln Community Center
+          sources: &id002
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id003
+          - dist 7.3m
+          - name-sim 0.53 'Lincoln Community Center'
+          centroid: &id004
+          - -105.6004585
+          - 41.3119667
+        topCandidates:
+        - gers: 59b14554-fade-47ac-8b38-3ec3ec18610a
+          version: 3
+          score: 45.8
+          distM: 7.3
+          areaM2: 1512.4
+          height: 4.3297295570373535
+          name: Lincoln Community Center
+          sources: *id002
+          evidence: *id003
+          centroid: *id004
+        - gers: f49ad1eb-b8dc-4388-8e05-45864c503b81
+          version: 1
+          score: 0.0
+          distM: 285.0
+          areaM2: 1619.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5980068
+          - 41.3091437
+        - gers: eab54fd5-bff7-48d7-9ef1-624da79602cc
+          version: 2
+          score: 0.0
+          distM: 290.0
+          areaM2: 130.6
+          height: 3.8878326416015625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.600076
+          - 41.3091875
+        - gers: a49da8e5-ce94-4bbb-a9bf-0feea5a81992
+          version: 2
+          score: 0.0
+          distM: 289.4
+          areaM2: 123.7
+          height: 5.293757438659668
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.6008315
+          - 41.3092675
+        - gers: ae3abbbb-a6b4-4415-87fa-12dd462e10c1
+          version: 2
+          score: 0.0
+          distM: 298.2
+          areaM2: 97.5
+          height: 4.606776237487793
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.6014109
+          - 41.3093243
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: 'Roof form still: the phase hips share one green and in the render merge into a near-flat T-shaped
+          slab — individual low-hip slopes, flat decks and the connector gable barely separate, and chimneys read as stubs.
+          This caps massing/roof at 3.5 despite the SE gable fix. Walls also render darker brown than buff brick, and bank
+          mullions are dense/dark.'
+        judgeRounds: 2
+    footprintProblem: none
+  3c625747-2e59-467f-8d63-56e82187713d:
+    gersId: 3c625747-2e59-467f-8d63-56e82187713d
+    nrhpRefs:
+    - '07000541'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id005
+    - gersId: 3c625747-2e59-467f-8d63-56e82187713d
+      version: 1
+    modelFile: 07000541/candidate.gltf
+    modelPath: models/wyoming/albany/07000541/candidate.gltf
+    bytes: 254350
+    sha256: 165c19c8a9f2e6336e0b9633dfcaf6b396b78a9de0a2f08d9ee394f5cb1e3636
+    web:
+    - ref: '07000541'
+      name: Mountain View Hotel
+      city: Centennial
+      county: Albany
+      address: 2747 WY 130
+      lon: -106.138830175
+      lat: 41.297822325
+      gers: 3c625747-2e59-467f-8d63-56e82187713d
+      eave: 7.0
+      total: 9.8
+    anchor:
+      lon: -106.138830175
+      lat: 41.297822325
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000003f41182ee1885ac04809b07e22a64440d9b45208e4885ac0a10cfa7722a64440fc170802e4885ac04b3b35971ba6444099446227e1885ac05d78149d1ba644403f41182ee1885ac04809b07e22a64440
+      bbox:
+      - -106.138918
+      - 41.297717
+      - -106.1387423
+      - 41.2979277
+    metadata:
+      nrhp:
+        ref: '07000541'
+        name: Mountain View Hotel
+        resourceType: building
+        address: 2747 WY 130
+        city: Centennial
+        county: Albany
+        state: WYOMING
+        certDate: 2007-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.14067972999999
+        - 41.29765540200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000541.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000541.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000541
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id005
+        chosen:
+          gers: 3c625747-2e59-467f-8d63-56e82187713d
+          version: 1
+          score: 25.0
+          distM: 147.8
+          areaM2: 339.9
+          height: null
+          name: Mountain View Hotel
+          sources: &id006
+          - OpenStreetMap
+          evidence: &id007
+          - name-sim 1.00 'Mountain View Hotel'
+          centroid: &id008
+          - -106.1388302
+          - 41.2978223
+        topCandidates:
+        - gers: f432fb8b-2fc3-4b43-9b59-18b338eb3583
+          version: 1
+          score: 25.0
+          distM: 207.2
+          areaM2: 478.8
+          height: null
+          name: Mountain View Hotel
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 1.00 'Mountain View Hotel'
+          centroid:
+          - -106.1381116
+          - 41.2975756
+        - gers: 3c625747-2e59-467f-8d63-56e82187713d
+          version: 1
+          score: 25.0
+          distM: 147.8
+          areaM2: 339.9
+          height: null
+          name: Mountain View Hotel
+          sources: *id006
+          evidence: *id007
+          centroid: *id008
+        - gers: a82196f9-9e9e-4031-8d05-96b4abffbd6a
+          version: 2
+          score: 20.2
+          distM: 19.8
+          areaM2: 229.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.8m
+          centroid:
+          - -106.1405594
+          - 41.2978967
+        - gers: af4c3c05-a5fd-4252-bebd-ea67f63a363a
+          version: 2
+          score: 10.6
+          distM: 29.4
+          areaM2: 103.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.1407663
+          - 41.2973056
+        - gers: a270b5c6-503a-44af-bcf0-1c8f4a07ae8e
+          version: 2
+          score: 8.3
+          distM: 31.7
+          areaM2: 311.9
+          height: null
+          name: The Friendly Store
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.1406106
+          - 41.2972941
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The west one-story addition and north kitchen/guest addition are inferred strips inside a plain
+          rectangle — in the render the west addition barely separates from the main block, and the unmodelled icehouse leaves
+          the two-building complex incomplete. Porch roof reads as a flat slab rather than a sloped porch roof.
+        judgeRounds: 1
+    footprintProblem: one-of-several
+  unmatched-09001109:
+    gersId: null
+    nrhpRefs:
+    - 09001109
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09001109
+      name: University Neighborhood Historic District
+      city: Laramie
+      county: Albany
+      address: Roughly bounded by 6th St., 15th St., University Ave. and Custer St.
+      lon: -105.58264697919213
+      lat: 41.313015886528056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09001109
+        name: University Neighborhood Historic District
+        resourceType: district
+        address: Roughly bounded by 6th St., 15th St., University Ave. and Custer St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 269
+        point:
+        - -105.58264697919213
+        - 41.313015886528056
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001109.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001109.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001109
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 86a1f689-c2ac-4855-af8a-200589ce9e28
+          version: 2
+          score: 67.0
+          distM: 3.0
+          areaM2: 2402.8
+          height: 10.503355026245117
+          name: Arts and Sciences
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5828301
+          - 41.3132527
+        - gers: 4f4e14ab-0085-4af5-8223-2e617beccc33
+          version: 2
+          score: 30.0
+          distM: 71.0
+          areaM2: 508.6
+          height: 7.910483360290527
+          name: Merica Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5829381
+          - 41.3123331
+        - gers: 7e1293eb-decc-49b9-9c42-154da6a3f275
+          version: 2
+          score: 30.0
+          distM: 65.3
+          areaM2: 968.9
+          height: 7.951403617858887
+          name: Cheney International Center/Student Health
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5821985
+          - 41.3123346
+        - gers: 873161df-1d2b-4ab3-ad5e-429466408198
+          version: 2
+          score: 30.0
+          distM: 260.9
+          areaM2: 153.3
+          height: 3.5233707427978516
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.585803
+          - 41.3126475
+        - gers: 73075890-646b-493a-bda3-96301abcded3
+          version: 2
+          score: 30.0
+          distM: 476.3
+          areaM2: 129.2
+          height: 5.2527174949646
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5883955
+          - 41.3128125
+      review: null
+  unmatched-100012058:
+    gersId: null
+    nrhpRefs:
+    - '100012058'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100012058'
+      name: Laramie West Side Historic District
+      city: Laramie
+      county: Albany
+      address: West of downtown Laramie and the Union Pacific Railroad tracks and east of the Laramie River
+      lon: -105.60015122740481
+      lat: 41.31354831685716
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100012058'
+        name: Laramie West Side Historic District
+        resourceType: district
+        address: West of downtown Laramie and the Union Pacific Railroad tracks and east of the Laramie River
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 2025-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 517
+        point:
+        - -105.60015122740481
+        - 41.31354831685716
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012058.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012058.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012058
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 72d1d686-4499-4c00-8626-b9a9edec1746
+          version: 2
+          score: 68.5
+          distM: 1.5
+          areaM2: 245.2
+          height: 3.2848944664001465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.6003228
+          - 41.3136368
+        - gers: b0b7cfdb-da89-4550-b5c9-9ac792a47fed
+          version: 1
+          score: 67.8
+          distM: 2.2
+          areaM2: 95.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.6001485
+          - 41.3134925
+        - gers: 0932a86e-f228-416c-9158-fd8250f8e4c9
+          version: 2
+          score: 55.0
+          distM: 15.0
+          areaM2: 183.3
+          height: 3.570096015930176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5999115
+          - 41.3135485
+        - gers: 9855d798-61bf-401e-abda-28c1fc7be379
+          version: 2
+          score: 53.7
+          distM: 16.3
+          areaM2: 112.2
+          height: 4.4223713874816895
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.6004187
+          - 41.3135168
+        - gers: 0391c122-adf0-4b6c-a3c0-7146964173f9
+          version: 2
+          score: 52.9
+          distM: 17.1
+          areaM2: 94.7
+          height: 3.2139806747436523
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.6001984
+          - 41.3137378
+      review: null
+  6f690694-164c-41be-a97f-4a6e8e204e4f:
+    gersId: 6f690694-164c-41be-a97f-4a6e8e204e4f
+    nrhpRefs:
+    - '11000097'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '11000097'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id009
+    - gersId: 6f690694-164c-41be-a97f-4a6e8e204e4f
+      version: 3
+    modelFile: 11000097/candidate.gltf
+    modelPath: models/wyoming/albany/11000097/candidate.gltf
+    bytes: 365735
+    sha256: a13c544d9809f8d9b6577a797aaec7df751d6b50a9fd09ccf1c28552004e95e7
+    web:
+    - ref: '11000097'
+      name: Durlacher House
+      city: Laramie
+      county: Albany
+      address: 501 S 5th St
+      lon: -105.58568425
+      lat: 41.314142475
+      gers: 6f690694-164c-41be-a97f-4a6e8e204e4f
+      eave: 6.7
+      total: 10.4
+    anchor:
+      lon: -105.58568425
+      lat: 41.314142475
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000dfc897ab7a655ac02bee89bf37a84440f6bc76c47c655ac001cb000638a8444043fbfd077d655ac0b09696ec33a844402c071fef7a655ac0ce812f9633a84440dfc897ab7a655ac02bee89bf37a84440
+      bbox:
+      - -105.5857563
+      - 41.3140743
+      - -105.5856122
+      - 41.3142097
+    metadata:
+      nrhp:
+        ref: '11000097'
+        name: Durlacher House
+        resourceType: building
+        address: 501 S 5th St
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 2011-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58570632599998
+        - 41.314134083000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000097.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000097.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000097
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id009
+        chosen:
+          gers: 6f690694-164c-41be-a97f-4a6e8e204e4f
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 151.3
+          height: 3.9850165843963623
+          name: Turtle Rock
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -105.5856841
+          - 41.3141424
+        topCandidates:
+        - gers: 6f690694-164c-41be-a97f-4a6e8e204e4f
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 151.3
+          height: 3.9850165843963623
+          name: Turtle Rock
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: d557069d-82df-474f-8df9-d92351fbaabe
+          version: 1
+          score: 33.0
+          distM: 7.0
+          areaM2: 25.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.0m
+          centroid:
+          - -105.5858134
+          - 41.3140832
+        - gers: db5668c3-c370-43f8-88a0-aa6765057f3b
+          version: 3
+          score: 27.1
+          distM: 12.9
+          areaM2: 143.1
+          height: 5.853529930114746
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.9m
+          centroid:
+          - -105.5856694
+          - 41.3139596
+        - gers: ae716f96-1576-4ec9-9620-69c0a1eb11fc
+          version: 3
+          score: 26.1
+          distM: 13.9
+          areaM2: 122.6
+          height: 4.2160491943359375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.9m
+          centroid:
+          - -105.5859315
+          - 41.3141565
+        - gers: ccd8438c-0125-4258-a9a5-56314b1e77b3
+          version: 1
+          score: 21.5
+          distM: 18.5
+          areaM2: 54.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -105.5859464
+          - 41.314026
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'The footprint itself: the plain merged rectangle still does not match the irregular plan Section
+          7 describes, so footprint fit stays 2.5 and the model cannot clear the bar until the outline is corrected. Secondarily,
+          first-story stucco renders dark slate-gray (near roof tone) rather than stuccoed brick, the diagonal NW entrance
+          remains axis-aligned, and scalloped shingle/Eastlake/stained-glass det'
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  unmatched-13000265:
+    gersId: null
+    nrhpRefs:
+    - '13000265'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000265'
+      name: Snow Train Rolling Stock
+      city: Laramie
+      county: Albany
+      address: S. 1st & E. Sheridan Sts.
+      lon: -105.59640678299996
+      lat: 41.30727583100003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13000265'
+        name: Snow Train Rolling Stock
+        resourceType: district
+        address: S. 1st & E. Sheridan Sts.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 2013-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -105.59640678299996
+        - 41.30727583100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000265.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000265.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000265
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 6be6dde3-b273-4b4d-9854-81da946b7869
+          version: 3
+          score: 0.0
+          distM: 297.1
+          areaM2: 95.6
+          height: 4.233035564422607
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5953095
+          - 41.3046747
+        - gers: 56ddb382-ab68-48f7-bdfa-3a5e36f6fcf8
+          version: 2
+          score: 0.0
+          distM: 283.1
+          areaM2: 135.0
+          height: 5.258652687072754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.595911
+          - 41.3047007
+        - gers: a957e5e1-58c7-4b42-a8b0-21a8df1f0d7d
+          version: 1
+          score: 0.0
+          distM: 278.8
+          areaM2: 98.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5966045
+          - 41.304721
+        - gers: e025fee3-09ab-4273-a4c1-67f062f2286a
+          version: 1
+          score: 0.0
+          distM: 279.2
+          areaM2: 35.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5963499
+          - 41.3047244
+        - gers: 7a38f08f-15e2-4e4e-bb9d-aa1db19c05e2
+          version: 1
+          score: 0.0
+          distM: 277.6
+          areaM2: 9.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5964957
+          - 41.3047619
+      review: null
+  unmatched-16000860:
+    gersId: null
+    nrhpRefs:
+    - '16000860'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000860'
+      name: Ames Monument
+      city: Laramie
+      county: Albany
+      address: 2 mi. south of CR 234 (Monument Rd.) & I-80. (NE 1/4 NW 1/4, Section 6, T.13, N.R.71, W. of 6th P.M.)
+      lon: -105.39750752460388
+      lat: 41.1313949179399
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000860'
+        name: Ames Monument
+        resourceType: structure
+        address: 2 mi. south of CR 234 (Monument Rd.) & I-80. (NE 1/4 NW 1/4, Section 6, T.13, N.R.71, W. of 6th P.M.)
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 2016-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -105.39750752460388
+        - 41.1313949179399
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000860.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000860.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000860
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: f5170f18-b56a-4eb8-821b-1b90d09e880e
+          version: 4
+          score: 30.0
+          distM: 55.8
+          areaM2: 304.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.3981815
+          - 41.131074
+      review: null
+  5484ec31-aa34-4a14-bb17-a435e0d26db1:
+    gersId: 5484ec31-aa34-4a14-bb17-a435e0d26db1
+    nrhpRefs:
+    - '72001295'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id013
+    - gersId: 5484ec31-aa34-4a14-bb17-a435e0d26db1
+      version: 2
+    modelFile: 72001295/candidate.gltf
+    modelPath: models/wyoming/albany/72001295/candidate.gltf
+    bytes: 533278
+    sha256: dd461d7a2596135d165bcc9274dc99a366700df8498f0baaffaef863205a5622
+    web:
+    - ref: '72001295'
+      name: Ivinson Mansion and Grounds
+      city: Laramie
+      county: Albany
+      address: Lots 1-8, block 178
+      lon: -105.5890327
+      lat: 41.3120622
+      gers: 5484ec31-aa34-4a14-bb17-a435e0d26db1
+      eave: 7.2
+      total: 10.8
+    anchor:
+      lon: -105.5890327
+      lat: 41.3120622
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001c000000c3c2a453b2655ac06273c410efa7444016c1ff56b2655ac002f5c18defa74440c96b6f01b2655ac0c1334690efa74440b7d26bb3b1655ac0c1334690efa74440b78d507db1655ac056212fb5efa744405e5cf45fb1655ac01ac1c6f5efa7444099017855b1655ac05bde663bf0a7444022b7706ab1655ac026df11baf0a7444064bd079eb1655ac0b4c70be9f0a74440ed44ee8eb1655ac0d1c0d9f7f2a744404c4d277eb1655ac0f5c4ce6ff3a74440ed5bf7a0b1655ac0484d60dff3a744405e2ee23bb1655ac0484d60dff3a7444034982b28b1655ac065bcf781f5a7444034396ba6b1655ac035385b8af5a744400ababda4b1655ac0ffdce1c0f5a744406f4be482b3655ac064462eeef5a74440695dfe9eb3655ac06b990cc7f3a74440cddab7a4b4655ac00c91d3d7f3a74440bbb4e1b0b4655ac090ebf021f2a7444020a8644ab5655ac007640a31f2a744403e1d3460b5655ac0bb14b24ef0a74440a42df87eb4655ac04aa18735f0a74440f72b5382b4655ac02cd093d7efa74440aa1bde62b4655ac06ed9c644efa744405d983be9b3655ac03337df88eea74440ece291d3b2655ac02d04de6eeea74440c3c2a453b2655ac06273c410efa74440
+      bbox:
+      - -105.5891953
+      - 41.3119639
+      - -105.5889378
+      - 41.3121927
+    metadata:
+      nrhp:
+        ref: '72001295'
+        name: Ivinson Mansion and Grounds
+        resourceType: building
+        address: Lots 1-8, block 178
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.58879586799998
+        - 41.312271707000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72001295.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72001295.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001295
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id013
+        chosen:
+          gers: 5484ec31-aa34-4a14-bb17-a435e0d26db1
+          version: 2
+          score: 24.3
+          distM: 15.7
+          areaM2: 364.2
+          height: 5.599615097045898
+          name: Laramie Plains Museum
+          sources: &id014
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id015
+          - dist 15.7m
+          centroid: &id016
+          - -105.5890549
+          - 41.3120761
+        topCandidates:
+        - gers: ad8e9ac7-e97c-4a90-8b94-345cf0ee4811
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 291.7
+          height: 4.158719062805176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -105.5887332
+          - 41.3122921
+        - gers: 0e9b1ed1-3c9b-45b3-8373-09f617e02da8
+          version: 1
+          score: 32.7
+          distM: 7.3
+          areaM2: 650.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.3m
+          centroid:
+          - -105.5891182
+          - 41.3123459
+        - gers: 5484ec31-aa34-4a14-bb17-a435e0d26db1
+          version: 2
+          score: 24.3
+          distM: 15.7
+          areaM2: 364.2
+          height: 5.599615097045898
+          name: Laramie Plains Museum
+          sources: *id014
+          evidence: *id015
+          centroid: *id016
+        - gers: e693c246-0834-41ee-ab33-178562921292
+          version: 1
+          score: 15.9
+          distM: 24.1
+          areaM2: 47.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -105.5884845
+          - 41.3123577
+        - gers: 72f53bb4-65e4-47ef-8c30-35fd5bfc267d
+          version: 3
+          score: 0.0
+          distM: 296.4
+          areaM2: 5538.2
+          height: 7.37016487121582
+          name: Laramie Plains Civic Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5878845
+          - 41.3092525
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The main and porch roofs still read as heavy dark slabs and the east/rear wing wall is a plain
+          grey surface with generic-regular windows, plainer than the shingled, trim-banded photos; the monogram panel is
+          a crude unlettered disc. These are finish-level gaps now, not composition errors.
+        judgeRounds: 2
+    footprintProblem: one-of-several
+  unmatched-73001925:
+    gersId: null
+    nrhpRefs:
+    - '73001925'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001925'
+      name: Como Bluff
+      city: Rock River--Medicine Bow
+      county: Albany
+      address: On U.S. 30, along Como Ridge
+      lon: -106.05709929321017
+      lat: 41.88676671643781
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001925'
+        name: Como Bluff
+        resourceType: district
+        address: On U.S. 30, along Como Ridge
+        city: Rock River--Medicine Bow
+        county: Albany
+        state: WYOMING
+        certDate: 1973-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.05709929321017
+        - 41.88676671643781
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001925.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001925.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001925
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  e8c43692-6a51-417d-b260-ab05e03a2252:
+    gersId: e8c43692-6a51-417d-b260-ab05e03a2252
+    nrhpRefs:
+    - '76001947'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76001947'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id017
+    - gersId: e8c43692-6a51-417d-b260-ab05e03a2252
+      version: 2
+    modelFile: 76001947/candidate.gltf
+    modelPath: models/wyoming/albany/76001947/candidate.gltf
+    bytes: 687501
+    sha256: 9bfa8bf6c480efe83fcb3296530c17ee900ec7f1412b69c59f1f6fddf8330fe9
+    web:
+    - ref: '76001947'
+      name: Libby Lodge
+      city: Centennial
+      county: Albany
+      address: NW of Centennial on WY 130
+      lon: -106.1727568
+      lat: 41.3222563
+      gers: e8c43692-6a51-417d-b260-ab05e03a2252
+      eave: 6.4
+      total: 9.4
+    anchor:
+      lon: -106.1727568
+      lat: 41.3222563
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000095a3794108b5ac031e24c5d43a944400f5c8a50118b5ac08d2551d43ea944400b7db08c0d8b5ac0c91528733da944402f6d382c0d8b5ac0f3f631303ca94440f488d1730b8b5ac0c3e226593da9444059c16f430c8b5ac02788ba0f40a94440e6e214c20f8b5ac07924b95741a9444099a48d7e0f8b5ac0d854ccf742a94440095a3794108b5ac031e24c5d43a94440
+      bbox:
+      - -106.1729318
+      - 41.3221493
+      - -106.172574
+      - 41.3223683
+    metadata:
+      nrhp:
+        ref: '76001947'
+        name: Libby Lodge
+        resourceType: building
+        address: NW of Centennial on WY 130
+        city: Centennial
+        county: Albany
+        state: WYOMING
+        certDate: 1976-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.17257848299994
+        - 41.32212353500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001947.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001947.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001947
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id017
+        chosen:
+          gers: e8c43692-6a51-417d-b260-ab05e03a2252
+          version: 2
+          score: 34.0
+          distM: 6.0
+          areaM2: 326.1
+          height: 4.441023826599121
+          name: Snowy Range Lodge
+          sources: &id018
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id019
+          - dist 6.0m
+          centroid: &id020
+          - -106.1727637
+          - 41.3222496
+        topCandidates:
+        - gers: e8c43692-6a51-417d-b260-ab05e03a2252
+          version: 2
+          score: 34.0
+          distM: 6.0
+          areaM2: 326.1
+          height: 4.441023826599121
+          name: Snowy Range Lodge
+          sources: *id018
+          evidence: *id019
+          centroid: *id020
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'Materials/color: roof, log walls, porch roofs/posts and chimney tiers all render in near-identical
+          browns, so the broad roof slab merges with the walls and the white corner boards/window trim that lighten the photos
+          remain barely visible (one prominent corner board aside). The chimney is now massive and battered but reads as a
+          regularly banded stack rather than cobblestone. Composition is right; t'
+        judgeRounds: 2
+    footprintProblem: none
+  011e975f-25c0-4b8b-8999-06b244935ef2:
+    gersId: 011e975f-25c0-4b8b-8999-06b244935ef2
+    nrhpRefs:
+    - '77001381'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; provisional
+      identity: zero candidates, extract-found merged house+guest cabin envelope; 2 of 24 structures modelled'
+    heldRefs:
+    - '77001381'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id021
+    - gersId: 011e975f-25c0-4b8b-8999-06b244935ef2
+      version: 2
+    modelFile: 77001381/candidate.gltf
+    modelPath: models/wyoming/albany/77001381/candidate.gltf
+    bytes: 582964
+    sha256: 152ffc0c525b2c0d819acbb7215b5a7f6a6d043d18108bd8d95e156d7f5def01
+    web:
+    - ref: '77001381'
+      name: Boswell, N. K., Ranch
+      city: Woods Landing
+      county: Albany
+      address: S of Woods Landing off WY 230
+      lon: -106.014123
+      lat: 41.0020336
+      gers: 011e975f-25c0-4b8b-8999-06b244935ef2
+      eave: 3.6
+      total: 6.2
+    anchor:
+      lon: -106.014123
+      lat: 41.0020336
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f00000095b6b8c6e7805ac0d3e583544080444084961a46e6805ac09a7d1ea33c804440865ad3bce3805ac0751195fc3e8044405becf659e5805ac05bd7c3f2428044409c06fb65e6805ac0435376fa41804440bf21f9efe6805ac025aa5c4d43804440b448c961e6805ac001e8e6d143804440a70aa1dee7805ac0d514127a478044405f9dbef9e8805ac0dcd7817346804440ad0cf49ae8805ac0d18b248b45804440a0168387e9805ac07e795caf448044407d8857a3e8805ac08bd1297e4280444065a2adefe8805ac02035dc3642804440f4311f10e8805ac0bc4791104080444095b6b8c6e7805ac0d3e5835440804440
+      bbox:
+      - -106.01426696777344
+      - 41.00185012817383
+      - -106.01388549804688
+      - 41.00218200683594
+    metadata:
+      nrhp:
+        ref: '77001381'
+        name: Boswell, N. K., Ranch
+        resourceType: building
+        address: S of Woods Landing off WY 230
+        city: Woods Landing
+        county: Albany
+        state: WYOMING
+        certDate: 1977-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 24
+        point:
+        - -106.02882827728665
+        - 41.01530892049935
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001381.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001381.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001381
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; provisional identity: zero candidates, extract-found merged house+guest cabin
+          envelope; 2 of 24 structures modelled'
+        footprints: *id021
+        chosen:
+          gers: 011e975f-25c0-4b8b-8999-06b244935ef2
+          version: 2
+          note: reassigned; see README
+        topCandidates: []
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'Footprint fit / identity, not appearance: the model now fills the merged envelope far better,
+          but the envelope itself remains an unnamed, unverified interpretation, and the record still covers only the south-side
+          group of a 24-structure complex — the signature north log barn and bunkhouse are absent. A better-looking vignette
+          inside an unconfirmed footprint does not clear the footprint-fit bar. Se'
+        judgeRounds: 2
+    footprintProblem: one-of-several
+  5e006d0e-0af9-4163-8549-3297e82c07b8:
+    gersId: 5e006d0e-0af9-4163-8549-3297e82c07b8
+    nrhpRefs:
+    - '78002814'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78002814'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id022
+    - gersId: 5e006d0e-0af9-4163-8549-3297e82c07b8
+      version: 2
+    modelFile: 78002814/candidate.gltf
+    modelPath: models/wyoming/albany/78002814/candidate.gltf
+    bytes: 398324
+    sha256: eb823e3c9fc0c5b780d8bc7b95bbd0fac54ff617b4ec0ab1c1d407644bccccdc
+    web:
+    - ref: '78002814'
+      name: Union Pacific Athletic Club
+      city: Laramie
+      county: Albany
+      address: Off U.S. 30
+      lon: -105.54745693636364
+      lat: 41.32099497272728
+      gers: 5e006d0e-0af9-4163-8549-3297e82c07b8
+      eave: 4.0
+      total: 7.8
+    anchor:
+      lon: -105.54745693636364
+      lat: 41.32099497272728
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c00000017fd570c0d635ac09e67a2be1ba94440e245bafa0c635ac05ab9179815a944408917fa160c635ac0d736209d15a9444035199f130c635ac0e4d06c6814a944407f61438108635ac09605137f14a94440b401d88008635ac02b97d75b14a94440cce7813408635ac0ead55b5e14a94440ea45483808635ac0785cf9d115a9444020bb664d07635ac08a99d8d715a944402c6920f106635ac048d85cda15a94440cd60e70107635ac05dd438e51ba9444017fd570c0d635ac09e67a2be1ba94440
+      bbox:
+      - -105.5476714
+      - 41.3209338
+      - -105.5472987
+      - 41.3211638
+    metadata:
+      nrhp:
+        ref: '78002814'
+        name: Union Pacific Athletic Club
+        resourceType: building
+        address: Off U.S. 30
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1978-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.54753285799995
+        - 41.321033200000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002814.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002814.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002814
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id022
+        chosen:
+          gers: 5e006d0e-0af9-4163-8549-3297e82c07b8
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 722.4
+          height: 5.52163028717041
+          name: Quadra-Dangle Square Dance Club
+          sources: &id023
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id024
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id025
+          - -105.5474864
+          - 41.3210552
+        topCandidates:
+        - gers: 5e006d0e-0af9-4163-8549-3297e82c07b8
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 722.4
+          height: 5.52163028717041
+          name: Quadra-Dangle Square Dance Club
+          sources: *id023
+          evidence: *id024
+          centroid: *id025
+        - gers: 2b8b3a1a-059d-4256-a1b4-b22e88661899
+          version: 2
+          score: 0.0
+          distM: 262.9
+          areaM2: 574.9
+          height: 3.425379991531372
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5441224
+          - 41.3209177
+        - gers: 6d1d6223-7c46-415a-abaf-2683b5b26cc8
+          version: 2
+          score: 0.0
+          distM: 221.9
+          areaM2: 629.7
+          height: 4.7723002433776855
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5446558
+          - 41.3209268
+        - gers: 193f0d0b-673e-48f4-9d8e-ac36403d74b2
+          version: 2
+          score: 0.0
+          distM: 141.2
+          areaM2: 509.1
+          height: 4.968268394470215
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5456681
+          - 41.3208617
+        - gers: f7db60a4-2b18-4954-8b13-9d3b18dc324e
+          version: 2
+          score: 0.0
+          distM: 182.5
+          areaM2: 456.0
+          height: 5.222755432128906
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5451965
+          - 41.3208885
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'The south front still does not read at render distance: south windows and the massive double
+          doors remain lost in porch shadow, and the central cross-gable is modelled as a small dark triangle with a centre
+          window where Photo #1 shows a much wider dark gable recess spanning roughly a third of the roof width. The roof
+          remains saturated red-brown and roof-dominated against the photo''s paler shingle,'
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  32070563-83cf-4ad2-a5d0-02eb603f1a79:
+    gersId: 32070563-83cf-4ad2-a5d0-02eb603f1a79
+    nrhpRefs:
+    - '78002815'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; complex: penitentiary
+      modelled partial, west addition placement vs outline disputed by judge'
+    heldRefs:
+    - '78002815'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id026
+    - gersId: 32070563-83cf-4ad2-a5d0-02eb603f1a79
+      version: 2
+    modelFile: 78002815/candidate.gltf
+    modelPath: models/wyoming/albany/78002815/candidate.gltf
+    bytes: 691369
+    sha256: 12976bf363e16c007ca16811ae4c3a41d4ce597da92e84e7699e844e02d47809
+    web:
+    - ref: '78002815'
+      name: Wyoming Territorial Penitentiary
+      city: Laramie
+      county: Albany
+      address: Off WY 130
+      lon: -105.6093152875
+      lat: 41.3124802625
+      gers: 32070563-83cf-4ad2-a5d0-02eb603f1a79
+      eave: 7.0
+      total: 12.2
+    anchor:
+      lon: -105.6093152875
+      lat: 41.3124802625
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000fc1d8a02fd665ac0668929ecfda7444061a17b7bfc665ac0fd15325706a8444035cb0aea00675ac0df86bdf506a84440cab8f30e01675ac051ecb2a904a84440f4e1b43bff665ac063cd6d6704a844402435a3d5ff665ac0921447d4faa74440d6ae642200675ac094f8dc09f6a74440907ea081fd665ac0e26712abf5a74440fc1d8a02fd665ac0668929ecfda74440
+      bbox:
+      - -105.6094396
+      - 41.3121847
+      - -105.6091603
+      - 41.3127124
+    metadata:
+      nrhp:
+        ref: '78002815'
+        name: Wyoming Territorial Penitentiary
+        resourceType: building
+        address: Off WY 130
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1978-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.60933887999994
+        - 41.31166910200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002815.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002815.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002815
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; complex: penitentiary modelled partial, west addition placement vs outline disputed
+          by judge'
+        footprints: *id026
+        chosen:
+          gers: 32070563-83cf-4ad2-a5d0-02eb603f1a79
+          version: 2
+          score: 25.0
+          distM: 57.9
+          areaM2: 833.6
+          height: 5.196066856384277
+          name: Wyoming Territorial Penitentiary
+          sources: &id027
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id028
+          - name-sim 1.00 'Wyoming Territorial Penitentiary'
+          centroid: &id029
+          - -105.6092811
+          - 41.3124645
+        topCandidates:
+        - gers: 98a5bd68-a70b-4283-8239-dba99ccd31ae
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 198.7
+          height: 3.947434902191162
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -105.6093374
+          - 41.3116642
+        - gers: 32070563-83cf-4ad2-a5d0-02eb603f1a79
+          version: 2
+          score: 25.0
+          distM: 57.9
+          areaM2: 833.6
+          height: 5.196066856384277
+          name: Wyoming Territorial Penitentiary
+          sources: *id027
+          evidence: *id028
+          centroid: *id029
+        - gers: 24e88543-7921-4fdc-927c-f93e006ce952
+          version: 1
+          score: 0.0
+          distM: 81.3
+          areaM2: 66.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.6102541
+          - 41.3112613
+        - gers: 4c0da502-0bc8-4fbf-a5f8-f9635ed3ec59
+          version: 2
+          score: 0.0
+          distM: 55.4
+          areaM2: 233.9
+          height: 3.3181817531585693
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.609965
+          - 41.3112997
+        - gers: fe8582b7-330b-42e4-a66d-cb2bd776af0a
+          version: 2
+          score: 0.0
+          distM: 73.5
+          areaM2: 161.0
+          height: 3.8171908855438232
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.610247
+          - 41.3113515
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'The wing roofs still read as flat pale hips rather than a true mansard / parapetted gambrel with
+          a steep lower slope — in Photo #1 the north-wing mansard is a tall dark steep slope carrying the segmental dormers,
+          and the central gable rises as a prominent stone triangle above the silos, where the model central roof and gable
+          sit low and the shortened chimneys remain small stubs on the ridge.'
+        judgeRounds: 2
+    footprintProblem: one-of-several
+  unmatched-78002816:
+    gersId: null
+    nrhpRefs:
+    - '78002816'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78002816'
+      name: Jelm-Frank Smith Ranch Historic District
+      city: Woods Landing
+      county: Albany
+      address: S of Woods Landing
+      lon: -106.01207562068197
+      lat: 41.0590713392012
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78002816'
+        name: Jelm-Frank Smith Ranch Historic District
+        resourceType: district
+        address: S of Woods Landing
+        city: Woods Landing
+        county: Albany
+        state: WYOMING
+        certDate: 1978-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 18
+        point:
+        - -106.01207562068197
+        - 41.0590713392012
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002816.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002816.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002816
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: a0a5eda5-2b96-46f9-b7d3-3b40df744f9f
+          version: 1
+          score: 30.0
+          distM: 538.6
+          areaM2: 226.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0145075
+          - 41.0544618
+        - gers: 2c7d2fa3-f3a9-4cd8-8dcd-6e7061744d4f
+          version: 4
+          score: 30.0
+          distM: 511.9
+          areaM2: 39.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0141153
+          - 41.0546861
+        - gers: a2d2c524-26b0-461b-8059-54d6aec8df45
+          version: 1
+          score: 30.0
+          distM: 512.5
+          areaM2: 72.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0142404
+          - 41.0546993
+        - gers: a61d839a-5356-4023-b422-c95b275baf9d
+          version: 1
+          score: 30.0
+          distM: 454.7
+          areaM2: 125.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0132337
+          - 41.0550089
+        - gers: d21cf5ca-a380-40d5-a666-fa52a69d1a41
+          version: 1
+          score: 30.0
+          distM: 220.2
+          areaM2: 79.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -106.0135313
+          - 41.0573593
+      review: null
+  f94f9379-120d-4fd7-89d1-9a500c2f636e:
+    gersId: f94f9379-120d-4fd7-89d1-9a500c2f636e
+    nrhpRefs:
+    - '80004298'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id030
+    - gersId: f94f9379-120d-4fd7-89d1-9a500c2f636e
+      version: 2
+    modelFile: 80004298/candidate.gltf
+    modelPath: models/wyoming/albany/80004298/candidate.gltf
+    bytes: 368573
+    sha256: 9a38560c09c9f137223980544d4eb438e534d44ec918710d634c2b9f69004420
+    web:
+    - ref: '80004298'
+      name: Blair, Charles E., House
+      city: Laramie
+      county: Albany
+      address: 170 N. 5th St.
+      lon: -105.5910239
+      lat: 41.31352455
+      gers: f94f9379-120d-4fd7-89d1-9a500c2f636e
+      eave: 7.0
+      total: 10.8
+    anchor:
+      lon: -105.5910239
+      lat: 41.31352455
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000083c6a75bd1655ac0e8b8bf1f23a84440f2cea10cd5655ac0232d95b723a84440400d2950d5655ac05505590520a84440d0042f9fd1655ac01a91836d1fa8444083c6a75bd1655ac0e8b8bf1f23a84440
+      bbox:
+      - -105.5911446
+      - 41.3134591
+      - -105.5909032
+      - 41.31359
+    metadata:
+      nrhp:
+        ref: '80004298'
+        name: Blair, Charles E., House
+        resourceType: building
+        address: 170 N. 5th St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1980-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.59101730999998
+        - 41.31352136800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004298.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004298.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004298
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id030
+        chosen:
+          gers: f94f9379-120d-4fd7-89d1-9a500c2f636e
+          version: 2
+          score: 107.9
+          distM: 0.0
+          areaM2: 238.9
+          height: 5.521592617034912
+          name: Charles E. Blair House
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.71 'Charles E. Blair House'
+          centroid: &id033
+          - -105.5910239
+          - 41.3135245
+        topCandidates:
+        - gers: f94f9379-120d-4fd7-89d1-9a500c2f636e
+          version: 2
+          score: 107.9
+          distM: 0.0
+          areaM2: 238.9
+          height: 5.521592617034912
+          name: Charles E. Blair House
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: a4b72bbe-1b98-437f-a1a0-fd18d9e0b6a3
+          version: 2
+          score: 26.4
+          distM: 13.6
+          areaM2: 1132.5
+          height: 5.031368732452393
+          name: Laramie Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.6m
+          centroid:
+          - -105.5910791
+          - 41.3132322
+        - gers: c386132e-df7c-4232-b9b5-849e76ecebac
+          version: 3
+          score: 3.5
+          distM: 36.5
+          areaM2: 586.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5910479
+          - 41.3139501
+        - gers: 351e00dd-c95a-4a60-abf0-3b30d66abd50
+          version: 1
+          score: 0.0
+          distM: 294.8
+          areaM2: 896.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5931924
+          - 41.3112095
+        - gers: 3be94aef-a82a-4273-9c91-e8649f72b0e3
+          version: 2
+          score: 0.0
+          distM: 261.8
+          areaM2: 565.7
+          height: 5.262073516845703
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5925454
+          - 41.3112775
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: The blond brick still renders a shade dark/mustard-brown rather than the pale buff of the nomination,
+          window glazing is uniformly near-black so sashes read as dark slabs, and the bell-cast eaves/modillion detail is
+          only hinted at; cast-iron fence, frame garage and scrolled chimney brace rods remain documented omissions, and west/south
+          window counts are regular-rhythm estimates.
+        judgeRounds: 2
+    footprintProblem: none
+  11a32be8-5002-4b59-b436-3b47dc3121fa:
+    gersId: 11a32be8-5002-4b59-b436-3b47dc3121fa
+    nrhpRefs:
+    - '80004299'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80004299'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id034
+    - gersId: 11a32be8-5002-4b59-b436-3b47dc3121fa
+      version: 3
+    modelFile: 80004299/candidate.gltf
+    modelPath: models/wyoming/albany/80004299/candidate.gltf
+    bytes: 1003569
+    sha256: f5348c1de0f681ab479448e61b83afc2cbf3651f9652b10a798bc1e45c210f54
+    web:
+    - ref: '80004299'
+      name: Conley, John D., House
+      city: Laramie
+      county: Albany
+      address: 718 Ivinson St.
+      lon: -105.5877819
+      lat: 41.31141955
+      gers: 11a32be8-5002-4b59-b436-3b47dc3121fa
+      eave: 6.3
+      total: 9.7
+    anchor:
+      lon: -105.5877819
+      lat: 41.31141955
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000080d591239d655ac00b09185ddea7444055c3d9089f655ac05e6397a8dea74440a301614c9f655ac0ba8cf6d3daa74440cd1319679d655ac067327788daa7444080d591239d655ac00b09185ddea74440
+      bbox: null
+    metadata:
+      nrhp:
+        ref: '80004299'
+        name: Conley, John D., House
+        resourceType: building
+        address: 718 Ivinson St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1980-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58783289099995
+        - 41.31146595000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004299.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004299.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004299
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id034
+        chosen:
+          gers: 11a32be8-5002-4b59-b436-3b47dc3121fa
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 127.0
+          height: 4.9087958335876465
+          name: null
+          sources: &id035
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id036
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id037
+          - -105.5877819
+          - 41.3114196
+        topCandidates:
+        - gers: 11a32be8-5002-4b59-b436-3b47dc3121fa
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 127.0
+          height: 4.9087958335876465
+          name: null
+          sources: *id035
+          evidence: *id036
+          centroid: *id037
+        - gers: 8c5fc7f6-b54d-48e1-92de-99fc91d33a00
+          version: 2
+          score: 30.9
+          distM: 9.1
+          areaM2: 161.1
+          height: 4.975907325744629
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.1m
+          centroid:
+          - -105.5880053
+          - 41.3114029
+        - gers: 35e2ab4c-4729-4357-b330-10624fd42500
+          version: 1
+          score: 23.2
+          distM: 16.8
+          areaM2: 122.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.8m
+          centroid:
+          - -105.58778
+          - 41.3112305
+        - gers: a5e35bb7-6271-484e-9f93-1bb9af81acb6
+          version: 2
+          score: 17.9
+          distM: 22.1
+          areaM2: 223.2
+          height: 4.0510687828063965
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.1m
+          centroid:
+          - -105.5874904
+          - 41.3113607
+        - gers: 85f391c2-b473-4e6d-8f92-fc29a1bf33a8
+          version: 2
+          score: 15.8
+          distM: 45.0
+          areaM2: 175.3
+          height: 5.706622123718262
+          name: John D. Conley House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'John D. Conley House'
+          centroid:
+          - -105.5872397
+          - 41.3113554
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'Window regularity and storey-material contrast on the non-front elevations: documented regular
+          9/1 sash (smaller repeat above) and the clapboard/shingle split still do not read cleanly outside the front elevation,
+          with triangular shard artifacts persisting around bay/side windows.'
+        judgeRounds: 2
+    footprintProblem: none
+  60460ad9-218b-4d4d-a132-38dfc31d9f5d:
+    gersId: 60460ad9-218b-4d4d-a132-38dfc31d9f5d
+    nrhpRefs:
+    - '80004300'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80004300'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id038
+    - gersId: 60460ad9-218b-4d4d-a132-38dfc31d9f5d
+      version: 1
+    modelFile: 80004300/candidate.gltf
+    modelPath: models/wyoming/albany/80004300/candidate.gltf
+    bytes: 722841
+    sha256: 4b2fcea0be2552989ae5df60ed8ca476b3dbf492d71c5477af07bcceae497b6a
+    web:
+    - ref: '80004300'
+      name: Fort Sanders Guardhouse
+      city: Laramie
+      county: Albany
+      address: Kiowa St.
+      lon: -105.59826395
+      lat: 41.2712484
+      gers: 60460ad9-218b-4d4d-a132-38dfc31d9f5d
+      eave: 4.6
+      total: 7.62
+    anchor:
+      lon: -105.59826395
+      lat: 41.2712484
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000818010244a665ac0ac055152bba244400947dad74b665ac0d820dd19b7a24440994fb1c549665ac0f711ae36b5a244401189e71148665ac0cbf6216fb9a24440818010244a665ac0ac055152bba24440
+      bbox: null
+    metadata:
+      nrhp:
+        ref: '80004300'
+        name: Fort Sanders Guardhouse
+        resourceType: building
+        address: Kiowa St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1980-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.5993173701746
+        - 41.27405460047527
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004300.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004300.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004300
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id038
+        chosen:
+          gers: 60460ad9-218b-4d4d-a132-38dfc31d9f5d
+          version: 1
+          score: 55.0
+          distM: 313.6
+          areaM2: 207.0
+          height: null
+          name: Fort Sanders Guardhouse
+          sources: &id039
+          - OpenStreetMap
+          evidence: &id040
+          - polygon-overlap 1.00 of footprint
+          - name-sim 1.00 'Fort Sanders Guardhouse'
+          centroid: &id041
+          - -105.5982639
+          - 41.2712484
+        topCandidates:
+        - gers: 60460ad9-218b-4d4d-a132-38dfc31d9f5d
+          version: 1
+          score: 55.0
+          distM: 313.6
+          areaM2: 207.0
+          height: null
+          name: Fort Sanders Guardhouse
+          sources: *id039
+          evidence: *id040
+          centroid: *id041
+        - gers: 39ff25d1-473e-4b26-b1e4-789ed1cbd3db
+          version: 1
+          score: 30.0
+          distM: 277.9
+          areaM2: 238.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5997743
+          - 41.2714785
+        - gers: c1edbb4f-c612-4a19-9800-afe813ed84d6
+          version: 1
+          score: 30.0
+          distM: 278.2
+          areaM2: 232.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.599407
+          - 41.271506
+        - gers: e092284f-a79d-47e6-8750-1f9a18b43ad8
+          version: 4
+          score: 30.0
+          distM: 281.0
+          areaM2: 90.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5988775
+          - 41.271514
+        - gers: a9d93c73-ac41-40b9-a08f-2fedd0a43c40
+          version: 1
+          score: 30.0
+          distM: 287.3
+          areaM2: 89.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.598409
+          - 41.271516
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'Footprint fit: the correct 48x28 ft nomination shell does not fill its oversize outline (width
+          about +44%), which alone keeps the model below the pass bar; secondarily, the solid-looking far roof plane and only
+          partly verified prison-window count weaken the roofless-shell reading.'
+        judgeRounds: 2
+    footprintProblem: too-big
+  72f53bb4-65e4-47ef-8c30-35fd5bfc267d:
+    gersId: 72f53bb4-65e4-47ef-8c30-35fd5bfc267d
+    nrhpRefs:
+    - '81000610'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '81000610'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id042
+    - gersId: 72f53bb4-65e4-47ef-8c30-35fd5bfc267d
+      version: 3
+    modelFile: 81000610/candidate.gltf
+    modelPath: models/wyoming/albany/81000610/candidate.gltf
+    bytes: 2134194
+    sha256: 1cdd4c7226e79b6e79ed716425ba8d5291d1d617474a23be110a5bf9d923efc0
+    web:
+    - ref: '81000610'
+      name: East Side School
+      city: Laramie
+      county: Albany
+      address: Off U.S. 30
+      lon: -105.58786748
+      lat: 41.30922737
+      gers: 72f53bb4-65e4-47ef-8c30-35fd5bfc267d
+      eave: 12.5
+      total: 15.2
+    anchor:
+      lon: -105.58786748
+      lat: 41.30922737
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000020000000c0000002310afeb97655ac072ed5575a0a744409940b6d1a5655ac0d11d6915a2a74440a5bdc117a6655ac05cd19cab9ca74440da401592a7655ac0b602f9c89ca74440fde54988a8655ac0fa48a5338ba7444036b5c766a2655ac0b9a1ce818aa74440eed75361a2655ac0723788d68aa744400a664cc19a655ac0a8dab80f8aa74440a64aef7698655ac00d8cbcac89a7444077b2e5a697655ac0c3a27d079aa744405307793d98655ac07cdc12149aa744402310afeb97655ac072ed5575a0a7444015000000bae1d28ca0655ac0a318c51792a74440ef4d1df5a1655ac0e507533992a74440e3fe23d3a1655ac01f2e39ee94a744409533cae9a1655ac007ec6af294a74440b3637ec9a1655ac018377f5d97a744401871a6aea1655ac059f8fa5a97a74440c5443987a1655ac0ab60af0b9aa74440797f1711a0655ac0dbb639df99a7444031a2a30ba0655ac03a1b97169aa74440c795c4a39e655ac0106ed7f099a7444085d448a69e655ac0b70e69af99a74440390f27309d655ac0e15f048d99a744402d1c52569d655ac06578a2da96a74440eb2cc4349d655ac07dba70d696a74440cdfc0f559d655ac04f289f7994a7444021297d7c9d655ac00d67237c94a74440a9de75919d655ac0743804d891a74440afdd2c149f655ac0bb2c81ef91a74440a3bc45169f655ac08042e2c391a74440e360808ea0655ac02c7299e491a74440bae1d28ca0655ac0a318c51792a74440
+      bbox: null
+    metadata:
+      nrhp:
+        ref: '81000610'
+        name: East Side School
+        resourceType: building
+        address: Off U.S. 30
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1981-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58781269413466
+        - 41.30921413256651
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000610.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000610.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000610
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id042
+        chosen:
+          gers: 72f53bb4-65e4-47ef-8c30-35fd5bfc267d
+          version: 3
+          score: 63.1
+          distM: 6.3
+          areaM2: 5538.2
+          height: 7.37016487121582
+          name: Laramie Plains Civic Center
+          sources: &id043
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id044
+          - dist 6.3m
+          - polygon-overlap 0.98 of footprint
+          centroid: &id045
+          - -105.5878845
+          - 41.3092525
+        topCandidates:
+        - gers: 72f53bb4-65e4-47ef-8c30-35fd5bfc267d
+          version: 3
+          score: 63.1
+          distM: 6.3
+          areaM2: 5538.2
+          height: 7.37016487121582
+          name: Laramie Plains Civic Center
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: eb8477b8-9f9c-4a39-8e75-8799eea182a5
+          version: 2
+          score: 0.0
+          distM: 298.1
+          areaM2: 217.8
+          height: 4.089990615844727
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5884697
+          - 41.3065151
+        - gers: cd76798b-05cc-48cc-8e01-7422d5ab41db
+          version: 2
+          score: 0.0
+          distM: 290.8
+          areaM2: 99.2
+          height: 3.655804395675659
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5877971
+          - 41.3065598
+        - gers: 1291830f-9064-4a36-9838-9bc6313c7f00
+          version: 1
+          score: 0.0
+          distM: 289.4
+          areaM2: 40.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5879922
+          - 41.3065866
+        - gers: e9f6f625-28c2-4aeb-9573-8078f129c06a
+          version: 2
+          score: 0.0
+          distM: 286.9
+          areaM2: 132.0
+          height: 5.286037921905518
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.587179
+          - 41.306615
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'Gothic-Tudor identity legibility: the Tudor-arch/ogee-panel/buttressed-tower entrance and the
+          broad perpendicular window-panel system with its brick/plaster reversal — the nomination''s distinctive features
+          — remain unrecognisable at render scale despite the stage-5 work.'
+        judgeRounds: 2
+    footprintProblem: too-big
+  59ec2f61-0ce6-4c98-b3cd-d96c7a8cc0af:
+    gersId: 59ec2f61-0ce6-4c98-b3cd-d96c7a8cc0af
+    nrhpRefs:
+    - '82001828'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id046
+    - gersId: 59ec2f61-0ce6-4c98-b3cd-d96c7a8cc0af
+      version: 2
+    modelFile: 82001828/candidate.gltf
+    modelPath: models/wyoming/albany/82001828/candidate.gltf
+    bytes: 423587
+    sha256: 9604e3f3d0db07adf65539a40b0fe37dbdd1c965bf39ef7d9e0b4186d350dbda
+    web:
+    - ref: '82001828'
+      name: Centennial Depot
+      city: Centennial
+      county: Albany
+      address: WY 130
+      lon: -106.136753825
+      lat: 41.2967693
+      gers: 59ec2f61-0ce6-4c98-b3cd-d96c7a8cc0af
+      eave: 3.4
+      total: 6.6
+    anchor:
+      lon: -106.136753825
+      lat: 41.2967693
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000bd9580f3bd885ac0a273c817fea544400d51853fc3885ac0960dc6e3fda544405517f032c3885ac05081ddfafaa544403afc7fe6bd885ac05ce7df2efba54440bd9580f3bd885ac0a273c817fea54440
+      bbox:
+      - -106.136917
+      - 41.2967218
+      - -106.1365906
+      - 41.2968168
+    metadata:
+      nrhp:
+        ref: '82001828'
+        name: Centennial Depot
+        resourceType: building
+        address: WY 130
+        city: Centennial
+        county: Albany
+        state: WYOMING
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.13760739799994
+        - 41.29681207400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001828.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001828.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001828
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id046
+        chosen:
+          gers: 59ec2f61-0ce6-4c98-b3cd-d96c7a8cc0af
+          version: 2
+          score: 25.0
+          distM: 57.8
+          areaM2: 267.1
+          height: null
+          name: Centennial Depot
+          sources: &id047
+          - OpenStreetMap
+          evidence: &id048
+          - name-sim 1.00 'Centennial Depot'
+          centroid: &id049
+          - -106.1367538
+          - 41.2967693
+        topCandidates:
+        - gers: f061d1a3-de2d-4977-b1d2-007c7de533fe
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 188.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -106.1375664
+          - 41.2967464
+        - gers: 59ec2f61-0ce6-4c98-b3cd-d96c7a8cc0af
+          version: 2
+          score: 25.0
+          distM: 57.8
+          areaM2: 267.1
+          height: null
+          name: Centennial Depot
+          sources: *id047
+          evidence: *id048
+          centroid: *id049
+        - gers: 8f96b516-c86e-4c37-af42-efeeaaddf58f
+          version: 1
+          score: 6.7
+          distM: 33.3
+          areaM2: 66.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.1375545
+          - 41.296473
+        - gers: 232f2975-eaa5-4a34-ac84-9afa62fd9304
+          version: 1
+          score: 1.2
+          distM: 38.8
+          areaM2: 37.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.1370754
+          - 41.2967923
+        - gers: 6b60e1ae-9f42-488d-a623-1a76593db481
+          version: 1
+          score: 0.0
+          distM: 293.9
+          areaM2: 126.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.1360234
+          - 41.2943734
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: 'The depot reads correctly as a long hipped block, but its identity features are weak at render
+          distance: the CENTENNIAL sign is a blank board with no lettering, the two chimneys are tiny dark-green stubs instead
+          of the brick stacks visible in both photos, and the projecting bay (modelled south, inferred — not visible in the
+          NW render) cannot be checked against photo 2 from the supplied view. The g'
+        judgeRounds: 2
+    footprintProblem: wrong-building
+  2726cc87-f93a-452a-a525-d2019e1dcaad:
+    gersId: 2726cc87-f93a-452a-a525-d2019e1dcaad
+    nrhpRefs:
+    - '82001829'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82001829'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id050
+    - gersId: 2726cc87-f93a-452a-a525-d2019e1dcaad
+      version: 2
+    modelFile: 82001829/candidate.gltf
+    modelPath: models/wyoming/albany/82001829/candidate.gltf
+    bytes: 390207
+    sha256: 3f28220797c1d42dc2bea899d1bd9126616c18db27de4b8b6326d387b2249b18
+    web:
+    - ref: '82001829'
+      name: Lehman-Tunnell Mansion
+      city: Laramie
+      county: Albany
+      address: 618 Grand Ave.
+      lon: -105.5886994
+      lat: 41.310450275
+      gers: 2726cc87-f93a-452a-a525-d2019e1dcaad
+      eave: 7.2
+      total: 11.4
+    anchor:
+      lon: -105.5886994
+      lat: 41.310450275
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000066d24b31ac655ac0f24982cbbea74440b30a9b01ae655ac045a40117bfa74440fa43334fae655ac0067f64dfbaa74440ae0be47eac655ac047e4bb94baa7444066d24b31ac655ac0f24982cbbea74440
+      bbox:
+      - -105.588764
+      - 41.3103815
+      - -105.5886348
+      - 41.3105191
+    metadata:
+      nrhp:
+        ref: '82001829'
+        name: Lehman-Tunnell Mansion
+        resourceType: building
+        address: 618 Grand Ave.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1982-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58876814199999
+        - 41.31051535200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001829.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001829.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001829
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id050
+        chosen:
+          gers: 2726cc87-f93a-452a-a525-d2019e1dcaad
+          version: 2
+          score: 57.2
+          distM: 1.8
+          areaM2: 133.9
+          height: 5.775234699249268
+          name: Lehman-Tunnell House
+          sources: &id051
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id052
+          - dist 1.8m
+          - name-sim 0.76 'Lehman-Tunnell House'
+          centroid: &id053
+          - -105.5886994
+          - 41.3104503
+        topCandidates:
+        - gers: 2726cc87-f93a-452a-a525-d2019e1dcaad
+          version: 2
+          score: 57.2
+          distM: 1.8
+          areaM2: 133.9
+          height: 5.775234699249268
+          name: Lehman-Tunnell House
+          sources: *id051
+          evidence: *id052
+          centroid: *id053
+        - gers: 7a76b6d8-fa6e-49a9-b4d4-a998c7dd7a67
+          version: 2
+          score: 38.1
+          distM: 1.9
+          areaM2: 175.5
+          height: 5.333619117736816
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.9m
+          centroid:
+          - -105.588863
+          - 41.3105055
+        - gers: a61933b1-9e78-4b4a-a911-c3f5b72ccbb7
+          version: 2
+          score: 21.4
+          distM: 18.6
+          areaM2: 107.1
+          height: 4.679534912109375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.6m
+          centroid:
+          - -105.58865
+          - 41.310309
+        - gers: 9e943f06-a38f-47cb-a5e9-a78a74ae6a29
+          version: 3
+          score: 10.5
+          distM: 29.5
+          areaM2: 501.3
+          height: 4.586614608764648
+          name: Riverstone Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5893502
+          - 41.3105651
+        - gers: 347eba68-1073-49d2-98a9-8c2bf3424496
+          version: 2
+          score: 9.0
+          distM: 31.0
+          areaM2: 246.8
+          height: 4.600488185882568
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5887082
+          - 41.3101838
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: The defining two-story front porch reads as solid black arched infill panels, not as the open
+          arched porch with balcony rail in photo 1; the porch gable roof also sits awkwardly against the main front gable.
+          The bowed bay is a near-full cylinder with a flattened half-cone, heavier than the photographed bowed wall, and
+          the chimney "bracelets" render as exaggerated light rings rather than iron brace
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  8524e148-51a2-427a-a55c-f02ab0a93416:
+    gersId: 8524e148-51a2-427a-a55c-f02ab0a93416
+    nrhpRefs:
+    - '83003359'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83003359'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id054
+    - gersId: 8524e148-51a2-427a-a55c-f02ab0a93416
+      version: 2
+    - gersId: 4f4fb37e-7fdb-4984-b316-c926156c385a
+      version: 1
+    modelFile: 83003359/candidate.gltf
+    modelPath: models/wyoming/albany/83003359/candidate.gltf
+    bytes: 628463
+    sha256: d6d8b23a7c6789fab583ae846a7dc291c693f232980844dd2b60f381fd2f07af
+    web:
+    - ref: '83003359'
+      name: Cooper Mansion
+      city: Laramie
+      county: Albany
+      address: 1411 Grand Ave.
+      lon: -105.578244325
+      lat: 41.3104942
+      gers: 8524e148-51a2-427a-a55c-f02ab0a93416
+      eave: 8.6
+      total: 10.2
+    anchor:
+      lon: -105.578244325
+      lat: 41.3104942
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001100000011efef2202655ac07ae5d594bfa74440b7442e3803655ac0455c4aa7bfa744405220fd4003655ac039b4c876bea7444099fad40c04655ac0f2ed5d83bea744401c94d51904655ac04091ddbbbca74440d5b9fd4d03655ac0f39771aebca74440c393275a03655ac0aca92c0abba74440129c9f87ff645ac0128942cbbaa744403ced3a65ff645ac0c8b02f7ebfa74440ee91729c00655ac0bca65192bfa744404190cd9f00655ac06f23af18bfa74440b21a01cb00655ac02d62331bbfa7444006195cce00655ac08de0359ebea744408822eefb01655ac0ec1681b1bea74440352493f801655ac0a4da4c2abfa744409a8ddf2502655ac0f7d8a72dbfa7444011efef2202655ac07ae5d594bfa74440
+      bbox:
+      - -105.5783753
+      - 41.310388
+      - -105.5780881
+      - 41.3105363
+    metadata:
+      nrhp:
+        ref: '83003359'
+        name: Cooper Mansion
+        resourceType: building
+        address: 1411 Grand Ave.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.57765806756446
+        - 41.31054026144457
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003359.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003359.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003359
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id054
+        chosen:
+          gers: 8524e148-51a2-427a-a55c-f02ab0a93416
+          version: 2
+          score: 19.4
+          distM: 36.0
+          areaM2: 311.8
+          height: 6.322074890136719
+          name: Cooper House
+          sources: &id055
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id056
+          - name-sim 0.62 'Cooper House'
+          centroid: &id057
+          - -105.5782195
+          - 41.3104597
+        topCandidates:
+        - gers: 8524e148-51a2-427a-a55c-f02ab0a93416
+          version: 2
+          score: 19.4
+          distM: 36.0
+          areaM2: 311.8
+          height: 6.322074890136719
+          name: Cooper House
+          sources: *id055
+          evidence: *id056
+          centroid: *id057
+        - gers: 4f4fb37e-7fdb-4984-b316-c926156c385a
+          version: 1
+          score: 12.9
+          distM: 55.0
+          areaM2: 126.9
+          height: null
+          name: Cooper Carriage House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Cooper Carriage House'
+          centroid:
+          - -105.5782992
+          - 41.3108415
+        - gers: f8101fa3-a24a-453b-b0db-bb596e7b88e8
+          version: 2
+          score: 0.0
+          distM: 298.9
+          areaM2: 114.2
+          height: 4.508841514587402
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5770265
+          - 41.3078255
+        - gers: 5fadaa31-424e-468c-8e17-ebc64a002caa
+          version: 1
+          score: 0.0
+          distM: 296.3
+          areaM2: 119.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5772383
+          - 41.3078314
+        - gers: efd62327-9e3a-4feb-a4a3-6d8f341b2b4d
+          version: 2
+          score: 0.0
+          distM: 294.5
+          areaM2: 102.2
+          height: 5.038536548614502
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.577735
+          - 41.307838
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'The mansion massing is right but the surfaces are over-regularised: identical red tile awnings
+          over nearly every south/east window, flat cream roof slabs, and lattice slabs read as applied pattern rather than
+          the photographed stucco mass with selective tile shed roofs, viga ends and vine lattices. The squash court-garage,
+          though correctly placed, is the weakest volume — from the render its south b'
+        judgeRounds: 2
+    footprintProblem: too-big
+  ac159899-2530-47b5-9feb-873e6f03ff7b:
+    gersId: ac159899-2530-47b5-9feb-873e6f03ff7b
+    nrhpRefs:
+    - '83004266'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id058
+    - gersId: ac159899-2530-47b5-9feb-873e6f03ff7b
+      version: 1
+    modelFile: 83004266/candidate.gltf
+    modelPath: models/wyoming/albany/83004266/candidate.gltf
+    bytes: 767722
+    sha256: 2a35a7ad032f72e4094b75af66022a527676b5ca07af551303487ec23c022944
+    web:
+    - ref: '83004266'
+      name: St. Paulus Kirche
+      city: Laramie
+      county: Albany
+      address: 602 Garfield
+      lon: -105.589488
+      lat: 41.30964878
+      gers: ac159899-2530-47b5-9feb-873e6f03ff7b
+      eave: 5.8
+      total: 16.2
+    anchor:
+      lon: -105.589488
+      lat: 41.30964878
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002573d135b8655ac041b96ddfa3a744408e76dcf0bb655ac088090f3fa4a74440051d0824bc655ac0b3c23e4ba1a74440b45bcb64b8655ac0b43808dfa0a744402573d135b8655ac041b96ddfa3a74440
+      bbox:
+      - -105.5896082
+      - 41.3095969
+      - -105.5893683
+      - 41.3096999
+    metadata:
+      nrhp:
+        ref: '83004266'
+        name: St. Paulus Kirche
+        resourceType: building
+        address: 602 Garfield
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1983-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58948996199996
+        - 41.30974599500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83004266.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83004266.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83004266
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id058
+        chosen:
+          gers: ac159899-2530-47b5-9feb-873e6f03ff7b
+          version: 1
+          score: 34.3
+          distM: 5.7
+          areaM2: 194.0
+          height: null
+          name: Saint Paul's United Church of Christ
+          sources: &id059
+          - OpenStreetMap
+          evidence: &id060
+          - dist 5.7m
+          centroid: &id061
+          - -105.5894877
+          - 41.3096487
+        topCandidates:
+        - gers: ac159899-2530-47b5-9feb-873e6f03ff7b
+          version: 1
+          score: 34.3
+          distM: 5.7
+          areaM2: 194.0
+          height: null
+          name: Saint Paul's United Church of Christ
+          sources: *id059
+          evidence: *id060
+          centroid: *id061
+        - gers: fd9d79ac-78b1-44b0-819e-f66a19a16cbc
+          version: 2
+          score: 21.7
+          distM: 18.3
+          areaM2: 131.7
+          height: 4.621890544891357
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.3m
+          centroid:
+          - -105.5892445
+          - 41.3096015
+        - gers: 1b73f034-7443-4a2c-a5fe-2edbb639dfeb
+          version: 2
+          score: 16.3
+          distM: 23.7
+          areaM2: 168.3
+          height: 4.191641807556152
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.7m
+          centroid:
+          - -105.5895454
+          - 41.3094893
+        - gers: 240f20e1-8657-4f04-8792-38e412f6e5fa
+          version: 2
+          score: 16.2
+          distM: 23.8
+          areaM2: 293.3
+          height: 3.435072660446167
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.8m
+          centroid:
+          - -105.589456
+          - 41.3100514
+        - gers: f90b02dd-3950-496f-bc06-eb1e409b02c6
+          version: 2
+          score: 11.4
+          distM: 28.6
+          areaM2: 173.3
+          height: 5.243415355682373
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.589208
+          - 41.310016
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: 'Fenestration fidelity: the visible nave side carries four lancets where Section 7 says three
+          evenly spaced per side, and several openings (addition pair, tower louvre/circular window) render as pinched triangles
+          rather than lancet/circular forms — the signature Gothic detail is the weakest part of an otherwise convincing massing.'
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  unmatched-84003622:
+    gersId: null
+    nrhpRefs:
+    - '84003622'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84003622'
+      name: St. Matthew's Cathedral Close
+      city: Laramie
+      county: Albany
+      address: 104 S. 4th St.
+      lon: -105.59297789337987
+      lat: 41.31234026181696
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84003622'
+        name: St. Matthew's Cathedral Close
+        resourceType: district
+        address: 104 S. 4th St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1984-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -105.59297789337987
+        - 41.31234026181696
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003622.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003622.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003622
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: f5d563b5-4486-4c72-96d9-35249e08aabd
+          version: 2
+          score: 84.8
+          distM: 1.0
+          areaM2: 667.3
+          height: 5.94053840637207
+          name: St. Matthew's Episcopal Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.0m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.63 'St. Matthew's Episcopal Church'
+          centroid:
+          - -105.5931433
+          - 41.312312
+        - gers: 41792593-8c99-453b-af8b-75edae618b62
+          version: 3
+          score: 37.7
+          distM: 32.3
+          areaM2: 230.5
+          height: 4.050809860229492
+          name: The Clothing Cottage
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5927789
+          - 41.3126613
+        - gers: 5ff28800-3b26-44cb-bf37-30b4d996431d
+          version: 3
+          score: 27.6
+          distM: 28.4
+          areaM2: 535.6
+          height: 5.777888774871826
+          name: Hunter Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.53 of footprint
+          centroid:
+          - -105.5924238
+          - 41.3124747
+        - gers: 845b261e-9ae8-4eca-affb-db235d97aee6
+          version: 1
+          score: 13.1
+          distM: 192.2
+          areaM2: 290.7
+          height: null
+          name: The Herb House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'The Herb House'
+          centroid:
+          - -105.5952631
+          - 41.3115336
+        - gers: 0a5fa546-bdf7-4552-8475-0b5a5f3a0fa7
+          version: 2
+          score: 0.0
+          distM: 279.7
+          areaM2: 773.5
+          height: 4.3385467529296875
+          name: Moose Lodge
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5934156
+          - 41.3096754
+      review: null
+  unmatched-85000411:
+    gersId: null
+    nrhpRefs:
+    - '85000411'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000411'
+      name: DOE Bridge over Laramie River
+      city: Bosler
+      county: Albany
+      address: Cty. Rd. CNA-740
+      lon: -105.65696203699997
+      lat: 41.59221441400007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000411'
+        name: DOE Bridge over Laramie River
+        resourceType: structure
+        address: Cty. Rd. CNA-740
+        city: Bosler
+        county: Albany
+        state: WYOMING
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -105.65696203699997
+        - 41.59221441400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000411.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000411.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000411
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  db202c27-9609-4046-9928-d4784f4bbe73:
+    gersId: db202c27-9609-4046-9928-d4784f4bbe73
+    nrhpRefs:
+    - '85003210'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85003210'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id062
+    - gersId: db202c27-9609-4046-9928-d4784f4bbe73
+      version: 1
+    modelFile: 85003210/candidate.gltf
+    modelPath: models/wyoming/albany/85003210/candidate.gltf
+    bytes: 1198666
+    sha256: a17128850b83aa69d65520a12ca6ce129821ddead30b79a07e0b3d0eb266d9a5
+    web:
+    - ref: '85003210'
+      name: Woods Landing Dance Hall
+      city: Woods Landing
+      county: Albany
+      address: 2731 WY 230
+      lon: -106.01269876
+      lat: 41.11043661
+      gers: db202c27-9609-4046-9928-d4784f4bbe73
+      eave: 3.5
+      total: 6.4
+    anchor:
+      lon: -106.01269876
+      lat: 41.11043661
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000c55cad6ed0805ac0cae1934e248e44403b42bc64d2805ac0a667d542248e4440ac87d459d2805ac0de167662208e444013faf433d0805ac02b10e26f208e44408a5b0531d0805ac04f1a0f5b1f8e444049d16f04ce805ac09d137b681f8e444097cadb11ce805ac07c163a65248e444007978e39cf805ac0d619845e248e444090357e3ccf805ac0ab0a687d258e4440185b0872d0805ac0704edb75258e4440c55cad6ed0805ac0cae1934e248e4440
+      bbox:
+      - -106.0128414
+      - 41.1103319
+      - -106.0125743
+      - 41.1105191
+    metadata:
+      nrhp:
+        ref: '85003210'
+        name: Woods Landing Dance Hall
+        resourceType: building
+        address: 2731 WY 230
+        city: Woods Landing
+        county: Albany
+        state: WYOMING
+        certDate: 1985-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.01278360599997
+        - 41.11033719100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003210.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003210.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003210
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id062
+        chosen:
+          gers: db202c27-9609-4046-9928-d4784f4bbe73
+          version: 1
+          score: 62.0
+          distM: 3.0
+          areaM2: 356.7
+          height: null
+          name: Woods Landing Dance Hall
+          sources: &id063
+          - OpenStreetMap
+          evidence: &id064
+          - dist 3.0m
+          - name-sim 1.00 'Woods Landing Dance Hall'
+          centroid: &id065
+          - -106.0126988
+          - 41.1104208
+        topCandidates:
+        - gers: db202c27-9609-4046-9928-d4784f4bbe73
+          version: 1
+          score: 62.0
+          distM: 3.0
+          areaM2: 356.7
+          height: null
+          name: Woods Landing Dance Hall
+          sources: *id063
+          evidence: *id064
+          centroid: *id065
+        - gers: c001d663-8187-4d1a-8778-ea010a147cfd
+          version: 1
+          score: 1.2
+          distM: 38.8
+          areaM2: 120.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0122099
+          - 41.1104426
+        - gers: f1071a4e-1e5c-4411-b82c-54febdcbc367
+          version: 4
+          score: 0.0
+          distM: 299.1
+          areaM2: 118.2
+          height: 3.0290474891662598
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.0112347
+          - 41.1078446
+        - gers: b84881c4-5f00-488b-9e3d-7b3808086936
+          version: 1
+          score: 0.0
+          distM: 282.6
+          areaM2: 129.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0112091
+          - 41.1080105
+        - gers: 8d6308d9-5d1e-4ef0-9700-c30fd608d65e
+          version: 1
+          score: 0.0
+          distM: 249.2
+          areaM2: 269.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0111379
+          - 41.10834
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: The defining front elevation — porch covering 3/4 of the front on log columns with balustrade,
+          clipped entry gablet, off-centre massive door and double 6/6 window bays — is not legible in the model render, while
+          the pale rear kitchen/storage block and pinched triangular openings dominate. The building reads as a generic log
+          hall with an annex rather than the documented dance hall front.
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  unmatched-85003211:
+    gersId: null
+    nrhpRefs:
+    - '85003211'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'held-unmatched: Bath Ranch, no candidates; extract check found no building within 300m of NRHP point, nearest
+      unnamed ~418m/~427m neither assignable to 1875 stone house/barn complex (footprint missing)'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85003211'
+      name: Bath Ranch
+      city: Laramie
+      county: Albany
+      address: Herrick Lane Rd.
+      lon: -105.82650746499996
+      lat: 41.40430659200007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85003211'
+        name: Bath Ranch
+        resourceType: building
+        address: Herrick Lane Rd.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1985-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.82650746499996
+        - 41.40430659200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003211.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003211.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003211
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-86001015:
+    gersId: null
+    nrhpRefs:
+    - '86001015'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001015'
+      name: Bath Row
+      city: Laramie
+      county: Albany
+      address: 155, 157, and 159 N. Sixth St. and 611 University Ave.
+      lon: -105.58920450972293
+      lat: 41.31301462156972
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001015'
+        name: Bath Row
+        resourceType: district
+        address: 155, 157, and 159 N. Sixth St. and 611 University Ave.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1986-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -105.58920450972293
+        - 41.31301462156972
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001015.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001015.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001015
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 09b4f650-ec0b-4926-8fa9-5f2315226a97
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 198.7
+          height: 4.271049499511719
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.589166
+          - 41.3130105
+        - gers: 6fe82f4a-2066-4647-bddc-fac2a9a13c41
+          version: 1
+          score: 61.0
+          distM: 9.0
+          areaM2: 68.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.58919
+          - 41.3129069
+        - gers: 2c9e70c4-2e35-46ee-b02b-74f4c142e318
+          version: 2
+          score: 59.4
+          distM: 10.6
+          areaM2: 93.9
+          height: 3.960109233856201
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5891472
+          - 41.3131356
+        - gers: e205322e-a87d-4461-8960-17a85ae0246e
+          version: 2
+          score: 53.6
+          distM: 15.5
+          areaM2: 144.2
+          height: 5.0456223487854
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.5m
+          - polygon-overlap 0.97 of footprint
+          centroid:
+          - -105.5891887
+          - 41.3128277
+        - gers: 8c3d924f-a24c-411f-b06f-f7bfbfc7f479
+          version: 1
+          score: 50.6
+          distM: 19.4
+          areaM2: 91.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5891758
+          - 41.3132191
+      review: null
+  unmatched-86001027:
+    gersId: null
+    nrhpRefs:
+    - '86001027'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001027'
+      name: Dale Creek Crossing (48AB145)
+      city: Ames Monument
+      county: Albany
+      address: 4 mi. W of Sherman
+      lon: -105.45532733374537
+      lat: 41.10428149395667
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001027'
+        name: Dale Creek Crossing (48AB145)
+        resourceType: site
+        address: 4 mi. W of Sherman
+        city: Ames Monument
+        county: Albany
+        state: WYOMING
+        certDate: 1986-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -105.45532733374537
+        - 41.10428149395667
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001027.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001027.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001027
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        footprints: []
+        chosen: null
+        topCandidates: []
+      review: null
+  14c668f8-9c03-43a7-9730-00d0335905ff:
+    gersId: 14c668f8-9c03-43a7-9730-00d0335905ff
+    nrhpRefs:
+    - '86001398'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; complex-partial:
+      barn only of 3 contributing buildings'
+    heldRefs:
+    - '86001398'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id066
+    - gersId: 14c668f8-9c03-43a7-9730-00d0335905ff
+      version: 4
+    modelFile: 86001398/candidate.gltf
+    modelPath: models/wyoming/albany/86001398/candidate.gltf
+    bytes: 614880
+    sha256: 8f0e1ddac6e8459ef499b0f7130b68846d75e22fb700ca06dbc175c3ed1ca748
+    web:
+    - ref: '86001398'
+      name: Barn at Oxford Horse Ranch
+      city: Laramie
+      county: Albany
+      address: 868 US 287
+      lon: -105.59269
+      lat: 41.1880192
+      gers: 14c668f8-9c03-43a7-9730-00d0335905ff
+      eave: 4.6
+      total: 11.05
+    anchor:
+      lon: -105.59269
+      lat: 41.1880192
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000de8e705af0655ac0baa46abb099844409373620fed655ac0483140a20998444069c6a2e9ec655ac0e8dd585018984440b5e1b034f0655ac088d51f6118984440de8e705af0655ac0baa46abb09984440
+      bbox:
+      - -105.592795
+      - 41.187794
+      - -105.592585
+      - 41.188244
+    metadata:
+      nrhp:
+        ref: '86001398'
+        name: Barn at Oxford Horse Ranch
+        resourceType: building
+        address: 868 US 287
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1986-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -105.59259745209141
+        - 41.18825807934748
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001398.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001398.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001398
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; complex-partial: barn only of 3 contributing buildings'
+        footprints: *id066
+        chosen:
+          gers: 14c668f8-9c03-43a7-9730-00d0335905ff
+          version: 4
+          score: 39.4
+          distM: 1.8
+          areaM2: 837.7
+          height: 3.1795318126678467
+          name: null
+          sources: &id067
+          - Microsoft ML Buildings
+          evidence: &id068
+          - dist 1.8m
+          - polygon-overlap 0.04 of footprint
+          centroid: &id069
+          - -105.59269
+          - 41.1880192
+        topCandidates:
+        - gers: 14c668f8-9c03-43a7-9730-00d0335905ff
+          version: 4
+          score: 39.4
+          distM: 1.8
+          areaM2: 837.7
+          height: 3.1795318126678467
+          name: null
+          sources: *id067
+          evidence: *id068
+          centroid: *id069
+        - gers: dc18a9e3-c0aa-4d09-99dc-12c188501785
+          version: 4
+          score: 39.3
+          distM: 6.4
+          areaM2: 272.3
+          height: 4.518887042999268
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.4m
+          - polygon-overlap 0.19 of footprint
+          centroid:
+          - -105.5924599
+          - 41.1883977
+        - gers: 2d419e5c-8b63-4d71-845d-3d0cbb3a9dd9
+          version: 4
+          score: 0.0
+          distM: 279.5
+          areaM2: 570.2
+          height: 4.875862121582031
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5936218
+          - 41.1856643
+        - gers: a7e5fbf1-2677-4a17-ad35-5e4e09ec0fa9
+          version: 4
+          score: 0.0
+          distM: 117.1
+          areaM2: 73.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5924213
+          - 41.187175
+        - gers: 3f040085-994f-4334-a3af-71637a289252
+          version: 4
+          score: 0.0
+          distM: 97.7
+          areaM2: 89.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.592346
+          - 41.1873615
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'The identity features are present but token-sized and the surfaces merge: dormers and ridge cupolas
+          render as small bumps rather than the legible gabled dormers/cupolas of the photos, the square loft doors read as
+          small high windows (not larger square plank doors), and walls and cedar roof are one flat brown with no horizontal
+          squared-log coursing, so the nine-bay log construction that defines the'
+        judgeRounds: 2
+    footprintProblem: one-of-several
+  646104a3-4dee-4dba-b0a1-0c891ef589ed:
+    gersId: 646104a3-4dee-4dba-b0a1-0c891ef589ed
+    nrhpRefs:
+    - '86001468'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; lodge only of
+      ranch complex; identity by L-plan fit, provisional
+    heldRefs:
+    - '86001468'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id070
+    - gersId: 646104a3-4dee-4dba-b0a1-0c891ef589ed
+      version: 5
+    modelFile: 86001468/candidate.gltf
+    modelPath: models/wyoming/albany/86001468/candidate.gltf
+    bytes: 503077
+    sha256: 5b6f45a6e5d2cf73bc5fe22b463233ff5fe3231cb1b182cba1a7d0ac9d9be4e1
+    web:
+    - ref: '86001468'
+      name: Vee Bar Ranch Lodge
+      city: Laramie
+      county: Albany
+      address: 2087 WY 130
+      lon: -106.0121386
+      lat: 41.2972882
+      gers: 646104a3-4dee-4dba-b0a1-0c891ef589ed
+      eave: 6.4
+      total: 10.0
+    anchor:
+      lon: -106.0121386
+      lat: 41.2972882
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000dbe5b6d8c8805ac0b3b3e89d0aa6444048f0d0c1c4805ac084d3275e0aa644402a7b01acc4805ac0a64176830da64440d6b8ed31c7805ac0f96de3aa0da644407682a21ec7805ac0f8054f7c10a644405e3a9cafc8805ac06979799510a64440dbe5b6d8c8805ac0b3b3e89d0aa64440
+      bbox:
+      - -106.0122587
+      - 41.2971914
+      - -106.0120039
+      - 41.2973811
+    metadata:
+      nrhp:
+        ref: '86001468'
+        name: Vee Bar Ranch Lodge
+        resourceType: building
+        address: 2087 WY 130
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1986-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -106.01213531890406
+        - 41.29688835449802
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001468.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001468.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001468
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; lodge only of ranch complex; identity by L-plan fit, provisional
+        footprints: *id070
+        chosen:
+          gers: 646104a3-4dee-4dba-b0a1-0c891ef589ed
+          version: 5
+          score: 15.5
+          distM: 34.0
+          areaM2: 299.8
+          height: 3.078202724456787
+          name: null
+          sources: &id071
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id072
+          - polygon-overlap 0.32 of footprint
+          centroid: &id073
+          - -106.0121497
+          - 41.2972671
+        topCandidates:
+        - gers: 646104a3-4dee-4dba-b0a1-0c891ef589ed
+          version: 5
+          score: 15.5
+          distM: 34.0
+          areaM2: 299.8
+          height: 3.078202724456787
+          name: null
+          sources: *id071
+          evidence: *id072
+          centroid: *id073
+        - gers: 30716ac1-df7f-416a-b7d1-49134f7cb3d5
+          version: 5
+          score: 0.0
+          distM: 168.5
+          areaM2: 399.8
+          height: 4.376242637634277
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.0142768
+          - 41.2965953
+        - gers: 1bc71bd7-37a0-4286-a1d3-25bf28b8c209
+          version: 5
+          score: 0.0
+          distM: 134.4
+          areaM2: 539.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0139498
+          - 41.2968981
+        - gers: 3005ac5d-eb92-4818-97be-71e2a1c1a9e1
+          version: 1
+          score: 0.0
+          distM: 258.3
+          areaM2: 158.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0153159
+          - 41.2968883
+        - gers: 2ea50f0d-160e-4890-a182-6234995d8312
+          version: 1
+          score: 0.0
+          distM: 246.5
+          areaM2: 110.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0151597
+          - 41.2969359
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'Footprint/identity geometry: the L-plan that is the sole basis for identifying this footprint
+          is not actually filled — the NW back addition is modelled shallower than the outline protrusion and the north shed-porch
+          strip is a low invented-looking slab, so the model does not occupy the L outline it claims. Within the model, the
+          hipped porch roof renders as a flat oversailing slab, the west brick ch'
+        judgeRounds: 2
+    footprintProblem: one-of-several
+  6b1d12fe-9c07-46f9-b3f4-450ee8812973:
+    gersId: 6b1d12fe-9c07-46f9-b3f4-450ee8812973
+    nrhpRefs:
+    - '86001536'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id074
+    - gersId: 6b1d12fe-9c07-46f9-b3f4-450ee8812973
+      version: 2
+    modelFile: 86001536/candidate.gltf
+    modelPath: models/wyoming/albany/86001536/candidate.gltf
+    bytes: 1711725
+    sha256: 8e203ec93ee3c521379b2bfd9716c1369b511e778fb42997a0aac688c3d79a53
+    web:
+    - ref: '86001536'
+      name: Old Main
+      city: Laramie
+      county: Albany
+      address: University of Wyoming campus, Ninth St. and Ivinson Ave.
+      lon: -105.5839718
+      lat: 41.3123322
+      gers: 6b1d12fe-9c07-46f9-b3f4-450ee8812973
+      eave: 13.5
+      total: 19.2
+    anchor:
+      lon: -105.5839718
+      lat: 41.3123322
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000025000000227024d060655ac01d55f25602a8444087ab5ed960655ac02346747401a844403468e89f60655ac0d694bfd600a844408dc756e160655ac0ad5dc94400a84440bd62fcea60655ac0715fbd40ffa7444081ee265360655ac0b9252834ffa744406fc8505f60655ac0a84aa5e9fda7444022b53f0661655ac0f54311f7fda74440638dc41561655ac0c092ab58fca744400a2bba9a61655ac04f4d9363fca74440aa2281ab61655ac05c2f979efaa7444063a4cd2761655ac0cd74af93faa74440a57c523761655ac0c847e6ecf8a74440a5c409a760655ac0a4cd27e1f8a7444075406daf60655ac02e41a1f9f7a74440f247ac2061655ac0283cb203f8a74440da05de2461655ac0e7f0ff99f7a74440e654d74661655ac03aef5a9df7a744408d518d4d61655ac0a54929e8f6a744402eed2f1661655ac0b23f9afbf5a7444057c8016061655ac0a01c6041f5a74440bc033c6961655ac0124e0b5ef4a74440be26b5615e655ac012f2e615f4a74440d04c8b555e655ac0e2dddb3ef5a74440d0f0660d5e655ac03be12538f5a74440f4531c075e655ac0ca5356d3f5a74440ffe7305f5e655ac09acfb9dbf5a7444059eb7a585e655ac0763b5684f6a74440b83b6bb75d655ac0ffc23c75f6a744408fa5b4a35d655ac05117844df8a74440c4e9245b5d655ac0ab1ace46f8a744409b255c235d655ac07237e38ffda74440895baa775d655ac0aef36f97fda74440ee68d25c5d655ac01870e01f00a84440596144ec5d655ac065694c2d00a84440656b22d85d655ac0b2b8a40f02a84440227024d060655ac01d55f25602a84440
+      bbox:
+      - -105.5840863
+      - 41.3121364
+      - -105.5838097
+      - 41.3125714
+    metadata:
+      nrhp:
+        ref: '86001536'
+        name: Old Main
+        resourceType: building
+        address: University of Wyoming campus, Ninth St. and Ivinson Ave.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1986-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58437990756019
+        - 41.31195641044379
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001536.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001536.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001536
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id074
+        chosen:
+          gers: 6b1d12fe-9c07-46f9-b3f4-450ee8812973
+          version: 2
+          score: 61.7
+          distM: 33.3
+          areaM2: 839.3
+          height: 13.433710098266602
+          name: Old Main
+          sources: &id075
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id076
+          - polygon-overlap 1.00 of footprint
+          - name-sim 1.00 'Old Main'
+          centroid: &id077
+          - -105.5839432
+          - 41.3123523
+        topCandidates:
+        - gers: 6b1d12fe-9c07-46f9-b3f4-450ee8812973
+          version: 2
+          score: 61.7
+          distM: 33.3
+          areaM2: 839.3
+          height: 13.433710098266602
+          name: Old Main
+          sources: *id075
+          evidence: *id076
+          centroid: *id077
+        - gers: 01c9d0f5-fd01-4324-8540-b111be1c3204
+          version: 2
+          score: 12.3
+          distM: 73.0
+          areaM2: 432.0
+          height: 3.834401845932007
+          name: Williams Conservatory
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.41 of footprint
+          centroid:
+          - -105.5847816
+          - 41.3126502
+        - gers: 7ad1e71c-4383-4b99-bcef-3fb1ebf193dd
+          version: 1
+          score: 0.0
+          distM: 287.3
+          areaM2: 557.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.5840222
+          - 41.309126
+        - gers: 4aba29e0-fa61-468e-af3f-715bf544bc26
+          version: 2
+          score: 0.0
+          distM: 283.5
+          areaM2: 539.2
+          height: 4.982267379760742
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5843638
+          - 41.3091506
+        - gers: 322637b4-4025-40b8-b88c-c96c5624f0cb
+          version: 2
+          score: 0.0
+          distM: 297.7
+          areaM2: 128.4
+          height: 6.256068706512451
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.5835575
+          - 41.30928
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: 'Roof and stonework do not carry the building: every block gets the same low hip roof, so the
+          documented mansard over the main block with intersecting hips over hyphens/wings reads as one shallow hip lid, pinnacled
+          gables/dormers are token cones and small dormers, and the rock-faced coursed sandstone is flat uniform tan with
+          thin trim bands — the bracketed cornice, watertable, quoins and dressed-st'
+        judgeRounds: 2
+    footprintProblem: none
+  e24d89bb-ceba-437d-9aba-0946c177911e:
+    gersId: e24d89bb-ceba-437d-9aba-0946c177911e
+    nrhpRefs:
+    - '88002532'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id078
+    - gersId: e24d89bb-ceba-437d-9aba-0946c177911e
+      version: 1
+    modelFile: 88002532/candidate.gltf
+    modelPath: models/wyoming/albany/88002532/candidate.gltf
+    bytes: 761816
+    sha256: 8e212889378bcbeb91d80968ab9708407e8e97237615d9e30f4b895a72ad5a7b
+    web:
+    - ref: '88002532'
+      name: First National Bank of Rock River
+      city: Rock River
+      county: Albany
+      address: 131 Ave. C
+      lon: -105.97861835
+      lat: 41.74345625
+      gers: e24d89bb-ceba-437d-9aba-0946c177911e
+      eave: 4.9
+      total: 6.0
+    anchor:
+      lon: -105.97861835
+      lat: 41.74345625
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004e2be0f9a07e5ac094bda59c2fdf44400cd759e3a27e5ac0e25aed612fdf44407d7b325aa27e5ac065c0fe9023df44401f060484a07e5ac0a0aa9dbc23df44404e2be0f9a07e5ac094bda59c2fdf4440
+      bbox:
+      - -105.9786919
+      - 41.7432729
+      - -105.9785471
+      - 41.7436405
+    metadata:
+      nrhp:
+        ref: '88002532'
+        name: First National Bank of Rock River
+        resourceType: building
+        address: 131 Ave. C
+        city: Rock River
+        county: Albany
+        state: WYOMING
+        certDate: 1988-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.97864308399994
+        - 41.74331377300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002532.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002532.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002532
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id078
+        chosen:
+          gers: e24d89bb-ceba-437d-9aba-0946c177911e
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 383.6
+          height: null
+          name: First National Bank of Rock River
+          sources: &id079
+          - OpenStreetMap
+          evidence: &id080
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'First National Bank of Rock River'
+          centroid: &id081
+          - -105.9786184
+          - 41.7434575
+        topCandidates:
+        - gers: e24d89bb-ceba-437d-9aba-0946c177911e
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 383.6
+          height: null
+          name: First National Bank of Rock River
+          sources: *id079
+          evidence: *id080
+          centroid: *id081
+        - gers: 8b4a42f4-1b9f-4e63-8003-67e2cbfc4bbb
+          version: 3
+          score: 11.8
+          distM: 28.2
+          areaM2: 124.2
+          height: 3.0742218494415283
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.979037
+          - 41.743378
+        - gers: 40439cdf-ac7a-48f2-88dd-74c7bd2cc873
+          version: 3
+          score: 6.0
+          distM: 34.0
+          areaM2: 193.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.9788471
+          - 41.7429345
+        - gers: b6e0227a-6745-4c9c-86a5-d603c5bb8c6a
+          version: 3
+          score: 0.7
+          distM: 39.3
+          areaM2: 167.8
+          height: 5.102608680725098
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.978705
+          - 41.7437425
+        - gers: 8a76a290-89f6-4721-8f41-e95b3ec72cb8
+          version: 3
+          score: 0.0
+          distM: 293.0
+          areaM2: 125.6
+          height: 3.26031756401062
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.978375
+          - 41.740617
+      review:
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: 'The identity facade is present but muted at render scale: the inscription is a blank band (no
+          lettering), egg-and-dart/dentils are absent, the entry pediment and columns read small against the photo''s large
+          concrete columns and pediment, and the east overhead garage door renders as a dark multi-pane window grid rather
+          than a panelled metal door. Walls, cornice, pilasters and the intact east brick '
+        judgeRounds: 2
+    footprintProblem: too-big
+  unmatched-88002541:
+    gersId: null
+    nrhpRefs:
+    - '88002541'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88002541'
+      name: Laramie Downtown Historic District
+      city: Laramie
+      county: Albany
+      address: Roughly bounded by University Ave., 6th St., Grand Ave., 3rd St., Garfield Ave., and 1st Ave.
+      lon: -105.59518040599994
+      lat: 41.31154970800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88002541'
+        name: Laramie Downtown Historic District
+        resourceType: district
+        address: Roughly bounded by University Ave., 6th St., Grand Ave., 3rd St., Garfield Ave., and 1st Ave.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1988-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 56
+        point:
+        - -105.59518040599994
+        - 41.31154970800003
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002541.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002541.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002541
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 845b261e-9ae8-4eca-affb-db235d97aee6
+          version: 1
+          score: 120.0
+          distM: 0.0
+          areaM2: 290.7
+          height: null
+          name: The Herb House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5952631
+          - 41.3115336
+        - gers: 85a6f159-92bf-402a-95e8-9bdf59ea6f50
+          version: 1
+          score: 68.8
+          distM: 1.2
+          areaM2: 308.6
+          height: null
+          name: Atmosphere Mountainworks
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 1.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5952565
+          - 41.3116003
+        - gers: bc52ea2c-4cf9-4dc2-8e95-997fd4435827
+          version: 1
+          score: 64.0
+          distM: 6.0
+          areaM2: 308.7
+          height: null
+          name: Earth, Wind & Fire Gallery
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5952722
+          - 41.3114671
+        - gers: 12061438-ad16-4864-bcc0-8630bbf5b7ae
+          version: 1
+          score: 61.1
+          distM: 8.9
+          areaM2: 876.9
+          height: null
+          name: The Curiosity Shoppe
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5952421
+          - 41.3117317
+        - gers: 731e5f9f-3c29-4876-8d72-77723fa41ba3
+          version: 2
+          score: 56.3
+          distM: 13.7
+          areaM2: 246.0
+          height: null
+          name: Arcade Laradise
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.5952433
+          - 41.3113974
+      review: null
+  e0e0a7bf-22f2-439c-b237-09cddbd2e027:
+    gersId: e0e0a7bf-22f2-439c-b237-09cddbd2e027
+    nrhpRefs:
+    - '89001068'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89001068'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id082
+    - gersId: e0e0a7bf-22f2-439c-b237-09cddbd2e027
+      version: 1
+    modelFile: 89001068/candidate.gltf
+    modelPath: models/wyoming/albany/89001068/candidate.gltf
+    bytes: 284945
+    sha256: 018377ccf695ac5ec572f31ab7579b945c72dd732280d4a9c557dfd3d26a996a
+    web:
+    - ref: '89001068'
+      name: Brooklyn Lodge
+      city: Centennial
+      county: Albany
+      address: WY 130, 7.5 mi. W of Centennial
+      lon: -106.23341828
+      lat: 41.35557302
+      gers: e0e0a7bf-22f2-439c-b237-09cddbd2e027
+      eave: 2.9
+      total: 5.3
+    anchor:
+      lon: -106.23341828
+      lat: 41.35557302
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000009270c6d5ed8e5ac0c9e369f981ad44404b6540aced8e5ac09867caf385ad4440979af342f08e5ac00909073186ad4440c735994cf08e5ac057c0f34185ad44407eae111cf28e5ac0fdeabb6c85ad4440a844c82ff28e5ac0e01f008283ad444025975a4af18e5ac0586a076d83ad444031e6536cf18e5ac0ee073c3080ad44408b4bfa20f08e5ac06b57321180ad44406dd62a0bf08e5ac0d5496c2d82ad44409270c6d5ed8e5ac0c9e369f981ad4440
+      bbox:
+      - -106.2335319
+      - 41.3554708
+      - -106.2332564
+      - 41.3556577
+    metadata:
+      nrhp:
+        ref: '89001068'
+        name: Brooklyn Lodge
+        resourceType: building
+        address: WY 130, 7.5 mi. W of Centennial
+        city: Centennial
+        county: Albany
+        state: WYOMING
+        certDate: 1989-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.23319658099996
+        - 41.35589835900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001068.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001068.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001068
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id082
+        chosen:
+          gers: e0e0a7bf-22f2-439c-b237-09cddbd2e027
+          version: 1
+          score: 33.2
+          distM: 28.0
+          areaM2: 304.4
+          height: null
+          name: Brooklyn Lake Lodge
+          sources: &id083
+          - OpenStreetMap
+          evidence: &id084
+          - name-sim 0.85 'Brooklyn Lake Lodge'
+          centroid: &id085
+          - -106.2333894
+          - 41.3555791
+        topCandidates:
+        - gers: e0e0a7bf-22f2-439c-b237-09cddbd2e027
+          version: 1
+          score: 33.2
+          distM: 28.0
+          areaM2: 304.4
+          height: null
+          name: Brooklyn Lake Lodge
+          sources: *id083
+          evidence: *id084
+          centroid: *id085
+        - gers: ddeec8ac-1467-41ce-81c7-a250409d0322
+          version: 1
+          score: 0.0
+          distM: 250.0
+          areaM2: 63.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.2319496
+          - 41.3537951
+        - gers: 9c917b82-9927-4256-87cb-18f12897633f
+          version: 1
+          score: 0.0
+          distM: 258.8
+          areaM2: 103.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.231369
+          - 41.3539286
+        - gers: 7b9f13b5-e0e5-4063-a06e-d0a2a129d185
+          version: 1
+          score: 0.0
+          distM: 221.1
+          areaM2: 135.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.2322122
+          - 41.3539997
+        - gers: 84fbeecf-6e21-4445-864c-6d58ded75e05
+          version: 1
+          score: 0.0
+          distM: 58.5
+          areaM2: 78.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.2336943
+          - 41.3554742
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 'Scale and roof dominance: because the model follows the oversize outline, the wings — dining
+          especially — are far longer than the documented 40 ft, and the cross-gable roofs render as two huge dark slabs that
+          swallow the porch shed roofs and the sliding windows beneath them. The porch windows read mainly as pale horizontal
+          shutter slabs, and both native-stone chimneys are plain light rectangular s'
+        judgeRounds: 2
+    footprintProblem: too-big
+  32bcaa72-bc7f-4fab-b110-7c88a2da2775:
+    gersId: 32bcaa72-bc7f-4fab-b110-7c88a2da2775
+    nrhpRefs:
+    - '91000996'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '91000996'
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: &id086
+    - gersId: 32bcaa72-bc7f-4fab-b110-7c88a2da2775
+      version: 1
+    modelFile: 91000996/candidate.gltf
+    modelPath: models/wyoming/albany/91000996/candidate.gltf
+    bytes: 446639
+    sha256: cdfb9601a86838edf56f9a1fdb7898995df4552f18890f8345ee9a23e6cb1543
+    web:
+    - ref: '91000996'
+      name: Goodale, William, House
+      city: Laramie
+      county: Albany
+      address: 214 S. Fourteenth St.
+      lon: -105.58024882
+      lat: 41.31046757
+      gers: 32bcaa72-bc7f-4fab-b110-7c88a2da2775
+      eave: 5.6
+      total: 10.2
+    anchor:
+      lon: -105.58024882
+      lat: 41.31046757
+      method: footprint-ring-vertex-mean (sculpt origin, never NRHP point)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000001310937021655ac04712ceb8baa74440e301c00c21655ac037fe4465c3a744402fc4454923655ac054a1269fc3a744409a779ca223655ac0ed7e15e0bba744400c78996123655ac0db4136dabba74440be95366623655ac02fb65a71bba744408f9e6c1423655ac05f3af768bba74440a1db4b1a23655ac083fc6ce4baa744401310937021655ac04712ceb8baa74440
+      bbox:
+      - -105.5803
+      - 41.3103858
+      - -105.5801422
+      - 41.3106574
+    metadata:
+      nrhp:
+        ref: '91000996'
+        name: Goodale, William, House
+        resourceType: building
+        address: 214 S. Fourteenth St.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1991-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.58041588499998
+        - 41.31033268700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000996.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000996.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000996
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        footprints: *id086
+        chosen:
+          gers: 32bcaa72-bc7f-4fab-b110-7c88a2da2775
+          version: 1
+          score: 26.3
+          distM: 13.7
+          areaM2: 330.3
+          height: null
+          name: null
+          sources: &id087
+          - OpenStreetMap
+          evidence: &id088
+          - dist 13.7m
+          centroid: &id089
+          - -105.580221
+          - 41.3105241
+        topCandidates:
+        - gers: 32bcaa72-bc7f-4fab-b110-7c88a2da2775
+          version: 1
+          score: 26.3
+          distM: 13.7
+          areaM2: 330.3
+          height: null
+          name: null
+          sources: *id087
+          evidence: *id088
+          centroid: *id089
+        - gers: d593540d-a93a-4702-9185-64e11a0fd063
+          version: 2
+          score: 13.7
+          distM: 26.3
+          areaM2: 736.5
+          height: 3.725729465484619
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.579859
+          - 41.3104675
+        - gers: 8524e148-51a2-427a-a55c-f02ab0a93416
+          version: 2
+          score: 13.6
+          distM: 171.3
+          areaM2: 311.8
+          height: 6.322074890136719
+          name: Cooper House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Cooper House'
+          centroid:
+          - -105.5782195
+          - 41.3104597
+        - gers: 48763828-60c1-41fd-bb0a-a8e1520a3477
+          version: 2
+          score: 13.6
+          distM: 71.9
+          areaM2: 290.2
+          height: 4.475199222564697
+          name: Alumni House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Alumni House'
+          centroid:
+          - -105.5794911
+          - 41.3104694
+        - gers: 4f4fb37e-7fdb-4984-b316-c926156c385a
+          version: 1
+          score: 13.1
+          distM: 178.5
+          areaM2: 126.9
+          height: null
+          name: Cooper Carriage House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'Cooper Carriage House'
+          centroid:
+          - -105.5782992
+          - 41.3108415
+      review:
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'The facade identity details are schematic in the wrong material: half-timbering renders as black
+          stick crosses on the gables, not red clay brick geometric patterning infilled with sandstone; the entry porch is
+          a red shed slab over a single dark arch, not a stone porch under the main roof slope with three round-arch openings;
+          and one huge main roof slope dominates the render while the east cross-ga'
+        judgeRounds: 2
+    footprintProblem: wrong-shape
+  unmatched-92000122:
+    gersId: null
+    nrhpRefs:
+    - '92000122'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000122'
+      name: Richardson's Overland Trail Ranch
+      city: Laramie
+      county: Albany
+      address: 111 Hart Rd.
+      lon: -105.70229555258054
+      lat: 41.24137962988288
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000122'
+        name: Richardson's Overland Trail Ranch
+        resourceType: district
+        address: 111 Hart Rd.
+        city: Laramie
+        county: Albany
+        state: WYOMING
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -105.70229555258054
+        - 41.24137962988288
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000122.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000122.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000122
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 8c5129b1-9dbc-475d-b1ef-b4c19a79fd96
+          version: 2
+          score: 30.0
+          distM: 111.4
+          areaM2: 75.3
+          height: 3.0851633548736572
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.7025142
+          - 41.2403335
+        - gers: 64fd69d5-4063-4da3-b1d9-4b395498d615
+          version: 4
+          score: 30.0
+          distM: 112.0
+          areaM2: 305.1
+          height: 3.811002254486084
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.7029688
+          - 41.2403509
+        - gers: e3374ec2-6d11-4a49-a226-7d28d1998980
+          version: 1
+          score: 30.0
+          distM: 118.3
+          areaM2: 29.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.7031377
+          - 41.2404888
+        - gers: ad9b9edc-e1af-41e4-93c2-c66cc562dce4
+          version: 2
+          score: 30.0
+          distM: 88.2
+          areaM2: 127.9
+          height: 3.7778494358062744
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.7024972
+          - 41.2405394
+        - gers: cdfcaf7a-9ce9-4765-b3b6-47e125487d33
+          version: 1
+          score: 30.0
+          distM: 96.2
+          areaM2: 129.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -105.7030851
+          - 41.2406362
+      review: null
+  unmatched-94000273:
+    gersId: null
+    nrhpRefs:
+    - '94000273'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000273'
+      name: Centennial Work Center
+      city: Centennial
+      county: Albany
+      address: Off WY 130 NW of Centennial, Medicine Bow NF
+      lon: -106.15738914399998
+      lat: 41.30777520100003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000273'
+        name: Centennial Work Center
+        resourceType: district
+        address: Off WY 130 NW of Centennial, Medicine Bow NF
+        city: Centennial
+        county: Albany
+        state: WYOMING
+        certDate: 1994-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -106.15738914399998
+        - 41.30777520100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000273.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000273.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000273
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 0a8c6aae-36f4-4420-b165-7cd2e762656e
+          version: 2
+          score: 37.2
+          distM: 27.8
+          areaM2: 169.2
+          height: 4.160422325134277
+          name: Centennial Work Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Centennial Work Center'
+          centroid:
+          - -106.1572136
+          - 41.3074605
+        - gers: a22188d1-d491-433e-ba66-120b980ec7ba
+          version: 2
+          score: 25.0
+          distM: 68.7
+          areaM2: 119.2
+          height: 3.0612878799438477
+          name: Centennial Work Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Centennial Work Center'
+          centroid:
+          - -106.1565689
+          - 41.3075151
+        - gers: 57baa899-e860-4553-8427-72cb98325da1
+          version: 2
+          score: 25.0
+          distM: 73.8
+          areaM2: 164.3
+          height: 3.1533403396606445
+          name: Centennial Work Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Centennial Work Center'
+          centroid:
+          - -106.1564088
+          - 41.3078512
+        - gers: 6af5337c-23d7-42d0-ac0b-2d9a10b241af
+          version: 4
+          score: 0.0
+          distM: 238.0
+          areaM2: 33.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.1553144
+          - 41.3062733
+        - gers: 2b2b0e6e-955b-460e-8fd7-eb00d104485a
+          version: 4
+          score: 0.0
+          distM: 195.0
+          areaM2: 23.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.156112
+          - 41.30628
+      review: null
+  unmatched-94000275:
+    gersId: null
+    nrhpRefs:
+    - '94000275'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Albany
+    countySlug: albany
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000275'
+      name: Keystone Work Center
+      city: Albany
+      county: Albany
+      address: W of Albany, Medicine Bow NF
+      lon: -106.24927282036025
+      lat: 41.16917809826844
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000275'
+        name: Keystone Work Center
+        resourceType: district
+        address: W of Albany, Medicine Bow NF
+        city: Albany
+        county: Albany
+        state: WYOMING
+        certDate: 1994-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -106.24927282036025
+        - 41.16917809826844
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000275.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000275.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000275
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: 58f8f336-a22e-4aee-b641-837252793766
+          version: 1
+          score: 0.0
+          distM: 140.0
+          areaM2: 135.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.250903
+          - 41.169682
+        - gers: ca01a971-3654-44ef-9d71-98bd462874ce
+          version: 1
+          score: 0.0
+          distM: 125.2
+          areaM2: 117.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.2505706
+          - 41.1698472
+        - gers: 05519b27-8ffc-4160-94f4-eacfc217a9cd
+          version: 1
+          score: 0.0
+          distM: 161.4
+          areaM2: 150.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.2505748
+          - 41.1703267
+      review: null
