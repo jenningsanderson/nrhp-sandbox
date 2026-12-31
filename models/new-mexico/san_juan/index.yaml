@@ -1,0 +1,2844 @@
+schema: nrhp-county-index/v1
+state: new-mexico
+county: San Juan
+countySlug: san_juan
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NEW MEXICO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -108.705706
+- 36.718697
+- -107.969154
+- 36.999641
+counts:
+  entries: 21
+  finished: 4
+  held: 4
+  queued: 0
+  unmatched: 13
+  publishableRefs: 4
+models:
+  unmatched-02001551:
+    gersId: null
+    nrhpRefs:
+    - '02001551'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001551'
+      name: Farmington Historic Downtown Commercial District
+      city: Farmington
+      county: San Juan
+      address: Approx. 8 blks, along Main St. and Broadway, from Auburn Ave. to Miller Ave.
+      lon: -108.20669249124273
+      lat: 36.72869720475254
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001551'
+        name: Farmington Historic Downtown Commercial District
+        resourceType: district
+        address: Approx. 8 blks, along Main St. and Broadway, from Auburn Ave. to Miller Ave.
+        city: Farmington
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 2002-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 62
+        point:
+        - -108.20669249124273
+        - 36.72869720475254
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001551.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001551.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001551
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  3276e5aa-e474-4e7e-991d-43e158d40757:
+    gersId: 3276e5aa-e474-4e7e-991d-43e158d40757
+    nrhpRefs:
+    - '13000773'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '13000773'
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: 3276e5aa-e474-4e7e-991d-43e158d40757
+      version: 4
+    footprintProblem: split
+    modelFile: 13000773/candidate.gltf
+    modelPath: models/new-mexico/san_juan/13000773/candidate.gltf
+    bytes: 115896
+    sha256: c22ef59d23173a9622d091efd679d13aeb0eb5cf6c13e690c0cd83b1a68f7e66
+    web:
+    - ref: '13000773'
+      name: Pond, Florence and John R., House
+      city: La Plata
+      county: San Juan
+      address: 1875 NM 170
+      lon: -108.187229625
+      lat: 36.98966265
+      gers: 3276e5aa-e474-4e7e-991d-43e158d40757
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -108.187229625
+      lat: 36.98966265
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e5b67d8ffa0b5bc0dc2a8881ae7e424061cf8d9ffc0b5bc000773469ae7e4240d214a694fc0b5bc0c0a78306ac7e42408c9c2a84fa0b5bc09c5bd71eac7e4240e5b67d8ffa0b5bc0dc2a8881ae7e4240
+      bbox:
+      - -108.1872939
+      - 36.9896248
+      - -108.1871653
+      - 36.9897005
+    metadata:
+      nrhp:
+        ref: '13000773'
+        name: Pond, Florence and John R., House
+        resourceType: building
+        address: 1875 NM 170
+        city: La Plata
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 2013-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.18708308699996
+        - 36.98964059900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000773.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000773.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000773
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3276e5aa-e474-4e7e-991d-43e158d40757
+          version: 4
+          score: 31.7
+          distM: 8.3
+          areaM2: 93.7
+          height: 1.7625312805175781
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 8.3m
+          centroid: &id003
+          - -108.1872296
+          - 36.9896626
+        topCandidates:
+        - gers: 3276e5aa-e474-4e7e-991d-43e158d40757
+          version: 4
+          score: 31.7
+          distM: 8.3
+          areaM2: 93.7
+          height: 1.7625312805175781
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 52433276-a75c-4ce1-8b96-a2f8d5e8652d
+          version: 4
+          score: 0.0
+          distM: 295.7
+          areaM2: 320.7
+          height: 3.9374310970306396
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.1887265
+          - 36.9870399
+        - gers: 44ae0ec7-a30d-4b0d-a72e-b5d42e3444b0
+          version: 4
+          score: 0.0
+          distM: 245.3
+          areaM2: 173.0
+          height: 3.664181709289551
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.1865927
+          - 36.9871727
+        - gers: 81791b04-eeb8-4ca4-b740-d7be7a4fe84f
+          version: 4
+          score: 0.0
+          distM: 288.2
+          areaM2: 95.7
+          height: 0.41559240221977234
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.1894813
+          - 36.9878926
+        - gers: e4e3eb7e-970b-4b19-8de3-8fc11d42ffcc
+          version: 1
+          score: 0.0
+          distM: 117.2
+          areaM2: 65.8
+          height: 1.8021390438079834
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.1880577
+          - 36.9888915
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Footprint is only the two-story block; wing/porches outside trace
+        judgeRounds: 3
+  unmatched-66000484:
+    gersId: null
+    nrhpRefs:
+    - '66000484'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '66000484'
+      name: Aztec Ruins National Monument
+      city: Aztec
+      county: San Juan
+      address: 1 mi. N of Aztec
+      lon: -107.99813242199997
+      lat: 36.83581209300007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '66000484'
+        name: Aztec Ruins National Monument
+        resourceType: district
+        address: 1 mi. N of Aztec
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1966-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -107.99813242199997
+        - 36.83581209300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000484.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000484.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000484
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 1a4ebc82-7aa0-471a-b513-742cfabe96e4
+          version: 1
+          score: 16.4
+          distM: 222.5
+          areaM2: 605.1
+          height: null
+          name: Aztec Ruins Visitor Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.65 'Aztec Ruins Visitor Center'
+          centroid:
+          - -108.0002461
+          - 36.8345837
+        - gers: 7aa9e042-1035-4437-9cb9-c0e74c601645
+          version: 1
+          score: 15.2
+          distM: 224.8
+          areaM2: 169.6
+          height: null
+          name: Aztec Ruins Hubbard Triwall Structure
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.61 'Aztec Ruins Hubbard Triwall Structure'
+          centroid:
+          - -108.0004445
+          - 36.8360957
+        - gers: 27dc80ac-0d5e-4daf-9e04-b623fad5fda1
+          version: 1
+          score: 14.9
+          distM: 96.7
+          areaM2: 5151.8
+          height: null
+          name: Aztec Ruins West Great House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.60 'Aztec Ruins West Great House'
+          centroid:
+          - -107.999728
+          - 36.8353309
+        - gers: 1fea2ecf-9b7e-4321-94aa-0676a5cfcca2
+          version: 2
+          score: 14.2
+          distM: 293.4
+          areaM2: 222.7
+          height: 3.353407382965088
+          name: Aztec Ruins Headquarters
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Aztec Ruins Headquarters'
+          centroid:
+          - -108.0009185
+          - 36.8345312
+        - gers: 41e1929b-6047-4939-8ffd-5008a979ee37
+          version: 2
+          score: 13.2
+          distM: 291.3
+          areaM2: 223.3
+          height: 2.842775344848633
+          name: Aztec Ruins Cultural Resources Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.53 'Aztec Ruins Cultural Resources Building'
+          centroid:
+          - -108.0003395
+          - 36.8337487
+      review: null
+  unmatched-85000321:
+    gersId: null
+    nrhpRefs:
+    - '85000321'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000321'
+      name: Aztec Main Street Historic District
+      city: Aztec
+      county: San Juan
+      address: Bounded by Main E., Chuska S., alley between Park and Main W., and Chaco N.
+      lon: -107.99908554101009
+      lat: 36.821883475629186
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000321'
+        name: Aztec Main Street Historic District
+        resourceType: district
+        address: Bounded by Main E., Chuska S., alley between Park and Main W., and Chaco N.
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -107.99908554101009
+        - 36.821883475629186
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000321.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000321.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000321
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: b04bcd83-8a3c-4542-a440-7fe0f709074f
+          version: 1
+          score: 30.0
+          distM: 83.3
+          areaM2: 28.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.9989456
+          - 36.8227225
+        - gers: 41d85c0a-3e4c-44b3-a730-aeaa7471d0a6
+          version: 2
+          score: 15.1
+          distM: 76.4
+          areaM2: 391.5
+          height: 4.272818565368652
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.50 of footprint
+          centroid:
+          - -107.9990739
+          - 36.8210299
+        - gers: 1d11a781-8af4-4327-acca-77c0259052a2
+          version: 1
+          score: 7.4
+          distM: 82.4
+          areaM2: 461.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.25 of footprint
+          centroid:
+          - -107.9993003
+          - 36.8228328
+        - gers: 25d75b51-27d9-464d-bdb9-a4ffbb0c88cd
+          version: 2
+          score: 0.0
+          distM: 257.7
+          areaM2: 457.4
+          height: 4.324398517608643
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.998179
+          - 36.8193233
+        - gers: 064642a0-9cfb-4424-977c-e7250bbe2632
+          version: 2
+          score: 0.0
+          distM: 246.4
+          areaM2: 453.9
+          height: 3.5882487297058105
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9986692
+          - 36.8193568
+      review: null
+  unmatched-85000322:
+    gersId: null
+    nrhpRefs:
+    - '85000322'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest is Blake''s Lotaburger replacement rejected; rest 278m+; nomination not digitized'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000322'
+      name: Abrams, H. D., House
+      city: Aztec
+      county: San Juan
+      address: 403 N. Church St.
+      lon: -107.99665557099996
+      lat: 36.825261080000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000322'
+        name: Abrams, H. D., House
+        resourceType: building
+        address: 403 N. Church St.
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99665557099996
+        - 36.825261080000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000322.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000322.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000322
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 8b1c0f25-14ee-41cf-8fb6-e52af2a138da
+          version: 1
+          score: 39.5
+          distM: 0.5
+          areaM2: 124.3
+          height: null
+          name: Blake's Lotaburger
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 0.5m
+          centroid:
+          - -107.996586
+          - 36.825309
+        - gers: 6edbf297-65ea-49db-9372-933e6368f34d
+          version: 2
+          score: 0.0
+          distM: 294.9
+          areaM2: 259.0
+          height: 3.460914373397827
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9972674
+          - 36.822238
+        - gers: 944ddb70-1630-4e32-8759-0f8689104f24
+          version: 2
+          score: 0.0
+          distM: 283.3
+          areaM2: 851.4
+          height: 3.9578804969787598
+          name: Dusenbery's
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9959129
+          - 36.8223037
+        - gers: d7f34ede-4250-42d3-af05-23d6f693a625
+          version: 1
+          score: 0.0
+          distM: 285.7
+          areaM2: 347.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9974273
+          - 36.8223273
+        - gers: bfe2e821-8dfc-4c71-b4e9-078fcc630827
+          version: 2
+          score: 0.0
+          distM: 277.8
+          areaM2: 288.1
+          height: 3.211411952972412
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9961367
+          - 36.8223796
+      review: null
+  0611a431-97ed-4f38-b1ce-0d735012d5cc:
+    gersId: 0611a431-97ed-4f38-b1ce-0d735012d5cc
+    nrhpRefs:
+    - '85000323'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000323'
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: 0611a431-97ed-4f38-b1ce-0d735012d5cc
+      version: 2
+    footprintProblem: split
+    modelFile: 85000323/candidate.gltf
+    modelPath: models/new-mexico/san_juan/85000323/candidate.gltf
+    bytes: 369307
+    sha256: f4fb8873f11df99db714a29d9be876741e7892f20359c01df31adf1d620217ad
+    web:
+    - ref: '85000323'
+      name: American Hotel
+      city: Aztec
+      county: San Juan
+      address: 300 S. Main
+      lon: -107.9989406875
+      lat: 36.8186798375
+      gers: 0611a431-97ed-4f38-b1ce-0d735012d5cc
+      eave: 7.4
+      total: 8.1
+    anchor:
+      lon: -107.9989406875
+      lat: 36.8186798375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000086048c2eefff5ac074e3271fcc68424020538891efff5ac0c286a757ca6842406878b306efff5ac045ad7a0aca684240f7bcd17defff5ac00b3fdde5c7684240c22275f1edff5ac0236d3e09c7684240048b68e0ecff5ac07aba04f1cb6842400385306deeff5ac0f64b7acecc684240cd29b7a3eeff5ac0f709fbd1cb68424086048c2eefff5ac074e3271fcc684240
+      bbox:
+      - -107.9989971
+      - 36.8185741
+      - -107.9988328
+      - 36.8187502
+    metadata:
+      nrhp:
+        ref: '85000323'
+        name: American Hotel
+        resourceType: building
+        address: 300 S. Main
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99920019099994
+        - 36.818663678000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000323.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000323.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000323
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0611a431-97ed-4f38-b1ce-0d735012d5cc
+          version: 2
+          score: 19.7
+          distM: 20.3
+          areaM2: 182.6
+          height: 3.6802775859832764
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 20.3m
+          centroid: &id006
+          - -107.9989189
+          - 36.8186661
+        topCandidates:
+        - gers: b77926b7-f945-43aa-a12e-7aa315151a8b
+          version: 1
+          score: 35.6
+          distM: 4.4
+          areaM2: 93.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.4m
+          centroid:
+          - -107.9990954
+          - 36.8187231
+        - gers: f38c9d97-1ced-4e94-ace6-d8bd7e497943
+          version: 1
+          score: 30.4
+          distM: 9.6
+          areaM2: 86.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.6m
+          centroid:
+          - -107.9992928
+          - 36.8187872
+        - gers: 0611a431-97ed-4f38-b1ce-0d735012d5cc
+          version: 2
+          score: 19.7
+          distM: 20.3
+          areaM2: 182.6
+          height: 3.6802775859832764
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 38e4d015-cf0b-450d-bc53-96048dba6863
+          version: 2
+          score: 17.6
+          distM: 22.4
+          areaM2: 125.8
+          height: 3.0001044273376465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.4m
+          centroid:
+          - -107.999504
+          - 36.8187824
+        - gers: fcef1e4e-1e7b-40e5-98bd-0d617911b5e0
+          version: 2
+          score: 12.3
+          distM: 27.7
+          areaM2: 473.2
+          height: 4.323579788208008
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9992809
+          - 36.8190525
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Fragmented reassigned footprint; identity unverified
+        judgeRounds: 3
+  a0e09db6-9408-4fa0-8aaa-f1c3af6eda75:
+    gersId: a0e09db6-9408-4fa0-8aaa-f1c3af6eda75
+    nrhpRefs:
+    - '85000324'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000324'
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: a0e09db6-9408-4fa0-8aaa-f1c3af6eda75
+      version: 1
+    footprintProblem: offset
+    modelFile: 85000324/candidate.gltf
+    modelPath: models/new-mexico/san_juan/85000324/candidate.gltf
+    bytes: 137579
+    sha256: c669878034095a1556e973e6c716f80d487fd90f0b39ca1212bba03d0d09b2a3
+    web:
+    - ref: '85000324'
+      name: Austin-McDonald House
+      city: Aztec
+      county: San Juan
+      address: 501 Rio Grande
+      lon: -107.99120874166668
+      lat: 36.825609899999996
+      gers: a0e09db6-9408-4fa0-8aaa-f1c3af6eda75
+      eave: 6.2
+      total: 8.8
+    anchor:
+      lon: -107.99120874166668
+      lat: 36.825609899999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000211109956eff5ac059a25813b0694240bbb88d0670ff5ac05ebbb4e1b0694240f6fe507a70ff5ac0c444decdae6942403dc21f3471ff5ac047510c35af694240d8101c9771ff5ac02ab4626ead69424067ce9fdb70ff5ac013e85d06ad6942401415600e71ff5ac0079c001eac6942406e4cf49e6fff5ac096427b50ab6942407451e3946fff5ac0906b9e7eab6942403ef905056fff5ac0c093162eab694240393cce7e6eff5ac012a0a696ad6942406e94ab0e6fff5ac0e3772ee7ad694240211109956eff5ac059a25813b0694240
+      bbox:
+      - -107.991308
+      - 36.8255365
+      - -107.9911191
+      - 36.8257105
+    metadata:
+      nrhp:
+        ref: '85000324'
+        name: Austin-McDonald House
+        resourceType: building
+        address: 501 Rio Grande
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99135400599994
+        - 36.82584524500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000324.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000324.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000324
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a0e09db6-9408-4fa0-8aaa-f1c3af6eda75
+          version: 1
+          score: 20.5
+          distM: 19.5
+          areaM2: 202.7
+          height: 3.6053929328918457
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 19.5m
+          centroid: &id009
+          - -107.9912033
+          - 36.8256189
+        topCandidates:
+        - gers: aace88b2-b326-4628-9953-61ddeb4ec4c3
+          version: 2
+          score: 25.8
+          distM: 14.2
+          areaM2: 316.4
+          height: 4.079270362854004
+          name: Saint Joseph Catholic Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.2m
+          centroid:
+          - -107.9911614
+          - 36.8260171
+        - gers: 05529fc9-7edb-44b6-a891-41373499df99
+          version: 1
+          score: 25.7
+          distM: 14.3
+          areaM2: 293.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.3m
+          centroid:
+          - -107.9915679
+          - 36.8259946
+        - gers: 1a465592-370d-4285-843a-0579d976c08a
+          version: 5
+          score: 20.9
+          distM: 19.1
+          areaM2: 85.2
+          height: 5.7041802406311035
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.1m
+          centroid:
+          - -107.9913757
+          - 36.8256087
+        - gers: a0e09db6-9408-4fa0-8aaa-f1c3af6eda75
+          version: 1
+          score: 20.5
+          distM: 19.5
+          areaM2: 202.7
+          height: 3.6053929328918457
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: efe06b7e-5e0d-428e-88b9-470c8c6d1602
+          version: 1
+          score: 10.7
+          distM: 29.3
+          areaM2: 40.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9914586
+          - 36.8255496
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Identity/orientation unverified; offset trace
+        judgeRounds: 3
+  f38dfd24-c136-49b0-b0e9-8035d96f96a2:
+    gersId: f38dfd24-c136-49b0-b0e9-8035d96f96a2
+    nrhpRefs:
+    - '85000325'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: f38dfd24-c136-49b0-b0e9-8035d96f96a2
+      version: 1
+    footprintProblem: none
+    modelFile: 85000325/candidate.gltf
+    modelPath: models/new-mexico/san_juan/85000325/candidate.gltf
+    bytes: 73868
+    sha256: 5e7aa2e5dcea35195e20a171b2324474b09d4cd4cb47b3c6025addb5aa3b565f
+    web:
+    - ref: '85000325'
+      name: Aztec Motor Company Building
+      city: Aztec
+      county: San Juan
+      address: 301 S. Main
+      lon: -108.00000435000001
+      lat: 36.8187986
+      gers: f38dfd24-c136-49b0-b0e9-8035d96f96a2
+      eave: 4.6
+      total: 5.4
+    anchor:
+      lon: -108.00000435000001
+      lat: 36.8187986
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d019074d01005bc065f5b3fdd0684240c43d3b8501005bc0f7651f1acc684240fb7376d7feff5ac0500d45cbcb6842400750429ffeff5ac0bf9cd9aed0684240d019074d01005bc065f5b3fdd0684240
+      bbox:
+      - -108.0000928
+      - 36.8187193
+      - -107.9999159
+      - 36.8188779
+    metadata:
+      nrhp:
+        ref: '85000325'
+        name: Aztec Motor Company Building
+        resourceType: building
+        address: 301 S. Main
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99976883499994
+        - 36.818874605000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000325.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000325.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000325
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f38dfd24-c136-49b0-b0e9-8035d96f96a2
+          version: 1
+          score: 25.3
+          distM: 14.7
+          areaM2: 250.4
+          height: null
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 14.7m
+          centroid: &id012
+          - -108.0000044
+          - 36.8187986
+        topCandidates:
+        - gers: f38dfd24-c136-49b0-b0e9-8035d96f96a2
+          version: 1
+          score: 25.3
+          distM: 14.7
+          areaM2: 250.4
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 38e4d015-cf0b-450d-bc53-96048dba6863
+          version: 2
+          score: 22.3
+          distM: 17.7
+          areaM2: 125.8
+          height: 3.0001044273376465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.7m
+          centroid:
+          - -107.999504
+          - 36.8187824
+        - gers: fcef1e4e-1e7b-40e5-98bd-0d617911b5e0
+          version: 2
+          score: 5.3
+          distM: 34.7
+          areaM2: 473.2
+          height: 4.323579788208008
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9992809
+          - 36.8190525
+        - gers: 66967936-fd2d-4668-8d74-f1c4e88841bd
+          version: 1
+          score: 0.0
+          distM: 215.5
+          areaM2: 17.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9979125
+          - 36.8177259
+        - gers: 936be48d-8c7d-4758-b63e-b8ce496b197c
+          version: 2
+          score: 0.0
+          distM: 249.3
+          areaM2: 200.5
+          height: 3.677428960800171
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9974355
+          - 36.8177838
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Lower annex in photo merged into the main block and sign band lettering absent
+        judgeRounds: 1
+  58d4bc5f-65a4-4dce-b0bc-bbac16f043d5:
+    gersId: 58d4bc5f-65a4-4dce-b0bc-bbac16f043d5
+    nrhpRefs:
+    - '85000326'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: 58d4bc5f-65a4-4dce-b0bc-bbac16f043d5
+      version: 4
+    footprintProblem: none
+    modelFile: 85000326/candidate.gltf
+    modelPath: models/new-mexico/san_juan/85000326/candidate.gltf
+    bytes: 94153
+    sha256: 9ad073d1139b93c499a2bb54d6caf438c4de24e6e5b2075bfd8fded18dc69774
+    web:
+    - ref: '85000326'
+      name: Ball, D. C., House
+      city: Aztec
+      county: San Juan
+      address: 300 San Juan
+      lon: -107.9890059375
+      lat: 36.824218450000004
+      gers: 58d4bc5f-65a4-4dce-b0bc-bbac16f043d5
+      eave: 3.6
+      total: 6.7
+    anchor:
+      lon: -107.9890059375
+      lat: 36.824218450000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000f02ce68c4dff5ac01f08da2e7e694240687d25eb4bff5ac0a87b53477d694240680af8904bff5ac0c5eaeae97e694240ce8de9094bff5ac00750429f7e6942406f9f55664aff5ac0db961293816942408cb2c8c04bff5ac0fff62b53826942401596d3f94bff5ac0477b174a81694240e50e9bc84cff5ac058422dbc81694240f02ce68c4dff5ac01f08da2e7e694240
+      bbox:
+      - -107.9891083
+      - 36.8241357
+      - -107.988916
+      - 36.8242897
+    metadata:
+      nrhp:
+        ref: '85000326'
+        name: Ball, D. C., House
+        resourceType: building
+        address: 300 San Juan
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.98904427799994
+        - 36.82410111200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000326.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000326.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000326
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 58d4bc5f-65a4-4dce-b0bc-bbac16f043d5
+          version: 4
+          score: 35.7
+          distM: 4.3
+          areaM2: 174.8
+          height: 2.517406702041626
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 4.3m
+          centroid: &id015
+          - -107.9890135
+          - 36.8242146
+        topCandidates:
+        - gers: 58d4bc5f-65a4-4dce-b0bc-bbac16f043d5
+          version: 4
+          score: 35.7
+          distM: 4.3
+          areaM2: 174.8
+          height: 2.517406702041626
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: ee818fc8-acd4-4227-9551-87b8469a4321
+          version: 4
+          score: 22.8
+          distM: 17.2
+          areaM2: 208.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -107.9890751
+          - 36.8238139
+        - gers: 680e91f3-35ab-4950-9fd2-7d7fd8f7424f
+          version: 4
+          score: 14.8
+          distM: 25.2
+          areaM2: 74.5
+          height: 5.222728729248047
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9887384
+          - 36.8241845
+        - gers: 6793d331-5ed2-4aff-a399-d335917f982f
+          version: 4
+          score: 14.6
+          distM: 25.4
+          areaM2: 184.5
+          height: 3.979581832885742
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9893252
+          - 36.8243293
+        - gers: 9389c44d-045d-4dca-83af-d1ed69a7252a
+          version: 4
+          score: 13.0
+          distM: 27.0
+          areaM2: 255.8
+          height: 3.6337687969207764
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9888365
+          - 36.8237783
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Elongated plan vs near-square photo cottage
+        judgeRounds: 2
+  unmatched-85000327:
+    gersId: null
+    nrhpRefs:
+    - '85000327'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest Shell 28.2m/Aztec Restaurant 34m wrong-name commercial >25m'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000327'
+      name: Building at 500 White Avenue
+      city: Aztec
+      county: San Juan
+      address: 500 White Ave.
+      lon: -107.99249136699996
+      lat: 36.82626716900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000327'
+        name: Building at 500 White Avenue
+        resourceType: building
+        address: 500 White Ave.
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99249136699996
+        - 36.82626716900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000327.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000327.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000327
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 098c2150-53af-42b8-aca8-2dd26380ce29
+          version: 2
+          score: 11.8
+          distM: 28.2
+          areaM2: 440.4
+          height: 2.681426763534546
+          name: Shell
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9924844
+          - 36.82591
+        - gers: 696596d3-73a9-4c40-8619-e855328a0c4c
+          version: 2
+          score: 6.0
+          distM: 34.0
+          areaM2: 496.0
+          height: 3.132016897201538
+          name: Aztec Restaurant
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9927757
+          - 36.8266524
+        - gers: d24b9666-4bcf-490f-be9e-25c7e1e950f9
+          version: 4
+          score: 0.0
+          distM: 297.9
+          areaM2: 117.5
+          height: 3.1295483112335205
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.992165
+          - 36.823245
+        - gers: 737d17c8-15a2-4db1-bc99-a89c6265a32c
+          version: 1
+          score: 0.0
+          distM: 299.7
+          areaM2: 126.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9929678
+          - 36.8232598
+        - gers: 9bd40fa8-e068-45ca-b858-1fed929f6174
+          version: 4
+          score: 0.0
+          distM: 284.4
+          areaM2: 190.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9924884
+          - 36.823294
+      review: null
+  unmatched-85000328:
+    gersId: null
+    nrhpRefs:
+    - '85000328'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest 232.8m no footprint near point'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000328'
+      name: Building at 202 Park Avenue
+      city: Aztec
+      county: San Juan
+      address: 202 Park Ave.
+      lon: -108.00014546399996
+      lat: 36.82134320400007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000328'
+        name: Building at 202 Park Avenue
+        resourceType: building
+        address: 202 Park Ave.
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.00014546399996
+        - 36.82134320400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000328.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000328.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000328
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 38e4d015-cf0b-450d-bc53-96048dba6863
+          version: 2
+          score: 0.0
+          distM: 256.6
+          areaM2: 125.8
+          height: 3.0001044273376465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.999504
+          - 36.8187824
+        - gers: f38c9d97-1ced-4e94-ace6-d8bd7e497943
+          version: 1
+          score: 0.0
+          distM: 263.4
+          areaM2: 86.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9992928
+          - 36.8187872
+        - gers: f38dfd24-c136-49b0-b0e9-8035d96f96a2
+          version: 1
+          score: 0.0
+          distM: 246.6
+          areaM2: 250.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.0000044
+          - 36.8187986
+        - gers: 25d75b51-27d9-464d-bdb9-a4ffbb0c88cd
+          version: 2
+          score: 0.0
+          distM: 266.8
+          areaM2: 457.4
+          height: 4.324398517608643
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.998179
+          - 36.8193233
+        - gers: 064642a0-9cfb-4424-977c-e7250bbe2632
+          version: 2
+          score: 0.0
+          distM: 232.8
+          areaM2: 453.9
+          height: 3.5882487297058105
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9986692
+          - 36.8193568
+      review: null
+  unmatched-85000329:
+    gersId: null
+    nrhpRefs:
+    - '85000329'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000329'
+      name: Church Avenue-Lovers Lane Historic Ditrict
+      city: Aztec
+      county: San Juan
+      address: Bounded by Rio Grande E., Zia S., Park W. and NM hwy 550
+      lon: -107.99534640047278
+      lat: 36.82277717084484
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000329'
+        name: Church Avenue-Lovers Lane Historic Ditrict
+        resourceType: district
+        address: Bounded by Rio Grande E., Zia S., Park W. and NM hwy 550
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 38
+        point:
+        - -107.99534640047278
+        - 36.82277717084484
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000329.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000329.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000329
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e76d0d6e-f5c2-4555-b368-546fc28e733a
+          version: 2
+          score: 64.6
+          distM: 5.4
+          areaM2: 534.0
+          height: 5.021780967712402
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.9953003
+          - 36.8226419
+        - gers: 49b4f348-47c2-46e8-a061-1a2ece3d3c77
+          version: 2
+          score: 59.8
+          distM: 10.2
+          areaM2: 628.2
+          height: 4.208222389221191
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.9951948
+          - 36.8229133
+        - gers: e0939cb3-170c-4c68-93e9-4a5d93d7906d
+          version: 2
+          score: 41.0
+          distM: 29.0
+          areaM2: 324.8
+          height: 3.8038177490234375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.9957988
+          - 36.8228935
+        - gers: 84e23675-48dd-4547-b4c7-ca655574aac7
+          version: 2
+          score: 38.0
+          distM: 32.0
+          areaM2: 309.9
+          height: 3.6975865364074707
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.9955897
+          - 36.8231566
+        - gers: 24a8e98f-e151-4131-afc9-1218e4a7138d
+          version: 2
+          score: 30.2
+          distM: 39.8
+          areaM2: 377.4
+          height: 3.93636155128479
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -107.9949677
+          - 36.8231554
+      review: null
+  unmatched-85000330:
+    gersId: null
+    nrhpRefs:
+    - '85000330'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest Pizza Hut 16.9m rejected; rest 256m+'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000330'
+      name: Daws-Keys House
+      city: Aztec
+      county: San Juan
+      address: 421 N. Church
+      lon: -107.99611322899995
+      lat: 36.82572532300003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000330'
+        name: Daws-Keys House
+        resourceType: building
+        address: 421 N. Church
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99611322899995
+        - 36.82572532300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000330.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000330.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000330
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: b87203eb-d02a-4ff2-a436-d3bdff2f3cec
+          version: 1
+          score: 23.1
+          distM: 16.9
+          areaM2: 262.8
+          height: null
+          name: Pizza Hut
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.9m
+          centroid:
+          - -107.9961414
+          - 36.8254595
+        - gers: e0939cb3-170c-4c68-93e9-4a5d93d7906d
+          version: 2
+          score: 0.0
+          distM: 275.5
+          areaM2: 324.8
+          height: 3.8038177490234375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9957988
+          - 36.8228935
+        - gers: 49b4f348-47c2-46e8-a061-1a2ece3d3c77
+          version: 2
+          score: 0.0
+          distM: 278.6
+          areaM2: 628.2
+          height: 4.208222389221191
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9951948
+          - 36.8229133
+        - gers: 21cc6882-7f08-4813-bf06-1c0f52955311
+          version: 2
+          score: 0.0
+          distM: 255.9
+          areaM2: 97.0
+          height: 3.2957050800323486
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9959182
+          - 36.8231051
+        - gers: 24a8e98f-e151-4131-afc9-1218e4a7138d
+          version: 2
+          score: 0.0
+          distM: 271.0
+          areaM2: 377.4
+          height: 3.93636155128479
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9949677
+          - 36.8231554
+      review: null
+  5a943929-b690-4c3c-ab32-da2027549d89:
+    gersId: 5a943929-b690-4c3c-ab32-da2027549d89
+    nrhpRefs:
+    - '85000331'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: 5a943929-b690-4c3c-ab32-da2027549d89
+      version: 4
+    footprintProblem: none
+    modelFile: 85000331/candidate.gltf
+    modelPath: models/new-mexico/san_juan/85000331/candidate.gltf
+    bytes: 68543
+    sha256: 467e91c50e1a0d35b08f2906c9879298a19f454313457538fe3fa1d4e4ad8d05
+    web:
+    - ref: '85000331'
+      name: Denver and Rio Grande Western Railway Depot
+      city: Aztec
+      county: San Juan
+      address: 314 Rio Grande
+      lon: -107.99015925
+      lat: 36.8239928
+      gers: 5a943929-b690-4c3c-ab32-da2027549d89
+      eave: 3.7
+      total: 5.6
+    anchor:
+      lon: -107.99015925
+      lat: 36.8239928
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000fec753a060ff5ac093c1f63878694240e891f58a5dff5ac01df3f054766942407d827ae95cff5ac0216239f87869424093b8d8fe5fff5ac097303fdc7a694240fec753a060ff5ac093c1f63878694240
+      bbox:
+      - -107.9902726
+      - 36.8239237
+      - -107.9900459
+      - 36.8240619
+    metadata:
+      nrhp:
+        ref: '85000331'
+        name: Denver and Rio Grande Western Railway Depot
+        resourceType: building
+        address: 314 Rio Grande
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99016407499994
+        - 36.82407293500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000331.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000331.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000331
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5a943929-b690-4c3c-ab32-da2027549d89
+          version: 4
+          score: 36.9
+          distM: 3.1
+          areaM2: 177.4
+          height: 3.4362285137176514
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 3.1m
+          centroid: &id018
+          - -107.9901593
+          - 36.8239928
+        topCandidates:
+        - gers: 5a943929-b690-4c3c-ab32-da2027549d89
+          version: 4
+          score: 36.9
+          distM: 3.1
+          areaM2: 177.4
+          height: 3.4362285137176514
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: eb570ae6-1ec0-499b-923a-be186cb34a7e
+          version: 4
+          score: 16.1
+          distM: 23.9
+          areaM2: 216.0
+          height: 4.614941120147705
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.9m
+          centroid:
+          - -107.9901496
+          - 36.8237739
+        - gers: 3785d90d-0b62-4bab-bdf6-019ae8b32290
+          version: 4
+          score: 6.0
+          distM: 34.0
+          areaM2: 166.2
+          height: 3.384662389755249
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9905312
+          - 36.8243302
+        - gers: b8eb6fcc-89a7-4411-93ba-ccf8bd5f5892
+          version: 4
+          score: 5.1
+          distM: 34.9
+          areaM2: 180.6
+          height: 3.3005595207214355
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9897679
+          - 36.8239646
+        - gers: b86fc25a-1152-4752-8d83-7c7ee31ac01d
+          version: 4
+          score: 4.3
+          distM: 35.7
+          areaM2: 129.8
+          height: 7.625020503997803
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9905454
+          - 36.8241875
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Two-tone siding band at sill is too dark/thick; freight-end treatment inferred
+        judgeRounds: 1
+  unmatched-85000332:
+    gersId: null
+    nrhpRefs:
+    - '85000332'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest 908m2 merged block 56.9m score0 no proof; rematch'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000332'
+      name: Engleman-Thomas Building
+      city: Aztec
+      county: San Juan
+      address: 200 S. Main
+      lon: -108.00264729999998
+      lat: 36.82082942400007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000332'
+        name: Engleman-Thomas Building
+        resourceType: building
+        address: 200 S. Main
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.00264729999998
+        - 36.82082942400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000332
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 9355adff-a8d3-443e-b1f4-a7f24c59a25f
+          version: 2
+          score: 0.0
+          distM: 276.4
+          areaM2: 1683.3
+          height: null
+          name: San Juan College - East Campus
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9997267
+          - 36.8200851
+        - gers: 63ab5bc3-5ffe-47e8-a5c1-0e6153818b80
+          version: 1
+          score: 0.0
+          distM: 280.8
+          areaM2: 15.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9999084
+          - 36.8200931
+        - gers: 3e561544-b94a-4684-9931-d87b759d97e4
+          version: 1
+          score: 0.0
+          distM: 84.4
+          areaM2: 864.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.0018928
+          - 36.8200998
+        - gers: d69751c8-f5cd-473e-b6bc-212fddd19b8f
+          version: 1
+          score: 0.0
+          distM: 56.9
+          areaM2: 907.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.0022706
+          - 36.8201646
+        - gers: 726851c4-0654-4be9-a37b-286a77022500
+          version: 1
+          score: 0.0
+          distM: 273.2
+          areaM2: 26.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.999896
+          - 36.8204358
+      review: null
+  unmatched-85000333:
+    gersId: null
+    nrhpRefs:
+    - '85000333'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest 236.4m'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000333'
+      name: McCoy, Harvey, House
+      city: Aztec
+      county: San Juan
+      address: 725 Pioneer
+      lon: -107.99428519499997
+      lat: 36.82915064800005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000333'
+        name: McCoy, Harvey, House
+        resourceType: building
+        address: 725 Pioneer
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.99428519499997
+        - 36.82915064800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000333.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000333.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000333
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: fbe86742-38eb-41a8-bf98-73bcc7d5f0a0
+          version: 2
+          score: 0.0
+          distM: 270.4
+          areaM2: 355.7
+          height: 3.911198377609253
+          name: Subway
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9931361
+          - 36.826576
+        - gers: 7f4bdcce-170c-4c99-89cd-a6c76e49ee62
+          version: 1
+          score: 0.0
+          distM: 267.5
+          areaM2: 65.2
+          height: null
+          name: Style Exchange
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9933162
+          - 36.8265944
+        - gers: c37afd62-ece7-4710-9b8c-ea01b9dabb86
+          version: 2
+          score: 0.0
+          distM: 236.4
+          areaM2: 997.7
+          height: 4.2181854248046875
+          name: Step Back Inn
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9948551
+          - 36.8265984
+        - gers: b94eedc9-6a21-4878-8a52-e04c7395b60d
+          version: 2
+          score: 0.0
+          distM: 270.0
+          areaM2: 638.1
+          height: 4.914947032928467
+          name: AutoZone
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9955913
+          - 36.8266168
+        - gers: d5592478-91cb-4330-b331-fab595377d09
+          version: 1
+          score: 0.0
+          distM: 240.7
+          areaM2: 239.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9944816
+          - 36.8266312
+      review: null
+  677aef89-69b3-4fac-ae99-64b499cfc057:
+    gersId: 677aef89-69b3-4fac-ae99-64b499cfc057
+    nrhpRefs:
+    - '85000334'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: 677aef89-69b3-4fac-ae99-64b499cfc057
+      version: 3
+    footprintProblem: none
+    modelFile: 85000334/candidate.gltf
+    modelPath: models/new-mexico/san_juan/85000334/candidate.gltf
+    bytes: 112484
+    sha256: 3e25006abd6053cb6507815ecc5e127ef4a6173d9136825c63a6b81c4bf931b3
+    web:
+    - ref: '85000334'
+      name: McCoy-Maddox House
+      city: Aztec
+      county: San Juan
+      address: NW corner of Maddox and NE Aztec Blvd.
+      lon: -107.98969985
+      lat: 36.829377425
+      gers: 677aef89-69b3-4fac-ae99-64b499cfc057
+      eave: 3.8
+      total: 6.4
+    anchor:
+      lon: -107.98969985
+      lat: 36.829377425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000443756bd57ff5ac0d25dc8d92a6a424062da37f757ff5ac02648b6042a6a42408be31b6558ff5ac0a321e3512a6a4240fc0e8f0e59ff5ac092d6cee6276a42405d96653e56ff5ac09352d0ed256a4240ec6af29455ff5ac0395dbb59286a4240fde9509756ff5ac0cd02ed0e296a4240e0466f5d56ff5ac0e55828e3296a4240443756bd57ff5ac0d25dc8d92a6a4240
+      bbox:
+      - -107.9898106
+      - 36.8292825
+      - -107.9895985
+      - 36.8294327
+    metadata:
+      nrhp:
+        ref: '85000334'
+        name: McCoy-Maddox House
+        resourceType: building
+        address: NW corner of Maddox and NE Aztec Blvd.
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -107.98980571999999
+        - 36.82926346100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000334.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000334.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000334
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 677aef89-69b3-4fac-ae99-64b499cfc057
+          version: 3
+          score: 32.7
+          distM: 7.3
+          areaM2: 180.2
+          height: 3.972158432006836
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 7.3m
+          centroid: &id021
+          - -107.9897032
+          - 36.8293575
+        topCandidates:
+        - gers: 677aef89-69b3-4fac-ae99-64b499cfc057
+          version: 3
+          score: 32.7
+          distM: 7.3
+          areaM2: 180.2
+          height: 3.972158432006836
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 6106c24e-8edc-4fdb-8bf0-972e438109d0
+          version: 1
+          score: 18.5
+          distM: 21.5
+          areaM2: 116.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -107.9899866
+          - 36.8290539
+        - gers: a53c446b-b5bc-497e-ac78-d6da6684c31c
+          version: 3
+          score: 14.4
+          distM: 25.6
+          areaM2: 142.6
+          height: 3.67209792137146
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9896452
+          - 36.8295396
+        - gers: 3eea6b63-a215-4e33-bb0e-6e7df50cd1bd
+          version: 1
+          score: 9.6
+          distM: 30.4
+          areaM2: 33.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9897844
+          - 36.8295999
+        - gers: 77db3cf5-5af0-432f-9b24-848e98d6cc6f
+          version: 2
+          score: 0.0
+          distM: 291.1
+          areaM2: 657.6
+          height: 4.216597557067871
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9901802
+          - 36.8262171
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Long facade vs photo's narrow steep-gabled front
+        judgeRounds: 2
+  unmatched-85000335:
+    gersId: null
+    nrhpRefs:
+    - '85000335'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'queued rematch: nearest 30m2 fragment rejected by size; rest 277m+'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000335'
+      name: McGee House
+      city: Aztec
+      county: San Juan
+      address: 501 Sabena St.
+      lon: -107.98959585999995
+      lat: 36.83107100500007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000335'
+        name: McGee House
+        resourceType: building
+        address: 501 Sabena St.
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.98959585999995
+        - 36.83107100500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000335.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000335.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000335
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 5d421398-f223-4e1e-be92-2378d3be9962
+          version: 4
+          score: 26.4
+          distM: 13.6
+          areaM2: 30.4
+          height: 3.3092691898345947
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.6m
+          centroid:
+          - -107.9896543
+          - 36.8312283
+        - gers: 78d2b181-6795-4701-962a-a0b30b9c4c7f
+          version: 1
+          score: 0.0
+          distM: 287.5
+          areaM2: 24.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9894852
+          - 36.8281687
+        - gers: 28ca155f-afea-4f28-bbf9-d387c2590ea7
+          version: 1
+          score: 0.0
+          distM: 292.1
+          areaM2: 109.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9903483
+          - 36.8281894
+        - gers: 34e31a90-f46f-411a-9b1c-9db5f0293597
+          version: 1
+          score: 0.0
+          distM: 284.9
+          areaM2: 25.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.9895389
+          - 36.8281901
+        - gers: 1150cc81-4246-4318-8fc3-9a7a17832ba9
+          version: 4
+          score: 0.0
+          distM: 276.7
+          areaM2: 198.0
+          height: 3.390064239501953
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.9896853
+          - 36.8282272
+      review: null
+  unmatched-87001116:
+    gersId: null
+    nrhpRefs:
+    - '87001116'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87001116'
+      name: Lower Animas Ditch
+      city: Aztec
+      county: San Juan
+      address: Lower Animas Ditch from Church Ave. to Lovers Lane Historic District
+      lon: -107.98215416569309
+      lat: 36.84228956743339
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87001116'
+        name: Lower Animas Ditch
+        resourceType: structure
+        address: Lower Animas Ditch from Church Ave. to Lovers Lane Historic District
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1987-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -107.98215416569309
+        - 36.84228956743339
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001116.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001116.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001116
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  1a4ebc82-7aa0-471a-b513-742cfabe96e4:
+    gersId: 1a4ebc82-7aa0-471a-b513-742cfabe96e4
+    nrhpRefs:
+    - '96001041'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96001041'
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture:
+    - gersId: 1a4ebc82-7aa0-471a-b513-742cfabe96e4
+      version: 1
+    footprintProblem: merged
+    modelFile: 96001041/candidate.gltf
+    modelPath: models/new-mexico/san_juan/96001041/candidate.gltf
+    bytes: 198486
+    sha256: c2747105b1acdc1b3379243a95a8e15a28e51d20e99f2fe97027b7c47ae49c8e
+    web:
+    - ref: '96001041'
+      name: Aztec Ruins Administration Building--Museum
+      city: Aztec
+      county: San Juan
+      address: Approximately .75 mi. N of US 550, on outskirts of Aztec, Aztec Ruins National Monument
+      lon: -108.00028964210526
+      lat: 36.83457132631579
+      gers: 1a4ebc82-7aa0-471a-b513-742cfabe96e4
+      eave: 4.2
+      total: 5.6
+    anchor:
+      lon: -108.00028964210526
+      lat: 36.83457132631579
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000140000009d66817607005bc0a6de09acd26a4240c7e52e7807005bc0e91b87b0d06a4240b5f3a21b06005bc0951d2cadd06a4240eb93371b06005bc018b49080d16a42404510e7e104005bc0c4b5357dd16a4240c231cb9e04005bc030f65e7cd16a4240331bbf4b04005bc09b36887bd16a4240ab0fda6102005bc01eb97f76d16a4240766f456202005bc05f1ed72bd16a4240b8c3cb7800005bc0e2a0ce26d16a4240d0059a7400005bc0e004f060d56a424006a62e7400005bc0459c4eb2d56a42400a12dbdd03005bc01618b2bad56a424027254e3805005bc069160dbed56a42409265773705005bc051ba9976d66a42407976f9d607005bc0f7b64f7dd66a4240a3f5a6d807005bc04055e0bfd46a4240dffc868906005bc0ec5685bcd46a4240d3db9f8b06005bc0e89f85a9d26a42409d66817607005bc0a6de09acd26a4240
+      bbox:
+      - -108.0004789
+      - 36.8344933
+      - -108.0000277
+      - 36.8346707
+    metadata:
+      nrhp:
+        ref: '96001041'
+        name: Aztec Ruins Administration Building--Museum
+        resourceType: building
+        address: Approximately .75 mi. N of US 550, on outskirts of Aztec, Aztec Ruins National Monument
+        city: Aztec
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1996-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -108.00009556899994
+        - 36.83441083800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001041.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001041.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001041
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1a4ebc82-7aa0-471a-b513-742cfabe96e4
+          version: 1
+          score: 43.5
+          distM: 9.7
+          areaM2: 605.1
+          height: null
+          name: Aztec Ruins Visitor Center
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 9.7m
+          - name-sim 0.53 'Aztec Ruins Visitor Center'
+          centroid: &id024
+          - -108.0002461
+          - 36.8345837
+        topCandidates:
+        - gers: 1a4ebc82-7aa0-471a-b513-742cfabe96e4
+          version: 1
+          score: 43.5
+          distM: 9.7
+          areaM2: 605.1
+          height: null
+          name: Aztec Ruins Visitor Center
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 27dc80ac-0d5e-4daf-9e04-b623fad5fda1
+          version: 1
+          score: 25.8
+          distM: 29.2
+          areaM2: 5151.8
+          height: null
+          name: Aztec Ruins West Great House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.60 'Aztec Ruins West Great House'
+          centroid:
+          - -107.999728
+          - 36.8353309
+        - gers: 41e1929b-6047-4939-8ffd-5008a979ee37
+          version: 2
+          score: 15.4
+          distM: 59.8
+          areaM2: 223.3
+          height: 2.842775344848633
+          name: Aztec Ruins Cultural Resources Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.62 'Aztec Ruins Cultural Resources Building'
+          centroid:
+          - -108.0003395
+          - 36.8337487
+        - gers: 7aa9e042-1035-4437-9cb9-c0e74c601645
+          version: 1
+          score: 13.3
+          distM: 165.4
+          areaM2: 169.6
+          height: null
+          name: Aztec Ruins Hubbard Triwall Structure
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Aztec Ruins Hubbard Triwall Structure'
+          centroid:
+          - -108.0004445
+          - 36.8360957
+        - gers: 1aad29f4-42cd-4368-a5a3-cfb419fc606a
+          version: 4
+          score: 0.0
+          distM: 281.9
+          areaM2: 95.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.0004845
+          - 36.8315375
+      review:
+        sculptorAgent: b8b51617-d013-4074-ae2b-c9da2972836c
+        judgeAgent: 564e6750-fe3c-44ac-bea2-c7afdee5ca16
+        fixAgent: null
+        rejudgeAgent: 07294066-c741-4a88-a39a-2aa7b182bd97
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Pyramidal roof slabs and sparse windows; merged trace
+        judgeRounds: 3
+  unmatched-97000740:
+    gersId: null
+    nrhpRefs:
+    - '97000740'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: San Juan
+    countySlug: san_juan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97000740'
+      name: San Juan River Bridge at Shiprock
+      city: Shiprock
+      county: San Juan
+      address: US 666 over San Juan R.
+      lon: -108.69270610099994
+      lat: 36.78081544400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97000740'
+        name: San Juan River Bridge at Shiprock
+        resourceType: structure
+        address: US 666 over San Juan R.
+        city: Shiprock
+        county: San Juan
+        state: NEW MEXICO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -108.69270610099994
+        - 36.78081544400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000740.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000740.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000740
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: e7fc49e2-4b32-4a29-9212-6c740dcab344
+          version: 4
+          score: 0.0
+          distM: 299.6
+          areaM2: 123.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.6930702
+          - 36.7777637
+        - gers: 112657ea-754e-40e4-8ce0-87271691701e
+          version: 4
+          score: 0.0
+          distM: 281.3
+          areaM2: 147.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.6922879
+          - 36.7779891
+        - gers: 8ef209ff-7069-423a-b99b-f9d41b2dc988
+          version: 4
+          score: 0.0
+          distM: 246.5
+          areaM2: 95.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.6932802
+          - 36.7783607
+        - gers: b68cfe02-b162-4bb2-9e92-7473291350e0
+          version: 4
+          score: 0.0
+          distM: 234.9
+          areaM2: 160.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -108.692616
+          - 36.778393
+        - gers: 99f1277a-68a0-4425-a189-27ceeb66f5ca
+          version: 4
+          score: 0.0
+          distM: 227.8
+          areaM2: 109.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.6925037
+          - 36.7784978
+      review: null
