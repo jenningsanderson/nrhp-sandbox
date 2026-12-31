@@ -1,0 +1,1169 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Billings
+countySlug: billings
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -103.546121
+- 46.798824
+- -103.398179
+- 46.967824
+counts:
+  entries: 8
+  finished: 4
+  held: 1
+  queued: 0
+  unmatched: 3
+  publishableRefs: 4
+models:
+  unmatched-100003204:
+    gersId: null
+    nrhpRefs:
+    - '100003204'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S/district, census only (De Mores Memorial Park)'
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100003204'
+      name: De Mores Memorial Park
+      city: Medora
+      county: Billings
+      address: SE corner of Main St. & 3rd Ave.
+      lon: -103.52559852099995
+      lat: 46.91447145800004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100003204'
+        name: De Mores Memorial Park
+        resourceType: site
+        address: SE corner of Main St. & 3rd Ave.
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 2019-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.52559852099995
+        - 46.91447145800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003204.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003204.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003204
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'site: tier S/district, census only (De Mores Memorial Park)'
+        chosen: null
+        topCandidates:
+        - gers: 1645b459-af27-451e-8a37-4aaeaf1f66a0
+          version: 3
+          score: 16.2
+          distM: 23.8
+          areaM2: 854.8
+          height: 4.192610740661621
+          floors: null
+          name: Town Square Showhall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.8m
+          centroid:
+          - -103.5251341
+          - 46.9144915
+        - gers: 3f47789f-977a-4b36-b4cc-196653ccffd5
+          version: 1
+          score: 6.1
+          distM: 33.9
+          areaM2: 288.8
+          height: null
+          floors: 1
+          name: Dakota Cyclery
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.5256779
+          - 46.914114
+        - gers: 10b20f5a-6bac-4abf-bd75-1dd815cfd22d
+          version: 2
+          score: 0.0
+          distM: 299.2
+          areaM2: 247.5
+          height: 3.1405766010284424
+          floors: 1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5247446
+          - 46.9117683
+      review:
+        sculptorAgent: 71275a2d-ff0c-4bcc-9715-6332acd74ee6
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
+  f700b4c9-f891-4da0-ab25-f98b97eea558:
+    gersId: f700b4c9-f891-4da0-ab25-f98b97eea558
+    nrhpRefs:
+    - '75001299'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Complex-footprint principal-house-only
+      cap remains; ell proportions simplified and facade openings still sparse for 26-room house.
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: 75001299/candidate.gltf
+    modelPath: models/north-dakota/billings/75001299/candidate.gltf
+    bytes: 115199
+    sha256: 900a27a5b16e8c550190fb3dfc02e6cdcc783a9982fe91b122610f108f6cd156
+    web:
+    - ref: '75001299'
+      name: Chateau de Mores
+      city: Medora
+      county: Billings
+      address: SW of Medora on W bank of Little Missouri River
+      lon: -103.5347437267
+      lat: 46.91247232
+      gers: f700b4c9-f891-4da0-ab25-f98b97eea558
+      eave: 6.4
+      total: 9.4
+    anchor:
+      lon: -103.5347437267
+      lat: 46.91247232
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000007c0bebc63be259c03a05f9d9c87447403d597be937e259c0d012bfbdc67447408b9d3aa036e259c009617f23cb744740a280481a37e259c0f77fc465cb744740d87f9d9b36e259c061e8c715cd7447400e935ff536e259c0af0f4647cd744740eaea8ec536e259c00efed9eacd7447404edb752538e259c0315ef3aace7447406679686938e259c0261296c2cd744740bfbe315f39e259c0c08ea449ce744740a7ef90bd39e259c0ea6fae06cd74474070ea03c93be259c02ba1bb24ce744740b7add2823ce259c00f1eb7a9cb74474010806e1e3de259c075a7e095c97447407c0bebc63be259c03a05f9d9c8744740
+      bbox:
+      - -103.5349804
+      - 46.9123151
+      - -103.534583
+      - 46.912557
+    metadata:
+      nrhp:
+        ref: '75001299'
+        name: Chateau de Mores
+        resourceType: building
+        address: SW of Medora on W bank of Little Missouri River
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1975-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -103.53297218663619
+        - 46.91125790963287
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001299.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001299.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001299
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain by name: polygon-overlap 1.00, name-sim 1.00 ''Chateau de Mores'', score 55.0, 520.3m2
+          complex footprint; principal house modelled within it, ell/porch interpreted'
+        chosen:
+          gers: f700b4c9-f891-4da0-ab25-f98b97eea558
+          version: 3
+          score: 55.0
+          distM: 174.5
+          areaM2: 520.3
+          height: null
+          floors: null
+          name: Chateau de Mores
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - polygon-overlap 1.00
+          - name-sim 1.00 'Chateau de Mores'
+          centroid:
+          - -103.5347437
+          - 46.9124723
+        topCandidates:
+        - gers: f700b4c9-f891-4da0-ab25-f98b97eea558
+          version: 3
+          score: 55.0
+          distM: 174.5
+          areaM2: 520.3
+          height: null
+          floors: null
+          name: Chateau de Mores
+          sources: *id001
+          evidence: *id002
+          centroid:
+          - -103.5347437
+          - 46.9124723
+        - gers: 2813bf6c-556d-43fd-b5e0-0a2b816b49fa
+          version: 3
+          score: 45.4
+          distM: 403.8
+          areaM2: 927.6
+          height: 4.496452331542969
+          floors: null
+          name: Chateau de Mores State Historic Site
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.62 'Chateau de Mores State Historic Site'
+          centroid:
+          - -103.5342129
+          - 46.9149643
+        - gers: 4144bef6-5cb0-45cd-b2db-b03d8c0e53fe
+          version: 4
+          score: 30.0
+          distM: 613.3
+          areaM2: 46.9
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.5311392
+          - 46.9058572
+        - gers: fb36bc0a-0c39-44fd-8484-5401d148730e
+          version: 2
+          score: 30.0
+          distM: 147.9
+          areaM2: 55.7
+          height: 2.3074851036071777
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.5349747
+          - 46.9113346
+        - gers: 681e54ce-e771-4876-a971-b9234d34d811
+          version: 2
+          score: 30.0
+          distM: 135.0
+          areaM2: 123.0
+          height: 2.512643575668335
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.5348153
+          - 46.9114629
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3.5
+          materials_color: 4
+          footprint_fit: 3
+        largestDiscrepancy: Complex-footprint principal-house-only cap remains; ell proportions simplified and facade
+          openings still sparse for 26-room house.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: f700b4c9-f891-4da0-ab25-f98b97eea558
+      version: 3
+  unmatched-75001300:
+    gersId: null
+    nrhpRefs:
+    - '75001300'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, ruins, census only (De Mores Packing Plant Ruins)'
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001300'
+      name: De Mores Packing Plant Ruins
+      city: Medora
+      county: Billings
+      address: NW of Medora boundary
+      lon: -103.52838913514643
+      lat: 46.91695314637902
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001300'
+        name: De Mores Packing Plant Ruins
+        resourceType: site
+        address: NW of Medora boundary
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1975-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.52838913514643
+        - 46.91695314637902
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001300.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001300.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001300
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'site: tier S, ruins, census only (De Mores Packing Plant Ruins)'
+        chosen: null
+        topCandidates:
+        - gers: 9bd9f995-e75d-4813-be44-aede180ecd1d
+          version: 4
+          score: 52.9
+          distM: 17.1
+          areaM2: 24.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.1m
+          - polygon-overlap 1.00
+          centroid:
+          - -103.5284574
+          - 46.9171268
+        - gers: 23deb2a0-a8c4-4a60-98b2-f1e15a80ffa7
+          version: 1
+          score: 31.1
+          distM: 38.9
+          areaM2: 46.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.5286943
+          - 46.9172827
+        - gers: badb2f83-c2cd-498f-b032-9fc22db2eb21
+          version: 3
+          score: 30.0
+          distM: 150.5
+          areaM2: 949.2
+          height: 4.836543083190918
+          floors: null
+          name: Theodore Roosevelt National Park Visitor's Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.5262605
+          - 46.9164748
+      review:
+        sculptorAgent: 71275a2d-ff0c-4bcc-9715-6332acd74ee6
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
+  unmatched-76002271:
+    gersId: null
+    nrhpRefs:
+    - '76002271'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, census only (Initial Rock)'
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76002271'
+      name: Initial Rock
+      city: Medora
+      county: Billings
+      address: SE of Medora in Custer National Forest
+      lon: -103.41132754099999
+      lat: 46.807870766000065
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76002271'
+        name: Initial Rock
+        resourceType: site
+        address: SE of Medora in Custer National Forest
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1976-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -103.41132754099999
+        - 46.807870766000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76002271.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76002271.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76002271
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'site: tier S, census only (Initial Rock)'
+        chosen: null
+        topCandidates:
+        - gers: a43ae675-bc9c-4423-a8ef-8be3ded323af
+          version: 4
+          score: 0.0
+          distM: 44.8
+          areaM2: 44.0
+          height: 2.4408397674560547
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.4110668
+          - 46.8074756
+      review:
+        sculptorAgent: 71275a2d-ff0c-4bcc-9715-6332acd74ee6
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
+  02b2bbe1-69f7-4e61-9e9a-90d8a91358b3:
+    gersId: 02b2bbe1-69f7-4e61-9e9a-90d8a91358b3
+    nrhpRefs:
+    - '77001016'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: 77001016/candidate.gltf
+    modelPath: models/north-dakota/billings/77001016/candidate.gltf
+    bytes: 51225
+    sha256: 334ba3076be0687f615777f80225aad98928c275eeeebd66f8fb039eeb8ff4f8
+    web:
+    - ref: '77001016'
+      name: Billings County Courthouse
+      city: Medora
+      county: Billings
+      address: 4th St. and 4th Ave.
+      lon: -103.5227255154
+      lat: 46.9130543385
+      gers: 02b2bbe1-69f7-4e61-9e9a-90d8a91358b3
+      eave: 6.8
+      total: 9.0
+    anchor:
+      lon: -103.5227255154
+      lat: 46.9130543385
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000e345706d72e159c00aa1832ee17447400dc51d6f72e159c08cef3092e2744740f97bce8275e159c0e5f27a8be2744740a67d737f75e159c0f969dc9bdf744740e14d6d5f76e159c0cfea2e9adf744740c3efa65b76e159c024c7e75fdc7447405fa0ff7975e159c04e469561dc7447400ba2a47675e159c0916fa58dd9744740a72a23e472e159c00eedad92d974474084c76dea72e159c0ed03da67df7447408998124974e159c09a057f64df744740b317c04a74e159c0b6a2282be1744740e345706d72e159c00aa1832ee1744740
+      bbox:
+      - -103.5228499
+      - 46.9128892
+      - -103.5226091
+      - 46.9131644
+    metadata:
+      nrhp:
+        ref: '77001016'
+        name: Billings County Courthouse
+        resourceType: building
+        address: 4th St. and 4th Ave.
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1977-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.52260975699994
+        - 46.91285386000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001016.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001016.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001016
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'reassignment by name/form: ''Billings County Courthouse Museum'' 383.7m2 score 57.5 chosen; larger
+          ''Billings Country Courthouse'' 1048.8m2 south is the later courthouse, rejected'
+        chosen:
+          gers: 02b2bbe1-69f7-4e61-9e9a-90d8a91358b3
+          version: 2
+          score: 57.5
+          distM: 4.5
+          areaM2: 383.7
+          height: 5.760005950927734
+          floors: null
+          name: Billings County Courthouse Museum
+          sources: &id003
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id004
+          - dist 4.5m
+          - name-sim 0.88 'Billings County Courthouse Museum'
+          centroid:
+          - -103.5227255
+          - 46.9130543
+        topCandidates:
+        - gers: 57cb6654-33b7-4083-b831-cc98b9eff504
+          version: 3
+          score: 61.7
+          distM: 2.8
+          areaM2: 1048.8
+          height: 6.89513635635376
+          floors: null
+          name: Billings Country Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.8m
+          - name-sim 0.98 'Billings Country Courthouse'
+          centroid:
+          - -103.5227254
+          - 46.9126538
+        - gers: 02b2bbe1-69f7-4e61-9e9a-90d8a91358b3
+          version: 2
+          score: 57.5
+          distM: 4.5
+          areaM2: 383.7
+          height: 5.760005950927734
+          floors: null
+          name: Billings County Courthouse Museum
+          sources: *id003
+          evidence: *id004
+          centroid:
+          - -103.5227255
+          - 46.9130543
+        - gers: b4280599-f8e5-4601-91d7-21fed939ab13
+          version: 2
+          score: 18.4
+          distM: 102.0
+          areaM2: 468.8
+          height: null
+          floors: null
+          name: Billings County Resource Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.74 'Billings County Resource Center'
+          centroid:
+          - -103.5239008
+          - 46.9134066
+        - gers: 263c5adc-562a-4857-b8e0-71f8303b23bd
+          version: 3
+          score: 8.0
+          distM: 32.0
+          areaM2: 1730.4
+          height: 4.508584976196289
+          floors: null
+          name: Medora Community Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5219602
+          - 46.9126462
+        - gers: e94a5d38-b409-4c51-a1f5-b20657b3f5a7
+          version: 1
+          score: 0.0
+          distM: 294.7
+          areaM2: 1705.6
+          height: 1.4406406879425049
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5258688
+          - 46.9109727
+      review:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4
+        largestDiscrepancy: Gable sign is a lettering field only; barred jail windows small; clapboard courses over-pronounced
+          on end wall.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 02b2bbe1-69f7-4e61-9e9a-90d8a91358b3
+      version: 2
+  50382ff0-c74b-4377-b684-70c753bb7c85:
+    gersId: 50382ff0-c74b-4377-b684-70c753bb7c85
+    nrhpRefs:
+    - '77001017'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: 77001017/candidate.gltf
+    modelPath: models/north-dakota/billings/77001017/candidate.gltf
+    bytes: 53795
+    sha256: 92bf8e0e7464654694b4402dd736b008399b77963f158825401c1c649b2a6569
+    web:
+    - ref: '77001017'
+      name: St. Mary's Catholic Church
+      city: Medora
+      county: Billings
+      address: 4th St. and 3rd Ave.
+      lon: -103.5226787
+      lat: 46.91456372
+      gers: 50382ff0-c74b-4377-b684-70c753bb7c85
+      eave: 4.4
+      total: 10.2
+    anchor:
+      lon: -103.5226787
+      lat: 46.91456372
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a82dbf1d72e159c0b70254820f754740d2ac6c1f72e159c0989bb9d1117547400bfec8be75e159c0865edacb11754740e27e1bbd75e159c0a5c5747c0f754740a82dbf1d72e159c0b70254820f754740
+      bbox:
+      - -103.5228116
+      - 46.9145351
+      - -103.5225901
+      - 46.9146063
+    metadata:
+      nrhp:
+        ref: '77001017'
+        name: St. Mary's Catholic Church
+        resourceType: building
+        address: 4th St. and 3rd Ave.
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1977-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.52256522299996
+        - 46.91447313700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001017.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001017.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001017
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain by name: name-sim 1.00 ''St. Mary''s Catholic Church'', score 57.8, 132.3m2 vs nomination
+          24x50ft; heritage-center footprint at point rejected'
+        chosen:
+          gers: 50382ff0-c74b-4377-b684-70c753bb7c85
+          version: 3
+          score: 57.8
+          distM: 7.2
+          areaM2: 132.3
+          height: 4.222961902618408
+          floors: null
+          name: St. Mary's Catholic Church
+          sources: &id005
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id006
+          - dist 7.2m
+          - name-sim 1.00 'St. Mary's Catholic Church'
+          centroid:
+          - -103.5226787
+          - 46.9145637
+        topCandidates:
+        - gers: 50382ff0-c74b-4377-b684-70c753bb7c85
+          version: 3
+          score: 57.8
+          distM: 7.2
+          areaM2: 132.3
+          height: 4.222961902618408
+          floors: null
+          name: St. Mary's Catholic Church
+          sources: *id005
+          evidence: *id006
+          centroid:
+          - -103.5226787
+          - 46.9145637
+        - gers: c67e4959-7316-4a1b-be52-6958af482d22
+          version: 3
+          score: 39.8
+          distM: 0.2
+          areaM2: 749.3
+          height: 5.344105243682861
+          floors: null
+          name: Harold Schafer Heritage Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.2m
+          centroid:
+          - -103.5226776
+          - 46.9144009
+        - gers: d0ee866f-d066-4e25-b220-bf802e71dca5
+          version: 1
+          score: 13.0
+          distM: 78.3
+          areaM2: 162.9
+          height: null
+          floors: null
+          name: Congregational Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'Congregational Church'
+          centroid:
+          - -103.523458
+          - 46.9149588
+        - gers: 93f18385-c8e2-4187-aa92-91a6e7b1d4b9
+          version: 3
+          score: 6.9
+          distM: 33.1
+          areaM2: 343.3
+          height: 3.5494816303253174
+          floors: 1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5220234
+          - 46.9145686
+        - gers: b0e63540-e9e2-4c97-aec0-03f1ce2e86f8
+          version: 2
+          score: 2.7
+          distM: 37.3
+          areaM2: 77.6
+          height: 2.287693977355957
+          floors: null
+          name: Medora Grazing Association
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5228208
+          - 46.91415
+      review:
+        verdict: PASS
+        mean: 3.9
+        scores:
+          massing_roof: 4
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 4
+          footprint_fit: 4.5
+        largestDiscrepancy: Open belfry posts and sacristy simplified; lancets fewer/less tall than documented four
+          per side.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 50382ff0-c74b-4377-b684-70c753bb7c85
+      version: 3
+  58810346-bc6b-4c96-9fa2-18e53e7ce01b:
+    gersId: 58810346-bc6b-4c96-9fa2-18e53e7ce01b
+    nrhpRefs:
+    - '77001018'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: 77001018/candidate.gltf
+    modelPath: models/north-dakota/billings/77001018/candidate.gltf
+    bytes: 70315
+    sha256: 047924a53da43ff4a6f073a5a33ba59c2ca06552305b223fd8eef7f8791e35c8
+    web:
+    - ref: '77001018'
+      name: Von Hoffman House
+      city: Medora
+      county: Billings
+      address: Broadway and 5th St.
+      lon: -103.52176486
+      lat: 46.91398516
+      gers: 58810346-bc6b-4c96-9fa2-18e53e7ce01b
+      eave: 4.2
+      total: 7.4
+    anchor:
+      lon: -103.52176486
+      lat: 46.91398516
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009d6e8f9463e159c03efc4685fb7447409d6e8f9463e159c024d6e253007547402549c62066e159c0068f256200754740a8cbbd1b66e159c020b58993fb7447409d6e8f9463e159c03efc4685fb744740
+      bbox:
+      - -103.5218584
+      - 46.9139258
+      - -103.5217029
+      - 46.9140742
+    metadata:
+      nrhp:
+        ref: '77001018'
+        name: Von Hoffman House
+        resourceType: building
+        address: Broadway and 5th St.
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1977-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.52178990399995
+        - 46.91401316500003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77001018.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77001018.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77001018
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint, name-sim 1.00 ''Von Hoffman House'', score 115.0, 192.8m2'
+        chosen:
+          gers: 58810346-bc6b-4c96-9fa2-18e53e7ce01b
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 192.8
+          height: 5.009631156921387
+          floors: null
+          name: Von Hoffman House
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Von Hoffman House'
+          centroid:
+          - -103.5217649
+          - 46.9139852
+        topCandidates:
+        - gers: 58810346-bc6b-4c96-9fa2-18e53e7ce01b
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 192.8
+          height: 5.009631156921387
+          floors: null
+          name: Von Hoffman House
+          sources: *id007
+          evidence: *id008
+          centroid:
+          - -103.5217649
+          - 46.9139852
+        - gers: 245a19ba-db49-4f1b-ba1e-50b41f27e68a
+          version: 3
+          score: 14.1
+          distM: 25.9
+          areaM2: 136.7
+          height: 5.557740211486816
+          floors: 1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5222024
+          - 46.913936
+        - gers: df8a0867-4949-479f-aaa7-e41e03c97adb
+          version: 2
+          score: 13.0
+          distM: 185.4
+          areaM2: 47.5
+          height: 2.2702908515930176
+          floors: null
+          name: Hyde House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Hyde House'
+          centroid:
+          - -103.5242567
+          - 46.9141424
+        - gers: 7b8e86e6-98e4-4e54-9bca-8b4527960660
+          version: 3
+          score: 1.5
+          distM: 38.5
+          areaM2: 101.2
+          height: 5.205717086791992
+          floors: 1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.5223524
+          - 46.9139616
+        - gers: 21a9b343-30bb-4a5c-a26a-27cef957421d
+          version: 1
+          score: 0.0
+          distM: 272.6
+          areaM2: 493.9
+          height: null
+          floors: 2
+          name: Jean's Place
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.5196742
+          - 46.911776
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.5
+        largestDiscrepancy: 2/2 sash and double-header arches still coarse; side elevation sparse.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 58810346-bc6b-4c96-9fa2-18e53e7ce01b
+      version: 3
+  e52fd38a-ecea-4303-a17d-40b22856df66:
+    gersId: e52fd38a-ecea-4303-a17d-40b22856df66
+    nrhpRefs:
+    - '94000731'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Billings
+    countySlug: billings
+    alsoInCounties: []
+    modelFile: 94000731/candidate.gltf
+    modelPath: models/north-dakota/billings/94000731/candidate.gltf
+    bytes: 63609
+    sha256: 36db5cd3f7ce80a36a74c45ea0337bf8501357e4b7adc2efac00ebda4c8ec9f6
+    web:
+    - ref: '94000731'
+      name: Peaceful Valley Ranch
+      city: Medora
+      county: Billings
+      address: N of Medora near Little Missouri R., Theodore Roosevelt National Park
+      lon: -103.50394222
+      lat: 46.95877206
+      gers: e52fd38a-ecea-4303-a17d-40b22856df66
+      eave: 3.6
+      total: 6.1
+    anchor:
+      lon: -103.50394222
+      lat: 46.95877206
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002788ba0f40e059c0fad0aa3bbb7a474056061f9441e059c05fded220bb7a4740731fca6141e059c0794ceec1b57a47407a41fadc3fe059c0143fc6dcb57a47402788ba0f40e059c0fad0aa3bbb7a4740
+      bbox:
+      - -103.5040026
+      - 46.9586718
+      - -103.5038979
+      - 46.9588389
+    metadata:
+      nrhp:
+        ref: '94000731'
+        name: Peaceful Valley Ranch
+        resourceType: building
+        address: N of Medora near Little Missouri R., Theodore Roosevelt National Park
+        city: Medora
+        county: Billings
+        state: NORTH DAKOTA
+        certDate: 1994-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -103.50399542699995
+        - 46.95877765400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000731
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint score 90.0, 129.1m2, 18.1x7.1m vs house 58x22ft; complex principal
+          building only'
+        chosen:
+          gers: e52fd38a-ecea-4303-a17d-40b22856df66
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 129.1
+          height: 4.344450950622559
+          floors: null
+          name: null
+          sources: &id009
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id010
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -103.5039422
+          - 46.9587721
+        topCandidates:
+        - gers: e52fd38a-ecea-4303-a17d-40b22856df66
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 129.1
+          height: 4.344450950622559
+          floors: null
+          name: null
+          sources: *id009
+          evidence: *id010
+          centroid:
+          - -103.5039422
+          - 46.9587721
+        - gers: c93e2805-3811-4fa6-b0fe-c6e7c39cf690
+          version: 2
+          score: 22.8
+          distM: 17.2
+          areaM2: 106.5
+          height: 3.8938848972320557
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -103.5039856
+          - 46.9589901
+        - gers: 84196613-d881-4716-bde7-c994f0015bbf
+          version: 3
+          score: 0.0
+          distM: 52.7
+          areaM2: 158.8
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.5032457
+          - 46.9586958
+        - gers: 88d4066a-677f-47bb-b33f-fdd14827d917
+          version: 1
+          score: 0.0
+          distM: 67.2
+          areaM2: 32.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.5031208
+          - 46.9590051
+        - gers: 6ca8b7ec-53ae-4564-89c1-429086ae7a2b
+          version: 1
+          score: 0.0
+          distM: 55.0
+          areaM2: 24.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.5032969
+          - 46.9590045
+      review:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 4.5
+        largestDiscrepancy: Log vs clapboard distinction only at north end; enclosed south porch/east porch still
+          simplified.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: e52fd38a-ecea-4303-a17d-40b22856df66
+      version: 3

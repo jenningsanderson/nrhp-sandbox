@@ -1,0 +1,407 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Dunn
+countySlug: dunn
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -102.94163494934176
+- 46.99159980100008
+- -102.36414775499995
+- 47.70343050800004
+counts:
+  entries: 3
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  10f65ce7-b298-443a-820a-dd824c3da2d8:
+    gersId: 10f65ce7-b298-443a-820a-dd824c3da2d8
+    nrhpRefs:
+    - '15000422'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted; Church now at documented
+      21x24ft scale with de-greened chimney/windows, but 120.5m2 oversize footprint/54m cemetery-point identity
+      trap remains.
+    heldRefs:
+    - '15000422'
+    county: Dunn
+    countySlug: dunn
+    alsoInCounties: []
+    modelFile: 15000422/candidate.gltf
+    modelPath: models/north-dakota/dunn/15000422/candidate.gltf
+    bytes: 134316
+    sha256: d341326442c2bcb5ba528dce278b5fc5cdf7d4f9f8f68ef16af5427bf19cb246
+    web:
+    - ref: '15000422'
+      name: Independence Congregational Church
+      city: Mandaree
+      county: Dunn
+      address: BIA Rd. 13
+      lon: -102.376335075
+      lat: 47.69451935
+      gers: 10f65ce7-b298-443a-820a-dd824c3da2d8
+      eave: 4.6
+      total: 10.2
+    anchor:
+      lon: -102.376335075
+      lat: 47.69451935
+      method: footprint-ring-vertex-mean
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009cf3f862149859c0c5515ed0e7d84740fbdef0cc159859c05320b3b3e8d847408377a85c179859c0a95ec834e4d847405a2c45f2159859c01b907351e3d847409cf3f862149859c0c5515ed0e7d84740
+      bbox:
+      - -102.3764259
+      - 47.6944372
+      - -102.3762443
+      - 47.6946015
+    metadata:
+      nrhp:
+        ref: '15000422'
+        name: Independence Congregational Church
+        resourceType: building
+        address: BIA Rd. 13
+        city: Mandaree
+        county: Dunn
+        state: NORTH DAKOTA
+        certDate: 2015-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.37714775499995
+        - 47.69443050800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000422.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000422.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000422
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned by name (score 17.9, dist 54.3m)
+        chosen:
+          gers: 10f65ce7-b298-443a-820a-dd824c3da2d8
+          score: 17.9
+          distM: 54.3
+          areaM2: 120.5
+          height: null
+          name: Independence Church
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - name-sim 0.72 'Independence Church'
+          centroid: &id003
+          - -102.3763351
+          - 47.6945193
+        topCandidates:
+        - gers: 10f65ce7-b298-443a-820a-dd824c3da2d8
+          score: 17.9
+          distM: 54.3
+          areaM2: 120.5
+          height: null
+          name: Independence Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        decision: 'Reassigned to 10f65ce7 ''Independence Church'' (only building within 566m in local search; NRHP
+          point at cemetery/UTM west of building). Nearest-is-wrong rejected: no nearer candidate exists; name+isolation
+          convergence. Footprint 16.8x7.1m oversize vs documented plan, flagged.'
+      review:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3
+          materials_color: 3
+          footprint_fit: 2.5
+        largestDiscrepancy: Church now at documented 21x24ft scale with de-greened chimney/windows, but 120.5m2
+          oversize footprint/54m cemetery-point identity trap remains.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 10f65ce7-b298-443a-820a-dd824c3da2d8
+      version: 1
+  unmatched-79001772:
+    gersId: null
+    nrhpRefs:
+    - '79001772'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings
+      not individually matched this run'
+    heldRefs: []
+    county: Dunn
+    countySlug: dunn
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79001772'
+      name: Hutmacher Farm
+      city: Manning
+      county: Dunn
+      address: NW of Manning
+      lon: -102.92863494934176
+      lat: 47.2794879047204
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79001772'
+        name: Hutmacher Farm
+        resourceType: district
+        address: NW of Manning
+        city: Manning
+        county: Dunn
+        state: NORTH DAKOTA
+        certDate: 1979-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 6
+        point:
+        - -102.92863494934176
+        - 47.2794879047204
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001772.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001772.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001772
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 451f3f4a-5f07-4908-aede-1d6e9f79aeeb
+          score: 30.0
+          distM: 293.1
+          areaM2: 28.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.9252269
+          - 47.2781852
+        - gers: 21154b45-7e69-4eb6-a091-7a042f2608d2
+          score: 30.0
+          distM: 82.5
+          areaM2: 140.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.928986
+          - 47.2802418
+        - gers: c8b00e2d-b642-40c0-9d18-44eaa166feb1
+          score: 30.0
+          distM: 105.6
+          areaM2: 30.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.929277
+          - 47.2803615
+        - gers: 7151e597-726e-4672-9e23-3d2efbc1a2c3
+          score: 30.0
+          distM: 103.1
+          areaM2: 33.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.9286265
+          - 47.28044
+        - gers: 7bf00fcc-7d25-44dc-9a1a-4c1f819fdd1e
+          score: 30.0
+          distM: 109.9
+          areaM2: 35.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.928804
+          - 47.280501
+      review: null
+  58a652a6-78e5-4bd2-9e83-f87fd18cb7a6:
+    gersId: 58a652a6-78e5-4bd2-9e83-f87fd18cb7a6
+    nrhpRefs:
+    - '86000161'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Dunn
+    countySlug: dunn
+    alsoInCounties: []
+    modelFile: 86000161/candidate.gltf
+    modelPath: models/north-dakota/dunn/86000161/candidate.gltf
+    bytes: 193597
+    sha256: 1e27663601b0692e1520e92ec1b6418c6f40cd369361b71ae5f3a7ca5f23f489
+    web:
+    - ref: '86000161'
+      name: Saints Peter and Paul Church
+      city: New Hradec
+      county: Dunn
+      address: N/A
+      lon: -102.8838668
+      lat: 47.00050481666667
+      gers: 58a652a6-78e5-4bd2-9e83-f87fd18cb7a6
+      eave: 7.5
+      total: 17.5
+    anchor:
+      lon: -102.8838668
+      lat: 47.00050481666667
+      method: footprint-ring-vertex-mean
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000dcfe4b088cb859c07f9b6ad212804740d853612294b859c0b5f6e39b12804740de58501894b859c0b05989d40f80474079aae8b493b859c06f980dd70f80474026ac8db193b859c05e47c1f80e8047408f05e0fa8bb859c0fe6c9a2d0f804740dcfe4b088cb859c07f9b6ad212804740
+      bbox:
+      - -102.8840414
+      - 47.0004569
+      - -102.8835437
+      - 47.0005744
+    metadata:
+      nrhp:
+        ref: '86000161'
+        name: Saints Peter and Paul Church
+        resourceType: building
+        address: N/A
+        city: New Hradec
+        county: Dunn
+        state: NORTH DAKOTA
+        certDate: 1986-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.88394381999996
+        - 47.00059980100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000161.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000161.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000161
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: confident
+        chosen:
+          gers: 58a652a6-78e5-4bd2-9e83-f87fd18cb7a6
+          score: 61.6
+          distM: 3.4
+          areaM2: 460.7
+          height: 6.6654953956604
+          name: Saints Peter and Paul Church
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 3.4m
+          - name-sim 1.00 'Saints Peter and Paul Church'
+          centroid: &id006
+          - -102.8837899
+          - 47.000516
+        topCandidates:
+        - gers: 58a652a6-78e5-4bd2-9e83-f87fd18cb7a6
+          score: 61.6
+          distM: 3.4
+          areaM2: 460.7
+          height: 6.6654953956604
+          name: Saints Peter and Paul Church
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: c3c4a3ae-2307-4ace-bd19-d01f4c6140fd
+          score: 14.1
+          distM: 25.9
+          areaM2: 214.8
+          height: 5.41815185546875
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.8842294
+          - 47.0003412
+        - gers: 91e70de1-1b33-42e9-875e-d27816e121eb
+          score: 0.0
+          distM: 248.0
+          areaM2: 362.4
+          height: 4.31771993637085
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.8862844
+          - 46.9989123
+        - gers: 809eef84-31b7-47af-b16f-f7191a35c6f1
+          score: 0.0
+          distM: 256.4
+          areaM2: 126.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.8813855
+          - 46.9990019
+        - gers: a7947071-5d3d-4a78-a4b8-4df98f3cec50
+          score: 0.0
+          distM: 169.7
+          areaM2: 121.4
+          height: 2.6556224822998047
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.8837474
+          - 46.999017
+        decision: Chosen 58a652a6 score61.6, 3.4m, name-sim 1.00; footprint 37.6x12.3m vs documented 33.5x14.0m.
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 4
+          openings_bays: 3
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4
+        largestDiscrepancy: Slim tall spire and east gabled bays now match photos; buttresses still post-like and
+          Tudor tracery simplified.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 58a652a6-78e5-4bd2-9e83-f87fd18cb7a6
+      version: 2

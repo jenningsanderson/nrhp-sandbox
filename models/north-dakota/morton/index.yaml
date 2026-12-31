@@ -1,0 +1,1685 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Morton
+countySlug: morton
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -102.076986
+- 46.445468
+- -100.629472
+- 46.935872
+counts:
+  entries: 11
+  finished: 3
+  held: 5
+  queued: 0
+  unmatched: 3
+  publishableRefs: 3
+models:
+  cdc815b7-8a3c-4776-a527-6b50b42d9f19:
+    gersId: cdc815b7-8a3c-4776-a527-6b50b42d9f19
+    nrhpRefs:
+    - '00001642'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted; Merged church+hall footprint
+      caps fit below bar; hall still competes with nave despite lowering.
+    heldRefs:
+    - '00001642'
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 00001642/candidate.gltf
+    modelPath: models/north-dakota/morton/00001642/candidate.gltf
+    bytes: 74444
+    sha256: 5cffbccf4b16b6315220d5cc0980aee320fd5ed52950c22b7dd16f887e7298d7
+    web:
+    - ref: '00001642'
+      name: German Evangelical St. Johns Church--Deutsche Evangelische St. Johannes Kirche
+      city: Hebron
+      county: Morton
+      address: 624 Church Ave.
+      lon: -102.0468346467
+      lat: 46.9036998867
+      gers: cdc815b7-8a3c-4776-a527-6b50b42d9f19
+      eave: 7.0
+      total: 24.0
+    anchor:
+      lon: -102.0468346467
+      lat: 46.9036998867
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000002b12b81afe8259c0d5720c6da573474078da75cafe8259c018a5958cad734740c7ce801ffa8259c053477d48ae73474074435376fa8259c05d876a4ab2734740cbd53494ff8259c0586e0e7cb173474012b3a899ff8259c0874ecfbbb17347406b82a8fb008359c028ea7184b1734740b84d02e5008359c0b22fd978b07347405e190a8e018359c05fc1ec54af734740d030105f018359c07e569929ad734740f939f4cc018359c0dd5ed218ad7347400bbf8a42018359c04051d9b0a67347408959d4ccff8259c0f2b391eba67347402a0c80a7ff8259c0cf11f92ea57347402b12b81afe8259c0d5720c6da5734740
+      bbox:
+      - -102.0469849
+      - 46.9034785
+      - -102.0465163
+      - 46.9038785
+    metadata:
+      nrhp:
+        ref: '00001642'
+        name: German Evangelical St. Johns Church--Deutsche Evangelische St. Johannes Kirche
+        resourceType: building
+        address: 624 Church Ave.
+        city: Hebron
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 2001-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.04700307799999
+        - 46.903801944000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001642.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001642.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001642
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: score 37.0 >=34, 3.0m from point, but 804.8m2 footprint merges church with adjacent hall/school
+          mass; held merged, church nave/tower placed in west portion, remainder as low hall
+        chosen:
+          gers: cdc815b7-8a3c-4776-a527-6b50b42d9f19
+          version: 1
+          score: 37.0
+          distM: 3.0
+          areaM2: 804.8
+          height: null
+          floors: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 3.0m
+          centroid:
+          - -102.0468346
+          - 46.9036999
+        topCandidates:
+        - gers: cdc815b7-8a3c-4776-a527-6b50b42d9f19
+          version: 1
+          score: 37.0
+          distM: 3.0
+          areaM2: 804.8
+          height: null
+          floors: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid:
+          - -102.0468346
+          - 46.9036999
+        - gers: a2b952c6-5a75-43e5-ab8d-f9aac7980bf6
+          version: 2
+          score: 3.6
+          distM: 36.4
+          areaM2: 127.5
+          height: 4.187666416168213
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.0475797
+          - 46.9037042
+        - gers: 4124cbdf-44ea-45ca-b39f-4597d60ca4a7
+          version: 1
+          score: 1.5
+          distM: 38.5
+          areaM2: 99.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.0475882
+          - 46.9038522
+        - gers: deb69e47-c29b-4d02-bfb5-4bd2df4a5492
+          version: 1
+          score: 0.0
+          distM: 289.9
+          areaM2: 14.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.0470395
+          - 46.9011763
+        - gers: 882b96d0-3d50-4129-9e86-9891bc56ee5b
+          version: 1
+          score: 0.0
+          distM: 207.4
+          areaM2: 99.9
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.0451993
+          - 46.902324
+      review:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 2.5
+        largestDiscrepancy: Merged church+hall footprint caps fit below bar; hall still competes with nave despite
+          lowering.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: cdc815b7-8a3c-4776-a527-6b50b42d9f19
+      version: 1
+  b848b079-d349-4dff-b6dc-c561de14bb6d:
+    gersId: b848b079-d349-4dff-b6dc-c561de14bb6d
+    nrhpRefs:
+    - '100001364'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.9, verdict HELD); ships with quality noted; Text-only: primary facade/HIGH
+      SCHOOL relief/bracketed cornice and addition chronology not legible; windows sparse on sprawling flat-roof
+      complex.'
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 100001364/candidate.gltf
+    modelPath: models/north-dakota/morton/100001364/candidate.gltf
+    bytes: 339347
+    sha256: 70bc078f76744c72d8a56a747f995a6a11a85b2fd3938b8a3ca32cfb0deb1b9f
+    web:
+    - ref: '100001364'
+      name: Mandan High School
+      city: Mandan
+      county: Morton
+      address: 406 4th St.
+      lon: -100.8960983724
+      lat: 46.8303764586
+      gers: b848b079-d349-4dff-b6dc-c561de14bb6d
+      eave: 8.0
+      total: 9.2
+    anchor:
+      lon: -100.8960983724
+      lat: 46.8303764586
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001d00000092f1de07563959c0563a692b406a4740bca13a67553959c0bba3b558406a47406947bb1b553959c0399dbf643e6a47407c485398523959c0f8c19e1b3f6a4740992a1895543959c0eb724a404c6a4740ce6850d9553959c0f72004e44b6a474045f872fa553959c0b573f5be4c6a474010447122553959c0261532fc4c6a4740f1c86999563959c0bc3fdeab566a4740378364a6593959c0d46d3fcf556a47401468661c593959c0b275ba3d526a47406dc7d45d593959c0e8fe452b526a4740cccf0d4d593959c06bf706ba516a47405b9e62305a3959c0a7576f79516a47400d8eed105a3959c077bf65a9506a4740491c68f4593959c0139ed0eb4f6a4740bb4d1311593959c0d73d682c506a474091442fa3583959c0f61acc704d6a4740af5dda70583959c0df0c480c4c6a4740fdb8a239573959c0eba05c644c6a4740fde95097563959c0ff791a30486a4740ce8536a5613959c0c5c9fd0e456a4740272724e3623959c0bb302d454d6a4740e3b2c00d673959c06ec72f174c6a474014121f8e643959c01186a6913b6a474058868263603959c05eefa3bf3c6a4740da92b0ca603959c09e1a796a3f6a474015e7035d563959c07361495e426a474092f1de07563959c0563a692b406a4740
+      bbox:
+      - -100.8969149
+      - 46.8299429
+      - -100.8956662
+      - 46.83077
+    metadata:
+      nrhp:
+        ref: '100001364'
+        name: Mandan High School
+        resourceType: building
+        address: 406 4th St.
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 2017-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -100.89620863999994
+        - 46.83021014000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001364.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001364.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001364
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint score 90.0, name ''Historic Apartments on 4th'', 3280.6m2 merged
+          complex footprint; whole complex mass modelled, additions flagged in evidence'
+        chosen:
+          gers: b848b079-d349-4dff-b6dc-c561de14bb6d
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 3280.6
+          height: null
+          floors: null
+          name: Historic Apartments on 4th
+          sources: &id003
+          - OpenStreetMap
+          evidence: &id004
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -100.8960984
+          - 46.8303765
+        topCandidates:
+        - gers: b848b079-d349-4dff-b6dc-c561de14bb6d
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 3280.6
+          height: null
+          floors: null
+          name: Historic Apartments on 4th
+          sources: *id003
+          evidence: *id004
+          centroid:
+          - -100.8960984
+          - 46.8303765
+        - gers: e81d9169-9013-4b63-a921-2c3fd27f39f9
+          version: 1
+          score: 15.0
+          distM: 25.0
+          areaM2: 126.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.8960972
+          - 46.8304978
+        - gers: 3b29d8c9-3ffa-41cf-86e0-fa307656fc43
+          version: 2
+          score: 0.0
+          distM: 295.9
+          areaM2: 168.8
+          height: 5.072347164154053
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8965896
+          - 46.8274966
+        - gers: dd574825-87f1-4a3a-890b-126003f83265
+          version: 2
+          score: 0.0
+          distM: 288.1
+          areaM2: 506.0
+          height: 5.108110427856445
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.894979
+          - 46.8275897
+        - gers: 2e325150-2c4e-4fc5-8669-ac39a7cb84ab
+          version: 4
+          score: 0.0
+          distM: 288.1
+          areaM2: 119.1
+          height: 4.438682556152344
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8953798
+          - 46.8276258
+      review:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 3
+          openings_bays: 2.5
+          features: 2.5
+          materials_color: 3.5
+          footprint_fit: 3
+        largestDiscrepancy: 'Text-only: primary facade/HIGH SCHOOL relief/bracketed cornice and addition chronology
+          not legible; windows sparse on sprawling flat-roof complex.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: b848b079-d349-4dff-b6dc-c561de14bb6d
+      version: 1
+  11c2b01d-55f0-4d64-aff9-41832ecdc40a:
+    gersId: 11c2b01d-55f0-4d64-aff9-41832ecdc40a
+    nrhpRefs:
+    - '14000335'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted; Text-only: eight dormers
+      not all legible (two per visible slope), long-wall windows sparse vs 32x120ft hotel.'
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 14000335/candidate.gltf
+    modelPath: models/north-dakota/morton/14000335/candidate.gltf
+    bytes: 125885
+    sha256: f1977b64d8b630506c26666b9ca5caa8c49c58f8a97818e2000425b4fac51313
+    web:
+    - ref: '14000335'
+      name: Hotel Brown
+      city: Flasher
+      county: Morton
+      address: 202 Main St. N.
+      lon: -101.2325495353
+      lat: 46.4545610765
+      gers: 11c2b01d-55f0-4d64-aff9-41832ecdc40a
+      eave: 6.8
+      total: 9.6
+    anchor:
+      lon: -101.2325495353
+      lat: 46.4545610765
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000009e150786e24e59c0dccbc7ff2e3a4740fc170802e44e59c01e8d43fd2e3a4740c7777302e44e59c0d0effb372f3a47403287eea3e44e59c03b3025372f3a4740672783a3e44e59c089cd6cfc2e3a47405b03006ce54e59c05f4ebffa2e3a47400805a568e54e59c04f93196f2b3a4740596144ecdd4e59c008cdae7b2b3a4740ac5f9fefdd4e59c04d3ff2182f3a4740c9ffe4efde4e59c023c044172f3a47401dfe3ff3de4e59c0f28b5c81323a474010a67224e14e59c09f8d017e323a474087078321e14e59c02fca22032f3a4740da0242ebe14e59c0064b75012f3a4740da0242ebe14e59c0b8ad2d3c2f3a474068757286e24e59c023ee563b2f3a47409e150786e24e59c0dccbc7ff2e3a4740
+      bbox:
+      - -101.2327528
+      - 46.4544505
+      - -101.2322951
+      - 46.4546663
+    metadata:
+      nrhp:
+        ref: '14000335'
+        name: Hotel Brown
+        resourceType: building
+        address: 202 Main St. N.
+        city: Flasher
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 2014-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.23251507399999
+        - 46.45451480100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000335.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000335.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000335
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint score 90.0, 549.4m2 incl porch/additions; 35.0m length vs 120ft nomination'
+        chosen:
+          gers: 11c2b01d-55f0-4d64-aff9-41832ecdc40a
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 549.4
+          height: 4.788271903991699
+          floors: null
+          name: null
+          sources: &id005
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id006
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -101.2325495
+          - 46.4545611
+        topCandidates:
+        - gers: 11c2b01d-55f0-4d64-aff9-41832ecdc40a
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 549.4
+          height: 4.788271903991699
+          floors: null
+          name: null
+          sources: *id005
+          evidence: *id006
+          centroid:
+          - -101.2325495
+          - 46.4545611
+        - gers: 0fb88459-7ccd-48f4-9406-750063769672
+          version: 1
+          score: 13.4
+          distM: 26.6
+          areaM2: 66.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.2328989
+          - 46.4544906
+        - gers: 2483df00-714b-4b27-a929-e591c504211e
+          version: 1
+          score: 7.2
+          distM: 32.8
+          areaM2: 391.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.2324829
+          - 46.4541697
+        - gers: 04b2d1a1-ed18-4073-aa16-3721ecb68843
+          version: 1
+          score: 3.4
+          distM: 36.6
+          areaM2: 384.8
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.232476
+          - 46.4549442
+        - gers: f556e1d2-745e-4727-afd1-25930e9f4c05
+          version: 1
+          score: 0.0
+          distM: 298.2
+          areaM2: 16.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.2324464
+          - 46.4518102
+      review:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3
+          openings_bays: 2.5
+          features: 3
+          materials_color: 3
+          footprint_fit: 4
+        largestDiscrepancy: 'Text-only: eight dormers not all legible (two per visible slope), long-wall windows
+          sparse vs 32x120ft hotel.'
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 11c2b01d-55f0-4d64-aff9-41832ecdc40a
+      version: 3
+  unmatched-80002920:
+    gersId: null
+    nrhpRefs:
+    - '80002920'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, census only (Huff State Historic Site)'
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002920'
+      name: Huff State Historic Site (32MO11)
+      city: Huff
+      county: Morton
+      address: SE of Huff
+      lon: -100.64259210966374
+      lat: 46.618550503972074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002920'
+        name: Huff State Historic Site (32MO11)
+        resourceType: site
+        address: SE of Huff
+        city: Huff
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1980-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -100.64259210966374
+        - 46.618550503972074
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002920.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002920.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002920
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'site: tier S, census only (Huff State Historic Site)'
+        chosen: null
+        topCandidates:
+        - gers: 9a92ce1e-4245-49e9-96d5-c92f11f7090e
+          version: 4
+          score: 0.0
+          distM: 213.4
+          areaM2: 77.6
+          height: 3.083016872406006
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6446848
+          - 46.6172268
+        - gers: 452477c8-edf2-4d8d-b99d-2e8736adc53c
+          version: 4
+          score: 0.0
+          distM: 193.4
+          areaM2: 165.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6445926
+          - 46.6174248
+        - gers: d4b2299e-9bdc-4af4-999f-086f0d329136
+          version: 4
+          score: 0.0
+          distM: 209.3
+          areaM2: 60.3
+          height: 3.554703950881958
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.6450144
+          - 46.6175954
+      review:
+        sculptorAgent: 71275a2d-ff0c-4bcc-9715-6332acd74ee6
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
+  035500bb-d817-4a6e-b49a-d3c4bc2126d1:
+    gersId: 035500bb-d817-4a6e-b49a-d3c4bc2126d1
+    nrhpRefs:
+    - '80002921'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted; Polygonal dormers and full
+      west Ionic porch remain on far/sparse elevations; leaded glass only as muntin grids.
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 80002921/candidate.gltf
+    modelPath: models/north-dakota/morton/80002921/candidate.gltf
+    bytes: 153207
+    sha256: 9edcdf6d30c7f9f2099540e38aabbb76721d6be059dd2636bcbca93eef1c0a68
+    web:
+    - ref: '80002921'
+      name: Welsh House
+      city: Mandan
+      county: Morton
+      address: 208 5th Ave., NW
+      lon: -100.8972787286
+      lat: 46.8272555429
+      gers: 035500bb-d817-4a6e-b49a-d3c4bc2126d1
+      eave: 6.2
+      total: 8.9
+    anchor:
+      lon: -100.8972787286
+      lat: 46.8272555429
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000075ea25216c3959c0261e5036e569474085a5cbac6f3959c0a95ec834e469474097416b346f3959c0ab6a381be16947407bc102f36b3959c009b5f006e2694740872705276c3959c0a94a5b5ce369474093ecc7dc6b3959c032005471e369474075ea25216c3959c0261e5036e5694740
+      bbox:
+      - -100.8974411
+      - 46.8271822
+      - -100.8972084
+      - 46.8273075
+    metadata:
+      nrhp:
+        ref: '80002921'
+        name: Welsh House
+        resourceType: building
+        address: 208 5th Ave., NW
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.89730962899995
+        - 46.827191319000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002921.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002921.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002921
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: score 39.4 >=34, 0.6m from NRHP point, 174.7m2; rival house footprint 4.6m south noted, nearest
+          chosen
+        chosen:
+          gers: 035500bb-d817-4a6e-b49a-d3c4bc2126d1
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 174.7
+          height: 5.212975978851318
+          floors: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 0.6m
+          centroid:
+          - -100.8972787
+          - 46.8272555
+        topCandidates:
+        - gers: 035500bb-d817-4a6e-b49a-d3c4bc2126d1
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 174.7
+          height: 5.212975978851318
+          floors: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid:
+          - -100.8972787
+          - 46.8272555
+        - gers: c0dbdd7b-1fbe-438c-8ae2-f7f8960fd68a
+          version: 2
+          score: 35.4
+          distM: 4.6
+          areaM2: 122.7
+          height: 5.526464939117432
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 4.6m
+          centroid:
+          - -100.8973303
+          - 46.8271045
+        - gers: b0396e9f-b453-4b72-8beb-9a61e1835180
+          version: 2
+          score: 26.7
+          distM: 13.3
+          areaM2: 310.9
+          height: 6.0037336349487305
+          floors: null
+          name: Saint Michael's Roman Catholic Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.3m
+          centroid:
+          - -100.8973194
+          - 46.8273757
+        - gers: a89d121a-5726-4282-92cc-90fe523b44f1
+          version: 1
+          score: 23.8
+          distM: 16.2
+          areaM2: 148.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.2m
+          centroid:
+          - -100.8970263
+          - 46.8271927
+        - gers: 6f3a05ad-7120-4e4f-9efa-9f86ca75f006
+          version: 2
+          score: 19.2
+          distM: 20.8
+          areaM2: 74.9
+          height: 5.664493083953857
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -100.8972884
+          - 46.8269736
+      review:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 3.5
+        largestDiscrepancy: Polygonal dormers and full west Ionic porch remain on far/sparse elevations; leaded
+          glass only as muntin grids.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 035500bb-d817-4a6e-b49a-d3c4bc2126d1
+      version: 2
+  33359763-dce2-445a-9852-97a21ab2f7ce:
+    gersId: 33359763-dce2-445a-9852-97a21ab2f7ce
+    nrhpRefs:
+    - '83001938'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 83001938/candidate.gltf
+    modelPath: models/north-dakota/morton/83001938/candidate.gltf
+    bytes: 289879
+    sha256: 2f2e2d5bdb7a4dd478c4dabab501b3ede5752d0f5fe4b36b69a7aee74a351a93
+    web:
+    - ref: '83001938'
+      name: Lewis and Clark Hotel
+      city: Mandan
+      county: Morton
+      address: 404 W. Main St.
+      lon: -100.8948093333
+      lat: 46.8260229667
+      gers: 33359763-dce2-445a-9852-97a21ab2f7ce
+      eave: 15.0
+      total: 16.3
+    anchor:
+      lon: -100.8948093333
+      lat: 46.8260229667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000531fed24473959c01a44b5d2b5694740cbe89150443959c014252191b669474089df5ee3443959c0d06ba285ba69474009b42a78403959c017d0b0bdbb69474074ac9c07413959c0f12fdd7fbf694740316c83c9433959c075cc79c6be6947405a023add433959c03fcd2445bf6947409983fb5c483959c04b677110be694740531fed24473959c01a44b5d2b5694740
+      bbox:
+      - -100.8950417
+      - 46.8258613
+      - -100.8945599
+      - 46.8261566
+    metadata:
+      nrhp:
+        ref: '83001938'
+        name: Lewis and Clark Hotel
+        resourceType: building
+        address: 404 W. Main St.
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1983-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.89490662199995
+        - 46.825971225000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001938.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001938.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001938
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint score 90.0, 672.5m2; 28.5x34.4m vs 100x130ft nomination'
+        chosen:
+          gers: 33359763-dce2-445a-9852-97a21ab2f7ce
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 672.5
+          height: null
+          floors: null
+          name: null
+          sources: &id009
+          - OpenStreetMap
+          evidence: &id010
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -100.8948093
+          - 46.826023
+        topCandidates:
+        - gers: 33359763-dce2-445a-9852-97a21ab2f7ce
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 672.5
+          height: null
+          floors: null
+          name: null
+          sources: *id009
+          evidence: *id010
+          centroid:
+          - -100.8948093
+          - 46.826023
+        - gers: 0ba6af8d-3a88-42a2-878e-33c2f1a1f378
+          version: 1
+          score: 33.5
+          distM: 6.5
+          areaM2: 897.8
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.5m
+          centroid:
+          - -100.8946461
+          - 46.8261137
+        - gers: 7730c192-b18c-4d64-9010-e65120beba0e
+          version: 1
+          score: 33.0
+          distM: 7.0
+          areaM2: 289.8
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.0m
+          centroid:
+          - -100.8950682
+          - 46.8260088
+        - gers: 2985656d-f0ac-4706-9981-78973e1dcafa
+          version: 1
+          score: 25.5
+          distM: 14.5
+          areaM2: 147.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.5m
+          centroid:
+          - -100.8951588
+          - 46.8259618
+        - gers: 8d7a80de-2e34-4cba-8ec1-5750c5dfcdc8
+          version: 1
+          score: 17.6
+          distM: 22.4
+          areaM2: 250.0
+          height: null
+          floors: null
+          name: Dialectic Brewing Company
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.4m
+          centroid:
+          - -100.8952662
+          - 46.8259652
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.5
+        largestDiscrepancy: Terra-cotta detail now dense enough to clutter/obscure bay rhythm; flower squares/cornice
+          still coarse.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 33359763-dce2-445a-9852-97a21ab2f7ce
+      version: 1
+  unmatched-85000341:
+    gersId: null
+    nrhpRefs:
+    - '85000341'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census only, contributing buildings later (Mandan Commercial Historic District)'
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000341'
+      name: Mandan Commercial Historic District
+      city: Mandan
+      county: Morton
+      address: Roughly bounded by Main and 1st Sts. between 1st Ave., NE and 4th Ave., NW
+      lon: -100.89345904392925
+      lat: 46.82666089568159
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000341'
+        name: Mandan Commercial Historic District
+        resourceType: district
+        address: Roughly bounded by Main and 1st Sts. between 1st Ave., NE and 4th Ave., NW
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 35
+        point:
+        - -100.89345904392925
+        - 46.82666089568159
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000341.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000341.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000341
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'district: census only, contributing buildings later (Mandan Commercial Historic District)'
+        chosen: null
+        topCandidates:
+        - gers: 5641e210-142c-42e8-87fb-6d4faf58d60a
+          version: 2
+          score: 62.2
+          distM: 7.8
+          areaM2: 1269.6
+          height: 5.522950649261475
+          floors: null
+          name: Wells Fargo
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.8m
+          - polygon-overlap 1.00
+          centroid:
+          - -100.8933639
+          - 46.8267486
+        - gers: cedcd93a-bc49-4864-b01b-e4f9898c8d9f
+          version: 1
+          score: 43.7
+          distM: 26.3
+          areaM2: 587.9
+          height: null
+          floors: null
+          name: Harvest Brazilian Grill
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -100.8933926
+          - 46.8262682
+        - gers: 612455b8-25b6-4ee7-b366-667131f1c645
+          version: 1
+          score: 41.4
+          distM: 28.6
+          areaM2: 631.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -100.8935794
+          - 46.8261808
+      review:
+        sculptorAgent: 71275a2d-ff0c-4bcc-9715-6332acd74ee6
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
+  43ec4dde-79db-45f5-a3cf-314f0f688e64:
+    gersId: 43ec4dde-79db-45f5-a3cf-314f0f688e64
+    nrhpRefs:
+    - '92000587'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 92000587/candidate.gltf
+    modelPath: models/north-dakota/morton/92000587/candidate.gltf
+    bytes: 127913
+    sha256: 8045ea4de789aea907914a20cc1a880d637137e761051ad66e590fbb3aca35c9
+    web:
+    - ref: '92000587'
+      name: Dunlap, Stuart, House
+      city: Mandan
+      county: Morton
+      address: 201 7th Ave.
+      lon: -100.90082742
+      lat: 46.8262174667
+      gers: 43ec4dde-79db-45f5-a3cf-314f0f688e64
+      eave: 7.0
+      total: 10.2
+    anchor:
+      lon: -100.90082742
+      lat: 46.8262174667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000f948efc0a53959c0c18b63c9c169474040b09932a63959c060ed8387c46947400e93baaea93959c096349078c3694740d34cf73aa93959c0681888afc0694740ce058948a83959c091f359f9c06947402709d341a83959c0808868cfc06947403fef7cf5a73959c07422669bc0694740bc9d3358a73959c0df90a1bec0694740e0d2d62da73959c0e51fc720c1694740878a71fea63959c0b59b2a29c1694740754d92f8a63959c0f1fb92e8c0694740c9207711a63959c0af68290fc16947400498e8e2a53959c03e51233ec1694740c9c452c9a53959c07f6ec383c1694740f948efc0a53959c0c18b63c9c1694740
+      bbox:
+      - -100.9009816
+      - 46.8261904
+      - -100.9007418
+      - 46.8263101
+    metadata:
+      nrhp:
+        ref: '92000587'
+        name: Dunlap, Stuart, House
+        resourceType: building
+        address: 201 7th Ave.
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -100.90087993099996
+        - 46.82618716300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000587.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000587.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000587
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: score 39.6 >=34, 0.4m from NRHP point, 178.3m2, Overture height 6.33m
+        chosen:
+          gers: 43ec4dde-79db-45f5-a3cf-314f0f688e64
+          version: 2
+          score: 39.6
+          distM: 0.4
+          areaM2: 178.3
+          height: 6.3322672843933105
+          floors: null
+          name: null
+          sources: &id011
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id012
+          - dist 0.4m
+          centroid:
+          - -100.9008274
+          - 46.8262175
+        topCandidates:
+        - gers: 43ec4dde-79db-45f5-a3cf-314f0f688e64
+          version: 2
+          score: 39.6
+          distM: 0.4
+          areaM2: 178.3
+          height: 6.3322672843933105
+          floors: null
+          name: null
+          sources: *id011
+          evidence: *id012
+          centroid:
+          - -100.9008274
+          - 46.8262175
+        - gers: e24bbb14-b0c8-4e2c-9921-00f7ee0b724d
+          version: 1
+          score: 20.8
+          distM: 19.2
+          areaM2: 53.9
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.2m
+          centroid:
+          - -100.9011789
+          - 46.8262546
+        - gers: 0f504b9b-1dee-4af8-b549-05b03fd97576
+          version: 2
+          score: 16.0
+          distM: 24.0
+          areaM2: 107.3
+          height: 5.496360778808594
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -100.9009221
+          - 46.8264507
+        - gers: 0a185a15-ed5f-41d4-9568-3c7e676ba57d
+          version: 2
+          score: 4.3
+          distM: 35.7
+          areaM2: 136.3
+          height: 4.05275297164917
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9014065
+          - 46.8261645
+        - gers: a9dbba63-a87e-4cae-96f9-66d026993afa
+          version: 1
+          score: 1.7
+          distM: 38.3
+          areaM2: 63.1
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.9010657
+          - 46.8258214
+      review:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4
+        largestDiscrepancy: Decorative shingle/balcony/semicircular window/lattice still coarse; oriel sash triangular-occluded
+          in render.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 43ec4dde-79db-45f5-a3cf-314f0f688e64
+      version: 2
+  6268a437-5bda-43ab-b7a3-76f63b12be8b:
+    gersId: 6268a437-5bda-43ab-b7a3-76f63b12be8b
+    nrhpRefs:
+    - '93001550'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted; Gothic-arch profile still
+      reads faceted gable with strip overlays; X-braced doors/small windows present but coarse; identity assumptive.
+    heldRefs:
+    - '93001550'
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 93001550/candidate.gltf
+    modelPath: models/north-dakota/morton/93001550/candidate.gltf
+    bytes: 82165
+    sha256: 68e847235ff33ffa964b94828da6a915fbe527fee0939950bfd5799527d89ae9
+    web:
+    - ref: '93001550'
+      name: Rehm, Louis, Barn
+      city: Hebron
+      county: Morton
+      address: 2.5 mi. N of Hebron
+      lon: -102.0639114077
+      lat: 46.927021
+      gers: 6268a437-5bda-43ab-b7a3-76f63b12be8b
+      eave: 4.0
+      total: 9.2
+    anchor:
+      lon: -102.0639114077
+      lat: 46.927021
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000001366dafe158459c014c6bbc8a9764740b35da10f168459c043160e29ab76474028ad09b31a8459c02c4a09c1aa7647404ce2ac881a8459c0990c6c3aa7764740f9e6edbe198459c0cec3094ca7764740b1097ab9198459c0ec8090d1a67647409b2f40ec168459c0f2e1a30fa7764740952a51f6168459c0c87663e6a7764740cb2c42b1158459c08ce8e802a8764740f5abefb2158459c07ad91b21a876474090a4ff40148459c02709d341a8764740849a2155148459c0a9b3a4eda97647401366dafe158459c014c6bbc8a9764740
+      bbox:
+      - -102.0641296
+      - 46.9269659
+      - -102.0637362
+      - 46.9270984
+    metadata:
+      nrhp:
+        ref: '93001550'
+        name: Rehm, Louis, Barn
+        resourceType: building
+        address: 2.5 mi. N of Hebron
+        city: Hebron
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1994-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.06386575799996
+        - 46.92682545300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001550.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001550.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001550
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'held assumptive nearest: 319.0m2 29.3x13.5m footprint 16.6m from point; barn scale/plan converges'
+        chosen:
+          gers: 6268a437-5bda-43ab-b7a3-76f63b12be8b
+          version: 4
+          score: 23.4
+          distM: 16.6
+          areaM2: 319.0
+          height: 4.666872978210449
+          floors: null
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 16.6m
+          centroid:
+          - -102.0639114
+          - 46.927021
+        topCandidates:
+        - gers: 6268a437-5bda-43ab-b7a3-76f63b12be8b
+          version: 4
+          score: 23.4
+          distM: 16.6
+          areaM2: 319.0
+          height: 4.666872978210449
+          floors: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid:
+          - -102.0639114
+          - 46.927021
+        - gers: d1f675bd-2a16-432a-a420-908065e89564
+          version: 4
+          score: 14.0
+          distM: 26.0
+          areaM2: 80.9
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.0638914
+          - 46.926536
+        - gers: a61176d8-e3b6-403d-a27b-feb63e74d962
+          version: 4
+          score: 9.5
+          distM: 30.5
+          areaM2: 117.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.0642941
+          - 46.926983
+        - gers: cfd16d60-f7cb-44b9-ae12-9369458c0a9d
+          version: 4
+          score: 0.0
+          distM: 57.0
+          areaM2: 23.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.0643936
+          - 46.9264223
+        - gers: f0d0fff0-b94a-4455-a947-12085c1eb90c
+          version: 4
+          score: 0.0
+          distM: 62.3
+          areaM2: 205.3
+          height: 4.558797836303711
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.0647534
+          - 46.9265968
+      review:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3
+          materials_color: 3.5
+          footprint_fit: 3
+        largestDiscrepancy: Gothic-arch profile still reads faceted gable with strip overlays; X-braced doors/small
+          windows present but coarse; identity assumptive.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 6268a437-5bda-43ab-b7a3-76f63b12be8b
+      version: 4
+  unmatched-95001549:
+    gersId: null
+    nrhpRefs:
+    - '95001549'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census only, contributing buildings later (State Training School Historic District)'
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '95001549'
+      name: State Training School Historic District
+      city: Mandan
+      county: Morton
+      address: Heart R., W bank, 0.5 mi. S of W. Main St., on W edge of Mandan
+      lon: -100.91396492399997
+      lat: 46.808825486000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95001549'
+        name: State Training School Historic District
+        resourceType: district
+        address: Heart R., W bank, 0.5 mi. S of W. Main St., on W edge of Mandan
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1996-01-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -100.91396492399997
+        - 46.808825486000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001549.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001549.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001549
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'district: census only, contributing buildings later (State Training School Historic District)'
+        chosen: null
+        topCandidates:
+        - gers: 22c7819b-88a9-4dc3-9d7e-89c98a034c09
+          version: 4
+          score: 0.0
+          distM: 138.4
+          areaM2: 397.3
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9157894
+          - 46.8083836
+        - gers: cc8dcd6e-0f6d-4d26-a865-baca3c1948a7
+          version: 4
+          score: 0.0
+          distM: 168.4
+          areaM2: 433.1
+          height: 3.8204832077026367
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9116848
+          - 46.8094802
+        - gers: c8e20689-722c-41a7-8c41-ac8e6159dd8e
+          version: 4
+          score: 0.0
+          distM: 260.0
+          areaM2: 114.8
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9111107
+          - 46.8102544
+      review:
+        sculptorAgent: 71275a2d-ff0c-4bcc-9715-6332acd74ee6
+        judgeAgent: null
+        independent: null
+        verdict: no-model
+        note: sculptor pass only; separate judge follows
+  2a9e2bc4-6edb-499e-9855-64b2e397e410:
+    gersId: 2a9e2bc4-6edb-499e-9855-64b2e397e410
+    nrhpRefs:
+    - '95001550'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Morton
+    countySlug: morton
+    alsoInCounties: []
+    modelFile: 95001550/candidate.gltf
+    modelPath: models/north-dakota/morton/95001550/candidate.gltf
+    bytes: 135375
+    sha256: 8b581cfb3bd1d8c44119d985d671ca91c8c2b8f01714009328c2985d8ef7927a
+    web:
+    - ref: '95001550'
+      name: Sunnyside Farm Barn
+      city: Mandan
+      county: Morton
+      address: Approximately 1.7 mi. W of Mandan, 0.5 mi. S of W. Main St. on S side of Dead Heart Slough
+      lon: -100.9472954
+      lat: 46.820795
+      gers: 2a9e2bc4-6edb-499e-9855-64b2e397e410
+      eave: 5.0
+      total: 10.6
+    anchor:
+      lon: -100.9472954
+      lat: 46.820795
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a10f96b1a13c59c0cc2901310969474014eb54f99e3c59c05bb6d61709694740c190d5ad9e3c59c0cf6740bd196947404eb51666a13c59c040db6ad619694740a10f96b1a13c59c0cc29013109694740
+      bbox:
+      - -100.947369
+      - 46.82059
+      - -100.947185
+      - 46.821101
+    metadata:
+      nrhp:
+        ref: '95001550'
+        name: Sunnyside Farm Barn
+        resourceType: building
+        address: Approximately 1.7 mi. W of Mandan, 0.5 mi. S of W. Main St. on S side of Dead Heart Slough
+        city: Mandan
+        county: Morton
+        state: NORTH DAKOTA
+        certDate: 1996-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.94737160499994
+        - 46.82069904700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001550.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001550.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001550
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: score 39.5 >=34, 0.5m from NRHP point, 715.6m2, 56.2x12.6m vs nomination 180x36ft
+        chosen:
+          gers: 2a9e2bc4-6edb-499e-9855-64b2e397e410
+          version: 4
+          score: 39.5
+          distM: 0.5
+          areaM2: 715.6
+          height: 4.205494403839111
+          floors: null
+          name: null
+          sources: &id015
+          - Microsoft ML Buildings
+          evidence: &id016
+          - dist 0.5m
+          centroid:
+          - -100.9472954
+          - 46.820795
+        topCandidates:
+        - gers: 2a9e2bc4-6edb-499e-9855-64b2e397e410
+          version: 4
+          score: 39.5
+          distM: 0.5
+          areaM2: 715.6
+          height: 4.205494403839111
+          floors: null
+          name: null
+          sources: *id015
+          evidence: *id016
+          centroid:
+          - -100.9472954
+          - 46.820795
+        - gers: c6192c7d-3903-44cd-9f99-92ecca66caa8
+          version: 4
+          score: 0.0
+          distM: 134.9
+          areaM2: 153.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9487264
+          - 46.8198028
+        - gers: 27d68b46-eb4a-442c-8f28-161abf316700
+          version: 4
+          score: 0.0
+          distM: 61.7
+          areaM2: 136.1
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.94769
+          - 46.8200914
+        - gers: 82fa4b20-b2c6-465d-89f3-94a212b43d21
+          version: 4
+          score: 0.0
+          distM: 53.8
+          areaM2: 40.2
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.947786
+          - 46.8202452
+        - gers: 610613f3-168f-41d1-956c-ef8732ec83b6
+          version: 4
+          score: 0.0
+          distM: 290.1
+          areaM2: 43.0
+          height: null
+          floors: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.9435482
+          - 46.821042
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 3
+          materials_color: 4
+          footprint_fit: 4.5
+        largestDiscrepancy: Gambrel profile approximated, hay hoods/loft doors at gable ends weak; dormers boxy.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 3
+    overture:
+    - gersId: 2a9e2bc4-6edb-499e-9855-64b2e397e410
+      version: 4

@@ -1,0 +1,402 @@
+schema: nrhp-county-index/v1
+state: north-dakota
+county: Grant
+countySlug: grant
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-30 (State=NORTH DAKOTA,
+  deduped by ref)
+boundsEnvelopePlus1km:
+- -101.980133
+- 46.409338
+- -101.551255
+- 46.512213
+counts:
+  entries: 3
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 2
+models:
+  d35c9cc8-49cf-4e4d-aa55-00f605945dad:
+    gersId: d35c9cc8-49cf-4e4d-aa55-00f605945dad
+    nrhpRefs:
+    - 09000530
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs:
+    - 09000530
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    modelFile: 09000530/candidate.gltf
+    modelPath: models/north-dakota/grant/09000530/candidate.gltf
+    bytes: 96053
+    sha256: 40f6af5988fdc298991de407632fb2c1a5cc46c836549a08428f91f87cdd8552
+    web:
+    - ref: 09000530
+      name: Evangelisch Lutheraner Dreieinigkeit Gemeinde
+      city: New Leipzig
+      county: Grant
+      address: 63rd St., SW section 15 Township 135 Range 90
+      lon: -101.9666714625
+      lat: 46.5011977125
+      gers: d35c9cc8-49cf-4e4d-aa55-00f605945dad
+      eave: 4.6
+      total: 14.8
+    anchor:
+      lon: -101.9666714625
+      lat: 46.5011977125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000cf1bddf7de7d59c0e1794e1f264047408e8b0f58de7d59c0e1794e1f26404740f9cb3857de7d59c0f374ae2825404740dc59057bdd7d59c08834852925404740a6b9707bdd7d59c07539252026404740e8d9acfadc7d59c00af9fb2026404740a71831fddc7d59c07940d9942b4047408e5a61fade7d59c0ba0155922b404740cf1bddf7de7d59c0e1794e1f26404740
+      bbox:
+      - -101.9667345
+      - 46.501134
+      - -101.9666125
+      - 46.50133
+    metadata:
+      nrhp:
+        ref: 09000530
+        name: Evangelisch Lutheraner Dreieinigkeit Gemeinde
+        resourceType: building
+        address: 63rd St., SW section 15 Township 135 Range 90
+        city: New Leipzig
+        county: Grant
+        state: NORTH DAKOTA
+        certDate: 2009-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.96706802999995
+        - 46.50321294300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000530.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000530.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000530
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'reassigned: NRHP point rejected (211m off); only candidate, Overture name Trinity Church, outline
+          shows nave+tower projection'
+        chosen:
+          gers: d35c9cc8-49cf-4e4d-aa55-00f605945dad
+          version: 1
+          score: 0.0
+          distM: 211.0
+          areaM2: 185.6
+          height: null
+          floors: null
+          name: Trinity Church
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002 []
+          centroid: &id003
+          - -101.9666732
+          - 46.5012397
+        topCandidates:
+        - gers: d35c9cc8-49cf-4e4d-aa55-00f605945dad
+          version: 1
+          score: 0.0
+          distM: 211.0
+          areaM2: 185.6
+          height: null
+          floors: null
+          name: Trinity Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 4
+          features: 3.5
+          materials_color: 4
+          footprint_fit: 3
+        largestDiscrepancy: Identity rests on 211 m reassignment with text-only evidence; residual apse eave overshoot.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: d35c9cc8-49cf-4e4d-aa55-00f605945dad
+      version: 1
+  2d152d13-587a-4da2-8929-d8729b999ef2:
+    gersId: 2d152d13-587a-4da2-8929-d8729b999ef2
+    nrhpRefs:
+    - '80002915'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted; Missing stepped middle
+      tier in massing and siding-stripe texture vs stamped-metal panel siding.
+    heldRefs: []
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    modelFile: 80002915/candidate.gltf
+    modelPath: models/north-dakota/grant/80002915/candidate.gltf
+    bytes: 123784
+    sha256: ed9adbdb1e938b249fccc5f68c909fa4cff5842ac93fac4899e03b215b1b0e8b
+    web:
+    - ref: '80002915'
+      name: Carson Roller Mill
+      city: Carson
+      county: Grant
+      address: S side of Carson
+      lon: -101.56414914
+      lat: 46.41837097
+      gers: 2d152d13-587a-4da2-8929-d8729b999ef2
+      eave: 9.5
+      total: 12.4
+    anchor:
+      lon: -101.56414914
+      lat: 46.41837097
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000009a0f632d196459c08296091a8e35474040f273e8196459c08647d1b99135474014eef0321e6459c03f598c1590354740382630421d6459c059ad026b8b354740516e36b11b6459c0bea085048c3547403fd532631b6459c04e61a5828a354740ffd4d3a2196459c07dcb9c2e8b354740460e6cf0196459c0ee0a7db08c354740161406651a6459c01d6107848c35474081994a9a1a6459c06a9cf28d8d3547409a0f632d196459c08296091a8e354740
+      bbox:
+      - -101.5643432
+      - 46.4182895
+      - -101.5640367
+      - 46.4185097
+    metadata:
+      nrhp:
+        ref: '80002915'
+        name: Carson Roller Mill
+        resourceType: building
+        address: S side of Carson
+        city: Carson
+        county: Grant
+        state: NORTH DAKOTA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.56432003499998
+        - 46.41833803800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002915.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002915.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002915
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: 1.9m from point, score 38.1, height 11.67m three-story mill'
+        chosen:
+          gers: 2d152d13-587a-4da2-8929-d8729b999ef2
+          version: 2
+          score: 38.1
+          distM: 1.9
+          areaM2: 363.2
+          height: 11.666970252990723
+          floors: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 1.9m
+          centroid: &id006
+          - -101.5641842
+          - 46.4184048
+        topCandidates:
+        - gers: 2d152d13-587a-4da2-8929-d8729b999ef2
+          version: 2
+          score: 38.1
+          distM: 1.9
+          areaM2: 363.2
+          height: 11.666970252990723
+          floors: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 6d35014d-0e20-42e9-b4d1-76527b1efccd
+          version: 1
+          score: 15.2
+          distM: 24.8
+          areaM2: 20.7
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.8m
+          centroid:
+          - -101.5642785
+          - 46.4180993
+        - gers: 83dbe1dc-24b0-4c91-8539-3af694268a48
+          version: 1
+          score: 10.3
+          distM: 29.7
+          areaM2: 70.6
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.5643965
+          - 46.418029
+        - gers: 8772e33c-906c-4eae-8b19-c8e5f5cde948
+          version: 1
+          score: 0.0
+          distM: 238.7
+          areaM2: 24.1
+          height: null
+          floors: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.5646613
+          - 46.4161651
+        - gers: 6c45d379-dce7-437f-bdab-4796c3d895d6
+          version: 2
+          score: 0.0
+          distM: 221.7
+          areaM2: 498.2
+          height: 4.070054054260254
+          floors: 1
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5638278
+          - 46.4162968
+      review:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3
+          footprint_fit: 4
+        largestDiscrepancy: Missing stepped middle tier in massing and siding-stripe texture vs stamped-metal panel
+          siding.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 2d152d13-587a-4da2-8929-d8729b999ef2
+      version: 2
+  8ed1689f-9500-44f2-a73d-eb84e8d30a2b:
+    gersId: 8ed1689f-9500-44f2-a73d-eb84e8d30a2b
+    nrhpRefs:
+    - '91001924'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    modelFile: 91001924/candidate.gltf
+    modelPath: models/north-dakota/grant/91001924/candidate.gltf
+    bytes: 53298
+    sha256: 2753835fac7b128727105548add298352dff5a686361950edb859999db7bad74
+    web:
+    - ref: '91001924'
+      name: Hope Lutheran Church
+      city: Elgin
+      county: Grant
+      address: W of ND 49 S of Lake Tschida
+      lon: -101.86220302000001
+      lat: 46.50018072
+      gers: 8ed1689f-9500-44f2-a73d-eb84e8d30a2b
+      eave: 3.9
+      total: 7.4
+    anchor:
+      lon: -101.86220302000001
+      lat: 46.50018072
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000000016bd52e7759c0feed57a6044047400c2252d32e7759c0e0641bb803404740ef810cd32d7759c0c9224dbc03404740adc090d52d7759c0e6ab89aa0440474089eaad812d7759c00f2b37ac044047408f06a6892d7759c0677e35070840474054eb58002e7759c096ba1a8f08404740f4b171b32e7759c043bcbf8b08404740fa57a0272f7759c02cc2a8ff07404740f43ba81f2f7759c0d46eaaa40440474000016bd52e7759c0feed57a604404740
+      bbox:
+      - -101.8622531
+      - 46.5001135
+      - -101.8621525
+      - 46.5002612
+    metadata:
+      nrhp:
+        ref: '91001924'
+        name: Hope Lutheran Church
+        resourceType: building
+        address: W of ND 49 S of Lake Tschida
+        city: Elgin
+        county: Grant
+        state: NORTH DAKOTA
+        certDate: 1992-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -101.86215986799999
+        - 46.50020905800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001924.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001924.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001924
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'certain: point-in-footprint, Overture name Stone Church'
+        chosen:
+          gers: 8ed1689f-9500-44f2-a73d-eb84e8d30a2b
+          version: 1
+          score: 104.1
+          distM: 0.0
+          areaM2: 111.0
+          height: null
+          floors: null
+          name: Stone Church
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.56 'Stone Church'
+          centroid: &id009
+          - -101.8622029
+          - 46.5001899
+        topCandidates:
+        - gers: 8ed1689f-9500-44f2-a73d-eb84e8d30a2b
+          version: 1
+          score: 104.1
+          distM: 0.0
+          areaM2: 111.0
+          height: null
+          floors: null
+          name: Stone Church
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+      review:
+        verdict: PASS
+        mean: 3.9
+        scores:
+          massing_roof: 3.5
+          openings_bays: 4
+          features: 3.5
+          materials_color: 4
+          footprint_fit: 4.5
+        largestDiscrepancy: Residual apse-roof pointed overshoot at rear.
+        reviewStatus: independent judge (did not sculpt)
+        stage: 5
+    overture:
+    - gersId: 8ed1689f-9500-44f2-a73d-eb84e8d30a2b
+      version: 1
