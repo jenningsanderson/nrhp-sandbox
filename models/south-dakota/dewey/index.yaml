@@ -3,7 +3,8 @@ state: south-dakota
 county: Dewey
 countySlug: dewey
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -102.397986373
 - 44.96020171300005
@@ -12,9 +13,9 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 3
-  unmatched: 1
+  held: 1
+  queued: 0
+  unmatched: 3
   publishableRefs: 0
 models:
   unmatched-01001217:
@@ -24,7 +25,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Dewey
     countySlug: dewey
@@ -69,18 +71,31 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001217
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: b208f56f-f00e-4e1b-98ad-f878ee565825
+          version: 4
+          score: 0.0
+          distM: 134.6
+          areaM2: 65.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.296555
+          - 45.024886
   unmatched-04000474:
     gersId: null
     nrhpRefs:
     - '04000474'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: no Overture candidate within search radius
     heldRefs: []
     county: Dewey
     countySlug: dewey
@@ -125,7 +140,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000474
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
         topCandidates: []
@@ -133,10 +148,11 @@ models:
     gersId: null
     nrhpRefs:
     - '95001468'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 287 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Dewey
     countySlug: dewey
@@ -181,25 +197,93 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001468
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
-  unmatched-98000445:
-    gersId: null
+        topCandidates:
+        - gers: 2e6be4d8-221b-4df6-89cb-24f0ce207c0d
+          version: 4
+          score: 0.0
+          distM: 287.0
+          areaM2: 156.5
+          height: 4.633555889129639
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1558646
+          - 45.0258612
+        - gers: 6bb9a5c4-0d26-42c9-8d8a-afab8d4c1621
+          version: 4
+          score: 0.0
+          distM: 285.8
+          areaM2: 53.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1563078
+          - 45.0259287
+        - gers: bb3d551a-c941-4f75-98df-d9c9c203919c
+          version: 4
+          score: 0.0
+          distM: 198.7
+          areaM2: 367.5
+          height: 3.4457404613494873
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1550237
+          - 45.0266699
+        - gers: 7003efc6-44c9-4e97-a4e7-81552254dba7
+          version: 4
+          score: 0.0
+          distM: 196.1
+          areaM2: 127.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1556895
+          - 45.0266787
+        - gers: 2cf8ca30-74b3-47de-a263-386759acf370
+          version: 4
+          score: 0.0
+          distM: 287.6
+          areaM2: 126.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1589615
+          - 45.0273495
+  5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031:
+    gersId: 5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031
     nrhpRefs:
     - '98000445'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: 'held: placement in merged L footprint inferred (footprint 2.0)'
+    heldRefs:
+    - '98000445'
     county: Dewey
     countySlug: dewey
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031
+      version: 4
+    modelFile: 98000445/candidate.gltf
+    modelPath: 98000445/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -208,12 +292,16 @@ models:
       city: Timber Lake
       county: Dewey
       address: 812 Main St.
-      lon: -101.07363918899995
-      lat: 45.429871657000035
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -101.07347578333334
+      lat: 45.42974230000001
+      gers: 5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031
+      eave: 4.6
+      total: 6.2
+    anchor:
+      lon: -101.07347578333334
+      lat: 45.42974230000001
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '98000445'
@@ -237,7 +325,105 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000445
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031
+          version: 4
+        chosen:
+          gers: 5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 792.4
+          height: 4.702202796936035
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -101.073531
+          - 45.4297499
+        topCandidates:
+        - gers: 5d09e7ec-6f1b-4cd2-8d6e-8dcf20fb3031
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 792.4
+          height: 4.702202796936035
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9cb62f7a-42fa-4ec6-9f8d-030375a3a67e
+          version: 4
+          score: 22.3
+          distM: 17.7
+          areaM2: 401.2
+          height: 3.9344918727874756
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.7m
+          centroid:
+          - -101.0733985
+          - 45.4300869
+        - gers: 4ed61f41-4550-4eb2-8a53-f90f422de83f
+          version: 4
+          score: 9.9
+          distM: 30.1
+          areaM2: 107.3
+          height: 4.158454895019531
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0736054
+          - 45.4295657
+        - gers: 492ceb27-1b29-4f83-b3cf-e70e98dfd72d
+          version: 4
+          score: 5.1
+          distM: 34.9
+          areaM2: 134.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.074152
+          - 45.4298135
+        - gers: 91a9c9be-12e3-46b4-8617-2c5858b5c571
+          version: 4
+          score: 1.8
+          distM: 38.2
+          areaM2: 190.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.074251
+          - 45.4300375
+      review:
+        quality:
+          verdict: HELD
+          score: 3.0
+          footprint_fit: 2.0
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.0
+          materials: 3.5
+          held_reason: 'held: placement in merged L footprint inferred (footprint 2.0)'
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 98000445/README.md

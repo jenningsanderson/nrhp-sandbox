@@ -3,7 +3,8 @@ state: south-dakota
 county: Hand
 countySlug: hand
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -99.00861699699995
 - 44.29462427600003
@@ -11,27 +12,29 @@ boundsEnvelopePlus1km:
 - 44.53300625200007
 counts:
   entries: 6
-  finished: 0
+  finished: 2
   held: 0
-  queued: 4
-  unmatched: 2
-  publishableRefs: 0
+  queued: 0
+  unmatched: 4
+  publishableRefs: 2
 models:
-  unmatched-07001211:
-    gersId: null
+  0aa2b895-9665-4c93-96ff-b73854164c54:
+    gersId: 0aa2b895-9665-4c93-96ff-b73854164c54
     nrhpRefs:
     - '07001211'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: null
     heldRefs: []
     county: Hand
     countySlug: hand
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 0aa2b895-9665-4c93-96ff-b73854164c54
+      version: 4
+    modelFile: 07001211/candidate.gltf
+    modelPath: 07001211/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -40,12 +43,16 @@ models:
       city: Miller
       county: Hand
       address: 315 E 3rd Ave.
-      lon: -98.98429716599998
-      lat: 44.52091664500006
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -98.984371275
+      lat: 44.520837325
+      gers: 0aa2b895-9665-4c93-96ff-b73854164c54
+      eave: 2.75
+      total: 4.55
+    anchor:
+      lon: -98.984371275
+      lat: 44.520837325
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '07001211'
@@ -69,25 +76,124 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001211
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
-  unmatched-100001400:
-    gersId: null
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 0aa2b895-9665-4c93-96ff-b73854164c54
+          version: 4
+        chosen:
+          gers: 0aa2b895-9665-4c93-96ff-b73854164c54
+          version: 4
+          score: 35.9
+          distM: 4.1
+          areaM2: 90.0
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 4.1m
+          centroid: &id003
+          - -98.9843713
+          - 44.5208373
+        topCandidates:
+        - gers: 0aa2b895-9665-4c93-96ff-b73854164c54
+          version: 4
+          score: 35.9
+          distM: 4.1
+          areaM2: 90.0
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 235b3a37-a604-44f5-90fc-ec563d612d35
+          version: 4
+          score: 33.1
+          distM: 6.9
+          areaM2: 162.0
+          height: 3.0117034912109375
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.9m
+          centroid:
+          - -98.9841183
+          - 44.5208603
+        - gers: cd8a17d6-6667-4def-b8e8-04308c4c056b
+          version: 1
+          score: 31.2
+          distM: 8.8
+          areaM2: 56.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.8m
+          centroid:
+          - -98.9843683
+          - 44.5210266
+        - gers: eae949c1-b4ae-4f1f-b0b4-c9750128363f
+          version: 1
+          score: 26.2
+          distM: 13.8
+          areaM2: 96.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.8m
+          centroid:
+          - -98.9844997
+          - 44.5209756
+        - gers: 6603e961-530e-4cbf-b48f-eb2f20b474dc
+          version: 2
+          score: 11.6
+          distM: 28.4
+          areaM2: 91.8
+          height: 3.909717082977295
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.983876
+          - 44.5208374
+      review:
+        quality:
+          verdict: PASS
+          score: 3.7
+          footprint_fit: 3.0
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 4.0
+          materials: 3.5
+          held_reason: null
+          review_status: independent re-judge 4fae2dca-29c0-4802-b48f-d00a88e1c521 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge 8ee955c5-1ec5-4088-a2d0-be4f69180e1d
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: finished
+        buildingReadme: 07001211/README.md
+  ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b:
+    gersId: ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b
     nrhpRefs:
     - '100001400'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: null
     heldRefs: []
     county: Hand
     countySlug: hand
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b
+      version: 4
+    modelFile: 100001400/candidate.gltf
+    modelPath: 100001400/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -96,12 +202,16 @@ models:
       city: Miller
       county: Hand
       address: 426 N. Broadway
-      lon: -98.98833188999998
-      lat: 44.520459439000035
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -98.9883277
+      lat: 44.520434425
+      gers: ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b
+      eave: 6.3
+      total: 9.3
+    anchor:
+      lon: -98.9883277
+      lat: 44.520434425
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '100001400'
@@ -125,18 +235,114 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001400
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b
+          version: 4
+        chosen:
+          gers: ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 143.5
+          height: 5.449402809143066
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -98.9883277
+          - 44.5204344
+        topCandidates:
+        - gers: ae0a9c69-27f4-4c44-abfa-956d8fdf4e7b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 143.5
+          height: 5.449402809143066
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 2659f755-9ce5-4214-92fb-cb1c493f8a8d
+          version: 4
+          score: 28.7
+          distM: 11.3
+          areaM2: 130.4
+          height: 3.1617162227630615
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.3m
+          centroid:
+          - -98.9881245
+          - 44.5203615
+        - gers: 012b2ac9-aec4-4746-9dbf-63a94ec7011a
+          version: 4
+          score: 17.5
+          distM: 22.5
+          areaM2: 158.4
+          height: 3.781418561935425
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -98.9882977
+          - 44.5202103
+        - gers: 98a05ce3-42be-4a28-b25b-77f4bc9a399f
+          version: 4
+          score: 13.1
+          distM: 26.9
+          areaM2: 95.0
+          height: 3.196789503097534
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9879402
+          - 44.5204374
+        - gers: feebe995-6bdd-4525-96d5-3ae5a742b173
+          version: 2
+          score: 0.0
+          distM: 295.7
+          areaM2: 179.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.9890023
+          - 44.5177886
+      review:
+        quality:
+          verdict: PASS
+          score: 3.6
+          footprint_fit: 3.0
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials: 3.5
+          held_reason: null
+          review_status: independent judge 8ee955c5-1ec5-4088-a2d0-be4f69180e1d 2026-12-31 (stage 3, see
+            JUDGE.md)
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: finished
+        buildingReadme: 100001400/README.md
   unmatched-82003928:
     gersId: null
     nrhpRefs:
     - '82003928'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: no Overture candidate within search radius
     heldRefs: []
     county: Hand
     countySlug: hand
@@ -179,7 +385,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003928
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
         topCandidates: []
@@ -190,7 +396,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Hand
     countySlug: hand
@@ -235,10 +442,75 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001314
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: ccdc32fd-2031-48e6-bd40-11c98d1336fd
+          version: 4
+          score: 0.0
+          distM: 244.4
+          areaM2: 101.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9958665
+          - 44.5160342
+        - gers: ca65df6b-908d-4dba-a68e-9fd4864315ec
+          version: 4
+          score: 0.0
+          distM: 300.0
+          areaM2: 129.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.995058
+          - 44.5160482
+        - gers: a298ed92-e2aa-466b-8145-cc4a34da88cd
+          version: 4
+          score: 0.0
+          distM: 144.1
+          areaM2: 388.3
+          height: 3.0040128231048584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9999752
+          - 44.5160847
+        - gers: e3cb532b-8b28-463e-8e02-1bfc3846f1ea
+          version: 4
+          score: 0.0
+          distM: 261.1
+          areaM2: 178.6
+          height: 2.6745572090148926
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9955734
+          - 44.5160954
+        - gers: d151b9a2-a355-463e-9158-45703d48bb22
+          version: 4
+          score: 0.0
+          distM: 110.7
+          areaM2: 271.1
+          height: 3.022610664367676
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9991433
+          - 44.5161406
   unmatched-93001293:
     gersId: null
     nrhpRefs:
@@ -246,7 +518,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Hand
     countySlug: hand
@@ -291,7 +564,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001293
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
         topCandidates: []
@@ -299,10 +572,11 @@ models:
     gersId: null
     nrhpRefs:
     - '94000193'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 294 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Hand
     countySlug: hand
@@ -347,7 +621,73 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000193
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: d2c694d0-7449-46e4-9c0c-0151a6699393
+          version: 2
+          score: 0.0
+          distM: 294.1
+          areaM2: 310.7
+          height: 3.7707080841064453
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9950238
+          - 44.52025
+        - gers: be49002e-53d7-4aac-a856-b49a032d028e
+          version: 4
+          score: 0.0
+          distM: 284.3
+          areaM2: 149.9
+          height: 3.6241869926452637
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9957797
+          - 44.5204026
+        - gers: 86d632ba-9b37-4d7c-9962-e570db9905b9
+          version: 4
+          score: 0.0
+          distM: 284.0
+          areaM2: 196.0
+          height: 4.098812103271484
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9954611
+          - 44.5204086
+        - gers: ff128536-02a8-45b7-b877-a4d919506684
+          version: 4
+          score: 0.0
+          distM: 279.6
+          areaM2: 151.4
+          height: 2.792839765548706
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9950388
+          - 44.5204486
+        - gers: 13b548c1-fee9-45bd-97f2-c31b73ca9f44
+          version: 4
+          score: 0.0
+          distM: 259.7
+          areaM2: 174.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9966983
+          - 44.5208402

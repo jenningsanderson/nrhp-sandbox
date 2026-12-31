@@ -3,7 +3,8 @@ state: south-dakota
 county: Corson
 countySlug: corson
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -101.30270020599995
 - 45.50888188700008
@@ -12,9 +13,9 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 2
-  unmatched: 2
+  held: 1
+  queued: 0
+  unmatched: 3
   publishableRefs: 0
 models:
   unmatched-06001008:
@@ -24,7 +25,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'object: census entry only, no single defensible building footprint forced'
+    heldReason: 'object: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Corson
     countySlug: corson
@@ -69,25 +71,29 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001008
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier object
         footprints: []
         chosen: null
         topCandidates: []
-  unmatched-89000832:
-    gersId: null
+  f7390e64-ec3c-4305-a8e7-458056f562fa:
+    gersId: f7390e64-ec3c-4305-a8e7-458056f562fa
     nrhpRefs:
     - '89000832'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: 'held: centred placement in oversize footprint inferred (footprint 2.5); oversize south
+      windows/sign placement'
+    heldRefs:
+    - '89000832'
     county: Corson
     countySlug: corson
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: f7390e64-ec3c-4305-a8e7-458056f562fa
+      version: 4
+    modelFile: 89000832/candidate.gltf
+    modelPath: 89000832/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -96,12 +102,16 @@ models:
       city: Trail City
       county: Corson
       address: 5.5 mi. NW of Trail City
-      lon: -100.83320366599997
-      lat: 45.55262675500006
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -100.833256
+      lat: 45.5526805
+      gers: f7390e64-ec3c-4305-a8e7-458056f562fa
+      eave: 3.2
+      total: 5.4
+    anchor:
+      lon: -100.833256
+      lat: 45.5526805
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '89000832'
@@ -125,10 +135,52 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000832
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: f7390e64-ec3c-4305-a8e7-458056f562fa
+          version: 4
+        chosen:
+          gers: f7390e64-ec3c-4305-a8e7-458056f562fa
+          version: 4
+          score: 36.9
+          distM: 3.1
+          areaM2: 69.9
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.1m
+          centroid: &id003
+          - -100.833256
+          - 45.5526805
+        topCandidates:
+        - gers: f7390e64-ec3c-4305-a8e7-458056f562fa
+          version: 4
+          score: 36.9
+          distM: 3.1
+          areaM2: 69.9
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        quality:
+          verdict: HELD
+          score: 3.0
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials: 3.0
+          held_reason: 'held: centred placement in oversize footprint inferred (footprint 2.5); oversize
+            south windows/sign placement'
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 89000832/README.md
   unmatched-93001279:
     gersId: null
     nrhpRefs:
@@ -136,7 +188,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census entry only, no single defensible building footprint forced'
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
     heldRefs: []
     county: Corson
     countySlug: corson
@@ -181,18 +234,32 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001279
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: unmatched tier structure
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: c0556924-9c8f-4eee-a9cb-de5522d9d7b7
+          version: 4
+          score: 0.0
+          distM: 244.5
+          areaM2: 116.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8303618
+          - 45.8724722
   unmatched-95000817:
     gersId: null
     nrhpRefs:
     - '95000817'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: top candidate score 0.0 at 139 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
     heldRefs: []
     county: Corson
     countySlug: corson
@@ -237,7 +304,20 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000817
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
+        identity: 'unmatched: below match bar'
         footprints: []
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: ccd9a78c-bcc3-4a2b-a551-3c123cf55cea
+          version: 4
+          score: 0.0
+          distM: 139.2
+          areaM2: 80.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.2935315
+          - 45.6257955

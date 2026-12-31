@@ -3,7 +3,8 @@ state: south-dakota
 county: Haakon
 countySlug: haakon
 overtureRelease: 2026-12-16.0
-censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped by ref)
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
 boundsEnvelopePlus1km:
 - -101.67488922499997
 - 44.03154283800006
@@ -11,27 +12,31 @@ boundsEnvelopePlus1km:
 - 44.080740518000034
 counts:
   entries: 4
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 1
+  held: 3
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
-  unmatched-10000049:
-    gersId: null
+  ea197633-6ba6-47e0-ad53-2bf0e52fe884:
+    gersId: ea197633-6ba6-47e0-ad53-2bf0e52fe884
     nrhpRefs:
     - '10000049'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: 'held: orientation/footprint identity inferred, Section 7 vs photo captions conflict (footprint
+      2.5)'
+    heldRefs:
+    - '10000049'
     county: Haakon
     countySlug: haakon
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: ea197633-6ba6-47e0-ad53-2bf0e52fe884
+      version: 4
+    modelFile: 10000049/candidate.gltf
+    modelPath: 10000049/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -40,12 +45,16 @@ models:
       city: Philip
       county: Haakon
       address: Lot 1, Block 7
-      lon: -101.66488922499997
-      lat: 44.041542838000055
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -101.664943
+      lat: 44.04152995
+      gers: ea197633-6ba6-47e0-ad53-2bf0e52fe884
+      eave: 7.6
+      total: 8.2
+    anchor:
+      lon: -101.664943
+      lat: 44.04152995
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '10000049'
@@ -69,25 +78,125 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000049
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
-  unmatched-100003442:
-    gersId: null
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: ea197633-6ba6-47e0-ad53-2bf0e52fe884
+          version: 4
+        chosen:
+          gers: ea197633-6ba6-47e0-ad53-2bf0e52fe884
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 164.8
+          height: 4.401916980743408
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -101.664943
+          - 44.0415299
+        topCandidates:
+        - gers: ea197633-6ba6-47e0-ad53-2bf0e52fe884
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 164.8
+          height: 4.401916980743408
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 2603bf4f-172e-40f2-872f-68c9787f6bcf
+          version: 4
+          score: 31.7
+          distM: 8.3
+          areaM2: 120.1
+          height: 3.8246383666992188
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.3m
+          centroid:
+          - -101.6647113
+          - 44.0415328
+        - gers: 162bad19-c7c4-4b45-ae6f-75c3b0840ab6
+          version: 4
+          score: 21.0
+          distM: 19.0
+          areaM2: 294.3
+          height: 4.446434020996094
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.0m
+          centroid:
+          - -101.6652593
+          - 44.0415426
+        - gers: 6117dbf6-f4ee-4aa2-8f41-c7c794911ab4
+          version: 4
+          score: 15.9
+          distM: 24.1
+          areaM2: 123.6
+          height: 3.6798324584960938
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -101.6645294
+          - 44.0415525
+        - gers: 2efa1a38-cfa6-42c3-99c0-6118541312e8
+          version: 4
+          score: 12.3
+          distM: 27.7
+          areaM2: 47.5
+          height: 3.812969446182251
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6651607
+          - 44.0417638
+      review:
+        quality:
+          verdict: HELD
+          score: 3.2
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials: 3.5
+          held_reason: 'held: orientation/footprint identity inferred, Section 7 vs photo captions conflict
+            (footprint 2.5)'
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 10000049/README.md
+  5ce9c27d-e885-4ef4-bebe-9d4ee818cf84:
+    gersId: 5ce9c27d-e885-4ef4-bebe-9d4ee818cf84
     nrhpRefs:
     - '100003442'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
+    heldReason: none - stage-5 independent re-judge PASS
     heldRefs: []
     county: Haakon
     countySlug: haakon
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 5ce9c27d-e885-4ef4-bebe-9d4ee818cf84
+      version: 2
+    modelFile: 100003442/candidate.gltf
+    modelPath: 100003442/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -96,12 +205,16 @@ models:
       city: Philip
       county: Haakon
       address: 140 Howard Ave.
-      lon: null
-      lat: null
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -101.666482875
+      lat: 44.038857300000004
+      gers: 5ce9c27d-e885-4ef4-bebe-9d4ee818cf84
+      eave: 11.2
+      total: 12.6
+    anchor:
+      lon: -101.666482875
+      lat: 44.038857300000004
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '100003442'
@@ -123,25 +236,128 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003442
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
-  unmatched-100004621:
-    gersId: null
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 5ce9c27d-e885-4ef4-bebe-9d4ee818cf84
+          version: 2
+        chosen:
+          gers: 5ce9c27d-e885-4ef4-bebe-9d4ee818cf84
+          version: 2
+          score: 135.4
+          distM: 0.0
+          areaM2: 450.6
+          height: 10.597176551818848
+          name: Haakon County Public Library
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00
+          - name-sim 0.62 'Haakon County Public Library'
+          centroid: &id006
+          - -101.6664829
+          - 44.0388573
+        topCandidates:
+        - gers: 5ce9c27d-e885-4ef4-bebe-9d4ee818cf84
+          version: 2
+          score: 135.4
+          distM: 0.0
+          areaM2: 450.6
+          height: 10.597176551818848
+          name: Haakon County Public Library
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 18835fbd-e67e-4805-9fd0-43e8c08f31d4
+          version: 2
+          score: 3.4
+          distM: 36.6
+          areaM2: 1060.2
+          height: 4.376430988311768
+          name: Phillip Motor
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.665962
+          - 44.0385217
+        - gers: 8d33844b-00fa-4adf-b241-fd72aeed2db6
+          version: 2
+          score: 3.4
+          distM: 36.6
+          areaM2: 884.0
+          height: 3.977592945098877
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.666012
+          - 44.0391891
+        - gers: b01d6f53-92b4-48fd-8d83-f8c87cdbbaf1
+          version: 4
+          score: 0.0
+          distM: 290.7
+          areaM2: 64.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.667444
+          - 44.0362545
+        - gers: 964eff49-a8fd-45ff-a709-ed8f8912e210
+          version: 4
+          score: 0.0
+          distM: 253.2
+          areaM2: 666.2
+          height: 4.557639122009277
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6663223
+          - 44.0364991
+      review:
+        quality:
+          verdict: PASS
+          score: 3.5
+          footprint_fit: 3.5
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials: 3.5
+          held_reason: none - stage-5 independent re-judge PASS
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: finished
+        buildingReadme: 100003442/README.md
+  235b76cd-58c2-4596-8515-0eea31474590:
+    gersId: 235b76cd-58c2-4596-8515-0eea31474590
     nrhpRefs:
     - '100004621'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: 'held: footprint fit 2.5 (placement centred by inference in oversize envelope, unverified)
+      despite stage-5 mean 3.50; sign boards inverted vs photos'
+    heldRefs:
+    - '100004621'
     county: Haakon
     countySlug: haakon
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 235b76cd-58c2-4596-8515-0eea31474590
+      version: 4
+    modelFile: 100004621/candidate.gltf
+    modelPath: 100004621/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -150,12 +366,16 @@ models:
       city: Midland
       county: Haakon
       address: 400 blk. of Main St.
-      lon: -101.15651875699996
-      lat: 44.07033482700007
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -101.156539175
+      lat: 44.07028595
+      gers: 235b76cd-58c2-4596-8515-0eea31474590
+      eave: 4.5
+      total: 6.1
+    anchor:
+      lon: -101.156539175
+      lat: 44.07028595
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '100004621'
@@ -179,25 +399,129 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004621
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
-  unmatched-100012183:
-    gersId: null
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 235b76cd-58c2-4596-8515-0eea31474590
+          version: 4
+        chosen:
+          gers: 235b76cd-58c2-4596-8515-0eea31474590
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 212.6
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -101.1565392
+          - 44.070286
+        topCandidates:
+        - gers: 235b76cd-58c2-4596-8515-0eea31474590
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 212.6
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 4260d3e8-4566-4afe-8d81-30c776f4d474
+          version: 4
+          score: 36.1
+          distM: 3.9
+          areaM2: 188.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.9m
+          centroid:
+          - -101.1564175
+          - 44.070289
+        - gers: 0a77eb8c-a590-4a63-b545-0e4956e087cf
+          version: 4
+          score: 24.4
+          distM: 15.6
+          areaM2: 50.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.6m
+          centroid:
+          - -101.1562856
+          - 44.0703401
+        - gers: 7dd9107f-ea9e-4c32-a7fc-8148718dbe3d
+          version: 4
+          score: 23.1
+          distM: 16.9
+          areaM2: 193.2
+          height: 3.2142724990844727
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.9m
+          centroid:
+          - -101.1567958
+          - 44.0703108
+        - gers: 756bd5ef-a221-4cc7-9516-4fe4982cedaa
+          version: 2
+          score: 17.2
+          distM: 42.2
+          areaM2: 240.2
+          height: 2.5409653186798096
+          name: Midland Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.69 'Midland Post Office'
+          centroid:
+          - -101.1568084
+          - 44.0707686
+      review:
+        quality:
+          verdict: HELD
+          score: 3.5
+          footprint_fit: 2.5
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 3.5
+          materials: 3.5
+          held_reason: 'held: footprint fit 2.5 (placement centred by inference in oversize envelope,
+            unverified) despite stage-5 mean 3.50; sign boards inverted vs photos'
+          review_status: independent re-judge 4fae2dca-29c0-4802-b48f-d00a88e1c521 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge 8ee955c5-1ec5-4088-a2d0-be4f69180e1d
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 100004621/README.md
+  25094444-f1ea-4bd9-b95b-5badc2f92994:
+    gersId: 25094444-f1ea-4bd9-b95b-5badc2f92994
     nrhpRefs:
     - '100012183'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: 'census entry: Overture matching/sculpting pending (state in progress)'
-    heldRefs: []
+    held: true
+    heldReason: 'held: stage-5 mean 3.40 below 3.5 pass bar; faux-brick materials flat/saturated, rear
+      subdivision inside merged envelope inferred'
+    heldRefs:
+    - '100012183'
     county: Haakon
     countySlug: haakon
     alsoInCounties: []
-    overture: null
-    modelFile: null
-    modelPath: null
+    overture:
+    - gersId: 25094444-f1ea-4bd9-b95b-5badc2f92994
+      version: 2
+    modelFile: 100012183/candidate.gltf
+    modelPath: 100012183/sculpt.py
     bytes: null
     sha256: null
     web:
@@ -206,12 +530,16 @@ models:
       city: Midland
       county: Haakon
       address: 602 Main Street
-      lon: -101.15409569299999
-      lat: 44.070740518000036
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -101.1540469
+      lat: 44.07079705
+      gers: 25094444-f1ea-4bd9-b95b-5badc2f92994
+      eave: 7.2
+      total: 9.8
+    anchor:
+      lon: -101.1540469
+      lat: 44.07079705
+      method: footprint-ring-vertex-mean
+      verified: false
     metadata:
       nrhp:
         ref: '100012183'
@@ -235,7 +563,107 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012183
       match:
         overtureRelease: 2026-12-16.0
-        identity: pending matching
-        footprints: []
-        chosen: null
-        topCandidates: []
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 25094444-f1ea-4bd9-b95b-5badc2f92994
+          version: 2
+        chosen:
+          gers: 25094444-f1ea-4bd9-b95b-5badc2f92994
+          version: 2
+          score: 113.5
+          distM: 0.0
+          areaM2: 360.7
+          height: 4.281463146209717
+          name: Stroppel Hotel and Mineral Baths
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.94 'Stroppel Hotel and Mineral Baths'
+          centroid: &id012
+          - -101.1540469
+          - 44.070797
+        topCandidates:
+        - gers: 25094444-f1ea-4bd9-b95b-5badc2f92994
+          version: 2
+          score: 113.5
+          distM: 0.0
+          areaM2: 360.7
+          height: 4.281463146209717
+          name: Stroppel Hotel and Mineral Baths
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: a292c9bd-649f-478f-aefe-803e0370f406
+          version: 4
+          score: 24.2
+          distM: 15.8
+          areaM2: 124.8
+          height: 3.5830936431884766
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -101.1538137
+          - 44.0707313
+        - gers: c18360da-d8fd-4a36-8436-9682e30038e5
+          version: 4
+          score: 18.1
+          distM: 21.9
+          areaM2: 74.2
+          height: 2.694017171859741
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.9m
+          centroid:
+          - -101.1540434
+          - 44.0709738
+        - gers: 3da4a058-6282-4dcd-9255-f01324929361
+          version: 4
+          score: 0.0
+          distM: 232.7
+          areaM2: 352.5
+          height: 12.748852729797363
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1561398
+          - 44.0690792
+        - gers: d65d93e0-fd27-4b2c-a555-ab7d930923a8
+          version: 2
+          score: 0.0
+          distM: 267.0
+          areaM2: 1772.0
+          height: 5.5912041664123535
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.1510254
+          - 44.0691385
+      review:
+        quality:
+          verdict: HELD
+          score: 3.4
+          footprint_fit: 3.0
+          massing_roof: 3.5
+          openings_bays: 4.0
+          features: 3.5
+          materials: 3.0
+          held_reason: 'held: stage-5 mean 3.40 below 3.5 pass bar; faux-brick materials flat/saturated,
+            rear subdivision inside merged envelope inferred'
+          review_status: independent re-judge 4fae2dca-29c0-4802-b48f-d00a88e1c521 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge 8ee955c5-1ec5-4088-a2d0-be4f69180e1d
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 100012183/README.md
