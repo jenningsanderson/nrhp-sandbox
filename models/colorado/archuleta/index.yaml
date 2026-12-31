@@ -7,8 +7,8 @@ censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations
   by ref)
 boundsEnvelopePlus1km:
 - -107.418301
-- 37.065957
-- -107.392301
+- 37.00686
+- -106.231229
 - 37.085957
 counts:
   entries: 2
@@ -25,7 +25,8 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'district: census only, never forced into building footprint'
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
     heldRefs: []
     county: Archuleta
     countySlug: archuleta
@@ -42,8 +43,8 @@ models:
       city: Antonito
       county: Archuleta
       address: Between Antonito and Chama, NM via Cumbres Pass
-      lon: null
-      lat: null
+      lon: -106.24422873257255
+      lat: 37.01686017062607
       gers: null
       eave: null
       total: null
@@ -61,7 +62,9 @@ models:
         status: Listed
         extant: Unknown
         contributingBuildings: 13
-        point: null
+        point:
+        - -106.24422873257255
+        - 37.01686017062607
         hasPolygon: true
       materials:
         text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000462.pdf
@@ -69,7 +72,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000462
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'district: census only, never forced into building footprint'
+        identity: unmatched tier district
         chosen: null
         topCandidates: []
       review: null
@@ -80,7 +83,7 @@ models:
     status: unmatched
     publishable: false
     held: false
-    heldReason: 'structure: census only, never forced into building footprint'
+    heldReason: 'structure: tier S, never forced into a building footprint'
     heldRefs: []
     county: Archuleta
     countySlug: archuleta
@@ -126,7 +129,73 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001399
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'structure: census only, never forced into building footprint'
+        identity: unmatched tier S
         chosen: null
-        topCandidates: []
+        topCandidates:
+        - gers: 422d2f3b-8c14-4d80-a2b1-612442c6224d
+          version: 4
+          score: 0
+          distM: 239.5
+          areaM2: 353.5
+          height: 4.21364688873291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.4049285
+          - 37.0782464
+        - gers: 66a6b3d5-021f-4698-8522-60639449b38b
+          version: 1
+          score: 0
+          distM: 111.1
+          areaM2: 60.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.40618
+          - 37.076728
+        - gers: a8d3f7ef-2607-4ec4-917c-2af28dcbf188
+          version: 4
+          score: 0
+          distM: 91.8
+          areaM2: 560.2
+          height: 5.011695861816406
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.4044441
+          - 37.0766044
+        - gers: b05599e6-9a7b-4b42-9bbe-2c5d4f0624fe
+          version: 2
+          score: 0
+          distM: 141.5
+          areaM2: 131.1
+          height: 4.038973808288574
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.4042806
+          - 37.0770173
+        - gers: 55cab661-154f-4f11-b304-7cf596320ac1
+          version: 1
+          score: 0
+          distM: 167.1
+          areaM2: 35.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.4041139
+          - 37.0771582
       review: null

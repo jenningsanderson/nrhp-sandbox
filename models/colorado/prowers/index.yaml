@@ -1,0 +1,1962 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Prowers
+countySlug: prowers
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -102.733155
+- 37.785338
+- -102.108828
+- 38.218821
+counts:
+  entries: 16
+  finished: 2
+  held: 2
+  queued: 4
+  unmatched: 8
+  publishableRefs: 2
+models:
+  unmatched-02001138:
+    gersId: null
+    nrhpRefs:
+    - 02001138
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 02001138
+      name: Granada Bridge
+      city: Granada
+      county: Prowers
+      address: US 385 at milepost 97.32
+      lon: -102.31071027699994
+      lat: 38.09386533500003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 02001138
+        name: Granada Bridge
+        resourceType: structure
+        address: US 385 at milepost 97.32
+        city: Granada
+        county: Prowers
+        state: COLORADO
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -102.31071027699994
+        - 38.09386533500003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001138.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001138.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001138
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  7f391d95-d81b-4873-8dc1-1f0446829bac:
+    gersId: 7f391d95-d81b-4873-8dc1-1f0446829bac
+    nrhpRefs:
+    - '03001010'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '03001010'
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 7f391d95-d81b-4873-8dc1-1f0446829bac
+      version: 4
+    footprintProblem: assumptive
+    modelFile: 03001010/candidate.gltf
+    modelPath: models/colorado/prowers/03001010/candidate.gltf
+    bytes: 93008
+    sha256: 04404fca7468c78e549cf2e1337279ce6824670d5b6f5762772bcfc53407b04a
+    web:
+    - ref: '03001010'
+      name: Holly City Hall
+      city: Holly
+      county: Prowers
+      address: 119 E. Cheyenne St.
+      lon: -102.121964225
+      lat: 38.051761075
+      gers: 7f391d95-d81b-4873-8dc1-1f0446829bac
+      eave: 4.6
+      total: 5.6
+    anchor:
+      lon: -102.121964225
+      lat: 38.051761075
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009d8d4b0bcd8759c08d13baa69b0643404abd022ccd8759c0e1968fa4a40643409696917acf8759c0eda06d90a4064340b4c6455acf8759c0045ec1919b0643409d8d4b0bcd8759c08d13baa69b064340
+      bbox:
+      - -102.1220385
+      - 38.0516226
+      - -102.1218899
+      - 38.0518995
+    metadata:
+      nrhp:
+        ref: '03001010'
+        name: Holly City Hall
+        resourceType: building
+        address: 119 E. Cheyenne St.
+        city: Holly
+        county: Prowers
+        state: COLORADO
+        certDate: 2003-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.12182821999994
+        - 38.05199631100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001010.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001010.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001010
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7f391d95-d81b-4873-8dc1-1f0446829bac
+          version: 4
+          score: 27.6
+          distM: 12.4
+          areaM2: 377.1
+          height: 2.9380221366882324
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 12.4m
+          centroid: &id003
+          - -102.1219642
+          - 38.0517611
+        topCandidates:
+        - gers: 7f391d95-d81b-4873-8dc1-1f0446829bac
+          version: 4
+          score: 27.6
+          distM: 12.4
+          areaM2: 377.1
+          height: 2.9380221366882324
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 05c00182-93c3-4462-a56e-ecbfc16c3749
+          version: 2
+          score: 25.6
+          distM: 14.4
+          areaM2: 513.4
+          height: 2.6455399990081787
+          name: Holly Volunteer Fire Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.4m
+          centroid:
+          - -102.1217004
+          - 38.0516796
+        - gers: c5e0f289-7445-44de-b490-4e438f5dca23
+          version: 4
+          score: 22.9
+          distM: 17.1
+          areaM2: 53.0
+          height: 2.6636738777160645
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.1m
+          centroid:
+          - -102.1219975
+          - 38.0521459
+        - gers: 263f10d2-8899-4c36-a857-00e4e67d42cc
+          version: 4
+          score: 18.7
+          distM: 21.3
+          areaM2: 337.5
+          height: 3.5956368446350098
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.3m
+          centroid:
+          - -102.1217302
+          - 38.0522902
+        - gers: 569141bc-8217-49eb-b4f2-a273e0e02dca
+          version: 2
+          score: 16.1
+          distM: 78.3
+          areaM2: 667.5
+          height: 3.5363876819610596
+          name: Holly Theater
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.64 'Holly Theater'
+          centroid:
+          - -102.122394
+          - 38.0527482
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Rear-sloping roof too dark/prominent vs stepped chalk-stone parapet facade; garage-inclusive outline
+          modelled by text dims.
+        judgeRounds: 1
+  77a95412-d323-4678-a5d8-18ae36f94a45:
+    gersId: 77a95412-d323-4678-a5d8-18ae36f94a45
+    nrhpRefs:
+    - '04000057'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched strong candidate, sculpt queued (wave continues); identity/evidence check at sculpt time
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 77a95412-d323-4678-a5d8-18ae36f94a45
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '04000057'
+      name: Wiley Rock Schoolhouse
+      city: Wiley
+      county: Prowers
+      address: 603 Main St.
+      lon: -102.72015474299997
+      lat: 38.15662274300007
+      gers: 77a95412-d323-4678-a5d8-18ae36f94a45
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '04000057'
+        name: Wiley Rock Schoolhouse
+        resourceType: building
+        address: 603 Main St.
+        city: Wiley
+        county: Prowers
+        state: COLORADO
+        certDate: 2004-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.72015474299997
+        - 38.15662274300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000057.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000057.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000057
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 77a95412-d323-4678-a5d8-18ae36f94a45
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 423.3
+          height: 3.340555191040039
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -102.7201769
+          - 38.1565661
+        topCandidates:
+        - gers: 77a95412-d323-4678-a5d8-18ae36f94a45
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 423.3
+          height: 3.340555191040039
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 8e13e3fc-958f-440c-badc-455ca6f7750d
+          version: 4
+          score: 0.8
+          distM: 39.2
+          areaM2: 208.8
+          height: 3.6758038997650146
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.7200755
+          - 38.1570345
+        - gers: c65bce07-38b3-4272-947d-a5139f6d636c
+          version: 4
+          score: 0
+          distM: 239.0
+          areaM2: 207.7
+          height: 3.3107104301452637
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.720112
+          - 38.154373
+        - gers: 33614d31-6ea2-48e6-b7a9-e188a26e2019
+          version: 4
+          score: 0
+          distM: 258.9
+          areaM2: 848.6
+          height: 3.6765429973602295
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.7187316
+          - 38.1544172
+        - gers: 32df0e00-09d0-4d1f-9a68-e57203261dfe
+          version: 4
+          score: 0
+          distM: 239.4
+          areaM2: 213.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.7194605
+          - 38.1544229
+      review: null
+  94de2216-8104-46c7-95f2-8712f7089233:
+    gersId: 94de2216-8104-46c7-95f2-8712f7089233
+    nrhpRefs:
+    - 04000068
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 94de2216-8104-46c7-95f2-8712f7089233
+      version: 4
+    footprintProblem: none
+    modelFile: 04000068/candidate.gltf
+    modelPath: models/colorado/prowers/04000068/candidate.gltf
+    bytes: 72407
+    sha256: 76488749960fdfbb68b65f13fde7ef7c90ebcb4516908775b07f1a70800034ae
+    web:
+    - ref: 04000068
+      name: Holly SS Ranch Barn
+      city: Holly
+      county: Prowers
+      address: 407 West Vinson
+      lon: -102.1230701
+      lat: 38.048830249999995
+      gers: 94de2216-8104-46c7-95f2-8712f7089233
+      eave: 4.8
+      total: 8.8
+    anchor:
+      lon: -102.1230701
+      lat: 38.048830249999995
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f37e92f1de8759c013e346db420643403f6f2a52e18759c01fa56d5743064340d4cf40d1e18759c022eb5f483d06434088dfa870df8759c0162939cc3c064340f37e92f1de8759c013e346db42064340
+      bbox:
+      - -102.1231578
+      - 38.0487304
+      - -102.1229824
+      - 38.0489301
+    metadata:
+      nrhp:
+        ref: 04000068
+        name: Holly SS Ranch Barn
+        resourceType: building
+        address: 407 West Vinson
+        city: Holly
+        county: Prowers
+        state: COLORADO
+        certDate: 2004-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.12314798099999
+        - 38.04884798100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000068.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000068.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000068
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 94de2216-8104-46c7-95f2-8712f7089233
+          version: 4
+          score: 39.4
+          distM: 0.6
+          areaM2: 266.0
+          height: 3.5064079761505127
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 0.6m
+          centroid: &id009
+          - -102.1230701
+          - 38.0488302
+        topCandidates:
+        - gers: 94de2216-8104-46c7-95f2-8712f7089233
+          version: 4
+          score: 39.4
+          distM: 0.6
+          areaM2: 266.0
+          height: 3.5064079761505127
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 7fc5b71a-8ea5-47af-85bd-6f8d32a5abf6
+          version: 4
+          score: 0
+          distM: 249.0
+          areaM2: 148.0
+          height: 2.9429988861083984
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1258981
+          - 38.0496724
+        - gers: 7d37354a-d86c-4f0b-94fc-25ba943c9b63
+          version: 4
+          score: 0
+          distM: 220.2
+          areaM2: 68.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1255277
+          - 38.0496089
+        - gers: 1eaa4558-1492-4976-b57b-a8b79062b354
+          version: 4
+          score: 0
+          distM: 277.9
+          areaM2: 104.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1261948
+          - 38.0497068
+        - gers: ec36e50e-b625-4867-9225-247f4deab2aa
+          version: 4
+          score: 0
+          distM: 255.9
+          areaM2: 369.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1229008
+          - 38.0512566
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: L-plan tack-room wing and sliding-door/loft detail coarse; metal-over-shingle roof generic.
+        judgeRounds: 1
+  ae26e562-358b-4756-b91c-1aade8dfd068:
+    gersId: ae26e562-358b-4756-b91c-1aade8dfd068
+    nrhpRefs:
+    - '07000344'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: ae26e562-358b-4756-b91c-1aade8dfd068
+      version: 4
+    footprintProblem: none
+    modelFile: 07000344/candidate.gltf
+    modelPath: models/colorado/prowers/07000344/candidate.gltf
+    bytes: 105641
+    sha256: 7555414692216e9838fb8320c3faf6add8542b9ec92b077a3dca200cc45e5fa5
+    web:
+    - ref: '07000344'
+      name: Holly Gymnasium
+      city: Holly
+      county: Prowers
+      address: N. Main St.
+      lon: -102.122270425
+      lat: 38.0551027875
+      gers: ae26e562-358b-4756-b91c-1aade8dfd068
+      eave: 6.8
+      total: 9.8
+    anchor:
+      lon: -102.122270425
+      lat: 38.0551027875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000011d4df01d48759c02157ea5910074340db334b02d48759c099034e000f074340bc0e304ed78759c05842d2020f074340e58ddd4fd78759c073b6251708074340e375583cd08759c08bf8f31208074340b9f6aa3ad08759c06f84a0fe0e074340ee4bec90d18759c0044477ff0e07434024ec8090d18759c0f8d73c581007434011d4df01d48759c02157ea5910074340
+      bbox:
+      - -102.1225166
+      - 38.0549339
+      - -102.1220843
+      - 38.0551865
+    metadata:
+      nrhp:
+        ref: '07000344'
+        name: Holly Gymnasium
+        resourceType: building
+        address: N. Main St.
+        city: Holly
+        county: Prowers
+        state: COLORADO
+        certDate: 2007-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.12230198499998
+        - 38.05502637400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000344.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000344.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000344
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ae26e562-358b-4756-b91c-1aade8dfd068
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 949.0
+          height: 2.949164867401123
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -102.1222967
+          - 38.0550477
+        topCandidates:
+        - gers: ae26e562-358b-4756-b91c-1aade8dfd068
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 949.0
+          height: 2.949164867401123
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 4d3babd5-c4a5-45c6-9ee7-f5060924cbae
+          version: 4
+          score: 21.5
+          distM: 18.5
+          areaM2: 110.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.5m
+          centroid:
+          - -102.1221872
+          - 38.0548135
+        - gers: 8d2f90b7-a8ea-4108-b6da-09c96b8eeb98
+          version: 1
+          score: 8.1
+          distM: 31.9
+          areaM2: 5500.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.1210975
+          - 38.0549926
+        - gers: 98a91b94-98b4-4e3f-9d37-708ff0335d7f
+          version: 4
+          score: 7.7
+          distM: 32.3
+          areaM2: 128.3
+          height: 3.6728811264038086
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1223746
+          - 38.0553537
+        - gers: 0a264fd5-e651-4c80-9713-dd3e95dc577c
+          version: 4
+          score: 0
+          distM: 290.6
+          areaM2: 257.1
+          height: 3.9525749683380127
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1257344
+          - 38.0553225
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 5.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Stepped parapet extensions/coping and ashlar limestone generic; north stucco addition omitted.
+          Photos not digitized, judged on text.
+        judgeRounds: 1
+  unmatched-07000789:
+    gersId: null
+    nrhpRefs:
+    - 07000789
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 07000789
+      name: Willow Creek Park
+      city: Lamar
+      county: Prowers
+      address: Roughly bounded by Memorial Dr., Parkview Ave., Willow Balley Rd.
+      lon: -102.61439428716318
+      lat: 38.074734518947146
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 07000789
+        name: Willow Creek Park
+        resourceType: district
+        address: Roughly bounded by Memorial Dr., Parkview Ave., Willow Balley Rd.
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 2007-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -102.61439428716318
+        - 38.074734518947146
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000789.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000789.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000789
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 4d1f5932-19d9-41aa-9eed-22a2ee150f6e
+          version: 4
+          score: 30.0
+          distM: 230.1
+          areaM2: 55.0
+          height: 4.68044376373291
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.6141675
+          - 38.072633
+        - gers: 3598034a-a8d8-4012-ab46-c162fdfa15a1
+          version: 4
+          score: 30.0
+          distM: 95.6
+          areaM2: 41.2
+          height: 4.7741498947143555
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.614406
+          - 38.0738505
+        - gers: 0b66cf2a-416a-4363-8efe-2d464e7effb2
+          version: 4
+          score: 0
+          distM: 284.3
+          areaM2: 204.3
+          height: 3.5541813373565674
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6158682
+          - 38.0771289
+        - gers: 27459c62-2544-41c9-96c7-1ca9bc2f3bcb
+          version: 4
+          score: 0
+          distM: 274.4
+          areaM2: 164.3
+          height: 3.3760855197906494
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6156305
+          - 38.0771187
+        - gers: 7b2c1de0-b2b1-4236-9b3a-34a1b7e446a7
+          version: 1
+          score: 0
+          distM: 286.3
+          areaM2: 74.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6162539
+          - 38.0769209
+      review: null
+  unmatched-09001121:
+    gersId: null
+    nrhpRefs:
+    - 09001121
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09001121
+      name: Prowers Country Welfare Housing
+      city: Lamar
+      county: Prowers
+      address: 800 E. Maple St.
+      lon: -102.60988110299996
+      lat: 38.09197380900008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09001121
+        name: Prowers Country Welfare Housing
+        resourceType: district
+        address: 800 E. Maple St.
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -102.60988110299996
+        - 38.09197380900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001121.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001121.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001121
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 6383a57e-10c6-429d-8515-157228c41d64
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 128.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -102.6098475
+          - 38.091994
+        - gers: 6c744625-7f7a-4768-9843-b5c05b36c754
+          version: 4
+          score: 28.3
+          distM: 11.7
+          areaM2: 352.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.7m
+          centroid:
+          - -102.6100438
+          - 38.091742
+        - gers: 0743bcf4-6e86-4e43-bca7-6a555b0cadd9
+          version: 4
+          score: 26.3
+          distM: 13.7
+          areaM2: 372.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.7m
+          centroid:
+          - -102.6100505
+          - 38.092238
+        - gers: 60da6b2f-6405-421e-bf7c-cf4a8bdc016d
+          version: 4
+          score: 23.9
+          distM: 16.1
+          areaM2: 316.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.1m
+          centroid:
+          - -102.609664
+          - 38.091746
+        - gers: 1c307f73-b0e4-42e7-9080-5efc51902533
+          version: 4
+          score: 22.1
+          distM: 17.9
+          areaM2: 269.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.9m
+          centroid:
+          - -102.609672
+          - 38.0922135
+      review: null
+  53bed100-edab-429b-8c7d-e96317d4e289:
+    gersId: 53bed100-edab-429b-8c7d-e96317d4e289
+    nrhpRefs:
+    - '100004186'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched strong candidate, sculpt queued (wave continues); identity/evidence check at sculpt time
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 53bed100-edab-429b-8c7d-e96317d4e289
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100004186'
+      name: Atchison, Topeka and Santa Fe Railway Passenger Depot
+      city: Lamar
+      county: Prowers
+      address: 109 E. Beech St.
+      lon: -102.61839610599998
+      lat: 38.08965052700006
+      gers: 53bed100-edab-429b-8c7d-e96317d4e289
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100004186'
+        name: Atchison, Topeka and Santa Fe Railway Passenger Depot
+        resourceType: building
+        address: 109 E. Beech St.
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 2019-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.61839610599998
+        - 38.08965052700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004186
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 53bed100-edab-429b-8c7d-e96317d4e289
+          version: 2
+          score: 55.8
+          distM: 5.3
+          areaM2: 417.4
+          height: 4.838292121887207
+          name: Atchinson, Topeka and Santa Fe Railroad Lamar Depot
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 5.3m
+          - name-sim 0.84 'Atchinson, Topeka and Santa Fe Railroad Lamar Depot'
+          centroid: &id015
+          - -102.6184371
+          - 38.08975
+        topCandidates:
+        - gers: 53bed100-edab-429b-8c7d-e96317d4e289
+          version: 2
+          score: 55.8
+          distM: 5.3
+          areaM2: 417.4
+          height: 4.838292121887207
+          name: Atchinson, Topeka and Santa Fe Railroad Lamar Depot
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 572f47a9-a138-41b0-aff0-b5ee7db7908c
+          version: 2
+          score: 0
+          distM: 294.3
+          areaM2: 417.1
+          height: 4.917209625244141
+          name: Airgas
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6198624
+          - 38.0921572
+        - gers: f4df5f8a-e381-452d-89df-7021c2c42ea5
+          version: 1
+          score: 0
+          distM: 116.0
+          areaM2: 187.3
+          height: null
+          name: Mike's Main Street Sports
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6191147
+          - 38.090621
+        - gers: 8a845805-8fb0-4d5b-8e73-e037c302249a
+          version: 2
+          score: 0
+          distM: 97.6
+          areaM2: 402.3
+          height: 4.614517688751221
+          name: J & M Custom Machine Inc.
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.6177385
+          - 38.0905093
+        - gers: 4bd2265e-ec5e-46f3-935a-3bb00f17f32c
+          version: 1
+          score: 0
+          distM: 99.9
+          areaM2: 412.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6190928
+          - 38.0905169
+      review: null
+  unmatched-100011970:
+    gersId: null
+    nrhpRefs:
+    - '100011970'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100011970'
+      name: Granada Historic Commercial District
+      city: Granada
+      county: Prowers
+      address: 20 N. Main St. - 24 N. Main St. - 26 N. Main St.
+      lon: -102.31044399999996
+      lat: 38.06278700000007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100011970'
+        name: Granada Historic Commercial District
+        resourceType: district
+        address: 20 N. Main St. - 24 N. Main St. - 26 N. Main St.
+        city: Granada
+        county: Prowers
+        state: COLORADO
+        certDate: 2025-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -102.31044399999996
+        - 38.06278700000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011970.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011970.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011970
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 7d21e2d3-798c-44b9-9121-50c8b7f8444c
+          version: 2
+          score: 31.3
+          distM: 8.7
+          areaM2: 948.1
+          height: 4.65980863571167
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.7m
+          centroid:
+          - -102.3107108
+          - 38.0629538
+        - gers: b862b208-9dac-4898-b133-95ee0b9af205
+          version: 2
+          score: 12.7
+          distM: 102.2
+          areaM2: 96.7
+          height: null
+          name: Granada Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Granada Post Office'
+          centroid:
+          - -102.3099721
+          - 38.061888
+        - gers: fd33f9d3-38e5-4614-b2ba-b675e3bc9f78
+          version: 4
+          score: 11.0
+          distM: 29.0
+          areaM2: 35.2
+          height: 5.126458644866943
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3101133
+          - 38.0629274
+        - gers: 66c9a5ce-85af-45d5-99b2-830231d45710
+          version: 2
+          score: 5.8
+          distM: 34.2
+          areaM2: 313.7
+          height: 4.986673355102539
+          name: Centro Cristiano
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3106106
+          - 38.0624136
+        - gers: c7d7b3be-9a0d-4cf1-908c-085c3d82c76a
+          version: 4
+          score: 0
+          distM: 220.7
+          areaM2: 136.1
+          height: 2.972681999206543
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.3127898
+          - 38.0619296
+      review: null
+  52548301-127e-4a7c-b7c9-f81faeb75390:
+    gersId: 52548301-127e-4a7c-b7c9-f81faeb75390
+    nrhpRefs:
+    - '78000875'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched strong candidate, sculpt queued (wave continues); identity/evidence check at sculpt time
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 52548301-127e-4a7c-b7c9-f81faeb75390
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78000875'
+      name: Davies Hotel
+      city: Lamar
+      county: Prowers
+      address: 122 N. Main
+      lon: -102.61931989199996
+      lat: 38.090976064000074
+      gers: 52548301-127e-4a7c-b7c9-f81faeb75390
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78000875'
+        name: Davies Hotel
+        resourceType: building
+        address: 122 N. Main
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 1978-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.61931989199996
+        - 38.090976064000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000875.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000875.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000875
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 52548301-127e-4a7c-b7c9-f81faeb75390
+          version: 2
+          score: 49.4
+          distM: 15.6
+          areaM2: 386.7
+          height: 4.2842302322387695
+          name: Davies Hotel
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 15.6m
+          - name-sim 1.00 'Davies Hotel'
+          centroid: &id018
+          - -102.6190946
+          - 38.091166
+        topCandidates:
+        - gers: 52548301-127e-4a7c-b7c9-f81faeb75390
+          version: 2
+          score: 49.4
+          distM: 15.6
+          areaM2: 386.7
+          height: 4.2842302322387695
+          name: Davies Hotel
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 9f7c027c-528c-4a9c-9610-1327797b0ebe
+          version: 2
+          score: 37.0
+          distM: 3.0
+          areaM2: 1355.5
+          height: 5.2318949699401855
+          name: Wild West Athletics
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.0m
+          centroid:
+          - -102.6190284
+          - 38.0908778
+        - gers: e86a459d-b68a-44a6-b0c4-6b7f72135176
+          version: 1
+          score: 13.3
+          distM: 26.7
+          areaM2: 455.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6197928
+          - 38.0908943
+        - gers: b017e821-4f32-428f-a81d-c9e1f5ab4ecb
+          version: 1
+          score: 13.2
+          distM: 26.8
+          areaM2: 190.9
+          height: null
+          name: Ye Olde Rummage Shop
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.6197617
+          - 38.0910154
+        - gers: 1c0e6361-f25c-424b-9165-9799feb39b60
+          version: 1
+          score: 12.1
+          distM: 27.9
+          areaM2: 392.6
+          height: null
+          name: Galaxy Gallery
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -102.619016
+          - 38.0906986
+      review: null
+  unmatched-81000186:
+    gersId: null
+    nrhpRefs:
+    - '81000186'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '81000186'
+      name: Prowers County Building
+      city: Lamar
+      county: Prowers
+      address: 301 S. Main St.
+      lon: -102.70969698699997
+      lat: 38.08853805900003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '81000186'
+        name: Prowers County Building
+        resourceType: building
+        address: 301 S. Main St.
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 1981-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.70969698699997
+        - 38.08853805900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000186
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-85000224:
+    gersId: null
+    nrhpRefs:
+    - '85000224'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000224'
+      name: Douglas Crossing Bridge
+      city: Granada
+      county: Prowers
+      address: Cty. Rd. 28
+      lon: -102.25593243799995
+      lat: 37.795338324000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000224'
+        name: Douglas Crossing Bridge
+        resourceType: structure
+        address: Cty. Rd. 28
+        city: Granada
+        county: Prowers
+        state: COLORADO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -102.25593243799995
+        - 37.795338324000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000224.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000224.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000224
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  1664ff5f-3a6e-4e7f-b4ce-3872918e6825:
+    gersId: 1664ff5f-3a6e-4e7f-b4ce-3872918e6825
+    nrhpRefs:
+    - '86000179'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched strong candidate, sculpt queued (wave continues); identity/evidence check at sculpt time
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 1664ff5f-3a6e-4e7f-b4ce-3872918e6825
+      version: 4
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86000179'
+      name: US Post Office--Lamar Main
+      city: Lamar
+      county: Prowers
+      address: 300 S. Fifth St.
+      lon: -102.62230854799998
+      lat: 38.08671128700007
+      gers: 1664ff5f-3a6e-4e7f-b4ce-3872918e6825
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86000179'
+        name: US Post Office--Lamar Main
+        resourceType: building
+        address: 300 S. Fifth St.
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 1986-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.62230854799998
+        - 38.08671128700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000179.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000179.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000179
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 1664ff5f-3a6e-4e7f-b4ce-3872918e6825
+          version: 4
+          score: 34.8
+          distM: 5.2
+          areaM2: 69.5
+          height: 5.025640964508057
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 5.2m
+          centroid: &id021
+          - -102.622403
+          - 38.086724
+        topCandidates:
+        - gers: 1664ff5f-3a6e-4e7f-b4ce-3872918e6825
+          version: 4
+          score: 34.8
+          distM: 5.2
+          areaM2: 69.5
+          height: 5.025640964508057
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: ab8388fb-53a7-4611-ae01-22a2524fc454
+          version: 4
+          score: 29.2
+          distM: 10.8
+          areaM2: 189.0
+          height: 4.719323635101318
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.8m
+          centroid:
+          - -102.622131
+          - 38.0868345
+        - gers: 607b2a10-5d11-4f0a-bbcc-9e7c8d7b483e
+          version: 4
+          score: 22.8
+          distM: 17.2
+          areaM2: 105.2
+          height: 3.9810924530029297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -102.622087
+          - 38.086572
+        - gers: 8b570683-224c-48a8-be1e-2f3df39f7791
+          version: 4
+          score: 21.2
+          distM: 18.8
+          areaM2: 90.3
+          height: 3.431527614593506
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.8m
+          centroid:
+          - -102.6225913
+          - 38.0867885
+        - gers: 74436014-cc93-40b1-ad1a-2b89a890517b
+          version: 2
+          score: 14.3
+          distM: 123.2
+          areaM2: 572.1
+          height: 7.553653240203857
+          name: Lamar Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Lamar Post Office'
+          centroid:
+          - -102.6207579
+          - 38.0868151
+      review: null
+  unmatched-94000425:
+    gersId: null
+    nrhpRefs:
+    - '94000425'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000425'
+      name: Granada Relocation Center
+      city: Granada
+      county: Prowers
+      address: 23900 Co. Rd. FF, Approx. 1 mi. SW of Granada
+      lon: -102.32902710981627
+      lat: 38.04941411702276
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000425'
+        name: Granada Relocation Center
+        resourceType: site
+        address: 23900 Co. Rd. FF, Approx. 1 mi. SW of Granada
+        city: Granada
+        county: Prowers
+        state: COLORADO
+        certDate: 1994-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.32902710981627
+        - 38.04941411702276
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000425.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000425.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000425
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 82937627-bedb-445a-be6c-7eab20c1fa95
+          version: 1
+          score: 30.0
+          distM: 495.5
+          areaM2: 185.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.3322398
+          - 38.0456245
+        - gers: 95eaf8c5-d58f-476b-9615-8ab1f8c92658
+          version: 1
+          score: 30.0
+          distM: 434.6
+          areaM2: 396.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.3317966
+          - 38.0459876
+        - gers: d39f2cff-33aa-4f42-946f-d3be2867b1d8
+          version: 1
+          score: 30
+          distM: 344.9
+          areaM2: 376.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.3318187
+          - 38.0470317
+        - gers: cc245724-d6e7-4cda-82f7-101f5634b4ef
+          version: 1
+          score: 30
+          distM: 316.0
+          areaM2: 377.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.3318245
+          - 38.0473894
+        - gers: 9bcc5e53-aabe-4419-b759-ca555c93d0f0
+          version: 1
+          score: 30.0
+          distM: 253.5
+          areaM2: 377.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -102.3318529
+          - 38.0503111
+      review: null
+  7327aaf8-07bd-4323-86e9-bf33c64e32ff:
+    gersId: 7327aaf8-07bd-4323-86e9-bf33c64e32ff
+    nrhpRefs:
+    - '95000935'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95000935'
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture:
+    - gersId: 7327aaf8-07bd-4323-86e9-bf33c64e32ff
+      version: 1
+    footprintProblem: oversize
+    modelFile: 95000935/candidate.gltf
+    modelPath: models/colorado/prowers/95000935/candidate.gltf
+    bytes: 86052
+    sha256: 72c7fe1c6f52c60d1927fe416e0dfade060e02599852ab496f46c6598a168b3e
+    web:
+    - ref: '95000935'
+      name: Holly Santa Fe Depot
+      city: Holly
+      county: Prowers
+      address: 302 S. Main St.
+      lon: -102.1233427
+      lat: 38.05039382142858
+      gers: 7327aaf8-07bd-4323-86e9-bf33c64e32ff
+      eave: '4.6'
+      total: '7.6'
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95000935'
+        name: Holly Santa Fe Depot
+        resourceType: building
+        address: 302 S. Main St.
+        city: Holly
+        county: Prowers
+        state: COLORADO
+        certDate: 1995-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.12382689099996
+        - 38.05042338800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000935.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000935.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000935
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7327aaf8-07bd-4323-86e9-bf33c64e32ff
+          version: 1
+          score: 35.8
+          distM: 4.2
+          areaM2: 693.2
+          height: null
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 4.2m
+          centroid: &id024
+          - -102.1234419
+          - 38.0504097
+        topCandidates:
+        - gers: 7327aaf8-07bd-4323-86e9-bf33c64e32ff
+          version: 1
+          score: 35.8
+          distM: 4.2
+          areaM2: 693.2
+          height: null
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 05c00182-93c3-4462-a56e-ecbfc16c3749
+          version: 2
+          score: 15.7
+          distM: 215.8
+          areaM2: 513.4
+          height: 2.6455399990081787
+          name: Holly Volunteer Fire Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Holly Volunteer Fire Department'
+          centroid:
+          - -102.1217004
+          - 38.0516796
+        - gers: 569141bc-8217-49eb-b4f2-a273e0e02dca
+          version: 2
+          score: 13.6
+          distM: 271.1
+          areaM2: 667.5
+          height: 3.5363876819610596
+          name: Holly Theater
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Holly Theater'
+          centroid:
+          - -102.122394
+          - 38.0527482
+        - gers: 7fc5b71a-8ea5-47af-85bd-6f8d32a5abf6
+          version: 4
+          score: 0
+          distM: 190.7
+          areaM2: 148.0
+          height: 2.9429988861083984
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1258981
+          - 38.0496724
+        - gers: 7d37354a-d86c-4f0b-94fc-25ba943c9b63
+          version: 4
+          score: 0
+          distM: 169.1
+          areaM2: 68.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.1255277
+          - 38.0496089
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: West freight stepped-parapet section roofed as main gable; curvilinear cross-gables/Santa Fe emblems
+          and arched openings coarse, brick pale.
+        judgeRounds: 1
+  unmatched-99001542:
+    gersId: null
+    nrhpRefs:
+    - '99001542'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Prowers
+    countySlug: prowers
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99001542'
+      name: Paulsen Farm
+      city: Lamar
+      county: Prowers
+      address: 39035 Rd. 7
+      lon: -102.63248705064345
+      lat: 38.20882073436729
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99001542'
+        name: Paulsen Farm
+        resourceType: district
+        address: 39035 Rd. 7
+        city: Lamar
+        county: Prowers
+        state: COLORADO
+        certDate: 1999-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -102.63248705064345
+        - 38.20882073436729
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001542.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001542.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001542
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null

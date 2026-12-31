@@ -1,0 +1,665 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Ouray
+countySlug: ouray
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -107.716922
+- 38.011751
+- -107.657592
+- 38.096869
+counts:
+  entries: 4
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  61aa4f16-5735-4364-80f3-c40f0e846499:
+    gersId: 61aa4f16-5735-4364-80f3-c40f0e846499
+    nrhpRefs:
+    - '73000483'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '73000483'
+    county: Ouray
+    countySlug: ouray
+    alsoInCounties: []
+    overture:
+    - gersId: 61aa4f16-5735-4364-80f3-c40f0e846499
+      version: 2
+    footprintProblem: merged
+    modelFile: 73000483/candidate.gltf
+    modelPath: models/colorado/ouray/73000483/candidate.gltf
+    bytes: 548642
+    sha256: 982ca7f289a4b91fc9357414b40078edb230a67459adac7eabcea91dcf302336
+    web:
+    - ref: '73000483'
+      name: Beaumont Hotel
+      city: Ouray
+      county: Ouray
+      address: US 550
+      lon: -107.67116465833334
+      lat: 38.02187876666667
+      gers: 61aa4f16-5735-4364-80f3-c40f0e846499
+      eave: 10.5
+      total: 13.2
+    anchor:
+      lon: -107.67116465833334
+      lat: 38.02187876666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000008bd5308df0ea5ac050696913cc0243403365f1aceeea5ac080ed050bcc02434003ca4ba3eeea5ac0ad174339d1024340466f021df7ea5ac00044b060d102434064cdc820f7ea5ac0901e752acf024340dbe9bde7f6ea5ac0fb5e9e29cf0243405867c6ecf6ea5ac0affbd86ecc024340220c4d23f7ea5ac044bbaf6fcc0243400aca7e27f7ea5ac0ecd74235ca02434047ba55c6f5ea5ac045db8c2eca0243407c5aeac5f5ea5ac00a7b246fca024340ded38b90f0ea5ac02dc7d056ca0243408bd5308df0ea5ac050696913cc024340
+      bbox:
+      - -107.6713351
+      - 38.0217951
+      - -107.6708153
+      - 38.0220147
+    metadata:
+      nrhp:
+        ref: '73000483'
+        name: Beaumont Hotel
+        resourceType: building
+        address: US 550
+        city: Ouray
+        county: Ouray
+        state: COLORADO
+        certDate: 1973-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.67122922999994
+        - 38.02175112100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000483.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000483.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000483
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 61aa4f16-5735-4364-80f3-c40f0e846499
+          version: 2
+          score: 56.6
+          distM: 5.2
+          areaM2: 1000.8
+          height: 8.374817848205566
+          name: Beaumont Hotel & Spa
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 5.2m
+          - name-sim 0.88 'Beaumont Hotel & Spa'
+          centroid: &id003
+          - -107.6710858
+          - 38.0219109
+        topCandidates:
+        - gers: 61aa4f16-5735-4364-80f3-c40f0e846499
+          version: 2
+          score: 56.6
+          distM: 5.2
+          areaM2: 1000.8
+          height: 8.374817848205566
+          name: Beaumont Hotel & Spa
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 7ba326cd-ea6c-4f1c-8f83-6563a7e79203
+          version: 2
+          score: 16.7
+          distM: 73.5
+          areaM2: 282.4
+          height: 5.376612186431885
+          name: St. Elmo Hotel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'St. Elmo Hotel'
+          centroid:
+          - -107.6718629
+          - 38.0211603
+        - gers: a16961d5-493e-473b-bb2d-77b1d604c26d
+          version: 2
+          score: 14.2
+          distM: 25.8
+          areaM2: 369.6
+          height: 4.02161169052124
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.6712144
+          - 38.0214468
+        - gers: 2a62788e-9e6e-41dc-9d87-5de5049fde70
+          version: 2
+          score: 5.4
+          distM: 34.6
+          areaM2: 380.9
+          height: 4.911207675933838
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.6711463
+          - 38.0221184
+        - gers: 021e35c1-043c-448b-84ac-e0bf2cff4603
+          version: 1
+          score: 0
+          distM: 271.1
+          areaM2: 361.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.668156
+          - 38.0225184
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.5
+        - 3.5
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Mansard roof rendered as a plain steep hip, corner/main towers are small plain pyramids, and balconies/porches,
+          entablature and dense double-hung bays of the photo are missing/sparse.
+        judgeRounds: 1
+  80c29fc5-bab2-4496-9a27-e6acea9a95cd:
+    gersId: 80c29fc5-bab2-4496-9a27-e6acea9a95cd
+    nrhpRefs:
+    - '75000528'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75000528'
+    county: Ouray
+    countySlug: ouray
+    alsoInCounties: []
+    overture:
+    - gersId: 80c29fc5-bab2-4496-9a27-e6acea9a95cd
+      version: 2
+    footprintProblem: merged
+    modelFile: 75000528/candidate.gltf
+    modelPath: models/colorado/ouray/75000528/candidate.gltf
+    bytes: 296870
+    sha256: ec008b9379bb00cbf75d4903bf7bbf41fcf5de23120fd63e29ba085024e1643b
+    web:
+    - ref: '75000528'
+      name: Ouray City Hall and Walsh Library
+      city: Ouray
+      county: Ouray
+      address: 6th Ave. between 3rd and 4th Sts.
+      lon: -107.67057633333333
+      lat: 38.023037333333335
+      gers: 80c29fc5-bab2-4496-9a27-e6acea9a95cd
+      eave: 8.2
+      total: 9.4
+    anchor:
+      lon: -107.67057633333333
+      lat: 38.023037333333335
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f71e2e39eeea5ac086ab0320ee0243406cb07092e6ea5ac086ab0320ee0243406cb07092e6ea5ac0ca5356d3f5024340280b5f5febea5ac0ca5356d3f5024340280b5f5febea5ac01ee21fb6f4024340f71e2e39eeea5ac01ee21fb6f4024340f71e2e39eeea5ac086ab0320ee024340
+      bbox:
+      - -107.67079
+      - 38.022892
+      - -107.670323
+      - 38.023127
+    metadata:
+      nrhp:
+        ref: '75000528'
+        name: Ouray City Hall and Walsh Library
+        resourceType: building
+        address: 6th Ave. between 3rd and 4th Sts.
+        city: Ouray
+        county: Ouray
+        state: COLORADO
+        certDate: 1975-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.67059215499995
+        - 38.02302707800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000528.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000528.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000528
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 80c29fc5-bab2-4496-9a27-e6acea9a95cd
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1012.5
+          height: 5.894440174102783
+          name: Ouray Community Center
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -107.6705482
+          - 38.0230038
+        topCandidates:
+        - gers: 80c29fc5-bab2-4496-9a27-e6acea9a95cd
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1012.5
+          height: 5.894440174102783
+          name: Ouray Community Center
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 8d00dfb8-0b0d-440b-8ee9-d9f375b4c863
+          version: 2
+          score: 16.8
+          distM: 23.2
+          areaM2: 2832.4
+          height: 5.3649396896362305
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.2m
+          centroid:
+          - -107.6711416
+          - 38.0232883
+        - gers: 398e8c57-08fa-478f-b358-a46b4dd21a6d
+          version: 2
+          score: 16.7
+          distM: 23.3
+          areaM2: 120.8
+          height: 3.9918031692504883
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -107.6704185
+          - 38.023262
+        - gers: 651efb78-a202-493a-a471-e427c1025e51
+          version: 2
+          score: 5.0
+          distM: 35.0
+          areaM2: 127.8
+          height: 3.121107339859009
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.670412
+          - 38.02337
+        - gers: e579f475-35d8-4280-9841-6a003613a26a
+          version: 2
+          score: 3.2
+          distM: 36.8
+          areaM2: 74.4
+          height: 3.2725274562835693
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.6707135
+          - 38.023394
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 1.5
+        - 3.0
+        - 2.0
+        mean: 2.1
+        verdict: HELD
+        largestDiscrepancy: Wide pediment on Ionic columns, inset balcony, three pedimented windows and hexagonal bell/clock
+          tower of nomination form are absent; model is a huge plain hip-roof block with a tiny tower.
+        judgeRounds: 1
+  unmatched-83003537:
+    gersId: null
+    nrhpRefs:
+    - '83003537'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Ouray
+    countySlug: ouray
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83003537'
+      name: Ouray Historic District
+      city: Ouray
+      county: Ouray
+      address: US 550
+      lon: -107.67397270348748
+      lat: 38.02274031519347
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83003537'
+        name: Ouray Historic District
+        resourceType: district
+        address: US 550
+        city: Ouray
+        county: Ouray
+        state: COLORADO
+        certDate: 1983-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 270
+        point:
+        - -107.67397270348748
+        - 38.02274031519347
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003537.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003537.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003537
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f79f34da-035c-407b-ba92-e18d0613e52a
+          version: 2
+          score: 57.0
+          distM: 13.0
+          areaM2: 365.6
+          height: 3.703801155090332
+          name: Secret Garden Bed and Breakfast Ouray
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -107.6740737
+          - 38.0225179
+        - gers: 83e37c2f-e43d-492c-91e2-9b0dc7c67ba4
+          version: 2
+          score: 55.9
+          distM: 14.1
+          areaM2: 392.0
+          height: 3.814377546310425
+          name: San Juan Chalet
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.1m
+          - polygon-overlap 1.00
+          centroid:
+          - -107.6737579
+          - 38.0225138
+        - gers: 0dcf902b-0e2f-425c-8c62-24e1b1687c58
+          version: 2
+          score: 51.5
+          distM: 18.5
+          areaM2: 403.3
+          height: 4.635727882385254
+          name: Black Bear Manor
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.5m
+          - polygon-overlap 1.00
+          centroid:
+          - -107.6740855
+          - 38.0230034
+        - gers: 792f76cf-8d93-4e43-95d2-b49775b40097
+          version: 2
+          score: 45.5
+          distM: 291.2
+          areaM2: 916.8
+          height: 6.268022060394287
+          name: Ouray Victorian Inn
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          - name-sim 0.62 'Ouray Victorian Inn'
+          centroid:
+          - -107.6747252
+          - 38.0199332
+        - gers: 19f37e8c-ed4b-45c0-9a94-5ec408e98429
+          version: 2
+          score: 45.3
+          distM: 24.7
+          areaM2: 184.9
+          height: 3.326664686203003
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.7m
+          - polygon-overlap 1.00
+          centroid:
+          - -107.6738267
+          - 38.0230146
+      review: null
+  f70ffa5e-1aad-4f3c-8a29-de2d31b752e8:
+    gersId: f70ffa5e-1aad-4f3c-8a29-de2d31b752e8
+    nrhpRefs:
+    - '95001508'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95001508'
+    county: Ouray
+    countySlug: ouray
+    alsoInCounties: []
+    overture:
+    - gersId: f70ffa5e-1aad-4f3c-8a29-de2d31b752e8
+      version: 2
+    footprintProblem: none
+    modelFile: 95001508/candidate.gltf
+    modelPath: models/colorado/ouray/95001508/candidate.gltf
+    bytes: 120482
+    sha256: 5fd9066702d95d1b49250b0a9ebc35177d64ebafdd7ebe7ed783ef55b4374888
+    web:
+    - ref: '95001508'
+      name: Jackson, George, House
+      city: Ridgway
+      county: Ouray
+      address: 129 Citadel Dr.
+      lon: -107.70385966666667
+      lat: 38.08688733333333
+      gers: f70ffa5e-1aad-4f3c-8a29-de2d31b752e8
+      eave: 7.6
+      total: 11.0
+    anchor:
+      lon: -107.70385966666667
+      lat: 38.08688733333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f5a276bf0aed5ac0d3bce3141d0b4340f5a276bf0aed5ac0371ac05b200b4340b8567bd80bed5ac0371ac05b200b4340b8567bd80bed5ac0a2d0b2ee1f0b43403b014d840ded5ac0a2d0b2ee1f0b43403b014d840ded5ac0d3bce3141d0b4340f5a276bf0aed5ac0d3bce3141d0b4340
+      bbox:
+      - -107.70395
+      - 38.086825
+      - -107.703781
+      - 38.086925
+    metadata:
+      nrhp:
+        ref: '95001508'
+        name: Jackson, George, House
+        resourceType: building
+        address: 129 Citadel Dr.
+        city: Ridgway
+        county: Ouray
+        state: COLORADO
+        certDate: 1996-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.70392196599994
+        - 38.08686936700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001508.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001508.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001508
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f70ffa5e-1aad-4f3c-8a29-de2d31b752e8
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 151.7
+          height: 4.281009674072266
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -107.7038626
+          - 38.0868713
+        topCandidates:
+        - gers: f70ffa5e-1aad-4f3c-8a29-de2d31b752e8
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 151.7
+          height: 4.281009674072266
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: d06ab6a3-4297-4766-9d24-578380caee81
+          version: 2
+          score: 23.0
+          distM: 17.0
+          areaM2: 90.8
+          height: 3.635258436203003
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.0m
+          centroid:
+          - -107.7036595
+          - 38.086815
+        - gers: 55190d15-5501-49ca-907c-7c0fb2f54045
+          version: 1
+          score: 0
+          distM: 242.8
+          areaM2: 27.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.7044272
+          - 38.084693
+        - gers: a5bc91ad-9526-4abd-96d6-f951ccd5d902
+          version: 1
+          score: 0
+          distM: 296.0
+          areaM2: 136.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.7068075
+          - 38.085409
+        - gers: 3fb2cf02-93e9-4153-b090-6b124fae400c
+          version: 1
+          score: 0
+          distM: 276.3
+          areaM2: 127.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.706556
+          - 38.085401
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.0
+        - 3.5
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 2.5-story corner tower, wraparound porches with columns/brackets, bay windows and sandstone quoins
+          (photo detail) are missing; cross-gable block is otherwise plain with sparse windows.
+        judgeRounds: 1
