@@ -1,0 +1,642 @@
+schema: nrhp-county-index/v1
+state: kansas
+county: Woodson
+countySlug: woodson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=KANSAS, deduped by
+  ref)
+boundsEnvelopePlus1km:
+- -95.74875
+- 37.870991
+- -95.719013
+- 37.898655
+counts:
+  entries: 4
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  956496eb-2cfc-40c7-8f95-ecc7e949d5b1:
+    gersId: 956496eb-2cfc-40c7-8f95-ecc7e949d5b1
+    nrhpRefs:
+    - '85002951'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Woodson
+    countySlug: woodson
+    alsoInCounties: []
+    overture:
+    - gersId: 956496eb-2cfc-40c7-8f95-ecc7e949d5b1
+      version: 1
+    footprintProblem: none
+    modelFile: 85002951/candidate.gltf
+    modelPath: models/kansas/woodson/85002951/candidate.gltf
+    bytes: 582093
+    sha256: e98d588b22849e81fc2c3310c826130e8b822de0bdce2a9950dc9e70d4ec51e6
+    web:
+    - ref: '85002951'
+      name: Woodson County Courthouse
+      city: Yates Center
+      county: Woodson
+      address: Courthouse Sq. between Main, Rutledge, State, and Butler Sts.
+      lon: -95.73311615
+      lat: 37.881900925
+      gers: 956496eb-2cfc-40c7-8f95-ecc7e949d5b1
+      eave: 11.2
+      total: 18.6
+    anchor:
+      lon: -95.73311615
+      lat: 37.881900925
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004d8ef117e9ee57c06df82702e6f04240392861a6edee57c02b37ac04e6f0424063a70ea8edee57c0b2d7bb3fdef04240770d9f19e9ee57c088580e3edef042404d8ef117e9ee57c06df82702e6f04240
+      bbox:
+      - -95.7332554
+      - 37.8817823
+      - -95.7329769
+      - 37.8820196
+    metadata:
+      nrhp:
+        ref: '85002951'
+        name: Woodson County Courthouse
+        resourceType: building
+        address: Courthouse Sq. between Main, Rutledge, State, and Butler Sts.
+        city: Yates Center
+        county: Woodson
+        state: KANSAS
+        certDate: 1985-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.73316823399995
+        - 37.881867259000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002951.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002951.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002951
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 956496eb-2cfc-40c7-8f95-ecc7e949d5b1
+          version: 1
+          score: 130.0
+          distM: 0.0
+          areaM2: 644.5
+          height: null
+          name: Woodson County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Woodson County Courthouse'
+          - house-number in building name
+          centroid: &id003
+          - -95.7331162
+          - 37.8819009
+        topCandidates:
+        - gers: 956496eb-2cfc-40c7-8f95-ecc7e949d5b1
+          version: 1
+          score: 130.0
+          distM: 0.0
+          areaM2: 644.5
+          height: null
+          name: Woodson County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: e8be928a-a678-4058-9b67-fd774e975cff
+          version: 2
+          score: 13.3
+          distM: 26.7
+          areaM2: 229.9
+          height: 3.342944383621216
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7330569
+          - 37.8821878
+        - gers: b5fb8961-cb03-442d-871f-771578257aec
+          version: 1
+          score: 2.7
+          distM: 37.3
+          areaM2: 48.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.7335573
+          - 37.8820809
+        - gers: 536a5d9a-64b0-4b1e-bb06-c806905e1131
+          version: 4
+          score: 0.0
+          distM: 154.0
+          areaM2: 132.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.733622
+          - 37.8804772
+        - gers: b50b9e92-4a8f-4bd0-922f-5970adc273c6
+          version: 2
+          score: 0.0
+          distM: 159.0
+          areaM2: 314.7
+          height: 4.6920366287231445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7340999
+          - 37.88052
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: denser paired/triple window rhythm and taller cupola now read, but corner blocks remain heavy/blank,
+          porch piers still table-like, and base slab protrudes beyond walls.
+        judgeRounds: 2
+  030c6725-cc92-4dd9-ab09-d807407e92f1:
+    gersId: 030c6725-cc92-4dd9-ab09-d807407e92f1
+    nrhpRefs:
+    - '85003146'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Woodson
+    countySlug: woodson
+    alsoInCounties: []
+    overture:
+    - gersId: 030c6725-cc92-4dd9-ab09-d807407e92f1
+      version: 1
+    footprintProblem: none
+    modelFile: 85003146/candidate.gltf
+    modelPath: models/kansas/woodson/85003146/candidate.gltf
+    bytes: 218090
+    sha256: d9a63f0d4bfec4cafc0d1beeca93bbd46cf658bca6eeae390cfbb3de9bf2f9ad
+    web:
+    - ref: '85003146'
+      name: Stockbrands and Kemmerer Department Store
+      city: Yates Center
+      county: Woodson
+      address: 100 E. Rutledge
+      lon: -95.73221658
+      lat: 37.88110424
+      gers: 030c6725-cc92-4dd9-ab09-d807407e92f1
+      eave: 9.6
+      total: 10.1
+    anchor:
+      lon: -95.73221658
+      lat: 37.88110424
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000600000053e68b62deee57c09d2b4a09c1f042407e5d3c72daee57c0147651f4c0f04240a2a9e859daee57c056b0d705cdf04240653d10b4ddee57c061e8c715cdf04240a0b1e54bdeee57c06eb02605ccf0424053e68b62deee57c09d2b4a09c1f04240
+      bbox:
+      - -95.7323233
+      - 37.8808885
+      - -95.7320771
+      - 37.8812587
+    metadata:
+      nrhp:
+        ref: '85003146'
+        name: Stockbrands and Kemmerer Department Store
+        resourceType: building
+        address: 100 E. Rutledge
+        city: Yates Center
+        county: Woodson
+        state: KANSAS
+        certDate: 1985-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.73211268199998
+        - 37.88099075100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85003146.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85003146.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85003146
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 030c6725-cc92-4dd9-ab09-d807407e92f1
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 859.5
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -95.7321995
+          - 37.8810727
+        topCandidates:
+        - gers: 030c6725-cc92-4dd9-ab09-d807407e92f1
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 859.5
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 9a32a584-53df-4ba1-a0a2-89add7f115b3
+          version: 1
+          score: 37.2
+          distM: 2.8
+          areaM2: 642.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.8m
+          centroid:
+          - -95.7319907
+          - 37.8810718
+        - gers: 4f909983-a407-4ea4-a391-e23aa61b8cbf
+          version: 2
+          score: 18.9
+          distM: 21.1
+          areaM2: 680.6
+          height: 4.939230442047119
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.1m
+          centroid:
+          - -95.7321339
+          - 37.8806415
+        - gers: 7fd65955-2edc-4957-9149-3924667b1169
+          version: 4
+          score: 14.7
+          distM: 25.3
+          areaM2: 95.1
+          height: 7.290379047393799
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7317641
+          - 37.8809615
+        - gers: 64a09187-129b-4a92-bec4-f7586df3bb30
+          version: 4
+          score: 3.4
+          distM: 36.6
+          areaM2: 281.7
+          height: 3.8348443508148193
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7315632
+          - 37.8811576
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: North second-story arched windows are undercounted (seven modelled versus the grouped single/pair/triple
+          rhythm of about nine plus the diagonal pair in the photo), and the plain rough-sandstone rear walls are given invented
+          arched windows in red brick.
+        judgeRounds: 1
+  unmatched-86001120:
+    gersId: null
+    nrhpRefs:
+    - '86001120'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Woodson
+    countySlug: woodson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001120'
+      name: Yates Center Courthouse Square Historic District
+      city: Yates Center
+      county: Woodson
+      address: Courthouse Sq.
+      lon: -95.73575007299996
+      lat: 37.888655060000076
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001120'
+        name: Yates Center Courthouse Square Historic District
+        resourceType: district
+        address: Courthouse Sq.
+        city: Yates Center
+        county: Woodson
+        state: KANSAS
+        certDate: 1986-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 33
+        point:
+        - -95.73575007299996
+        - 37.888655060000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001120.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001120.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001120
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: a7f780cb-3da1-4c0b-97b6-05b1ab52b8b4
+          version: 4
+          score: 0.0
+          distM: 185.6
+          areaM2: 256.2
+          height: 4.630985736846924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7347126
+          - 37.8870714
+        - gers: a40b1af2-fc6a-4f62-8afa-7480a4e0cc03
+          version: 4
+          score: 0.0
+          distM: 158.0
+          areaM2: 161.5
+          height: 4.363917350769043
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7360226
+          - 37.887181
+        - gers: 556a8907-f48f-4e29-ad0d-aa42264cdbe4
+          version: 4
+          score: 0.0
+          distM: 120.1
+          areaM2: 177.8
+          height: 3.483619451522827
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7353292
+          - 37.8875327
+        - gers: 3d72cdd5-bc12-4458-be53-9eedd1f93ccf
+          version: 1
+          score: 0.0
+          distM: 152.9
+          areaM2: 476.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.734341
+          - 37.887598
+        - gers: c0bc7e9d-2149-4abe-9ef7-225832c3e3af
+          version: 4
+          score: 0.0
+          distM: 123.0
+          areaM2: 304.5
+          height: 3.932360887527466
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7367466
+          - 37.8876965
+      review: null
+  e6e3ad1e-dfdd-44e9-80c4-26bb0a965b32:
+    gersId: e6e3ad1e-dfdd-44e9-80c4-26bb0a965b32
+    nrhpRefs:
+    - '87000974'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; assumptive score9
+      dist31
+    heldRefs:
+    - '87000974'
+    county: Woodson
+    countySlug: woodson
+    alsoInCounties: []
+    overture:
+    - gersId: e6e3ad1e-dfdd-44e9-80c4-26bb0a965b32
+      version: 4
+    footprintProblem: too-big
+    modelFile: 87000974/candidate.gltf
+    modelPath: models/kansas/woodson/87000974/candidate.gltf
+    bytes: 190544
+    sha256: 60e4ae51ec1c83d7d1d69eb7c2ff185eae4d5a9ad0a6ddd77aa8d7b3baa9d99a
+    web:
+    - ref: '87000974'
+      name: Yates Center Carnegie Library
+      city: Yates Center
+      county: Woodson
+      address: 218 N. Main
+      lon: -95.73216070000001
+      lat: 37.883163100000004
+      gers: e6e3ad1e-dfdd-44e9-80c4-26bb0a965b32
+      eave: 5.4
+      total: 8.0
+    anchor:
+      lon: -95.73216070000001
+      lat: 37.883163100000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ba47db9ddaee57c0707033260ef14240f4e38ae6dcee57c0e7ba3a110ef1424095ad3fd3dcee57c04318e4d308f142405b11908adaee57c0cccddce808f14240ba47db9ddaee57c0707033260ef14240
+      bbox:
+      - -95.7322327
+      - 37.8830819
+      - -95.7320887
+      - 37.8832443
+    metadata:
+      nrhp:
+        ref: '87000974'
+        name: Yates Center Carnegie Library
+        resourceType: building
+        address: 218 N. Main
+        city: Yates Center
+        county: Woodson
+        state: KANSAS
+        certDate: 1987-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.73201279799997
+        - 37.88351595600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87000974.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87000974.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87000974
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive score9 dist31
+        chosen:
+          gers: e6e3ad1e-dfdd-44e9-80c4-26bb0a965b32
+          version: 4
+          score: 9.0
+          distM: 31.0
+          areaM2: 218.0
+          height: 4.759938716888428
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008 []
+          centroid: &id009
+          - -95.7321607
+          - 37.8831631
+        topCandidates:
+        - gers: e6e3ad1e-dfdd-44e9-80c4-26bb0a965b32
+          version: 4
+          score: 9.0
+          distM: 31.0
+          areaM2: 218.0
+          height: 4.759938716888428
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 956496eb-2cfc-40c7-8f95-ecc7e949d5b1
+          version: 1
+          score: 0.0
+          distM: 186.6
+          areaM2: 644.5
+          height: null
+          name: Woodson County Courthouse
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.7331162
+          - 37.8819009
+        - gers: 4652ea31-ca85-4595-91e5-14164419e849
+          version: 2
+          score: 0.0
+          distM: 167.5
+          areaM2: 414.1
+          height: 3.427062511444092
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7321407
+          - 37.8819504
+        - gers: b5fb8961-cb03-442d-871f-771578257aec
+          version: 1
+          score: 0.0
+          distM: 205.5
+          areaM2: 48.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.7335573
+          - 37.8820809
+        - gers: a59b1956-0a80-4700-8eeb-7543f0530b4f
+          version: 1
+          score: 0.0
+          distM: 134.3
+          areaM2: 580.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.7322049
+          - 37.8821732
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Identity/footprint remain unverified — assumptive match 31 m from NRHP point and ML footprint
+          ~15% inflated per dimension; stage-5 model is now correctly sized (9.8x15.8 m) inside that too-big footprint, so
+          footprint fit cannot pass.
+        judgeRounds: 2
