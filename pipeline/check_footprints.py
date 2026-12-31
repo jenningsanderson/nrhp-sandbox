@@ -8,13 +8,13 @@ Overture raises `version` when a building changes, so a different number (or
 a missing building) means the model may need another look. For one building,
 Overture's registry is quicker: uvx overturemaps gers <id>
 """
-import argparse, ast, re, sys
+import argparse, sys
 from pathlib import Path
 
+from pipeline.footprints import declared
 from pipeline.overture import buildings_near
 
 ROOT = Path(__file__).resolve().parents[1]
-FOOTPRINTS = re.compile(r"^FOOTPRINTS=(\[.*?^\])", re.M | re.S)
 
 
 def recorded(states):
@@ -22,8 +22,7 @@ def recorded(states):
     out = {}
     for state in states:
         for script in sorted((ROOT / "models" / state).glob("*/*/sculpt.py")):
-            m = FOOTPRINTS.search(script.read_text())
-            for f in ast.literal_eval(m[1]) if m else []:
+            for f in declared(script.read_text()) or []:
                 out[f["gersId"]] = {"state": state, "county": script.parts[-3], "ref": script.parts[-2],
                                     "version": f["version"], "point": f["outline"][0]}
     return out

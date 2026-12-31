@@ -32,7 +32,7 @@ publishable: false
 held_reason: 'below judge pass bar (mean 3.5, verdict HELD); ships with quality noted,
   iteration continues; identity assumptive: point in rear garage, merged/too-deep
   footprint'
-footprint_problem: merged
+footprint_problem: unsure-match
 quality:
   verdict: HELD
   score: 3.5

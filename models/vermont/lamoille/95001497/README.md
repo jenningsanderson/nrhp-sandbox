@@ -11,9 +11,7 @@ held_reason: below judge pass bar (mean 3.4, verdict HELD); ships with quality n
   footprint still resolved by an invented low rear residual wing (12x6.5 m) not in Section 7/photo; the
   courthouse proper is now well modelled, but footprint fit to the real 5x6-bay building remains below
   the pass bar.
-footprint_problem: oversize/elongated footprint (757m2, ~33m deep) vs documented 5x6-bay main block; stage
-  5 reduces the footprint-driven rear annex to a low 1-story residual wing (form still inference), main
-  block+NE tower at front (NE) end
+footprint_problem: too-big
 lon: -72.6174849
 lat: 44.5929997125
 eave_height_m: 10.5

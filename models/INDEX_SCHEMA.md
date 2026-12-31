@@ -95,7 +95,8 @@ Every `finished` or `held` entry has exactly one of these. The list lives in
 | `demolished` | The building no longer exists | |
 | `unchecked` | Nobody has recorded whether it fits. Older entries only | |
 
-Pick the main problem if there are several. Details still go in `heldReason`
+Don't use other words, such as `merged` or `complex`. `merged` with a neighbour is
+`too-big`; a building's own wing or addition isn't a problem. Pick the main problem if there are several. Details still go in `heldReason`
 or `footprintMismatch`, but nothing reads those to decide what's wrong.
 
 ## Tooling

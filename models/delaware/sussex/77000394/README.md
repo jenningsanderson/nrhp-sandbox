@@ -28,7 +28,7 @@ anchor:
   - 38.7719293
   - -75.1386167
   - 38.7723723
-footprint_problem: merged
+footprint_problem: too-big
 publishable: false
 held_reason: below judge pass bar (mean 3.7, verdict HELD); ships with quality noted,
   iteration continues; merged footprint with fellowship addition; church in NW portion

@@ -31,8 +31,7 @@ quality:
   - 3.5
   - 3.5
   - 3.5
-footprint_problem: porte-cochere canopy merged into the single Overture footprint; central front wall
-  inferred at the footprint step (v=-0.4 in sculpt frame), canopy modelled over the merged outline
+footprint_problem: none
 sculpt: sculpt.py
 anchor:
   lon: -71.505990625
