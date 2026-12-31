@@ -1,0 +1,184 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Brown
+countySlug: brown
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.7148
+- 42.523887
+- -99.6888
+- 42.543887
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  3d32d4cd-f424-42b2-86dd-adce1dd0c198:
+    gersId: 3d32d4cd-f424-42b2-86dd-adce1dd0c198
+    nrhpRefs:
+    - '89002041'
+    status: held
+    publishable: false
+    held: true
+    heldReason: score34.1 margin6.9, size convergence noted
+    heldRefs:
+    - '89002041'
+    county: Brown
+    countySlug: brown
+    alsoInCounties: []
+    overture:
+    - gersId: 3d32d4cd-f424-42b2-86dd-adce1dd0c198
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 89002041/candidate.gltf
+    modelPath: models/nebraska/brown/89002041/candidate.gltf
+    bytes: 144441
+    sha256: e2ce6c5f7724214c90118ce6157dc71d1be63f999cc5fb7a5654b989a3660fc4
+    web:
+    - ref: '89002041'
+      name: Miller Hotel
+      city: Long Pine
+      county: Brown
+      address: 197 W. Third St.
+      lon: -99.7019144
+      lat: 42.53401837
+      gers: 3d32d4cd-f424-42b2-86dd-adce1dd0c198
+      eave: 6.4
+      total: 9.8
+    anchor:
+      lon: -99.7019144
+      lat: 42.53401837
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004c0f54d7ebec58c0597be9375d444540b61b333fedec58c0cac0012d5d44454004e78c28edec58c0dfe7aedb564445407604cb6cebec58c02de11ae956444540407b3f7febec58c0b30ea2105c444540645122d3ebec58c0f5cf1d0e5c4445404c0f54d7ebec58c0597be9375d444540
+      bbox:
+      - -99.7019804
+      - 42.5339007
+      - -99.7018692
+      - 42.5340948
+    metadata:
+      nrhp:
+        ref: '89002041'
+        name: Miller Hotel
+        resourceType: building
+        address: 197 W. Third St.
+        city: Long Pine
+        county: Brown
+        state: NEBRASKA
+        certDate: 1989-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.70180038399997
+        - 42.533887470000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002041.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002041.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002041
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; score34.1 margin6.9, size convergence noted
+        chosen:
+          gers: 3d32d4cd-f424-42b2-86dd-adce1dd0c198
+          version: 4
+          score: 34.1
+          distM: 5.9
+          areaM2: 179.6
+          height: 5.406552314758301
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 5.9m
+          centroid: &id003
+          - -99.7019263
+          - 42.533995
+        topCandidates:
+        - gers: 3d32d4cd-f424-42b2-86dd-adce1dd0c198
+          version: 4
+          score: 34.1
+          distM: 5.9
+          areaM2: 179.6
+          height: 5.406552314758301
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9c490424-9021-4e13-b623-cf2283c51174
+          version: 4
+          score: 27.2
+          distM: 12.8
+          areaM2: 122.5
+          height: 4.239147663116455
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.8m
+          centroid:
+          - -99.7016245
+          - 42.5340115
+        - gers: 719d82fb-66c1-4f23-bd93-dc3cad97218d
+          version: 4
+          score: 6.9
+          distM: 33.1
+          areaM2: 167.5
+          height: 5.410796642303467
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.701819
+          - 42.5335454
+        - gers: d8ee8c82-4b69-495c-92aa-f32ab7da6066
+          version: 1
+          score: 5.0
+          distM: 35.0
+          areaM2: 16.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -99.7013467
+          - 42.5338988
+        - gers: 015fbd6c-d275-477d-9005-64884f544b04
+          version: 4
+          score: 0.0
+          distM: 277.8
+          areaM2: 345.5
+          height: 5.392917156219482
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.7025566
+          - 42.5313319
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: porch roof is a flat slab, not the documented low-hipped porch roof, and tower fenestration is
+          only approximated on one face
+        judgeRounds: 1

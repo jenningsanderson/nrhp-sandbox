@@ -1,0 +1,417 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Nance
+countySlug: nance
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -98.010564
+- 41.352836
+- -97.708443
+- 41.460412
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-04000295:
+    gersId: null
+    nrhpRefs:
+    - 04000295
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Nance
+    countySlug: nance
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04000295
+      name: Merrill, Moses, Baptist Camp
+      city: Fullerton
+      county: Nance
+      address: NW of Fullerton
+      lon: -97.99756378046727
+      lat: 41.37045765916518
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 04000295
+        name: Merrill, Moses, Baptist Camp
+        resourceType: district
+        address: NW of Fullerton
+        city: Fullerton
+        county: Nance
+        state: NEBRASKA
+        certDate: 2004-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 24
+        point:
+        - -97.99756378046727
+        - 41.37045765916518
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000295.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000295.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000295
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  ab8d851c-ca2d-45a7-b5b6-fe7cfe0c406d:
+    gersId: ab8d851c-ca2d-45a7-b5b6-fe7cfe0c406d
+    nrhpRefs:
+    - '13000678'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; chosen by size
+      convergence 43x40ft; rejected nearer larger/merged/strip candidates
+    heldRefs:
+    - '13000678'
+    county: Nance
+    countySlug: nance
+    alsoInCounties: []
+    overture:
+    - gersId: ab8d851c-ca2d-45a7-b5b6-fe7cfe0c406d
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 13000678/candidate.gltf
+    modelPath: models/nebraska/nance/13000678/candidate.gltf
+    bytes: 83984
+    sha256: 61409a6f509f9570fb5d166936035ccd47a9786999868dcc90b46649aa78bbe1
+    web:
+    - ref: '13000678'
+      name: Evangelical United Brethren Church
+      city: Fullerton
+      county: Nance
+      address: 501 Broadway St.
+      lon: -97.96850125
+      lat: 41.36296732
+      gers: ab8d851c-ca2d-45a7-b5b6-fe7cfe0c406d
+      eave: 4.6
+      total: 10.6
+    anchor:
+      lon: -97.96850125
+      lat: 41.36296732
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009610621dfd7d58c08d32d1d677ae44404917f60ffd7d58c0dd99098673ae4440b560f3bbfa7d58c07d91d09673ae4440035a5fc9fa7d58c0996ac1e677ae44409610621dfd7d58c08d32d1d677ae4440
+      bbox:
+      - -97.9685739
+      - 41.3629005
+      - -97.9684286
+      - 41.3630341
+    metadata:
+      nrhp:
+        ref: '13000678'
+        name: Evangelical United Brethren Church
+        resourceType: building
+        address: 501 Broadway St.
+        city: Fullerton
+        county: Nance
+        state: NEBRASKA
+        certDate: 2013-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.96876399099995
+        - 41.36283600200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000678.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000678.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000678
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; chosen by size convergence 43x40ft; rejected nearer larger/merged/strip candidates
+        chosen:
+          gers: ab8d851c-ca2d-45a7-b5b6-fe7cfe0c406d
+          version: 1
+          score: 22.3
+          distM: 17.7
+          areaM2: 173.8
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 17.7m
+          centroid: &id003
+          - -97.9685013
+          - 41.3629673
+        topCandidates:
+        - gers: d5e0700f-a99c-421e-b66f-fa49d3249241
+          version: 1
+          score: 23.7
+          distM: 16.3
+          areaM2: 550.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.3m
+          centroid:
+          - -97.9683554
+          - 41.3627681
+        - gers: 0fb7aada-a550-493c-82b5-71a2221df8d2
+          version: 1
+          score: 23.7
+          distM: 16.3
+          areaM2: 138.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.3m
+          centroid:
+          - -97.968456
+          - 41.3628693
+        - gers: c7495486-78f3-47f8-b4c3-babd2c616c90
+          version: 4
+          score: 23.7
+          distM: 16.3
+          areaM2: 1743.2
+          height: 5.095103740692139
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.3m
+          centroid:
+          - -97.9691541
+          - 41.3630165
+        - gers: ab8d851c-ca2d-45a7-b5b6-fe7cfe0c406d
+          version: 1
+          score: 22.3
+          distM: 17.7
+          areaM2: 173.8
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 3b467089-28e6-4f78-906c-a870b0b303a0
+          version: 2
+          score: 18.6
+          distM: 21.4
+          areaM2: 574.4
+          height: 4.02285623550415
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -97.969157
+          - 41.36262
+      review:
+        sculptorAgent: 27192706-1b02-41a3-a18a-6f9c2ca7877e
+        judgeAgent: cefcbb11-543d-42ab-805c-49ebe6b5e895
+        fixAgent: 0b4f4b25-e00c-497c-b5cb-3bb6a39f01a5
+        rejudgeAgent: ed1158d5-9a73-441e-9d2c-7a9ad7d39432
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Identity/footprint remains an unsure size-convergence reassignment (score 22.3, text-only, photos
+          not digitized) and the inferred NE ell notch now underfills the rectangular footprint, so the steepled-ell orientation
+          cannot be verified against the matched polygon.
+        judgeRounds: 2
+  1accc957-cd25-425a-8a26-9a2f37826e7c:
+    gersId: 1accc957-cd25-425a-8a26-9a2f37826e7c
+    nrhpRefs:
+    - '78001706'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'complex: only Shop Building/museum modeled of 18 contributing'
+    heldRefs:
+    - '78001706'
+    county: Nance
+    countySlug: nance
+    alsoInCounties: []
+    overture:
+    - gersId: 1accc957-cd25-425a-8a26-9a2f37826e7c
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 78001706/candidate.gltf
+    modelPath: models/nebraska/nance/78001706/candidate.gltf
+    bytes: 136733
+    sha256: 355db5512fb866db147bad7615fb80318f3235e026964abd51336a68564e6e2c
+    web:
+    - ref: '78001706'
+      name: U.S. Indian Industrial School
+      city: Genoa
+      county: Nance
+      address: NE 22
+      lon: -97.7241206
+      lat: 41.44954835
+      gers: 1accc957-cd25-425a-8a26-9a2f37826e7c
+      eave: 6.9
+      total: 9.4
+    anchor:
+      lon: -97.7241206
+      lat: 41.44954835
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c921e2e6546e58c0ac63a6fe8bb94440ef2c8bd35a6e58c0946357ff8cb94440488cf9145b6e58c0d7d41e9b89b9444022815028556e58c0f0d46d9a88b94440c921e2e6546e58c0ac63a6fe8bb94440
+      bbox:
+      - -97.7243092
+      - 41.4494813
+      - -97.723932
+      - 41.4496154
+    metadata:
+      nrhp:
+        ref: '78001706'
+        name: U.S. Indian Industrial School
+        resourceType: building
+        address: NE 22
+        city: Genoa
+        county: Nance
+        state: NEBRASKA
+        certDate: 1978-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 18
+        point:
+        - -97.72144343421397
+        - 41.45041234616004
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001706.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001706.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001706
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; complex: only Shop Building/museum modeled of 18 contributing'
+        chosen:
+          gers: 1accc957-cd25-425a-8a26-9a2f37826e7c
+          version: 2
+          score: 41.1
+          distM: 227.3
+          areaM2: 351.6
+          height: 4.691926956176758
+          name: Genoa Indian Industrial School Museum
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - polygon-overlap 0.73 of footprint
+          - name-sim 0.77 'Genoa Indian Industrial School Museum'
+          centroid: &id006
+          - -97.7241206
+          - 41.4495484
+        topCandidates:
+        - gers: 1accc957-cd25-425a-8a26-9a2f37826e7c
+          version: 2
+          score: 41.1
+          distM: 227.3
+          areaM2: 351.6
+          height: 4.691926956176758
+          name: Genoa Indian Industrial School Museum
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: dc0bef7a-3204-4a7d-94ec-65c6d8d883cf
+          version: 4
+          score: 30.0
+          distM: 95.7
+          areaM2: 162.3
+          height: 4.427603244781494
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -97.7219528
+          - 41.4495588
+        - gers: 83fc0710-8f62-48bd-9282-eb72d05c259c
+          version: 4
+          score: 30.0
+          distM: 86.5
+          areaM2: 191.4
+          height: 4.020120143890381
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -97.7217337
+          - 41.4495708
+        - gers: fd411034-df86-4364-a334-f243d9219c8a
+          version: 4
+          score: 30.0
+          distM: 132.0
+          areaM2: 88.7
+          height: 4.706313610076904
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -97.7226676
+          - 41.4495681
+        - gers: 1fc13b23-f230-405c-86a5-8ed5a0176cb0
+          version: 4
+          score: 30.0
+          distM: 152.8
+          areaM2: 35.3
+          height: 10.541844367980957
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -97.7229631
+          - 41.4495783
+      review:
+        sculptorAgent: 27192706-1b02-41a3-a18a-6f9c2ca7877e
+        judgeAgent: cefcbb11-543d-42ab-805c-49ebe6b5e895
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Only the Shop Building/museum of the 18-contributing-building complex is modeled, and at 30.2x11.2
+          m it is longer than the documented 34x90 ft (10.4x27.4 m).
+        judgeRounds: 1

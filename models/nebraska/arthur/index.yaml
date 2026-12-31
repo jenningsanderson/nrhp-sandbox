@@ -1,0 +1,321 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Arthur
+countySlug: arthur
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.70383
+- 41.560089
+- -101.675819
+- 41.580767
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  a4ae5c65-b59e-4558-bff6-d1f744051ca4:
+    gersId: a4ae5c65-b59e-4558-bff6-d1f744051ca4
+    nrhpRefs:
+    - '79001434'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Arthur
+    countySlug: arthur
+    alsoInCounties: []
+    overture:
+    - gersId: a4ae5c65-b59e-4558-bff6-d1f744051ca4
+      version: 2
+    footprintProblem: none
+    modelFile: 79001434/candidate.gltf
+    modelPath: models/nebraska/arthur/79001434/candidate.gltf
+    bytes: 69568
+    sha256: c3021577fb6c83648b1fdc4e9c68a473c9a1882cb91e8d415ccd273b11893ab0
+    web:
+    - ref: '79001434'
+      name: Pilgrim Holiness Church
+      city: Arthur
+      county: Arthur
+      address: Off NE 61
+      lon: -101.68855825
+      lat: 41.5708542
+      gers: a4ae5c65-b59e-4558-bff6-d1f744051ca4
+      eave: 4.7
+      total: 7.9
+    anchor:
+      lon: -101.68855825
+      lat: 41.5708542
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000337dc04d106c59c090a4ff4014c944403218c858126c59c0a2e1de4614c94440d9147e5f126c59c03424383f0fc94440da797654106c59c022e758390fc94440337dc04d106c59c090a4ff4014c94440
+      bbox:
+      - -101.6886214
+      - 41.5707771
+      - -101.6884951
+      - 41.5709313
+    metadata:
+      nrhp:
+        ref: '79001434'
+        name: Pilgrim Holiness Church
+        resourceType: building
+        address: Off NE 61
+        city: Arthur
+        county: Arthur
+        state: NEBRASKA
+        certDate: 1979-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.68881887899994
+        - 41.57076658500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001434.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001434.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001434
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a4ae5c65-b59e-4558-bff6-d1f744051ca4
+          version: 2
+          score: 48.5
+          distM: 16.5
+          areaM2: 177.4
+          height: 2.7308926582336426
+          name: Pilgrim Holiness Church
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 16.5m
+          - name-sim 1.00 'Pilgrim Holiness Church'
+          centroid: &id003
+          - -101.6885582
+          - 41.5708542
+        topCandidates:
+        - gers: a4ae5c65-b59e-4558-bff6-d1f744051ca4
+          version: 2
+          score: 48.5
+          distM: 16.5
+          areaM2: 177.4
+          height: 2.7308926582336426
+          name: Pilgrim Holiness Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: aa4d346b-fc74-4ba9-b8ff-1b199f996d90
+          version: 2
+          score: 36.3
+          distM: 3.7
+          areaM2: 77.0
+          height: 3.4124248027801514
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.7m
+          centroid:
+          - -101.6888358
+          - 41.5708333
+        - gers: 62bc5c3e-4e72-4aa1-bc04-d3f540f515e3
+          version: 1
+          score: 19.7
+          distM: 20.3
+          areaM2: 20.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -101.6887757
+          - 41.5709652
+        - gers: 5ccfdad8-7214-408b-a53d-210d4439989e
+          version: 2
+          score: 13.5
+          distM: 73.5
+          areaM2: 394.1
+          height: 3.9665796756744385
+          name: Baptist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Baptist Church'
+          centroid:
+          - -101.6896769
+          - 41.5703353
+        - gers: 117d9f30-34c6-4709-8459-451718cf72ac
+          version: 2
+          score: 6.4
+          distM: 33.6
+          areaM2: 131.0
+          height: 4.392845630645752
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6885807
+          - 41.5704466
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: cupola/belfry is boxy with a tall thin finial, cruder than the small louvered cupola in Photo
+          1
+        judgeRounds: 1
+  unmatched-89002241:
+    gersId: null
+    nrhpRefs:
+    - '89002241'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Arthur
+    countySlug: arthur
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89002241'
+      name: First Arthur County Courthouse and Jail
+      city: Arthur
+      county: Arthur
+      address: Marshall St. between Fir and Elm Sts.
+      lon: -101.69082951899998
+      lat: 41.57008905300006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89002241'
+        name: First Arthur County Courthouse and Jail
+        resourceType: district
+        address: Marshall St. between Fir and Elm Sts.
+        city: Arthur
+        county: Arthur
+        state: NEBRASKA
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -101.69082951899998
+        - 41.57008905300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002241.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002241.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002241
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ca22f7d6-1b54-4938-8e1a-92a747723b9c
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 85.2
+          height: null
+          name: Courthouse Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -101.6908722
+          - 41.5700655
+        - gers: 66c73410-d455-4a21-9386-2e852b07b731
+          version: 2
+          score: 41.0
+          distM: 18.0
+          areaM2: 315.1
+          height: 3.7849059104919434
+          name: Arthur County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.0m
+          - name-sim 0.76 'Arthur County Courthouse'
+          centroid:
+          - -101.6911157
+          - 41.5700579
+        - gers: d0d2d648-137b-471e-be53-189e2a137e66
+          version: 1
+          score: 16.3
+          distM: 23.7
+          areaM2: 28.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.7m
+          centroid:
+          - -101.6905262
+          - 41.5699828
+        - gers: 626f4dc4-e4b7-478c-b8dc-f868ed312d8d
+          version: 2
+          score: 14.1
+          distM: 141.0
+          areaM2: 2357.8
+          height: 5.790849208831787
+          name: Arthur County High School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.56 'Arthur County High School'
+          centroid:
+          - -101.6891958
+          - 41.5690224
+        - gers: fd2e09a7-f1fc-4988-b8b2-8c4f675c7ef8
+          version: 1
+          score: 0.0
+          distM: 299.8
+          areaM2: 45.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.6932652
+          - 41.568049
+      review: null

@@ -1,0 +1,243 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Loup
+countySlug: loup
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.392375
+- 41.761479
+- -99.359005
+- 41.783155
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  f87f51cc-ae71-4e52-8f0e-90227b8b8fc2:
+    gersId: f87f51cc-ae71-4e52-8f0e-90227b8b8fc2
+    nrhpRefs:
+    - '89002039'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; low-margin/reassigned
+      match, see README
+    heldRefs:
+    - '89002039'
+    county: Loup
+    countySlug: loup
+    alsoInCounties: []
+    overture:
+    - gersId: f87f51cc-ae71-4e52-8f0e-90227b8b8fc2
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 89002039/candidate.gltf
+    modelPath: models/nebraska/loup/89002039/candidate.gltf
+    bytes: 174725
+    sha256: 02aa5c043c426f913c3d50c29cf778267d8ec329d81785e56f37dd57c5fb282a
+    web:
+    - ref: '89002039'
+      name: Pavillion Hotel
+      city: Taylor
+      county: Loup
+      address: Main St. Square
+      lon: -99.37922944
+      lat: 41.77149305
+      gers: f87f51cc-ae71-4e52-8f0e-90227b8b8fc2
+      eave: 6.4
+      total: 9.85
+    anchor:
+      lon: -99.37922944
+      lat: 41.77149305
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c00000013b2987d43d858c0d2dcafa7c2e244405a44b9d944d858c0c6a4bf97c2e244407ea76ed344d858c06d03d259c1e2444053dad1ee46d858c0fc8fa740c1e24440171e45e746d858c02d488ecfbfe2444089f02f8246d858c0aac596d4bfe24440ac53e57b46d858c05d5c99a6bee24440dcc3149b45d858c0ec1681b1bee24440cb44b69844d858c010913fbdbee2444048c2be9d44d858c021109ebfbfe244409c397f6e43d858c003c9e0cdbfe2444013b2987d43d858c0d2dcafa7c2e24440
+      bbox:
+      - -99.3793294
+      - 41.7714432
+      - -99.3791157
+      - 41.7715654
+    metadata:
+      nrhp:
+        ref: '89002039'
+        name: Pavillion Hotel
+        resourceType: building
+        address: Main St. Square
+        city: Taylor
+        county: Loup
+        state: NEBRASKA
+        certDate: 1989-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.37937521699996
+        - 41.771479449000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002039.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002039.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002039
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; low-margin/reassigned match, see README
+        chosen:
+          gers: f87f51cc-ae71-4e52-8f0e-90227b8b8fc2
+          version: 4
+          score: 36.0
+          distM: 4.0
+          areaM2: 156.8
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 4.0m
+          centroid: &id003
+          - -99.379215
+          - 41.7715005
+        topCandidates:
+        - gers: 8965bd73-0711-46ce-ba56-270fff0ec87e
+          version: 2
+          score: 36.4
+          distM: 3.6
+          areaM2: 151.3
+          height: 4.632453441619873
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.6m
+          centroid:
+          - -99.379501
+          - 41.771428
+        - gers: f87f51cc-ae71-4e52-8f0e-90227b8b8fc2
+          version: 4
+          score: 36.0
+          distM: 4.0
+          areaM2: 156.8
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 1d107459-4770-4a67-a23e-151c0c5aac6f
+          version: 4
+          score: 14.4
+          distM: 25.6
+          areaM2: 89.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3790002
+          - 41.7714309
+        - gers: e32b1359-9f7b-4e6c-8e0b-1f457cf366c8
+          version: 4
+          score: 8.2
+          distM: 31.8
+          areaM2: 228.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3794106
+          - 41.7718619
+        - gers: e80d02ea-7b67-410c-80da-c0541060345b
+          version: 4
+          score: 0.5
+          distM: 39.5
+          areaM2: 132.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.3788707
+          - 41.7716937
+      review:
+        sculptorAgent: a4c4f479-d114-4831-94ff-11531fc3cd57
+        judgeAgent: 83dfc71f-0236-4fa3-b4ce-aeb8d8f1d7e1
+        fixAgent: c897f948-edaa-41f5-9711-25568de17a12
+        rejudgeAgent: 40be9ec9-1ef6-4ac0-89da-0276ee954ed3
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: identity remains unverified between twin candidates (chosen 36.0 vs rejected 36.4, dimension convergence
+          only), and the enlarged dormers now read boxy/protruding rather than flush pedimented dormers in the steep mansard.
+        judgeRounds: 2
+  unmatched-98001565:
+    gersId: null
+    nrhpRefs:
+    - '98001565'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 7-building homestead complex, zero candidate footprints; no defensible single footprint
+    heldRefs: []
+    county: Loup
+    countySlug: loup
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001565'
+      name: Williams, Thomas and Mary, Homestead
+      city: Taylor
+      county: Loup
+      address: Approx. 0.5 mi. E of Taylor, off a gravel road.
+      lon: -99.3720051583333
+      lat: 41.77315476033336
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001565'
+        name: Williams, Thomas and Mary, Homestead
+        resourceType: building
+        address: Approx. 0.5 mi. E of Taylor, off a gravel road.
+        city: Taylor
+        county: Loup
+        state: NEBRASKA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -99.3720051583333
+        - 41.77315476033336
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001565.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001565.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001565
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier A
+        chosen: null
+        topCandidates: []
+      review: null

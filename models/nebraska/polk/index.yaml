@@ -1,0 +1,647 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Polk
+countySlug: polk
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -97.611786
+- 41.096412
+- -97.534103
+- 41.190242
+counts:
+  entries: 4
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  unmatched-73001072:
+    gersId: null
+    nrhpRefs:
+    - '73001072'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: best candidate score 5.1 at 34.9m, no convergence'
+    heldRefs: []
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001072'
+      name: Morrill, Charles H., Homestead
+      city: Stromsburg
+      county: Polk
+      address: 0.5 mi. SE of Stromsburg on U.S. 81
+      lon: -97.59339105599997
+      lat: 41.106412111000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001072'
+        name: Morrill, Charles H., Homestead
+        resourceType: building
+        address: 0.5 mi. SE of Stromsburg on U.S. 81
+        city: Stromsburg
+        county: Polk
+        state: NEBRASKA
+        certDate: 1973-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -97.59339105599997
+        - 41.106412111000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001072.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001072.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001072
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 31cba8e2-ba29-4ddd-8f3d-ca018168c9b2
+          version: 4
+          score: 5.1
+          distM: 34.9
+          areaM2: 204.4
+          height: 5.274097919464111
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.593565
+          - 41.1060462
+        - gers: 7f482e25-7cc6-400d-8090-deb9d4d9771b
+          version: 4
+          score: 0.0
+          distM: 297.3
+          areaM2: 248.7
+          height: 5.716490745544434
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5958612
+          - 41.1043561
+        - gers: db33cbfe-533e-44e0-93d8-bf18d29d0b69
+          version: 4
+          score: 0.0
+          distM: 64.6
+          areaM2: 254.5
+          height: 2.668388605117798
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5924608
+          - 41.1064701
+        - gers: bd29f692-8e9b-4471-b2fb-d811de8ba6a0
+          version: 4
+          score: 0.0
+          distM: 267.6
+          areaM2: 390.6
+          height: 5.715393543243408
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5957695
+          - 41.1045924
+        - gers: c63130e2-4aea-4e90-9a96-633f10b5bd9d
+          version: 4
+          score: 0.0
+          distM: 46.0
+          areaM2: 79.1
+          height: 3.957188606262207
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5928557
+          - 41.106662
+      review: null
+  87f389dd-6db6-4098-841c-45593228674a:
+    gersId: 87f389dd-6db6-4098-841c-45593228674a
+    nrhpRefs:
+    - '77000835'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; assumptive chosen
+      footprint; near-identical footprint 19.4m north plausible alternative, verify identity
+    heldRefs:
+    - '77000835'
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: 87f389dd-6db6-4098-841c-45593228674a
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 77000835/candidate.gltf
+    modelPath: models/nebraska/polk/77000835/candidate.gltf
+    bytes: 163455
+    sha256: b683860ce6cfe4bd91e59dd46e05305353d6e02b18df10994064034189dbf074
+    web:
+    - ref: '77000835'
+      name: Mickey, Gov. John Hopwood, House
+      city: Osceola
+      county: Polk
+      address: State St.
+      lon: -97.5480197
+      lat: 41.1697701
+      gers: 87f389dd-6db6-4098-841c-45593228674a
+      eave: 6.4
+      total: 9.0
+    anchor:
+      lon: -97.5480197
+      lat: 41.1697701
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008b5af514146358c03a5edca1bc954440853efd0c146358c0953f845db99544409e2d7b6d116358c077f8c66bb9954440a4497375116358c01c171fb0bc9544408b5af514146358c03a5edca1bc954440
+      bbox:
+      - -97.5481007
+      - 41.1697194
+      - -97.5479387
+      - 41.1698208
+    metadata:
+      nrhp:
+        ref: '77000835'
+        name: Mickey, Gov. John Hopwood, House
+        resourceType: building
+        address: State St.
+        city: Osceola
+        county: Polk
+        state: NEBRASKA
+        certDate: 1977-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.54781232899995
+        - 41.16971155500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000835.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000835.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000835
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive chosen footprint; near-identical footprint 19.4m north plausible alternative,
+          verify identity
+        chosen:
+          gers: 87f389dd-6db6-4098-841c-45593228674a
+          version: 2
+          score: 29.3
+          distM: 10.7
+          areaM2: 148.7
+          height: 5.973339557647705
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 10.7m
+          centroid: &id003
+          - -97.5480197
+          - 41.1697701
+        topCandidates:
+        - gers: 6a963738-a1e5-4823-872f-1055cddc0845
+          version: 4
+          score: 35.0
+          distM: 5.0
+          areaM2: 39.4
+          height: 1.9282970428466797
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.0m
+          centroid:
+          - -97.547917
+          - 41.1696822
+        - gers: 87f389dd-6db6-4098-841c-45593228674a
+          version: 2
+          score: 29.3
+          distM: 10.7
+          areaM2: 148.7
+          height: 5.973339557647705
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 329b7787-d503-450f-8ad1-d25c1fd94776
+          version: 2
+          score: 20.6
+          distM: 19.4
+          areaM2: 148.6
+          height: 6.587418079376221
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.4m
+          centroid:
+          - -97.5478819
+          - 41.1699465
+        - gers: dc0250f4-8f61-432d-ab49-5553f67cdfd3
+          version: 4
+          score: 19.1
+          distM: 20.9
+          areaM2: 68.6
+          height: 2.41432785987854
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -97.5479352
+          - 41.1694821
+        - gers: 1821eafb-0554-4941-93a1-2c6f50d5bd3e
+          version: 2
+          score: 14.5
+          distM: 25.5
+          areaM2: 159.7
+          height: 4.276089191436768
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5480765
+          - 41.1694744
+      review:
+        sculptorAgent: 43eb630e-a45b-4171-8ae2-4ed56d41ab99
+        judgeAgent: 9aef2fda-54e7-4574-ad8b-9eb0b5d1b088
+        fixAgent: 18e3edde-d8ba-47a2-a419-e3ea0a8da74e
+        rejudgeAgent: 5ee91ae2-8fae-4495-858c-6e7d3881fd33
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Footprint identity remains unresolved — near-identical 148.6 m2 house footprint 19.4 m north in
+          the museum complex is a plausible alternative to the chosen 148.7 m2 footprint; geometry fixes cannot confirm identity.
+        judgeRounds: 2
+  722390db-8508-411e-b55c-e648ca3fd8a6:
+    gersId: 722390db-8508-411e-b55c-e648ca3fd8a6
+    nrhpRefs:
+    - '88000915'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: 722390db-8508-411e-b55c-e648ca3fd8a6
+      version: 1
+    footprintProblem: none
+    modelFile: 88000915/candidate.gltf
+    modelPath: models/nebraska/polk/88000915/candidate.gltf
+    bytes: 130201
+    sha256: c0a355a1c3b2e82baebe63bff3fe8960d81f3d367ba4ca0a4a5e0cdb65830d16
+    web:
+    - ref: '88000915'
+      name: Wilson, Victor E., House
+      city: Stromsburg
+      county: Polk
+      address: 518 Main St.
+      lon: -97.5987453
+      lat: 41.1159711
+      gers: 722390db-8508-411e-b55c-e648ca3fd8a6
+      eave: 5.8
+      total: 10.6
+    anchor:
+      lon: -97.5987453
+      lat: 41.1159711
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009620c8e64f6658c0f6622827da8e444088f0d4c8536658c0f6622827da8e444088f0d4c8536658c004650921d68e44409620c8e64f6658c004650921d68e44409620c8e64f6658c0f6622827da8e4440
+      bbox:
+      - -97.5988638
+      - 41.1159097
+      - -97.5986268
+      - 41.1160325
+    metadata:
+      nrhp:
+        ref: '88000915'
+        name: Wilson, Victor E., House
+        resourceType: building
+        address: 518 Main St.
+        city: Stromsburg
+        county: Polk
+        state: NEBRASKA
+        certDate: 1988-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.59878566799995
+        - 41.11593614000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000915.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000915.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000915
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 722390db-8508-411e-b55c-e648ca3fd8a6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 271.3
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -97.5987453
+          - 41.1159711
+        topCandidates:
+        - gers: 722390db-8508-411e-b55c-e648ca3fd8a6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 271.3
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: c2930327-ef04-4520-a6e7-b0c62d54ab5b
+          version: 2
+          score: 25.2
+          distM: 14.8
+          areaM2: 284.9
+          height: 4.656731128692627
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          centroid:
+          - -97.5987407
+          - 41.1157054
+        - gers: 417cd960-6782-4056-8a91-8af704ed1a80
+          version: 1
+          score: 23.5
+          distM: 16.5
+          areaM2: 125.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.5m
+          centroid:
+          - -97.5990488
+          - 41.1159748
+        - gers: 1600ae63-6d6e-4b08-8bc9-ae43e93297fe
+          version: 2
+          score: 7.9
+          distM: 32.1
+          areaM2: 257.3
+          height: 4.20167875289917
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5992552
+          - 41.1159839
+        - gers: 4e56aadb-3977-42ec-9f42-86c077c76412
+          version: 4
+          score: 0.6
+          distM: 39.4
+          areaM2: 43.0
+          height: 1.816901445388794
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5991168
+          - 41.1156287
+      review:
+        sculptorAgent: 43eb630e-a45b-4171-8ae2-4ed56d41ab99
+        judgeAgent: 9aef2fda-54e7-4574-ad8b-9eb0b5d1b088
+        fixAgent: 18e3edde-d8ba-47a2-a419-e3ea0a8da74e
+        rejudgeAgent: 5ee91ae2-8fae-4495-858c-6e7d3881fd33
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Shingle siding is only approximated (stone-course texture, brownish palette unverifiable from
+          B&W photos) and rear balcony placement is inferred.
+        judgeRounds: 2
+  a5e1161e-2372-41a8-971a-76e862d882f1:
+    gersId: a5e1161e-2372-41a8-971a-76e862d882f1
+    nrhpRefs:
+    - '89002238'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: a5e1161e-2372-41a8-971a-76e862d882f1
+      version: 2
+    footprintProblem: none
+    modelFile: 89002238/candidate.gltf
+    modelPath: models/nebraska/polk/89002238/candidate.gltf
+    bytes: 256369
+    sha256: 8e34fa7ae6b55677e5fbe2396e400a3ff6b7e9fba22b047d5b8447fd9d0c635d
+    web:
+    - ref: '89002238'
+      name: Polk County Courthouse
+      city: Osceola
+      county: Polk
+      address: Courthouse Sq.
+      lon: -97.5474214
+      lat: 41.18027025
+      gers: a5e1161e-2372-41a8-971a-76e862d882f1
+      eave: 11.0
+      total: 11.8
+    anchor:
+      lon: -97.5474214
+      lat: 41.18027025
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009e55b0d7056358c0c5b189271697444077c311ff0b6358c05a9f724c1697444018bbd80f0c6358c0517f6209109744403e4d77e8056358c0bc9179e40f9744409e55b0d7056358c0c5b1892716974440
+      bbox:
+      - -97.5476112
+      - 41.1801725
+      - -97.5472316
+      - 41.180368
+    metadata:
+      nrhp:
+        ref: '89002238'
+        name: Polk County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Osceola
+        county: Polk
+        state: NEBRASKA
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.54710269699996
+        - 41.18024165600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002238.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002238.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002238
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a5e1161e-2372-41a8-971a-76e862d882f1
+          version: 2
+          score: 54.0
+          distM: 11.0
+          areaM2: 668.7
+          height: 11.491722106933594
+          name: Polk County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 11.0m
+          - name-sim 1.00 'Polk County Courthouse'
+          centroid: &id009
+          - -97.5474214
+          - 41.1802702
+        topCandidates:
+        - gers: a5e1161e-2372-41a8-971a-76e862d882f1
+          version: 2
+          score: 54.0
+          distM: 11.0
+          areaM2: 668.7
+          height: 11.491722106933594
+          name: Polk County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 7b2f5cab-c9af-4509-8549-d65661d60f3f
+          version: 2
+          score: 14.3
+          distM: 76.0
+          areaM2: 386.3
+          height: 4.441304683685303
+          name: Polk County Sheriffs Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Polk County Sheriffs Office'
+          centroid:
+          - -97.5465614
+          - 41.1795558
+        - gers: 30bca1f6-7db6-4756-84ca-b8802bae8efe
+          version: 4
+          score: 9.9
+          distM: 30.1
+          areaM2: 351.7
+          height: 3.7782559394836426
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5466485
+          - 41.1801354
+        - gers: b75eb50b-084c-40dc-a366-e3e72872f725
+          version: 4
+          score: 0.0
+          distM: 284.1
+          areaM2: 137.2
+          height: 5.727941036224365
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5472087
+          - 41.1776437
+        - gers: dddd3faf-8905-4c74-a5ac-1edc80d23d9e
+          version: 4
+          score: 0.0
+          distM: 293.7
+          areaM2: 195.5
+          height: 4.322147846221924
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5458564
+          - 41.1776881
+      review:
+        sculptorAgent: 43eb630e-a45b-4171-8ae2-4ed56d41ab99
+        judgeAgent: 9aef2fda-54e7-4574-ad8b-9eb0b5d1b088
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Rusticated basement renders near-black and the cream terra-cotta ornament (acroteria, rosettes,
+          consoles, eagle capitals) is reduced to plain bands and blocks, under-reading the Beaux Arts contrast with the tan-grey
+          brick.
+        judgeRounds: 1

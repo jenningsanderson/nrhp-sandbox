@@ -1,0 +1,186 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Stanton
+countySlug: stanton
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -97.237753
+- 41.941128
+- -97.211753
+- 41.961128
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  9d59d4e4-a7f5-4978-a88d-1e40643ee87f:
+    gersId: 9d59d4e4-a7f5-4978-a88d-1e40643ee87f
+    nrhpRefs:
+    - '100003095'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Stanton
+    countySlug: stanton
+    alsoInCounties: []
+    overture:
+    - gersId: 9d59d4e4-a7f5-4978-a88d-1e40643ee87f
+      version: 4
+    footprintProblem: none
+    modelFile: 100003095/candidate.gltf
+    modelPath: models/nebraska/stanton/100003095/candidate.gltf
+    bytes: 186068
+    sha256: 40dc15adc8a3fc25bc49459696e203bff0430fb641e6abfa973f9c0680279ec8
+    web:
+    - ref: '100003095'
+      name: Stanton Carnegie Library
+      city: Stanton
+      county: Stanton
+      address: 1009 Jackpine St.
+      lon: -97.224705
+      lat: 41.9511
+      gers: 9d59d4e4-a7f5-4978-a88d-1e40643ee87f
+      eave: 5.4
+      total: 7.9
+    anchor:
+      lon: -97.224705
+      lat: 41.9511
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000abe39de85f4e58c0a0e1cd1abcf944400a03e0e95f4e58c07556b032bff94440093c8b39634e58c02158552fbff94440aa1c4938634e58c04ce37217bcf94440abe39de85f4e58c0a0e1cd1abcf94440
+      bbox:
+      - -97.2248062
+      - 41.9510526
+      - -97.2246038
+      - 41.9511474
+    metadata:
+      nrhp:
+        ref: '100003095'
+        name: Stanton Carnegie Library
+        resourceType: building
+        address: 1009 Jackpine St.
+        city: Stanton
+        county: Stanton
+        state: NEBRASKA
+        certDate: 2018-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.22475299999996
+        - 41.95112800000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003095.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003095.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003095
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9d59d4e4-a7f5-4978-a88d-1e40643ee87f
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 175.7
+          height: 8.130799293518066
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -97.224705
+          - 41.9511
+        topCandidates:
+        - gers: 9d59d4e4-a7f5-4978-a88d-1e40643ee87f
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 175.7
+          height: 8.130799293518066
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 33f02d12-3223-40a9-9181-04828880487b
+          version: 4
+          score: 0.5
+          distM: 39.5
+          areaM2: 3617.2
+          height: 7.2418928146362305
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.2246829
+          - 41.951735
+        - gers: 6b838c59-c006-4a24-b473-2a8f1734a21d
+          version: 4
+          score: 0.0
+          distM: 287.1
+          areaM2: 562.8
+          height: 4.009860515594482
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.2262598
+          - 41.9486024
+        - gers: ad5f4448-e35a-4687-9d5e-467db0f44f6f
+          version: 1
+          score: 0.0
+          distM: 282.6
+          areaM2: 241.8
+          height: null
+          name: Casey's General Store
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -97.2242116
+          - 41.9485237
+        - gers: 1dab83ed-493f-4493-878c-57eec95a3c27
+          version: 4
+          score: 0.0
+          distM: 273.4
+          areaM2: 185.2
+          height: 3.829566717147827
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.2256138
+          - 41.9486843
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 5.0
+        mean: 4.2
+        verdict: PASS
+        largestDiscrepancy: entrance pediment is a flat slab and roof is slightly tall/steep versus the Prairie School hipped-ridge
+          profile in Figure 1
+        judgeRounds: 1

@@ -1,0 +1,349 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Thayer
+countySlug: thayer
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -97.602118
+- 40.157571
+- -97.375663
+- 40.25805
+counts:
+  entries: 2
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  9295b768-23bf-4d48-9fd0-d5725d938b4e:
+    gersId: 9295b768-23bf-4d48-9fd0-d5725d938b4e
+    nrhpRefs:
+    - '73001077'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; merged L footprint,
+      house modeled in NW block
+    heldRefs:
+    - '73001077'
+    county: Thayer
+    countySlug: thayer
+    alsoInCounties: []
+    overture:
+    - gersId: 9295b768-23bf-4d48-9fd0-d5725d938b4e
+      version: 4
+    footprintProblem: too-big
+    modelFile: 73001077/candidate.gltf
+    modelPath: models/nebraska/thayer/73001077/candidate.gltf
+    bytes: 65901
+    sha256: 84ff31f022620e2e621e15a5c77770ee195683d3db37d26e1c299ae2ae7fedc3
+    web:
+    - ref: '73001077'
+      name: Dill, Richard E., House
+      city: Alexandria
+      county: Thayer
+      address: Off SR 76
+      lon: -97.388584
+      lat: 40.24800475
+      gers: 9295b768-23bf-4d48-9fd0-d5725d938b4e
+      eave: 3.0
+      total: 3.18
+    anchor:
+      lon: -97.388584
+      lat: 40.24800475
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000012143fc6dc5858c080608e1ebf1f444011e0f42ede5858c0e068c70dbf1f44409a95ed43de5858c07ff8f9efc11f4440a5db12b9e05858c06d8d08c6c11f44403468e89fe05858c08751103cbe1f44405e6397a8de5858c0f8c43a55be1f4440d6ad9e93de5858c0d656ec2fbb1f4440a1a014addc5858c017467a51bb1f444012143fc6dc5858c080608e1ebf1f4440
+      bbox:
+      - -97.388716
+      - 40.2479
+      - -97.388469
+      - 40.248106
+    metadata:
+      nrhp:
+        ref: '73001077'
+        name: Dill, Richard E., House
+        resourceType: building
+        address: Off SR 76
+        city: Alexandria
+        county: Thayer
+        state: NEBRASKA
+        certDate: 1973-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.38866324199995
+        - 40.24804965100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001077.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001077.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001077
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged L footprint, house modeled in NW block
+        chosen:
+          gers: 9295b768-23bf-4d48-9fd0-d5725d938b4e
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 276.2
+          height: 4.412195205688477
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -97.3885893
+          - 40.2480089
+        topCandidates:
+        - gers: 9295b768-23bf-4d48-9fd0-d5725d938b4e
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 276.2
+          height: 4.412195205688477
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 05863ce4-863f-472e-93b6-944f70756f8c
+          version: 4
+          score: 10.4
+          distM: 29.6
+          areaM2: 82.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.389074
+          - 40.2480675
+        - gers: 3c8be18f-976f-4294-bbd0-885b46f3e227
+          version: 4
+          score: 4.7
+          distM: 35.3
+          areaM2: 173.7
+          height: 5.076715469360352
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.388562
+          - 40.248439
+        - gers: 865f7c41-a3a0-4b48-9459-660a58af68cf
+          version: 4
+          score: 3.4
+          distM: 36.6
+          areaM2: 143.8
+          height: 4.20579719543457
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.388869
+          - 40.2484285
+        - gers: f8f8ad2d-c467-4c07-8e5b-864b563cfa50
+          version: 1
+          score: 0.0
+          distM: 294.1
+          areaM2: 192.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -97.3893825
+          - 40.2453715
+      review:
+        sculptorAgent: a4c4f479-d114-4831-94ff-11531fc3cd57
+        judgeAgent: 83dfc71f-0236-4fa3-b4ce-aeb8d8f1d7e1
+        fixAgent: c897f948-edaa-41f5-9711-25568de17a12
+        rejudgeAgent: 40be9ec9-1ef6-4ac0-89da-0276ee954ed3
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Overture footprint is still a merged L (276.2 m2) far larger than the 38x32 ft house, with the
+          SE wing excluded and the house placed by inference in the NW block.
+        judgeRounds: 2
+  4c6f28cc-daa4-4f04-b0e8-ed1d5443ddff:
+    gersId: 4c6f28cc-daa4-4f04-b0e8-ed1d5443ddff
+    nrhpRefs:
+    - '92000473'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Thayer
+    countySlug: thayer
+    alsoInCounties: []
+    overture:
+    - gersId: 4c6f28cc-daa4-4f04-b0e8-ed1d5443ddff
+      version: 4
+    footprintProblem: none
+    modelFile: 92000473/candidate.gltf
+    modelPath: models/nebraska/thayer/92000473/candidate.gltf
+    bytes: 117484
+    sha256: 37b21ec32be4a0a2f7c816d9185874e45d1010a45cf8b17cae8a5c103d6ed50f
+    web:
+    - ref: '92000473'
+      name: US Post Office--Hebron
+      city: Hebron
+      county: Thayer
+      address: 145 N. 15th St.
+      lon: -97.58912427
+      lat: 40.16747983
+      gers: 4c6f28cc-daa4-4f04-b0e8-ed1d5443ddff
+      eave: 4.6
+      total: 5.0
+    anchor:
+      lon: -97.58912427
+      lat: 40.16747983
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000007302e495b56558c098bd6c3b6d154440aa381fe8b26558c0a4c74a276d154440758181d6b26558c096bf31ba7215444008abb184b56558c0f5f57ccd721544407302e495b56558c098bd6c3b6d154440
+      bbox:
+      - -97.5892081
+      - 40.1673936
+      - -97.5890404
+      - 40.167566
+    metadata:
+      nrhp:
+        ref: '92000473'
+        name: US Post Office--Hebron
+        resourceType: building
+        address: 145 N. 15th St.
+        city: Hebron
+        county: Thayer
+        state: NEBRASKA
+        certDate: 1992-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.58911818699994
+        - 40.16757051400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000473.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000473.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000473
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4c6f28cc-daa4-4f04-b0e8-ed1d5443ddff
+          version: 4
+          score: 39.4
+          distM: 0.6
+          areaM2: 263.0
+          height: 4.172703742980957
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.6m
+          centroid: &id006
+          - -97.5891243
+          - 40.1674798
+        topCandidates:
+        - gers: 4c6f28cc-daa4-4f04-b0e8-ed1d5443ddff
+          version: 4
+          score: 39.4
+          distM: 0.6
+          areaM2: 263.0
+          height: 4.172703742980957
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: d95546c8-4a8e-4f15-9aab-2bd7dfeee6e0
+          version: 4
+          score: 27.7
+          distM: 12.3
+          areaM2: 41.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.3m
+          centroid:
+          - -97.5892569
+          - 40.1674628
+        - gers: 55d546c5-5210-436a-a1bf-cc277cc51648
+          version: 4
+          score: 19.5
+          distM: 20.5
+          areaM2: 256.0
+          height: 3.196495532989502
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.5m
+          centroid:
+          - -97.5894332
+          - 40.167573
+        - gers: 919895c4-482b-48bf-be08-d2ac53be4322
+          version: 4
+          score: 4.9
+          distM: 35.1
+          areaM2: 405.0
+          height: 4.508629322052002
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5885649
+          - 40.1675558
+        - gers: 7921db9a-47c0-4e45-8523-c6617025e04e
+          version: 4
+          score: 0.0
+          distM: 289.6
+          areaM2: 222.3
+          height: 3.6195383071899414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.5884877
+          - 40.16493
+      review:
+        sculptorAgent: a4c4f479-d114-4831-94ff-11531fc3cd57
+        judgeAgent: 83dfc71f-0236-4fa3-b4ce-aeb8d8f1d7e1
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: entrance detail is simplified — the glass-enclosed bulletin boards flanking the raised central
+          entrance and any signage/flagpole are missing, and the entry steps/platform are plain.
+        judgeRounds: 1

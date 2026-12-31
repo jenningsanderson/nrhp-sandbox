@@ -1,0 +1,250 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Keya Paha
+countySlug: keya_paha
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.760021
+- 42.815565
+- -99.622992
+- 43.00806
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  8114ed81-ae80-4ae7-9483-b87b76b7f270:
+    gersId: 8114ed81-ae80-4ae7-9483-b87b76b7f270
+    nrhpRefs:
+    - '86003377'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; footprint ~2.5x
+      documented, may merge expansion
+    heldRefs:
+    - '86003377'
+    county: Keya Paha
+    countySlug: keya_paha
+    alsoInCounties: []
+    overture:
+    - gersId: 8114ed81-ae80-4ae7-9483-b87b76b7f270
+      version: 2
+    footprintProblem: too-big
+    modelFile: 86003377/candidate.gltf
+    modelPath: models/nebraska/keya_paha/86003377/candidate.gltf
+    bytes: 86051
+    sha256: 511e940817730e98989e277c259c3d781b86a86dcfaeda499275d0d8fd6766fd
+    web:
+    - ref: '86003377'
+      name: Keya Paha County High School
+      city: Springview
+      county: Keya Paha
+      address: Off NE 12
+      lon: -99.74703476
+      lat: 42.8255527
+      gers: 8114ed81-ae80-4ae7-9483-b87b76b7f270
+      eave: 4.3
+      total: 6.9
+    anchor:
+      lon: -99.74703476
+      lat: 42.8255527
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000005c4535dbcbef58c0ed331df0af6945403b9ee0acd2ef58c0f96b0d00b06945404ddbbfb2d2ef58c026732cefaa694540fa415da4d0ef58c0a9f523eaaa69454024c10aa6d0ef58c009d68228a9694540e4367579ceef58c08c587a23a9694540f0575c77ceef58c0a3c222d0aa6945406e8214e1cbef58c0918543caaa6945405c4535dbcbef58c0ed331df0af694540
+      bbox:
+      - -99.747235
+      - 42.8254742
+      - -99.7468174
+      - 42.8256836
+    metadata:
+      nrhp:
+        ref: '86003377'
+        name: Keya Paha County High School
+        resourceType: building
+        address: Off NE 12
+        city: Springview
+        county: Keya Paha
+        state: NEBRASKA
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.74702074199996
+        - 42.82556548000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003377
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; footprint ~2.5x documented, may merge expansion
+        chosen:
+          gers: 8114ed81-ae80-4ae7-9483-b87b76b7f270
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 652.4
+          height: 6.587168216705322
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -99.7470272
+          - 42.8255946
+        topCandidates:
+        - gers: 8114ed81-ae80-4ae7-9483-b87b76b7f270
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 652.4
+          height: 6.587168216705322
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b7f4efda-05c3-4cff-ad61-e267cbd6f4ae
+          version: 4
+          score: 27.5
+          distM: 12.5
+          areaM2: 34.8
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -99.7469054
+          - 42.8254441
+        - gers: a70298f3-ef06-40f0-b60e-7bbbcbe4a12e
+          version: 1
+          score: 25.0
+          distM: 129.2
+          areaM2: 2664.0
+          height: 5.154666423797607
+          name: Keya Paha County High School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Keya Paha County High School'
+          centroid:
+          - -99.7455544
+          - 42.8266701
+        - gers: ca0c97cf-2684-43f1-adb7-8a0c2d84f489
+          version: 4
+          score: 19.4
+          distM: 197.2
+          areaM2: 1120.9
+          height: 4.742835998535156
+          name: Keya Paha County Elementary School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.77 'Keya Paha County Elementary School'
+          centroid:
+          - -99.7445638
+          - 42.826449
+        - gers: d6bdefa0-70b5-4689-a4bd-771d63196536
+          version: 2
+          score: 18.2
+          distM: 77.3
+          areaM2: 331.6
+          height: 7.45151424407959
+          name: Keya Paha County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.73 'Keya Paha County Courthouse'
+          centroid:
+          - -99.7465135
+          - 42.8248552
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: 5c82eef6-3162-4b5c-b3f2-76d2673d9d67
+        rejudgeAgent: 32811b28-8eb3-417c-b451-d432d8a4008b
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: source footprint remains too-big (~652.4 m2 vs documented ~260 m2 historic plan); rescaled model
+          now sits inside it with excess north/east/west unmodelled and placement/anchor unverified against the merged footprint
+        judgeRounds: 2
+  unmatched-92000774:
+    gersId: null
+    nrhpRefs:
+    - '92000774'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Keya Paha
+    countySlug: keya_paha
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000774'
+      name: Lewis Bridge
+      city: Springview
+      county: Keya Paha
+      address: Co. Rd. over the Keya Paha R., 13.6 mi. NE of Springview
+      lon: -99.63599185999999
+      lat: 42.99805984500006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000774'
+        name: Lewis Bridge
+        resourceType: structure
+        address: Co. Rd. over the Keya Paha R., 13.6 mi. NE of Springview
+        city: Springview
+        county: Keya Paha
+        state: NEBRASKA
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -99.63599185999999
+        - 42.99805984500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000774.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000774.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000774
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null

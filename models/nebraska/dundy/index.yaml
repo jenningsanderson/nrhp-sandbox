@@ -1,0 +1,315 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Dundy
+countySlug: dundy
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.546514
+- 40.040521
+- -101.519562
+- 40.060705
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  7f0cc1bc-059b-46a6-8201-7c47bd68587a:
+    gersId: 7f0cc1bc-059b-46a6-8201-7c47bd68587a
+    nrhpRefs:
+    - '100006190'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; nomination not
+      digitized, orientation inferred
+    heldRefs:
+    - '100006190'
+    county: Dundy
+    countySlug: dundy
+    alsoInCounties: []
+    overture:
+    - gersId: 7f0cc1bc-059b-46a6-8201-7c47bd68587a
+      version: 1
+    footprintProblem: none
+    modelFile: 100006190/candidate.gltf
+    modelPath: models/nebraska/dundy/100006190/candidate.gltf
+    bytes: 60594
+    sha256: 438057d0011e519e09ab57722d7f4dd3bff5bf39731259f5a788487d6d4ca589
+    web:
+    - ref: '100006190'
+      name: Zorn Theatre
+      city: Benkelman
+      county: Dundy
+      address: 706 Chief St.
+      lon: -101.5325914
+      lat: 40.05048728
+      gers: 7f0cc1bc-059b-46a6-8201-7c47bd68587a
+      eave: 7.2
+      total: 9.2
+    anchor:
+      lon: -101.5325914
+      lat: 40.05048728
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000829ce6d3196259c040c39b3578064440581d39d2196259c0f41d577e740644403ef49320126259c030dae3857406444068734122126259c0103fff3d78064440829ce6d3196259c040c39b3578064440
+      bbox:
+      - -101.5328264
+      - 40.0504301
+      - -101.5323564
+      - 40.0505445
+    metadata:
+      nrhp:
+        ref: '100006190'
+        name: Zorn Theatre
+        resourceType: building
+        address: 706 Chief St.
+        city: Benkelman
+        county: Dundy
+        state: NEBRASKA
+        certDate: 2021-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.53256199999998
+        - 40.05052100000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006190.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006190.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006190
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; nomination not digitized, orientation inferred
+        chosen:
+          gers: 7f0cc1bc-059b-46a6-8201-7c47bd68587a
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 505.0
+          height: null
+          name: Zorn
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -101.5325914
+          - 40.0504873
+        topCandidates:
+        - gers: 7f0cc1bc-059b-46a6-8201-7c47bd68587a
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 505.0
+          height: null
+          name: Zorn
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 55ca4c72-5bfe-4247-8362-169e87d6068b
+          version: 4
+          score: 26.9
+          distM: 13.1
+          areaM2: 226.9
+          height: 3.6892871856689453
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.1m
+          centroid:
+          - -101.5326847
+          - 40.0503493
+        - gers: b123fafd-3dbf-4ab9-9f23-27c9f00c4e39
+          version: 4
+          score: 19.7
+          distM: 20.3
+          areaM2: 283.9
+          height: 4.011710166931152
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -101.5326666
+          - 40.0507527
+        - gers: 45df0fa0-b047-4335-8a69-948271a4c3ae
+          version: 4
+          score: 6.7
+          distM: 33.3
+          areaM2: 393.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.53267
+          - 40.0508863
+        - gers: 500d7612-e12c-47a6-916b-bc00adbfa1fc
+          version: 4
+          score: 0.9
+          distM: 39.1
+          areaM2: 759.5
+          height: 4.505755424499512
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5319623
+          - 40.0505104
+      review:
+        sculptorAgent: 8d0351b1-88cb-4996-bd97-b90852c20b3d
+        judgeAgent: 507271b7-0480-4023-9784-72c1aa896311
+        fixAgent: 5c82eef6-3162-4b5c-b3f2-76d2673d9d67
+        rejudgeAgent: 32811b28-8eb3-417c-b451-d432d8a4008b
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: defining west facade orientation, marquee/sign form and arched parapet remain unverified — NPS
+          Text+Photos not digitized and no Mapillary, so the theatre front still cannot be judged from primary evidence
+        judgeRounds: 2
+  unmatched-89002237:
+    gersId: null
+    nrhpRefs:
+    - '89002237'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Dundy
+    countySlug: dundy
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89002237'
+      name: Dundy County Courthouse
+      city: Benkelman
+      county: Dundy
+      address: W. 7th Ave. and Chief St.
+      lon: -101.53351441099994
+      lat: 40.050704609000036
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89002237'
+        name: Dundy County Courthouse
+        resourceType: district
+        address: W. 7th Ave. and Chief St.
+        city: Benkelman
+        county: Dundy
+        state: NEBRASKA
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.53351441099994
+        - 40.050704609000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89002237.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89002237.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89002237
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 2b6e0d06-2e83-4282-a7f8-a3c9b08fb728
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 377.8
+          height: null
+          name: Dundy County Courthouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Dundy County Courthouse'
+          centroid:
+          - -101.5335496
+          - 40.0507248
+        - gers: 031b17e8-a6ba-42ce-987a-9f3a5cc3ae83
+          version: 2
+          score: 16.3
+          distM: 152.9
+          areaM2: 593.6
+          height: 4.260138988494873
+          name: Dundy County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Dundy County Library'
+          centroid:
+          - -101.5326048
+          - 40.0493314
+        - gers: a2da14af-2af2-4135-846e-9efa1b1663ad
+          version: 1
+          score: 0.0
+          distM: 217.1
+          areaM2: 106.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -101.5348079
+          - 40.0489384
+        - gers: 10250001-7405-457c-81a3-71ee8bcb240f
+          version: 4
+          score: 0.0
+          distM: 226.2
+          areaM2: 140.8
+          height: 4.816081523895264
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5350349
+          - 40.0489433
+        - gers: f7028392-7763-43f0-bc02-f6731f603952
+          version: 4
+          score: 0.0
+          distM: 188.0
+          areaM2: 96.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.5348147
+          - 40.049264
+      review: null

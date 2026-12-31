@@ -1,0 +1,408 @@
+schema: nrhp-county-index/v1
+state: nebraska
+county: Hitchcock
+countySlug: hitchcock
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=NEBRASKA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.204907
+- 40.104459
+- -100.802699
+- 40.185637
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  e96556ec-7a79-46da-b440-dce536b0f97e:
+    gersId: e96556ec-7a79-46da-b440-dce536b0f97e
+    nrhpRefs:
+    - 02000768
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; low-margin/reassigned
+      match, see README
+    heldRefs:
+    - 02000768
+    county: Hitchcock
+    countySlug: hitchcock
+    alsoInCounties: []
+    overture:
+    - gersId: e96556ec-7a79-46da-b440-dce536b0f97e
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 02000768/candidate.gltf
+    modelPath: models/nebraska/hitchcock/02000768/candidate.gltf
+    bytes: 76576
+    sha256: c78d507f200dc22e05b0f27c76b54d3c3df6b81425af3533206f87bf3d790cbd
+    web:
+    - ref: 02000768
+      name: Weyl Service Station
+      city: Trenton
+      county: Hitchcock
+      address: 124 E. D St.
+      lon: -101.0118902
+      lat: 40.17584168
+      gers: e96556ec-7a79-46da-b440-dce536b0f97e
+      eave: 3.2
+      total: 5.0
+    anchor:
+      lon: -101.0118902
+      lat: 40.17584168
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000bb9d7de5c14059c0f9a985ed821644407e37ddb2c34059c046a3f1fa821644409074bcb8c34059c0595cd20781164440ccda5cebc14059c0a0223dfb80164440bb9d7de5c14059c0f9a985ed82164440
+      bbox:
+      - -101.0119459
+      - 40.1758112
+      - -101.0118345
+      - 40.1758722
+    metadata:
+      nrhp:
+        ref: 02000768
+        name: Weyl Service Station
+        resourceType: building
+        address: 124 E. D St.
+        city: Trenton
+        county: Hitchcock
+        state: NEBRASKA
+        certDate: 2002-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.01177581499996
+        - 40.17563727900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000768.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000768.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000768
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; low-margin/reassigned match, see README
+        chosen:
+          gers: e96556ec-7a79-46da-b440-dce536b0f97e
+          version: 4
+          score: 20.0
+          distM: 20.0
+          areaM2: 61.9
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 20.0m
+          centroid: &id003
+          - -101.0118902
+          - 40.1758417
+        topCandidates:
+        - gers: b82a52ad-83f4-40db-a607-6c686fc26850
+          version: 2
+          score: 21.2
+          distM: 18.8
+          areaM2: 342.4
+          height: 4.166294574737549
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.8m
+          centroid:
+          - -101.0120414
+          - 40.1754298
+        - gers: e96556ec-7a79-46da-b440-dce536b0f97e
+          version: 4
+          score: 20.0
+          distM: 20.0
+          areaM2: 61.9
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 59a486a6-8625-445d-b46a-1107ae8beb31
+          version: 4
+          score: 18.0
+          distM: 22.0
+          areaM2: 230.0
+          height: 4.330427169799805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.0m
+          centroid:
+          - -101.0121197
+          - 40.1755796
+        - gers: f87afae6-d3a9-487f-950d-26cfd8987a2c
+          version: 4
+          score: 14.4
+          distM: 25.6
+          areaM2: 43.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0120089
+          - 40.1758428
+        - gers: c2924c2c-0b6b-44db-8c27-b78db7ed123e
+          version: 4
+          score: 9.6
+          distM: 30.4
+          areaM2: 207.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.0113648
+          - 40.1754609
+      review:
+        sculptorAgent: a4c4f479-d114-4831-94ff-11531fc3cd57
+        judgeAgent: 83dfc71f-0236-4fa3-b4ce-aeb8d8f1d7e1
+        fixAgent: c897f948-edaa-41f5-9711-25568de17a12
+        rejudgeAgent: 40be9ec9-1ef6-4ac0-89da-0276ee954ed3
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: footprint identity/siting still unverified — axis-aligned footprint scored 20.0 at 20.0 m while
+          the station is documented sited diagonally, so map orientation is wrong even if building is right; canopy arch remains
+          squared off vs Photo 1.
+        judgeRounds: 2
+  2765b2b3-8709-483b-840e-a555bac58c77:
+    gersId: 2765b2b3-8709-483b-840e-a555bac58c77
+    nrhpRefs:
+    - '79001446'
+    status: held
+    publishable: false
+    held: true
+    heldReason: assumptive nearest <=25m, score 28 below 34, no road evidence
+    heldRefs:
+    - '79001446'
+    county: Hitchcock
+    countySlug: hitchcock
+    alsoInCounties: []
+    overture:
+    - gersId: 2765b2b3-8709-483b-840e-a555bac58c77
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 79001446/candidate.gltf
+    modelPath: models/nebraska/hitchcock/79001446/candidate.gltf
+    bytes: 51416
+    sha256: 0fd84fda0a5961095eeb8b790926c8bfff576f7a56a7c06a1dd71602f48a87ca
+    web:
+    - ref: '79001446'
+      name: St. Paul's Methodist Protestant Church
+      city: Culbertson
+      county: Hitchcock
+      address: S of Culbertson on NE 17
+      lon: -100.8155095
+      lat: 40.11440913
+      gers: 2765b2b3-8709-483b-840e-a555bac58c77
+      eave: 3.4
+      total: 6.4
+    anchor:
+      lon: -100.8155095
+      lat: 40.11440913
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006a807797303459c075da649ea60e44402ebeb21c323459c099261186a60e44407b890c06323459c0ee02ca4ba30e4440b84bd180303459c05f76f464a30e44406a807797303459c075da649ea60e4440
+      bbox:
+      - -100.8155586
+      - 40.1143584
+      - -100.8154604
+      - 40.1144598
+    metadata:
+      nrhp:
+        ref: '79001446'
+        name: St. Paul's Methodist Protestant Church
+        resourceType: building
+        address: S of Culbertson on NE 17
+        city: Culbertson
+        county: Hitchcock
+        state: NEBRASKA
+        certDate: 1979-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -100.81569883199995
+        - 40.11445921600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001446.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001446.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001446
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest <=25m, score 28 below 34, no road evidence
+        chosen:
+          gers: 2765b2b3-8709-483b-840e-a555bac58c77
+          version: 1
+          score: 28.0
+          distM: 12.0
+          areaM2: 86.6
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 12.0m
+          centroid: &id006
+          - -100.8155095
+          - 40.1144091
+        topCandidates:
+        - gers: 2765b2b3-8709-483b-840e-a555bac58c77
+          version: 1
+          score: 28.0
+          distM: 12.0
+          areaM2: 86.6
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f673d4eb-dff0-44f6-bb7e-a725ade61425
+          version: 4
+          score: 0.0
+          distM: 133.0
+          areaM2: 60.7
+          height: 9.035959243774414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.817315
+          - 40.1145445
+        - gers: 8c3f64b2-8e66-401b-8d3c-7214a67e93f0
+          version: 4
+          score: 0.0
+          distM: 119.3
+          areaM2: 40.7
+          height: 9.084076881408691
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.817138
+          - 40.114563
+        - gers: b6039d43-4b70-4cf1-8095-177c169505f3
+          version: 4
+          score: 0.0
+          distM: 96.8
+          areaM2: 44.4
+          height: 3.8694639205932617
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8168635
+          - 40.114582
+        - gers: 764a7a9a-c0b0-4044-a9e8-44b89bef8d9c
+          version: 1
+          score: 0.0
+          distM: 65.0
+          areaM2: 87.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -100.8165033
+          - 40.1145949
+      review:
+        sculptorAgent: 27192706-1b02-41a3-a18a-6f9c2ca7877e
+        judgeAgent: cefcbb11-543d-42ab-805c-49ebe6b5e895
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Identity is assumptive (score 28, no road evidence) and the imbricated-shingle upper gable is
+          only a plain trim gable, so the plaque/oculus zone lacks its documented texture contrast.
+        judgeRounds: 1
+  unmatched-92000714:
+    gersId: null
+    nrhpRefs:
+    - '92000714'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Hitchcock
+    countySlug: hitchcock
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000714'
+      name: Bridge
+      city: Stratton
+      county: Hitchcock
+      address: Co. Rd. over intermittent stream, 2 mi. E of Stratton
+      lon: -101.19190715499997
+      lat: 40.15208625400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000714'
+        name: Bridge
+        resourceType: structure
+        address: Co. Rd. over intermittent stream, 2 mi. E of Stratton
+        city: Stratton
+        county: Hitchcock
+        state: NEBRASKA
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -101.19190715499997
+        - 40.15208625400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000714.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000714.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000714
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
