@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 38.409972
 counts:
   entries: 8
-  finished: 0
-  held: 0
-  queued: 3
+  finished: 2
+  held: 1
+  queued: 0
   unmatched: 5
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   unmatched-02001531:
     gersId: null
@@ -79,10 +79,10 @@ models:
     gersId: 6b325ef3-36c2-482d-855e-63fd8830a7c3
     nrhpRefs:
     - '100001903'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wayne
     countySlug: wayne
@@ -90,23 +90,34 @@ models:
     overture:
     - gersId: 6b325ef3-36c2-482d-855e-63fd8830a7c3
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100001903/candidate.gltf
+    modelPath: models/west-virginia/wayne/100001903/candidate.gltf
+    bytes: 750224
+    sha256: 8c76dd24691c3c8b1671373b4ca6005d81f766cb04029f89405d0aac037759e9
     web:
     - ref: '100001903'
       name: Fort Gay High School
       city: Fort Gay
       county: Wayne
       address: 675 Court St.
-      lon: -82.59372429599995
-      lat: 38.11675144700007
+      lon: -82.59370762352943
+      lat: 38.11673698235295
       gers: 6b325ef3-36c2-482d-855e-63fd8830a7c3
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.2
+      total: 9.6
+    anchor:
+      lon: -82.59370762352943
+      lat: 38.11673698235295
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000dfc5fb71fba554c0b94ac164f40e4340d1c6b6b1fea554c0c2cc2d63f90e4340830fcaa0ffa554c0528d4de1f70e43406627cd30ffa554c022235635f70e43406446d33403a654c079dd6cbdf00e4340fe94cf9703a654c0b4514255f10e4340aa3418d904a654c091538550ef0e4340765bd88901a654c0175eee38ea0e434018fa168c00a654c03ad274d1eb0e4340291d514601a654c051cc8b5dec0e434012b00c6000a654c0398485eeed0e4340e97e4e41fea554c0edc49bebea0e4340bb90589cfba554c0f1b7e287ef0e434043572250fda554c00103f7f2f10e4340a8da13c9fca554c0cb8dd8ddf20e4340fc654172fca554c0ad1809c8f20e4340dfc5fb71fba554c0b94ac164f40e4340
+      bbox:
+      - -82.5940459
+      - 38.1165229
+      - -82.593472
+      - 38.1169857
     metadata:
       nrhp:
         ref: '100001903'
@@ -130,7 +141,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001903
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 6b325ef3-36c2-482d-855e-63fd8830a7c3
           version: 2
@@ -216,15 +227,32 @@ models:
           centroid:
           - -82.5932946
           - 38.1168026
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Roof slabs still read as a heavy grey plane in the render and stone trim/portal carving remain
+          token against the blonde brick, though portal-bay suppression, three-part mullions and half-disc demilunes fix the
+          prior facade doubling.
+        judgeRounds: 2
   119ff51f-4374-447f-8fb2-1cbfca2a1521:
     gersId: 119ff51f-4374-447f-8fb2-1cbfca2a1521
     nrhpRefs:
     - '100005826'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wayne
     countySlug: wayne
@@ -232,23 +260,34 @@ models:
     overture:
     - gersId: 119ff51f-4374-447f-8fb2-1cbfca2a1521
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100005826/candidate.gltf
+    modelPath: models/west-virginia/wayne/100005826/candidate.gltf
+    bytes: 240477
+    sha256: d365708d670a8e9915a038d7758672c36fbafede0076b738094003c273dcfb01
     web:
     - ref: '100005826'
       name: First Congregational Church of Ceredo
       city: Ceredo
       county: Wayne
       address: 600 C St.
-      lon: -82.55959999999999
-      lat: 38.396750000000054
+      lon: -82.55943306956522
+      lat: 38.39675336521739
       gers: 119ff51f-4374-447f-8fb2-1cbfca2a1521
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 16.0
+    anchor:
+      lon: -82.55943306956522
+      lat: 38.39675336521739
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000017000000fd811722cca354c09ef24300cb3243400fbff627cca354c0928c41ccca324340fcc0fae4cda354c05c8dec4acb3243405bf745f8cda354c015e126a3ca3243402b42fba2cea354c0ce48ced3ca324340c018dbb5cea354c099d9e731ca324340a8469edacfa354c0bcafca85ca324340a7a2c222d0a354c09a27d714c832434090bfb4a8cfa354c02fb99bf1c7324340e3d418becfa354c0dcd4e539c732434078dca62ecfa354c0f3e8a111c73243403d201a27cfa354c0f949b54fc732434043f7f6f8cea354c0ac504942c7324340a21639facea354c088d68a36c7324340261296c2cda354c0e8829fddc6324340a38f9ec7cda354c0ac9800b2c6324340ea9dc02acda354c0dcee8a85c63243404abd022ccda354c04d34a37ac63243406ee1d462cba354c030359df8c53243405d03b6decaa354c075bb4d6eca324340c8fb276ecba354c0f2666897ca324340b6be4868cba354c0fdcc6acbca324340fd811722cca354c09ef24300cb324340
+      bbox:
+      - -82.5595786
+      - 38.3966666
+      - -82.5592572
+      - 38.396829
     metadata:
       nrhp:
         ref: '100005826'
@@ -272,7 +311,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005826
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 119ff51f-4374-447f-8fb2-1cbfca2a1521
           version: 2
@@ -354,39 +393,67 @@ models:
           centroid:
           - -82.5592011
           - 38.3929612
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Eastern annex massing/roof is a plain large hip and its south entrance collides with the five-window
+          stained-glass rhythm, flattening the documented irregular cruciform form.
+        judgeRounds: 1
   3937820c-c44c-46b2-9596-8e8744c64113:
     gersId: 3937820c-c44c-46b2-9596-8e8744c64113
     nrhpRefs:
     - '100008825'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100008825'
     county: Wayne
     countySlug: wayne
     alsoInCounties: []
     overture:
     - gersId: 3937820c-c44c-46b2-9596-8e8744c64113
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 100008825/candidate.gltf
+    modelPath: models/west-virginia/wayne/100008825/candidate.gltf
+    bytes: 597751
+    sha256: 85179cb95d1f41b7aa820a186585f20687f647af7c6a8222cc564906a5e6641a
     web:
     - ref: '100008825'
       name: Dunlow Norfolk & Western Railway Depot
       city: Dunlow
       county: Wayne
       address: 63 Old Railroad Rd.
-      lon: -82.43159383399995
-      lat: 38.02282722900003
+      lon: -82.43155546
+      lat: 38.022835580000006
       gers: 3937820c-c44c-46b2-9596-8e8744c64113
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.6
+      total: 5.4
+    anchor:
+      lon: -82.43155546
+      lat: 38.022835580000006
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a93a9ad99d9b54c08cde043aee024340fc8ee1b19f9b54c086d91544ee0243408b49c9bc9f9b54c0714dcb59e90243406e9516e49d9b54c07752ba4fe9024340a93a9ad99d9b54c08cde043aee024340
+      bbox:
+      - -82.4316246
+      - 38.0227451
+      - -82.4315094
+      - 38.0228963
     metadata:
       nrhp:
         ref: '100008825'
@@ -410,7 +477,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008825
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 3937820c-c44c-46b2-9596-8e8744c64113
           version: 4
@@ -490,7 +557,23 @@ models:
           centroid:
           - -82.4300336
           - 38.0202914
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Openings remain inferred, oversized dark slabs and colour/DUNLOW lettering are unverified on secondary
+          evidence (NPS PDFs not digitized), despite correct documented plan.
+        judgeRounds: 2
   unmatched-100009543:
     gersId: null
     nrhpRefs:

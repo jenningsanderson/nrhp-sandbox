@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 37.610471
 counts:
   entries: 4
-  finished: 0
+  finished: 3
   held: 0
-  queued: 3
+  queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 3
 models:
   10285239-5f0a-41b4-bb9e-6b260048179d:
     gersId: 10285239-5f0a-41b4-bb9e-6b260048179d
     nrhpRefs:
     - '10000168'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wyoming
     countySlug: wyoming
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: 10285239-5f0a-41b4-bb9e-6b260048179d
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 10000168/candidate.gltf
+    modelPath: models/west-virginia/wyoming/10000168/candidate.gltf
+    bytes: 161536
+    sha256: f4d21fac381b8994e03124730a8cc5204b914ce0a221acef84d4a56ddd9e03dc
     web:
     - ref: '10000168'
       name: Wyco Church
       city: Mullens
       county: Wyoming
       address: DR 12/1 apx. 1 mile N. of CR 16
-      lon: -81.34335716699997
-      lat: 37.60047072200007
+      lon: -81.343466
+      lat: 37.600492
       gers: 10285239-5f0a-41b4-bb9e-6b260048179d
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.4
+      total: 7.6
+    anchor:
+      lon: -81.343466
+      lat: 37.600492
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002672c119fc5554c0bd378600e0cc4240c078060dfd5554c007b47405dbcc4240b532e197fa5554c0ba4a77d7d9cc42401b2c9ca4f95554c070ce88d2decc42402672c119fc5554c0bd378600e0cc4240
+      bbox:
+      - -81.34357
+      - 37.600398
+      - -81.343362
+      - 37.600586
     metadata:
       nrhp:
         ref: '10000168'
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000168
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 10285239-5f0a-41b4-bb9e-6b260048179d
           version: 4
@@ -152,15 +163,31 @@ models:
           centroid:
           - -81.341406
           - 37.59856
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: ML footprint remains oversize versus the documented church plan; the surplus is now explicitly
+          treated as stair/hillside overreach rather than wall extent.
+        judgeRounds: 2
   f3d687de-e838-4c50-b0c1-b0931c809f85:
     gersId: f3d687de-e838-4c50-b0c1-b0931c809f85
     nrhpRefs:
     - '79002607'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wyoming
     countySlug: wyoming
@@ -168,23 +195,34 @@ models:
     overture:
     - gersId: f3d687de-e838-4c50-b0c1-b0931c809f85
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 79002607/candidate.gltf
+    modelPath: models/west-virginia/wyoming/79002607/candidate.gltf
+    bytes: 865028
+    sha256: b6937381edc63fe5ff91e269216131fb49ae5173df9455291fa09d7ead681c7d
     web:
     - ref: '79002607'
       name: Wyoming County Courthouse and Jail
       city: Pineville
       county: Wyoming
       address: Main St.
-      lon: -81.53757783999998
-      lat: 37.58382594400007
+      lon: -81.538036625
+      lat: 37.583945783333334
       gers: f3d687de-e838-4c50-b0c1-b0931c809f85
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.0
+      total: 18.4
+    anchor:
+      lon: -81.538036625
+      lat: 37.583945783333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000a2e6502b716254c0d252793bc2ca424054feb5bc726254c0fc7502f5c1ca4240e3005537726254c035a7dc8ebaca424097f6178b706254c089015cdabaca4240bb42c472706254c0956d9681b9ca4240f2eec8586d6254c0ad67ad0dbaca424021a177746d6254c0ed22f197bbca424064c7eb666b6254c076340ef5bbca42401686c8e96b6254c02593533bc3ca4240b0e595eb6d6254c0c600e4dfc2ca4240eba122f36d6254c09c0b6d4ac3ca42403dc21f34716254c0de14a0b7c2ca4240a2e6502b716254c0d252793bc2ca4240
+      bbox:
+      - -81.538253
+      - 37.5837862
+      - -81.5378053
+      - 37.5840848
     metadata:
       nrhp:
         ref: '79002607'
@@ -208,7 +246,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002607
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: f3d687de-e838-4c50-b0c1-b0931c809f85
           version: 2
@@ -296,15 +334,31 @@ models:
           centroid:
           - -81.5349182
           - 37.580916
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: The Jail half of the listed complex is still absent from this candidate, explicitly scoped to
+          its own separate-footprint model; within the courthouse, the pale pediment/cupola remain coarse.
+        judgeRounds: 2
   3b28e9a8-2744-4fc2-84b3-7cc038e26e50:
     gersId: 3b28e9a8-2744-4fc2-84b3-7cc038e26e50
     nrhpRefs:
     - '90001775'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wyoming
     countySlug: wyoming
@@ -312,23 +366,34 @@ models:
     overture:
     - gersId: 3b28e9a8-2744-4fc2-84b3-7cc038e26e50
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: courtyard-included-in-polygon
+    modelFile: 90001775/candidate.gltf
+    modelPath: models/west-virginia/wyoming/90001775/candidate.gltf
+    bytes: 935661
+    sha256: 40fc0a8f6c1e1cc4b849fa8537397b8f7cab7d23c4fbde63434c8dcb6accf730
     web:
     - ref: '90001775'
       name: Itmann Company Store and Office
       city: Itmann
       county: Wyoming
       address: WV 10/16
-      lon: -81.41758023699998
-      lat: 37.57394702800008
+      lon: -81.41745905
+      lat: 37.57396845
       gers: 3b28e9a8-2744-4fc2-84b3-7cc038e26e50
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.4
+      total: 12.4
+    anchor:
+      lon: -81.41745905
+      lat: 37.57396845
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000008f68a78bb95a54c0cc0fb79e7cc94240829dac62bb5a54c026c808a870c942407eb89a2bb95a54c0d3b540cc6fc9424007fb65e6b85a54c073d5e18d71c9424044392c68b55a54c055c26e3370c94240bcb77deab35a54c0ebec1ae379c9424062dc0da2b55a54c05c188e8c7ac942409dc94807b55a54c00722307b7ec942405a6f8a7db85a54c03c7771d17fc94240602cc203b95a54c0c0a9b46a7cc942408f68a78bb95a54c0cc0fb79e7cc94240
+      bbox:
+      - -81.4176871
+      - 37.5737243
+      - -81.4172312
+      - 37.5742132
     metadata:
       nrhp:
         ref: '90001775'
@@ -352,7 +417,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001775
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 3b28e9a8-2744-4fc2-84b3-7cc038e26e50
           version: 1
@@ -432,7 +497,23 @@ models:
           centroid:
           - -81.4175108
           - 37.5708294
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Footprint polygon still includes the courtyard/loggia as solid outer boundary, so section proportions
+          inside it remain approximate despite the carved courtyard plan.
+        judgeRounds: 2
   unmatched-93001233:
     gersId: null
     nrhpRefs:

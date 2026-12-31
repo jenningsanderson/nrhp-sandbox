@@ -12,44 +12,56 @@ boundsEnvelopePlus1km:
 - 38.92968
 counts:
   entries: 2
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   afe327fd-8917-4062-b360-1bf56036dc6c:
     gersId: afe327fd-8917-4062-b360-1bf56036dc6c
     nrhpRefs:
     - '100008819'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100008819'
     county: Calhoun
     countySlug: calhoun
     alsoInCounties: []
     overture:
     - gersId: afe327fd-8917-4062-b360-1bf56036dc6c
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 100008819/candidate.gltf
+    modelPath: models/west-virginia/calhoun/100008819/candidate.gltf
+    bytes: 622749
+    sha256: 4cdc5463984242f60e40013029fb24ccb5d9fb5eb45a943b7657e911bd562527
     web:
     - ref: '100008819'
       name: Calhoun County High School
       city: Grantsville
       county: Calhoun
       address: 101-103 School St.
-      lon: -81.09354199999996
-      lat: 38.91968000000003
+      lon: -81.093475445
+      lat: 38.91973135
       gers: afe327fd-8917-4062-b360-1bf56036dc6c
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.2
+      total: 11.6
+    anchor:
+      lon: -81.093475445
+      lat: 38.91973135
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001500000099f4f752f84554c00bc6d2d1bb7543402d10f39bf84554c0b7932d37bd754340686a23e8f94554c058a59993bc754340b6357dd1f94554c09adcde24bc75434026eb26e7fa4554c0d6e0229cbb754340569dd502fb4554c0705d3123bc7543401f251bb4fc4554c0c4471f4ebb7543401af2199afc4554c0d0c7c6cdba754340a2009bbdfd4554c065cf543eba754340a217a4cffd4554c09be21698ba75434006369d53ff4554c00c42d4d8b97543409b8246fafe4554c0d15d6d20b875434089a18b3cff4554c0252eb6ffb7754340b368f0adfe4554c0f10cbf40b575434054ed8964fe4554c0f13ad164b575434037339f18fe4554c0cef45cf0b375434034492c29f74554c007019e59b77543408dd6ac8ef74554c01ec76a4eb9754340b1f44652f74554c00cb89d6cb975434075f002dbf74554c0be288b0cbc75434099f4f752f84554c00bc6d2d1bb754340
+      bbox:
+      - -81.0937089
+      - 38.9195538
+      - -81.0932105
+      - 38.9198369
     metadata:
       nrhp:
         ref: '100008819'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008819
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: afe327fd-8917-4062-b360-1bf56036dc6c
           version: 2
@@ -161,15 +173,32 @@ models:
           centroid:
           - -81.0921354
           - 38.9158764
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The merged main+rear-wing+light-well footprint still makes the carved light-well/rear-wing plan
+          approximate inside a near-solid polygon, and front turret/stepped-parapet detail remains token in the rear-facing
+          render, despite nine-bay sides and separated wing.
+        judgeRounds: 2
   579004a2-9ab9-484e-a7e4-5b345ad8eb1c:
     gersId: 579004a2-9ab9-484e-a7e4-5b345ad8eb1c
     nrhpRefs:
     - '82004315'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Calhoun
     countySlug: calhoun
@@ -177,23 +206,34 @@ models:
     overture:
     - gersId: 579004a2-9ab9-484e-a7e4-5b345ad8eb1c
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 82004315/candidate.gltf
+    modelPath: models/west-virginia/calhoun/82004315/candidate.gltf
+    bytes: 150542
+    sha256: cc3c70057ba3c3f4d6f733d12155736f81e2479bc0f3b1dbf8b7a22a85aa9e2f
     web:
     - ref: '82004315'
       name: Alberts Chapel
       city: Sand Ridge
       county: Calhoun
       address: U.S. 119/33
-      lon: -81.06133302199999
-      lat: 38.80624510600006
+      lon: -81.0613258875
+      lat: 38.806120525
       gers: 579004a2-9ab9-484e-a7e4-5b345ad8eb1c
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.4
+      total: 9.8
+    anchor:
+      lon: -81.0613258875
+      lat: 38.806120525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000630333f0ed4354c0061d63dd2e674340a4518193ed4354c0d7fa22a12d6743401c9f24b8ec4354c00dfa77222d67434093ecc7dceb4354c054782ba62d674340ffd0cc93eb4354c029c5330d2f67434046216ef3eb4354c0ace5ce4c3067434016b13ed4ec4354c0db21b4d430674340cee737a7ed4354c0a6b2cd3230674340630333f0ed4354c0061d63dd2e674340
+      bbox:
+      - -81.0613976
+      - 38.8060649
+      - -81.0612535
+      - 38.8061777
     metadata:
       nrhp:
         ref: '82004315'
@@ -217,7 +257,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004315
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 579004a2-9ab9-484e-a7e4-5b345ad8eb1c
           version: 1
@@ -298,4 +338,21 @@ models:
           centroid:
           - -81.0625273
           - 38.8033809
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Roof and belfry still read heavier/larger against Photo 1's taller walls and diminutive louvred
+          belfry, and the seventh window placement beside the entrance is inferred, though window count/form, louvres and
+          board-and-batten are fixed.
+        judgeRounds: 2

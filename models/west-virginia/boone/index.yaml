@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 38.165359
 counts:
   entries: 4
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 2
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-00000292:
     gersId: null
@@ -80,34 +80,46 @@ models:
     gersId: 59de5a41-9462-41d4-82ae-f261f84e90d9
     nrhpRefs:
     - 07000779
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 07000779
     county: Boone
     countySlug: boone
     alsoInCounties: []
     overture:
     - gersId: 59de5a41-9462-41d4-82ae-f261f84e90d9
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 07000779/candidate.gltf
+    modelPath: models/west-virginia/boone/07000779/candidate.gltf
+    bytes: 245910
+    sha256: 4e5a9d02f120a7598f2ed8be4c8d8e0d12dab08697fe0a4a9340b2379a2ea8d1
     web:
     - ref: 07000779
       name: Madison National Bank
       city: Madison
       county: Boone
       address: 375 Main St.
-      lon: -81.82265275899994
-      lat: 38.06401345000006
+      lon: -81.82239986666666
+      lat: 38.0641589
       gers: 59de5a41-9462-41d4-82ae-f261f84e90d9
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 12.2
+    anchor:
+      lon: -81.82239986666666
+      lat: 38.0641589
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ac55bb26a47454c0dca62ecf39084340941051f1a47454c00d1d9661370843402a21b30ea27454c00f0f61fc340843409b38b9dfa17454c0bbc84e893508434084132c69a07454c009241752340843409c86a8c29f7454c038fe9f1e36084340ac55bb26a47454c0dca62ecf39084340
+      bbox:
+      - -81.8225673
+      - 38.0640967
+      - -81.822251
+      - 38.0642642
     metadata:
       nrhp:
         ref: 07000779
@@ -131,7 +143,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000779
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 59de5a41-9462-41d4-82ae-f261f84e90d9
           version: 1
@@ -213,7 +225,24 @@ models:
           centroid:
           - -81.820545
           - 38.0600905
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Beaux Arts ornament (Corinthian capitals, acanthus/cross rows, floral panels) remains token blocks
+          and the documented roof skylights are absent, though facade/alley orientation, arch subdivision and limestone-over-brick
+          contrast are fixed.
+        judgeRounds: 2
   unmatched-13000955:
     gersId: null
     nrhpRefs:
@@ -341,10 +370,10 @@ models:
     gersId: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
     nrhpRefs:
     - '81000596'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Boone
     countySlug: boone
@@ -352,23 +381,34 @@ models:
     overture:
     - gersId: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 81000596/candidate.gltf
+    modelPath: models/west-virginia/boone/81000596/candidate.gltf
+    bytes: 759554
+    sha256: 1f0e991d162dc8ee41f4afab2b8c8c09c0c07eff7cc7d5d21c17f7fda05be49d
     web:
     - ref: '81000596'
       name: Boone County Courthouse
       city: Madison
       county: Boone
       address: State St.
-      lon: -81.81880538199994
-      lat: 38.06656389300008
+      lon: -81.819097978125
+      lat: 38.066510665625
       gers: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.6
+      total: 19.0
+    anchor:
+      lon: -81.819097978125
+      lat: 38.066510665625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000021000000699b2cff6b7454c07ebd67c98808434052b5824b6c7454c007a1720289084340998f5a176d7454c0ebef5b6386084340879796476d7454c0eb1d6e8786084340042ca85e6d7454c02c83c53c860843402d7aa7026e7454c0a38515b886084340216d2ddd6e7454c0ce6c57e883084340ebfd463b6e7454c081e9b46e8308434074b33f506e7454c040cc14298308434098d1d9136e7454c046a3f1fa8208434080ba81026f7454c0182bc5e97f0843400fbd207d6e7454c0545d1b857f084340f7d676c96e7454c0135a208b7e084340c2acab5d6e7454c0aec2c1397e0843402d32f0926e7454c02b5a6f8a7d084340da22c4f06c7454c026b7dc4f7c084340c8a0c9b46c7454c0f013ac167d0843402808c3256c7454c0f08975aa7c084340e7ea22e06b7454c03d974e907d084340936291706b7454c019c16b3c7d084340821145926a7454c01254e81780084340f3e32f2d6a7454c0bff968cc7f084340b8e52329697454c0edcdb9258308434059390f82697454c0dbecfe67830843401e6915a2687454c07a7c314a86084340a74c20db687454c020a7f974860843403c99c981687454c09d94939a87084340835c983b697454c0b48eaa2688084340b8b71105697454c01fb52eda880843406a42a4f06a7454c084bc1e4c8a084340ab483b246b7454c07ed1d4a1890843404cca38a16b7454c09ca2c8ff89084340699b2cff6b7454c07ebd67c988084340
+      bbox:
+      - -81.8192755
+      - 38.0662937
+      - -81.8188786
+      - 38.0667205
     metadata:
       nrhp:
         ref: '81000596'
@@ -392,7 +432,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000596
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 5ca678da-b856-4c1d-bc1f-19a1c793f2f1
           version: 1
@@ -476,4 +516,21 @@ models:
           centroid:
           - -81.8201664
           - 38.0626317
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: The gilded belvedere dome still reads as a pointed stepped cone and the flat roof as a heavy grey
+          plane against Photo 1's rounded bell dome, though the west truncation, open arched drum, doors, capitals and attic
+          windows are fixed.
+        judgeRounds: 2

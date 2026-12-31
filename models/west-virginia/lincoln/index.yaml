@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 38.286384
 counts:
   entries: 2
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   611f26c8-c3ad-4ed4-b062-89b43f4972e1:
     gersId: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
     nrhpRefs:
     - '15000842'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Lincoln
     countySlug: lincoln
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 15000842/candidate.gltf
+    modelPath: models/west-virginia/lincoln/15000842/candidate.gltf
+    bytes: 213477
+    sha256: 456d782f1dad15d4e78b80e4e3a2fead5a81699c0967870f8e115fce8329b6d6
     web:
     - ref: '15000842'
       name: Lincoln National Bank
       city: Hamlin
       county: Lincoln
       address: 219 Main St.
-      lon: -82.10628151199995
-      lat: 38.27638389600003
+      lon: -82.10626886
+      lat: 38.27641664
       gers: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 11.4
+    anchor:
+      lon: -82.10626886
+      lat: 38.27641664
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ea526d81ce8654c0cd7ffe31632343401f662fdbce8654c0d51a947a60234340f1f09e03cb8654c0f9f6ae415f234340bcdddca9ca8654c0861bf0f961234340ea526d81ce8654c0cd7ffe3163234340
+      bbox:
+      - -82.1063755
+      - 38.2763445
+      - -82.1061196
+      - 38.2764647
     metadata:
       nrhp:
         ref: '15000842'
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000842
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
           version: 2
@@ -156,7 +167,23 @@ models:
           centroid:
           - -82.1037237
           - 38.2732434
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: East/north opening trim is missing the documented heavy jack arches, keystones and lintels, and
+          the north side door collides with the first north bay window.
+        judgeRounds: 1
   unmatched-80004029:
     gersId: null
     nrhpRefs:

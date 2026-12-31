@@ -13,8 +13,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 5
   finished: 0
-  held: 0
-  queued: 1
+  held: 1
+  queued: 0
   unmatched: 4
   publishableRefs: 0
 models:
@@ -22,34 +22,46 @@ models:
     gersId: 82115da3-5971-46d7-b660-7425562aed87
     nrhpRefs:
     - '00000775'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '00000775'
     county: Putnam
     countySlug: putnam
     alsoInCounties: []
     overture:
     - gersId: 82115da3-5971-46d7-b660-7425562aed87
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 00000775/candidate.gltf
+    modelPath: models/west-virginia/putnam/00000775/candidate.gltf
+    bytes: 782440
+    sha256: 57dad8887328d592df12e7b34b7e9050d49015d058f8e5efa70b5ad81644f03a
     web:
     - ref: '00000775'
       name: Putnam County Courthouse
       city: Winfield
       county: Putnam
       address: 3389 Winfield Rd.
-      lon: -81.89194871399997
-      lat: 38.53376181400006
+      lon: -81.89204151470588
+      lat: 38.533569402941175
       gers: 82115da3-5971-46d7-b660-7425562aed87
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 15.0
+    anchor:
+      lon: -81.89204151470588
+      lat: 38.533569402941175
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000023000000b4a5587f157954c05d9088844a4443406ec0e787117954c0603b18b14f444340fd1eab4a117954c0bab42b3e4f444340bd1e4c8a0f7954c0f450db86514443402cfccf50127954c0c877cebb564443406dfc2e11147954c08ddb1e7354444340ccd655dc137954c05ecd4b0f54444340598231c7177954c0fb1983f34e444340b2e19f08187954c0c0e72c584f444340f32c5272187954c096687f564f4443401d0824bc187954c031a30ee14e44434088484dbb187954c0a835cd3b4e4443402f00e88b187954c0141ad2f24d44434070a422041a7954c0f74e16084c444340e76157491a7954c0cd599f724c44434028ad09b31a7954c0a3daf1704c4443405188dbfc1a7954c03e1581fb4b444340bdc804fc1a7954c0b6a73f564b44434034cef0b01a7954c07a617ce24a444340f3823e471a7954c00f2153e34a444340db125e271a7954c086c77e164b444340717c4853187954c0cf3d35a847444340e2067c7e187954c0b89f4264474443404d47a57d187954c02f3201bf46444340faec2532187954c0f4eb3d4b46444340b8a173c8177954c01e6beb4c464443408fc6a17e177954c082305cc2464443402486787f177954c00b9e9d674744434089efc4ac177954c04cbb3dad4744434089230f44167954c07590d783494443402abfb10c167954c0bdfa1d2f49444340e973ffa2157954c052baf42f49444340f538c258157954c04b3f3ca6494443408af89859157954c03feda64a4a444340b4a5587f157954c05d9088844a444340
+      bbox:
+      - -81.8922722
+      - 38.5333952
+      - -81.8915735
+      - 38.5338969
     metadata:
       nrhp:
         ref: '00000775'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000775
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 82115da3-5971-46d7-b660-7425562aed87
           version: 2
@@ -162,7 +174,23 @@ models:
           centroid:
           - -81.8917604
           - 38.5330999
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Three additions still dominate as a long uniform bar and the Romanesque front (portico, paired
+          arch, clock) is not readable in the stage-5 render; tower openings are token pale slits.
+        judgeRounds: 2
   unmatched-07000783:
     gersId: null
     nrhpRefs:

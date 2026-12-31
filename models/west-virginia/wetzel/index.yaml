@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.682413
 counts:
   entries: 4
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-81000609:
     gersId: null
@@ -408,10 +408,10 @@ models:
     gersId: 9965f2ef-b644-4a98-ac25-dcbb43d15cce
     nrhpRefs:
     - '97000787'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wetzel
     countySlug: wetzel
@@ -419,23 +419,34 @@ models:
     overture:
     - gersId: 9965f2ef-b644-4a98-ac25-dcbb43d15cce
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 97000787/candidate.gltf
+    modelPath: models/west-virginia/wetzel/97000787/candidate.gltf
+    bytes: 386168
+    sha256: e562a343b5160495eeee6932e78816e377b485a0161dc9c4b3d91605e69f6355
     web:
     - ref: '97000787'
       name: War Memorial Building
       city: New Martinsville
       county: Wetzel
       address: 501 N. Main St.
-      lon: -80.86439430199994
-      lat: 39.64501979600004
+      lon: -80.864512675
+      lat: 39.645200599999995
       gers: 9965f2ef-b644-4a98-ac25-dcbb43d15cce
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.8
+      total: 10.4
+    anchor:
+      lon: -80.864512675
+      lat: 39.645200599999995
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000006fc273a5543754c008f2a26593d24340a13b7771513754c0681481a092d243407d2079e7503754c017efc7ed97d243407c2b1213543754c08e4d3cb198d2434005b3f803543754c00b838d4699d24340927b1574563754c01c78b5dc99d243404a84fc22573754c0f053b02193d243408d3743bb543754c008de358d92d243406fc273a5543754c008f2a26593d24340
+      bbox:
+      - -80.8646934
+      - 39.6450974
+      - -80.864313
+      - 39.6453205
     metadata:
       nrhp:
         ref: '97000787'
@@ -459,7 +470,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000787
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 9965f2ef-b644-4a98-ac25-dcbb43d15cce
           version: 2
@@ -541,4 +552,20 @@ models:
           centroid:
           - -80.8604632
           - 39.6423069
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Front detail (star muntins, brick panels, WAR MEMORIAL lettering unmodelled) remains coarse and
+          the render angle obscures the restored symmetrical facade.
+        judgeRounds: 2

@@ -12,44 +12,56 @@ boundsEnvelopePlus1km:
 - 39.296945
 counts:
   entries: 6
-  finished: 0
-  held: 0
-  queued: 3
+  finished: 1
+  held: 2
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   d35fed13-bff8-48f2-84db-fb8f45d1b1df:
     gersId: d35fed13-bff8-48f2-84db-fb8f45d1b1df
     nrhpRefs:
     - 04000916
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 04000916
     county: Ritchie
     countySlug: ritchie
     alsoInCounties: []
     overture:
     - gersId: d35fed13-bff8-48f2-84db-fb8f45d1b1df
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 04000916/candidate.gltf
+    modelPath: models/west-virginia/ritchie/04000916/candidate.gltf
+    bytes: 566225
+    sha256: e312d578af9387f60b826d166b2a05a6989c0ffe501ebc33f64ebb4d4ce0156c
     web:
     - ref: 04000916
       name: Ritchie County Courthouse
       city: Harrisville
       county: Ritchie
       address: 115 E. Main St.
-      lon: -81.05154847599994
-      lat: 39.210045826000055
+      lon: -81.051477375
+      lat: 39.2102498
       gers: d35fed13-bff8-48f2-84db-fb8f45d1b1df
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.6
+      total: 19.0
+    anchor:
+      lon: -81.051477375
+      lat: 39.2102498
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000003d68d1964e4354c0c105346cef9a43405bf4a9be4e4354c0b3147fcae79a4340265de96b4c4354c05ae322ade79a43400e1b1b704c4354c0a2c332ece69a43400a7b246f4a4354c0315008d3e69a4340637e6e684a4354c0a133c40ce89a434076db2a2d484354c0ddc13ef0e79a4340178ed607484354c032ef2719ef9a43403d68d1964e4354c0c105346cef9a4340
+      bbox:
+      - -81.0516812
+      - 39.2101692
+      - -81.0512714
+      - 39.2104316
     metadata:
       nrhp:
         ref: 04000916
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000916
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d35fed13-bff8-48f2-84db-fb8f45d1b1df
           version: 2
@@ -162,7 +174,23 @@ models:
           centroid:
           - -81.0522166
           - 39.2097498
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Lightened flat-roof slab now reads as a huge pale pitched plane dominating the render, with a
+          mismatched dark pediment and spoked-disc clocks, despite the corrected slender tower.
+        judgeRounds: 2
   unmatched-07000242:
     gersId: null
     nrhpRefs:
@@ -422,34 +450,46 @@ models:
     gersId: 06529ef2-0fb4-45b6-870e-a2117f4f678b
     nrhpRefs:
     - '78002811'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78002811'
     county: Ritchie
     countySlug: ritchie
     alsoInCounties: []
     overture:
     - gersId: 06529ef2-0fb4-45b6-870e-a2117f4f678b
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 78002811/candidate.gltf
+    modelPath: models/west-virginia/ritchie/78002811/candidate.gltf
+    bytes: 374688
+    sha256: 1ddcc0c88f4d25fc6675bc1f36a3a911e006f0864ef3ae11de011fa6ae200714
     web:
     - ref: '78002811'
       name: Old Stone House
       city: Pennsburo
       county: Ritchie
       address: 310 W. Myles Ave.
-      lon: -80.97211973299994
-      lat: 39.28484638300006
+      lon: -80.9720187125
+      lat: 39.2847454375
       gers: 06529ef2-0fb4-45b6-870e-a2117f4f678b
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 9.8
+    anchor:
+      lon: -80.9720187125
+      lat: 39.2847454375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000037120df7363e54c0a4e430f378a44340d15d6d20383e54c0a3d57f8c6fa44340dfe6e84c353e54c0620097b66ea44340bb55212f353e54c0a90881a66fa443402c280cca343e54c0bb174e886fa44340685a6265343e54c02b7f08bb72a443407478ad29353e54c04822eaf472a443408ceb2983343e54c02881cd3978a4434037120df7363e54c0a4e430f378a44340
+      bbox:
+      - -80.9721757
+      - 39.2846287
+      - -80.971948
+      - 39.2849411
     metadata:
       nrhp:
         ref: '78002811'
@@ -473,7 +513,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002811
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 06529ef2-0fb4-45b6-870e-a2117f4f678b
           version: 2
@@ -557,7 +597,23 @@ models:
           centroid:
           - -80.9716884
           - 39.284949
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 29 m frame ell still dominates the stone block and its shadow-line grid reads as scaffolding;
+          merged footprint is approximated by rectangular volumes.
+        judgeRounds: 2
   unmatched-96000986:
     gersId: null
     nrhpRefs:
@@ -684,10 +740,10 @@ models:
     gersId: 96e3de5a-e4de-423d-bb43-85b7a9291c85
     nrhpRefs:
     - '96001570'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Ritchie
     countySlug: ritchie
@@ -695,23 +751,34 @@ models:
     overture:
     - gersId: 96e3de5a-e4de-423d-bb43-85b7a9291c85
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 96001570/candidate.gltf
+    modelPath: models/west-virginia/ritchie/96001570/candidate.gltf
+    bytes: 363973
+    sha256: 154c5d54e605f85c390ee9eefb0e2c38f3ea8874fcc164abdff571e5529e28e0
     web:
     - ref: '96001570'
       name: Harrisville Grade School
       city: Harrisville
       county: Ritchie
       address: 217 W. Main St.
-      lon: -81.05392244099994
-      lat: 39.20941394000005
+      lon: -81.053909725
+      lat: 39.209495662500004
       gers: 96e3de5a-e4de-423d-bb43-85b7a9291c85
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.8
+      total: 11.6
+    anchor:
+      lon: -81.053909725
+      lat: 39.209495662500004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000c4ad275f754354c03f74417dcb9a4340c6771849714354c07a02bc60cb9a43409ce16135714354c09a1ce32fd29a43406095664e724354c0d6d86f37d29a43406cb64d4c724354c0c481ebe5d29a4340896a0025744354c07cbb80f2d29a4340e8894226744354c0f47b5171d29a434005589a4a754354c02f38de78d29a4340c4ad275f754354c03f74417dcb9a4340
+      bbox:
+      - -81.0540388
+      - 39.2093316
+      - -81.0537847
+      - 39.2095626
     metadata:
       nrhp:
         ref: '96001570'
@@ -735,7 +802,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001570
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 96e3de5a-e4de-423d-bb43-85b7a9291c85
           version: 4
@@ -816,4 +883,20 @@ models:
           centroid:
           - -81.0556025
           - 39.2054226
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Octagonal cupola undersized and pediment semicircular window/pilasters tokenised, weakening the
+          north-front identity despite correct bay counts.
+        judgeRounds: 1

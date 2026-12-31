@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.304443
 counts:
   entries: 7
-  finished: 0
+  finished: 2
   held: 0
-  queued: 3
-  unmatched: 4
-  publishableRefs: 0
+  queued: 0
+  unmatched: 5
+  publishableRefs: 2
 models:
   unmatched-05001008:
     gersId: null
@@ -202,10 +202,10 @@ models:
     gersId: 6abf9926-af06-4703-a752-de4010107312
     nrhpRefs:
     - '75001885'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
@@ -213,23 +213,34 @@ models:
     overture:
     - gersId: 6abf9926-af06-4703-a752-de4010107312
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 75001885/candidate.gltf
+    modelPath: models/west-virginia/grant/75001885/candidate.gltf
+    bytes: 208394
+    sha256: ec7778b5c77b7183287da948b8826b0f820b65a2968704658500136ba29664bf
     web:
     - ref: '75001885'
       name: Snyder, Noah, Farm
       city: Lahmansville
       county: Grant
       address: 1.5 mi. S of Lahmansville on Rte. 5
-      lon: -79.09871541599995
-      lat: 39.10996503700005
+      lon: -79.098745
+      lat: 39.10996431666667
       gers: 6abf9926-af06-4703-a752-de4010107312
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 8.2
+    anchor:
+      lon: -79.098745
+      lat: 39.10996431666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000001239d8f651c653c09795815e138e4340663d6b6d50c653c0de89fe75138e434089b7297950c653c0cba20b45158e43409a5e622c53c653c0ba371a1b158e4340f34aa31353c653c092de814b118e43408f9fd7e951c653c0c7951f5d118e43401239d8f651c653c09795815e138e4340
+      bbox:
+      - -79.0988265
+      - 39.1099028
+      - -79.0986589
+      - 39.1100241
     metadata:
       nrhp:
         ref: '75001885'
@@ -253,7 +264,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001885
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 6abf9926-af06-4703-a752-de4010107312
           version: 4
@@ -332,7 +343,23 @@ models:
           centroid:
           - -79.0979849
           - 39.1090107
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Roof intersections between the three joined units remain busy, though stepped heights and unit
+          rhythm now read.
+        judgeRounds: 2
   unmatched-75001886:
     gersId: null
     nrhpRefs:
@@ -463,11 +490,10 @@ models:
     gersId: 7e28c595-c726-4e6b-804a-32083911763d
     nrhpRefs:
     - '79003306'
-    - '86000776'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Grant
     countySlug: grant
@@ -475,33 +501,34 @@ models:
     overture:
     - gersId: 7e28c595-c726-4e6b-804a-32083911763d
       version: 3
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: see match decision
+    modelFile: 79003306/candidate.gltf
+    modelPath: models/west-virginia/grant/79003306/candidate.gltf
+    bytes: 380963
+    sha256: 8a3e8bb8b88a59d1b86a623e564bb9c5dca480687daa45dddc7e437ca2b50f61
     web:
     - ref: '79003306'
       name: Grant County Courthouse
       city: Petersburg
       county: Grant
       address: Virginia Ave.
-      lon: -79.12078806399995
-      lat: 38.99291942900004
+      lon: -79.12084389166667
+      lat: 38.99287591666667
       gers: 7e28c595-c726-4e6b-804a-32083911763d
-      eave: null
-      total: null
-    - ref: '86000776'
-      name: Hermitage Motor Inn
-      city: Petersburg
-      county: Grant
-      address: Virginia Ave.
-      lon: -79.12078806399995
-      lat: 38.99291942900004
-      gers: 7e28c595-c726-4e6b-804a-32083911763d
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 11.0
+    anchor:
+      lon: -79.12084389166667
+      lat: 38.99287591666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000071636996bac753c0cc608c48147f434065451ed2b9c753c079904369147f4340ee563b2fbac753c058ef26ae197f434000bf901fbbc753c07003e385197f43402f5a3629bbc753c05e7e4c101a7f4340343f4860bdc753c0abed81b1197f4340bdc62e51bdc753c0db5db1d0187f4340bd7e77e1bdc753c0946934b9187f4340938c9c85bdc753c0eac1ee85137f4340c313d5b6bcc753c0c07053a8137f4340d539abaabcc753c0fc4685fb127f4340d06ba285bac753c05bd9f456137f434071636996bac753c0cc608c48147f4340
+      bbox:
+      - -79.1209644
+      - 38.9927668
+      - -79.1207166
+      - 38.9929829
     metadata:
       nrhp:
         ref: '79003306'
@@ -525,7 +552,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003306
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 7e28c595-c726-4e6b-804a-32083911763d
           version: 3
@@ -583,6 +610,152 @@ models:
           centroid:
           - -79.1206117
           - 38.9926484
+        - gers: bd796aaa-c8c9-4a11-b046-13d97ee83070
+          version: 1
+          score: 10.8
+          distM: 29.2
+          areaM2: 243.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.1208581
+          - 38.9925947
+        - gers: 28ac148a-5312-4a72-855d-d7c9b6d88a6c
+          version: 2
+          score: 0.0
+          distM: 393.6
+          areaM2: 858.4
+          height: 5.194252014160156
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.1218767
+          - 38.9893688
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Hip roofs remain heavy dark slabs and jackarch/keystone detail is token, though pediment/portico
+          identity is restored.
+        judgeRounds: 2
+  unmatched-86000776:
+    gersId: null
+    nrhpRefs:
+    - '86000776'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: top footprint is Grant County Courthouse (duplicate point claim); likely Hermitage footprint 5611b1c4-714c-44d4-bd32-3c8eabdd119d
+      named, merged; needs reassignment
+    heldRefs: []
+    county: Grant
+    countySlug: grant
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86000776'
+      name: Hermitage Motor Inn
+      city: Petersburg
+      county: Grant
+      address: Virginia Ave.
+      lon: -79.12078806399995
+      lat: 38.99291942900004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86000776'
+        name: Hermitage Motor Inn
+        resourceType: building
+        address: Virginia Ave.
+        city: Petersburg
+        county: Grant
+        state: WEST VIRGINIA
+        certDate: 1986-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.12078806399995
+        - 38.99291942900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000776.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000776.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000776
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 7e28c595-c726-4e6b-804a-32083911763d
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 411.6
+          height: 5.65965461730957
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -79.120841
+          - 38.9928761
+        - gers: 0d028064-64e0-4573-9c1f-36e8a4a049f4
+          version: 1
+          score: 15.1
+          distM: 24.9
+          areaM2: 251.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.9m
+          centroid:
+          - -79.1206117
+          - 38.9926484
+        - gers: 5611b1c4-714c-44d4-bd32-3c8eabdd119d
+          version: 2
+          score: 14.4
+          distM: 49.7
+          areaM2: 801.0
+          height: 3.9705991744995117
+          name: The Hermitage Inn & Taphouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.58 'The Hermitage Inn & Taphouse'
+          centroid:
+          - -79.1201412
+          - 38.9928714
         - gers: bd796aaa-c8c9-4a11-b046-13d97ee83070
           version: 1
           score: 10.8

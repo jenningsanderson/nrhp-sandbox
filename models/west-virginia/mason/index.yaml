@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.03479
 counts:
   entries: 14
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 13
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-00000251:
     gersId: null
@@ -195,10 +195,10 @@ models:
     gersId: aa9eeb3c-7dc7-488e-9fb2-eb23a1bc08c9
     nrhpRefs:
     - '100012516'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Mason
     countySlug: mason
@@ -206,23 +206,34 @@ models:
     overture:
     - gersId: aa9eeb3c-7dc7-488e-9fb2-eb23a1bc08c9
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100012516/candidate.gltf
+    modelPath: models/west-virginia/mason/100012516/candidate.gltf
+    bytes: 967979
+    sha256: ed9cf8f4a0d2ff57e43b2af52b467c052d9404cab1cff4ce8dc87c1ece9f8344
     web:
     - ref: '100012516'
       name: Wilson Mail Pouch Barn
       city: Leon
       county: Mason
       address: 12621 Charleston Road
-      lon: -82.01316699999995
-      lat: 38.785672000000034
+      lon: -82.013214475
+      lat: 38.78570875
       gers: aa9eeb3c-7dc7-488e-9fb2-eb23a1bc08c9
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.5
+      total: 9.6
+    anchor:
+      lon: -82.013214475
+      lat: 38.78570875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000de7751fdb8054c01aa54bff926443408c738a44d78054c0ff6f36678e64434093c3cce3d58054c03fc91d369164434049d74cbed98054c05afe32ce956443400de7751fdb8054c01aa54bff92644340
+      bbox:
+      - -82.0133742
+      - 38.7855958
+      - -82.0130548
+      - 38.7858217
     metadata:
       nrhp:
         ref: '100012516'
@@ -246,7 +257,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012516
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: aa9eeb3c-7dc7-488e-9fb2-eb23a1bc08c9
           version: 4
@@ -327,7 +338,23 @@ models:
           centroid:
           - -82.0125976
           - 38.7857276
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: The gambrel still reads as a faceted barrel with drooping eave points over the gables rather than
+          the documented two-slope profile in wilson-17/18/20, and the sign lettering is blocky with CHEW clipped at the top.
+        judgeRounds: 2
   unmatched-70000656:
     gersId: null
     nrhpRefs:

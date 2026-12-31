@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 37.690053
 counts:
   entries: 8
-  finished: 0
-  held: 0
-  queued: 2
-  unmatched: 6
-  publishableRefs: 0
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 5
+  publishableRefs: 1
 models:
   2e69bf91-32af-4209-bc5c-8dddcb4a6f18:
     gersId: 2e69bf91-32af-4209-bc5c-8dddcb4a6f18
     nrhpRefs:
     - 02000899
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Mingo
     countySlug: mingo
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: 2e69bf91-32af-4209-bc5c-8dddcb4a6f18
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 02000899/candidate.gltf
+    modelPath: models/west-virginia/mingo/02000899/candidate.gltf
+    bytes: 305548
+    sha256: fcda93e14813bb52040fe749a6600819331cbb9ffe7d3ed5184d2fa0806abf86
     web:
     - ref: 02000899
       name: Smith, Elven C., House
       city: Williamson
       county: Mingo
       address: 210 Little Oak St.
-      lon: -82.27730013399997
-      lat: 37.67702729400003
+      lon: -82.2772419875
+      lat: 37.6769556625
       gers: 2e69bf91-32af-4209-bc5c-8dddcb4a6f18
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.9
+      total: 9.15
+    anchor:
+      lon: -82.2772419875
+      lat: 37.6769556625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000271829efbe9154c07592ad2ea7d6424045454195bf9154c075da649ea6d64240bc08ae4dbe9154c012f351eba2d64240ff733d76bc9154c03567d883a4d642405e031198bd9154c02d848bcba7d64240c8128c39be9154c0168a743fa7d64240d48f977fbe9154c033e59e09a8d64240d447e00fbf9154c09263a18ca7d64240271829efbe9154c07592ad2ea7d64240
+      bbox:
+      - -82.2773183
+      - 37.6768469
+      - -82.2771278
+      - 37.6770031
     metadata:
       nrhp:
         ref: 02000899
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000899
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 2e69bf91-32af-4209-bc5c-8dddcb4a6f18
           version: 2
@@ -161,7 +172,23 @@ models:
           centroid:
           - -82.2775465
           - 37.6771522
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: The still-heavy hip with a boxy white rear shed dormer reads coarser than Photo 09's lower hip
+          and low clapboard shed dormer, and the projecting wings sit beyond the footprint trace with an unverified anchor.
+        judgeRounds: 2
   unmatched-06001045:
     gersId: null
     nrhpRefs:
@@ -487,36 +514,50 @@ models:
           - -82.0915855
           - 37.631825
       review: null
-  unmatched-80004297:
-    gersId: null
+  6d342b2b-8fa7-48b8-beaf-9b9079752df8:
+    gersId: 6d342b2b-8fa7-48b8-beaf-9b9079752df8
     nrhpRefs:
     - '80004297'
-    status: unmatched
+    status: held
     publishable: false
-    held: false
-    heldReason: 'no defensible footprint: nearest candidate 6.5m score 33.5'
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80004297'
     county: Mingo
     countySlug: mingo
     alsoInCounties: []
-    overture: null
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    overture:
+    - gersId: 6d342b2b-8fa7-48b8-beaf-9b9079752df8
+      version: 1
+    footprintProblem: merged
+    modelFile: 80004297/candidate.gltf
+    modelPath: models/west-virginia/mingo/80004297/candidate.gltf
+    bytes: 208483
+    sha256: ed4b31093e874523813fb69fbfcee83b3d447c3b712680b1a77dd89514c28bf5
     web:
     - ref: '80004297'
       name: Coal House
       city: Williamson
       county: Mingo
       address: 2nd Ave. and Court St.
-      lon: -82.27777021999998
-      lat: 37.672038083000075
-      gers: null
-      eave: null
-      total: null
-    anchor: null
+      lon: -82.27798042500001
+      lat: 37.671953775
+      gers: 6d342b2b-8fa7-48b8-beaf-9b9079752df8
+      eave: 5.5
+      total: 5.9
+    anchor:
+      lon: -82.27798042500001
+      lat: 37.671953775
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004c59e1f1c89154c067f4fe9a07d64240855feae7cd9154c034d93f4f03d64240687d25ebcb9154c049b8358efdd542406517b1f4c69154c01193cbda01d642404c59e1f1c89154c067f4fe9a07d64240
+      bbox:
+      - -82.2781925
+      - 37.6718004
+      - -82.2777683
+      - 37.6721071
     metadata:
       nrhp:
         ref: '80004297'
@@ -540,8 +581,22 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004297
       match:
         overtureRelease: 2026-12-16.0
-        identity: unmatched tier B
-        chosen: null
+        identity: see README match decision
+        chosen:
+          gers: 6d342b2b-8fa7-48b8-beaf-9b9079752df8
+          version: 1
+          score: 33.5
+          distM: 6.5
+          areaM2: 672.8
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 6.5m
+          centroid: &id006
+          - -82.2779804
+          - 37.6719538
         topCandidates:
         - gers: 6d342b2b-8fa7-48b8-beaf-9b9079752df8
           version: 1
@@ -550,13 +605,9 @@ models:
           areaM2: 672.8
           height: null
           name: null
-          sources:
-          - OpenStreetMap
-          evidence:
-          - dist 6.5m
-          centroid:
-          - -82.2779804
-          - 37.6719538
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
         - gers: 71c14d65-1c10-4fa0-8865-a5d53a53023f
           version: 1
           score: 28.3
@@ -613,7 +664,23 @@ models:
           centroid:
           - -82.2776129
           - 37.6722726
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 1.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged/oversize footprint — the 676.1 m2 GERS polygon is ~4.5x the Coal House and merges the courthouse-square
+          block, so the model cannot be rooted in a defensible footprint or anchor despite the fixed portal/windows.
+        judgeRounds: 2
   unmatched-90001989:
     gersId: null
     nrhpRefs:
@@ -798,34 +865,46 @@ models:
     gersId: b0bdaf20-e25e-4ca7-aeef-2e155dff885b
     nrhpRefs:
     - '97000265'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97000265'
     county: Mingo
     countySlug: mingo
     alsoInCounties: []
     overture:
     - gersId: b0bdaf20-e25e-4ca7-aeef-2e155dff885b
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 97000265/candidate.gltf
+    modelPath: models/west-virginia/mingo/97000265/candidate.gltf
+    bytes: 1054930
+    sha256: 4316f7d0c4a7861476fe5db11f21c77f30ce8fa93bd1c686dd096fe25a824bb0
     web:
     - ref: '97000265'
       name: Mountaineer Hotel
       city: Williamson
       county: Mingo
       address: 31 E. 2nd Ave.
-      lon: -82.27824920199998
-      lat: 37.67352000600005
+      lon: -82.27810672
+      lat: 37.67360412000001
       gers: b0bdaf20-e25e-4ca7-aeef-2e155dff885b
-      eave: null
-      total: null
-    anchor: null
+      eave: 16.4
+      total: 16.7
+    anchor:
+      lon: -82.27810672
+      lat: 37.67360412000001
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000600000016e75e16c99154c0f54a598638d642401bb80375ca9154c070d05e7d3cd64240fc1fbb66cd9154c01e96bcf039d642407838cb76cf9154c043ba8e2738d64240a807bb17ce9154c0c834893034d6424016e75e16c99154c0f54a598638d64240
+      bbox:
+      - -82.2782876
+      - 37.6734677
+      - -82.2778984
+      - 37.673721
     metadata:
       nrhp:
         ref: '97000265'
@@ -849,7 +928,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000265
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: b0bdaf20-e25e-4ca7-aeef-2e155dff885b
           version: 2
@@ -858,12 +937,12 @@ models:
           areaM2: 467.9
           height: 7.006909370422363
           name: null
-          sources: &id004
+          sources: &id007
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id005
+          evidence: &id008
           - dist 0.8m
-          centroid: &id006
+          centroid: &id009
           - -82.278093
           - 37.6735943
         topCandidates:
@@ -874,9 +953,9 @@ models:
           areaM2: 467.9
           height: 7.006909370422363
           name: null
-          sources: *id004
-          evidence: *id005
-          centroid: *id006
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
         - gers: ceafb1b4-aecf-4f93-9acd-742ae2549b10
           version: 1
           score: 37.1
@@ -933,4 +1012,20 @@ models:
           centroid:
           - -82.2782656
           - 37.6736751
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Half-plan slab — the model is ~15.3 m deep against the documented square five-story hotel, so
+          the second near-equal street facade at full length, true rear elevation and corner massing are missing.
+        judgeRounds: 2

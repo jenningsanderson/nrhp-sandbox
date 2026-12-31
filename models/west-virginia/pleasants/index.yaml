@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 39.399094
 counts:
   entries: 2
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   c12f7000-62d1-412b-b6ca-3991369df6cf:
     gersId: c12f7000-62d1-412b-b6ca-3991369df6cf
     nrhpRefs:
     - 04000917
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Pleasants
     countySlug: pleasants
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: c12f7000-62d1-412b-b6ca-3991369df6cf
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 04000917/candidate.gltf
+    modelPath: models/west-virginia/pleasants/04000917/candidate.gltf
+    bytes: 279939
+    sha256: d48cde31541c159734ab481b4009c91045c126d52e76388ffb39593177737472
     web:
     - ref: 04000917
       name: Pleasants County Courthouse
       city: St. Marys
       county: Pleasants
       address: 301 Court Ln.
-      lon: -81.20443765899995
-      lat: 39.38874246900008
+      lon: -81.20444284999999
+      lat: 39.3887752
       gers: c12f7000-62d1-412b-b6ca-3991369df6cf
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 10.6
+    anchor:
+      lon: -81.20444284999999
+      lat: 39.3887752
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000dc0ab8a154d54c046b3b27dc8b14340c4d6c79e184d54c06d03d259c1b14340489341a4154d54c0abcbce47beb14340917c2590124d54c0837baf6bc5b143400dc0ab8a154d54c046b3b27dc8b14340
+      bbox:
+      - -81.2046277
+      - 39.3886194
+      - -81.204258
+      - 39.388931
     metadata:
       nrhp:
         ref: 04000917
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000917
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: c12f7000-62d1-412b-b6ca-3991369df6cf
           version: 2
@@ -160,39 +171,67 @@ models:
           centroid:
           - -81.2075979
           - 39.3859252
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The flanking basement-level entrances beside the portico are missing, so the raised-basement front
+          elevation is incomplete despite the correct main bay rhythm.
+        judgeRounds: 1
   ff6a698a-0397-47de-8fe9-6d89d50b8960:
     gersId: ff6a698a-0397-47de-8fe9-6d89d50b8960
     nrhpRefs:
     - '80004037'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80004037'
     county: Pleasants
     countySlug: pleasants
     alsoInCounties: []
     overture:
     - gersId: ff6a698a-0397-47de-8fe9-6d89d50b8960
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: documented
+    modelFile: 80004037/candidate.gltf
+    modelPath: models/west-virginia/pleasants/80004037/candidate.gltf
+    bytes: 358203
+    sha256: 35a8caf06572e1b50c0cbde5de5656cd9e3aefaaee40bd4cb5a37888991a0987
     web:
     - ref: '80004037'
       name: Cain House
       city: St. Marys
       county: Pleasants
       address: Creel St. and Riverside Dr.
-      lon: -81.20954804899998
-      lat: 39.38909374900004
+      lon: -81.20952919999999
+      lat: 39.38903042
       gers: ff6a698a-0397-47de-8fe9-6d89d50b8960
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -81.20952919999999
+      lat: 39.38903042
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000350708e6684d54c099d9e731cab14340aecd10d8664d54c0cf543ebac7b14340d236fe44654d54c09ec431dccab143405f419ab1684d54c043f7f6f8ceb1434083458f29694d54c0256eba0aceb14340118aada0694d54c090662c9aceb143401da8f8646a4d54c038691a14cdb143408e63daed694d54c0cd70a884ccb143409ac640e86a4d54c0e0298991cab1434094f59b89694d54c0047c6decc8b14340350708e6684d54c099d9e731cab14340
+      bbox:
+      - -81.2096501
+      - 39.3889077
+      - -81.209306
+      - 39.3891288
     metadata:
       nrhp:
         ref: '80004037'
@@ -216,7 +255,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004037
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: ff6a698a-0397-47de-8fe9-6d89d50b8960
           version: 4
@@ -296,4 +335,21 @@ models:
           centroid:
           - -81.2124993
           - 39.3852906
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: The cross-gabled dark roof and cream-enclosed read of the rear two-tier porch dominate the SE/rear
+          render against Photo 1's shallow gable, and the documented SE service entrance is missing (commented out), despite
+          the corrected eight-bay front and paired river doors.
+        judgeRounds: 2
