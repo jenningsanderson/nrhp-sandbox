@@ -7,7 +7,7 @@ city: Doon
 address: 2382 Harrison Ave.
 gers_id: e371871d-dd95-4685-b21f-d5de946def5a
 status: held
-held_reason: "Stage-5 fix held pending independent re-judge. Prior: Demolished: barn razed September 2009, no round footprint in Overture; assigned rectangle is a neighbouring shed. Historic model only, leave off map. Roof too shallow/disc-like and cupola oversized vs photo."
+held_reason: "Independent stage-5 re-judge HELD: demolished (razed Sep 2009), no round footprint; historic model only, recommend leaveOffMap. Two-pitch gambrel/cupola improved but roof still broad disc-like."
 footprint_problem: demolished
 lon: -96.15623025
 lat: 43.302999
@@ -19,13 +19,13 @@ materials:
   nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000737
 quality:
   verdict: HELD
-  score: 2.60
-  mean: 2.60
-  scores: {massing_roof: 3.0, openings_bays: 3.0, features: 2.5, materials_color: 3.5, footprint_fit: 1.0}
+  score: 2.80
+  mean: 2.80
+  scores: {massing_roof: 3.5, openings_bays: 3.0, features: 3.0, materials_color: 3.5, footprint_fit: 1.0}
   footprint_fit: 1.0
   footprint_problem: demolished
-  held_reason: "Stage-5 fix held pending independent re-judge. Prior: Demolished: barn razed September 2009, no round footprint in Overture; assigned rectangle is a neighbouring shed. Historic model only, leave off map. Roof too shallow/disc-like and cupola oversized vs photo."
-  review_status: "independent judge redo (did not sculpt), 2026-12-31 Iowa W3-1; agent 887d7ed0-4dfa-4fe8-ac7f-5b242c1c259e; stage-5 fix 2026-12-31 held pending independent re-judge"
+  held_reason: "Independent stage-5 re-judge HELD: demolished (razed Sep 2009), no round footprint; historic model only, recommend leaveOffMap. Two-pitch gambrel/cupola improved but roof still broad disc-like."
+  review_status: "independent stage-5 re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held"
   note: ship everything, quality noted; iterate up to 10 while improving
 sculpt: sculpt.py
 anchor:
@@ -77,3 +77,9 @@ Wall [0.92, 0.9, 0.84, 1], roof [0.42, 0.38, 0.34, 1], accent [0.2, 0.24, 0.28, 
 ## Gaps
 
 Exact barn centre unverified (demolished); door azimuth from photos regularised to south.
+
+## Independent Re-Judge — stage 5
+
+Independent re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held. Candidate verified identical to `rounds/stage-5.gltf` by SHA-256; `render.png` newer than candidate/stage-5 (fresh, stage-5 labelled), no rebuild needed. Evidence: README + NPS cache text/photos (cache-first, never Overpass). Scores: massing/roof 3.5, openings/bays 3.0, features 3.0, materials/color 3.5, footprint fit 1.0; mean 2.80. Pass bar mean>=3.5, none<3, fit>=3: **HELD**. footprint_problem: demolished. publishable: false.
+
+Render: true-round white drum, small square windows, sliding+hay doors and smaller louvered cupola now read; two gambrel pitches visible but roof remains very broad/flat-disc in silhouette vs nomination photo. Regression check: openings regular, no over-complication. Footprint gate is dispositive: assigned rectangle is a neighbouring shed, barn razed 2009, so fit 1.0 regardless of historic form. Recommend leaveOffMap / demolished record; do not publish on map.

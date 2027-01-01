@@ -10,10 +10,10 @@ boundsEnvelopePlus1km:
 - -94.303804
 - 41.511809
 counts:
-  entries: 9
+  entries: 8
   finished: 0
-  held: 0
-  queued: 7
+  held: 5
+  queued: 0
   unmatched: 3
   publishableRefs: 0
 models:
@@ -21,34 +21,43 @@ models:
     gersId: 3ee979b3-096b-4a39-8d4e-455b6d35686c
     nrhpRefs:
     - '100011921'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 3ee979b3-096b-4a39-8d4e-455b6d35686c score 21.2 dist 18.8m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'HELD independent re-judge stage-5 mean 2.7: NPS nomination absent from cache/not digitized, form/sign/canopy
+      inferred, match unsure-match; broad storefront not legible in render (sparse windows visible)'
+    heldRefs:
+    - '100011921'
     county: Adair
     countySlug: adair
     alsoInCounties: []
     overture:
     - gersId: 3ee979b3-096b-4a39-8d4e-455b6d35686c
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 264620
+    sha256: b10c2550c7864228d7b8415b3fcb5069404e10ab66e4cb5f447be1f47b5df04f
     web:
     - ref: '100011921'
       name: Tastee-Freez Drive In and Dairy Store
       city: Greenfield
       county: Adair
       address: 610 SE Kent Street
-      lon: -94.45225299999998
-      lat: 41.30306800000005
+      lon: -94.4522727
+      lat: 41.3028436
       gers: 3ee979b3-096b-4a39-8d4e-455b6d35686c
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.5
+      total: 5.4
+    anchor:
+      lon: -94.4522727
+      lat: 41.3028436
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000ccf2d0d2f09c57c0e283e85ac5a64440ef63bb31f39c57c0d7790a6fc5a6444007bd923ff39c57c0a94995cdc1a64440e44ba8e0f09c57c0b55373b9c1a64440ccf2d0d2f09c57c0e283e85ac5a64440
     metadata:
       nrhp:
         ref: '100011921'
@@ -74,6 +83,20 @@ models:
           name: null
           evidence:
           - dist 18.8m
+        - gers: 54383329-9d09-40df-8381-078e31de2613
+          version: 4
+          score: 0.0
+          distM: 272.0
+          areaM2: 277.3
+          name: null
+          evidence: []
+        - gers: ac0a9b59-1e57-4834-b32f-260301231fbd
+          version: 2
+          score: 0.0
+          distM: 256.6
+          areaM2: 2304.3
+          name: null
+          evidence: []
         - gers: e71ced02-a29c-40c0-9866-a5568fca8857
           version: 4
           score: 0.0
@@ -88,53 +111,96 @@ models:
           areaM2: 320.0
           name: null
           evidence: []
-        - gers: 49d1dd6d-f6d9-4865-9ecd-a6bb2083dc05
-          version: 4
-          score: 0.0
-          distM: 218.3
-          areaM2: 84.1
-          name: null
-          evidence: []
-        - gers: b3063e6a-0f82-42df-9a89-f3b1e2b69f16
-          version: 4
-          score: 0.0
-          distM: 216.2
-          areaM2: 33.8
-          name: null
-          evidence: []
-  267e9160-3d8f-49e2-b3f7-1862d54c1335:
-    gersId: 267e9160-3d8f-49e2-b3f7-1862d54c1335
+      footprintNote: unsure-match
+      quality:
+        verdict: HELD
+        score: 2.7
+        mean: 2.7
+        scores:
+          massing_roof: 3.0
+          openings_bays: 2.5
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: unsure-match
+        held_reason: 'HELD independent re-judge stage-5 mean 2.7: NPS nomination absent from cache/not digitized, form/sign/canopy
+          inferred, match unsure-match; broad storefront not legible in render (sparse windows visible)'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
+  c1c2e5c0-d41c-4670-88b4-3a37bb79aae0:
+    gersId: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
     nrhpRefs:
     - '10001203'
     - '11000812'
-    status: queued
+    - '79000880'
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 267e9160-3d8f-49e2-b3f7-1862d54c1335 score 28.9 dist 11.1m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: '10001203: HELD independent re-judge stage-5 mean 2.7: merged block footprint too-big east portion only; rear
+      tile additions still dominate, north parabolic arch/storefront/triple window not legible in render | 11000812: HELD
+      independent re-judge (stage 5) mean 3.3, footprint fit 2.0 too-big: modelled in east portion of merged block footprint
+      c1c2e5c0 (Warren/newspaper/hotel), party-wall split estimated, wing east wall overhangs footprint''s stepped SE edge
+      by ~4.4 m; coordinator merge/split required at refinalize | 79000880: HELD independent re-judge stage-5 mean 3.0: domed
+      turret cap + populated elevations improve stage 3, but merged block footprint too-big west portion only; west pediment/awning/storefront/lunettes
+      not legible in render, dome dark vs copper (shared GERS c1c2e5c0-d41c-4670-88b4-3a37bb79aae0, three sculpted fragments
+      of one merged block footprint: Warren 79000880 west portion, newspaper 10001203, hotel 11000812 east portion, footprint
+      too-big; separate 267e9160-3d8f-49e2-b3f7-1862d54c1335 entry retired at refinalize, rejected wrong-building Greenfield
+      Oil Co.)'
+    heldRefs:
+    - '10001203'
+    - '11000812'
+    - '79000880'
     county: Adair
     countySlug: adair
     alsoInCounties: []
     overture:
-    - gersId: 267e9160-3d8f-49e2-b3f7-1862d54c1335
+    - gersId: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 562034
+    sha256: 93f047ffa8261dbcbdc97e84ea7c0e9d9a5e676c7e29c4d66b402e8603f9350c
     web:
     - ref: '10001203'
       name: Adair County Democrat--Adair County Free Press Building
       city: Greenfield
       county: Adair
       address: 108 E. Iowa St.
-      lon: -94.45262827699997
-      lat: 41.309304815000075
-      gers: 267e9160-3d8f-49e2-b3f7-1862d54c1335
-      eave: null
-      total: null
-    anchor: null
+      lon: -94.4575083
+      lat: 41.3048008
+      gers: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
+      eave: 7.8
+      total: 8.6
+    - ref: '11000812'
+      name: Hotel Greenfield
+      city: Greenfield
+      county: Adair
+      address: 110 E. Iowa St.
+      lon: -94.4575083
+      lat: 41.3048008
+      gers: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
+      eave: 11.0
+      total: 11.55
+    - ref: '79000880'
+      name: Warren Opera House Block and Hetherington Block
+      city: Greenfield
+      county: Adair
+      address: 156 Public Sq.
+      lon: -94.4575083
+      lat: 41.3048008
+      gers: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
+      eave: 9.6
+      total: 14.2
+    anchor:
+      lon: -94.4575083
+      lat: 41.3048008
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000d000000bf3d74e6439d57c06678fd9309a744406a8995d1489d57c060730e9e09a744405247c7d5489d57c045c82f7205a74440e0b3bffd4a9d57c0c245387705a744409ef243004b9d57c07039a80e03a7444081dfd0a5499d57c0b1fa230c03a74440ab5e7ea7499d57c094b99e8d01a74440ab3308bd489d57c0d67a1a8b01a7444034d2f7bf489d57c0cb06e3f1fea6444030ae02c6449d57c0fb8a7fe9fea644407e9065c1449d57c03a6865b103a74440071be8eb439d57c010e9b7af03a74440bf3d74e6439d57c06678fd9309a74440
     metadata:
       nrhp:
         ref: '10001203'
@@ -188,6 +254,23 @@ models:
           areaM2: 89.5
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.7
+        mean: 2.7
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'HELD independent re-judge stage-5 mean 2.7: merged block footprint too-big east portion only; rear tile
+          additions still dominate, north parabolic arch/storefront/triple window not legible in render'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-14000623:
     gersId: null
     nrhpRefs:
@@ -329,158 +412,86 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 55ab0b74-96d6-4788-8c4e-b9f72708873a
-          version: 1
+        - gers: 25fa8d9f-b8eb-4b6c-a9ff-683c3f5d40c4
+          version: 4
           score: 30.0
-          distM: 268.7
-          areaM2: 97.8
+          distM: 664.6
+          areaM2: 90.0
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 1b71813f-e54f-4dd1-a966-409699e4cbef
+        - gers: 6c1b6ae5-bca8-4e6c-ba45-bf991412cb48
           version: 4
           score: 30.0
-          distM: 255.1
-          areaM2: 142.7
+          distM: 461.1
+          areaM2: 313.2
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 27768ce6-ac16-4b11-ab85-30e2817b25d8
-          version: 2
+        - gers: e11f75be-a12d-448d-876a-3b3661426e60
+          version: 4
           score: 30.0
-          distM: 224.1
-          areaM2: 60.7
+          distM: 500.3
+          areaM2: 126.9
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 3505aa99-d6bb-4462-993d-ecdd4716b553
-          version: 2
+        - gers: cfe66f66-abfd-465d-b6d3-f64fc89324c4
+          version: 4
           score: 30.0
-          distM: 203.5
-          areaM2: 85.0
+          distM: 443.6
+          areaM2: 23.5
           name: null
           evidence:
           - polygon-overlap 1.00
-  c1c2e5c0-d41c-4670-88b4-3a37bb79aae0:
-    gersId: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
-    nrhpRefs:
-    - '79000880'
-    status: queued
-    publishable: false
-    held: false
-    heldReason: matched GERS c1c2e5c0-d41c-4670-88b4-3a37bb79aae0 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
-    county: Adair
-    countySlug: adair
-    alsoInCounties: []
-    overture:
-    - gersId: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
-      version: 2
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
-    web:
-    - ref: '79000880'
-      name: Warren Opera House Block and Hetherington Block
-      city: Greenfield
-      county: Adair
-      address: 156 Public Sq.
-      lon: -94.45754386699997
-      lat: 41.304738902000054
-      gers: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
-      eave: null
-      total: null
-    anchor: null
-    metadata:
-      nrhp:
-        ref: '79000880'
-        name: Warren Opera House Block and Hetherington Block
-        resourceType: building
-        address: 156 Public Sq.
-        city: Greenfield
-        county: Adair
-        state: IOWA
-        certDate: 1979-10-
-        status: Listed
-      materials:
-        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000880.pdf
-        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000880.pdf
-        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000880
-      match:
-        candidates:
-        - gers: c1c2e5c0-d41c-4670-88b4-3a37bb79aae0
-          version: 2
-          score: 90.0
-          distM: 0.0
-          areaM2: 945.9
-          name: Adair County Sheriff Department
-          evidence:
-          - point-in-footprint
-          - dist 0.0m
-        - gers: 75eb7352-74d7-4922-bc69-a22ead43aa53
-          version: 4
-          score: 22.6
-          distM: 17.4
-          areaM2: 63.2
-          name: null
-          evidence:
-          - dist 17.4m
-        - gers: ac067855-7366-4889-966b-4efa50c904cf
-          version: 4
-          score: 17.4
-          distM: 22.6
-          areaM2: 42.2
-          name: null
-          evidence:
-          - dist 22.6m
-        - gers: 3a391534-1b82-4226-9ea0-3fe1f2472730
-          version: 4
-          score: 15.7
-          distM: 24.3
-          areaM2: 72.3
-          name: null
-          evidence:
-          - dist 24.3m
-        - gers: ac84b56e-0267-4701-b13c-3d7808b3fb30
-          version: 4
-          score: 3.9
-          distM: 36.1
-          areaM2: 35.2
-          name: null
-          evidence: []
   c4def7bb-9394-46be-9f3c-08cdc658ceb8:
     gersId: c4def7bb-9394-46be-9f3c-08cdc658ceb8
     nrhpRefs:
     - '80001428'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c4def7bb-9394-46be-9f3c-08cdc658ceb8 score 15.3 dist 24.7m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Stage-5 fixes land (low polygonal bay roof with limestone cornice/foundation, platform slab removed, north
+      west-end door added, gable attic windows deleted), but south/north opening counts remain regularised against the photos
+      (four south doors plus six arched windows is a rhythm, not a recount) and the assumptive 24.7 m match leaves the bay
+      outside the ML outline.
+    heldRefs:
+    - '80001428'
     county: Adair
     countySlug: adair
     alsoInCounties: []
     overture:
     - gersId: c4def7bb-9394-46be-9f3c-08cdc658ceb8
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 179810
+    sha256: 31e0ba4b7896f294a7ba332088d858d1e93c7c0d7c52f52ad308213563c5efca
     web:
     - ref: '80001428'
       name: 'Chicago,Rock Island and Pacific Railroad: Stuart Passenger Station'
       city: Stuart
       county: Adair
       address: Front St.
-      lon: -94.31580381599997
-      lat: 41.50280862100004
+      lon: -94.31543875
+      lat: 41.5030135
       gers: c4def7bb-9394-46be-9f3c-08cdc658ceb8
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.7
+      total: 5.7
+    anchor:
+      lon: -94.31543875
+      lat: 41.5030135
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008a7780272d9457c0a9bd88b663c04440923b6c22339457c07a39ecbe63c04440923b6c22339457c0a4349bc761c044407235b22b2d9457c0d4b837bf61c044408a7780272d9457c0a9bd88b663c04440
+      bbox:
+      - -94.3156357
+      - 41.5029793
+      - -94.3152542
+      - 41.5030441
     metadata:
       nrhp:
         ref: '80001428'
@@ -506,66 +517,100 @@ models:
           name: null
           evidence:
           - dist 24.7m
-        - gers: c7a7d651-34b7-4154-b129-78023b637f98
+        - gers: dd06fc03-42c0-447e-8876-c274f789f03e
           version: 4
           score: 0.0
-          distM: 278.5
-          areaM2: 69.0
+          distM: 177.0
+          areaM2: 143.7
           name: null
           evidence: []
-        - gers: fb9ad2f8-7b34-4986-abbd-fe9f7d839c77
+        - gers: 3310f51a-88fa-40e0-a583-b0dca7074947
           version: 4
           score: 0.0
-          distM: 296.1
-          areaM2: 170.0
+          distM: 140.5
+          areaM2: 42.7
           name: null
           evidence: []
-        - gers: b112b60e-ba48-4150-9ce2-c2ae51daf42e
+        - gers: 9b79d3a0-22e5-419a-8c9d-846e5dcbc39a
           version: 4
           score: 0.0
-          distM: 290.9
-          areaM2: 77.7
+          distM: 156.7
+          areaM2: 648.1
           name: null
           evidence: []
-        - gers: 70f46914-21d0-4ef8-8096-8fa8d0fa2a37
+        - gers: 9d169920-73fd-41d3-addb-7425f64d9f16
           version: 4
           score: 0.0
-          distM: 272.1
-          areaM2: 222.9
+          distM: 236.8
+          areaM2: 1325.3
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: Stage-5 fixes land (low polygonal bay roof with limestone cornice/foundation, platform slab removed,
+          north west-end door added, gable attic windows deleted), but south/north opening counts remain regularised against
+          the photos (four south doors plus six arched windows is a rhythm, not a recount) and the assumptive 24.7 m match
+          leaves the bay outside the ML outline.
+        review_status: independent re-judge (did not sculpt), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   c1d1a6a7-7cf9-427f-9675-c9037f038302:
     gersId: c1d1a6a7-7cf9-427f-9675-c9037f038302
     nrhpRefs:
     - '81000224'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c1d1a6a7-7cf9-427f-9675-c9037f038302 score 33.7 dist 6.3m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Cross-gables, stone gablets and arched entrance/stairs replace the low hip and invented turrets, but the roof
+      is now a chaotic overlap of main/cross/corner gables, pavilions protrude beyond the straightened 35.6x25.8 m rectangle,
+      the east face reads largely blank in the render, and the central raised mass vs 'tower removed, no date' text remains
+      unresolved.
+    heldRefs:
+    - '81000224'
     county: Adair
     countySlug: adair
     alsoInCounties: []
     overture:
     - gersId: c1d1a6a7-7cf9-427f-9675-c9037f038302
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 675019
+    sha256: 5270f1cc1f87cd488978ee609ac6664f99328e34bcd7f003fd87d5866bbab8e0
     web:
     - ref: '81000224'
       name: Adair County Courthouse
       city: Greenfield
       county: Adair
       address: Iowa Ave. and 1st St.
-      lon: -94.45993223499994
-      lat: 41.30470862200008
+      lon: -94.46017653
+      lat: 41.3048731
       gers: c1d1a6a7-7cf9-427f-9675-c9037f038302
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.5
+      total: 16.2
+    anchor:
+      lon: -94.46017653
+      lat: 41.3048731
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000005e9ac706779d57c0485f52c609a744405262d7f6769d57c0949ff94102a7444044577d09709d57c0d58e876302a744401aefd819709d57c08a4ee0e709a744405e9ac706779d57c0485f52c609a74440
+      bbox:
+      - -94.4604034
+      - 41.3047564
+      - -94.4599609
+      - 41.3049965
     metadata:
       nrhp:
         ref: '81000224'
@@ -620,37 +665,72 @@ models:
           areaM2: 148.6
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: Cross-gables, stone gablets and arched entrance/stairs replace the low hip and invented turrets, but
+          the roof is now a chaotic overlap of main/cross/corner gables, pavilions protrude beyond the straightened 35.6x25.8
+          m rectangle, the east face reads largely blank in the render, and the central raised mass vs 'tower removed, no
+          date' text remains unresolved.
+        review_status: independent re-judge (did not sculpt), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   5d9c5430-b89b-4065-9f35-d14b11a76992:
     gersId: 5d9c5430-b89b-4065-9f35-d14b11a76992
     nrhpRefs:
     - '95001314'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 5d9c5430-b89b-4065-9f35-d14b11a76992 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Documented proportions now modelled (42'4x32'3 sanctuary, centred west vestibule at the full 31'4.5 peak,
+      three Gothic windows per side, ogee window over west doors, east gable blank), but the model deliberately departs from
+      the south-offset ML outline (wrong-shape, sanctuary wider than the outline) and the ogee ten-pane window/double doors
+      are generic gothic/door forms; west identity face is not visible in the render.
+    heldRefs:
+    - '95001314'
     county: Adair
     countySlug: adair
     alsoInCounties: []
     overture:
     - gersId: 5d9c5430-b89b-4065-9f35-d14b11a76992
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 75636
+    sha256: 6fc59ab50d16b23f91e9eebc37cd03ae6d65876b31397702b60b49e4415bd4ea
     web:
     - ref: '95001314'
       name: Loucks Grove Church
       city: Greenfield
       county: Adair
       address: 7 mi. N of jct. of IA 25 and IA 92, then 3 mi. E and 1.5 mi. N on unnamed co. rd.
-      lon: -94.39465020699998
-      lat: 41.42495703700007
+      lon: -94.39471007
+      lat: 41.42495063
       gers: 5d9c5430-b89b-4065-9f35-d14b11a76992
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.9
+      total: 9.55
+    anchor:
+      lon: -94.39471007
+      lat: 41.42495063
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000700000013567435439957c0f62686e464b644407eef2543449957c0f62686e464b644407eef2543449957c0c7a8216063b644409d876e51419957c0c7a8216063b644409d876e51419957c06d0f311466b6444013567435439957c06d0f311466b6444013567435439957c0f62686e464b64440
+      bbox:
+      - -94.3948059
+      - 41.4249077
+      - -94.3945999
+      - 41.4249916
     metadata:
       nrhp:
         ref: '95001314'
@@ -677,6 +757,24 @@ models:
           evidence:
           - point-in-footprint
           - dist 0.0m
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: wrong-shape
+        held_reason: Documented proportions now modelled (42'4x32'3 sanctuary, centred west vestibule at the full 31'4.5 peak,
+          three Gothic windows per side, ogee window over west doors, east gable blank), but the model deliberately departs
+          from the south-offset ML outline (wrong-shape, sanctuary wider than the outline) and the ogee ten-pane window/double
+          doors are generic gothic/door forms; west identity face is not visible in the render.
+        review_status: independent re-judge (did not sculpt), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000775:
     gersId: null
     nrhpRefs:

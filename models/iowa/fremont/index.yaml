@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 9
   finished: 0
-  held: 0
-  queued: 5
+  held: 5
+  queued: 0
   unmatched: 4
   publishableRefs: 0
 models:
@@ -21,34 +21,48 @@ models:
     gersId: e4b2c636-aedf-4ec5-87cc-315b13d2f15f
     nrhpRefs:
     - '01001542'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS e4b2c636-aedf-4ec5-87cc-315b13d2f15f score 23.4 dist 16.6m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 2.80 below pass bar (mean>=3.5, none<3, fit>=3); Stage-5 fixes land: front
+      roof pitch lowered, rear T wing separated/lowered, projecting entablature, enlarged ... see Re-judge section'
+    heldRefs:
+    - '01001542'
     county: Fremont
     countySlug: fremont
     alsoInCounties: []
     overture:
     - gersId: e4b2c636-aedf-4ec5-87cc-315b13d2f15f
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 366305
+    sha256: 6e58509cc0e16637bb66a79d0a7c021bdcf4cb3c3291985851ff3b90824dc018
     web:
     - ref: '01001542'
       name: Rector, Jason and Elizabeth Baylor, House
       city: Thurman
       county: Fremont
       address: 2174 Bluff Rd.
-      lon: -95.71013425599995
-      lat: 40.732825364000064
+      lon: -95.70997775
+      lat: 40.73266225
       gers: e4b2c636-aedf-4ec5-87cc-315b13d2f15f
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.6
+      total: 7.9
+    anchor:
+      lon: -95.70997775
+      lat: 40.73266225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000680586ac6eed57c01172deffc75d4440d844662e70ed57c0dac87553ca5d44402b6b9be271ed57c08e93c2bcc75d4440d26d895c70ed57c095b88e71c55d4440680586ac6eed57c01172deffc75d4440
+      bbox:
+      - -95.71009063720703
+      - 40.732582092285156
+      - -95.70987701416016
+      - 40.73273849487305
     metadata:
       nrhp:
         ref: '01001542'
@@ -81,6 +95,23 @@ models:
           areaM2: 80.7
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 2.8
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: wrong-shape
+        held_reason: 'independent re-judge stage-5 mean 2.80 below pass bar (mean>=3.5, none<3, fit>=3); Stage-5 fixes land:
+          front roof pitch lowered, rear T wing separated/lowered, projecting entablature, enlarged ... see Re-judge section'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-06001220:
     gersId: null
     nrhpRefs:
@@ -327,44 +358,59 @@ models:
           areaM2: 181.5
           name: null
           evidence: []
-        - gers: 00cfa89e-956e-4c2b-a885-67b7a77b36f0
+        - gers: dfad457f-7ee2-4dee-a2ff-e09b2f4bfe91
           version: 4
           score: 0.0
-          distM: 275.6
-          areaM2: 164.7
+          distM: 288.8
+          areaM2: 127.5
           name: null
           evidence: []
   987a8bf9-d154-4ce6-9f6c-f5dce79cd95a:
     gersId: 987a8bf9-d154-4ce6-9f6c-f5dce79cd95a
     nrhpRefs:
     - '75000689'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 987a8bf9-d154-4ce6-9f6c-f5dce79cd95a score 38.8 dist 1.2m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 2.80 below pass bar (mean>=3.5, none<3, fit>=3); Single shallow full-width
+      shed porch roof with openwork posts/frieze replaces the four gablets, ridge lowered,... see Re-judge section
+    heldRefs:
+    - '75000689'
     county: Fremont
     countySlug: fremont
     alsoInCounties: []
     overture:
     - gersId: 987a8bf9-d154-4ce6-9f6c-f5dce79cd95a
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 289469
+    sha256: e5fa23dba03462462cfe0b94fc2e61eaee53d57e2452ca74cfc273fea5394a03
     web:
     - ref: '75000689'
       name: Todd House
       city: Tabor
       county: Fremont
       address: Park St.
-      lon: -95.67657116399994
-      lat: 40.89943102500007
+      lon: -95.67661186
+      lat: 40.89954179
       gers: 987a8bf9-d154-4ce6-9f6c-f5dce79cd95a
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 6.7
+    anchor:
+      lon: -95.67661186
+      lat: 40.89954179
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000f000000baba63b14deb57c04e0e9f7422734440d2fc31ad4deb57c03dd7f7e1207344400f971c774aeb57c0ddcebef220734440e012807f4aeb57c04dda54dd237344404a61dee34ceb57c0ace28dcc237344401add41ec4ceb57c02e5915e1267344408b36c7b94deb57c02e5915e1267344408b36c7b94deb57c0289cdd5a2673444013d21a834eeb57c058207a522673444013d21a834eeb57c07c2aa73d25734440e333d93f4feb57c0abae433525734440fb75a73b4feb57c06bf3ffaa23734440f5b86fb54eeb57c06bf3ffaa23734440f5b86fb54eeb57c07d923b6c22734440baba63b14deb57c04e0e9f7422734440
+      bbox:
+      - -95.67671203613281
+      - 40.89944076538086
+      - -95.67640686035156
+      - 40.899627685546875
     metadata:
       nrhp:
         ref: '75000689'
@@ -419,6 +465,23 @@ models:
           areaM2: 43.3
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.8
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 2.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: independent re-judge stage-5 mean 2.80 below pass bar (mean>=3.5, none<3, fit>=3); Single shallow full-width
+          shed porch roof with openwork posts/frieze replaces the four gablets, ridge lowered,... see Re-judge section
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-76000773:
     gersId: null
     nrhpRefs:
@@ -504,33 +567,48 @@ models:
     gersId: b4a7e972-4965-47fc-bd56-2bd0fcd99d3d
     nrhpRefs:
     - '81000238'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS b4a7e972-4965-47fc-bd56-2bd0fcd99d3d score 38.2 dist 1.8m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.00 below pass bar (mean>=3.5, none<3, fit>=3); Tower now tall and narrow,
+      rising well above the hipped roof; arched entrance porch on squat granite columns w... see Re-judge section
+    heldRefs:
+    - '81000238'
     county: Fremont
     countySlug: fremont
     alsoInCounties: []
     overture:
     - gersId: b4a7e972-4965-47fc-bd56-2bd0fcd99d3d
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 670665
+    sha256: 8eb5126325e6241e0903073c86729d1b7cb14f2a0614c6794b3acb48e1589629
     web:
     - ref: '81000238'
       name: Fremont County Courthouse
       city: Sidney
       county: Fremont
       address: Clay St.
-      lon: -95.64386968299999
-      lat: 40.74589225300008
+      lon: -95.643705
+      lat: 40.74580533
       gers: b4a7e972-4965-47fc-bd56-2bd0fcd99d3d
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.4
+      total: 18.2
+    anchor:
+      lon: -95.643705
+      lat: 40.74580533
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000070000000ababda431e957c05da8fc6b795f444015e63dce34e957c05da8fc6b795f444015e63dce34e957c0425f7afb735f44400bd462f030e957c0425f7afb735f44400bd462f030e957c06abe4a3e765f44400ababda431e957c06abe4a3e765f44400ababda431e957c05da8fc6b795f4440
+      bbox:
+      - -95.64385986328125
+      - 40.745723724365234
+      - -95.64360046386719
+      - 40.74589920043945
     metadata:
       nrhp:
         ref: '81000238'
@@ -585,37 +663,69 @@ models:
           areaM2: 261.0
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 3.0
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: independent re-judge stage-5 mean 3.00 below pass bar (mean>=3.5, none<3, fit>=3); Tower now tall and
+          narrow, rising well above the hipped roof; arched entrance porch on squat granite columns w... see Re-judge section
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   a713ca13-64d0-4739-9915-7beba2609d97:
     gersId: a713ca13-64d0-4739-9915-7beba2609d97
     nrhpRefs:
     - '83000359'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS a713ca13-64d0-4739-9915-7beba2609d97 score 39.9 dist 0.1m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: "independent re-judge stage-5 mean 3.40 below pass bar (mean>=3.5, none<3, fit>=3); Largest stage-3 defect\
+      \ fixed: no visible pitched roof \u2014 hollow parapet ring with raised centre bay, recessed f... see Re-judge section"
+    heldRefs:
+    - '83000359'
     county: Fremont
     countySlug: fremont
     alsoInCounties: []
     overture:
     - gersId: a713ca13-64d0-4739-9915-7beba2609d97
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 396096
+    sha256: 63e63f360a23954d9e9f72e9d485aa0c8e15b1ab1242ccdec70d9faea8282b3f
     web:
     - ref: '83000359'
       name: Hamburg Public Library
       city: Hamburg
       county: Fremont
       address: 1301 Main St.
-      lon: -95.65749818899997
-      lat: 40.606235181000045
+      lon: -95.65741655
+      lat: 40.60630242
       gers: a713ca13-64d0-4739-9915-7beba2609d97
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.8
+      total: 6.95
+    anchor:
+      lon: -95.65741655
+      lat: 40.60630242
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000005cdf2cca11ea57c08664b7859d4d4440a9177c9a13ea57c008cd09359e4d4440552d8e6f14ea57c0f9179c1c994d444008f53e9f12ea57c00b6f206e984d44405cdf2cca11ea57c08664b7859d4d4440
+      bbox:
+      - -95.65750885009766
+      - 40.6062126159668
+      - -95.65733337402344
+      - 40.60639190673828
     metadata:
       nrhp:
         ref: '83000359'
@@ -669,37 +779,69 @@ models:
           areaM2: 51.8
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: "independent re-judge stage-5 mean 3.40 below pass bar (mean>=3.5, none<3, fit>=3); Largest stage-3 defect\
+          \ fixed: no visible pitched roof \u2014 hollow parapet ring with raised centre bay, recessed f... see Re-judge section"
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   5218e1bc-1816-422c-9665-5b20c7be3fd5:
     gersId: 5218e1bc-1816-422c-9665-5b20c7be3fd5
     nrhpRefs:
     - '83000360'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 5218e1bc-1816-422c-9665-5b20c7be3fd5 score 108.5 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.10 below pass bar (mean>=3.5, none<3, fit>=3); Tower raised/narrowed with
+      enlarged battlements and paired belfry lancets, dark tile roof now contrasts the br... see Re-judge section
+    heldRefs:
+    - '83000360'
     county: Fremont
     countySlug: fremont
     alsoInCounties: []
     overture:
     - gersId: 5218e1bc-1816-422c-9665-5b20c7be3fd5
       version: 1
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 637862
+    sha256: f1f1565437b74adf04274c3dc58dce5c99c3599c688d466ee68d247a3ab7107c
     web:
     - ref: '83000360'
       name: St. Patrick Church
       city: Imogene
       county: Fremont
       address: 3rd St.
-      lon: -95.42589116899995
-      lat: 40.88074729400006
+      lon: -95.42597482
+      lat: 40.8807252
       gers: 5218e1bc-1816-422c-9665-5b20c7be3fd5
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.0
+      total: 23.0
+    anchor:
+      lon: -95.42597482
+      lat: 40.8807252
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 1
+      footprint_wkb_hex: 0103000000010000000500000072fc506944db57c0cd0b0b49c1704440847e4ba544db57c0cda66d0db670444020d9b7ee41db57c08bb7dfebb570444044f751b241db57c08b1c7d27c170444072fc506944db57c0cd0b0b49c1704440
+      bbox:
+      - -95.42607879638672
+      - 40.880550384521484
+      - -95.42587280273438
+      - 40.88090515136719
     metadata:
       nrhp:
         ref: '83000360'
@@ -734,24 +876,41 @@ models:
           areaM2: 171.7
           name: null
           evidence: []
-        - gers: 8f4c99a5-6eab-4032-a596-0657bd32b0b8
+        - gers: f52f2dc3-f459-4093-9fb7-04141360633a
+          version: 4
+          score: 0.0
+          distM: 244.5
+          areaM2: 42.2
+          name: null
+          evidence: []
+        - gers: 1113608f-2726-43c0-9e36-54ae79ab14ff
           version: 1
           score: 0.0
-          distM: 287.5
-          areaM2: 192.7
+          distM: 272.1
+          areaM2: 57.7
           name: null
           evidence: []
-        - gers: 02661f75-6819-4ba4-aa8f-352a1143080f
+        - gers: e3bd6245-63f3-4b79-b86b-14c1e0751d3e
           version: 4
           score: 0.0
-          distM: 286.8
-          areaM2: 191.4
+          distM: 132.3
+          areaM2: 94.0
           name: null
           evidence: []
-        - gers: 930e9294-ffad-4164-8922-d2cc429b7165
-          version: 4
-          score: 0.0
-          distM: 255.8
-          areaM2: 59.3
-          name: null
-          evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: independent re-judge stage-5 mean 3.10 below pass bar (mean>=3.5, none<3, fit>=3); Tower raised/narrowed
+          with enlarged battlements and paired belfry lancets, dark tile roof now contrasts the br... see Re-judge section
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving

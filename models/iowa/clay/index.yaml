@@ -12,42 +12,57 @@ boundsEnvelopePlus1km:
 counts:
   entries: 9
   finished: 0
-  held: 0
-  queued: 5
+  held: 5
+  queued: 0
   unmatched: 4
   publishableRefs: 0
 models:
-  840e4bb8-c49b-4702-8133-53ffe2b18170:
-    gersId: 840e4bb8-c49b-4702-8133-53ffe2b18170
+  f11ad51f-3caa-4746-a643-1399966137b7:
+    gersId: f11ad51f-3caa-4746-a643-1399966137b7
     nrhpRefs:
     - '00001652'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 840e4bb8-c49b-4702-8133-53ffe2b18170 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent stage-5 re-judge HELD below bar (mean 3.10): side bank of three present but windows oversize
+      dark panels, white 4/4 sash/shutters not legible; entry door fragmented.'
+    heldRefs:
+    - '00001652'
     county: Clay
     countySlug: clay
     alsoInCounties: []
     overture:
-    - gersId: 840e4bb8-c49b-4702-8133-53ffe2b18170
+    - gersId: f11ad51f-3caa-4746-a643-1399966137b7
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 150464
+    sha256: 56caa03a6a908e34930624140873b5bcfc7c2ced9539303c784e4ec832d7a92f
     web:
     - ref: '00001652'
       name: Logan Center School No.5
       city: Dickens
       county: Clay
       address: Jct. of 420th St. and 310th Ave.
-      lon: -94.97327111299995
-      lat: 43.03951235300008
-      gers: 840e4bb8-c49b-4702-8133-53ffe2b18170
-      eave: null
-      total: null
-    anchor: null
+      lon: -94.97336637
+      lat: 43.03953625
+      gers: f11ad51f-3caa-4746-a643-1399966137b7
+      eave: 3.6
+      total: 6.4
+    anchor:
+      lon: -94.97336637
+      lat: 43.03953625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000005000000804f62c64abe57c0334c12f010854540c10aa6504cbe57c01533672211854540bb33c97e4cbe57c07675221c0e854540b0181af44abe57c0948ecde90d854540804f62c64abe57c0334c12f010854540
+      bbox:
+      - -94.97341918945312
+      - 43.039485931396484
+      - -94.97331237792969
+      - 43.039588928222656
     metadata:
       nrhp:
         ref: '00001652'
@@ -103,6 +118,23 @@ models:
           areaM2: 111.1
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 2.5
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: 'Independent stage-5 re-judge HELD below bar (mean 3.10): side bank of three present but windows oversize
+          dark panels, white 4/4 sash/shutters not legible; entry door fragmented.'
+        review_status: independent stage-5 re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-04001322:
     gersId: null
     nrhpRefs:
@@ -190,37 +222,52 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-  2e9124f1-9037-4810-a8c7-0b1b9ef91f47:
-    gersId: 2e9124f1-9037-4810-a8c7-0b1b9ef91f47
+  7f7fa961-6e41-43f8-9760-64638a7f53d8:
+    gersId: 7f7fa961-6e41-43f8-9760-64638a7f53d8
     nrhpRefs:
     - '10000002'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 2e9124f1-9037-4810-a8c7-0b1b9ef91f47 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent stage-5 re-judge HELD below bar (mean 2.80), text-only: split masses/two-tone brick present but
+      Art Deco stone auditorium centre, entrances and raised parapet not legible; merged footprint too-big.'
+    heldRefs:
+    - '10000002'
     county: Clay
     countySlug: clay
     alsoInCounties: []
     overture:
-    - gersId: 2e9124f1-9037-4810-a8c7-0b1b9ef91f47
-      version: 4
+    - gersId: 7f7fa961-6e41-43f8-9760-64638a7f53d8
+      version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 2189287
+    sha256: d11821d552210c053a8abc1c439a6dfb33752d2c57bcb15987886e957df5f0ed
     web:
     - ref: '10000002'
       name: Spencer High School and Auditorium
       city: Spencer
       county: Clay
       address: 104 E. 4th St.
-      lon: -95.14307904899994
-      lat: 43.14285581200005
-      gers: 2e9124f1-9037-4810-a8c7-0b1b9ef91f47
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.1429912
+      lat: 43.14329935
+      gers: 7f7fa961-6e41-43f8-9760-64638a7f53d8
+      eave: 12.5
+      total: 13.3
+    anchor:
+      lon: -95.1429912
+      lat: 43.14329935
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000500000067ef8cb62ac957c0eec1b52451924540e39f635122c957c0be2374e1519245406bdf92d222c957c0d007701f5e924540f02ebc372bc957c000a6b1625d92454067ef8cb62ac957c0eec1b52451924540
+      bbox:
+      - -95.14326477050781
+      - 43.14310073852539
+      - -95.14270782470703
+      - 43.143497467041016
     metadata:
       nrhp:
         ref: '10000002'
@@ -275,6 +322,23 @@ models:
           areaM2: 93.3
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.8
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Independent stage-5 re-judge HELD below bar (mean 2.80), text-only: split masses/two-tone brick present
+          but Art Deco stone auditorium centre, entrances and raised parapet not legible; merged footprint too-big.'
+        review_status: independent stage-5 re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-14000212:
     gersId: null
     nrhpRefs:
@@ -365,33 +429,48 @@ models:
     gersId: 6cca81c9-e2e8-4a80-bf25-839764bffe36
     nrhpRefs:
     - '81000229'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 6cca81c9-e2e8-4a80-bf25-839764bffe36 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent stage-5 re-judge HELD below bar (mean 3.40): dome/belfry and corner domes fixed, but corner domes
+      oversize globes and basement openings fragmented.'
+    heldRefs:
+    - '81000229'
     county: Clay
     countySlug: clay
     alsoInCounties: []
     overture:
     - gersId: 6cca81c9-e2e8-4a80-bf25-839764bffe36
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1434808
+    sha256: 566252cbe19b08b9914f1912afde5b815b766d9585983f20df33033090800772
     web:
     - ref: '81000229'
       name: Clay County Courthouse
       city: Spencer
       county: Clay
       address: W. 4th St. and 3rd Ave., W.
-      lon: -95.14809943099999
-      lat: 43.141897336000056
+      lon: -95.14826115
+      lat: 43.14178632
       gers: 6cca81c9-e2e8-4a80-bf25-839764bffe36
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 24.0
+    anchor:
+      lon: -95.14826115
+      lat: 43.14178632
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000d90b60257ac957c08b55dee929924540189ef24380c957c0a9407793299245405f364b1380c957c060ef59322292454021a4b8f479c957c0ad44ea8722924540d90b60257ac957c08b55dee929924540
+      bbox:
+      - -95.14846801757812
+      - 43.14166259765625
+      - -95.14805603027344
+      - 43.141910552978516
     metadata:
       nrhp:
         ref: '81000229'
@@ -446,38 +525,69 @@ models:
           areaM2: 138.3
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: 'Independent stage-5 re-judge HELD below bar (mean 3.40): dome/belfry and corner domes fixed, but corner
+          domes oversize globes and basement openings fragmented.'
+        review_status: independent stage-5 re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   4dd4573a-e4f1-48e7-abb7-60644440fce4:
     gersId: 4dd4573a-e4f1-48e7-abb7-60644440fce4
     nrhpRefs:
     - '84001214'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4dd4573a-e4f1-48e7-abb7-60644440fce4 score 24.0 dist 16.0m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent stage-5 re-judge HELD below bar (mean 2.90): portico/balcony present but columns clustered/thin
+      under steep pyramid-like pediment; merged oversize footprint too-big vs 69x43ft documented.'
+    heldRefs:
+    - '84001214'
     county: Clay
     countySlug: clay
     alsoInCounties: []
     overture:
     - gersId: 4dd4573a-e4f1-48e7-abb7-60644440fce4
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 566764
+    sha256: f823652c9d5adfcce8a366affc7b2f1b357358d980aaa032c6ac3412f215e781
     web:
     - ref: '84001214'
       name: Adams-Higgins House
       city: Spencer
       county: Clay
       address: 1215 N. Grand Ave.
-      lon: -95.14555962999998
-      lat: 43.150138800000036
+      lon: -95.14594275
+      lat: 43.15024269
       gers: 4dd4573a-e4f1-48e7-abb7-60644440fce4
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 12.4
+    anchor:
+      lon: -95.14594275
+      lat: 43.15024269
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000009000000d8abd91459c957c024f7cf2e3a9345403e2fcb8d58c957c077f52a323a9345402cf2eb8758c957c0847b0a25389345409f8ec70c54c957c0b42db94038934540ed87331a54c957c040a8e6cd3c934540b651f8c756c957c09fb01fbd3c934540aa3011ca56c957c004d2b47a3d93454008477f1e59c957c08d599b6b3d934540d8abd91459c957c024f7cf2e3a934540
+      bbox:
+      - -95.14606475830078
+      - 43.150150299072266
+      - -95.145751953125
+      - 43.15031433105469
     metadata:
       nrhp:
         ref: '84001214'
@@ -532,6 +642,23 @@ models:
           areaM2: 108.5
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Independent stage-5 re-judge HELD below bar (mean 2.90): portico/balcony present but columns clustered/thin
+          under steep pyramid-like pediment; merged oversize footprint too-big vs 69x43ft documented.'
+        review_status: independent stage-5 re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-90001677:
     gersId: null
     nrhpRefs:
@@ -614,38 +741,52 @@ models:
           areaM2: 289.7
           name: null
           evidence: []
-  d5fb7ebb-5f89-4f94-a2f8-9d523af4e0c4:
-    gersId: d5fb7ebb-5f89-4f94-a2f8-9d523af4e0c4
+  4f9f493b-4fb3-484d-974c-b4da54053ec1:
+    gersId: 4f9f493b-4fb3-484d-974c-b4da54053ec1
     nrhpRefs:
     - '93000897'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS d5fb7ebb-5f89-4f94-a2f8-9d523af4e0c4 score 21.3 dist 18.7m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent stage-5 re-judge HELD below bar (mean 3.20): log cabin form good but identity assumptive/unverified
+      32m from NRHP point, axis vs documented EW gables; unsure-match gate.'
+    heldRefs:
+    - '93000897'
     county: Clay
     countySlug: clay
     alsoInCounties: []
     overture:
-    - gersId: d5fb7ebb-5f89-4f94-a2f8-9d523af4e0c4
+    - gersId: 4f9f493b-4fb3-484d-974c-b4da54053ec1
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 124315
+    sha256: 71a64093855e28c7648fc59d581a8f002ce8355af5b832c5d9a1211b6f0ec23f
     web:
     - ref: '93000897'
       name: Kirchner, Philip and Anna Parrish, Log House
       city: Peterson
       county: Clay
       address: 4969 120th Ave.
-      lon: -95.34683340399994
-      lat: 42.92841841400008
-      gers: d5fb7ebb-5f89-4f94-a2f8-9d523af4e0c4
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.34725725
+      lat: 42.92843275
+      gers: 4f9f493b-4fb3-484d-974c-b4da54053ec1
+      eave: 2.7
+      total: 4.7
+    anchor:
+      lon: -95.34725725
+      lat: 42.92843275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000fb07910c39d657c074d2fbc6d7764540ad50a4fb39d657c032e36da5d77645403cdd79e239d657c081b4ff01d6764540a1d634ef38d657c0f2272a1bd6764540fb07910c39d657c074d2fbc6d7764540
+      bbox:
+      - -95.3472900390625
+      - 42.92840576171875
+      - -95.34722137451172
+      - 42.928466796875
     metadata:
       nrhp:
         ref: '93000897'
@@ -699,6 +840,23 @@ models:
           areaM2: 100.4
           name: null
           evidence: []
+      footprintNote: unsure-match
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: unsure-match
+        held_reason: 'Independent stage-5 re-judge HELD below bar (mean 3.20): log cabin form good but identity assumptive/unverified
+          32m from NRHP point, axis vs documented EW gables; unsure-match gate.'
+        review_status: independent stage-5 re-judge (did not sculpt/fix), 2026-12-31 Iowa W3-1 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000810:
     gersId: null
     nrhpRefs:

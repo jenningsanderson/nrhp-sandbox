@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 9
   finished: 0
-  held: 0
-  queued: 3
+  held: 3
+  queued: 0
   unmatched: 6
   publishableRefs: 0
 models:
@@ -21,33 +21,48 @@ models:
     gersId: c2dad8d3-977a-4745-90e8-3cbf84f55014
     nrhpRefs:
     - 08001043
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c2dad8d3-977a-4745-90e8-3cbf84f55014 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 2.70 below pass bar (mean>=3.5, none<3, fit>=3); Exposed sloped roof removed
+      for a parapet ring with stone coping and recessed flat roof, central bay raised ab... see Re-judge section
+    heldRefs:
+    - 08001043
     county: Hancock
     countySlug: hancock
     alsoInCounties: []
     overture:
     - gersId: c2dad8d3-977a-4745-90e8-3cbf84f55014
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 413965
+    sha256: 71321a64d78e8e65582df56234d9ddacc59664b96ce4c6696b74055af8b36b75
     web:
     - ref: 08001043
       name: Avery Theater, The
       city: Garner
       county: Hancock
       address: 495 State St.
-      lon: -93.60188241999998
-      lat: 43.102524276000054
+      lon: -93.60175145
+      lat: 43.10253425
       gers: c2dad8d3-977a-4745-90e8-3cbf84f55014
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 10.1
+    anchor:
+      lon: -93.60175145
+      lat: 43.10253425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000500000050fd8348866657c0b6bddd921c8d4540715c2107806657c0dadb77561c8d4540b90b83e87f6657c095ba641c238d454098ace529866657c0719cca58238d454050fd8348866657c0b6bddd921c8d4540
+      bbox:
+      - -93.60195922851562
+      - 43.102420806884766
+      - -93.60155487060547
+      - 43.10264205932617
     metadata:
       nrhp:
         ref: 08001043
@@ -103,38 +118,70 @@ models:
           areaM2: 2145.9
           name: null
           evidence: []
-  5e64203a-0346-4042-9e17-62085e94bdbe:
-    gersId: 5e64203a-0346-4042-9e17-62085e94bdbe
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.7
+        mean: 2.7
+        scores:
+          massing_roof: 3.0
+          openings_bays: 2.5
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: independent re-judge stage-5 mean 2.70 below pass bar (mean>=3.5, none<3, fit>=3); Exposed sloped roof
+          removed for a parapet ring with stone coping and recessed flat roof, central bay raised ab... see Re-judge section
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
+  20aaa392-d3d9-4baf-9627-d02a16815adb:
+    gersId: 20aaa392-d3d9-4baf-9627-d02a16815adb
     nrhpRefs:
     - '81000240'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 5e64203a-0346-4042-9e17-62085e94bdbe score 32.2 dist 7.8m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge below bar (mean 3.10): Stage-5 tower arched recesses/banding and dormer now read and
+      flat caps are correct post-removal, but the signature triple-arch west entrance is still not legible in the render and
+      the outline still covers the unmodelled 1977/1999 sheriff/jail expansion.'
+    heldRefs:
+    - '81000240'
     county: Hancock
     countySlug: hancock
     alsoInCounties: []
     overture:
-    - gersId: 5e64203a-0346-4042-9e17-62085e94bdbe
-      version: 4
+    - gersId: 20aaa392-d3d9-4baf-9627-d02a16815adb
+      version: 5
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 522403
+    sha256: b91b94c6bfc4b42e60d62da7f675be1c962da159d1f6e51270edb79c03efe6e7
     web:
     - ref: '81000240'
       name: Hancock County Courthouse
       city: Garner
       county: Hancock
       address: State St.
-      lon: -93.60119442299998
-      lat: 43.09626960200006
-      gers: 5e64203a-0346-4042-9e17-62085e94bdbe
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.6014327
+      lat: 43.09717127
+      gers: 20aaa392-d3d9-4baf-9627-d02a16815adb
+      eave: 12.0
+      total: 14.2
+    anchor:
+      lon: -93.6014327
+      lat: 43.09717127
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 5
+      footprint_wkb_hex: 0103000000010000000f000000683c11c4796657c0345d9901788c4540dda282797e6657c0f26d0be0778c4540e9ac60657e6657c0f5b3fdd0718c45407d699b2c7f6657c0e4761ecb718c454095ab69287f6657c02c9fe579708c4540821dff05826657c038a9c365708c45400ba5e5f6816657c0585e4df96b8c4540061cf807806657c0a557b9066c8c454053fe5a03806657c0db42a1af6a8c45406dd6cf517d6657c03a79ecc26a8c4540ea53d8567d6657c0c3fa9a406c8c4540b5edc5617a6657c04cb093556c8c454092a1197a7a6657c0efd6e88b738c4540bc2363b5796657c00014c891738c4540683c11c4796657c0345d9901788c4540
+      bbox:
+      - -93.6016998
+      - 43.0970039
+      - -93.6011658
+      - 43.0974159
     metadata:
       nrhp:
         ref: '81000240'
@@ -190,6 +237,23 @@ models:
           areaM2: 104.7
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Independent re-judge below bar (mean 3.10): Stage-5 tower arched recesses/banding and dormer now read
+          and flat caps are correct post-removal, but the signature triple-arch west entrance is still not legible in the
+          render and the outline still covers the unmodelled 1977/1999 sheriff/jail expansion.'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-90001686:
     gersId: null
     nrhpRefs:
@@ -337,18 +401,18 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001688
       match:
         candidates:
-        - gers: 2f575df0-dc0e-406e-b7bd-24d1bd877abc
-          version: 4
-          score: 0.0
-          distM: 281.5
-          areaM2: 191.7
-          name: null
-          evidence: []
         - gers: 5a450132-2398-4ac2-9cd4-5ae6e150f64f
           version: 4
           score: 0.0
           distM: 261.4
           areaM2: 180.4
+          name: null
+          evidence: []
+        - gers: 2f575df0-dc0e-406e-b7bd-24d1bd877abc
+          version: 4
+          score: 0.0
+          distM: 281.5
+          areaM2: 191.7
           name: null
           evidence: []
   unmatched-90001689:
@@ -397,20 +461,6 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001689
       match:
         candidates:
-        - gers: 18e87a83-f405-48ee-8337-7199de737fb5
-          version: 4
-          score: 0.0
-          distM: 257.2
-          areaM2: 141.4
-          name: null
-          evidence: []
-        - gers: e048afb0-6211-4be7-b83c-bef94d1074fd
-          version: 4
-          score: 0.0
-          distM: 111.9
-          areaM2: 351.7
-          name: null
-          evidence: []
         - gers: 34c4e13c-2d49-4e81-905f-d0b2df697ce9
           version: 4
           score: 0.0
@@ -430,6 +480,20 @@ models:
           score: 0.0
           distM: 95.4
           areaM2: 214.2
+          name: null
+          evidence: []
+        - gers: aa40946c-1f06-4c9b-bf97-2d40b8aae204
+          version: 4
+          score: 0.0
+          distM: 168.6
+          areaM2: 280.2
+          name: null
+          evidence: []
+        - gers: e3b94103-a2b7-4367-87c5-24023166258e
+          version: 4
+          score: 0.0
+          distM: 59.2
+          areaM2: 179.5
           name: null
           evidence: []
   unmatched-90001690:
@@ -531,18 +595,18 @@ models:
           areaM2: 110.1
           name: null
           evidence: []
-        - gers: 2f575df0-dc0e-406e-b7bd-24d1bd877abc
-          version: 4
-          score: 0.0
-          distM: 81.0
-          areaM2: 191.7
-          name: null
-          evidence: []
         - gers: 5a450132-2398-4ac2-9cd4-5ae6e150f64f
           version: 4
           score: 0.0
           distM: 177.8
           areaM2: 180.4
+          name: null
+          evidence: []
+        - gers: 2f575df0-dc0e-406e-b7bd-24d1bd877abc
+          version: 4
+          score: 0.0
+          distM: 81.0
+          areaM2: 191.7
           name: null
           evidence: []
         - gers: 59378931-e2ef-4e6c-b304-d3a1c1ea0e7b
@@ -563,33 +627,49 @@ models:
     gersId: d5fd5e4c-5419-43b1-be3b-2af75e7a5e1a
     nrhpRefs:
     - '99000453'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS d5fd5e4c-5419-43b1-be3b-2af75e7a5e1a score 37.4 dist 2.6m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge below bar (mean 3.30): Cross-gables, vergeboards, finials, canted bay, oriel bulls-eye
+      and densified Eastlake porch all improved, but the dominant hip roof still swallows the gables and porch sawed-work
+      reads small against the elaborate Queen Anne photos; siding colour unverified (B/W).'
+    heldRefs:
+    - '99000453'
     county: Hancock
     countySlug: hancock
     alsoInCounties: []
     overture:
     - gersId: d5fd5e4c-5419-43b1-be3b-2af75e7a5e1a
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 346727
+    sha256: ee86e8560724a860ff0b8d1326751a8338b746e5546b920229436b16fd1f4a79
     web:
     - ref: '99000453'
       name: Stubbins, George E., House
       city: Britt
       county: Hancock
       address: 248 1st Ave. SW
-      lon: -93.80331081099996
-      lat: 43.094581024000036
+      lon: -93.80338137
+      lat: 43.09466256
       gers: d5fd5e4c-5419-43b1-be3b-2af75e7a5e1a
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 10.4
+    anchor:
+      lon: -93.80338137
+      lat: 43.09466256
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000b00000071c0f8b3697357c00e87a5811f8c4540cf4c309c6b7357c0678aef7a1f8c4540a5cd829a6b7357c00e1714611e8c4540c944a56c6c7357c050d88f5e1e8c454040a6b5696c7357c063bf828f1c8c454082e3326e6a7357c0333be6971c8c4540b2c68fe7697357c0e62d0db21b8c4540770d9f19697357c0f1796a9a1c8c4540956b651d697357c0915154ec1e8c4540dc0022b3697357c067d2a6ea1e8c454071c0f8b3697357c00e87a5811f8c4540
+      bbox:
+      - -93.8035049
+      - 43.0945892
+      - -93.8032761
+      - 43.0947151
     metadata:
       nrhp:
         ref: '99000453'
@@ -645,3 +725,20 @@ models:
           areaM2: 182.5
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: 'Independent re-judge below bar (mean 3.30): Cross-gables, vergeboards, finials, canted bay, oriel bulls-eye
+          and densified Eastlake porch all improved, but the dominant hip roof still swallows the gables and porch sawed-work
+          reads small against the elaborate Queen Anne photos; siding colour unverified (B/W).'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving

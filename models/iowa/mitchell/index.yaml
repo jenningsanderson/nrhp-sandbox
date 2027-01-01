@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 12
   finished: 0
-  held: 0
-  queued: 8
+  held: 8
+  queued: 0
   unmatched: 4
   publishableRefs: 0
 models:
@@ -21,34 +21,48 @@ models:
     gersId: 287852ca-94f5-43f6-a0cc-80b3799a3f9f
     nrhpRefs:
     - 00001678
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 287852ca-94f5-43f6-a0cc-80b3799a3f9f score 30.8 dist 9.2m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 2.80, fit 1.5): stage-5 regularised tall windows, but 48.3 m2 GERS fragment cannot root documented
+      house (footprint_problem too-small); enclosed west porch of 12 windows and 1994 garage still do not read.'
+    heldRefs:
+    - 00001678
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: 287852ca-94f5-43f6-a0cc-80b3799a3f9f
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 597600
+    sha256: 1af6816c2c975c94dfffef1f563631e57256e712cb7ced09da87bbc3ab549490
     web:
     - ref: 00001678
       name: Deering, Nathaniel Cobb and Lucetia Baily, House
       city: Osage
       county: Mitchell
       address: 903 State St.
-      lon: -92.81393374999999
-      lat: 43.284540711000034
+      lon: -92.813989425
+      lat: 43.2846556
       gers: 287852ca-94f5-43f6-a0cc-80b3799a3f9f
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 9.8
+    anchor:
+      lon: -92.813989425
+      lat: 43.2846556
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008f0bbdb4173457c0ea0b7ca070a44540a0fd4811193457c00e863aac70a445407079ac19193457c0a49300906ea445409527b5bc173457c0801942846ea445408f0bbdb4173457c0ea0b7ca070a44540
+      bbox:
+      - -92.814032
+      - 43.2846227
+      - -92.8139469
+      - 43.2846885
     metadata:
       nrhp:
         ref: 00001678
@@ -106,6 +120,22 @@ models:
           name: null
           evidence:
           - dist 24.7m
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.5
+        footprint_fit: 1.5
+        footprint_problem: too-small
+        held_reason: 'Below bar (mean 2.80, fit 1.5): stage-5 regularised tall windows, but 48.3 m2 GERS fragment cannot root
+          documented house (footprint_problem too-small); enclosed west porch of 12 windows and 1994 garage still do not read.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-02001028:
     gersId: null
     nrhpRefs:
@@ -245,33 +275,48 @@ models:
     gersId: ae6cbc1f-d7b4-4df3-9af3-a1be39de9e7c
     nrhpRefs:
     - '100004976'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS ae6cbc1f-d7b4-4df3-9af3-a1be39de9e7c score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.40): stage-5 regularised windows and L footprint fits (footprint_problem none), but nomination
+      not digitized so Colonial Revival fenestration/pilasters/name blocks remain inferred/unverified.'
+    heldRefs:
+    - '100004976'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: ae6cbc1f-d7b4-4df3-9af3-a1be39de9e7c
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1433346
+    sha256: 8a4f260cd1ddb1b3ab4a4e9c35d99e1d4a9a69c76ba6207aa8b98993b8fb42c1
     web:
     - ref: '100004976'
       name: Saint Ansgar Public School
       city: St. Ansgar
       county: Mitchell
       address: 202 South Washington St.
-      lon: -92.92338999999998
-      lat: 43.37728200000004
+      lon: -92.923293775
+      lat: 43.37715060625
       gers: ae6cbc1f-d7b4-4df3-9af3-a1be39de9e7c
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.4
+      total: 9.8
+    anchor:
+      lon: -92.923293775
+      lat: 43.37715060625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000110000006090f469153b57c019d709794eb04540515491651c3b57c0619d746c4eb045403f17b25f1c3b57c0c405459847b045409a3d7551193b57c0d542249e47b045408800964b193b57c0a94c310741b04540f3f807db193b57c0148d5a0641b04540ff19efd8193b57c0101e12633eb0454025a6553e153b57c0e099756b3eb045404e250340153b57c0d3e5835440b0454013f3aca4153b57c03e26ad5340b04540844fceab153b57c0f9eaf4cd47b0454025eb7074153b57c0f9eaf4cd47b04540840ab375153b57c08dd2a57f49b045402bf3fba3143b57c022927c8049b04540ea3180a6143b57c06e7f78a74cb045400171b268153b57c04400cba54cb045406090f469153b57c019d709794eb04540
+      bbox:
+      - -92.9236082
+      - 43.3769039
+      - -92.9231348
+      - 43.3773948
     metadata:
       nrhp:
         ref: '100004976'
@@ -326,37 +371,68 @@ models:
           areaM2: 268.8
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: 'Below bar (mean 3.40): stage-5 regularised windows and L footprint fits (footprint_problem none), but
+          nomination not digitized so Colonial Revival fenestration/pilasters/name blocks remain inferred/unverified.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
   ce8b946a-71f6-415f-9c24-aff8ba352952:
     gersId: ce8b946a-71f6-415f-9c24-aff8ba352952
     nrhpRefs:
     - '100007944'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS ce8b946a-71f6-415f-9c24-aff8ba352952 score 120.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 2.90, fit 2.0): stage-5 regularised sparse windows, but nomination not digitized and 1,974.7
+      m2 outline merges sanctuary, wings and dominating east addition (footprint_problem too-big).'
+    heldRefs:
+    - '100007944'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: ce8b946a-71f6-415f-9c24-aff8ba352952
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 735077
+    sha256: 6713885b0aef4c4117d9e6091b58e58ff431c5f63bf4cdc6dcedad9e82f0b61a
     web:
     - ref: '100007944'
       name: "Our Savior\u2019s Lutheran Church"
       city: Osage
       county: Mitchell
       address: 833 Ash St.
-      lon: -92.80852566957223
-      lat: 43.28850433182993
+      lon: -92.80839955
+      lat: 43.288528371875
       gers: ce8b946a-71f6-415f-9c24-aff8ba352952
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 17.5
+    anchor:
+      lon: -92.80839955
+      lat: 43.288528371875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000210000004e4ea37fb83357c046ae4099eba44540540e773fb83357c001b8fe02e6a44540929158f7b43357c03dd0af52e6a44540f73fc05ab53357c032c115f5eea445407f7fefdbb53357c07a8780e8eea445402cddb820b63357c0acca19e5f4a445403668f9cbb83357c0e82a82a4f4a445407e2e64bfb83357c04ef62a8df3a445407297b32db93357c0a889e365f2a44540a19119b9b83357c0b4379d09f2a44540cbe2b496b83357c092f76008efa445409b9dfb61ba3357c0560dc2dceea445405f0f817eba3357c0ded0ef56f1a4454000ab2347ba3357c0c6466aebf1a44540e8d8e66bbb3357c03cd3f0d2f2a4454073eb7fcac23357c03ded951ef2a4454001bd70e7c23357c0536baba3f4a4454096760f75c43357c02abeeb7df4a445403c009821c43357c0e09ae040eda44540f0c4ac17c33357c08783296feca4454013affc43c43357c0c311a452eca44540ae5cb928c43357c0293fa9f6e9a445403d79fdeec23357c01730dc14eaa44540a2cb400ac33357c01c430070eca445405c3f5821c03357c087df4db7eca44540f71a272ac03357c0fe3dc27aeda445402d90453fbf3357c0b0726891eda445403fb61b33bf3357c07b794b83eca4454040a54a94bd3357c0cea5b8aaeca445405eec0786bd3357c00bc4a16deba44540b383a515ba3357c02e9a84c1eba44540e98596d0b83357c0469ad3c0eaa445404e4ea37fb83357c046ae4099eba44540
+      bbox:
+      - -92.8088658
+      - 43.2882694
+      - -92.8079203
+      - 43.2887236
     metadata:
       nrhp:
         ref: '100007944'
@@ -413,37 +489,68 @@ models:
           areaM2: 141.9
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 2.90, fit 2.0): stage-5 regularised sparse windows, but nomination not digitized and
+          1,974.7 m2 outline merges sanctuary, wings and dominating east addition (footprint_problem too-big).'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
   c4c40b86-560c-415f-a33f-8c248653f3b8:
     gersId: c4c40b86-560c-415f-a33f-8c248653f3b8
     nrhpRefs:
     - '76000795'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c4c40b86-560c-415f-a33f-8c248653f3b8 score 39.7 dist 0.3m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Model above bar on quality (mean 3.90) but footprint fit 2.5 <3: Overture rectangle 32.5x10.5 m longer than
+      documented church+narthex+frame addition (footprint_problem too-big), held/publishable false until footprint redrawn.'
+    heldRefs:
+    - '76000795'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: c4c40b86-560c-415f-a33f-8c248653f3b8
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 427727
+    sha256: 8f8045bd533b34e9b8b0756ff1855c7ab5bdcbc66701824abfa941e6d58f99bb
     web:
     - ref: '76000795'
       name: First Lutheran Church
       city: St. Ansgar
       county: Mitchell
       address: 212 N. Main St.
-      lon: -92.92563360799994
-      lat: 43.380041093000045
+      lon: -92.9257831
+      lat: 43.38008845
       gers: c4c40b86-560c-415f-a33f-8c248653f3b8
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 28.0
+    anchor:
+      lon: -92.9257831
+      lat: 43.38008845
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000ffcf61be3c3b57c02843554ca5b04540a5cc17c53c3b57c0b6c3ba4ca8b0454043082351433b57c03313b12da8b045409c0b6d4a433b57c0a6924b2da5b04540ffcf61be3c3b57c02843554ca5b04540
+      bbox:
+      - -92.9259837
+      - 43.3800408
+      - -92.9255825
+      - 43.3801361
     metadata:
       nrhp:
         ref: '76000795'
@@ -499,38 +606,69 @@ models:
           areaM2: 46.9
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.9
+        scores:
+          massing_roof: 4.5
+          openings_bays: 4.0
+          features: 4.5
+          materials_color: 4.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Model above bar on quality (mean 3.90) but footprint fit 2.5 <3: Overture rectangle 32.5x10.5 m longer
+          than documented church+narthex+frame addition (footprint_problem too-big), held/publishable false until footprint
+          redrawn.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
   78ef24d2-ad12-45aa-aa66-caa104171d9d:
     gersId: 78ef24d2-ad12-45aa-aa66-caa104171d9d
     nrhpRefs:
     - '77000540'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 78ef24d2-ad12-45aa-aa66-caa104171d9d score 27.5 dist 12.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Quality above bar (mean 3.60) but footprint fit 2.5 <3: sole candidate at 12.5 m, identity not independently
+      confirmed (footprint_problem unsure-match), held/publishable false pending identity verification.'
+    heldRefs:
+    - '77000540'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: 78ef24d2-ad12-45aa-aa66-caa104171d9d
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 218980
+    sha256: 409cefe31c3caa29e11688582024f2581e9852b81e994e94b6cfc9b9471ed4c8
     web:
     - ref: '77000540'
       name: Severson, Nels, Barn
       city: Carpenter
       county: Mitchell
       address: N of Carpenter
-      lon: -93.01119149899995
-      lat: 43.42247382800008
+      lon: -93.01097444999999
+      lat: 43.42244755
       gers: 78ef24d2-ad12-45aa-aa66-caa104171d9d
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 8.4
+    anchor:
+      lon: -93.01097444999999
+      lat: 43.42244755
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000939a2ca4b24057c0c0cc77f013b64540afaa03c5b44057c00d22084614b6454026512ff8b44057c0bbb9539511b645400a4158d7b24057c06e64c33f11b64540939a2ca4b24057c0c0cc77f013b64540
+      bbox:
+      - -93.0110455
+      - 43.4224014
+      - -93.0109034
+      - 43.4224937
     metadata:
       nrhp:
         ref: '77000540'
@@ -556,37 +694,68 @@ models:
           name: null
           evidence:
           - dist 12.5m
+      footprintNote: unsure-match
+      quality:
+        verdict: HELD
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials_color: 4.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: unsure-match
+        held_reason: 'Quality above bar (mean 3.60) but footprint fit 2.5 <3: sole candidate at 12.5 m, identity not independently
+          confirmed (footprint_problem unsure-match), held/publishable false pending identity verification.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
   1d7246b0-4db6-4924-8085-56aeafe2cd89:
     gersId: 1d7246b0-4db6-4924-8085-56aeafe2cd89
     nrhpRefs:
     - '77000541'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 1d7246b0-4db6-4924-8085-56aeafe2cd89 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.40, fit 2.5): stage-5 pavilion/pediment/oculus now read and windows regular, but footprint
+      22.8x12.4 m exceeds documented 72x36 ft and lacks pavilion projection (footprint_problem too-big).'
+    heldRefs:
+    - '77000541'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: 1d7246b0-4db6-4924-8085-56aeafe2cd89
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 742028
+    sha256: aee183316fb07e2d71a8cab0e38fc6ea2a750490e60742506ac6f7025224395c
     web:
     - ref: '77000541'
       name: Cedar Valley Seminary
       city: Osage
       county: Mitchell
       address: 200 North 7th St.
-      lon: -92.81383064399995
-      lat: 43.28599927700003
+      lon: -92.8138155
+      lat: 43.28604
       gers: 1d7246b0-4db6-4924-8085-56aeafe2cd89
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.2
+      total: 10.2
+    anchor:
+      lon: -92.8138155
+      lat: 43.28604
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008318e8da173457c0f296ab1f9ba44540a9a44e40133457c0f296ab1f9ba44540a9a44e40133457c01ac231cb9ea445408318e8da173457c01ac231cb9ea445408318e8da173457c0f296ab1f9ba44540
+      bbox:
+      - -92.813956
+      - 43.285984
+      - -92.813675
+      - 43.286096
     metadata:
       nrhp:
         ref: '77000541'
@@ -627,13 +796,6 @@ models:
           areaM2: 4355.4
           name: null
           evidence: []
-        - gers: be515065-492d-482f-971b-c8886673c8b9
-          version: 4
-          score: 0.0
-          distM: 299.8
-          areaM2: 153.0
-          name: null
-          evidence: []
         - gers: 375cca82-5b3e-4eae-8c49-54f4b3edccc1
           version: 4
           score: 0.0
@@ -641,37 +803,76 @@ models:
           areaM2: 158.6
           name: null
           evidence: []
+        - gers: cb91f8be-74b9-4317-8d86-23b600dce2f5
+          version: 4
+          score: 0.0
+          distM: 297.9
+          areaM2: 198.0
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 3.40, fit 2.5): stage-5 pavilion/pediment/oculus now read and windows regular, but footprint
+          22.8x12.4 m exceeds documented 72x36 ft and lacks pavilion projection (footprint_problem too-big).'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
   4030ff90-4d1b-4b57-ae30-4e627acd1a43:
     gersId: 4030ff90-4d1b-4b57-ae30-4e627acd1a43
     nrhpRefs:
     - '77000542'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4030ff90-4d1b-4b57-ae30-4e627acd1a43 score 115.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.00, fit 1.0): historic courthouse demolished; matched footprint is larger 2015 replacement
+      (footprint_problem demolished). Stage-5 improved lantern/roof/windows; recommend leaveOffMap in index until placement
+      policy decided.'
+    heldRefs:
+    - '77000542'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: 4030ff90-4d1b-4b57-ae30-4e627acd1a43
       version: 2
+    footprintProblem: demolished
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 948607
+    sha256: 4d8d38fb3e8ce11fca1aaa5888f03d97c81ebdf1c02a553c91a77c90ec987a17
     web:
     - ref: '77000542'
       name: Mitchell County Courthouse
       city: Osage
       county: Mitchell
       address: 500 State St.
-      lon: -92.81396472999995
-      lat: 43.28248773200005
+      lon: -92.81395515
+      lat: 43.2826122875
       gers: 4030ff90-4d1b-4b57-ae30-4e627acd1a43
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.0
+      total: 17.0
+    anchor:
+      lon: -92.81395515
+      lat: 43.2826122875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000001100000049ca2775133457c0a441c01028a445406d44e680133457c028a5564e31a44540a76730fc163457c02eaa454431a44540068772fd163457c099fedb1b32a4454059969e9f183457c0b140aa1732a44540c4d6c79e183457c03ae2355431a44540d5b4e622193457c01063885231a44540b856201f193457c0ca04b28d2ea44540b75384e5193457c0a185048c2ea445403ad67be0193457c049d6e1e82aa4454082fba655193457c073558fea2aa445409a3d7551193457c0e0a128d027a445404770c8ab183457c00921d6d127a44540e75086aa183457c0bc410f1027a445407d7555a0163457c0ce7eee1527a44540dd9497a1163457c0d4c55c0828a4454049ca2775133457c0a441c01028a44540
+      bbox:
+      - -92.8140806
+      - 43.2824421
+      - -92.8136876
+      - 43.2827792
     metadata:
       nrhp:
         ref: '77000542'
@@ -721,44 +922,79 @@ models:
           areaM2: 27.7
           name: null
           evidence: []
-        - gers: d8956416-7e60-414c-be21-96e04962f231
+        - gers: 2b8aa80e-e302-4439-9d40-be99ffa4bef5
           version: 4
           score: 0.0
-          distM: 291.6
-          areaM2: 117.1
+          distM: 273.7
+          areaM2: 123.6
           name: null
           evidence: []
+      footprintNote: demolished
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 1.0
+        footprint_fit: 1.0
+        footprint_problem: demolished
+        held_reason: 'Below bar (mean 3.00, fit 1.0): historic courthouse demolished; matched footprint is larger 2015 replacement
+          (footprint_problem demolished). Stage-5 improved lantern/roof/windows; recommend leaveOffMap in index until placement
+          policy decided.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-17/18; agent e1ac48b1-f99a-41bf-b914-a53410eeee92
+        note: ship everything, quality noted; iterate up to 10 while improving
+    leaveOffMap: historic courthouse demolished; matched footprint is larger 2015 replacement - historic reconstruction only,
+      do not present as extant
   9002d59d-fc7d-4399-a2cb-388a1793c62e:
     gersId: 9002d59d-fc7d-4399-a2cb-388a1793c62e
     nrhpRefs:
     - '77000543'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 9002d59d-fc7d-4399-a2cb-388a1793c62e score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar on footprint fit (mean 3.50, fit 2.5 < 3): stage-5 artifact now built and verified (candidate.gltf
+      = rounds/stage-5.gltf), but ML outline merges pavilion/addition and offsets pavilion south (footprint_problem wrong-shape);
+      redraw footprint.'
+    heldRefs:
+    - '77000543'
     county: Mitchell
     countySlug: mitchell
     alsoInCounties: []
     overture:
     - gersId: 9002d59d-fc7d-4399-a2cb-388a1793c62e
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 235168
+    sha256: 657a6fb595828f36f9099d6710935dbc8b21d435d27c5317572bdf04d867bdd8
     web:
     - ref: '77000543'
       name: Union Presbyterian Church
       city: Stacyville
       county: Mitchell
       address: NW of Stacyville
-      lon: -92.81001522299994
-      lat: 43.47967677300005
+      lon: -92.81006871666666
+      lat: 43.47967498333333
       gers: 9002d59d-fc7d-4399-a2cb-388a1793c62e
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 9.8
+    anchor:
+      lon: -92.81006871666666
+      lat: 43.47967498333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000070000003d88539cd93357c02577d84466bd454049a93a9ad93357c04496bb8564bd45406f490ed8d53357c0a9d1f58e64bd4540f8e7fddad53357c09c035f2c67bd4540a910340bd93357c0cb87fb2367bd45404af1f109d93357c04ff6854666bd45403d88539cd93357c02577d84466bd4540
+      bbox:
+      - -92.8101569
+      - 43.4796302
+      - -92.809927
+      - 43.4797111
     metadata:
       nrhp:
         ref: '77000543'
@@ -799,6 +1035,23 @@ models:
           areaM2: 76.1
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: 'Below bar on footprint fit (mean 3.50, fit 2.5 < 3): stage-5 artifact now built and verified (candidate.gltf
+          = rounds/stage-5.gltf), but ML outline merges pavilion/addition and offsets pavilion south (footprint_problem wrong-shape);
+          redraw footprint.'
+        review_status: independent re-judge stage 5 (did not sculpt), 2026-12-31; session 2942b6e1-46f0-43bb-a5a7-2c9815f77f15
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-78001246:
     gersId: null
     nrhpRefs:
@@ -845,20 +1098,6 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001246
       match:
         candidates:
-        - gers: a4c4a87b-9253-4dcf-81c1-e966ec5fca77
-          version: 4
-          score: 0.0
-          distM: 250.0
-          areaM2: 125.1
-          name: null
-          evidence: []
-        - gers: 8ff21e2f-5046-4440-b7c3-3d005ec57302
-          version: 4
-          score: 0.0
-          distM: 249.5
-          areaM2: 167.0
-          name: null
-          evidence: []
         - gers: 70de1ccf-660b-4636-b990-366359ae2c83
           version: 4
           score: 0.0
@@ -878,6 +1117,20 @@ models:
           score: 0.0
           distM: 189.1
           areaM2: 155.0
+          name: null
+          evidence: []
+        - gers: fb30e66b-9d25-4c63-b03a-d8ed993656f5
+          version: 4
+          score: 0.0
+          distM: 99.3
+          areaM2: 10.9
+          name: null
+          evidence: []
+        - gers: 7392cd73-ab41-4def-9f85-87bdceaa46b5
+          version: 4
+          score: 0.0
+          distM: 226.5
+          areaM2: 122.9
           name: null
           evidence: []
   unmatched-98000495:

@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 12
   finished: 0
-  held: 0
-  queued: 2
+  held: 2
+  queued: 0
   unmatched: 10
   publishableRefs: 0
 models:
@@ -21,33 +21,50 @@ models:
     gersId: 4d870d0a-5955-46fc-b36d-eaa11940a3b8
     nrhpRefs:
     - '07000452'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4d870d0a-5955-46fc-b36d-eaa11940a3b8 score 38.8 dist 1.2m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Four fragments now joined with continuous parapet/cornice, limestone quoins, raised-basement openings and
+      denser window rows; brown brick palette matches. West 13-window rows/arcade and grand portico not legible in provided
+      render and stepped flat roofs remain crude - mean below pass.
+    heldRefs:
+    - '07000452'
     county: Dickinson
     countySlug: dickinson
     alsoInCounties: []
     overture:
     - gersId: 4d870d0a-5955-46fc-b36d-eaa11940a3b8
       version: 4
+    - gersId: a1495c63-0c1d-47de-806e-cb8748eb49c1
+      version: 4
+    - gersId: 115589eb-7a42-4848-a8f9-44f844cd3678
+      version: 2
+    - gersId: 14f6aeb7-e028-4aae-9888-09ab12311a68
+      version: 4
+    footprintProblem: one-of-several
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1159773
+    sha256: f74d517b2ffd396e24dec30aff237105e4201e7c39c9a19bbe333da020227d72
     web:
     - ref: '07000452'
       name: Antlers Hotel
       city: Spirit Lake
       county: Dickinson
       address: 1703 Hill Ave.
-      lon: -95.10200591099999
-      lat: 43.42510590400008
+      lon: -95.101929
+      lat: 43.425096
       gers: 4d870d0a-5955-46fc-b36d-eaa11940a3b8
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.6
+      total: 14.6
+    anchor:
+      lon: -95.101929
+      lat: 43.425096
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000aa622afd84c657c005c24eb16ab64540205f420587c657c005c24eb16ab64540205f420587c657c00ce71a6668b64540aa622afd84c657c00ce71a6668b64540aa622afd84c657c005c24eb16ab64540
     metadata:
       nrhp:
         ref: '07000452'
@@ -104,6 +121,22 @@ models:
           areaM2: 586.8
           name: null
           evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: one-of-several
+        held_reason: Four fragments now joined with continuous parapet/cornice, limestone quoins, raised-basement openings
+          and denser window rows; brown brick palette matches. West 13-window rows/arcade and grand portico not legible in
+          provided render and stepped flat roofs remain crude - mean below pass.
+        review_status: independent re-judge stage 5 (did not sculpt/fix), 2026-12-31; see Independent Re-Judge section
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-10000021:
     gersId: null
     nrhpRefs:
@@ -235,6 +268,27 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000724
       match:
         candidates:
+        - gers: e7b0b229-f310-41f1-9119-9dc34e60a3c3
+          version: 4
+          score: 0.0
+          distM: 223.7
+          areaM2: 177.1
+          name: null
+          evidence: []
+        - gers: ec0a4e78-2856-4df3-8999-b3074cccdb33
+          version: 4
+          score: 0.0
+          distM: 215.1
+          areaM2: 84.9
+          name: null
+          evidence: []
+        - gers: cee4cfb3-ba7c-43b7-bba1-8bd4e63009f8
+          version: 4
+          score: 0.0
+          distM: 184.5
+          areaM2: 94.6
+          name: null
+          evidence: []
         - gers: b38de119-16af-4661-8c8d-c98a7e20fdda
           version: 4
           score: 0.0
@@ -247,27 +301,6 @@ models:
           score: 0.0
           distM: 297.2
           areaM2: 144.1
-          name: null
-          evidence: []
-        - gers: 661bef5c-04f3-4cca-b234-d70bc643c9cf
-          version: 4
-          score: 0.0
-          distM: 263.1
-          areaM2: 124.3
-          name: null
-          evidence: []
-        - gers: e95cd17a-cb5a-49b5-ba0f-a2c7dc8ee0e5
-          version: 4
-          score: 0.0
-          distM: 273.8
-          areaM2: 92.9
-          name: null
-          evidence: []
-        - gers: 45decc33-ead2-4332-b154-af6428075530
-          version: 4
-          score: 0.0
-          distM: 234.9
-          areaM2: 102.1
           name: null
           evidence: []
   unmatched-77000510:
@@ -328,33 +361,50 @@ models:
     gersId: 9d732177-9d3b-4d43-9d47-28f3dcf33c98
     nrhpRefs:
     - '80001448'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 9d732177-9d3b-4d43-9d47-28f3dcf33c98 score 34.3 dist 5.7m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge mean 2.80 below pass bar / footprint fit 2.0; largest: Footprint polygon 30.9x24.6 m
+      is far larger than the 55x40 ft historic library (merged later mass), so fit fails; dark hip roof still dominates vs
+      the shallow roof behind stone parapet coping in the NPS north/west photo, and the tripartite west frontispiece/Tudor-arched
+      entrance reads only at the rear of the render.'
+    heldRefs:
+    - '80001448'
     county: Dickinson
     countySlug: dickinson
     alsoInCounties: []
     overture:
     - gersId: 9d732177-9d3b-4d43-9d47-28f3dcf33c98
       version: 1
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 281663
+    sha256: 33d8c09d8d99f384af9b9b04161148dfb6632b43dcf1d3c1407cc9b8ecaa726a
     web:
     - ref: '80001448'
       name: Spirit Lake Public Library
       city: Spirit Lake
       county: Dickinson
       address: 1801 Hill Ave.
-      lon: -95.10165373599995
-      lat: 43.42206899800004
+      lon: -95.10190588
+      lat: 43.422134500000006
       gers: 9d732177-9d3b-4d43-9d47-28f3dcf33c98
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 7.45
+    anchor:
+      lon: -95.10190588
+      lat: 43.422134500000006
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 1
+      footprint_wkb_hex: 0103000000010000000600000034f3e49a82c657c0d6dfb7c60cb64540ba79f4d088c657c0b2930bdf0cb645407ed470db88c657c0bc6e5ba505b645408028983185c657c07aaddfa705b6454082ec50a882c657c0c878399105b6454034f3e49a82c657c0d6dfb7c60cb64540
+      bbox:
+      - -95.1021031
+      - 43.4220449
+      - -95.1017215
+      - 43.4222678
     metadata:
       nrhp:
         ref: '80001448'
@@ -410,6 +460,25 @@ models:
           areaM2: 170.8
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'independent re-judge mean 2.80 below pass bar / footprint fit 2.0; largest: Footprint polygon 30.9x24.6
+          m is far larger than the 55x40 ft historic library (merged later mass), so fit fails; dark hip roof still dominates
+          vs the shallow roof behind stone parapet coping in the NPS north/west photo, and the tripartite west frontispiece/Tudor-arched
+          entrance reads only at the rear of the render.'
+        review_status: independent re-judge (did not sculpt/fix), Iowa W3-16 + keokuk pair, 2026-12-31 stage-5 (keokuk candidate
+          stage-6, see below)
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-90001661:
     gersId: null
     nrhpRefs:
@@ -456,18 +525,18 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001661
       match:
         candidates:
-        - gers: 1291bfda-bdd1-4628-8ec5-ca19db0a6506
-          version: 4
-          score: 0.0
-          distM: 42.9
-          areaM2: 419.1
-          name: null
-          evidence: []
         - gers: d36d9896-d712-4606-91d0-147d8fd90bef
           version: 4
           score: 0.0
           distM: 251.7
           areaM2: 138.5
+          name: null
+          evidence: []
+        - gers: 1291bfda-bdd1-4628-8ec5-ca19db0a6506
+          version: 4
+          score: 0.0
+          distM: 42.9
+          areaM2: 419.1
           name: null
           evidence: []
         - gers: d8494834-c2f1-48ca-bac4-5f232d5209d5
@@ -554,6 +623,13 @@ models:
           name: null
           evidence:
           - dist 16.0m
+        - gers: d36d9896-d712-4606-91d0-147d8fd90bef
+          version: 4
+          score: 0.0
+          distM: 296.6
+          areaM2: 138.5
+          name: null
+          evidence: []
         - gers: b9ec2ee2-0011-492f-9cc4-79c97c0c6a08
           version: 4
           score: 0.0
@@ -566,13 +642,6 @@ models:
           score: 0.0
           distM: 288.5
           areaM2: 384.6
-          name: null
-          evidence: []
-        - gers: 6fbabc7c-2f79-4bdb-a5cb-ae0c31f93825
-          version: 4
-          score: 0.0
-          distM: 292.9
-          areaM2: 108.2
           name: null
           evidence: []
   unmatched-90001674:
@@ -621,25 +690,18 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001674
       match:
         candidates:
-        - gers: 68f103a4-63a2-4468-aa95-2a646564a114
-          version: 4
-          score: 0.0
-          distM: 276.8
-          areaM2: 188.6
-          name: null
-          evidence: []
-        - gers: d463c15a-4ac9-4b9b-a145-bcc245faef95
-          version: 4
-          score: 0.0
-          distM: 257.0
-          areaM2: 140.1
-          name: null
-          evidence: []
         - gers: ca05186a-620e-4681-a6bb-bb4b0d0b7ac3
           version: 4
           score: 0.0
           distM: 284.2
           areaM2: 134.9
+          name: null
+          evidence: []
+        - gers: 68f103a4-63a2-4468-aa95-2a646564a114
+          version: 4
+          score: 0.0
+          distM: 276.8
+          areaM2: 188.6
           name: null
           evidence: []
         - gers: c20c0cca-494c-4a20-8672-b6125325bf30
@@ -649,11 +711,18 @@ models:
           areaM2: 204.6
           name: null
           evidence: []
-        - gers: 3d54ee19-824b-41ef-bee2-4f68ce615db0
+        - gers: d463c15a-4ac9-4b9b-a145-bcc245faef95
           version: 4
           score: 0.0
-          distM: 272.4
-          areaM2: 705.6
+          distM: 257.0
+          areaM2: 140.1
+          name: null
+          evidence: []
+        - gers: 30b08f0e-4fbc-4a6a-b309-1fc74f4650f0
+          version: 4
+          score: 0.0
+          distM: 229.3
+          areaM2: 161.0
           name: null
           evidence: []
   unmatched-90001675:
@@ -830,44 +899,44 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001830
       match:
         candidates:
-        - gers: 7807f2aa-8a6c-4881-95b3-e3c1d2ecb7f3
+        - gers: b7a8e5c0-792c-44bf-852f-6acb588bad20
+          version: 1
+          score: 30.0
+          distM: 415.5
+          areaM2: 110.7
+          name: null
+          evidence:
+          - polygon-overlap 1.00
+        - gers: d26ba2c5-8b04-4ced-8520-479f6ac38525
           version: 4
           score: 30.0
-          distM: 493.9
-          areaM2: 110.0
+          distM: 383.8
+          areaM2: 60.6
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 3a3c04ef-db08-46e2-a7b3-06a08107846d
+        - gers: 7d5a73b7-834c-4d36-9b8a-334e944dfe7f
+          version: 1
+          score: 30.0
+          distM: 345.3
+          areaM2: 91.1
+          name: null
+          evidence:
+          - polygon-overlap 1.00
+        - gers: eabc3e4a-3734-43f2-b996-a6e23a84618e
+          version: 5
+          score: 30.0
+          distM: 343.7
+          areaM2: 78.1
+          name: null
+          evidence:
+          - polygon-overlap 1.00
+        - gers: d0addbbb-afc6-4e15-94ef-d5444deef757
           version: 2
           score: 30.0
-          distM: 461.5
-          areaM2: 453.5
+          distM: 342.2
+          areaM2: 123.7
           name: null
-          evidence:
-          - polygon-overlap 1.00
-        - gers: ebd27414-7d50-402e-b2c8-75289095fb3d
-          version: 4
-          score: 30.0
-          distM: 478.2
-          areaM2: 114.4
-          name: null
-          evidence:
-          - polygon-overlap 1.00
-        - gers: fab5b25a-5f6c-431a-a33e-338ca13d8c12
-          version: 2
-          score: 30.0
-          distM: 465.9
-          areaM2: 132.6
-          name: null
-          evidence:
-          - polygon-overlap 1.00
-        - gers: 348d0293-5bf3-4296-8229-7480c2295dd9
-          version: 2
-          score: 30.0
-          distM: 448.1
-          areaM2: 147.5
-          name: King Lab
           evidence:
           - polygon-overlap 1.00
   unmatched-98000789:

@@ -11,44 +11,58 @@ boundsEnvelopePlus1km:
 - 42.866199
 counts:
   entries: 9
-  finished: 0
-  held: 0
-  queued: 6
+  finished: 2
+  held: 4
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   da4fc35a-54f8-4884-a6cf-044de7eb657e:
     gersId: da4fc35a-54f8-4884-a6cf-044de7eb657e
     nrhpRefs:
     - '77000569'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS da4fc35a-54f8-4884-a6cf-044de7eb657e score 19.1 dist 20.9m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage-5: index outline oversized complex, likely wrong building (Historical Society
+      candidate east); rematch owed before publishable.'
+    heldRefs:
+    - '77000569'
     county: Wright
     countySlug: wright
     alsoInCounties: []
     overture:
     - gersId: da4fc35a-54f8-4884-a6cf-044de7eb657e
       version: 4
+    footprintProblem: wrong-building
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 217082
+    sha256: 8f90892b129e41bbe6a94e8a0d8e2793520e119a05d656367266c87d6e291f16
     web:
     - ref: '77000569'
       name: Eagle Grove Public Library
       city: Eagle Grove
       county: Wright
       address: 401 W. Broadway
-      lon: -93.90683556999994
-      lat: 42.66408347300006
+      lon: -93.90701795
+      lat: 42.66444281
       gers: da4fc35a-54f8-4884-a6cf-044de7eb657e
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.3
+      total: 9.0
+    anchor:
+      lon: -93.90701795
+      lat: 42.66444281
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000130000002a858abb0b7a57c08884effd0d554540965b5a0d097a57c0bd3b8d0f0e554540aeb4311b097a57c0aff1f4a512554540f262bc410f7a57c03246da7c12554540da09e5330f7a57c0e18739f70d554540c98a86310e7a57c08884effd0d554540768c2b2e0e7a57c0a0843efd0c554540820cd3ad0d7a57c0f38299000d554540404b57b00d7a57c0c91759d70d5545402f281df60c7a57c0469561dc0d554540882b67ef0c7a57c0be2d58aa0b5545409f33b3e00f7a57c0ca3736960b55454033dc80cf0f7a57c0d9113ddf055545401243bcbf0b7a57c0740415fa05554540fa00eec30b7a57c085df974407554540190c642c097a57c0bb963556075545404fc3013e097a57c01d3059260d554540a1e69ab80b7a57c011f868160d5545402a858abb0b7a57c08884effd0d554540
+      bbox:
+      - -93.907219
+      - 42.664242
+      - -93.906802
+      - 42.664632
     metadata:
       nrhp:
         ref: '77000569'
@@ -106,14 +120,29 @@ models:
           name: Eagle Grove High School
           evidence:
           - name-sim 0.53 'Eagle Grove High School'
+      footprintNote: wrong-building
+      quality:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.5
+        footprint_problem: wrong-building
+        held_reason: 'Independent re-judge stage-5: index outline oversized complex, likely wrong building (Historical Society
+          candidate east); rematch owed before publishable.'
+        review_status: independent re-judge (not sculptor), 2026-12-31 stage-5
+        note: ship everything, quality noted; iterate up to 10 while improving
   7c0410eb-ab52-449c-a5da-3448f0c7d4d5:
     gersId: 7c0410eb-ab52-449c-a5da-3448f0c7d4d5
     nrhpRefs:
     - '81000277'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 7c0410eb-ab52-449c-a5da-3448f0c7d4d5 score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wright
     countySlug: wright
@@ -121,22 +150,35 @@ models:
     overture:
     - gersId: 7c0410eb-ab52-449c-a5da-3448f0c7d4d5
       version: 5
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 608212
+    sha256: bcf8d8b57d535f3d10680454cf214919433f4161887ce6411effa4e875bc3414
     web:
     - ref: '81000277'
       name: Wright County Courthouse
       city: Clarion
       county: Wright
       address: Central Ave.
-      lon: -93.73216037799995
-      lat: 42.73215520900004
+      lon: -93.73225508
+      lat: 42.73208211
       gers: 7c0410eb-ab52-449c-a5da-3448f0c7d4d5
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 24.6
+    anchor:
+      lon: -93.73225508
+      lat: 42.73208211
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 5
+      footprint_wkb_hex: 0103000000010000000b0000008bf4ec03da6e57c0b91567b1b95d4540346b84d9df6e57c0b33e8adfb95d4540e79f2af0df6e57c0fd1cd59fb35d4540e6406a6ee06e57c0511b30a3b35d4540b7bccd76e06e57c0644ada43b15d45405ed6c402df6e57c040d01b38b15d4540a0974000df6e57c05d2b4602b25d4540deaa9097da6e57c0877ce1dfb15d4540efd0668bda6e57c050430a54b55d4540962cdd13da6e57c0fd44af50b55d45408bf4ec03da6e57c0b91567b1b95d4540
+      bbox:
+      - -93.73245
+      - 42.731971
+      - -93.732057
+      - 42.732235
     metadata:
       nrhp:
         ref: '81000277'
@@ -163,27 +205,6 @@ models:
           evidence:
           - point-in-footprint
           - dist 0.0m
-        - gers: fe036d01-a593-402c-a158-76a2453ae560
-          version: 4
-          score: 0.0
-          distM: 295.4
-          areaM2: 380.7
-          name: null
-          evidence: []
-        - gers: 3623ed37-756f-4be6-8767-41dd1bb5d416
-          version: 4
-          score: 0.0
-          distM: 280.5
-          areaM2: 655.6
-          name: null
-          evidence: []
-        - gers: e7165892-09dd-48d0-be4e-3b282271ee00
-          version: 4
-          score: 0.0
-          distM: 286.0
-          areaM2: 107.5
-          name: null
-          evidence: []
         - gers: 4d81f7db-0455-4e10-b7e4-280606688258
           version: 4
           score: 0.0
@@ -191,37 +212,87 @@ models:
           areaM2: 136.8
           name: null
           evidence: []
+        - gers: 31040837-fccb-4f13-9b46-57a259274ed2
+          version: 4
+          score: 0.0
+          distM: 251.4
+          areaM2: 33.9
+          name: null
+          evidence: []
+        - gers: a1a7cebb-da99-4acd-be03-b179cae4a95a
+          version: 4
+          score: 0.0
+          distM: 257.7
+          areaM2: 53.7
+          name: null
+          evidence: []
+        - gers: 211fe2a7-d36d-4743-ad99-74c24bc9effe
+          version: 4
+          score: 0.0
+          distM: 233.5
+          areaM2: 77.7
+          name: null
+          evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (not sculptor), 2026-12-31 stage-5
+        note: ship everything, quality noted; iterate up to 10 while improving
   b28838a8-235b-4676-b5b9-09948a3891ca:
     gersId: b28838a8-235b-4676-b5b9-09948a3891ca
     nrhpRefs:
     - '88000926'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS b28838a8-235b-4676-b5b9-09948a3891ca score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage-5: outline exceeds documented 88.5x26ft depot (platform likely); ticket bay/clerestory
+      still weak under roof plane.'
+    heldRefs:
+    - '88000926'
     county: Wright
     countySlug: wright
     alsoInCounties: []
     overture:
     - gersId: b28838a8-235b-4676-b5b9-09948a3891ca
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 192988
+    sha256: 5633616c4eefaf1e384f883087b934518bf7cd39030efcb4ea413dc08d6e4d89
     web:
     - ref: '88000926'
       name: Burlington, Cedar Rapids and Northern Railroad Passenger Station
       city: Clarion
       county: Wright
       address: 302 S. Main
-      lon: -93.73335537099996
-      lat: 42.72989619700007
+      lon: -93.73356646
+      lat: 42.72986864
       gers: b28838a8-235b-4676-b5b9-09948a3891ca
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.9
+      total: 5.5
+    anchor:
+      lon: -93.73356646
+      lat: 42.72986864
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000002fa93528f56e57c03f16478a6d5d4540ca6dfb1ef56e57c035eac6606a5d454020c95125ef6e57c0f3565d876a5d45405064f72eef6e57c0fd82ddb06d5d45402fa93528f56e57c03f16478a6d5d4540
+      bbox:
+      - -93.733713
+      - 42.729809
+      - -93.733346
+      - 42.72991
     metadata:
       nrhp:
         ref: '88000926'
@@ -276,38 +347,62 @@ models:
           areaM2: 110.4
           name: null
           evidence: []
-  301efaeb-04d2-493d-af72-0791324c3cab:
-    gersId: 301efaeb-04d2-493d-af72-0791324c3cab
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Independent re-judge stage-5: outline exceeds documented 88.5x26ft depot (platform likely); ticket bay/clerestory
+          still weak under roof plane.'
+        review_status: independent re-judge (not sculptor), 2026-12-31 stage-5
+        note: ship everything, quality noted; iterate up to 10 while improving
+  83d51e0c-ebb4-43d8-88d6-85f4a63298c4:
+    gersId: 83d51e0c-ebb4-43d8-88d6-85f4a63298c4
     nrhpRefs:
     - '92001744'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 301efaeb-04d2-493d-af72-0791324c3cab score 26.5 dist 13.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'HELD independent re-judge stage-5 mean 3.0: flush gablets/slim brackets improve stage 3 but roof still dominates,
+      baggage wing still merged under hip, arches partly obscured; reassigned footprint identity unverified'
+    heldRefs:
+    - '92001744'
     county: Wright
     countySlug: wright
     alsoInCounties: []
     overture:
-    - gersId: 301efaeb-04d2-493d-af72-0791324c3cab
+    - gersId: 83d51e0c-ebb4-43d8-88d6-85f4a63298c4
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 254200
+    sha256: 2c5feb42b7db1e2621d5ed20227b28660fdf2dadd7880fe6276acc22f048d362
     web:
     - ref: '92001744'
       name: Burlington, Cedar Rapids & Northern Passenger Depot--Dows
       city: Dows
       county: Wright
       address: 200 Railroad St.
-      lon: -93.49995273799999
-      lat: 42.657759406000025
-      gers: 301efaeb-04d2-493d-af72-0791324c3cab
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.4996714
+      lat: 42.6576374
+      gers: 83d51e0c-ebb4-43d8-88d6-85f4a63298c4
+      eave: 3.6
+      total: 7.4
+    anchor:
+      lon: -93.4996714
+      lat: 42.6576374
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000bbf2b457fa5f57c0dbabea4031544540f61b3746fc5f57c0f3d94b6430544540d3eccbe3fa5f57c085f4caab2954454098c349f5f85f57c06dc669882a544540bbf2b457fa5f57c0dbabea4031544540
     metadata:
       nrhp:
         ref: '92001744'
@@ -362,38 +457,62 @@ models:
           areaM2: 591.1
           name: null
           evidence: []
-  293ede10-c33d-42ae-8838-7f3119460fe0:
-    gersId: 293ede10-c33d-42ae-8838-7f3119460fe0
+      footprintNote: unsure-match
+      quality:
+        verdict: HELD
+        score: 3.0
+        mean: 3.0
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: unsure-match
+        held_reason: 'HELD independent re-judge stage-5 mean 3.0: flush gablets/slim brackets improve stage 3 but roof still
+          dominates, baggage wing still merged under hip, arches partly obscured; reassigned footprint identity unverified'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
+  a6030e9a-ef3b-4978-a4da-2202201bc212:
+    gersId: a6030e9a-ef3b-4978-a4da-2202201bc212
     nrhpRefs:
     - '93001545'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 293ede10-c33d-42ae-8838-7f3119460fe0 score 28.5 dist 11.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Wright
     countySlug: wright
     alsoInCounties: []
     overture:
-    - gersId: 293ede10-c33d-42ae-8838-7f3119460fe0
+    - gersId: a6030e9a-ef3b-4978-a4da-2202201bc212
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 476618
+    sha256: 250eec1a6b1ca1cf731f08564804454a2b1e845ec51e2609bd356ba8286a00bc
     web:
     - ref: '93001545'
       name: Quasdorf Blacksmith and Wagon Shop
       city: Dows
       county: Wright
       address: Jct. of Train and W. Railroad Sts.
-      lon: -93.49939759799997
-      lat: 42.65699636200003
-      gers: 293ede10-c33d-42ae-8838-7f3119460fe0
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.4996702
+      lat: 42.6571297
+      gers: a6030e9a-ef3b-4978-a4da-2202201bc212
+      eave: 7.4
+      total: 8.1
+    anchor:
+      lon: -93.4996702
+      lat: 42.6571297
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000085f0c39cfb5f57c06da983bc1e5445406d97ec8efb5f57c0a55824dc1a544540da531795f95f57c01cd13deb1a544540f1aceea2f95f57c0e4219dcb1e54454085f0c39cfb5f57c06da983bc1e544540
     metadata:
       nrhp:
         ref: '93001545'
@@ -449,6 +568,23 @@ models:
           areaM2: 64.1
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.6
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: HELD same-agent second pass; REASSIGNED GERS 293ede10->a6030e9a on 2-story size evidence, coordinator
+          index update required
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000455:
     gersId: null
     nrhpRefs:
@@ -661,33 +797,43 @@ models:
     gersId: 7220d2a0-4c1c-4510-a12e-0423611fd699
     nrhpRefs:
     - '98001323'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 7220d2a0-4c1c-4510-a12e-0423611fd699 score 63.0 dist 2.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'HELD independent re-judge stage-5 mean 3.1: boarded upper windows/bands/finials improved, but north storefronts/central
+      arch/name panel not legible in render viewpoint; footprint 11.9m vs 44ft/13.4m nomination too-small'
+    heldRefs:
+    - '98001323'
     county: Wright
     countySlug: wright
     alsoInCounties: []
     overture:
     - gersId: 7220d2a0-4c1c-4510-a12e-0423611fd699
       version: 1
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 819546
+    sha256: 91ce09bf9c2df5c85453ec4fb046af2578de7711d4e76874316320dfde03d1af
     web:
     - ref: '98001323'
       name: Fillmore Block
       city: Dows
       county: Wright
       address: Jct. of Ellsworth and Garfield
-      lon: -93.49994121699996
-      lat: 42.65631857900007
+      lon: -93.500039
+      lat: 42.6563655
       gers: 7220d2a0-4c1c-4510-a12e-0423611fd699
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 9.6
+    anchor:
+      lon: -93.500039
+      lat: 42.6563655
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000006000000a0c618b3006057c0a36e0ca606544540ac5791d1016057c00eaf35a506544540c4995fcd016057c0b9814c7cff5345400c699e6dff5f57c077c0d07eff534540f426d071ff5f57c0cdedb9a706544540a0c618b3006057c0a36e0ca606544540
     metadata:
       nrhp:
         ref: '98001323'
@@ -744,3 +890,20 @@ models:
           areaM2: 64.2
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: 'HELD independent re-judge stage-5 mean 3.1: boarded upper windows/bands/finials improved, but north
+          storefronts/central arch/name panel not legible in render viewpoint; footprint 11.9m vs 44ft/13.4m nomination too-small'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving

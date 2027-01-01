@@ -11,43 +11,59 @@ boundsEnvelopePlus1km:
 - 41.856356
 counts:
   entries: 10
-  finished: 0
-  held: 0
-  queued: 7
+  finished: 1
+  held: 6
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   d1fcc9dd-d316-41ba-8cf9-154983c50f32:
     gersId: d1fcc9dd-d316-41ba-8cf9-154983c50f32
     nrhpRefs:
     - '66000336'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS d1fcc9dd-d316-41ba-8cf9-154983c50f32 score 120.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: District nomination (Amana Colonies) gives no building-specific description of Upper South Hotel; model uses
+      district vernacular (large rectangular gable-roofed brick, white trim, plain sash) on the matched footprint, so openings/features/material
+      are inferred, not evidenced for this building.
+    heldRefs:
+    - '66000336'
     county: Iowa
     countySlug: iowa
     alsoInCounties: []
     overture:
     - gersId: d1fcc9dd-d316-41ba-8cf9-154983c50f32
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 265746
+    sha256: 69f851112fc382eace5c61a1d513162e1b9fdaf9d0836da25f4981dafe76a253
     web:
     - ref: '66000336'
       name: Upper South Hotel
       city: Middle Amana
       county: Iowa
       address: NE Iowa County
-      lon: -91.96822005699994
-      lat: 41.76570681900006
+      lon: -91.9682042
+      lat: 41.76562993333333
       gers: d1fcc9dd-d316-41ba-8cf9-154983c50f32
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 12.2
+    anchor:
+      lon: -91.9682042
+      lat: 41.76562993333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000009000000b29bbe43f6fd56c02a519bddffe144407008556af6fd56c053d048dfffe14440cff98447f6fd56c06828493206e24440dab2d716f9fd56c03ed7ad5406e2444045381c4cf9fd56c014ed2aa4fce14440bd74eed1f6fd56c0913c2185fce1444022991fc9f6fd56c0a273c817fee14440e136644df6fd56c09036e911fee14440b29bbe43f6fd56c02a519bddffe14440
+      bbox:
+      - -91.96835327148438
+      - 41.76551818847656
+      - -91.96815490722656
+      - 41.76581954956055
     metadata:
       nrhp:
         ref: '66000336'
@@ -93,22 +109,38 @@ models:
           evidence:
           - dist 24.3m
           - polygon-overlap 1.00
-        - gers: 5340e951-8744-454f-9c7e-e645314c2b9c
+        - gers: ece601fe-802f-47da-be8e-5614fb785e11
           version: 4
           score: 30.0
-          distM: 71.6
-          areaM2: 123.4
+          distM: 348.7
+          areaM2: 130.4
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: a2036db9-a390-42e3-acc0-159af901e848
+        - gers: 257319fc-c676-4b9c-9889-9b77cfef192b
           version: 4
           score: 30.0
-          distM: 80.9
-          areaM2: 544.0
+          distM: 239.9
+          areaM2: 228.3
           name: null
           evidence:
           - polygon-overlap 1.00
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: District nomination (Amana Colonies) gives no building-specific description of Upper South Hotel; model
+          uses district vernacular (large rectangular gable-roofed brick, white trim, plain sash) on the matched footprint,
+          so openings/features/material are inferred, not evidenced for this building.
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-77000519:
     gersId: null
     nrhpRefs:
@@ -194,10 +226,10 @@ models:
     gersId: 680d4635-05c7-4dbd-b231-c324942fcb42
     nrhpRefs:
     - '81000247'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 680d4635-05c7-4dbd-b231-c324942fcb42 score 49.0 dist 16.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Iowa
     countySlug: iowa
@@ -205,22 +237,35 @@ models:
     overture:
     - gersId: 680d4635-05c7-4dbd-b231-c324942fcb42
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 402663
+    sha256: 74d2d18736020f9f91ecf14b981119035f931fedff6612d837bd6c9fedf05d22
     web:
     - ref: '81000247'
       name: Iowa County Courthouse
       city: Marengo
       county: Iowa
       address: Court Ave.
-      lon: -92.07085533799994
-      lat: 41.79797739000003
+      lon: -92.07054124
+      lat: 41.79819296
       gers: 680d4635-05c7-4dbd-b231-c324942fcb42
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 41.8
+    anchor:
+      lon: -92.07054124
+      lat: 41.79819296
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000006af2391c820457c0a129e0432ee64440a4e4d539860457c0656d533c2ee644405c076234860457c087003b9226e6444058b55a16820457c02efdf09826e644406af2391c820457c0a129e0432ee64440
+      bbox:
+      - -92.07069396972656
+      - 41.79804611206055
+      - -92.07042694091797
+      - 41.79829025268555
     metadata:
       nrhp:
         ref: '81000247'
@@ -280,37 +325,67 @@ models:
           name: null
           evidence:
           - dist 23.8m
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.7
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   443cf43e-f1aa-4a08-8b20-5f458e07d906:
     gersId: 443cf43e-f1aa-4a08-8b20-5f458e07d906
     nrhpRefs:
     - '82002622'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 443cf43e-f1aa-4a08-8b20-5f458e07d906 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Footprint is a 10x27.6 m rectangle merging house with long south garage/wing (photo 1); house modelled at
+      north end with low garage mass south, so footprint fit is poor though house form is evidenced; encircling porch does
+      not read in render and openings are irregular.
+    heldRefs:
+    - '82002622'
     county: Iowa
     countySlug: iowa
     alsoInCounties: []
     overture:
     - gersId: 443cf43e-f1aa-4a08-8b20-5f458e07d906
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 264288
+    sha256: 347ab1017d789891c2819db787d9876f55b766984f15c422867ef74d608e429a
     web:
     - ref: '82002622'
       name: Baird, E. J., House
       city: Millersburg
       county: Iowa
       address: Jackson and Fremont Sts.
-      lon: -92.15889360699998
-      lat: 41.57248873900005
+      lon: -92.1588936
+      lat: 41.57248
       gers: 443cf43e-f1aa-4a08-8b20-5f458e07d906
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.8
+    anchor:
+      lon: -92.1588936
+      lat: 41.57248
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000850838842a0a57c0fe2b2b4d4ac944405a0d897b2c0a57c0fe2b2b4d4ac944402b89ec832c0a57c08542041c42c944406dc669882a0a57c08542041c42c94440850838842a0a57c0fe2b2b4d4ac94440
+      bbox:
+      - -92.15898132324219
+      - 41.57232666015625
+      - -92.15884399414062
+      - 41.57258605957031
     metadata:
       nrhp:
         ref: '82002622'
@@ -351,52 +426,83 @@ models:
           areaM2: 268.0
           name: null
           evidence: []
-        - gers: 5f472e33-d901-4de8-a361-04d848cbcb58
+        - gers: 35d6b15c-fd67-4613-b747-f0bd0a03ab94
           version: 4
           score: 0.0
-          distM: 238.1
-          areaM2: 68.5
+          distM: 276.9
+          areaM2: 148.4
           name: null
           evidence: []
-        - gers: 7b5e70c8-d869-45de-93ae-097ca697fca7
+        - gers: 63a1021f-bab6-42bb-bba4-581ba0747087
           version: 4
           score: 0.0
-          distM: 205.2
-          areaM2: 247.8
+          distM: 296.9
+          areaM2: 59.1
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 2.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: Footprint is a 10x27.6 m rectangle merging house with long south garage/wing (photo 1); house modelled
+          at north end with low garage mass south, so footprint fit is poor though house form is evidenced; encircling porch
+          does not read in render and openings are irregular.
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   c8b5113c-2269-43d0-8bd7-d71f9def9308:
     gersId: c8b5113c-2269-43d0-8bd7-d71f9def9308
     nrhpRefs:
     - '83000370'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c8b5113c-2269-43d0-8bd7-d71f9def9308 score 19.0 dist 21.0m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge (post-finalize candidate) mean 3.40 below pass bar / footprint fit 3.0; largest: two
+      very narrow first-floor windows flanking the tower (nomination Section 7) are missing, bullseye disc renders spoked/clock-like,
+      west chimney is blue-accent'
+    heldRefs:
+    - '83000370'
     county: Iowa
     countySlug: iowa
     alsoInCounties: []
     overture:
     - gersId: c8b5113c-2269-43d0-8bd7-d71f9def9308
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 324397
+    sha256: e155f87d97f71cbdd31d6807fb0caf07397f023458c1445cdff68c753cfbbcb5
     web:
     - ref: '83000370'
       name: Lenox Township Church of the New Jersalem
       city: Norway
       county: Iowa
       address: S of Norway
-      lon: -91.92836474099994
-      lat: 41.847355794000066
+      lon: -91.92869957
+      lat: 41.84729575
       gers: c8b5113c-2269-43d0-8bd7-d71f9def9308
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.3
+      total: 11.2
+    anchor:
+      lon: -91.92869957
+      lat: 41.84729575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000090c07a3771fb56c05396218e75ec44406125d52d71fb56c0e9bd8cbd72ec4440e5266a696efb56c0ddb3aed172ec44404a62a4726efb56c0478c43a275ec444090c07a3771fb56c05396218e75ec4440
+      bbox:
+      - -91.92878723144531
+      - 41.84724807739258
+      - -91.9286117553711
+      - 41.84734344482422
     metadata:
       nrhp:
         ref: '83000370'
@@ -450,38 +556,70 @@ models:
           areaM2: 204.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: 'independent re-judge (post-finalize candidate) mean 3.40 below pass bar / footprint fit 3.0; largest:
+          two very narrow first-floor windows flanking the tower (nomination Section 7) are missing, bullseye disc renders
+          spoked/clock-like, west chimney is blue-accent'
+        review_status: independent re-judge (did not sculpt/fix), post-finalize candidate, 2027-01-01
+        note: ship everything, quality noted; iterate up to 10 while improving
   d0cb82a6-6217-4165-8dce-7d194a67f038:
     gersId: d0cb82a6-6217-4165-8dce-7d194a67f038
     nrhpRefs:
     - '83000371'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS d0cb82a6-6217-4165-8dce-7d194a67f038 score 28.0 dist 12.0m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent judge mean 3.20 below pass bar / footprint fit 2.5; largest: footprint wider than nave and listing
+      is church+rectory+AOH hall+cemetery complex, only church modelled'
+    heldRefs:
+    - '83000371'
     county: Iowa
     countySlug: iowa
     alsoInCounties: []
     overture:
     - gersId: d0cb82a6-6217-4165-8dce-7d194a67f038
       version: 4
+    footprintProblem: one-of-several
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 484741
+    sha256: 4adbdcdbc55df4d7591322416bfc8178b4db8bfdd6ed532c2ca9269102bfdb39
     web:
     - ref: '83000371'
       name: St. Michael's Church, Cemetery, Rectory and Ancient Order of Hibernians Hall
       city: Parnell
       county: Iowa
       address: E of Parnell on F 52
-      lon: -91.91355295199997
-      lat: 41.589981333000026
+      lon: -91.91381427
+      lat: 41.59002143
       gers: d0cb82a6-6217-4165-8dce-7d194a67f038
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 20.6
+    anchor:
+      lon: -91.91381427
+      lat: 41.59002143
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000070000006d91b41b7dfa56c02516421889cb44400168942e7dfa56c03eeeb66686cb4440d8309e9c7cfa56c06e72535e86cb4440fcc165ba7cfa56c0170be82a82cb4440a454c2137afa56c09a5fcd0182cb444080acf1e379fa56c0ae6f16e588cb44406d91b41b7dfa56c02516421889cb4440
+      bbox:
+      - -91.91390228271484
+      - 41.58990478515625
+      - -91.91368865966797
+      - 41.59012222290039
     metadata:
       nrhp:
         ref: '83000371'
@@ -507,34 +645,51 @@ models:
           name: null
           evidence:
           - dist 12.0m
-        - gers: 35197078-c125-462d-9a90-b8af877de733
+        - gers: 558c3298-2bd1-4308-abcf-efd4102809fc
           version: 4
           score: 0.0
-          distM: 160.9
-          areaM2: 182.8
+          distM: 214.7
+          areaM2: 43.8
           name: null
           evidence: []
-        - gers: 53dda33b-a51b-4c20-abe5-22ea32d4b10a
+        - gers: e5e06899-8c64-483b-9cd7-33f13f1ace08
           version: 4
           score: 0.0
-          distM: 178.7
-          areaM2: 163.5
+          distM: 217.7
+          areaM2: 670.3
           name: null
           evidence: []
-        - gers: 6abccf67-0265-4b02-a1b3-4e0ec581044b
+        - gers: f6b85016-2790-4985-b669-61f994b61176
           version: 4
           score: 0.0
-          distM: 149.5
-          areaM2: 101.2
+          distM: 248.6
+          areaM2: 406.6
           name: null
           evidence: []
-        - gers: 9420eca3-150f-46bc-ae5b-dda7b025c77e
+        - gers: 8d5003f0-4319-493d-ac88-7e524299943e
           version: 4
           score: 0.0
-          distM: 119.8
-          areaM2: 125.8
+          distM: 246.9
+          areaM2: 78.0
           name: null
           evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: one-of-several
+        held_reason: 'independent judge mean 3.20 below pass bar / footprint fit 2.5; largest: footprint wider than nave and
+          listing is church+rectory+AOH hall+cemetery complex, only church modelled'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-85001381:
     gersId: null
     nrhpRefs:
@@ -696,34 +851,48 @@ models:
     gersId: 40f69f4a-91c6-4796-9e82-adbf35bb2bc6
     nrhpRefs:
     - '90001196'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 40f69f4a-91c6-4796-9e82-adbf35bb2bc6 score 29.2 dist 10.8m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge (post-finalize candidate) mean 3.30 below pass bar / footprint fit 2.5; largest: footprint
+      9.1 m wide vs nomination 35x55 ft (10.7x16.8 m), model (incl. west annex) necessarily extends beyond it'
+    heldRefs:
+    - '90001196'
     county: Iowa
     countySlug: iowa
     alsoInCounties: []
     overture:
     - gersId: 40f69f4a-91c6-4796-9e82-adbf35bb2bc6
       version: 1
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 449218
+    sha256: ec78f2cdd7fe2ac430a39fda29d8b4d3258f08a6792c8bfdcfd9f239f5dd1897
     web:
     - ref: '90001196'
       name: Ladora Savings Bank
       city: Ladora
       county: Iowa
       address: 811 Pacific St.
-      lon: -92.18376288699994
-      lat: 41.75478968800007
+      lon: -92.18392703
+      lat: 41.75492215
       gers: 40f69f4a-91c6-4796-9e82-adbf35bb2bc6
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 9.5
+    anchor:
+      lon: -92.18392703
+      lat: 41.75492215
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 0103000000010000000500000000ae64c7c60b57c05310f230a3e044400ca4d5dac50b57c0b558e59d9ee04440c59e8724c40b57c0553607639fe04440ef48ab10c50b57c0f4ed13f6a3e0444000ae64c7c60b57c05310f230a3e04440
+      bbox:
+      - -92.18402099609375
+      - 41.75483703613281
+      - -92.18384552001953
+      - 41.7550048828125
     metadata:
       nrhp:
         ref: '90001196'
@@ -780,38 +949,69 @@ models:
           areaM2: 57.1
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 3.3
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: 'independent re-judge (post-finalize candidate) mean 3.30 below pass bar / footprint fit 2.5; largest:
+          footprint 9.1 m wide vs nomination 35x55 ft (10.7x16.8 m), model (incl. west annex) necessarily extends beyond it'
+        review_status: independent re-judge (did not sculpt/fix), post-finalize candidate, 2027-01-01
+        note: ship everything, quality noted; iterate up to 10 while improving
   6e8b4d1f-e597-4880-b6c3-d2d628067d59:
     gersId: 6e8b4d1f-e597-4880-b6c3-d2d628067d59
     nrhpRefs:
     - '96000697'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 6e8b4d1f-e597-4880-b6c3-d2d628067d59 score 31.3 dist 8.7m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent judge mean 3.10 below pass bar / footprint fit 3.0; largest: porch roofs still heavy/steep segmented
+      slabs vs low pedimented portico+wraparound porch in photo'
+    heldRefs:
+    - '96000697'
     county: Iowa
     countySlug: iowa
     alsoInCounties: []
     overture:
     - gersId: 6e8b4d1f-e597-4880-b6c3-d2d628067d59
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 647686
+    sha256: ebcb81f33ba1805dc0a5d2c2db1b0a197820edb950fed5082d8b61eaf7e24da6
     web:
     - ref: '96000697'
       name: Hughes, David and M. Maria, House
       city: Williamsburg
       county: Iowa
       address: 101 W. Penn St.
-      lon: -92.00763072099994
-      lat: 41.659464136000054
+      lon: -92.00779872
+      lat: 41.65946644
       gers: 6e8b4d1f-e597-4880-b6c3-d2d628067d59
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 12.6
+    anchor:
+      lon: -92.00779872
+      lat: 41.65946644
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000b000000fa9b5088800057c0881634886ad44440b8d73851810057c0881634886ad44440477b174a810057c08a28dce165d44440e9a9c42b7f0057c013ded4f665d4444042ad0e257f0057c05f13888d68d444403602f1ba7e0057c0894a7e1f69d4444018a42ab77e0057c05303722e6ad44440895c70067f0057c0cf66d5e76ad44440128596757f0057c01184752d6bd444405f926f5b800057c0708cae1c6bd44440fa9b5088800057c0881634886ad44440
+      bbox:
+      - -92.00789642333984
+      - 41.659358978271484
+      - -92.00772094726562
+      - 41.65952682495117
     metadata:
       nrhp:
         ref: '96000697'
@@ -865,3 +1065,20 @@ models:
           areaM2: 248.2
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: 'independent judge mean 3.10 below pass bar / footprint fit 3.0; largest: porch roofs still heavy/steep
+          segmented slabs vs low pedimented portico+wraparound porch in photo'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving

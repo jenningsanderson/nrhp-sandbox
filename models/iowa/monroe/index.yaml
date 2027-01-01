@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 10
   finished: 0
-  held: 0
-  queued: 7
+  held: 7
+  queued: 0
   unmatched: 3
   publishableRefs: 0
 models:
@@ -21,33 +21,43 @@ models:
     gersId: 8e76dc46-1648-43e0-8fa3-5516f2d91c1a
     nrhpRefs:
     - '81000258'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 8e76dc46-1648-43e0-8fa3-5516f2d91c1a score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 2.80 below pass bar/gate; Footprint fit fails gate (13.7x15.1 m/183 m2 fragment
+      vs ~28x20 m true block; do not shrink to fragment) AND judged render.png again shows rear/side, not the claimed north
+      photo el
+    heldRefs:
+    - '81000258'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 8e76dc46-1648-43e0-8fa3-5516f2d91c1a
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1033786
+    sha256: 7e450d87501b1b77cb4baedeeae6a695cd74dad2fd6618df11477874d38c7b9e
     web:
     - ref: '81000258'
       name: Monroe County Courthouse
       city: Albia
       county: Monroe
       address: Main St.
-      lon: -92.80749182199997
-      lat: 41.02916749700006
+      lon: -92.80743767
+      lat: 41.02923067
       gers: 8e76dc46-1648-43e0-8fa3-5516f2d91c1a
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.2
+      total: 19.5
+    anchor:
+      lon: -92.80743767
+      lat: 41.02923067
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
     metadata:
       nrhp:
         ref: '81000258'
@@ -104,37 +114,64 @@ models:
           areaM2: 70.5
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 2.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-small
+        held_reason: independent re-judge stage-5 mean 2.80 below pass bar/gate; Footprint fit fails gate (13.7x15.1 m/183
+          m2 fragment vs ~28x20 m true block; do not shrink to fragment) AND judged render.png again shows rear/side, not
+          the claimed north photo el
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31; see Re-Judge section below
+        note: ship everything, quality noted; iterate up to 10 while improving
   19859fd7-4382-47c6-826a-6ea728983457:
     gersId: 19859fd7-4382-47c6-826a-6ea728983457
     nrhpRefs:
     - '83000393'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 19859fd7-4382-47c6-826a-6ea728983457 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 below bar (mean 2.78); merged too-big footprint unchanged; mass still bulky vs
+      tall narrow house, open porch/balcony now legible but underscaled
+    heldRefs:
+    - '83000393'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 19859fd7-4382-47c6-826a-6ea728983457
       version: 1
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 700087
+    sha256: 1aa0ef6249394e5dce8f9835136987508418ca418503d3297f8957ed3832afda
     web:
     - ref: '83000393'
       name: Perry, T. B., House
       city: Albia
       county: Monroe
       address: 212 Benton Ave., W.
-      lon: -92.80619121999996
-      lat: 41.02646289200004
+      lon: -92.8062321
+      lat: 41.0265333
       gers: 19859fd7-4382-47c6-826a-6ea728983457
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 12.0
+    anchor:
+      lon: -92.8062321
+      lat: 41.0265333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 0103000000010000000a00000092b64ce19c3357c0650ffe8f5d834440369b7dd4953357c08f8eab915d83444096babfd5953357c01234c1cb67834440be30992a983357c01234c1cb67834440f4d02d2a983357c06d0f311466834440a65e5c4f993357c06d0f31146683444070bec74f993357c041b22550698344408196ae609b3357c0acf24e4f69834440277623e29c3357c0019bbd7d6783444092b64ce19c3357c0650ffe8f5d834440
     metadata:
       nrhp:
         ref: '83000393'
@@ -176,13 +213,6 @@ models:
           areaM2: 1069.7
           name: null
           evidence: []
-        - gers: 359c489b-89c7-4f0a-a1da-f9d0dab7e1dd
-          version: 4
-          score: 0.0
-          distM: 295.8
-          areaM2: 281.6
-          name: null
-          evidence: []
         - gers: 8770e086-9650-4c4d-9ab6-b7db9783bba7
           version: 4
           score: 0.0
@@ -190,37 +220,71 @@ models:
           areaM2: 63.3
           name: null
           evidence: []
+        - gers: 65ea6c46-e35a-4d27-b9a7-c325befdb33c
+          version: 4
+          score: 0.0
+          distM: 284.8
+          areaM2: 76.2
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: held
+        score: 2.78
+        mean: 2.78
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.2
+          materials_color: 3.2
+          footprint_fit: 1.5
+        footprint_fit: 1.5
+        footprint_problem: too-big
+        held_reason: independent re-judge stage-5 below bar (mean 2.78); merged too-big footprint unchanged; mass still bulky
+          vs tall narrow house, open porch/balcony now legible but underscaled
+        review_status: independent re-judge stage-5 (not sculptor), 2026-12-31
+        note: ship everything, quality noted; iterate up to 10 while improving
   6c3ebbe8-2d1e-4297-9472-5ccd96e80573:
     gersId: 6c3ebbe8-2d1e-4297-9472-5ccd96e80573
     nrhpRefs:
     - '84001289'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 6c3ebbe8-2d1e-4297-9472-5ccd96e80573 score 34.3 dist 5.7m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 below bar (mean 3.2); wrong-shape merged rectangle footprint; mean below bar
+      despite portico fix
+    heldRefs:
+    - '84001289'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 6c3ebbe8-2d1e-4297-9472-5ccd96e80573
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 500044
+    sha256: 2aec4e238766fddfe84d4607ac49ac232e654859d13c8dde800973cd4ff717d4
     web:
     - ref: '84001289'
       name: Noble-Kendall House
       city: Albia
       county: Monroe
       address: 209 E. Benton Ave.
-      lon: -92.80523722899994
-      lat: 41.027272036000056
+      lon: -92.8050918
+      lat: 41.027388
       gers: 6c3ebbe8-2d1e-4297-9472-5ccd96e80573
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 11.0
+    anchor:
+      lon: -92.8050918
+      lat: 41.027388
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000002d414640853357c0e694809884834440eae923f0873357c0878c47a984834440a323b9fc873357c0a2b8e34d7e834440ce380d51853357c001c11c3d7e8344402d414640853357c0e694809884834440
     metadata:
       nrhp:
         ref: '84001289'
@@ -277,6 +341,23 @@ models:
           name: King Opera House
           evidence:
           - name-sim 0.57 'King Opera House'
+      footprintNote: wrong-shape
+      quality:
+        verdict: held
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.4
+          openings_bays: 3.2
+          features: 3.5
+          materials_color: 3.4
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: independent re-judge stage-5 below bar (mean 3.2); wrong-shape merged rectangle footprint; mean below
+          bar despite portico fix
+        review_status: independent re-judge stage-5 (not sculptor), 2026-12-31
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-85000007:
     gersId: null
     nrhpRefs:
@@ -349,14 +430,6 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: ee5f9c9e-3b85-429a-aecd-855671fcfdf1
-          version: 4
-          score: 30.0
-          distM: 112.2
-          areaM2: 659.3
-          name: null
-          evidence:
-          - polygon-overlap 1.00
         - gers: 9c1861d9-1c36-4ca1-8cf6-a70ea487c11e
           version: 2
           score: 30.0
@@ -365,37 +438,55 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
+        - gers: 02d3bd27-16c4-484f-99dc-bfff147f79fc
+          version: 1
+          score: 30.0
+          distM: 114.7
+          areaM2: 420.4
+          name: null
+          evidence:
+          - polygon-overlap 1.00
   4b400914-daae-4397-bb9b-a4e85a06da77:
     gersId: 4b400914-daae-4397-bb9b-a4e85a06da77
     nrhpRefs:
     - '85001379'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4b400914-daae-4397-bb9b-a4e85a06da77 score 34.5 dist 5.5m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 below bar (mean 3.36); mean below 3.5; solarium sash/hoodmold profile tokenised,
+      footprint borderline rectangle
+    heldRefs:
+    - '85001379'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 4b400914-daae-4397-bb9b-a4e85a06da77
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 633885
+    sha256: 868e9116abc033e8d592ecc767f209eb54e584ad79b62cc3565a702e294ea763
     web:
     - ref: '85001379'
       name: Elbert-Bates House
       city: Albia
       county: Monroe
       address: 106 2nd Ave., W.
-      lon: -92.80976388699997
-      lat: 41.02502747300008
+      lon: -92.8099
+      lat: 41.0249442
       gers: 4b400914-daae-4397-bb9b-a4e85a06da77
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.2
+    anchor:
+      lon: -92.8099
+      lat: 41.0249442
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000006f2f698cd63357c06b44300e2e834440a5d8d138d43357c03cc093162e83444076543541d43357c0d3f6afac348344403fabcc94d63357c0d3f6afac348344406f2f698cd63357c06b44300e2e834440
     metadata:
       nrhp:
         ref: '85001379'
@@ -435,51 +526,78 @@ models:
           areaM2: 142.3
           name: null
           evidence: []
-        - gers: 3289092c-36c4-43a7-b0b8-e67317943c79
+        - gers: 2ac267dd-e6eb-4975-8606-f7b4f6cc37c3
           version: 4
           score: 0.0
-          distM: 299.9
-          areaM2: 62.5
+          distM: 294.5
+          areaM2: 106.8
           name: null
           evidence: []
-        - gers: 0d1df8f6-c5d2-4de0-9ab3-5ede2cc9d719
+        - gers: 55056b95-d6c0-4b59-8ed1-fc52a42d2887
           version: 4
           score: 0.0
-          distM: 272.0
-          areaM2: 242.9
+          distM: 289.9
+          areaM2: 294.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: held
+        score: 3.36
+        mean: 3.36
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.4
+          features: 3.6
+          materials_color: 3.3
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: independent re-judge stage-5 below bar (mean 3.36); mean below 3.5; solarium sash/hoodmold profile tokenised,
+          footprint borderline rectangle
+        review_status: independent re-judge stage-5 (not sculptor), 2026-12-31
+        note: ship everything, quality noted; iterate up to 10 while improving
   e4b159c5-579e-456f-b6cc-c59e6f1ee407:
     gersId: e4b159c5-579e-456f-b6cc-c59e6f1ee407
     nrhpRefs:
     - '86001465'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS e4b159c5-579e-456f-b6cc-c59e6f1ee407 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 below bar (mean 3.22); rectangular wrong-shape footprint for true-round barn;
+      model itself strong
+    heldRefs:
+    - '86001465'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: e4b159c5-579e-456f-b6cc-c59e6f1ee407
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 238400
+    sha256: 6d2a182e1b9614ab299c68097b31285995cf2ef6aa890a3403ec3656561fccac
     web:
     - ref: '86001465'
       name: Clark Round Barn
       city: Tyrone
       county: Monroe
       address: CR T7H
-      lon: -92.88073982999998
-      lat: 40.979359929000054
+      lon: -92.88069
+      lat: 40.979376
       gers: e4b159c5-579e-456f-b6cc-c59e6f1ee407
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 12.0
+    anchor:
+      lon: -92.88069
+      lat: 40.979376
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000bf60376c5b3857c025404d2d5b7d4440842ee1d05b3857c03543aa285e7d44404694f6065f3857c09b3c65355d7d444082c64ca25e3857c08a39083a5a7d4440bf60376c5b3857c025404d2d5b7d4440
     metadata:
       nrhp:
         ref: '86001465'
@@ -535,38 +653,64 @@ models:
           areaM2: 72.2
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: held
+        score: 3.22
+        mean: 3.22
+        scores:
+          massing_roof: 3.8
+          openings_bays: 3.3
+          features: 3.6
+          materials_color: 3.4
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: wrong-shape
+        held_reason: independent re-judge stage-5 below bar (mean 3.22); rectangular wrong-shape footprint for true-round
+          barn; model itself strong
+        review_status: independent re-judge stage-5 (not sculptor), 2026-12-31
+        note: ship everything, quality noted; iterate up to 10 while improving
   65742165-2f93-4f9b-8454-4cbc69b5a3df:
     gersId: 65742165-2f93-4f9b-8454-4cbc69b5a3df
     nrhpRefs:
     - '87000027'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 65742165-2f93-4f9b-8454-4cbc69b5a3df score 17.8 dist 22.2m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 below bar (mean 3.14); too-small assumptive footprint excludes wings; cobblestone
+      cladding still flat
+    heldRefs:
+    - '87000027'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 65742165-2f93-4f9b-8454-4cbc69b5a3df
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 538369
+    sha256: 7954acd7223dc9cbb0b7c1c9524d0f61737d66e41d64a3a045dc060db6a79db8
     web:
     - ref: '87000027'
       name: Jenkins, Dr. George A., House
       city: Albia
       county: Monroe
       address: 223 S. C St.
-      lon: -92.81214515299996
-      lat: 41.024220601000025
+      lon: -92.8124545
+      lat: 41.02428
       gers: 65742165-2f93-4f9b-8454-4cbc69b5a3df
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.8
+      total: 11.2
+    anchor:
+      lon: -92.8124545
+      lat: 41.02428
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000787e5182fe3357c0cdcb61f71d83444000000000003457c0cdcb61f71d83444000000000003457c09a266c3f19834440787e5182fe3357c09a266c3f19834440787e5182fe3357c0cdcb61f71d834440
     metadata:
       nrhp:
         ref: '87000027'
@@ -606,20 +750,37 @@ models:
           areaM2: 172.1
           name: null
           evidence: []
-        - gers: 3289092c-36c4-43a7-b0b8-e67317943c79
+        - gers: 2caa6db0-58cf-4679-a433-f1f2b2e77ac0
           version: 4
           score: 0.0
-          distM: 179.4
-          areaM2: 62.5
+          distM: 291.9
+          areaM2: 104.0
           name: null
           evidence: []
-        - gers: 0d1df8f6-c5d2-4de0-9ab3-5ede2cc9d719
+        - gers: 8f941822-5cf2-4b19-9edb-1caaf88311ff
           version: 4
           score: 0.0
-          distM: 171.1
-          areaM2: 242.9
+          distM: 269.9
+          areaM2: 93.0
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: held
+        score: 3.14
+        mean: 3.14
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.2
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-small
+        held_reason: independent re-judge stage-5 below bar (mean 3.14); too-small assumptive footprint excludes wings; cobblestone
+          cladding still flat
+        review_status: independent re-judge stage-5 (not sculptor), 2026-12-31
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-92000426:
     gersId: null
     nrhpRefs:
@@ -739,33 +900,43 @@ models:
     gersId: 8c866a89-4737-4947-a942-f130524f8b93
     nrhpRefs:
     - '94001100'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 8c866a89-4737-4947-a942-f130524f8b93 score 39.1 dist 0.9m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 below bar (mean 3.42); mean just below 3.5; bay/cornice and wing material split
+      still tokenised
+    heldRefs:
+    - '94001100'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 8c866a89-4737-4947-a942-f130524f8b93
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 381013
+    sha256: 83e65c7ce1fe75515389b38f18943e8b1ee921900f43b2a0d38b0fbc463f78be
     web:
     - ref: '94001100'
       name: White, Arvine and Elizabeth W., House
       city: Albia
       county: Monroe
       address: 309 N. Main St.
-      lon: -92.80748763099996
-      lat: 41.030608795000035
+      lon: -92.807616
+      lat: 41.0305905
       gers: 8c866a89-4737-4947-a942-f130524f8b93
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.8
+      total: 8.8
+    anchor:
+      lon: -92.807616
+      lat: 41.0305905
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008177f2e9b13357c0249c16bce88344407765170cae3357c0249c16bce88344407765170cae3357c05875560bec8344408177f2e9b13357c05875560bec8344408177f2e9b13357c0249c16bce8834440
     metadata:
       nrhp:
         ref: '94001100'
@@ -798,18 +969,18 @@ models:
           areaM2: 120.6
           name: null
           evidence: []
+        - gers: f5092751-875b-406e-b4f1-8d920ff27ab0
+          version: 1
+          score: 0.0
+          distM: 290.8
+          areaM2: 1519.6
+          name: null
+          evidence: []
         - gers: 9a5038bd-e012-46cb-817a-88839855353b
           version: 4
           score: 0.0
           distM: 293.1
           areaM2: 251.3
-          name: null
-          evidence: []
-        - gers: 465b2085-b2e4-49e6-96c3-2c184bfcda23
-          version: 4
-          score: 0.0
-          distM: 292.4
-          areaM2: 492.4
           name: null
           evidence: []
         - gers: b5a1cb36-5905-4cd6-a073-adb9a564ea5f
@@ -819,3 +990,20 @@ models:
           areaM2: 141.0
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: held
+        score: 3.42
+        mean: 3.42
+        scores:
+          massing_roof: 3.7
+          openings_bays: 3.5
+          features: 3.4
+          materials_color: 3.3
+          footprint_fit: 3.2
+        footprint_fit: 3.2
+        footprint_problem: none
+        held_reason: independent re-judge stage-5 below bar (mean 3.42); mean just below 3.5; bay/cornice and wing material
+          split still tokenised
+        review_status: independent re-judge stage-5 (not sculptor), 2026-12-31
+        note: ship everything, quality noted; iterate up to 10 while improving

@@ -11,43 +11,59 @@ boundsEnvelopePlus1km:
 - 40.874282
 counts:
   entries: 9
-  finished: 0
-  held: 0
-  queued: 7
+  finished: 2
+  held: 5
+  queued: 0
   unmatched: 2
-  publishableRefs: 0
+  publishableRefs: 2
 models:
-  d6cdc278-2555-4311-8765-9b2725297b09:
-    gersId: d6cdc278-2555-4311-8765-9b2725297b09
+  d1c83303-fafb-4380-8459-6b55a7edf9fb:
+    gersId: d1c83303-fafb-4380-8459-6b55a7edf9fb
     nrhpRefs:
     - 08001382
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS d6cdc278-2555-4311-8765-9b2725297b09 score 37.5 dist 2.5m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge below bar (mean 3.20): Paired sash densified the west front and frame addition now reads
+      distinct from brick wing, but long side elevations remain comparatively sparse and the west centre gable/arched parapet/round
+      blind window still do not read clearly in the render.'
+    heldRefs:
+    - 08001382
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
-    - gersId: d6cdc278-2555-4311-8765-9b2725297b09
+    - gersId: d1c83303-fafb-4380-8459-6b55a7edf9fb
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 403990
+    sha256: 550c4ca708895794509a9d3789120f46ac8a35159dac58bb2c095ffe5eb6a5c5
     web:
     - ref: 08001382
       name: Iowan's Hotel
       city: Essex
       county: Page
       address: 508 E. Railroad St.
-      lon: -95.30756551999997
-      lat: 40.83617323200008
-      gers: d6cdc278-2555-4311-8765-9b2725297b09
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.3069305
+      lat: 40.8361395
+      gers: d1c83303-fafb-4380-8459-6b55a7edf9fb
+      eave: 10.8
+      total: 13.3
+    anchor:
+      lon: -95.3069305
+      lat: 40.8361395
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000070000005358a9a0a2d357c0594e42e90b6b4440ecdcb419a7d357c0aca8c1340c6b444057790261a7d357c03ab01c21036b4440d6027b4ca4d357c0874d64e6026b4440350bb43ba4d357c08cd651d5046b444006bb61dba2d357c01b6327bc046b44405358a9a0a2d357c0594e42e90b6b4440
+      bbox:
+      - -95.307106
+      - 40.8360252
+      - -95.3068008
+      - 40.8363113
     metadata:
       nrhp:
         ref: 08001382
@@ -104,37 +120,70 @@ models:
           areaM2: 58.8
           name: null
           evidence: []
-  ba6b5d58-7f38-4b1e-ae5f-f9f0a01b8138:
-    gersId: ba6b5d58-7f38-4b1e-ae5f-f9f0a01b8138
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: 'Independent re-judge below bar (mean 3.20): Paired sash densified the west front and frame addition
+          now reads distinct from brick wing, but long side elevations remain comparatively sparse and the west centre gable/arched
+          parapet/round blind window still do not read clearly in the render.'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
+  f811b27d-f0a5-4200-8b39-8fd4267ce9d8:
+    gersId: f811b27d-f0a5-4200-8b39-8fd4267ce9d8
     nrhpRefs:
     - '13001078'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS ba6b5d58-7f38-4b1e-ae5f-f9f0a01b8138 score 37.0 dist 3.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge below bar (mean 3.20): Full-height Doric portico/pediment, red clay-tile hip and window
+      bands now read well, but the near-square named outline still contradicts the documented 62x50 ft plan and Photos PDF
+      remains not digitized.'
+    heldRefs:
+    - '13001078'
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
-    - gersId: ba6b5d58-7f38-4b1e-ae5f-f9f0a01b8138
+    - gersId: f811b27d-f0a5-4200-8b39-8fd4267ce9d8
       version: 2
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 308067
+    sha256: 9f6cc6dcf090c6d2f4fcce5d8496726c92571bec56044c26fc19a8b0ec303b08
     web:
     - ref: '13001078'
       name: Clarinda Carnegie Library
       city: Clarinda
       county: Page
       address: 300 N. 16th St.
-      lon: -95.03853367899995
-      lat: 40.74248309800004
-      gers: ba6b5d58-7f38-4b1e-ae5f-f9f0a01b8138
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.03833975
+      lat: 40.74058383
+      gers: f811b27d-f0a5-4200-8b39-8fd4267ce9d8
+      eave: 7.8
+      total: 10.7
+    anchor:
+      lon: -95.03833975
+      lat: 40.74058383
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000bac6c26b72c257c0bd59deb0c85e44408a42267472c257c085d21742ce5e4440ca6a5fe575c257c0cc988235ce5e4440f9eefbdc75c257c099df1fa5c85e4440bac6c26b72c257c0bd59deb0c85e4440
+      bbox:
+      - -95.0384598
+      - 40.7404976
+      - -95.0382309
+      - 40.7406731
     metadata:
       nrhp:
         ref: '13001078'
@@ -192,37 +241,67 @@ models:
           name: Clarinda Carnegie Art Museum
           evidence:
           - name-sim 0.75 'Clarinda Carnegie Art Museum'
-  6746e52a-fd9f-43df-8847-e0bc257cd896:
-    gersId: 6746e52a-fd9f-43df-8847-e0bc257cd896
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: 'Independent re-judge below bar (mean 3.20): Full-height Doric portico/pediment, red clay-tile hip and
+          window bands now read well, but the near-square named outline still contradicts the documented 62x50 ft plan and
+          Photos PDF remains not digitized.'
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
+  7ae94b3a-d8af-48ee-9cfd-4d4b523ccd0a:
+    gersId: 7ae94b3a-d8af-48ee-9cfd-4d4b523ccd0a
     nrhpRefs:
     - '73000736'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 6746e52a-fd9f-43df-8847-e0bc257cd896 score 38.0 dist 2.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
-    - gersId: 6746e52a-fd9f-43df-8847-e0bc257cd896
+    - gersId: 7ae94b3a-d8af-48ee-9cfd-4d4b523ccd0a
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 391648
+    sha256: 8c195ec739593975d0a9db776e2d7ee9b9a667bc974a4be44006541dec5ac7c9
     web:
     - ref: '73000736'
       name: Hepburn, Col. William Peters, House
       city: Clarinda
       county: Page
       address: 321 W. Lincoln St.
-      lon: -95.04206897299997
-      lat: 40.74099004200008
-      gers: 6746e52a-fd9f-43df-8847-e0bc257cd896
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.0417304
+      lat: 40.74178228
+      gers: 7ae94b3a-d8af-48ee-9cfd-4d4b523ccd0a
+      eave: 7.0
+      total: 12.0
+    anchor:
+      lon: -95.0417304
+      lat: 40.74178228
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000700000049601855abc257c0ee5d83bef45e44403cf14174adc257c0ac9c07c1f45e444030d05a76adc257c0026553aef05e4440b55ec257aac257c0af66f8aaf05e4440563f8056aac257c01f5e21bdf25e4440de1fef55abc257c048ddcebef25e444049601855abc257c0ee5d83bef45e4440
+      bbox:
+      - -95.0418396
+      - 40.7417183
+      - -95.0416336
+      - 40.741848
     metadata:
       nrhp:
         ref: '73000736'
@@ -280,6 +359,21 @@ models:
           name: null
           evidence:
           - dist 24.3m
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: ''
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-75000697:
     gersId: null
     nrhpRefs:
@@ -355,44 +449,57 @@ models:
           areaM2: 155.8
           name: null
           evidence: []
-        - gers: e9c4f1cc-c09a-4bc4-9c74-d3d898b2f3a1
+        - gers: d7592da2-a969-45dc-9781-032918e45333
           version: 1
           score: 0.0
-          distM: 74.9
-          areaM2: 1688.4
-          name: Nodaway Valley Historical Museum
+          distM: 250.6
+          areaM2: 247.2
+          name: null
           evidence: []
-  e569cf48-a8f1-43a1-9939-728e235bab7d:
-    gersId: e569cf48-a8f1-43a1-9939-728e235bab7d
+  8db2765c-e57f-4108-8b8b-b11c596c33ff:
+    gersId: 8db2765c-e57f-4108-8b8b-b11c596c33ff
     nrhpRefs:
     - '81000262'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS e569cf48-a8f1-43a1-9939-728e235bab7d score 34.0 dist 6.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
-    - gersId: e569cf48-a8f1-43a1-9939-728e235bab7d
+    - gersId: 8db2765c-e57f-4108-8b8b-b11c596c33ff
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 702130
+    sha256: 1c95712e2ad2f5776364f8985146dca9c31d3c8a616bece3850742d9b9f6aead
     web:
     - ref: '81000262'
       name: Page County Courthouse
       city: Clarinda
       county: Page
       address: Main St.
-      lon: -95.03719688499996
-      lat: 40.736572111000044
-      gers: e569cf48-a8f1-43a1-9939-728e235bab7d
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.03715714
+      lat: 40.73875232
+      gers: 8db2765c-e57f-4108-8b8b-b11c596c33ff
+      eave: 11.5
+      total: 14.45
+    anchor:
+      lon: -95.03715714
+      lat: 40.73875232
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123 extract
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000110000003a56ce8360c257c007623486945e4440bc5cc47762c257c073a25d85945e4440f1fc587762c257c0d9b5bddd925e44400e6cf01964c257c044f6e6dc925e4440440c851964c257c0d624d3fc8c5e4440a431ff8d62c257c0d624d3fc8c5e4440d9d1938d62c257c0bf8c182c8b5e4440871e8c3361c257c0bf8c182c8b5e44404649a35d60c257c0bf8c182c8b5e4440647cf3765fc257c0bf8c182c8b5e4440647cf3765fc257c005d781188d5e4440f36789df5ec257c005d781188d5e444083b2dfc95dc257c005d781188d5e44404d124bca5dc257c044f6e6dc925e4440b76345685fc257c044f6e6dc925e444082c3b0685fc257c007623486945e44403a56ce8360c257c007623486945e4440
+      bbox:
+      - -95.0373611
+      - 40.7386208
+      - -95.036972
+      - 40.7389107
     metadata:
       nrhp:
         ref: '81000262'
@@ -449,6 +556,21 @@ models:
           areaM2: 191.5
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: ''
+        review_status: independent
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-84001293:
     gersId: null
     nrhpRefs:
@@ -517,51 +639,66 @@ models:
           areaM2: 3102.6
           name: null
           evidence: []
-        - gers: fe3995ab-03be-4ad3-b7cd-5a9fcd4be173
+        - gers: 2a88e673-beaa-4d0a-90fb-08a0b180ab9e
           version: 4
           score: 0.0
-          distM: 252.1
-          areaM2: 161.8
+          distM: 288.6
+          areaM2: 185.3
           name: null
           evidence: []
-        - gers: 7a6fb519-728a-4aed-8121-5bbc8501684f
-          version: 1
+        - gers: 5244ca99-27f2-4d91-a78e-d9830ab887c5
+          version: 4
           score: 0.0
-          distM: 252.6
-          areaM2: 414.3
+          distM: 292.9
+          areaM2: 46.1
           name: null
           evidence: []
   34958209-9e20-475c-9ef7-4d9d1f1b1028:
     gersId: 34958209-9e20-475c-9ef7-4d9d1f1b1028
     nrhpRefs:
     - '86001469'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 34958209-9e20-475c-9ef7-4d9d1f1b1028 score 38.5 dist 1.5m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage-5: hex barn/monitor improved but GERS rectangle merges barn with excluded west
+      shed; shed still dominates length, split/rotation estimated.'
+    heldRefs:
+    - '86001469'
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
     - gersId: 34958209-9e20-475c-9ef7-4d9d1f1b1028
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 96499
+    sha256: 1005051954e6bff68a781399b638b664b9e603c1cea584f502b2fe324b26c6ef
     web:
     - ref: '86001469'
       name: McCoy Polygonal Barn
       city: Hepburn
       county: Page
       address: Off US 71
-      lon: -94.98620389399997
-      lat: 40.86528201400006
+      lon: -94.98628596
+      lat: 40.86521426
       gers: 34958209-9e20-475c-9ef7-4d9d1f1b1028
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.2
+      total: 7.9
+    anchor:
+      lon: -94.98628596
+      lat: 40.86521426
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000c647d5c020bf57c01aa9520ec16e4440784e69b320bf57c09f9916abbc6e4440159568241dbf57c0a5cc17c5bc6e44402dee3f321dbf57c08b1c7d27c16e4440c647d5c020bf57c01aa9520ec16e4440
+      bbox:
+      - -94.986374
+      - 40.865133
+      - -94.986154
+      - 40.86527
     metadata:
       nrhp:
         ref: '86001469'
@@ -615,37 +752,67 @@ models:
           areaM2: 112.3
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'Independent re-judge stage-5: hex barn/monitor improved but GERS rectangle merges barn with excluded
+          west shed; shed still dominates length, split/rotation estimated.'
+        review_status: independent re-judge (not sculptor), 2026-12-31 stage-5
+        note: ship everything, quality noted; iterate up to 10 while improving
   9569a333-6a82-4b66-9eb6-c99cfd35b4b5:
     gersId: 9569a333-6a82-4b66-9eb6-c99cfd35b4b5
     nrhpRefs:
     - '90001298'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 9569a333-6a82-4b66-9eb6-c99cfd35b4b5 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage-5: outline 31.2x11.2m vs documented 88x20ft depot, platform likely included; cross-gable
+      bay/sign/braces still weak in render.'
+    heldRefs:
+    - '90001298'
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
     - gersId: 9569a333-6a82-4b66-9eb6-c99cfd35b4b5
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 222207
+    sha256: c3d58bac2ff5f6379430baea4e02d8ba266d1c09db4fbe5bdf9fdd0c70f0f803
     web:
     - ref: '90001298'
       name: Wabash Combination Depot--Shenandoah
       city: Shenandoah
       county: Page
       address: Jct. Ferguson Rd. and Burlington Northern Tracks
-      lon: -95.37063111299994
-      lat: 40.77218501300007
+      lon: -95.37067471
+      lat: 40.77221843
       gers: 9569a333-6a82-4b66-9eb6-c99cfd35b4b5
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.6
+      total: 7.0
+    anchor:
+      lon: -95.37067471
+      lat: 40.77221843
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000070000000ce6af90b9d757c0ff092e56d4624440cd785be9b5d757c01edc9db5db624440b4024356b7d757c0008fa850dd624440b9718bf9b9d757c02635b401d8624440f4893c49bad757c01a87fa5dd86244402f88484dbbd757c0d40e7f4dd66244400ce6af90b9d757c0ff092e56d4624440
+      bbox:
+      - -95.370807
+      - 40.772105
+      - -95.370478
+      - 40.772379
     metadata:
       nrhp:
         ref: '90001298'
@@ -700,38 +867,67 @@ models:
           areaM2: 649.0
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Independent re-judge stage-5: outline 31.2x11.2m vs documented 88x20ft depot, platform likely included;
+          cross-gable bay/sign/braces still weak in render.'
+        review_status: independent re-judge (not sculptor), 2026-12-31 stage-5
+        note: ship everything, quality noted; iterate up to 10 while improving
   b54427af-f341-4c11-929a-af38dc576eda:
     gersId: b54427af-f341-4c11-929a-af38dc576eda
     nrhpRefs:
     - '93001544'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS b54427af-f341-4c11-929a-af38dc576eda score 23.8 dist 16.2m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage-5: house improved (dormers/attic bands/porch detail) but contributing carriage
+      house not modelled; mean below pass bar.'
+    heldRefs:
+    - '93001544'
     county: Page
     countySlug: page
     alsoInCounties: []
     overture:
     - gersId: b54427af-f341-4c11-929a-af38dc576eda
       version: 2
+    footprintProblem: one-of-several
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 338094
+    sha256: 4dda3d873e7090bd7c4b100c0246682c3e49cf605a7a6b12218b2d31d40fd7dc
     web:
     - ref: '93001544'
       name: White, W. T. S., House and Carriage House
       city: Clarinda
       county: Page
       address: 400 N. 16th St.
-      lon: -95.03817665299994
-      lat: 40.74150918000004
+      lon: -95.0382531
+      lat: 40.74169956
       gers: b54427af-f341-4c11-929a-af38dc576eda
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 11.4
+    anchor:
+      lon: -95.0382531
+      lat: 40.74169956
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000007000000bf3b438273c257c07a11b754ef5e44407d7ac78473c257c050acae9eee5e44403edcc47f70c257c04a79ad84ee5e44405b23827170c257c0fb873e69f25e44408f13cbd273c257c0bff9c385f25e4440b38d89de73c257c0cd0f1258ef5e4440bf3b438273c257c07a11b754ef5e4440
+      bbox:
+      - -95.038322
+      - 40.741654
+      - -95.038113
+      - 40.741776
     metadata:
       nrhp:
         ref: '93001544'
@@ -785,3 +981,18 @@ models:
           areaM2: 831.4
           name: Page County Courthouse
           evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: one-of-several
+        held_reason: 'Independent re-judge stage-5: house improved (dormers/attic bands/porch detail) but contributing carriage
+          house not modelled; mean below pass bar.'
+        review_status: independent re-judge (not sculptor), 2026-12-31 stage-5
+        note: ship everything, quality noted; iterate up to 10 while improving

@@ -11,20 +11,20 @@ boundsEnvelopePlus1km:
 - 41.467741
 counts:
   entries: 10
-  finished: 0
-  held: 0
-  queued: 7
+  finished: 2
+  held: 5
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   8c8d152b-cad8-4783-8d0e-20849cedad99:
     gersId: 8c8d152b-cad8-4783-8d0e-20849cedad99
     nrhpRefs:
     - '73000733'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 8c8d152b-cad8-4783-8d0e-20849cedad99 score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Keokuk
     countySlug: keokuk
@@ -32,22 +32,35 @@ models:
     overture:
     - gersId: 8c8d152b-cad8-4783-8d0e-20849cedad99
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1056295
+    sha256: 387e131a9cf101606c0b73d8cdb9ba4446e3151f33c621f71e9692c3a6cc4f66
     web:
     - ref: '73000733'
       name: Masonic Opera House
       city: What Cheer
       county: Keokuk
       address: 201 Barnes St.
-      lon: -92.35502460599997
-      lat: 41.401443749000066
+      lon: -92.3549135
+      lat: 41.401425
       gers: 8c8d152b-cad8-4783-8d0e-20849cedad99
-      eave: null
-      total: null
-    anchor: null
+      eave: 12.2
+      total: 14.3
+    anchor:
+      lon: -92.3549135
+      lat: 41.401425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008600e0d8b31657c0e77118cc5fb344408600e0d8b31657c0145ad6fd63b34440d0b359f5b91657c0145ad6fd63b34440d0b359f5b91657c0e77118cc5fb344408600e0d8b31657c0e77118cc5fb34440
+      bbox:
+      - -92.3551025390625
+      - 41.40135955810547
+      - -92.3547134399414
+      - 41.4014892578125
     metadata:
       nrhp:
         ref: '73000733'
@@ -104,37 +117,69 @@ models:
           areaM2: 228.3
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt/fix), post-finalize candidate, 2027-01-01
+        note: ship everything, quality noted; iterate up to 10 while improving
   f26e3858-8576-4bd0-96b9-d3125070156d:
     gersId: f26e3858-8576-4bd0-96b9-d3125070156d
     nrhpRefs:
     - '81000251'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS f26e3858-8576-4bd0-96b9-d3125070156d score 115.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge mean 3.20 below pass bar / footprint fit 3.5; largest: Central tower still too low/wide:
+      clock stage now present but tall pyramidal spire+finial in NPS north/west photo is compressed to a short wide pyramid;
+      pedimented central pavilions missing and low hip roofs overhang as dark slabs.'
+    heldRefs:
+    - '81000251'
     county: Keokuk
     countySlug: keokuk
     alsoInCounties: []
     overture:
     - gersId: f26e3858-8576-4bd0-96b9-d3125070156d
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1692224
+    sha256: e82527052750c8efad015f215620b70cd929997c9f47585c09bb2cbc6363fcbf
     web:
     - ref: '81000251'
       name: Keokuk County Courthouse
       city: Sigourney
       county: Keokuk
       address: Main St.
-      lon: -92.20452210799994
-      lat: 41.33330714600004
+      lon: -92.20454532
+      lat: 41.33323903
       gers: f26e3858-8576-4bd0-96b9-d3125070156d
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.0
+      total: 24.3
+    anchor:
+      lon: -92.20454532
+      lat: 41.33323903
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000d00000064b14d2a1a0d57c07f7676e8aaaa4440e73345251a0d57c0b288bc40a4aa44406441bc09190d57c070c74043a4aa4440cf81e508190d57c0dcf3fc69a3aa4440c5cb2e73150d57c0ee30dc6fa3aa4440902b9a73150d57c023ced435a4aa444002ea1736140d57c0e20c5938a4aa444049c78b3b140d57c020402bd5aaaa444037114768150d57c06101a7d2aaaa4440cbd01d69150d57c00740dcd5abaa44406ab9d859190d57c0cc834fceabaa4440d5f90159190d57c0a9f523eaaaaa444064b14d2a1a0d57c07f7676e8aaaa4440
+      bbox:
+      - -92.2047348022461
+      - 41.33311080932617
+      - -92.204345703125
+      - 41.333370208740234
     metadata:
       nrhp:
         ref: '81000251'
@@ -191,6 +236,25 @@ models:
           areaM2: 63.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: 'independent re-judge mean 3.20 below pass bar / footprint fit 3.5; largest: Central tower still too
+          low/wide: clock stage now present but tall pyramidal spire+finial in NPS north/west photo is compressed to a short
+          wide pyramid; pedimented central pavilions missing and low hip roofs overhang as dark slabs.'
+        review_status: independent re-judge (did not sculpt/fix), Iowa W3-16 + keokuk pair, 2026-12-31 stage-5 (keokuk candidate
+          stage-6, see below)
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-82002626:
     gersId: null
     nrhpRefs:
@@ -238,14 +302,6 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002626
       match:
         candidates:
-        - gers: 60b37578-5d6c-4bfa-bd7e-6a679e8e08e3
-          version: 4
-          score: 30.0
-          distM: 288.4
-          areaM2: 152.7
-          name: null
-          evidence:
-          - polygon-overlap 1.00
         - gers: e2c680f1-75d0-4be0-93b4-5a8323255cab
           version: 4
           score: 30.0
@@ -259,6 +315,14 @@ models:
           score: 30.0
           distM: 353.1
           areaM2: 231.9
+          name: null
+          evidence:
+          - polygon-overlap 1.00
+        - gers: 60b37578-5d6c-4bfa-bd7e-6a679e8e08e3
+          version: 4
+          score: 30.0
+          distM: 288.4
+          areaM2: 152.7
           name: null
           evidence:
           - polygon-overlap 1.00
@@ -281,33 +345,43 @@ models:
     gersId: 4743f650-e7f8-4154-941c-af7678bb447c
     nrhpRefs:
     - '83000381'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4743f650-e7f8-4154-941c-af7678bb447c score 36.3 dist 3.7m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 3.30 below pass bar/gate; South small-high window row and dark rafter tails
+      are now legible, but the hipped roof still reads oversize/heavy with excessive overhang, swallowing the west centre
+      pavilion: its '
+    heldRefs:
+    - '83000381'
     county: Keokuk
     countySlug: keokuk
     alsoInCounties: []
     overture:
     - gersId: 4743f650-e7f8-4154-941c-af7678bb447c
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 494952
+    sha256: d6664feb881f700b5302a0aac3ea1a21fe168279fc415e9e11fdc9b25d8c715d
     web:
     - ref: '83000381'
       name: Sigourney Public Library
       city: Sigourney
       county: Keokuk
       address: 203 N. Jefferson St.
-      lon: -92.20354638599997
-      lat: 41.33492176100003
+      lon: -92.20365775
+      lat: 41.334862
       gers: 4743f650-e7f8-4154-941c-af7678bb447c
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.4
+      total: 8.0
+    anchor:
+      lon: -92.20365775
+      lat: 41.334862
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
     metadata:
       nrhp:
         ref: '83000381'
@@ -365,6 +439,23 @@ models:
           name: null
           evidence:
           - dist 21.9m
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: 'independent re-judge stage-5 mean 3.30 below pass bar/gate; South small-high window row and dark rafter
+          tails are now legible, but the hipped roof still reads oversize/heavy with excessive overhang, swallowing the west
+          centre pavilion: its '
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31; see Re-Judge section below
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-83000382:
     gersId: null
     nrhpRefs:
@@ -412,6 +503,20 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000382
       match:
         candidates:
+        - gers: bafad077-eb50-4cb0-beff-1ea862928621
+          version: 4
+          score: 0.0
+          distM: 184.4
+          areaM2: 142.1
+          name: null
+          evidence: []
+        - gers: 52ba1e4e-7284-419d-a95e-a1619330b5e9
+          version: 4
+          score: 0.0
+          distM: 156.0
+          areaM2: 229.6
+          name: null
+          evidence: []
         - gers: 3e256645-decd-4857-a273-0dd7c6e97c55
           version: 1
           score: 0.0
@@ -433,29 +538,14 @@ models:
           areaM2: 160.9
           name: null
           evidence: []
-        - gers: bafad077-eb50-4cb0-beff-1ea862928621
-          version: 4
-          score: 0.0
-          distM: 184.4
-          areaM2: 142.1
-          name: null
-          evidence: []
-        - gers: 52ba1e4e-7284-419d-a95e-a1619330b5e9
-          version: 4
-          score: 0.0
-          distM: 156.0
-          areaM2: 229.6
-          name: null
-          evidence: []
   545c89c4-546e-49af-b90e-d2b32d69cfa9:
     gersId: 545c89c4-546e-49af-b90e-d2b32d69cfa9
     nrhpRefs:
     - '84000010'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 545c89c4-546e-49af-b90e-d2b32d69cfa9 score 25.9 dist 14.1m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Keokuk
     countySlug: keokuk
@@ -463,22 +553,29 @@ models:
     overture:
     - gersId: 545c89c4-546e-49af-b90e-d2b32d69cfa9
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 309285
+    sha256: 87871642e5a68e578545d4d38ebfbc68246ecf8cd00b9c6534720a336bda7f73
     web:
     - ref: '84000010'
       name: Lancaster School
       city: Sigourney
       county: Keokuk
       address: SE of Sigourney
-      lon: -92.16713827999996
-      lat: 41.27530412900006
+      lon: -92.1673065
+      lat: 41.2751615
       gers: 545c89c4-546e-49af-b90e-d2b32d69cfa9
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 11.4
+    anchor:
+      lon: -92.1673065
+      lat: 41.2751615
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
     metadata:
       nrhp:
         ref: '84000010'
@@ -504,13 +601,6 @@ models:
           name: null
           evidence:
           - dist 14.1m
-        - gers: 4c934610-9345-4c48-8662-0f07e96c1743
-          version: 4
-          score: 0.0
-          distM: 66.9
-          areaM2: 19.9
-          name: null
-          evidence: []
         - gers: d23fe410-58ed-4077-9e0f-baf09138fc2b
           version: 4
           score: 0.0
@@ -532,38 +622,69 @@ models:
           areaM2: 119.3
           name: null
           evidence: []
+        - gers: c26792f5-2a41-4f21-aea9-dd53ce2ae4f1
+          version: 4
+          score: 0.0
+          distM: 58.5
+          areaM2: 55.2
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        mean: 3.7
+        scores:
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 3.5
+          materials_color: 4.0
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   3d61c47e-1c36-4b35-bfa2-f884cb8d42b2:
     gersId: 3d61c47e-1c36-4b35-bfa2-f884cb8d42b2
     nrhpRefs:
     - '86002277'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 3d61c47e-1c36-4b35-bfa2-f884cb8d42b2 score 33.6 dist 6.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 3.30 below pass bar/gate; Identity strong and floating spire ring fixed
+      (flush band, stepped buttresses, entry gablet legible), but footprint fit still fails gate: Overture footprint is truncated
+      fragment ('
+    heldRefs:
+    - '86002277'
     county: Keokuk
     countySlug: keokuk
     alsoInCounties: []
     overture:
     - gersId: 3d61c47e-1c36-4b35-bfa2-f884cb8d42b2
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 724336
+    sha256: 1719da6d01edb7ff139129b412b555a450a8aba6813737bda33a9db207236387
     web:
     - ref: '86002277'
       name: Saints Peter and Paul Roman Catholic Church
       city: Harper
       county: Keokuk
       address: 30748-30832 242nd St.
-      lon: -92.00573085299999
-      lat: 41.305370104000076
+      lon: -92.00588061
+      lat: 41.30541204
       gers: 3d61c47e-1c36-4b35-bfa2-f884cb8d42b2
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 27.5
+    anchor:
+      lon: -92.00588061
+      lat: 41.30541204
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
     metadata:
       nrhp:
         ref: '86002277'
@@ -618,38 +739,64 @@ models:
           areaM2: 117.6
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-small
+        held_reason: 'independent re-judge stage-5 mean 3.30 below pass bar/gate; Identity strong and floating spire ring
+          fixed (flush band, stepped buttresses, entry gablet legible), but footprint fit still fails gate: Overture footprint
+          is truncated fragment ('
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31; see Re-Judge section below
+        note: ship everything, quality noted; iterate up to 10 while improving
   811556cb-0598-4b5e-b3f1-4629e1a6656f:
     gersId: 811556cb-0598-4b5e-b3f1-4629e1a6656f
     nrhpRefs:
     - '90001195'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 811556cb-0598-4b5e-b3f1-4629e1a6656f score 29.6 dist 10.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 2.90 below pass bar/gate; DEMOLISHED 2010, delisted 2014: identity/footprint
+      gate overrides reconstruction quality, matched footprint is not the school, leaveOffMap must stay. As historic form,
+      flanking doo'
+    heldRefs:
+    - '90001195'
     county: Keokuk
     countySlug: keokuk
     alsoInCounties: []
     overture:
     - gersId: 811556cb-0598-4b5e-b3f1-4629e1a6656f
       version: 4
+    footprintProblem: demolished
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 433315
+    sha256: fd6aa621071e7bc35146d34f9acb58c1c6a535fbcabd8d2d25ae0f087aeed098
     web:
     - ref: '90001195'
       name: Hayesville Independent School
       city: Hayesville
       county: Keokuk
       address: 231 Washington St.
-      lon: -92.25000715499999
-      lat: 41.264433911000026
+      lon: -92.24988
+      lat: 41.2642595
       gers: 811556cb-0598-4b5e-b3f1-4629e1a6656f
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 12.6
+    anchor:
+      lon: -92.24988
+      lat: 41.2642595
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
     metadata:
       nrhp:
         ref: '90001195'
@@ -704,37 +851,65 @@ models:
           areaM2: 119.0
           name: null
           evidence: []
+      footprintNote: demolished
+      quality:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 4.0
+          footprint_fit: 1.0
+        footprint_fit: 1.0
+        footprint_problem: demolished
+        held_reason: 'independent re-judge stage-5 mean 2.90 below pass bar/gate; DEMOLISHED 2010, delisted 2014: identity/footprint
+          gate overrides reconstruction quality, matched footprint is not the school, leaveOffMap must stay. As historic form,
+          flanking doo'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31; see Re-Judge section below
+        note: ship everything, quality noted; iterate up to 10 while improving
+    leaveOffMap: demolished 2010, delisted 2014 - historic reconstruction only, do not present as extant
   8394db4f-5add-4e8e-8949-e26c671068cb:
     gersId: 8394db4f-5add-4e8e-8949-e26c671068cb
     nrhpRefs:
     - '97001608'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 8394db4f-5add-4e8e-8949-e26c671068cb score 40.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.20 below pass bar/gate; Cross-gable intent improved and dormer X largely
+      gone, but roof still reads as intersecting flattened masses with huge blank white gable triangles; south dormers unequal
+      in size/pl
+    heldRefs:
+    - '97001608'
     county: Keokuk
     countySlug: keokuk
     alsoInCounties: []
     overture:
     - gersId: 8394db4f-5add-4e8e-8949-e26c671068cb
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 620140
+    sha256: ae37d35cc4f3b51471f6ed9d2fd1fa33ef0fcf879458aeeefd06e8d0696d7def
     web:
     - ref: '97001608'
       name: Singmaster, C.F. and Mary, House
       city: Keota
       county: Keokuk
       address: 32263 190th St.
-      lon: -91.98053304099994
-      lat: 41.38153377200007
+      lon: -91.98050041
+      lat: 41.38163076
       gers: 8394db4f-5add-4e8e-8949-e26c671068cb
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.9
+      total: 11.6
+    anchor:
+      lon: -91.98050041
+      lat: 41.38163076
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
     metadata:
       nrhp:
         ref: '97001608'
@@ -788,6 +963,23 @@ models:
           areaM2: 141.9
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: independent re-judge stage-5 mean 3.20 below pass bar/gate; Cross-gable intent improved and dormer X
+          largely gone, but roof still reads as intersecting flattened masses with huge blank white gable triangles; south
+          dormers unequal in size/pl
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31; see Re-Judge section below
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-99000487:
     gersId: null
     nrhpRefs:

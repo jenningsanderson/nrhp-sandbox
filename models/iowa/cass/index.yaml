@@ -11,21 +11,20 @@ boundsEnvelopePlus1km:
 - 41.419034
 counts:
   entries: 11
-  finished: 0
-  held: 0
-  queued: 11
+  finished: 4
+  held: 7
+  queued: 0
   unmatched: 0
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   baf23b6e-7bbb-4152-98f6-fdde2e05290f:
     gersId: baf23b6e-7bbb-4152-98f6-fdde2e05290f
     nrhpRefs:
     - '00001676'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS baf23b6e-7bbb-4152-98f6-fdde2e05290f score 23.6 dist 16.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Cass
     countySlug: cass
@@ -33,22 +32,35 @@ models:
     overture:
     - gersId: baf23b6e-7bbb-4152-98f6-fdde2e05290f
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 64756
+    sha256: 350426f0a601e47a61c2c22786ad69a68e20b7045447ee54856f8223a8475ab4
     web:
     - ref: '00001676'
       name: Nishnabotna Ferry House
       city: Lewis
       county: Cass
       address: W. Minnesota St.
-      lon: -95.09414815199995
-      lat: 41.30833950300007
+      lon: -95.0938958
+      lat: 41.30836305
       gers: baf23b6e-7bbb-4152-98f6-fdde2e05290f
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.4
+      total: 6.2
+    anchor:
+      lon: -95.0938958
+      lat: 41.30836305
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000050000002ebd474703c657c08655bc9179a7444087d79a5203c657c07b6bbb6477a744407c60c77f01c657c0f3b5c24f77a744402346747401c657c0fd9fc37c79a744402ebd474703c657c08655bc9179a74440
+      bbox:
+      - -95.0939528
+      - 41.3083286
+      - -95.0938388
+      - 41.3083975
     metadata:
       nrhp:
         ref: '00001676'
@@ -102,37 +114,67 @@ models:
           areaM2: 74.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.7
+        mean: 3.7
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-11; agent a221a970-7d5a-4421-9398-63227a83cdb4
+        note: ship everything, quality noted; iterate up to 10 while improving
   01d38734-de1c-4783-af8d-abab59db955c:
     gersId: 01d38734-de1c-4783-af8d-abab59db955c
     nrhpRefs:
     - 02001248
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 01d38734-de1c-4783-af8d-abab59db955c score 60.1 dist 0.2m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 2.90, min 2.0, footprint fit 2.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+    heldRefs:
+    - 02001248
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
     - gersId: 01d38734-de1c-4783-af8d-abab59db955c
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 677370
+    sha256: dcd84089559d268b8de4c6063747bc32cfbb98db13f4cb9f872f6cff24425ea9
     web:
     - ref: 02001248
       name: Atlantic High School
       city: Atlantic
       county: Cass
       address: 1100 Linn St.
-      lon: -95.00708446399995
-      lat: 41.399573875000044
+      lon: -95.00663296
+      lat: 41.3993339
       gers: 01d38734-de1c-4783-af8d-abab59db955c
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.0
+      total: 13.6
+    anchor:
+      lon: -95.00663296
+      lat: 41.3993339
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000290000004761cdb774c057c0ed89647e24b34440f9a9e0a675c057c06a076d8324b344407c43e1b375c057c07999bc5c1fb3444029006b7a75c057c04f1a0f5b1fb344401df68c8e75c057c0121b875517b34440713f3b3b74c057c0d65efa4d17b34440dc7f643a74c057c0eefcec9117b344402a65636f73c057c09bfe918e17b34440bf243a7073c057c07728af3a17b3444078616bb672c057c0242a543717b34440194229b572c057c0351f7ccd17b34440d844662e70c057c012a5bdc117b344403864a82f70c057c02a2f432d17b34440b5fb55806fc057c06bf0be2a17b3444008e3a7716fc057c0fc1bb4571fb34440684aa1e26ec057c03ddd2f551fb34440fd0978e36ec057c061cdb7f41eb344404c4002356bc057c014d44be71eb3444082e096346bc057c037aa2e3b1fb34440e15e99b76ac057c00e2b81391fb34440cf38c3c36ac057c07728af3a17b34440f0c2d66c65c057c0adb13a2817b34440971e4df564c057c01e6d1cb116b34440158b845b63c057c06c38769a16b344404afd063763c057c0b35a05d616b344401b65fd6662c057c036ddfcd016b34440fd06376362c057c05f56725f18b34440b65a71bb61c057c07798405b18b3444063450da661c057c0d1c4e00621b34440daa61da361c057c02a38bc2022b3444003efe4d363c057c04eb27a2c22b344405cf22ecd63c057c035da05de24b3444014b35e0c65c057c0dbd6bbe424b344403d320c0e65c057c0c4ae923424b34440cb6d56d867c057c03b27ac4324b344403234434f6fc057c04d929d6d24b34440d7c5c8ed72c057c04188bf8124b34440ad461bec72c057c08834852925b34440cbe660ec73c057c005b28d2e25b344405382b4b574c057c0822f963325b344404761cdb774c057c0ed89647e24b34440
+      bbox:
+      - -95.007184
+      - 41.3991273
+      - -95.0059593
+      - 41.3995728
     metadata:
       nrhp:
         ref: 02001248
@@ -173,13 +215,6 @@ models:
           areaM2: 4065.5
           name: Washington Elementary School
           evidence: []
-        - gers: 3e96e8d5-133d-48d7-a46e-c87c7fd9f092
-          version: 2
-          score: 0.0
-          distM: 195.8
-          areaM2: 38.1
-          name: null
-          evidence: []
         - gers: 0430f5ff-30c8-49c6-afaa-9783587b15a4
           version: 4
           score: 0.0
@@ -187,37 +222,74 @@ models:
           areaM2: 122.8
           name: null
           evidence: []
-  05afcc52-97a2-4c52-9050-81a058e18c22:
-    gersId: 05afcc52-97a2-4c52-9050-81a058e18c22
+        - gers: 57cce974-47d2-426a-b389-17cb7310adfd
+          version: 1
+          score: 0.0
+          distM: 285.4
+          areaM2: 222.6
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 2.90, min 2.0, footprint fit 2.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-11; agent a221a970-7d5a-4421-9398-63227a83cdb4
+        note: ship everything, quality noted; iterate up to 10 while improving
+  93d4ff3c-380e-4280-96f0-9485e37131c9:
+    gersId: 93d4ff3c-380e-4280-96f0-9485e37131c9
     nrhpRefs:
     - 03000819
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 05afcc52-97a2-4c52-9050-81a058e18c22 score 37.0 dist 3.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.30, min 3.0, footprint fit 3.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+    heldRefs:
+    - 03000819
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
-    - gersId: 05afcc52-97a2-4c52-9050-81a058e18c22
-      version: 4
+    - gersId: 93d4ff3c-380e-4280-96f0-9485e37131c9
+      version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 843540
+    sha256: b5a1239da610474ff22a3c7aa4500b10e6cfb481a5b7933af9d20d59a21fcef9
     web:
     - ref: 03000819
       name: Cass County Court House
       city: Atlantic
       county: Cass
       address: 5 W. 7th St.
-      lon: -95.01471021699996
-      lat: 41.40325056000006
-      gers: 05afcc52-97a2-4c52-9050-81a058e18c22
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.01393764
+      lat: 41.40353235
+      gers: 93d4ff3c-380e-4280-96f0-9485e37131c9
+      eave: 12.2
+      total: 12.8
+    anchor:
+      lon: -95.01393764
+      lat: 41.40353235
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000f000000072d7f19e7c057c0cc41d0d1aab344406a5c493ceac057c0de7eafd7aab344405e3b623eeac057c0e6eb32fca7b3444023dbf97eeac057c07aab09fda7b3444076d95482eac057c09b32816ca3b344405b34aec9e4c057c0a1377062a3b3444091d442c9e4c057c0acf996dea3b34440283394c9dfc057c047be5cd5a3b34440f392ffc9dfc057c01882774da3b34440823c1636dec057c05943f34aa3b3444005bf0d31dec057c05c8c26bca9b34440f3a908dcdfc057c01acbaabea9b34440f3a908dcdfc057c080aac07fa9b34440664cc11ae7c057c0cda32c8da9b34440072d7f19e7c057c0cc41d0d1aab34440
+      bbox:
+      - -95.0143133
+      - 41.4034208
+      - -95.0135615
+      - 41.4036512
     metadata:
       nrhp:
         ref: 03000819
@@ -272,37 +344,67 @@ models:
           areaM2: 42.0
           name: null
           evidence: []
-  f7846ef6-58f1-4f16-aa26-76b1b47729c8:
-    gersId: f7846ef6-58f1-4f16-aa26-76b1b47729c8
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.3
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 3.30, min 3.0, footprint fit 3.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-11; agent a221a970-7d5a-4421-9398-63227a83cdb4
+        note: ship everything, quality noted; iterate up to 10 while improving
+  730c03d9-98f1-44c5-9dc4-2e8624f9a5bb:
+    gersId: 730c03d9-98f1-44c5-9dc4-2e8624f9a5bb
     nrhpRefs:
     - '06001121'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS f7846ef6-58f1-4f16-aa26-76b1b47729c8 score 39.2 dist 0.8m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.10, min 2.0, footprint fit 2.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+    heldRefs:
+    - '06001121'
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
-    - gersId: f7846ef6-58f1-4f16-aa26-76b1b47729c8
-      version: 4
+    - gersId: 730c03d9-98f1-44c5-9dc4-2e8624f9a5bb
+      version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 555030
+    sha256: fc9eef7e167de2b75760ecaab184bd5e535438b0dbe142fa75535512b0e314fb
     web:
     - ref: '06001121'
       name: American Legion Memorial Building
       city: Atlantic
       county: Cass
       address: 201 Poplar St.
-      lon: -95.01404286499996
-      lat: 41.40875650900006
-      gers: f7846ef6-58f1-4f16-aa26-76b1b47729c8
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.0140159
+      lat: 41.4084307
+      gers: 730c03d9-98f1-44c5-9dc4-2e8624f9a5bb
+      eave: 10.8
+      total: 12.0
+    anchor:
+      lon: -95.0140159
+      lat: 41.4084307
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000fa75f1c8e9c057c0f5e0496650b44440a05b9ebde9c057c099d30a783eb44440e699f27ce1c057c0bc4dc9833eb444403fb44588e1c057c0185b087250b44440fa75f1c8e9c057c0f5e0496650b44440
+      bbox:
+      - -95.0142691
+      - 41.4081564
+      - -95.0137627
+      - 41.408705
     metadata:
       nrhp:
         ref: '06001121'
@@ -357,38 +459,67 @@ models:
           areaM2: 391.7
           name: New Life Church
           evidence: []
-  565c36fd-af5c-4d2e-a456-d9a4b33c1025:
-    gersId: 565c36fd-af5c-4d2e-a456-d9a4b33c1025
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 3.10, min 2.0, footprint fit 2.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-11; agent a221a970-7d5a-4421-9398-63227a83cdb4
+        note: ship everything, quality noted; iterate up to 10 while improving
+  165461c7-8a6c-4a40-9251-5e95921e375b:
+    gersId: 165461c7-8a6c-4a40-9251-5e95921e375b
     nrhpRefs:
     - '16000640'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 565c36fd-af5c-4d2e-a456-d9a4b33c1025 score 26.5 dist 13.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.40, min 3.0, footprint fit 3.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+    heldRefs:
+    - '16000640'
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
-    - gersId: 565c36fd-af5c-4d2e-a456-d9a4b33c1025
+    - gersId: 165461c7-8a6c-4a40-9251-5e95921e375b
       version: 1
+    footprintProblem: one-of-several
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 689780
+    sha256: eb9f32df619c664368b6a6138d7181aaa13b61860539b486fa2fc5c73886ab75
     web:
     - ref: '16000640'
       name: Hotel Whitney
       city: Atlantic
       county: Cass
       address: 222 Chestnut St.
-      lon: -95.01298299999996
-      lat: 41.408772000000056
-      gers: 565c36fd-af5c-4d2e-a456-d9a4b33c1025
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.0125839
+      lat: 41.40884525
+      gers: 165461c7-8a6c-4a40-9251-5e95921e375b
+      eave: 11.2
+      total: 11.8
+    anchor:
+      lon: -95.0125839
+      lat: 41.40884525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000005000000218fe046cac057c0bcf7263c57b44440d08e650bd2c057c056eafe5657b4444041eb8612d2c057c0d6a7c1d952b4444093eb014ecac057c011363cbd52b44440218fe046cac057c0bcf7263c57b44440
+      bbox:
+      - -95.0128218
+      - 41.408775
+      - -95.012346
+      - 41.4089154
     metadata:
       nrhp:
         ref: '16000640'
@@ -444,14 +575,30 @@ models:
           areaM2: 595.2
           name: null
           evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: one-of-several
+        held_reason: 'Below bar (mean 3.40, min 3.0, footprint fit 3.0): see JUDGE.md Independent Judge 2026-12-31 Iowa W3-11.'
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-11; agent a221a970-7d5a-4421-9398-63227a83cdb4
+        note: ship everything, quality noted; iterate up to 10 while improving
   ccba24c1-abdf-4654-af79-15c4c20db345:
     gersId: ccba24c1-abdf-4654-af79-15c4c20db345
     nrhpRefs:
     - '77000500'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS ccba24c1-abdf-4654-af79-15c4c20db345 score 48.2 dist 9.2m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Cass
     countySlug: cass
@@ -459,22 +606,35 @@ models:
     overture:
     - gersId: ccba24c1-abdf-4654-af79-15c4c20db345
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 91933
+    sha256: 0a59a4f895f7682c44b5a0e5db20953a4410764ac52862129fb01d52c5a8a28c
     web:
     - ref: '77000500'
       name: Hitchcock, Rev. George B., House
       city: Lewis
       county: Cass
       address: 63788 567th Lane
-      lon: -95.10347701799998
-      lat: 41.30312545500004
+      lon: -95.1035025
+      lat: 41.30325265
       gers: ccba24c1-abdf-4654-af79-15c4c20db345
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.6
+    anchor:
+      lon: -95.1035025
+      lat: 41.30325265
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000002670eb6e9ec657c0fa804067d2a6444084f9861da1c657c0883b2872d2a64440cbd6fa22a1c657c0e9abf58fcfa644406d4d5f749ec657c05af10d85cfa644402670eb6e9ec657c0fa804067d2a64440
+      bbox:
+      - -95.103585
+      - 41.303208
+      - -95.10342
+      - 41.3032973
     metadata:
       nrhp:
         ref: '77000500'
@@ -522,37 +682,63 @@ models:
           areaM2: 92.9
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.8
+        mean: 3.8
+        scores:
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-11; agent a221a970-7d5a-4421-9398-63227a83cdb4
+        note: ship everything, quality noted; iterate up to 10 while improving
   ec43fdbc-b4e2-455c-b88d-86af9342f62c:
     gersId: ec43fdbc-b4e2-455c-b88d-86af9342f62c
     nrhpRefs:
     - '79003695'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS ec43fdbc-b4e2-455c-b88d-86af9342f62c score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 2.60) and footprint fit 2.0: 844.7 m2 merged downtown outline vs documented 25x43 ft bank;
+      cut NE corner/BANK pediment still not legible in render, hoods/windows fragment into shards, east elevation near-blank.'
+    heldRefs:
+    - '79003695'
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
     - gersId: ec43fdbc-b4e2-455c-b88d-86af9342f62c
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 225508
+    sha256: af708d7d4418a45e162fdd05feb2b515d59434ca4c55cec8851e24f19fc0dccc
     web:
     - ref: '79003695'
       name: Griswold National Bank
       city: Griswold
       county: Cass
       address: Main and Cass
-      lon: -95.14303820699996
-      lat: 41.234572428000035
+      lon: -95.1431169
+      lat: 41.2343922
       gers: ec43fdbc-b4e2-455c-b88d-86af9342f62c
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 8.5
+    anchor:
+      lon: -95.1431169
+      lat: 41.2343922
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000900000099fb9a9b25c957c050fae70e079e44409054956c2bc957c0f6f69d15079e4440d83109722bc957c07fd12f5bfc9d444014f4cdec29c957c055528259fc9d4440b5d48beb29c957c018004ffffe9d4440e55e605628c957c0ef80a1fdfe9d44401bfff45528c957c01814bcd7ff9d4440b759619f25c957c0c51561d4ff9d444099fb9a9b25c957c050fae70e079e4440
     metadata:
       nrhp:
         ref: '79003695'
@@ -607,37 +793,65 @@ models:
           areaM2: 102.3
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.6
+        mean: 2.6
+        scores:
+          massing_roof: 3.0
+          openings_bays: 2.5
+          features: 2.5
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 2.60) and footprint fit 2.0: 844.7 m2 merged downtown outline vs documented 25x43 ft
+          bank; cut NE corner/BANK pediment still not legible in render, hoods/windows fragment into shards, east elevation
+          near-blank.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-12; agent ce4e0cf6-c0e8-48e8-ab68-aa1b0f7e6745
+        note: ship everything, quality noted; iterate up to 10 while improving
   a9eafd82-2d3f-4839-8802-5ed47603769c:
     gersId: a9eafd82-2d3f-4839-8802-5ed47603769c
     nrhpRefs:
     - '84001211'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS a9eafd82-2d3f-4839-8802-5ed47603769c score 37.3 dist 2.7m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 2.80) and footprint fit 2.0: matched footprint is a 46.7 m2 fragment of a large house; mansard
+      still reads as broad slab, dormer vergeboard/bullseye detail barely legible.'
+    heldRefs:
+    - '84001211'
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
     - gersId: a9eafd82-2d3f-4839-8802-5ed47603769c
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 303583
+    sha256: 013e7f549cbd58fc222934c1bbaf14fecb1f97a41f5d7d995669414b955e9474
     web:
     - ref: '84001211'
       name: Martin, S. F., House
       city: Atlantic
       county: Cass
       address: 419 Poplar St.
-      lon: -95.00272553299999
-      lat: 41.40643210400003
+      lon: -95.00273843
+      lat: 41.40638775
       gers: a9eafd82-2d3f-4839-8802-5ed47603769c
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 9.4
+    anchor:
+      lon: -95.00273843
+      lat: 41.40638775
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000005b3e37d92bc057c0b6b1231f05b444406cff14d82dc057c08c60884105b4444066fa25e22dc057c0040dece703b444401f99b3e32bc057c02e5e87c503b444405b3e37d92bc057c0b6b1231f05b44440
     metadata:
       nrhp:
         ref: '84001211'
@@ -695,14 +909,31 @@ models:
           name: null
           evidence:
           - dist 17.0m
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 2.8
+        mean: 2.8
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-small
+        held_reason: 'Below bar (mean 2.80) and footprint fit 2.0: matched footprint is a 46.7 m2 fragment of a large house;
+          mansard still reads as broad slab, dormer vergeboard/bullseye detail barely legible.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-12; agent ce4e0cf6-c0e8-48e8-ab68-aa1b0f7e6745
+        note: ship everything, quality noted; iterate up to 10 while improving
   83dacb82-9eef-442d-9b75-a8de1a6b1f86:
     gersId: 83dacb82-9eef-442d-9b75-a8de1a6b1f86
     nrhpRefs:
     - '94000087'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 83dacb82-9eef-442d-9b75-a8de1a6b1f86 score 40.6 dist 15.2m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Cass
     countySlug: cass
@@ -710,22 +941,30 @@ models:
     overture:
     - gersId: 83dacb82-9eef-442d-9b75-a8de1a6b1f86
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 755073
+    sha256: c8a23bf3ffafbcf1cbb0ab08d22c998599b5d8c90cec18247d55a2f19500e21a
     web:
     - ref: '94000087'
       name: Chicago, Rock Island & Pacific Railroad Depot
       city: Atlantic
       county: Cass
       address: Jct. of 1st and Chesnut Sts.
-      lon: -95.01312518999998
-      lat: 41.41003354800006
+      lon: -95.0131205
+      lat: 41.41023775
       gers: 83dacb82-9eef-442d-9b75-a8de1a6b1f86
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 10.8
+    anchor:
+      lon: -95.0131205
+      lat: 41.41023775
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000a7a89fdcdbc057c086860f3686b4444012a1116cdcc057c0accabe2b82b44440b8358efdd1c057c0a19e3e027fb44440cae83697d1c057c081bba24a83b44440a7a89fdcdbc057c086860f3686b44440
     metadata:
       nrhp:
         ref: '94000087'
@@ -781,37 +1020,63 @@ models:
           areaM2: 1311.7
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: ''
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-12; agent ce4e0cf6-c0e8-48e8-ab68-aa1b0f7e6745
+        note: ship everything, quality noted; iterate up to 10 while improving
   d2be8579-de95-4c63-8ded-25c985df6490:
     gersId: d2be8579-de95-4c63-8ded-25c985df6490
     nrhpRefs:
     - '94001030'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS d2be8579-de95-4c63-8ded-25c985df6490 score 34.2 dist 5.8m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.20): empire/mansard roof still reads as overlapping grey slabs, dormer gables/bullseyes
+      small and barely legible; footprint is main block only, porch/bays/portico beyond outline.'
+    heldRefs:
+    - '94001030'
     county: Cass
     countySlug: cass
     alsoInCounties: []
     overture:
     - gersId: d2be8579-de95-4c63-8ded-25c985df6490
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 278213
+    sha256: 7ae4a32d6355e7bbe32cb6804262b3b3dc4b284f3db1072e44f4d44865f5e4e9
     web:
     - ref: '94001030'
       name: McWaid, Job A. and Rebecca E., House
       city: Atlantic
       county: Cass
       address: 702 E. 4th St.
-      lon: -95.00154088899995
-      lat: 41.40681299900007
+      lon: -95.00167875
+      lat: 41.40675175
       gers: d2be8579-de95-4c63-8ded-25c985df6490
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.4
+    anchor:
+      lon: -95.00167875
+      lat: 41.40675175
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000bdf9b2591ac057c0207fc40a12b444401b1021ae1cc057c0bb438a0112b44440d432ada81cc057c01c5833d70eb44440761c3f541ac057c081936de00eb44440bdf9b2591ac057c0207fc40a12b44440
     metadata:
       nrhp:
         ref: '94001030'
@@ -868,14 +1133,31 @@ models:
           areaM2: 149.5
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-small
+        held_reason: 'Below bar (mean 3.20): empire/mansard roof still reads as overlapping grey slabs, dormer gables/bullseyes
+          small and barely legible; footprint is main block only, porch/bays/portico beyond outline.'
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-12; agent ce4e0cf6-c0e8-48e8-ab68-aa1b0f7e6745
+        note: ship everything, quality noted; iterate up to 10 while improving
   8a8afa4d-9449-407f-918b-3fb4beee346b:
     gersId: 8a8afa4d-9449-407f-918b-3fb4beee346b
     nrhpRefs:
     - '99000451'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 8a8afa4d-9449-407f-918b-3fb4beee346b score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Cass
     countySlug: cass
@@ -883,22 +1165,30 @@ models:
     overture:
     - gersId: 8a8afa4d-9449-407f-918b-3fb4beee346b
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 255163
+    sha256: 66d4b684fc03eea46b6a2ebf70525c6b78c1e5404b73633be7ebd3da464b1439
     web:
     - ref: '99000451'
       name: Chase, Charles F. and and Ruth, House
       city: Atlantic
       county: Cass
       address: 110 W. Ninth St.
-      lon: -95.01527743299994
-      lat: 41.40224985700007
+      lon: -95.01532377
+      lat: 41.40223372
       gers: 8a8afa4d-9449-407f-918b-3fb4beee346b
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.6
+      total: 9.2
+    anchor:
+      lon: -95.01532377
+      lat: 41.40223372
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000007000000860a69e8fac057c0fbbb2d477eb34440d8614cfafbc057c08a7615527eb34440c1368710fcc057c04594409479b344403959b44afac057c07a1dcc8179b344403942ab38fac057c061b5e8537db344406ec89aecfac057c007b29e5a7db34440860a69e8fac057c0fbbb2d477eb34440
     metadata:
       nrhp:
         ref: '99000451'
@@ -956,3 +1246,19 @@ models:
           areaM2: 130.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: ''
+        review_status: independent re-judge stage-5 (did not sculpt), 2026-12-31 Iowa W3-12; agent ce4e0cf6-c0e8-48e8-ab68-aa1b0f7e6745
+        note: ship everything, quality noted; iterate up to 10 while improving

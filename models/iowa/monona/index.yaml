@@ -11,20 +11,20 @@ boundsEnvelopePlus1km:
 - 42.213478
 counts:
   entries: 11
-  finished: 0
-  held: 0
-  queued: 5
+  finished: 3
+  held: 2
+  queued: 0
   unmatched: 6
-  publishableRefs: 0
+  publishableRefs: 3
 models:
   b6b91234-4806-435a-9cb2-f03bbe05195c:
     gersId: b6b91234-4806-435a-9cb2-f03bbe05195c
     nrhpRefs:
     - '00001655'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS b6b91234-4806-435a-9cb2-f03bbe05195c score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monona
     countySlug: monona
@@ -32,22 +32,30 @@ models:
     overture:
     - gersId: b6b91234-4806-435a-9cb2-f03bbe05195c
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 67018
+    sha256: f7bbf5c1246cf4e29bec512fcb0cddd45a72f54c255be6269b698a6fd35a813b
     web:
     - ref: '00001655'
       name: Mann School No. 2
       city: Moorhead
       county: Monona
       address: Oak Ave, 3.5 mi. NW of Preparation Canyon State Park entrance
-      lon: -95.95344333299994
-      lat: 41.92990252100003
+      lon: -95.953375
+      lat: 41.929921
       gers: b6b91234-4806-435a-9cb2-f03bbe05195c
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.5
+      total: 5.8
+    anchor:
+      lon: -95.953375
+      lat: 41.929921
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000039622d3e05fd57c0c66cc9aa08f7444039622d3e05fd57c05070b1a206f744404087f9f202fd57c05070b1a206f744404087f9f202fd57c0c66cc9aa08f7444039622d3e05fd57c0c66cc9aa08f74440
     metadata:
       nrhp:
         ref: '00001655'
@@ -81,6 +89,22 @@ models:
           areaM2: 26.7
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.7
+        mean: 3.7
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-12; agent c3fc3f30-19a8-4930-8298-aa8b7a14c980
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-100006221:
     gersId: null
     nrhpRefs:
@@ -131,10 +155,10 @@ models:
     gersId: dce1d70a-3ae0-43f1-8450-dc2b543e3daa
     nrhpRefs:
     - '12000779'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS dce1d70a-3ae0-43f1-8450-dc2b543e3daa score 37.2 dist 32.8m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monona
     countySlug: monona
@@ -142,22 +166,35 @@ models:
     overture:
     - gersId: dce1d70a-3ae0-43f1-8450-dc2b543e3daa
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 303223
+    sha256: 12dcad2cc986ee03750e4aa96540f26ca9cf6dd8f2183e595fb5b612f788af58
     web:
     - ref: '12000779'
       name: Ingemann Danish Evangelical Lutheran Church and Cemetery
       city: Moorhead
       county: Monona
       address: 32044 Cty. Rd. E54
-      lon: -95.92667320124835
-      lat: 41.93823961858817
+      lon: -95.92683044
+      lat: 41.93855915
       gers: dce1d70a-3ae0-43f1-8450-dc2b543e3daa
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.4
+      total: 12.0
+    anchor:
+      lon: -95.92683044
+      lat: 41.93855915
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (iowa-2026-12-31)
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000090000003688201851fb57c06c9d13d621f84440bfb3e2c050fb57c07218cc5f21f844408a89175550fb57c066f4482822f84440bf9cd9ae50fb57c05fa7a2c222f84440839b317150fb57c047ef0a3323f844406b2519de51fb57c0a0a4654925f84440d0b9dbf552fb57c0bef15aae23f84440f422c96251fb57c0f59ac35a21f844403688201851fb57c06c9d13d621f84440
+      bbox:
+      - -95.9269385
+      - 41.9385179
+      - -95.9267781
+      - 41.9386379
     metadata:
       nrhp:
         ref: '12000779'
@@ -183,37 +220,68 @@ models:
           name: Ingemann Church
           evidence:
           - polygon-overlap 1.00
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge stage 5 (did not sculpt/fix), 2026-12-31 Iowa W3-13 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   197c2781-64d5-478a-a712-2ade16c32818:
     gersId: 197c2781-64d5-478a-a712-2ade16c32818
     nrhpRefs:
     - '79000917'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 197c2781-64d5-478a-a712-2ade16c32818 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 2.80): footprint is merged 1,345 m2 mass vs documented 63x43 ft (252 m2) library (footprint
+      fit 1.5); tile hip roof reads same reddish-brown as brick walls and north entrance is not legible in render.'
+    heldRefs:
+    - '79000917'
     county: Monona
     countySlug: monona
     alsoInCounties: []
     overture:
     - gersId: 197c2781-64d5-478a-a712-2ade16c32818
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 429139
+    sha256: fb837bbc1cee8d7fa3e0160a87a102c612751b5bbe2fee8e3c786e661a347f06
     web:
     - ref: '79000917'
       name: Onawa Public Library
       city: Onawa
       county: Monona
       address: Iowa Ave. and 7th St.
-      lon: -96.09340452699996
-      lat: 42.026273470000035
+      lon: -96.09349489
+      lat: 42.02612704
       gers: 197c2781-64d5-478a-a712-2ade16c32818
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 10.6
+    anchor:
+      lon: -96.09349489
+      lat: 42.02612704
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (iowa-2026-12-31)
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000013000000f20baf24f90558c01ed9017c5c034540745df8c1f90558c0b398d87c5c034540df9d21c1f90558c0f28f6390600345402b29c12cfe0558c0b1cee7926003454054a86e2efe0558c073f7393e5a0345408abb3088fe0558c073f7393e5a0345401f7b0789fe0558c0f07a7ab65803454095d97b4cff0558c0f07a7ab658034540bf58294eff0558c0ffca4a9352034540138e6a22fd0558c06b0b749252034540deedd522fd0558c0354069a8510345404a37d3cefa0558c00cc1bba65103454080d767cefa0558c0dc508c87520345406fe877abf80558c04791b586520345404569caa9f80558c097491e995803454097303fdcfa0558c02c09f5995803454097303fdcfa0558c049ee55d059034540bc6b1a25f90558c01f6fa8ce59034540f20baf24f90558c01ed9017c5c034540
+      bbox:
+      - -96.0937076
+      - 42.0259293
+      - -96.0933022
+      - 42.0263847
     metadata:
       nrhp:
         ref: '79000917'
@@ -247,35 +315,52 @@ models:
           areaM2: 11.5
           name: null
           evidence: []
-        - gers: 5b09b619-c155-4d9b-8dfc-12a02d54ba1a
+        - gers: 0b2b3879-8d42-4a6c-bb23-ca6c1ba78ff2
           version: 4
           score: 0.0
-          distM: 290.9
-          areaM2: 159.7
+          distM: 259.6
+          areaM2: 124.7
           name: null
           evidence: []
-        - gers: 7785abc3-6c11-4870-8f87-a19f219cb0b8
+        - gers: 15795b45-6629-4584-960b-40dd562dfc40
           version: 4
           score: 0.0
-          distM: 276.9
-          areaM2: 91.5
+          distM: 280.5
+          areaM2: 212.7
           name: null
           evidence: []
-        - gers: d1f1e94f-74e6-4545-bffb-afe3c604515d
+        - gers: b20e226f-36c2-4da2-a195-e3e9f1cb8716
           version: 4
           score: 0.0
-          distM: 283.1
-          areaM2: 134.3
+          distM: 270.4
+          areaM2: 74.9
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.8
+        mean: 2.8
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 1.5
+        footprint_fit: 1.5
+        footprint_problem: too-big
+        held_reason: 'Below bar (mean 2.80): footprint is merged 1,345 m2 mass vs documented 63x43 ft (252 m2) library (footprint
+          fit 1.5); tile hip roof reads same reddish-brown as brick walls and north entrance is not legible in render.'
+        review_status: independent re-judge stage 5 (did not sculpt/fix), 2026-12-31 Iowa W3-13 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   7418d582-eac3-4cde-849e-525b754cfea9:
     gersId: 7418d582-eac3-4cde-849e-525b754cfea9
     nrhpRefs:
     - '81000257'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 7418d582-eac3-4cde-849e-525b754cfea9 score 61.7 dist 3.3m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monona
     countySlug: monona
@@ -283,22 +368,35 @@ models:
     overture:
     - gersId: 7418d582-eac3-4cde-849e-525b754cfea9
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 640365
+    sha256: ceabaf628a88ca16bd0f327967325cdb72f26c7cf3f55aafa7d3712b750e231d
     web:
     - ref: '81000257'
       name: Monona County Courthouse
       city: Onawa
       county: Monona
       address: Iowa Ave.
-      lon: -96.09228387099995
-      lat: 42.02701053900006
+      lon: -96.09245535
+      lat: 42.02711453
       gers: 7418d582-eac3-4cde-849e-525b754cfea9
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.6
+      total: 21.0
+    anchor:
+      lon: -96.09245535
+      lat: 42.02711453
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (iowa-2026-12-31)
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000007000000a0b7c205ea0558c0b4cde8a27c03454063a70ea8ed0558c07f445db57c0345402d1e83baed0558c0f4a78dea74034540dca799a4e80558c0ee748cd0740345406b4b789de80558c0ec681cea770345402f72aa10ea0558c02825a9f177034540a0b7c205ea0558c0b4cde8a27c034540
+      bbox:
+      - -96.0926348
+      - 42.0270024
+      - -96.0923227
+      - 42.0272433
     metadata:
       nrhp:
         ref: '81000257'
@@ -347,13 +445,29 @@ models:
           areaM2: 96.8
           name: null
           evidence: []
-        - gers: b9d5ef6e-934e-4a77-8d83-1a27b21b8c96
+        - gers: 07728631-9839-49c7-809c-7f8f2ed2886f
           version: 4
           score: 0.0
-          distM: 280.1
-          areaM2: 154.1
+          distM: 292.8
+          areaM2: 70.1
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.6
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: ''
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W3-13; agent cbf17f1c-6e8d-44cd-b7c3-661f00c158dd
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-86001463:
     gersId: null
     nrhpRefs:
@@ -534,33 +648,48 @@ models:
     gersId: 02571336-4a25-477b-808f-6e6f2c235bde
     nrhpRefs:
     - '90001217'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 02571336-4a25-477b-808f-6e6f2c235bde score 35.5 dist 4.5m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below bar (mean 3.30): footprint is main rectangle only (154.7 m2, no transept/apse/tower projection) vs
+      documented 33x63 ft church, footprint fit 2.5; eyebrow dormers barely legible as tiny roof marks.'
+    heldRefs:
+    - '90001217'
     county: Monona
     countySlug: monona
     alsoInCounties: []
     overture:
     - gersId: 02571336-4a25-477b-808f-6e6f2c235bde
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 663489
+    sha256: bcacc1eeba16d4ae8317a2b2ceaf2d02b664049546490ef3d82d9072b847e98c
     web:
     - ref: '90001217'
       name: Trinity Memorial Episcopal Church
       city: Mapleton
       county: Monona
       address: 302 S. Seventh St.
-      lon: -95.78864323899995
-      lat: 42.16313024500005
+      lon: -95.7885075
+      lat: 42.1630575
       gers: 02571336-4a25-477b-808f-6e6f2c235bde
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 10.6
+    anchor:
+      lon: -95.7885075
+      lat: 42.1630575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w123.json (iowa-2026-12-31)
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000177e703e75f257c05281936de01445403315e29178f257c05281936de01445403315e29178f257c0c45c52b5dd144540177e703e75f257c0c45c52b5dd144540177e703e75f257c05281936de0144540
+      bbox:
+      - -95.788609
+      - 42.163016
+      - -95.788406
+      - 42.163099
     metadata:
       nrhp:
         ref: '90001217'
@@ -615,6 +744,23 @@ models:
           areaM2: 150.9
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 3.3
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: 'Below bar (mean 3.30): footprint is main rectangle only (154.7 m2, no transept/apse/tower projection)
+          vs documented 33x63 ft church, footprint fit 2.5; eyebrow dormers barely legible as tiny roof marks.'
+        review_status: independent re-judge stage 5 (did not sculpt/fix), 2026-12-31 Iowa W3-13 held
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-91001839:
     gersId: null
     nrhpRefs:
