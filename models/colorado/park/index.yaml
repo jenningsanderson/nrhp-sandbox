@@ -1,0 +1,3384 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Park
+countySlug: park
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -106.075031
+- 38.943145
+- -105.350416
+- 39.430026
+counts:
+  entries: 26
+  finished: 0
+  held: 12
+  queued: 0
+  unmatched: 14
+  publishableRefs: 0
+models:
+  5657c37e-f389-4ada-b6fd-c036a8a27663:
+    gersId: 5657c37e-f389-4ada-b6fd-c036a8a27663
+    nrhpRefs:
+    - 00000739
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 00000739
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 5657c37e-f389-4ada-b6fd-c036a8a27663
+      version: 1
+    footprintProblem: unverified-identity
+    modelFile: 00000739/candidate.gltf
+    modelPath: models/colorado/park/00000739/candidate.gltf
+    bytes: 61906
+    sha256: a5ce8ba4dff5c90c928b09254011a9c9ea4e8f7e8677264f5646f82dbc02bfd6
+    web:
+    - ref: 00000739
+      name: Como School
+      city: Como
+      county: Park
+      address: Spruce St.
+      lon: -105.896762375
+      lat: 39.31666145
+      gers: 5657c37e-f389-4ada-b6fd-c036a8a27663
+      eave: 3.8
+      total: 6.0
+    anchor:
+      lon: -105.896762375
+      lat: 39.31666145
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009604A8A965795AC0CBCA40AF89A84340D883A4AA64795AC05C07623486A84340C7BF2A7263795AC09DDC4A0A87A8434050A0997164795AC00CA029858AA843409604A8A965795AC0CBCA40AF89A84340
+      bbox:
+      - -105.89683
+      - 39.3165956
+      - -105.8966947
+      - 39.3167273
+    metadata:
+      nrhp:
+        ref: 00000739
+        name: Como School
+        resourceType: building
+        address: Spruce St.
+        city: Como
+        county: Park
+        state: COLORADO
+        certDate: 2000-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -105.89713197899994
+        - 39.316899489000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000739.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000739.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000739
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5657c37e-f389-4ada-b6fd-c036a8a27663
+          version: 1
+          score: 6.0
+          distM: 34.0
+          areaM2: 90.5
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002 []
+          centroid: &id003
+          - -105.8967624
+          - 39.3166614
+        topCandidates:
+        - gers: 5657c37e-f389-4ada-b6fd-c036a8a27663
+          version: 1
+          score: 6.0
+          distM: 34.0
+          areaM2: 90.5
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a0888db7-40cb-4152-8471-020eef7735a8
+          version: 4
+          score: 0
+          distM: 96.8
+          areaM2: 108.9
+          height: 2.9626033306121826
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.8970352
+          - 39.3159782
+        - gers: c2de60f5-cde4-4574-b023-31ed1f402714
+          version: 1
+          score: 0
+          distM: 111.1
+          areaM2: 157.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.8963467
+          - 39.3160084
+        - gers: 3abee1ee-5216-4134-8dd4-4cfd8cf7595e
+          version: 4
+          score: 0
+          distM: 150.0
+          areaM2: 112.1
+          height: 3.4569342136383057
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.8955704
+          - 39.3161614
+        - gers: 08d0ff31-e972-4908-b7e0-f185922a875e
+          version: 4
+          score: 0
+          distM: 181.6
+          areaM2: 63.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.8953448
+          - 39.3159351
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: open belltower with bell/finial shrunk to roof token; central pedimented pavilion with pilasters
+          weak, tall windows present but hood molds absent
+        judgeRounds: 1
+  unmatched-00001194:
+    gersId: null
+    nrhpRefs:
+    - 00001194
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 00001194
+      name: Wahl Ranch
+      city: Jefferson
+      county: Park
+      address: US 285 and Lost Park Rd.
+      lon: -105.79041618188826
+      lat: 39.39197090392991
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 00001194
+        name: Wahl Ranch
+        resourceType: district
+        address: US 285 and Lost Park Rd.
+        city: Jefferson
+        county: Park
+        state: COLORADO
+        certDate: 2000-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 10
+        point:
+        - -105.79041618188826
+        - 39.39197090392991
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001194.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001194.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001194
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 51117042-86eb-49fd-b6f9-d12341798a69
+          version: 4
+          score: 68.3
+          distM: 1.7
+          areaM2: 139.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.7m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.7904727
+          - 39.3918896
+        - gers: 48e6e1db-c1b2-4bb1-bc1e-4f96a60b0763
+          version: 4
+          score: 64.7
+          distM: 5.3
+          areaM2: 32.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.3m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.790505
+          - 39.3920144
+        - gers: ebb23b29-0e15-4ed8-ae60-e7be17a80ddd
+          version: 4
+          score: 55.2
+          distM: 14.8
+          areaM2: 31.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.7903425
+          - 39.3921217
+        - gers: 8be8874d-c63d-436d-b4b4-be067c53288a
+          version: 4
+          score: 51.8
+          distM: 18.2
+          areaM2: 362.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.2m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.7902668
+          - 39.3921965
+        - gers: 8043e5a1-3acc-4748-8ab5-eab80e82b3fe
+          version: 4
+          score: 35.1
+          distM: 34.9
+          areaM2: 449.6
+          height: 2.5249433517456055
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.7907667
+          - 39.3923492
+      review: null
+  unmatched-01000032:
+    gersId: null
+    nrhpRefs:
+    - '01000032'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01000032'
+      name: Salt Works Ranch
+      city: Hartsel
+      county: Park
+      address: 3858 US 285
+      lon: -105.950363533482
+      lat: 38.95538933538753
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '01000032'
+        name: Salt Works Ranch
+        resourceType: district
+        address: 3858 US 285
+        city: Hartsel
+        county: Park
+        state: COLORADO
+        certDate: 2001-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 17
+        point:
+        - -105.950363533482
+        - 38.95538933538753
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000032.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000032.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000032
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: b3df2516-bd2c-44fb-ab85-462adcf49b6a
+          version: 4
+          score: 30.0
+          distM: 145.1
+          areaM2: 50.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9488034
+          - 38.9559545
+        - gers: 12705efe-d13f-47cd-b3a9-8636f3271433
+          version: 4
+          score: 30
+          distM: 179.9
+          areaM2: 98.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9481919
+          - 38.9554736
+        - gers: 50522570-2df6-4ec1-9d63-134534a99be8
+          version: 4
+          score: 30.0
+          distM: 182.4
+          areaM2: 120.8
+          height: 4.534194469451904
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9481756
+          - 38.9553487
+        - gers: c2b8d6f4-1826-42d8-a5c3-aea9dba52235
+          version: 4
+          score: 30.0
+          distM: 136.4
+          areaM2: 48.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9487757
+          - 38.9556404
+        - gers: 9fc9409d-2549-48d1-969c-819678b65207
+          version: 4
+          score: 30.0
+          distM: 150.7
+          areaM2: 162.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9486235
+          - 38.9549401
+      review: null
+  72b18cd6-4dc5-40d2-8516-3649115bacc8:
+    gersId: 72b18cd6-4dc5-40d2-8516-3649115bacc8
+    nrhpRefs:
+    - '01000033'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '01000033'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 72b18cd6-4dc5-40d2-8516-3649115bacc8
+      version: 4
+    footprintProblem: none
+    modelFile: 01000033/candidate.gltf
+    modelPath: models/colorado/park/01000033/candidate.gltf
+    bytes: 111496
+    sha256: 1abf1323fffd6e192abb987edeba9d66d1038502da1995e5acc93fc31735ea80
+    web:
+    - ref: '01000033'
+      name: Colorado Salt Works
+      city: Hartsel
+      county: Park
+      address: 3858 US 285
+      lon: -105.94622875
+      lat: 38.953272325
+      gers: 72b18cd6-4dc5-40d2-8516-3649115bacc8
+      eave: 6.4
+      total: 9.4
+    anchor:
+      lon: -105.94622875
+      lat: 38.953272325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000984231C3907C5AC0CD012780077A43405870E4268F7C5AC0D0BDE204017A4340E1A1DE428D7C5AC0F9AC2127027A434022742BDF8E7C5AC08AB03CA3087A4340984231C3907C5AC0CD012780077A4340
+      bbox:
+      - -105.9463356
+      - 38.9531561
+      - -105.9461219
+      - 38.9533886
+    metadata:
+      nrhp:
+        ref: '01000033'
+        name: Colorado Salt Works
+        resourceType: building
+        address: 3858 US 285
+        city: Hartsel
+        county: Park
+        state: COLORADO
+        certDate: 2001-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.94592246036511
+        - 38.95314465787964
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000033.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000033.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000033
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 72b18cd6-4dc5-40d2-8516-3649115bacc8
+          version: 4
+          score: 52.0
+          distM: 18.0
+          areaM2: 252.3
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 18.0m
+          - polygon-overlap 1.00
+          centroid: &id006
+          - -105.9462287
+          - 38.9532723
+        topCandidates:
+        - gers: 72b18cd6-4dc5-40d2-8516-3649115bacc8
+          version: 4
+          score: 52.0
+          distM: 18.0
+          areaM2: 252.3
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 9fc9409d-2549-48d1-969c-819678b65207
+          version: 4
+          score: 0
+          distM: 298.0
+          areaM2: 162.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.9486235
+          - 38.9549401
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: L-shaped kettle house simplified to rectangle, monitor roof token; large fuel/salt openings and
+          upper glazing replaced by small regular windows vs text
+        judgeRounds: 1
+  unmatched-02001142:
+    gersId: null
+    nrhpRefs:
+    - '02001142'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001142'
+      name: EM Ranch
+      city: Hartsel
+      county: Park
+      address: Cty Rd. 439
+      lon: -105.80977896796418
+      lat: 39.07788127590301
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001142'
+        name: EM Ranch
+        resourceType: district
+        address: Cty Rd. 439
+        city: Hartsel
+        county: Park
+        state: COLORADO
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -105.80977896796418
+        - 39.07788127590301
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001142.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001142.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001142
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  367e3556-bbc4-447c-a0da-0c0b16400fde:
+    gersId: 367e3556-bbc4-447c-a0da-0c0b16400fde
+    nrhpRefs:
+    - 07001395
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 07001395
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 367e3556-bbc4-447c-a0da-0c0b16400fde
+      version: 2
+    footprintProblem: none
+    modelFile: 07001395/candidate.gltf
+    modelPath: models/colorado/park/07001395/candidate.gltf
+    bytes: 165930
+    sha256: 8796b9c34b4cff5addf5ee738f45ef9770ebd7af93f4dc3cee622c69b34ab9c9
+    web:
+    - ref: 07001395
+      name: Fairplay Hotel
+      city: Fairplay
+      county: Park
+      address: 500 Main St.
+      lon: -106.00142199999999
+      lat: 39.22468275
+      gers: 367e3556-bbc4-447c-a0da-0c0b16400fde
+      eave: 6.8
+      total: 9.6
+    anchor:
+      lon: -106.00142199999999
+      lat: 39.22468275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000A26B15B314805AC0ECA0B71DBF9C4340B2857BC017805AC0D2808B5FC29C43402475A7E015805AC07DE65196C69C4340B2E19F0818805AC034000AE4C89C43403FBE29511B805AC056EF1582C19C4340A137CB1B16805AC04CB560F3BB9C4340A26B15B314805AC0ECA0B71DBF9C4340
+      bbox:
+      - -106.0016673
+      - 39.2244858
+      - -106.0012634
+      - 39.2248807
+    metadata:
+      nrhp:
+        ref: 07001395
+        name: Fairplay Hotel
+        resourceType: building
+        address: 500 Main St.
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 2008-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.00138021399994
+        - 39.22469969100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001395.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001395.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001395
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 367e3556-bbc4-447c-a0da-0c0b16400fde
+          version: 2
+          score: 36.2
+          distM: 3.8
+          areaM2: 673.3
+          height: 5.462803840637207
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 3.8m
+          centroid: &id009
+          - -106.0014629
+          - 39.2246766
+        topCandidates:
+        - gers: 367e3556-bbc4-447c-a0da-0c0b16400fde
+          version: 2
+          score: 36.2
+          distM: 3.8
+          areaM2: 673.3
+          height: 5.462803840637207
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 74592c5c-3931-440a-946e-cd460fe60fdc
+          version: 2
+          score: 19.6
+          distM: 20.4
+          areaM2: 370.5
+          height: 3.7068982124328613
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.4m
+          centroid:
+          - -106.0011216
+          - 39.2249521
+        - gers: bccc51e3-f28e-49b7-87b9-d8780b32c4c7
+          version: 1
+          score: 15.3
+          distM: 159.2
+          areaM2: 175.1
+          height: null
+          name: Fairplay Antiques & Arts
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.61 'Fairplay Antiques & Arts'
+          centroid:
+          - -106.0031978
+          - 39.2240688
+        - gers: 83288f5c-28f3-489b-9499-b68f4a6c862b
+          version: 3
+          score: 14.9
+          distM: 173.9
+          areaM2: 321.5
+          height: 4.5345683097839355
+          name: Fairplay Branch Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.59 'Fairplay Branch Library'
+          centroid:
+          - -106.0035116
+          - 39.2248284
+        - gers: e41a75aa-8015-4663-b9fb-171b21f60412
+          version: 1
+          score: 14.6
+          distM: 139.9
+          areaM2: 332.5
+          height: null
+          name: Hand Hotel
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Hand Hotel'
+          centroid:
+          - -106.00202
+          - 39.2234091
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: L hotel filled to rectangle under dominant clipped-gable roof; stone entry porch token at corner,
+          shingle walls/deep overhangs weak, windows tiny
+        judgeRounds: 1
+  unmatched-08000345:
+    gersId: null
+    nrhpRefs:
+    - 08000345
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08000345
+      name: Trout Creek--Annex--Settele Ranch
+      city: Fairplay
+      county: Park
+      address: 3242 Co.Rd. 7
+      lon: -105.91692476419394
+      lat: 39.16777621649442
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08000345
+        name: Trout Creek--Annex--Settele Ranch
+        resourceType: district
+        address: 3242 Co.Rd. 7
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 2008-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 10
+        point:
+        - -105.91692476419394
+        - 39.16777621649442
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000345.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000345.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000345
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-100000788:
+    gersId: null
+    nrhpRefs:
+    - '100000788'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100000788'
+      name: Tarryall Rural Historic District
+      city: Jefferson
+      county: Park
+      address: Cty. Rd. 77, mileposts 2.4 to 33.7 & 34.6 to 41.8
+      lon: -105.57323181813021
+      lat: 39.197829521304335
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100000788'
+        name: Tarryall Rural Historic District
+        resourceType: district
+        address: Cty. Rd. 77, mileposts 2.4 to 33.7 & 34.6 to 41.8
+        city: Jefferson
+        county: Park
+        state: COLORADO
+        certDate: 2017-11-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 190
+        point:
+        - -105.57323181813021
+        - 39.197829521304335
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000788.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000788.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000788
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-100000842:
+    gersId: null
+    nrhpRefs:
+    - '100000842'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100000842'
+      name: Como Cemetery
+      city: Como
+      county: Park
+      address: Cty. Rd. 33
+      lon: -105.90228656023028
+      lat: 39.32568634084188
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100000842'
+        name: Como Cemetery
+        resourceType: district
+        address: Cty. Rd. 33
+        city: Como
+        county: Park
+        state: COLORADO
+        certDate: 2017-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -105.90228656023028
+        - 39.32568634084188
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000842.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000842.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000842
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e565c038-9667-488c-b0c2-e03a2393318b
+          version: 1
+          score: 30
+          distM: 51.4
+          areaM2: 25.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9016785
+          - 39.3258108
+      review: null
+  unmatched-100002221:
+    gersId: null
+    nrhpRefs:
+    - '100002221'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100002221'
+      name: South Platte River Bridge
+      city: Lake George
+      county: Park
+      address: Cty. Rd. 90a over S. Platte R., mi. marker 40
+      lon: -105.36341584199994
+      lat: 38.98642273300004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100002221'
+        name: South Platte River Bridge
+        resourceType: structure
+        address: Cty. Rd. 90a over S. Platte R., mi. marker 40
+        city: Lake George
+        county: Park
+        state: COLORADO
+        certDate: 2018-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -105.36341584199994
+        - 38.98642273300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002221.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002221.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002221
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 3dfa277f-2d11-403d-96e1-d687ae6b264d
+          version: 4
+          score: 0
+          distM: 234.2
+          areaM2: 193.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.3660177
+          - 38.9872785
+        - gers: aa65f10e-21e9-4bf8-bf51-e8936b5c05ce
+          version: 4
+          score: 0
+          distM: 226.2
+          areaM2: 92.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.3659729
+          - 38.9870413
+        - gers: 64dbfcfb-d6c2-47a8-ac13-7e533a106668
+          version: 4
+          score: 0
+          distM: 225.2
+          areaM2: 12.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.3659643
+          - 38.9869261
+        - gers: 1ee969b1-cb88-472b-88dd-34d05bb18f28
+          version: 4
+          score: 0
+          distM: 211.9
+          areaM2: 46.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.3658644
+          - 38.9868443
+        - gers: c8f25d39-6b53-4c1c-9bf6-0162f93ae770
+          version: 2
+          score: 0
+          distM: 270.3
+          areaM2: 154.8
+          height: 5.279423713684082
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.361905
+          - 38.9841855
+      review: null
+  unmatched-10000434:
+    gersId: null
+    nrhpRefs:
+    - '10000434'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '10000434'
+      name: Shawnee
+      city: Shawnee
+      county: Park
+      address: 56016-56114 Frontage Rd; 55919-56278 Hwy 285; 31-36 W. Shawnee Rd; 54-152 Waterworks Rd
+      lon: -105.55490695471909
+      lat: 39.42002597217118
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '10000434'
+        name: Shawnee
+        resourceType: district
+        address: 56016-56114 Frontage Rd; 55919-56278 Hwy 285; 31-36 W. Shawnee Rd; 54-152 Waterworks Rd
+        city: Shawnee
+        county: Park
+        state: COLORADO
+        certDate: 2010-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 38
+        point:
+        - -105.55490695471909
+        - 39.42002597217118
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000434.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000434.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000434
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: a110baa6-0f67-46c8-8f8d-8e47e269d732
+          version: 2
+          score: 45.8
+          distM: 24.2
+          areaM2: 105.9
+          height: 5.463027477264404
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.2m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.5546652
+          - 39.4202296
+        - gers: 527dc60b-d95e-4ecd-b3b4-e4c29c5b1573
+          version: 1
+          score: 44.5
+          distM: 25.5
+          areaM2: 39.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.5545895
+          - 39.4201394
+        - gers: c36529fd-204b-4761-99b5-0803f5d215a9
+          version: 2
+          score: 38.2
+          distM: 31.8
+          areaM2: 113.1
+          height: 5.528234958648682
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.5544658
+          - 39.4201229
+        - gers: f411a532-205d-4bee-9b4a-e0a2af7a6265
+          version: 2
+          score: 32.8
+          distM: 37.2
+          areaM2: 136.1
+          height: 2.693382740020752
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.5551783
+          - 39.4196797
+        - gers: 2fa671de-3a6e-43e2-8bc7-bcb99b789127
+          version: 2
+          score: 30.0
+          distM: 97.1
+          areaM2: 108.0
+          height: 4.5915727615356445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.553716
+          - 39.4199276
+      review: null
+  42ae2d20-6b94-4923-8b61-8ac36b7b2606:
+    gersId: 42ae2d20-6b94-4923-8b61-8ac36b7b2606
+    nrhpRefs:
+    - '100006292'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 1.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100006292'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 42ae2d20-6b94-4923-8b61-8ac36b7b2606
+      version: 2
+    footprintProblem: unverified-identity
+    modelFile: 100006292/candidate.gltf
+    modelPath: models/colorado/park/100006292/candidate.gltf
+    bytes: 77239
+    sha256: 86e56845e7ad4f6eee30ef2863c8088b56486ff8c047b15efa83c0485b0d8cb4
+    web:
+    - ref: '100006292'
+      name: Spring House-Moynahan House
+      city: Alma
+      county: Park
+      address: 53 South Pine St.
+      lon: -106.06205836666668
+      lat: 39.282223316666666
+      gers: 42ae2d20-6b94-4923-8b61-8ac36b7b2606
+      eave: 6.2
+      total: 9.0
+    anchor:
+      lon: -106.06205836666668
+      lat: 39.282223316666666
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000028C6E86FF8835AC0E2E1E24D23A4434062A7B3EEFA835AC0D26EF4311FA44340EB1A2D07FA835AC01A97BBE01DA44340875858CBF8835AC0FCD3FCE71FA443400494E1D3F7835AC091C71D801EA443402F75EB90F6835AC02B3EF49320A4434028C6E86FF8835AC0E2E1E24D23A44340
+      bbox:
+      - -106.0621907
+      - 39.2821618
+      - -106.0619242
+      - 39.2823274
+    metadata:
+      nrhp:
+        ref: '100006292'
+        name: Spring House-Moynahan House
+        resourceType: building
+        address: 53 South Pine St.
+        city: Alma
+        county: Park
+        state: COLORADO
+        certDate: 2021-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.06203130799997
+        - 39.28212614800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006292.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006292.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006292
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 42ae2d20-6b94-4923-8b61-8ac36b7b2606
+          version: 2
+          score: 33.4
+          distM: 6.6
+          areaM2: 192.4
+          height: 4.253467082977295
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 6.6m
+          centroid: &id012
+          - -106.0620537
+          - 39.2822409
+        topCandidates:
+        - gers: 2571f00c-6131-4900-b3a4-bd5024cf90db
+          version: 4
+          score: 33.6
+          distM: 6.4
+          areaM2: 20.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.4m
+          centroid:
+          - -106.0619736
+          - 39.2820631
+        - gers: 42ae2d20-6b94-4923-8b61-8ac36b7b2606
+          version: 2
+          score: 33.4
+          distM: 6.6
+          areaM2: 192.4
+          height: 4.253467082977295
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 2f5fc148-f44b-4d1d-b5b7-b6361ac434ed
+          version: 1
+          score: 29.2
+          distM: 10.8
+          areaM2: 284.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.8m
+          centroid:
+          - -106.0618131
+          - 39.2820143
+        - gers: 861caa67-b44b-4488-be15-13cdb3169644
+          version: 2
+          score: 18.1
+          distM: 21.9
+          areaM2: 137.8
+          height: 4.1510329246521
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.9m
+          centroid:
+          - -106.0622153
+          - 39.2823268
+        - gers: 0cb2eb8c-2eb8-46ef-a058-1adb904c9e59
+          version: 1
+          score: 13.4
+          distM: 201.7
+          areaM2: 41.8
+          height: null
+          name: Alma Fire House & Mining Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.54 'Alma Fire House & Mining Museum'
+          centroid:
+          - -106.0629877
+          - 39.2838167
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 1.5
+        - 1.5
+        - 1.0
+        - 1.5
+        - 3.0
+        mean: 1.7
+        verdict: HELD
+        largestDiscrepancy: 'no digitized evidence: two-story gable frame house form, bays and materials are inferred placeholder,
+          not documented'
+        judgeRounds: 1
+  unmatched-100009925:
+    gersId: null
+    nrhpRefs:
+    - '100009925'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100009925'
+      name: Victor Williams Homestead-Sprague Sand Creek Ranch
+      city: Lake George
+      county: Park
+      address: 25700 Count Road 77
+      lon: -105.49891221114854
+      lat: 39.18047345623097
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100009925'
+        name: Victor Williams Homestead-Sprague Sand Creek Ranch
+        resourceType: district
+        address: 25700 Count Road 77
+        city: Lake George
+        county: Park
+        state: COLORADO
+        certDate: 2024-02-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 3
+        point:
+        - -105.49891221114854
+        - 39.18047345623097
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009925.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009925.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009925
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-14000899:
+    gersId: null
+    nrhpRefs:
+    - '14000899'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000899'
+      name: South Park City Museum
+      city: Fairplay
+      county: Park
+      address: 100 4th St.
+      lon: -106.00471235051725
+      lat: 39.22528219430758
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000899'
+        name: South Park City Museum
+        resourceType: district
+        address: 100 4th St.
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 2014-11-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 28
+        point:
+        - -106.00471235051725
+        - 39.22528219430758
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000899.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000899.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000899
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 6c204ae7-eaf6-4e79-bf73-8aafb748da8c
+          version: 2
+          score: 69.5
+          distM: 0.5
+          areaM2: 198.0
+          height: 2.5319254398345947
+          name: Mill
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.5m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0046634
+          - 39.2253222
+        - gers: 7de0b40b-3b95-4102-b339-4b93529f1ce6
+          version: 1
+          score: 58.7
+          distM: 11.3
+          areaM2: 19.9
+          height: null
+          name: Assay Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.3m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0045588
+          - 39.2252218
+        - gers: 01927f86-f676-4348-986c-89e738f5445f
+          version: 1
+          score: 51.0
+          distM: 19.0
+          areaM2: 242.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0049156
+          - 39.2255264
+        - gers: 33b71eee-0aa0-4d18-8800-21efcc3e9da7
+          version: 4
+          score: 49.4
+          distM: 20.6
+          areaM2: 22.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.6m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0047573
+          - 39.2250709
+        - gers: 76d10382-fbe2-452e-b3c6-17f4fb9a2a96
+          version: 1
+          score: 49.2
+          distM: 20.8
+          areaM2: 37.9
+          height: null
+          name: Dioramas by Hank Gentsch
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.8m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0049173
+          - 39.2251343
+      review: null
+  unmatched-16000154:
+    gersId: null
+    nrhpRefs:
+    - '16000154'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000154'
+      name: Guiraud-McDowell Ranch
+      city: Garo
+      county: Park
+      address: Highway 9
+      lon: -105.8900899962541
+      lat: 39.11172040399873
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000154'
+        name: Guiraud-McDowell Ranch
+        resourceType: district
+        address: Highway 9
+        city: Garo
+        county: Park
+        state: COLORADO
+        certDate: 2016-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 12
+        point:
+        - -105.8900899962541
+        - 39.11172040399873
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000154.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000154.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000154
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 34571292-9941-456a-9502-e066f7d5d011
+          version: 4
+          score: 30.0
+          distM: 110.4
+          areaM2: 122.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8898378
+          - 39.112745
+        - gers: cfd14ef8-6c2f-48b4-8e88-135a429013b3
+          version: 4
+          score: 30
+          distM: 106.7
+          areaM2: 91.8
+          height: 2.7411887645721436
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8902627
+          - 39.1127156
+        - gers: 945d0394-1f6e-448b-ac8d-cfe0b037747e
+          version: 4
+          score: 30
+          distM: 64.5
+          areaM2: 264.9
+          height: 3.230403184890747
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8901936
+          - 39.1123838
+        - gers: fe185399-d5dd-4f99-a8ad-a8d1a66ea7bb
+          version: 4
+          score: 30
+          distM: 126.7
+          areaM2: 124.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8888637
+          - 39.1125033
+        - gers: 48466e95-2aa9-49f1-ba97-3ce718074c46
+          version: 4
+          score: 30.0
+          distM: 123.5
+          areaM2: 193.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8889597
+          - 39.1125961
+      review: null
+  197d9bcd-e1d0-4846-bf30-870e2b42da76:
+    gersId: 197d9bcd-e1d0-4846-bf30-870e2b42da76
+    nrhpRefs:
+    - '74000590'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '74000590'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 197d9bcd-e1d0-4846-bf30-870e2b42da76
+      version: 2
+    footprintProblem: none
+    modelFile: 74000590/candidate.gltf
+    modelPath: models/colorado/park/74000590/candidate.gltf
+    bytes: 98990
+    sha256: 8de64a445610deb59e851ba3fafef51d3e0b72f30c8a0aea76a0b8ebe6f57d66
+    web:
+    - ref: '74000590'
+      name: South Park Lager Beer Brewery
+      city: Fairplay
+      county: Park
+      address: 3rd and Front Sts.
+      lon: -106.0038203
+      lat: 39.2253665375
+      gers: 197d9bcd-e1d0-4846-bf30-870e2b42da76
+      eave: 6.8
+      total: 8.6
+    anchor:
+      lon: -106.0038203
+      lat: 39.2253665375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000B62E35423F805AC00F27309DD69C4340A40BFB873E805AC0510251E6D59C4340DB83B5D63C805AC0DEF24707DA9C4340F3695F8A3C805AC0EF1582C1DA9C434039E2DA9A3E805AC065129AC9DC9C43402183CB1940805AC0BB641C23D99C43408C987E2E3F805AC0D9976C3CD89C434021F994AD3F805AC05072E206D79C4340B62E35423F805AC00F27309DD69C4340
+      bbox:
+      - -106.0039124
+      - 39.2252777
+      - -106.0036951
+      - 39.2254879
+    metadata:
+      nrhp:
+        ref: '74000590'
+        name: South Park Lager Beer Brewery
+        resourceType: building
+        address: 3rd and Front Sts.
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 1974-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.00394113299996
+        - 39.225560709000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000590.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000590.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000590
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 197d9bcd-e1d0-4846-bf30-870e2b42da76
+          version: 2
+          score: 26.9
+          distM: 13.1
+          areaM2: 223.3
+          height: 4.980277061462402
+          name: Visitor Center
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 13.1m
+          centroid: &id015
+          - -106.0038088
+          - 39.2253876
+        topCandidates:
+        - gers: 197d9bcd-e1d0-4846-bf30-870e2b42da76
+          version: 2
+          score: 26.9
+          distM: 13.1
+          areaM2: 223.3
+          height: 4.980277061462402
+          name: Visitor Center
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 66dd3588-6987-4172-a75d-96d21f0c4525
+          version: 2
+          score: 19.5
+          distM: 20.5
+          areaM2: 52.1
+          height: 2.997291088104248
+          name: Father Dyer Chapel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.5m
+          centroid:
+          - -106.0041811
+          - 39.2254271
+        - gers: dbbbafa0-18d9-4df8-9776-8ab5d7fc445c
+          version: 2
+          score: 14.9
+          distM: 114.1
+          areaM2: 289.4
+          height: 4.544926166534424
+          name: South Park Pottery
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.60 'South Park Pottery'
+          centroid:
+          - -106.0037924
+          - 39.224429
+        - gers: 810181c7-d5e4-4d3d-942c-3b6e97f845b2
+          version: 2
+          score: 6.5
+          distM: 33.5
+          areaM2: 203.2
+          height: 4.747715473175049
+          name: Brewery
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.004167
+          - 39.2252422
+        - gers: 013c90ae-dd0a-45f9-ab92-fbbd2d121ec5
+          version: 2
+          score: 0
+          distM: 281.9
+          areaM2: 73.4
+          height: 4.296870708465576
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.0035498
+          - 39.2281344
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: plain false front reads at rear and seven facade windows sparse/regular; flagpole present but
+          stone facade/extension hierarchy weak
+        judgeRounds: 1
+  700b5cbd-bc37-4c1c-9001-a8622e02478b:
+    gersId: 700b5cbd-bc37-4c1c-9001-a8622e02478b
+    nrhpRefs:
+    - '74000591'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '74000591'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 700b5cbd-bc37-4c1c-9001-a8622e02478b
+      version: 1
+    footprintProblem: unverified-identity
+    modelFile: 74000591/candidate.gltf
+    modelPath: models/colorado/park/74000591/candidate.gltf
+    bytes: 53816
+    sha256: c20b42663e31c23038a23a39312c3c64a6849ad7a94dab695b93cbbf6efa361d
+    web:
+    - ref: '74000591'
+      name: Summer Saloon
+      city: Fairplay
+      county: Park
+      address: 3rd and Front Sts.
+      lon: -106.00486755
+      lat: 39.2250766625
+      gers: 700b5cbd-bc37-4c1c-9001-a8622e02478b
+      eave: 4.6
+      total: 5.6
+    anchor:
+      lon: -106.00486755
+      lat: 39.2250766625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000D70F560850805AC020274C18CD9C43406083CF204F805AC01FAB4A11CF9C4340E361EB634F805AC049861C5BCF9C434007697C154F805AC0E3303D06D09C434048CB37914F805AC0A72CF98ED09C4340E3EB21D04F805AC04E716605D09C4340C5D2760250805AC042959A3DD09C43407D3782F950805AC06D623722CE9C4340D70F560850805AC020274C18CD9C4340
+      bbox:
+      - -106.0049423
+      - 39.225009
+      - -106.0048269
+      - 39.2251147
+    metadata:
+      nrhp:
+        ref: '74000591'
+        name: Summer Saloon
+        resourceType: building
+        address: 3rd and Front Sts.
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 1974-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.00520503099995
+        - 39.22482895500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74000591.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74000591.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74000591
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 700b5cbd-bc37-4c1c-9001-a8622e02478b
+          version: 1
+          score: 7.3
+          distM: 32.7
+          areaM2: 59.3
+          height: null
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          evidence: &id017 []
+          centroid: &id018
+          - -106.0048808
+          - 39.2250615
+        topCandidates:
+        - gers: 700b5cbd-bc37-4c1c-9001-a8622e02478b
+          version: 1
+          score: 7.3
+          distM: 32.7
+          areaM2: 59.3
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: ef007ee5-15b3-40b4-ada1-8c30f377cc05
+          version: 1
+          score: 1.3
+          distM: 38.7
+          areaM2: 30.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0049883
+          - 39.2251684
+        - gers: 76d10382-fbe2-452e-b3c6-17f4fb9a2a96
+          version: 1
+          score: 1.1
+          distM: 38.9
+          areaM2: 37.9
+          height: null
+          name: Dioramas by Hank Gentsch
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0049173
+          - 39.2251343
+        - gers: 0a539cd1-4365-4724-9f55-89efdc9dc4d7
+          version: 1
+          score: 0.4
+          distM: 39.6
+          areaM2: 48.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.0052554
+          - 39.22523
+        - gers: bec745ad-1505-4299-b922-3a6746e75514
+          version: 2
+          score: 0
+          distM: 285.8
+          areaM2: 126.4
+          height: 5.049685955047607
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.0041852
+          - 39.2273538
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: three-bay pier/spandrel storefront with large windows and central double door absent — single
+          oversized door on blank wall; entablature/date stone token
+        judgeRounds: 1
+  e83f0f5c-698d-41f6-9e2a-62e48db54665:
+    gersId: e83f0f5c-698d-41f6-9e2a-62e48db54665
+    nrhpRefs:
+    - '77000382'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '77000382'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: e83f0f5c-698d-41f6-9e2a-62e48db54665
+      version: 2
+    footprintProblem: none
+    modelFile: 77000382/candidate.gltf
+    modelPath: models/colorado/park/77000382/candidate.gltf
+    bytes: 52448
+    sha256: ea74f4688c958b2e2440a3212d84d3c9eb47591962d422266a3a50c2ba661810
+    web:
+    - ref: '77000382'
+      name: South Park Community Church
+      city: Fairplay
+      county: Park
+      address: 6th and Hathaway Sts.
+      lon: -105.99966325
+      lat: 39.22467775
+      gers: e83f0f5c-698d-41f6-9e2a-62e48db54665
+      eave: 4.4
+      total: 8.2
+    anchor:
+      lon: -105.99966325
+      lat: 39.22467775
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004A4B40A7FB7F5AC085A1C49DC19C434009EC2065FA7F5AC009861854C09C43406396E24FF97F5AC007C25FDDC29C4340A4F50192FA7F5AC084DD0B27C49C43404A4B40A7FB7F5AC085A1C49DC19C4340
+      bbox:
+      - -105.9997347
+      - 39.2246194
+      - -105.9995918
+      - 39.2247361
+    metadata:
+      nrhp:
+        ref: '77000382'
+        name: South Park Community Church
+        resourceType: building
+        address: 6th and Hathaway Sts.
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 1977-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.99964244899996
+        - 39.224696583000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e83f0f5c-698d-41f6-9e2a-62e48db54665
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 81.8
+          height: 3.370122194290161
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -105.9996632
+          - 39.2246777
+        topCandidates:
+        - gers: e83f0f5c-698d-41f6-9e2a-62e48db54665
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 81.8
+          height: 3.370122194290161
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 8d668f85-82b5-46d8-95f2-c3e9f8f9183c
+          version: 2
+          score: 44.1
+          distM: 11.2
+          areaM2: 7888.6
+          height: 3.1187853813171387
+          name: South Park High School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.2m
+          - name-sim 0.61 'South Park High School'
+          centroid:
+          - -105.9986554
+          - 39.2246465
+        - gers: 96713429-9184-4ec2-adaf-bc28337f57ab
+          version: 3
+          score: 17.0
+          distM: 226.0
+          areaM2: 161.6
+          height: null
+          name: Old Park County Courthouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.68 'Old Park County Courthouse'
+          centroid:
+          - -106.0022252
+          - 39.2253314
+        - gers: 320e5a68-1318-47de-aa20-dc2bd5f27e0a
+          version: 2
+          score: 14.4
+          distM: 98.1
+          areaM2: 136.0
+          height: 4.337893009185791
+          name: South Park Medical Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.58 'South Park Medical Center'
+          centroid:
+          - -106.000661
+          - 39.2241774
+        - gers: 3b4f1edb-cd6f-44bb-ac32-0c766f0ac8c5
+          version: 3
+          score: 13.3
+          distM: 159.7
+          areaM2: 1083.7
+          height: 4.512211322784424
+          name: Park County Government
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.53 'Park County Government'
+          centroid:
+          - -106.0017288
+          - 39.2243112
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.5
+        - 4.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: open belfry spire solid token, entry porch and rose window absent; lancet windows sparse vs photo
+        judgeRounds: 1
+  96713429-9184-4ec2-adaf-bc28337f57ab:
+    gersId: 96713429-9184-4ec2-adaf-bc28337f57ab
+    nrhpRefs:
+    - '79000618'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79000618'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 96713429-9184-4ec2-adaf-bc28337f57ab
+      version: 3
+    footprintProblem: none
+    modelFile: 79000618/candidate.gltf
+    modelPath: models/colorado/park/79000618/candidate.gltf
+    bytes: 87426
+    sha256: a0e86c9fc912656957d0d6251a39c90d0d52639f2b87a502875fc50d5fce6eb6
+    web:
+    - ref: '79000618'
+      name: Park County Courthouse and Jail
+      city: Fairplay
+      county: Park
+      address: 418 Main St.
+      lon: -106.00222441666666
+      lat: 39.22532773333334
+      gers: 96713429-9184-4ec2-adaf-bc28337f57ab
+      eave: 7.0
+      total: 10.0
+    anchor:
+      lon: -106.00222441666666
+      lat: 39.22532773333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000D00000029A5B10724805AC0A83BAAF5D99C43401D0E017624805AC02CAA3418D99C43400BA0731225805AC03DCD6ED2D99C4340999CDA1926805AC062951CC1D79C4340EDB4DA6825805AC074BE8EEED69C4340B7706AB125805AC04B87985CD69C4340116047D224805AC0FE4BAD52D59C4340A6ACF07824805AC069723106D69C43401751C9EF23805AC00A849D62D59C4340896B6BFA22805AC0E58DDD4FD79C4340BE95366623805AC0D90D36D0D79C43406B0DA5F622805AC014DE2FB0D89C434029A5B10724805AC0A83BAAF5D99C4340
+      bbox:
+      - -106.0023255
+      - 39.2252601
+      - -106.002134
+      - 39.2254016
+    metadata:
+      nrhp:
+        ref: '79000618'
+        name: Park County Courthouse and Jail
+        resourceType: building
+        address: 418 Main St.
+        city: Fairplay
+        county: Park
+        state: COLORADO
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.00221381638748
+        - 39.22545774239
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000618.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000618.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000618
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 96713429-9184-4ec2-adaf-bc28337f57ab
+          version: 3
+          score: 82.9
+          distM: 6.4
+          areaM2: 161.6
+          height: null
+          name: Old Park County Courthouse
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 6.4m
+          - polygon-overlap 1.00
+          - name-sim 0.77 'Old Park County Courthouse'
+          centroid: &id024
+          - -106.0022252
+          - 39.2253314
+        topCandidates:
+        - gers: 96713429-9184-4ec2-adaf-bc28337f57ab
+          version: 3
+          score: 82.9
+          distM: 6.4
+          areaM2: 161.6
+          height: null
+          name: Old Park County Courthouse
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 9a2f017e-8493-4b12-9d63-7d9878e8d255
+          version: 1
+          score: 50.4
+          distM: 19.6
+          areaM2: 29.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.6m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0022015
+          - 39.2256676
+        - gers: c76fdf9d-b5bc-474c-a468-dba649f85371
+          version: 1
+          score: 43.8
+          distM: 26.2
+          areaM2: 74.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0025739
+          - 39.2255271
+        - gers: d7aa8084-4136-49de-aa0a-43cd7ef24b02
+          version: 1
+          score: 30.0
+          distM: 55.6
+          areaM2: 32.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -106.0017742
+          - 39.2250533
+        - gers: 3b4f1edb-cd6f-44bb-ac32-0c766f0ac8c5
+          version: 3
+          score: 14.2
+          distM: 108.3
+          areaM2: 1083.7
+          height: 4.512211322784424
+          name: Park County Government
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Park County Government'
+          centroid:
+          - -106.0017288
+          - 39.2243112
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 2.5
+        - 3.5
+        - 4.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: square two-story stone courthouse massing/bays match, but boxed cornice with consoles, full basement
+          and gable/hip roof differentiation weak
+        judgeRounds: 1
+  unmatched-80000919:
+    gersId: null
+    nrhpRefs:
+    - '80000919'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000919'
+      name: Estabrook Historic District
+      city: Bailey
+      county: Park
+      address: NE of Bailey
+      lon: -105.4332648293025
+      lat: 39.38340601219253
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000919'
+        name: Estabrook Historic District
+        resourceType: district
+        address: NE of Bailey
+        city: Bailey
+        county: Park
+        state: COLORADO
+        certDate: 1980-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 10
+        point:
+        - -105.4332648293025
+        - 39.38340601219253
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000919.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000919.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000919
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 798cc4e1-1df8-4378-9582-1e6f6c00577d
+          version: 4
+          score: 30
+          distM: 313.9
+          areaM2: 39.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.4361395
+          - 39.3852048
+        - gers: 0a1addd5-d5b7-4658-ba53-f0d9d8892fca
+          version: 4
+          score: 30.0
+          distM: 371.1
+          areaM2: 166.9
+          height: 4.593573093414307
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.4361547
+          - 39.385951
+        - gers: 31e281e4-9060-4a88-b2dd-f72c833f3d2b
+          version: 4
+          score: 0
+          distM: 162.5
+          areaM2: 73.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.4316405
+          - 39.3842192
+        - gers: f8bbb4c6-d359-4689-be07-e48b1fb6eda4
+          version: 4
+          score: 0
+          distM: 154.4
+          areaM2: 102.0
+          height: 3.218182325363159
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.4317698
+          - 39.3842846
+      review: null
+  2af40ea8-7847-4615-9bf7-96824125d1af:
+    gersId: 2af40ea8-7847-4615-9bf7-96824125d1af
+    nrhpRefs:
+    - '83003880'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83003880'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 2af40ea8-7847-4615-9bf7-96824125d1af
+      version: 2
+    footprintProblem: partial-complex
+    modelFile: 83003880/candidate.gltf
+    modelPath: models/colorado/park/83003880/candidate.gltf
+    bytes: 88391
+    sha256: 907488f12a77a6d05a9c4fc67cc67b630e39964e8daebe9674093f198102ac29
+    web:
+    - ref: '83003880'
+      name: Como Roundhouse, Railroad Depot and Hotel Complex
+      city: Como
+      county: Park
+      address: Off U.S. 285
+      lon: -105.8921694
+      lat: 39.31682995
+      gers: 2af40ea8-7847-4615-9bf7-96824125d1af
+      eave: 6.6
+      total: 9.8
+    anchor:
+      lon: -105.8921694
+      lat: 39.31682995
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ABA22E081B795AC0E03CE64D8FA84340812381061B795AC053EA92718CA843404D1C2F9317795AC0D0679B768CA84340779BDC9417795AC05DBAEE528FA84340ABA22E081B795AC0E03CE64D8FA84340
+      bbox:
+      - -105.8922749
+      - 39.316786
+      - -105.8920639
+      - 39.3168739
+    metadata:
+      nrhp:
+        ref: '83003880'
+        name: Como Roundhouse, Railroad Depot and Hotel Complex
+        resourceType: building
+        address: Off U.S. 285
+        city: Como
+        county: Park
+        state: COLORADO
+        certDate: 1983-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -105.89192178827098
+        - 39.31693288959628
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003880.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003880.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003880
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2af40ea8-7847-4615-9bf7-96824125d1af
+          version: 2
+          score: 55.6
+          distM: 13.9
+          areaM2: 175.9
+          height: 2.58392333984375
+          name: null
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - dist 13.9m
+          - polygon-overlap 0.98
+          centroid: &id027
+          - -105.8921694
+          - 39.3168299
+        topCandidates:
+        - gers: 2af40ea8-7847-4615-9bf7-96824125d1af
+          version: 2
+          score: 55.6
+          distM: 13.9
+          areaM2: 175.9
+          height: 2.58392333984375
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: b7709c5b-0f87-455d-921e-6c186dcc3a9b
+          version: 2
+          score: 30.0
+          distM: 97.3
+          areaM2: 775.1
+          height: null
+          name: Como Roundhouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8911758
+          - 39.3160086
+        - gers: 4c26c013-672b-4dc4-a77d-22d9ad7edd0b
+          version: 1
+          score: 30.0
+          distM: 106.2
+          areaM2: 41.1
+          height: null
+          name: Rebuilt Water Tank Foundation
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8915072
+          - 39.3159971
+        - gers: 52bad74d-490e-4e0e-95d9-c3ce711a988e
+          version: 2
+          score: 30
+          distM: 54.1
+          areaM2: 214.3
+          height: null
+          name: Como Railway Depot
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.89225
+          - 39.3174783
+        - gers: 7c1740b4-2379-433f-8525-c0e287d0aecf
+          version: 3
+          score: 30.0
+          distM: 86.6
+          areaM2: 478.5
+          height: 6.416559219360352
+          name: Como Hotel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.8924333
+          - 39.3178416
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.0
+        - 3.5
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: roundhouse arch stalls, second hotel section/central wing and depot absent; single hip block with
+          token annex does not read as complex
+        judgeRounds: 1
+  cf80609b-4b7d-48f1-907d-22ffde3a7f57:
+    gersId: cf80609b-4b7d-48f1-907d-22ffde3a7f57
+    nrhpRefs:
+    - '85000084'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000084'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: cf80609b-4b7d-48f1-907d-22ffde3a7f57
+      version: 4
+    footprintProblem: none
+    modelFile: 85000084/candidate.gltf
+    modelPath: models/colorado/park/85000084/candidate.gltf
+    bytes: 144324
+    sha256: f861d6142baf96be4325cddc2d25772015d66341a95c3ceb13749a1c438445a5
+    web:
+    - ref: '85000084'
+      name: Glenisle
+      city: Bailey
+      county: Park
+      address: Off US Hwy 285
+      lon: -105.50043286666666
+      lat: 39.409427
+      gers: cf80609b-4b7d-48f1-907d-22ffde3a7f57
+      eave: 9.0
+      total: 12.0
+    anchor:
+      lon: -105.50043286666666
+      lat: 39.409427
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000611D22C907605AC07F94C78965B44340FDFE284506605AC07889A02067B443406ECE77A606605AC0F41A16FE67B443400FC9DAF005605AC083BB58BD68B4434026361FD706605AC0B8F6F4C76AB44340EA59B51009605AC03061D97168B44340611D22C907605AC07F94C78965B44340
+      bbox:
+      - -105.5005533
+      - 39.4093487
+      - -105.5003626
+      - 39.4095087
+    metadata:
+      nrhp:
+        ref: '85000084'
+        name: Glenisle
+        resourceType: building
+        address: Off US Hwy 285
+        city: Bailey
+        county: Park
+        state: COLORADO
+        certDate: 1985-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.50048164399999
+        - 39.40956850500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000084.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000084.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000084
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cf80609b-4b7d-48f1-907d-22ffde3a7f57
+          version: 4
+          score: 31.4
+          distM: 8.6
+          areaM2: 152.4
+          height: 6.205687999725342
+          name: null
+          sources: &id028
+          - Microsoft ML Buildings
+          evidence: &id029
+          - dist 8.6m
+          centroid: &id030
+          - -105.5004541
+          - 39.4094294
+        topCandidates:
+        - gers: cf80609b-4b7d-48f1-907d-22ffde3a7f57
+          version: 4
+          score: 31.4
+          distM: 8.6
+          areaM2: 152.4
+          height: 6.205687999725342
+          name: null
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: bb31b8fb-6134-4aaa-8e92-f244bb307b76
+          version: 4
+          score: 25.2
+          distM: 14.8
+          areaM2: 208.6
+          height: 3.3168728351593018
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          centroid:
+          - -105.5007174
+          - 39.4096829
+        - gers: 3c923b89-8150-47a6-bfca-7e64e294fc8f
+          version: 1
+          score: 24.6
+          distM: 32.0
+          areaM2: 270.3
+          height: null
+          name: Glen Isle Resort
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.67 'Glen Isle Resort'
+          centroid:
+          - -105.5001257
+          - 39.4098417
+        - gers: 7b0e25bc-14cd-45c0-a5d2-4675a774f920
+          version: 4
+          score: 19.3
+          distM: 20.7
+          areaM2: 53.5
+          height: 5.5162248611450195
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.7m
+          centroid:
+          - -105.5005254
+          - 39.4093379
+        - gers: 5d8147fc-fb57-4651-8742-f466342b9e46
+          version: 4
+          score: 16.7
+          distM: 23.3
+          areaM2: 135.0
+          height: 3.525043487548828
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -105.5005647
+          - 39.4098296
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.0
+        - 3.5
+        - 3.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: three-story round tower with conical roof absent (square hip block instead); wraparound shed veranda,
+          log posts and diamond casements token/absent
+        judgeRounds: 1
+  70fffbaa-7e08-4418-adf8-1fc5ec5cad98:
+    gersId: 70fffbaa-7e08-4418-adf8-1fc5ec5cad98
+    nrhpRefs:
+    - '85001060'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001060'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: 70fffbaa-7e08-4418-adf8-1fc5ec5cad98
+      version: 4
+    footprintProblem: none
+    modelFile: 85001060/candidate.gltf
+    modelPath: models/colorado/park/85001060/candidate.gltf
+    bytes: 50112
+    sha256: ca2725ad3afe1c456d66e0f9cd5d7b1f7ad3acc5ca5b6e7b7061f3ad3c054ce8
+    web:
+    - ref: '85001060'
+      name: Tarryall School
+      city: Tarryall
+      county: Park
+      address: 31000 County Rd.
+      lon: -105.474337575
+      lat: 39.120329999999996
+      gers: 70fffbaa-7e08-4418-adf8-1fc5ec5cad98
+      eave: 3.6
+      total: 6.2
+    anchor:
+      lon: -105.474337575
+      lat: 39.120329999999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000729241495C5E5AC06DCDB117658F43401F9A1EB95A5E5AC08B42812D658F43403D0FEECE5A5E5AC0DCECB4DA688F4340C5A7A55E5C5E5AC0BE77E5C4688F4340729241495C5E5AC06DCDB117658F4340
+      bbox:
+      - -105.4743878
+      - 39.1202726
+      - -105.4742873
+      - 39.1203874
+    metadata:
+      nrhp:
+        ref: '85001060'
+        name: Tarryall School
+        resourceType: building
+        address: 31000 County Rd.
+        city: Tarryall
+        county: Park
+        state: COLORADO
+        certDate: 1985-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.47408145399999
+        - 39.12042577200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001060.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001060.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001060
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 70fffbaa-7e08-4418-adf8-1fc5ec5cad98
+          version: 4
+          score: 21.3
+          distM: 18.7
+          areaM2: 102.8
+          height: null
+          name: null
+          sources: &id031
+          - Microsoft ML Buildings
+          evidence: &id032
+          - dist 18.7m
+          centroid: &id033
+          - -105.4743376
+          - 39.12033
+        topCandidates:
+        - gers: 70fffbaa-7e08-4418-adf8-1fc5ec5cad98
+          version: 4
+          score: 21.3
+          distM: 18.7
+          areaM2: 102.8
+          height: null
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: f548826c-f6f2-43a0-ac78-e6661eb6883f
+          version: 4
+          score: 18.4
+          distM: 21.6
+          areaM2: 52.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.6m
+          centroid:
+          - -105.4743483
+          - 39.1205474
+        - gers: 9531da90-a811-4740-9aca-dda7e6c7a966
+          version: 4
+          score: 5.2
+          distM: 34.8
+          areaM2: 283.3
+          height: 4.122769832611084
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.4736773
+          - 39.1207233
+        - gers: db443fad-8d8b-41b0-acc9-d36b31d3c49d
+          version: 4
+          score: 0
+          distM: 166.7
+          areaM2: 117.1
+          height: 2.6421899795532227
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.4760162
+          - 39.1200526
+        - gers: 335640fe-cbbb-4efd-a96d-3503d213662e
+          version: 4
+          score: 0
+          distM: 122.8
+          areaM2: 218.1
+          height: 3.941723585128784
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.4755253
+          - 39.1200008
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: open bell tower cupola sunken token in roof; symmetrical windows oversized/irregular vs white
+          frame school photo
+        judgeRounds: 1
+  unmatched-93001108:
+    gersId: null
+    nrhpRefs:
+    - '93001108'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001108'
+      name: Boreas Railroad Station Site
+      city: Como
+      county: Park
+      address: Boreas Pass Rd. NW of Como, Pike NF
+      lon: -105.9687315679808
+      lat: 39.41117298577597
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001108'
+        name: Boreas Railroad Station Site
+        resourceType: site
+        address: Boreas Pass Rd. NW of Como, Pike NF
+        city: Como
+        county: Park
+        state: COLORADO
+        certDate: 1993-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.9687315679808
+        - 39.41117298577597
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001108.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001108.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001108
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 880b5ad2-ba6f-4fb1-b42b-3e9922a7222b
+          version: 1
+          score: 30.0
+          distM: 94.9
+          areaM2: 23.9
+          height: null
+          name: C. & S. Car 8311
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9685878
+          - 39.4102823
+        - gers: 9557c286-2227-451f-83a9-3531f29242d8
+          version: 1
+          score: 30.0
+          distM: 105.4
+          areaM2: 19.0
+          height: null
+          name: John's John
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.967654
+          - 39.4106699
+        - gers: 5f6a91a4-ee4f-48e6-8228-40b2569135bf
+          version: 1
+          score: 30.0
+          distM: 102.4
+          areaM2: 13.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9677322
+          - 39.4106321
+        - gers: e436a1bb-f8a6-4d20-a4d6-87a9a9506f2c
+          version: 1
+          score: 30
+          distM: 85.5
+          areaM2: 97.6
+          height: null
+          name: Section House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9678337
+          - 39.4107105
+        - gers: 16ecf1fb-3e70-4be1-bac7-74cf25912d79
+          version: 1
+          score: 30
+          distM: 110.2
+          areaM2: 25.3
+          height: null
+          name: Ken's Cabin
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.9676808
+          - 39.4105585
+      review: null
+  f590156f-9585-4382-b814-d62a363f9499:
+    gersId: f590156f-9585-4382-b814-d62a363f9499
+    nrhpRefs:
+    - '98001554'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98001554'
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture:
+    - gersId: f590156f-9585-4382-b814-d62a363f9499
+      version: 2
+    footprintProblem: oversize
+    modelFile: 98001554/candidate.gltf
+    modelPath: models/colorado/park/98001554/candidate.gltf
+    bytes: 59983
+    sha256: 52ba41d1263fbbb413d473d4799c49e703f51e7d1a084c6869f6166611a0ee89
+    web:
+    - ref: '98001554'
+      name: Jefferson Denver South Park and Pacific Railroad Depot
+      city: Jefferson
+      county: Park
+      address: Jct. of US 285 and Cty. Rd. 35
+      lon: -105.80105879999999
+      lat: 39.377178375
+      gers: f590156f-9585-4382-b814-d62a363f9499
+      eave: 3.8
+      total: 6.4
+    anchor:
+      lon: -105.80105879999999
+      lat: 39.377178375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002BC3B81B44735AC03311DB824AB04340A049079046735AC06BC07BA246B04340FA5289FC44735AC02AF1CA3F44B0434085CC3A8842735AC08801012148B043402BC3B81B44735AC03311DB824AB04340
+      bbox:
+      - -105.8011818
+      - 39.3770828
+      - -105.8009358
+      - 39.3772739
+    metadata:
+      nrhp:
+        ref: '98001554'
+        name: Jefferson Denver South Park and Pacific Railroad Depot
+        resourceType: building
+        address: Jct. of US 285 and Cty. Rd. 35
+        city: Jefferson
+        county: Park
+        state: COLORADO
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.80107413899998
+        - 39.37725046600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001554.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001554.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001554
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f590156f-9585-4382-b814-d62a363f9499
+          version: 2
+          score: 39.2
+          distM: 0.8
+          areaM2: 213.0
+          height: 4.055245876312256
+          name: null
+          sources: &id034
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id035
+          - dist 0.8m
+          centroid: &id036
+          - -105.8010588
+          - 39.3771784
+        topCandidates:
+        - gers: f590156f-9585-4382-b814-d62a363f9499
+          version: 2
+          score: 39.2
+          distM: 0.8
+          areaM2: 213.0
+          height: 4.055245876312256
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: 4aecbefa-1702-48af-bdcb-67adcc429cc8
+          version: 1
+          score: 24.4
+          distM: 15.6
+          areaM2: 121.9
+          height: null
+          name: Hungry Moose Caboose
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.6m
+          centroid:
+          - -105.8008521
+          - 39.3773614
+        - gers: 4e0d513f-5098-45ad-9173-23073285dce8
+          version: 2
+          score: 15.5
+          distM: 24.5
+          areaM2: 157.0
+          height: 3.766202926635742
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -105.8013168
+          - 39.3775001
+        - gers: acfb57f2-1784-4590-ab17-b408af504f61
+          version: 2
+          score: 12.7
+          distM: 27.3
+          areaM2: 174.0
+          height: 3.4728145599365234
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.8014917
+          - 39.3772856
+        - gers: 24cbe0eb-1a64-4574-be20-3dee1445c60a
+          version: 1
+          score: 0
+          distM: 254.3
+          areaM2: 271.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.7980141
+          - 39.3769232
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: broad gable depot stretched oversize; wide-eave brackets, end sign/transom and Stick wainscot
+          band weak, platform openings generic
+        judgeRounds: 1
+  unmatched-99001667:
+    gersId: null
+    nrhpRefs:
+    - '99001667'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Park
+    countySlug: park
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99001667'
+      name: Buckley Ranch
+      city: Hartsel
+      county: Park
+      address: Co. Rd. 59
+      lon: -105.73044162299999
+      lat: 39.01520385300006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99001667'
+        name: Buckley Ranch
+        resourceType: district
+        address: Co. Rd. 59
+        city: Hartsel
+        county: Park
+        state: COLORADO
+        certDate: 2000-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 11
+        point:
+        - -105.73044162299999
+        - 39.01520385300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001667.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001667.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001667
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 9918c92d-5acb-42c1-b826-ef5f83d94d21
+          version: 4
+          score: 25.1
+          distM: 14.9
+          areaM2: 164.9
+          height: 15.284224510192871
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.9m
+          centroid:
+          - -105.7305664
+          - 39.0150016
+      review: null

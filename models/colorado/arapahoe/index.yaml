@@ -1,0 +1,4145 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Arapahoe
+countySlug: arapahoe
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -105.049914
+- 39.557991
+- -104.295472
+- 39.747371
+counts:
+  entries: 26
+  finished: 0
+  held: 20
+  queued: 0
+  unmatched: 6
+  publishableRefs: 0
+models:
+  1d239cbc-4de9-45c2-a09a-d9781fd45969:
+    gersId: 1d239cbc-4de9-45c2-a09a-d9781fd45969
+    nrhpRefs:
+    - '04001111'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '04001111'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 1d239cbc-4de9-45c2-a09a-d9781fd45969
+      version: 2
+    footprintProblem: none
+    modelFile: 04001111/candidate.gltf
+    modelPath: models/colorado/arapahoe/04001111/candidate.gltf
+    bytes: 81241
+    sha256: a1057ce8ea174250aed8b494e99d6232f13ad551f9ac4bce6360faadb840754f
+    web:
+    - ref: '04001111'
+      name: Knight--Wood House
+      city: Littleton
+      county: Arapahoe
+      address: 1860 W. Littleton Blvd.
+      lon: -105.010101075
+      lat: 39.612961625
+      gers: 1d239cbc-4de9-45c2-a09a-d9781fd45969
+      eave: 3.6
+      total: 6.0
+    anchor:
+      lon: -105.010101075
+      lat: 39.612961625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000C9DB5BDBA5405AC028113C1977CE4340BDB7D8A3A6405AC07C0F971C77CE43402E14FAAAA6405AC01EA33CF372CE434082A2C38DA5405AC036E50AEF72CE43408EC3AA8BA5405AC0D64C632074CE4340AC10A0F0A3405AC03050AD1974CE43400514EAE9A3405AC0D5264EEE77CE43409F5CAED9A5405AC010E3DAF577CE4340C9DB5BDBA5405AC028113C1977CE4340
+      bbox:
+      - -105.0101726
+      - 39.6128825
+      - -105.0100045
+      - 39.6130359
+    metadata:
+      nrhp:
+        ref: '04001111'
+        name: Knight--Wood House
+        resourceType: building
+        address: 1860 W. Littleton Blvd.
+        city: Littleton
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2004-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.01003273599997
+        - 39.61294967900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001111.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001111.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001111
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1d239cbc-4de9-45c2-a09a-d9781fd45969
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 196.5
+          height: 5.763972282409668
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -105.0100908
+          - 39.6129653
+        topCandidates:
+        - gers: 1d239cbc-4de9-45c2-a09a-d9781fd45969
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 196.5
+          height: 5.763972282409668
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 5aa50902-ff4f-4196-963d-1bfcbfa9d7a3
+          version: 2
+          score: 58.6
+          distM: 6.4
+          areaM2: 213.7
+          height: 5.216733932495117
+          name: Knight-Wood House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.4m
+          - name-sim 1.00 'Knight-Wood House'
+          centroid:
+          - -105.0098655
+          - 39.6129875
+        - gers: ee868e7a-2e24-4db8-9711-1eaf7687f9b6
+          version: 2
+          score: 18.1
+          distM: 21.9
+          areaM2: 58.2
+          height: 2.681516647338867
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.9m
+          centroid:
+          - -105.0097676
+          - 39.612816
+        - gers: 02f89e03-2be1-41a7-8e8f-77fc5493caca
+          version: 1
+          score: 11.6
+          distM: 28.4
+          areaM2: 110.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.0096407
+          - 39.6130048
+        - gers: a5b82c5b-7337-4557-817e-c479cd4a0a06
+          version: 2
+          score: 9.9
+          distM: 30.1
+          areaM2: 492.3
+          height: 4.308722972869873
+          name: First Church of Christ Scientist
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.0099625
+          - 39.6125218
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: front gable porch wing and grouped Craftsman windows barely read; dormer is a rear token and broad
+          gable dominates stucco bungalow
+        judgeRounds: 1
+  b2f71d15-3926-42e4-8946-2439e79e1b63:
+    gersId: b2f71d15-3926-42e4-8946-2439e79e1b63
+    nrhpRefs:
+    - '07000340'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '07000340'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: b2f71d15-3926-42e4-8946-2439e79e1b63
+      version: 1
+    footprintProblem: none
+    modelFile: 07000340/candidate.gltf
+    modelPath: models/colorado/arapahoe/07000340/candidate.gltf
+    bytes: 75562
+    sha256: a804e0d2357f317c6fe5a5a3cf2b61d517b2464cdf294f7c789e36812462c9bf
+    web:
+    - ref: '07000340'
+      name: Commandant of Cadets Building, US Air Force Academy
+      city: Aurora
+      county: Arapahoe
+      address: 1016 Boston St.
+      lon: -104.87794245333333
+      lat: 39.72992630666667
+      gers: b2f71d15-3926-42e4-8946-2439e79e1b63
+      eave: 3.4
+      total: 5.6
+    anchor:
+      lon: -104.87794245333333
+      lat: 39.72992630666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000010000000818B5FC232385AC082870E266ADD4340ED7200B331385AC05A283EE367DD434090AA81412D385AC0EC3191D26CDD4340E37D665A2C385AC03F726BD26DDD434007825BD22C385AC0FDF26ED16EDD43400D3F93582D385AC03E247CEF6FDD4340411E0B1B2F385AC0BC1D86FB6DDD4340ACFCD75E30385AC0CCC4BEAE70DD4340650E93BA2E385AC00DDC268172DD43404DF73AA92F385AC0F41D577E74DD4340E561A1D634385AC0C73BD1BF6EDD434068A219D533385AC08DCD339B6CDD4340E6B22CF331385AC07A4265B26EDD4340BDC0519731385AC003E4F0EE6DDD4340B1A206D330385AC052B5824B6CDD4340818B5FC232385AC082870E266ADD4340
+      bbox:
+      - -104.878225
+      - 39.7297329
+      - -104.8777071
+      - 39.7301176
+    metadata:
+      nrhp:
+        ref: '07000340'
+        name: Commandant of Cadets Building, US Air Force Academy
+        resourceType: building
+        address: 1016 Boston St.
+        city: Aurora
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2007-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.87850992899996
+        - 39.72992263700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000340.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000340.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000340
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b2f71d15-3926-42e4-8946-2439e79e1b63
+          version: 1
+          score: 29.8
+          distM: 24.5
+          areaM2: 717.1
+          height: 4.6
+          name: Commandant of Cadets
+          sources: &id004
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: &id005
+          - dist 24.5m
+          - name-sim 0.57 'Commandant of Cadets'
+          centroid: &id006
+          - -104.8779683
+          - 39.7299245
+        topCandidates:
+        - gers: b2f71d15-3926-42e4-8946-2439e79e1b63
+          version: 1
+          score: 29.8
+          distM: 24.5
+          areaM2: 717.1
+          height: 4.6
+          name: Commandant of Cadets
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 7126c9f3-3e70-4a83-b844-11addd6ad8e8
+          version: 2
+          score: 0
+          distM: 107.6
+          areaM2: 9618.4
+          height: 6.18501091003418
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8769044
+          - 39.729333
+        - gers: ea1badd6-e7d8-4bca-a758-8a91e4ec9030
+          version: 4
+          score: 0
+          distM: 278.0
+          areaM2: 31.6
+          height: 1.6948590278625488
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8782263
+          - 39.7273948
+        - gers: 3e608891-7955-4c62-a8cb-aca5211939f4
+          version: 1
+          score: 0
+          distM: 250.8
+          areaM2: 2278.2
+          height: null
+          name: The New America School Aurora
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.8778406
+          - 39.7274601
+        - gers: 8d16e5d7-810e-4ca3-9f0d-26b238734c70
+          version: 4
+          score: 0
+          distM: 251.6
+          areaM2: 32.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8776525
+          - 39.7277236
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: H-plan courtyards and projecting gabled wings lost in rectangle; stepped brick chimney present
+          but 8/8 sash rhythm sparse/tiny
+        judgeRounds: 1
+  unmatched-07000341:
+    gersId: null
+    nrhpRefs:
+    - '07000341'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07000341'
+      name: Hopkins Farm
+      city: Englewood
+      county: Arapahoe
+      address: 4400 E. Quincy Ave.
+      lon: -104.93713035584443
+      lat: 39.63718483281668
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07000341'
+        name: Hopkins Farm
+        resourceType: district
+        address: 4400 E. Quincy Ave.
+        city: Englewood
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2007-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -104.93713035584443
+        - 39.63718483281668
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000341.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000341.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000341
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 229a32b5-5f65-4eb3-b6fe-39f0dbc39194
+          version: 2
+          score: 61.0
+          distM: 9.0
+          areaM2: 65.2
+          height: 3.0079617500305176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9371351
+          - 39.637309
+        - gers: 85c6102b-0eca-4e6f-95ed-cb672faa5b60
+          version: 2
+          score: 43.1
+          distM: 26.9
+          areaM2: 343.2
+          height: 3.6492490768432617
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9374684
+          - 39.6374371
+        - gers: 65d23f3d-25a4-4e33-bc75-fb1cdf14b91e
+          version: 1
+          score: 40.7
+          distM: 29.3
+          areaM2: 481.5
+          height: 6.7
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9368123
+          - 39.6368015
+        - gers: c8eca305-bbb1-4659-a951-0a5d580f2b60
+          version: 2
+          score: 30.0
+          distM: 117.1
+          areaM2: 145.0
+          height: 3.187354564666748
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9368962
+          - 39.6383057
+        - gers: c080ddbe-c7cb-4298-ad82-7bbb30164aba
+          version: 1
+          score: 30
+          distM: 131.2
+          areaM2: 174.8
+          height: 3.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9358012
+          - 39.6379471
+      review: null
+  ae3893fd-3b94-462d-8128-252e1b93771d:
+    gersId: ae3893fd-3b94-462d-8128-252e1b93771d
+    nrhpRefs:
+    - '100000928'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100000928'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: ae3893fd-3b94-462d-8128-252e1b93771d
+      version: 1
+    footprintProblem: none
+    modelFile: 100000928/candidate.gltf
+    modelPath: models/colorado/arapahoe/100000928/candidate.gltf
+    bytes: 171395
+    sha256: 08a5c0bc8f63750a0b5872f61aff928455896b664b14f6e1e61bb6ec7bf36a59
+    web:
+    - ref: '100000928'
+      name: Jamaica Primary School
+      city: Aurora
+      county: Arapahoe
+      address: 800 Jamaica St.
+      lon: -104.862684648
+      lat: 39.729039656
+      gers: ae3893fd-3b94-462d-8128-252e1b93771d
+      eave: 4.2
+      total: 4.6
+    anchor:
+      lon: -104.862684648
+      lat: 39.729039656
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001A000000B02605CC32375AC00420EEEA55DD4340B02605CC32375AC0FD2E6CCD56DD4340AB97DF6932375AC0686F95CC56DD43404B789D6832375AC0F6EFFACC59DD434000F03E7D3A375AC0C66B5ED559DD43402A6FEC7E3A375AC027AE19CF56DD4340063DE5E239375AC092EE42CE56DD4340FA1BFEE439375AC0FADF00E951DD434059C576523A375AC08F9FD7E951DD4340EE844D533A375AC09696917A4FDD4340593B40E639375AC09696917A4FDD4340EEFA16E739375AC0146289624DDD434024E3625639375AC07FA2B2614DDD43408302A55739375AC0984C158C4ADD43407227220D38375AC0F24F5F854ADD4340A98E0BBD34375AC08C14257C4ADD4340DF2EA0BC34375AC05110E1044BDD43404ACE893D34375AC0BC500A044BDD4340214FDC3B34375AC05B9885764EDD4340B776476B31375AC09C5901744EDD4340B776476B31375AC0C6EC1B4E4FDD43409FAA420331375AC0312D454D4FDD4340408B000231375AC0F4DA11F351DD4340E46FD63B37375AC09BD7C7F951DD4340BAF0283A37375AC0ECDD1FEF55DD4340B02605CC32375AC00420EEEA55DD4340
+      bbox:
+      - -104.8629453
+      - 39.7288356
+      - -104.8623662
+      - 39.729304
+    metadata:
+      nrhp:
+        ref: '100000928'
+        name: Jamaica Primary School
+        resourceType: building
+        address: 800 Jamaica St.
+        city: Aurora
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2017-05-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -104.86262867699998
+        - 39.72937948800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000928.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000928.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000928
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ae3893fd-3b94-462d-8128-252e1b93771d
+          version: 1
+          score: 46.6
+          distM: 8.4
+          areaM2: 1655.5
+          height: 5.2
+          name: Jamaica Elementary
+          sources: &id007
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: &id008
+          - dist 8.4m
+          - name-sim 0.60 'Jamaica Elementary'
+          centroid: &id009
+          - -104.862702
+          - 39.7290759
+        topCandidates:
+        - gers: ae3893fd-3b94-462d-8128-252e1b93771d
+          version: 1
+          score: 46.6
+          distM: 8.4
+          areaM2: 1655.5
+          height: 5.2
+          name: Jamaica Elementary
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 90f240dc-0fe6-41fb-9285-b33f60d6b633
+          version: 1
+          score: 9.3
+          distM: 30.7
+          areaM2: 8.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.8622556
+          - 39.7293521
+        - gers: aa83b295-a2d2-4b7b-abc7-eb23db118c28
+          version: 1
+          score: 7.7
+          distM: 32.3
+          areaM2: 422.3
+          height: 3.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -104.8622023
+          - 39.7296275
+        - gers: c14d84e3-86e1-45d0-a88f-1e16eacb4357
+          version: 1
+          score: 3.7
+          distM: 36.3
+          areaM2: 836.5
+          height: 4.0
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -104.8619845
+          - 39.7291893
+        - gers: eec483fa-60d2-4c75-983e-ab7384e7cb60
+          version: 1
+          score: 1.2
+          distM: 38.8
+          areaM2: 11.5
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.8623303
+          - 39.7290882
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.0
+        - 3.5
+        - 3.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: irregular courtyard school simplified to solid flat-roof square slab; large window bands reduced
+          to small regular windows vs text
+        judgeRounds: 1
+  7a805ae9-f814-4236-af4d-0d8b368c381e:
+    gersId: 7a805ae9-f814-4236-af4d-0d8b368c381e
+    nrhpRefs:
+    - '100003671'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100003671'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 7a805ae9-f814-4236-af4d-0d8b368c381e
+      version: 2
+    footprintProblem: oversize-merged
+    modelFile: 100003671/candidate.gltf
+    modelPath: models/colorado/arapahoe/100003671/candidate.gltf
+    bytes: 98962
+    sha256: f1306e5d2a01acde723c2d8b51e749ce924c22ffe480856b7780d59e7e5630f6
+    web:
+    - ref: '100003671'
+      name: Littleton Post Office
+      city: Littleton
+      county: Arapahoe
+      address: 5753 S. Prince St.
+      lon: -105.01660466000001
+      lat: 39.6129588
+      gers: 7a805ae9-f814-4236-af4d-0d8b368c381e
+      eave: 4.6
+      total: 7.0
+    anchor:
+      lon: -105.01660466000001
+      lat: 39.6129588
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000B000000F95976D20C415AC0CD15EF117BCE4340E9A4AD0015415AC0D348F02B7BCE43405A01CF0715415AC047E867EA75CE4340A3128DA413415AC05E2A36E675CE4340B44F6CAA13415AC02B3D89BE71CE43408EB7F0170E415AC0F585EBAC71CE43402277C7180E415AC0EAF1D65471CE43403BEDDFAB0C415AC06D74CE4F71CE434035D1E7A30C415AC0E74FC01B77CE434076D77ED70C415AC07C0F971C77CE4340F95976D20C415AC0CD15EF117BCE4340
+      bbox:
+      - -105.0169086
+      - 39.612833
+      - -105.0163965
+      - 39.6131339
+    metadata:
+      nrhp:
+        ref: '100003671'
+        name: Littleton Post Office
+        resourceType: building
+        address: 5753 S. Prince St.
+        city: Littleton
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2019-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.01682051799997
+        - 39.61300120800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100003671.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100003671.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003671
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7a805ae9-f814-4236-af4d-0d8b368c381e
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 1292.2
+          height: 4.713972091674805
+          name: Littleton Post Office
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Littleton Post Office'
+          centroid: &id012
+          - -105.016637
+          - 39.6129931
+        topCandidates:
+        - gers: 7a805ae9-f814-4236-af4d-0d8b368c381e
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 1292.2
+          height: 4.713972091674805
+          name: Littleton Post Office
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 8f16ad7f-0d4c-467e-8393-76736ef91a46
+          version: 1
+          score: 24.3
+          distM: 15.7
+          areaM2: 20.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 15.7m
+          centroid:
+          - -105.0168655
+          - 39.6131544
+        - gers: e5feda70-46e9-4223-91b1-b36a0e4a7104
+          version: 1
+          score: 20.7
+          distM: 19.3
+          areaM2: 16.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 19.3m
+          centroid:
+          - -105.016865
+          - 39.6131893
+        - gers: fffe534d-0361-4028-9fa4-2a50ddbabfed
+          version: 2
+          score: 12.9
+          distM: 255.9
+          areaM2: 8681.6
+          height: 11.043899536132812
+          name: Vita Littleton
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.51 'Vita Littleton'
+          centroid:
+          - -105.0132676
+          - 39.6124691
+        - gers: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+          version: 2
+          score: 9.6
+          distM: 30.4
+          areaM2: 2144.0
+          height: 5.937361717224121
+          name: Thomas House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.0167189
+          - 39.6134674
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: centered wood cupola over east entrance token/absent, dentil cornice and oversized 12/12 windows
+          not legible; gable spans addition too
+        judgeRounds: 1
+  85f7e273-5ad4-4673-8c02-ee157cd63d9c:
+    gersId: 85f7e273-5ad4-4673-8c02-ee157cd63d9c
+    nrhpRefs:
+    - '100006716'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 1.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100006716'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 85f7e273-5ad4-4673-8c02-ee157cd63d9c
+      version: 1
+    footprintProblem: none
+    modelFile: 100006716/candidate.gltf
+    modelPath: models/colorado/arapahoe/100006716/candidate.gltf
+    bytes: 177117
+    sha256: cbc291a101cc5d161bdea591f121da084d3e95a9378580885327f14a0048a5e1
+    web:
+    - ref: '100006716'
+      name: Englewood I.O.O.F. Lodge No. 138 Building
+      city: Englewood
+      county: Arapahoe
+      address: 3421, 3425 and 3427 South Broadway
+      lon: -104.98803218
+      lat: 39.65452536
+      gers: 85f7e273-5ad4-4673-8c02-ee157cd63d9c
+      eave: 9.4
+      total: 9.9
+    anchor:
+      lon: -104.98803218
+      lat: 39.65452536
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000C899266C3F3F5AC0B94CF2C8C4D343408ADC1D63383F5AC0FB0D6EC6C4D34340F51C4762383F5AC08D8D8A49C9D343401D31C4FB3B3F5AC0224D614AC9D3434033DA4F6B3F3F5AC04CCC0E4CC9D34340C899266C3F3F5AC0B94CF2C8C4D34340
+      bbox:
+      - -104.988246
+      - 39.6544426
+      - -104.9878164
+      - 39.6545806
+    metadata:
+      nrhp:
+        ref: '100006716'
+        name: Englewood I.O.O.F. Lodge No. 138 Building
+        resourceType: building
+        address: 3421, 3425 and 3427 South Broadway
+        city: Englewood
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2021-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.98798049699997
+        - 39.654476557000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006716.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006716.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006716
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 85f7e273-5ad4-4673-8c02-ee157cd63d9c
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 562.9
+          height: 9.4488
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -104.9880312
+          - 39.6545116
+        topCandidates:
+        - gers: 85f7e273-5ad4-4673-8c02-ee157cd63d9c
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 562.9
+          height: 9.4488
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 02e07dd4-821d-45de-985e-585fc827360c
+          version: 1
+          score: 36.2
+          distM: 3.8
+          areaM2: 546.4
+          height: 5.1816
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 3.8m
+          centroid:
+          - -104.9880314
+          - 39.6543759
+        - gers: 02dfb4b6-9393-463b-9ec1-343186b562fe
+          version: 1
+          score: 28.5
+          distM: 11.5
+          areaM2: 325.2
+          height: 9.5
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - dist 11.5m
+          centroid:
+          - -104.9879004
+          - 39.654677
+        - gers: 39516556-9514-4c80-b601-99a98df8d45d
+          version: 1
+          score: 23.0
+          distM: 17.0
+          areaM2: 1246.1
+          height: 23.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.0m
+          centroid:
+          - -104.9883655
+          - 39.6547106
+        - gers: d2dfb3a0-4e63-4c55-8a3d-e96e0964d34e
+          version: 1
+          score: 21.4
+          distM: 18.6
+          areaM2: 371.0
+          height: 7.3152
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.6m
+          centroid:
+          - -104.9879676
+          - 39.6542293
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 1.5
+        - 1.5
+        - 1.0
+        - 1.5
+        - 4.0
+        mean: 1.9
+        verdict: HELD
+        largestDiscrepancy: 'no digitized evidence: three-story flat-roof brick block, bays and materials are inferred placeholder,
+          not documented form'
+        judgeRounds: 1
+  unmatched-100012015:
+    gersId: null
+    nrhpRefs:
+    - '100012015'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100012015'
+      name: South Dahlia Lane
+      city: Denver
+      county: Arapahoe
+      address: 2401 - 2465 (odd numbers) South Dahlia Lane
+      lon: -104.93269449999994
+      lat: 39.67228000000006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100012015'
+        name: South Dahlia Lane
+        resourceType: district
+        address: 2401 - 2465 (odd numbers) South Dahlia Lane
+        city: Denver
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2025-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 32
+        point:
+        - -104.93269449999994
+        - 39.67228000000006
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012015.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012015.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012015
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: cf968bab-6085-424a-b08f-e78cc06a38a3
+          version: 1
+          score: 63.3
+          distM: 6.7
+          areaM2: 182.8
+          height: 3.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.7m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9325404
+          - 39.6722271
+        - gers: 963947ff-ce92-440c-877d-b09fcb79a953
+          version: 1
+          score: 57.3
+          distM: 12.7
+          areaM2: 48.4
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 12.7m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9326884
+          - 39.6721347
+        - gers: 7168eaaf-ea90-4731-a9a7-10c7aa05ac37
+          version: 1
+          score: 57.0
+          distM: 13.0
+          areaM2: 265.5
+          height: 3.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9326451
+          - 39.672455
+        - gers: 1c3fde63-21b0-4fa7-a6db-cf8618e642b1
+          version: 4
+          score: 52.4
+          distM: 17.6
+          areaM2: 59.6
+          height: 6.215738296508789
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.6m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9325027
+          - 39.6721344
+        - gers: d58ad5d1-a381-4744-93fd-24951d026392
+          version: 1
+          score: 47.6
+          distM: 22.4
+          areaM2: 6.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 22.4m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9325739
+          - 39.6720864
+      review: null
+  22d41ccc-384c-486e-bf35-13bf7f832a5f:
+    gersId: 22d41ccc-384c-486e-bf35-13bf7f832a5f
+    nrhpRefs:
+    - '11000465'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '11000465'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 22d41ccc-384c-486e-bf35-13bf7f832a5f
+      version: 1
+    footprintProblem: none
+    modelFile: 11000465/candidate.gltf
+    modelPath: models/colorado/arapahoe/11000465/candidate.gltf
+    bytes: 104464
+    sha256: ca15ea1adc7b856a6d79434b9da7346f781d6ea9549b714688538b922a86efaf
+    web:
+    - ref: '11000465'
+      name: Englewood Post Office
+      city: Englewood
+      county: Arapahoe
+      address: 3332 S. Broadway
+      lon: -104.98719539999999
+      lat: 39.656188029999996
+      gers: 22d41ccc-384c-486e-bf35-13bf7f832a5f
+      eave: 5.4
+      total: 5.9
+    anchor:
+      lon: -104.98719539999999
+      lat: 39.656188029999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000B000000A1B6B2E92D3F5AC09A34571701D4434099188167313F5AC04736FC1301D44340107A9164313F5AC0CDA2C1B7FAD343408386FE092E3F5AC0B560F3BBFAD343404EE6690A2E3F5AC0B55ABB48FCD34340727ACD612D3F5AC0491A9249FCD34340073AA4622D3F5AC0668929ECFDD343401F23EA4F2C3F5AC09008D7EDFDD34340B4E2C0502C3F5AC0C51561D4FFD343400CF7DBE82D3F5AC006D7DCD1FFD34340A1B6B2E92D3F5AC09A34571701D44340
+      bbox:
+      - -104.9873904
+      - 39.6560888
+      - -104.9870796
+      - 39.6562833
+    metadata:
+      nrhp:
+        ref: '11000465'
+        name: Englewood Post Office
+        resourceType: building
+        address: 3332 S. Broadway
+        city: Englewood
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2011-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.98724891599994
+        - 39.656181606000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000465.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000465.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000465
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 22d41ccc-384c-486e-bf35-13bf7f832a5f
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 458.8
+          height: 6.7
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -104.9872621
+          - 39.6561893
+        topCandidates:
+        - gers: 22d41ccc-384c-486e-bf35-13bf7f832a5f
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 458.8
+          height: 6.7
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 33bcc0d4-a86e-4336-a948-37d067edab2a
+          version: 1
+          score: 17.9
+          distM: 22.1
+          areaM2: 1407.9
+          height: 2.7
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - dist 22.1m
+          centroid:
+          - -104.9873192
+          - 39.6556481
+        - gers: 7ddcdcfa-eb5a-4ddc-a484-d716a4904e72
+          version: 1
+          score: 7.3
+          distM: 32.7
+          areaM2: 9.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.9872395
+          - 39.655876
+        - gers: 2ee7f5b3-2d7c-4ed9-a088-bf47cd6ebc0f
+          version: 2
+          score: 5.6
+          distM: 34.4
+          areaM2: 1487.0
+          height: 10.979936599731445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9866959
+          - 39.6559833
+        - gers: 9041446d-0bca-4adf-8f63-16c1d49750a8
+          version: 1
+          score: 0
+          distM: 282.3
+          areaM2: 286.5
+          height: 7.0
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -104.9855527
+          - 39.6584749
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: flat-roof brick massing matches text but raised basement, limestone water table and west entrance
+          hierarchy weak; windows sparse
+        judgeRounds: 1
+  unmatched-12000550:
+    gersId: null
+    nrhpRefs:
+    - '12000550'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '12000550'
+      name: Arapaho Hills
+      city: Littleton
+      county: Arapahoe
+      address: Bounded by Arrowhead, W. Berry, & S. Manitou Rds., S. Lowell Blvd.
+      lon: -105.03691358681105
+      lat: 39.618599975724976
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '12000550'
+        name: Arapaho Hills
+        resourceType: district
+        address: Bounded by Arrowhead, W. Berry, & S. Manitou Rds., S. Lowell Blvd.
+        city: Littleton
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2012-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 55
+        point:
+        - -105.03691358681105
+        - 39.618599975724976
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000550.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000550.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000550
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 82d86c44-35db-472f-92ae-b9baa85beab3
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 272.0
+          height: 2.9705002307891846
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.0369792
+          - 39.6185867
+        - gers: 75a0f7ff-04c4-48b2-95c3-c80a1c8b098d
+          version: 1
+          score: 57.4
+          distM: 12.6
+          areaM2: 14.6
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 12.6m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.0370196
+          - 39.6184891
+        - gers: 287ebfc7-7ee2-4533-9187-55195a474e65
+          version: 2
+          score: 54.8
+          distM: 15.2
+          areaM2: 322.5
+          height: 3.3696820735931396
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.2m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.037008
+          - 39.6188273
+        - gers: 66c41247-ec1b-480b-b2ba-c5a5dbb7879d
+          version: 2
+          score: 51.4
+          distM: 18.6
+          areaM2: 274.5
+          height: 2.933361530303955
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.6m
+          - polygon-overlap 1.00
+          centroid:
+          - -105.0370007
+          - 39.6183469
+        - gers: dd126c8c-6e96-4244-acba-6b296ce298e8
+          version: 2
+          score: 38.1
+          distM: 31.9
+          areaM2: 276.1
+          height: 3.6802995204925537
+          name: null
+          sources:
+          - Esri Community Maps
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -105.0364079
+          - 39.6186675
+      review: null
+  6767a674-fd96-4946-be62-8d6c7122bd83:
+    gersId: 6767a674-fd96-4946-be62-8d6c7122bd83
+    nrhpRefs:
+    - '16000447'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '16000447'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 6767a674-fd96-4946-be62-8d6c7122bd83
+      version: 2
+    footprintProblem: reassigned
+    modelFile: 16000447/candidate.gltf
+    modelPath: models/colorado/arapahoe/16000447/candidate.gltf
+    bytes: 103955
+    sha256: 90913deede4fec2e738bbc53066a8efcd4ca51c49d564d33bc1a4fc49742d2ae
+    web:
+    - ref: '16000447'
+      name: Key Savings and Loan Association Building
+      city: Englewood
+      county: Arapahoe
+      address: 3501 S. Broadway
+      lon: -104.98798982916666
+      lat: 39.652879087500004
+      gers: 6767a674-fd96-4946-be62-8d6c7122bd83
+      eave: 4.2
+      total: 9.4
+    anchor:
+      lon: -104.98798982916666
+      lat: 39.652879087500004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000019000000ADDADA673A3F5AC04FCC7A3194D34340CAABCEC53A3F5AC0D80BAAB294D343408EECA5843B3F5AC07E92962595D343402336B3F13B3F5AC08ACA863595D34340FFA14F9A3C3F5AC07E64840195D34340F338B12C3D3F5AC090E91A7794D34340349B6CA83D3F5AC0615111A793D3434081D9F3EB3D3F5AC0FC016AC592D343401CE3D4183E3F5AC04A5D328E91D34340C2C8810D3E3F5AC0DAA7887890D34340CFA44DD53D3F5AC0FEB1B5638FD3434034283F4E3D3F5AC0F96A47718ED343407C1F589F3C3F5AC070FD05CC8DD34340882CD2C43B3F5AC0F323D97E8DD3434083E563D23A3F5AC0F928C8748DD343401EADC5023A3F5AC0C9D23DA18DD343408F0C8343393F5AC0ED04453D8ED34340F58F74BC383F5AC0BD94151E8FD343404E379A6D383F5AC02D4ABF3390D34340F51C4762383F5AC033912D2691D34340A851ED78383F5AC038D89B1892D343409C7521B1383F5AC03E1F0A0B93D34340DDD7DC2C393F5AC09708AFB893D34340D16E3EBF393F5AC0791D160F94D34340ADDADA673A3F5AC04FCC7A3194D34340
+      bbox:
+      - -104.9881651
+      - 39.6527544
+      - -104.9878164
+      - 39.652991
+    metadata:
+      nrhp:
+        ref: '16000447'
+        name: Key Savings and Loan Association Building
+        resourceType: building
+        address: 3501 S. Broadway
+        city: Englewood
+        county: Arapahoe
+        state: COLORADO
+        certDate: 2016-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.98827206899995
+        - 39.65299892100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000447.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000447.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000447
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6767a674-fd96-4946-be62-8d6c7122bd83
+          version: 2
+          score: 27.0
+          distM: 13.0
+          areaM2: 613.4
+          height: 9.40353012084961
+          name: Englewood Chamber of Commerce
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 13.0m
+          centroid: &id021
+          - -104.9879942
+          - 39.6528684
+        topCandidates:
+        - gers: 03d8bb60-2700-45e0-8df3-b34b492250f5
+          version: 1
+          score: 29.4
+          distM: 10.6
+          areaM2: 53.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.6m
+          centroid:
+          - -104.9883932
+          - 39.6528919
+        - gers: 6767a674-fd96-4946-be62-8d6c7122bd83
+          version: 2
+          score: 27.0
+          distM: 13.0
+          areaM2: 613.4
+          height: 9.40353012084961
+          name: Englewood Chamber of Commerce
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: d186d033-d550-48b2-a33b-1ddc91014a70
+          version: 1
+          score: 13.7
+          distM: 26.3
+          areaM2: 193.8
+          height: 12.8016
+          name: bgood Englewood
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9881858
+          - 39.6533025
+        - gers: b6bfd2af-0859-4fea-94af-c8e8cd27d665
+          version: 1
+          score: 10.4
+          distM: 29.6
+          areaM2: 381.1
+          height: 4.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9879632
+          - 39.6533023
+        - gers: 92ca5fcc-2f9c-42c8-aeb2-43eb1f8c04e3
+          version: 1
+          score: 0
+          distM: 264.7
+          areaM2: 6368.1
+          height: 7.9
+          name: King Soopers
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -104.9894589
+          - 39.6557405
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.5
+        - 3.0
+        - 3.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: flattened ovoid on ribbed pedestal approximated as faceted slab on box; large oval north opening,
+          oval south/wedge east windows absent vs text
+        judgeRounds: 1
+  unmatched-70000152:
+    gersId: null
+    nrhpRefs:
+    - '70000152'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000152'
+      name: Comanche Crossing of the Kansas Pacific Railroad
+      city: Strasburg
+      county: Arapahoe
+      address: On Union Pacific Railroad tracks E of the Strasburg depot
+      lon: -104.30847223599994
+      lat: 39.73737125700006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '70000152'
+        name: Comanche Crossing of the Kansas Pacific Railroad
+        resourceType: site
+        address: On Union Pacific Railroad tracks E of the Strasburg depot
+        city: Strasburg
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1970-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.30847223599994
+        - 39.73737125700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000152.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000152.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000152
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 094d7b55-23aa-4b72-bde5-d4ce2cf352e3
+          version: 1
+          score: 0
+          distM: 173.7
+          areaM2: 223.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.3065151
+          - 39.7381073
+        - gers: f0dde5ad-c18d-4650-9953-5eea7deda267
+          version: 1
+          score: 0
+          distM: 194.8
+          areaM2: 12.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.30633
+          - 39.7380153
+        - gers: a45e251f-51aa-470f-b438-d965b523ecb8
+          version: 1
+          score: 0
+          distM: 206.9
+          areaM2: 154.2
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.3061334
+          - 39.7380766
+      review: null
+  9af27a91-3a91-4138-9709-e97abcbeba9c:
+    gersId: 9af27a91-3a91-4138-9709-e97abcbeba9c
+    nrhpRefs:
+    - '80000875'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000875'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 9af27a91-3a91-4138-9709-e97abcbeba9c
+      version: 1
+    footprintProblem: unverified-identity
+    modelFile: 80000875/candidate.gltf
+    modelPath: models/colorado/arapahoe/80000875/candidate.gltf
+    bytes: 177177
+    sha256: 56ff206c6f9e881e70031c986f24a791973a15d36a79979e6742b932b6692a00
+    web:
+    - ref: '80000875'
+      name: Brown, David W., House
+      city: Englewood
+      county: Arapahoe
+      address: 2303 E. Dartmouth Ave.
+      lon: -104.96132247999999
+      lat: 39.66056133
+      gers: 9af27a91-3a91-4138-9709-e97abcbeba9c
+      eave: 9.2
+      total: 12.4
+    anchor:
+      lon: -104.96132247999999
+      lat: 39.66056133
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000B000000971C774A873D5AC0D5D6E3198FD443408BFB8F4C873D5AC06555849B8CD4434002BC60CB863D5AC0A61600998CD4434002BC60CB863D5AC0713150638CD44340CDEDB9A7863D5AC0713150638CD44340F76C67A9863D5AC0DDA5C3F98AD44340511D6107843D5AC036A90DF38AD44340D49F5802843D5AC04C7D0F4D8FD44340261F16C5863D5AC087399C548FD44340F17E81C5863D5AC040170D198FD44340971C774A873D5AC0D5D6E3198FD44340
+      bbox:
+      - -104.961383
+      - 39.6604904
+      - -104.9611822
+      - 39.6606241
+    metadata:
+      nrhp:
+        ref: '80000875'
+        name: Brown, David W., House
+        resourceType: building
+        address: 2303 E. Dartmouth Ave.
+        city: Englewood
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.96101805099994
+        - 39.660590839000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000875.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000875.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000875
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9af27a91-3a91-4138-9709-e97abcbeba9c
+          version: 1
+          score: 25.9
+          distM: 14.1
+          areaM2: 232.9
+          height: 8.0
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 14.1m
+          centroid: &id024
+          - -104.9612758
+          - 39.66056
+        topCandidates:
+        - gers: 9af27a91-3a91-4138-9709-e97abcbeba9c
+          version: 1
+          score: 25.9
+          distM: 14.1
+          areaM2: 232.9
+          height: 8.0
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: e50bf444-8ea5-481b-a9b7-48966d5e1fec
+          version: 1
+          score: 24.7
+          distM: 15.3
+          areaM2: 337.6
+          height: 5.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.3m
+          centroid:
+          - -104.9612315
+          - 39.660769
+        - gers: 5a1bd94a-75b2-422b-aeda-bb5c8a744561
+          version: 1
+          score: 5.5
+          distM: 34.5
+          areaM2: 233.2
+          height: 4.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9612614
+          - 39.6609563
+        - gers: 1a1a62ff-43c9-4307-949e-767568ae5a93
+          version: 1
+          score: 2.2
+          distM: 37.8
+          areaM2: 483.3
+          height: 12.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.960701
+          - 39.6609674
+        - gers: 55e5abb4-79f5-4a37-b60a-a3e9fc1a3745
+          version: 1
+          score: 0
+          distM: 278.7
+          areaM2: 281.3
+          height: 5.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9620235
+          - 39.658112
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: conical-roof turret shrunk to rear token; closed/open verandas, porte-cochere and bracketed eaves
+          absent from plain 3-story hip block
+        judgeRounds: 1
+  ef660b3e-65ba-4e1f-a721-42c88e9ad416:
+    gersId: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+    nrhpRefs:
+    - '80000876'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000876'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+      version: 2
+    footprintProblem: oversize-merged
+    modelFile: 80000876/candidate.gltf
+    modelPath: models/colorado/arapahoe/80000876/candidate.gltf
+    bytes: 186416
+    sha256: a3ff5d84e6ac344b6220b3bbe1a614c0933a27c0af8f7ef923e0bd60bb6d5fee
+    web:
+    - ref: '80000876'
+      name: Littleton Town Hall
+      city: Littleton
+      county: Arapahoe
+      address: 2450 W. Main St.
+      lon: -105.01675421875
+      lat: 39.61340426875
+      gers: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+      eave: 8.2
+      total: 9.0
+    anchor:
+      lon: -105.01675421875
+      lat: 39.61340426875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001100000070BEC74F19415AC0894B44AE8ACE434064E2FB8719415AC06C4C3E2C8ACE43405EDD0C9219415AC0ECFBCB4983CE4340DC77561C18415AC06F7EC34483CE4340BE19901818415AC09E1095A185CE4340ADE2E88516415AC08CD3B59B85CE4340121E238F16415AC04DB450D77FCE4340C6A354C213415AC0BFF968CC7FCE43407FC6E0BC13415AC02EEB596B83CE43406A3D320C0E415AC0A535615683CE4340889BF80F0E415AC0002B76EA80CE4340B237E7960C415AC0EEED96E480CE43400536429A0C415AC08A004CBE7ECE43401E95511B0B415AC078C36CB87ECE43403CDC0E0D0B415AC0548039C489CE4340E234E95B0B415AC0DDED7A698ACE434070BEC74F19415AC0894B44AE8ACE4340
+      bbox:
+      - -105.0171857
+      - 39.6132422
+      - -105.0162995
+      - 39.6136072
+    metadata:
+      nrhp:
+        ref: '80000876'
+        name: Littleton Town Hall
+        resourceType: building
+        address: 2450 W. Main St.
+        city: Littleton
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.01684790399997
+        - 39.61338143300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000876.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000876.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000876
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 2144.0
+          height: 5.937361717224121
+          name: Thomas House
+          sources: &id025
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id027
+          - -105.0167189
+          - 39.6134674
+        topCandidates:
+        - gers: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 2144.0
+          height: 5.937361717224121
+          name: Thomas House
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 7a805ae9-f814-4236-af4d-0d8b368c381e
+          version: 2
+          score: 27.5
+          distM: 27.5
+          areaM2: 1292.2
+          height: 4.713972091674805
+          name: Littleton Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.60 'Littleton Post Office'
+          centroid:
+          - -105.016637
+          - 39.6129931
+        - gers: e5feda70-46e9-4223-91b1-b36a0e4a7104
+          version: 1
+          score: 20.3
+          distM: 19.7
+          areaM2: 16.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 19.7m
+          centroid:
+          - -105.016865
+          - 39.6131893
+        - gers: 8f16ad7f-0d4c-467e-8393-76736ef91a46
+          version: 1
+          score: 16.0
+          distM: 24.0
+          areaM2: 20.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -105.0168655
+          - 39.6131544
+        - gers: fffe534d-0361-4028-9fa4-2a50ddbabfed
+          version: 2
+          score: 13.6
+          distM: 275.2
+          areaM2: 8681.6
+          height: 11.043899536132812
+          name: Vita Littleton
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Vita Littleton'
+          centroid:
+          - -105.0132676
+          - 39.6124691
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 1.5
+        - 2.0
+        - 2.0
+        - 3.5
+        - 1.5
+        mean: 2.1
+        verdict: HELD
+        largestDiscrepancy: model is whole merged block as low slab; terra-cotta Italianate facade, lancet arcade and arched
+          windows reduced to tiny marks on long wall
+        judgeRounds: 1
+  889ce0b4-b83a-406c-84e9-2d6f5fa68ee5:
+    gersId: 889ce0b4-b83a-406c-84e9-2d6f5fa68ee5
+    nrhpRefs:
+    - '83003501'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83003501'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 889ce0b4-b83a-406c-84e9-2d6f5fa68ee5
+      version: 1
+    footprintProblem: partial
+    modelFile: 83003501/candidate.gltf
+    modelPath: models/colorado/arapahoe/83003501/candidate.gltf
+    bytes: 47248
+    sha256: 57da52c7c6937ac6a77cf68bfc7136670608084cbabbd60a3465b888bf8bb426
+    web:
+    - ref: '83003501'
+      name: Seventeen Mile House
+      city: Parker
+      county: Arapahoe
+      address: 8181 S. Parker Rd.
+      lon: -104.78763599999999
+      lat: 39.567973325
+      gers: 889ce0b4-b83a-406c-84e9-2d6f5fa68ee5
+      eave: 3.2
+      total: 5.4
+    anchor:
+      lon: -104.78763599999999
+      lat: 39.567973325
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001E520C9068325AC004CCD7C0B1C84340FA08FCE167325AC040129B34B2C843405F419AB168325AC0327216F6B4C84340838AAA5F69325AC0BB6FC67AB4C843401E520C9068325AC004CCD7C0B1C84340
+      bbox:
+      - -104.7876815
+      - 39.5679246
+      - -104.7875905
+      - 39.5680225
+    metadata:
+      nrhp:
+        ref: '83003501'
+        name: Seventeen Mile House
+        resourceType: building
+        address: 8181 S. Parker Rd.
+        city: Parker
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1983-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.78764208993192
+        - 39.56799070842172
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003501.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003501.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003501
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 889ce0b4-b83a-406c-84e9-2d6f5fa68ee5
+          version: 1
+          score: 120.0
+          distM: 0.0
+          areaM2: 39.8
+          height: null
+          name: null
+          sources: &id028
+          - OpenStreetMap
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00
+          centroid: &id030
+          - -104.787636
+          - 39.5679734
+        topCandidates:
+        - gers: 889ce0b4-b83a-406c-84e9-2d6f5fa68ee5
+          version: 1
+          score: 120.0
+          distM: 0.0
+          areaM2: 39.8
+          height: null
+          name: null
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: f959f5b5-ac84-42ab-94fe-a2fdf2952955
+          version: 1
+          score: 61.0
+          distM: 9.0
+          areaM2: 22.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.7876035
+          - 39.5678898
+        - gers: d5e0d7cb-12b0-4159-87ff-fb15d6a95938
+          version: 2
+          score: 58.2
+          distM: 11.8
+          areaM2: 355.4
+          height: 3.3089194297790527
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.8m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.7874323
+          - 39.56784
+        - gers: ce327a9f-36ed-43b9-8577-ea06d283876a
+          version: 2
+          score: 40.4
+          distM: 29.6
+          areaM2: 186.5
+          height: 5.192182540893555
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.7880636
+          - 39.5679159
+        - gers: 19d7f285-9206-4f17-8f6e-43afbcebc562
+          version: 1
+          score: 38.5
+          distM: 31.5
+          areaM2: 49.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.7873698
+          - 39.5682403
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 2.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: L-plan 1.5-story log/clapboard house reduced to narrow gable slice with oversized porch; NW addition
+          and full house massing absent
+        judgeRounds: 1
+  2a5e8634-7984-44a3-b7f3-ae319eca8cce:
+    gersId: 2a5e8634-7984-44a3-b7f3-ae319eca8cce
+    nrhpRefs:
+    - '84000790'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000790'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 2a5e8634-7984-44a3-b7f3-ae319eca8cce
+      version: 2
+    footprintProblem: none
+    modelFile: 84000790/candidate.gltf
+    modelPath: models/colorado/arapahoe/84000790/candidate.gltf
+    bytes: 67714
+    sha256: c49ae6edb52e0b5123f90cec62e60178478a0665be5b75dfd92768680268dc2b
+    web:
+    - ref: '84000790'
+      name: Melvin School
+      city: Aurora
+      county: Arapahoe
+      address: 4950 S. Laredo St.
+      lon: -104.803517075
+      lat: 39.626696725
+      gers: 2a5e8634-7984-44a3-b7f3-ae319eca8cce
+      eave: 3.6
+      total: 6.2
+    anchor:
+      lon: -104.803517075
+      lat: 39.626696725
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000E6B974826C335AC0CA4FAA7D3AD043401566EB2A6E335AC0D6879A8D3AD0434092FAFC416E335AC0322DFBBF34D0434099EE1A996C335AC0BBB4E1B034D0434093D222916C335AC08BB443B236D0434075BC13FD6B335AC0797764AC36D043400460F2F56B335AC0BF93BB7438D04340ECD56C8A6C335AC03C11C47938D04340E6B974826C335AC0CA4FAA7D3AD04340
+      bbox:
+      - -104.8036046
+      - 39.626608
+      - -104.8034644
+      - 39.6267869
+    metadata:
+      nrhp:
+        ref: '84000790'
+        name: Melvin School
+        resourceType: building
+        address: 4950 S. Laredo St.
+        city: Aurora
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1984-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.80315348699997
+        - 39.62619061100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000790.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000790.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000790
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2a5e8634-7984-44a3-b7f3-ae319eca8cce
+          version: 2
+          score: 25.0
+          distM: 55.2
+          areaM2: 189.2
+          height: 3.6554014682769775
+          name: Melvin School
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - name-sim 1.00 'Melvin School'
+          centroid: &id033
+          - -104.8035446
+          - 39.6266973
+        topCandidates:
+        - gers: 2a5e8634-7984-44a3-b7f3-ae319eca8cce
+          version: 2
+          score: 25.0
+          distM: 55.2
+          areaM2: 189.2
+          height: 3.6554014682769775
+          name: Melvin School
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 04e7b74b-af1c-46b7-a6e0-039bf7809454
+          version: 2
+          score: 20.9
+          distM: 32.7
+          areaM2: 13244.0
+          height: 5.675053119659424
+          name: Laredo Middle School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Laredo Middle School'
+          centroid:
+          - -104.8029362
+          - 39.6252514
+        - gers: 2f576c3b-0cfb-449a-adae-c0c9508617b4
+          version: 2
+          score: 4.3
+          distM: 253.7
+          areaM2: 21448.9
+          height: 6.951198577880859
+          name: Smoky Hill High School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Smoky Hill High School'
+          - oversize 21449m2
+          centroid:
+          - -104.7996614
+          - 39.6277633
+        - gers: cade8216-5d63-4794-aeae-e2cde1abf01d
+          version: 4
+          score: 0
+          distM: 198.1
+          areaM2: 165.9
+          height: 3.6104393005371094
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8016094
+          - 39.6275965
+        - gers: 1d42b57d-5ce4-4134-9eb9-90bdd37bbe46
+          version: 2
+          score: 0
+          distM: 146.6
+          areaM2: 379.5
+          height: 4.671746253967285
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8030686
+          - 39.6276315
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: square belfry present but detached-looking and central vestibule token; nine-bay rhythm irregular
+          with oversized green windows on side
+        judgeRounds: 1
+  7dbd1069-812a-4447-987f-9fbc0e9f7744:
+    gersId: 7dbd1069-812a-4447-987f-9fbc0e9f7744
+    nrhpRefs:
+    - '85002565'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85002565'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 7dbd1069-812a-4447-987f-9fbc0e9f7744
+      version: 2
+    footprintProblem: oversize
+    modelFile: 85002565/candidate.gltf
+    modelPath: models/colorado/arapahoe/85002565/candidate.gltf
+    bytes: 111620
+    sha256: c09f449f858e170687116b0c5c3fcc31a471b285cdb132d2b7947d5466e19654
+    web:
+    - ref: '85002565'
+      name: Smith, William, House
+      city: Aurora
+      county: Arapahoe
+      address: 412 Oswego Ct.
+      lon: -104.84989181
+      lat: 39.72146825
+      gers: 7dbd1069-812a-4447-987f-9fbc0e9f7744
+      eave: 6.8
+      total: 9.8
+    anchor:
+      lon: -104.84989181
+      lat: 39.72146825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000B000000BC17A94162365AC0800D881057DC43405C51EF4E63365AC0C6B3154559DC43406EBF7CB262365AC0085BECF659DC4340081F4AB464365AC05FC2572A5EDC43401F16C50666365AC083424EA95CDC43403211251065365AC0CC84BAA35ADC4340E3C9C91F67365AC085B01A4B58DC434049AC7B1A66365AC075C12A2856DC43402CF52C0865365AC0BB25396057DC434044DE72F563365AC05105ED1F55DC4340BC17A94162365AC0800D881057DC4340
+      bbox:
+      - -104.8500442
+      - 39.7213478
+      - -104.8497471
+      - 39.7216237
+    metadata:
+      nrhp:
+        ref: '85002565'
+        name: Smith, William, House
+        resourceType: building
+        address: 412 Oswego Ct.
+        city: Aurora
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1985-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.85002005499996
+        - 39.72141056700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85002565.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85002565.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85002565
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7dbd1069-812a-4447-987f-9fbc0e9f7744
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 376.4
+          height: 4.813138008117676
+          name: null
+          sources: &id034
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id035
+          - dist 0.6m
+          centroid: &id036
+          - -104.8498874
+          - 39.7214736
+        topCandidates:
+        - gers: 7dbd1069-812a-4447-987f-9fbc0e9f7744
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 376.4
+          height: 4.813138008117676
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: b46453e4-0209-4829-947d-78edc2e2e544
+          version: 2
+          score: 35.0
+          distM: 5.0
+          areaM2: 258.9
+          height: 4.547600269317627
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.0m
+          centroid:
+          - -104.8501737
+          - 39.7213513
+        - gers: be3ea033-9079-4d86-a41c-ca52335eebe0
+          version: 1
+          score: 19.5
+          distM: 20.5
+          areaM2: 12.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.5m
+          centroid:
+          - -104.8498707
+          - 39.7212441
+        - gers: 9bfca571-e8fe-4398-bb72-f6f04c99b844
+          version: 2
+          score: 17.1
+          distM: 118.5
+          areaM2: 188.6
+          height: 5.17139196395874
+          name: William Smith House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.68 'William Smith House'
+          centroid:
+          - -104.851054
+          - 39.7206178
+        - gers: 0a85f567-5395-4019-be35-8a64146438e1
+          version: 1
+          score: 12.6
+          distM: 27.4
+          areaM2: 12.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.8496729
+          - 39.7213817
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 2.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: square Foursquare stretched oversize; hipped pedimented porch is side token, two-story side bay
+          and fishscale/bracket detail absent
+        judgeRounds: 1
+  d33cf1d0-7056-4afd-95fe-33e3b194da9d:
+    gersId: d33cf1d0-7056-4afd-95fe-33e3b194da9d
+    nrhpRefs:
+    - '86000022'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86000022'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: d33cf1d0-7056-4afd-95fe-33e3b194da9d
+      version: 1
+    footprintProblem: none
+    modelFile: 86000022/candidate.gltf
+    modelPath: models/colorado/arapahoe/86000022/candidate.gltf
+    bytes: 68277
+    sha256: 379a3207ab44e730f011e7926e9893d74bf13deeef97a942d7742e239315dac8
+    web:
+    - ref: '86000022'
+      name: Gully Homestead
+      city: Aurora
+      county: Arapahoe
+      address: 200 S. Chambers Rd.
+      lon: -104.80959015
+      lat: 39.712317033333335
+      gers: d33cf1d0-7056-4afd-95fe-33e3b194da9d
+      eave: 3.1
+      total: 5.2
+    anchor:
+      lon: -104.80959015
+      lat: 39.712317033333335
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000D000000DDFD3BECCF335AC0E36025D52DDB4340CBC05CE6CF335AC03B3025372FDB4340D1ABA690D0335AC0E22CDB3D2FDB434018891A96D0335AC05AD93EE42DDB434000E88B18D1335AC0429770E82DDB4340A7E4411FD1335AC0BAE7AF462CDB434036882018D1335AC0BAE7AF462CDB43405F07CE19D1335AC00D5CD4DD2BDB4340E3BD0FACCF335AC0C06268D02BDB4340849ECDAACF335AC0CCF67C282CDB434019479B99CF335AC0CCF67C282CDB4340724AE592CF335AC0FAA2F3D02DDB4340DDFD3BECCF335AC0E36025D52DDB4340
+      bbox:
+      - -104.8096388
+      - 39.7122746
+      - -104.8095443
+      - 39.7123792
+    metadata:
+      nrhp:
+        ref: '86000022'
+        name: Gully Homestead
+        resourceType: building
+        address: 200 S. Chambers Rd.
+        city: Aurora
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1986-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.80944050699998
+        - 39.71234065700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000022.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000022.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000022
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d33cf1d0-7056-4afd-95fe-33e3b194da9d
+          version: 1
+          score: 56.1
+          distM: 8.9
+          areaM2: 70.2
+          height: null
+          name: Gully Homestead
+          sources: &id037
+          - OpenStreetMap
+          evidence: &id038
+          - dist 8.9m
+          - name-sim 1.00 'Gully Homestead'
+          centroid: &id039
+          - -104.8095905
+          - 39.7123184
+        topCandidates:
+        - gers: d33cf1d0-7056-4afd-95fe-33e3b194da9d
+          version: 1
+          score: 56.1
+          distM: 8.9
+          areaM2: 70.2
+          height: null
+          name: Gully Homestead
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: 263101e5-6f36-4b5e-b999-7c6381e2be7a
+          version: 2
+          score: 17.9
+          distM: 22.1
+          areaM2: 74.4
+          height: 2.197573661804199
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.1m
+          centroid:
+          - -104.8095929
+          - 39.7125602
+        - gers: 441c07cc-c0c9-4f8c-8a4f-eae7736ce102
+          version: 1
+          score: 17.8
+          distM: 22.2
+          areaM2: 16.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -104.8094761
+          - 39.7121208
+        - gers: 055b28b8-8159-43cf-99ee-5c15764ae1a9
+          version: 1
+          score: 4.0
+          distM: 36.0
+          areaM2: 21.3
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.8095365
+          - 39.7126805
+        - gers: 563d0bb3-b1f3-4c2a-bcf9-b2009b5d6802
+          version: 2
+          score: 0
+          distM: 157.6
+          areaM2: 133.6
+          height: 5.478550434112549
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8111925
+          - 39.7129441
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: full-width front porch with slender columns displaced to rear/side token; chimneys and gable massing
+          match but porch hierarchy lost
+        judgeRounds: 1
+  8220aad3-52f1-4eff-9da2-477719175d85:
+    gersId: 8220aad3-52f1-4eff-9da2-477719175d85
+    nrhpRefs:
+    - '89000010'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000010'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 8220aad3-52f1-4eff-9da2-477719175d85
+      version: 1
+    footprintProblem: none
+    modelFile: 89000010/candidate.gltf
+    modelPath: models/colorado/arapahoe/89000010/candidate.gltf
+    bytes: 76201
+    sha256: 61b20bee5e2061e91b7709237317180a564fa6da11fffaa35859770c2c2fc2b2
+    web:
+    - ref: '89000010'
+      name: DeLaney Barn
+      city: Aurora
+      county: Arapahoe
+      address: 200 S. Chambers Rd.
+      lon: -104.80802503333332
+      lat: 39.713307693333334
+      gers: 8220aad3-52f1-4eff-9da2-477719175d85
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -104.80802503333332
+      lat: 39.713307693333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001F000000E42ABB05B7335AC05CB862354CDB43400E654DD1B6335AC0FD8117224CDB4340D87F9D9BB6335AC03E43931F4CDB43406DFA5866B6335AC020FCD52D4CDB434055736F34B6335AC0386CB64D4CDB434085C9F907B6335AC03295D97B4CDB4340F0DB10E3B5335AC00E773FB84CDB43402C6A8BC6B5335AC0E553B6FE4CDB43402C5382B4B5335AC0F6ECB94C4DDB4340F096F5ACB5335AC0F043EF9E4DDB4340D95427B1B5335AC0EA9A24F14DDB434050CD40C0B5335AC025B3D5404EDB43408BA0D6D9B5335AC0BACED0894EDB43402CAFA6FCB5335AC055EFBAC84EDB4340087A0327B6335AC0CC95E6FB4EDB4340C0E1AA57B6335AC0CCC3F81F4FDB434097A7188CB6335AC02BFA43334FDB4340CC8CC8C1B6335AC0E938C8354FDB43406DB2A1F6B6335AC0078085274FDB434085398B28B7335AC0EF0FA5074FDB434055E30055B7335AC06127ABD84EDB4340B430557AB7335AC019051C9D4EDB434078A2DA96B7335AC04328A5564EDB434078B9E3A8B7335AC0318FA1084EDB4340E91505B0B7335AC037386CB64DDB4340CCB73EACB7335AC03EE136644DDB4340553F259DB7335AC002C985144DDB4340196C8F83B7335AC06EAD8ACB4CDB4340795DBF60B7335AC03ECDC98B4CDB4340D232F735B7335AC05CE674594CDB4340E42ABB05B7335AC05CB862354CDB4340
+      bbox:
+      - -104.8080864
+      - 39.7132606
+      - -104.8079636
+      - 39.7133548
+    metadata:
+      nrhp:
+        ref: '89000010'
+        name: DeLaney Barn
+        resourceType: building
+        address: 200 S. Chambers Rd.
+        city: Aurora
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1989-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.80803751999997
+        - 39.71341958600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000010.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000010.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000010
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8220aad3-52f1-4eff-9da2-477719175d85
+          version: 1
+          score: 52.8
+          distM: 7.2
+          areaM2: 86.1
+          height: null
+          name: DeLaney Round Barn
+          sources: &id040
+          - OpenStreetMap
+          evidence: &id041
+          - dist 7.2m
+          - name-sim 0.80 'DeLaney Round Barn'
+          centroid: &id042
+          - -104.808025
+          - 39.7133077
+        topCandidates:
+        - gers: 8220aad3-52f1-4eff-9da2-477719175d85
+          version: 1
+          score: 52.8
+          distM: 7.2
+          areaM2: 86.1
+          height: null
+          name: DeLaney Round Barn
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: 563d0bb3-b1f3-4c2a-bcf9-b2009b5d6802
+          version: 2
+          score: 0
+          distM: 267.0
+          areaM2: 133.6
+          height: 5.478550434112549
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8111925
+          - 39.7129441
+        - gers: ae5a6a11-be9d-47ee-a2b9-5631ab0b8ec4
+          version: 2
+          score: 0
+          distM: 281.1
+          areaM2: 147.2
+          height: 6.055326461791992
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8114138
+          - 39.7133944
+        - gers: 44c14cc3-7c1d-4341-a8ff-a8aaa4c93667
+          version: 2
+          score: 0
+          distM: 281.4
+          areaM2: 137.1
+          height: 5.849127292633057
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8114073
+          - 39.7132147
+        - gers: 66876fd5-37e5-4a92-b4a1-fff4ddce4418
+          version: 2
+          score: 0
+          distM: 290.6
+          areaM2: 179.0
+          height: 4.977514266967773
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.8115147
+          - 39.7131085
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 2.5
+        - 3.5
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: HELD
+        largestDiscrepancy: round barn + green conical roof + cap silhouette strong, but protruding scaffold-like window frames
+          and too many regular openings regress vs small windows/single SSW door in photo
+        judgeRounds: 1
+  57fef4dd-7ed1-472e-867c-f76c5254a2a4:
+    gersId: 57fef4dd-7ed1-472e-867c-f76c5254a2a4
+    nrhpRefs:
+    - '92000808'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 1.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000808'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 57fef4dd-7ed1-472e-867c-f76c5254a2a4
+      version: 2
+    footprintProblem: oversize-merged
+    modelFile: 92000808/candidate.gltf
+    modelPath: models/colorado/arapahoe/92000808/candidate.gltf
+    bytes: 109011
+    sha256: 5c2972fa49f5504f708a573dfa3311cb83f34149352a5c543ed965d781eaac79
+    web:
+    - ref: '92000808'
+      name: Curtis School
+      city: Greenwood Village
+      county: Arapahoe
+      address: 2349 E. Orchard Rd.
+      lon: -104.9607383
+      lat: 39.61058256666667
+      gers: 57fef4dd-7ed1-472e-867c-f76c5254a2a4
+      eave: 4.2
+      total: 7.2
+    anchor:
+      lon: -104.9607383
+      lat: 39.61058256666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001F0000000C0742B2803D5AC08BA548BE12CE4340E0A0BDFA783D5AC0FC1873D712CE43406956B60F793D5AC0EA961DE21FCE4340B6BFB33D7A3D5AC0191BBAD91FCE43409E7DE5417A3D5AC0A73FFB9122CE43409337C0CC773D5AC077BB5E9A22CE43407BF5F1D0773D5AC0A46FD23428CE43402B6EDC627E3D5AC003780B2428CE4340132C0E677E3D5AC09E7E501729CE43400EBDC5C37B3D5AC06EFAB31F29CE43400EBDC5C37B3D5AC014AFB2B629CE43406EDFA3FE7A3D5AC014AFB2B629CE43403E5B07077B3D5AC07C61325530CE43402881CD39783D5AC04CDD955D30CE43402881CD39783D5AC0D4449F8F32CE4340E6779ACC783D5AC0D4449F8F32CE4340CE35CCD0783D5AC09221C7D633CE4340CC99ED0A7D3D5AC0C2A563CE33CE4340E4DBBB067D3D5AC0529ACDE330CE434084D382177D3D5AC0529ACDE330CE43409C1551137D3D5AC06C921FF12BCE434084B9DDCB7D3D5AC06C921FF12BCE434025B1A4DC7D3D5AC07E1AF7E637CE434094A2957B813D5AC0DD2230D637CE434053B3075A813D5AC03868AF3E1ECE434094A2957B813D5AC03868AF3E1ECE434094A2957B813D5AC0D993C0E61CCE43407C462234823D5AC0D993C0E61CCE43409488F02F823D5AC0522CB7B41ACE4340C440D7BE803D5AC022A81ABD1ACE43400C0742B2803D5AC08BA548BE12CE4340
+      bbox:
+      - -104.961072
+      - 39.609947
+      - -104.960437
+      - 39.611081
+    metadata:
+      nrhp:
+        ref: '92000808'
+        name: Curtis School
+        resourceType: building
+        address: 2349 E. Orchard Rd.
+        city: Greenwood Village
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.96093065199994
+        - 39.61013214800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000808.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000808.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000808
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 57fef4dd-7ed1-472e-867c-f76c5254a2a4
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 4750.2
+          height: 4.743443965911865
+          name: null
+          sources: &id043
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id044
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id045
+          - -104.9607781
+          - 39.6104684
+        topCandidates:
+        - gers: 57fef4dd-7ed1-472e-867c-f76c5254a2a4
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 4750.2
+          height: 4.743443965911865
+          name: null
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: 854a11fb-179a-49f0-9e2a-f0a7907f74a2
+          version: 2
+          score: 0
+          distM: 292.5
+          areaM2: 327.0
+          height: 5.632138252258301
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.96394
+          - 39.6086803
+        - gers: af04c5e1-34a3-4dce-9766-a05fb53026a1
+          version: 1
+          score: 0
+          distM: 259.5
+          areaM2: 4.9
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.9634771
+          - 39.6088477
+        - gers: ef651f44-ae29-4c8e-bf5b-9f1c65f41e82
+          version: 1
+          score: 0
+          distM: 283.1
+          areaM2: 8.4
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.9635401
+          - 39.6085459
+        - gers: ebab0a83-13b0-47f9-9605-0524dc5e198d
+          version: 2
+          score: 0
+          distM: 256.2
+          areaM2: 348.9
+          height: 3.83931565284729
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9634473
+          - 39.6086821
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 1.0
+        - 1.5
+        - 1.0
+        - 3.0
+        - 1.0
+        mean: 1.5
+        verdict: HELD
+        largestDiscrepancy: one-story brick school with projecting gabled entrance and central bell tower modelled as vast
+          flat campus slab; identity features absent
+        judgeRounds: 1
+  unmatched-98000291:
+    gersId: null
+    nrhpRefs:
+    - '98000291'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98000291'
+      name: Littleton Main Street
+      city: Littleton
+      county: Arapahoe
+      address: Roughly along W. Main St., from S. Curtice St. to S. Sycamore St.
+      lon: -105.01673148799995
+      lat: 39.61374187000007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98000291'
+        name: Littleton Main Street
+        resourceType: district
+        address: Roughly along W. Main St., from S. Curtice St. to S. Sycamore St.
+        city: Littleton
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1998-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 23
+        point:
+        - -105.01673148799995
+        - 39.61374187000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000291.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000291.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000291
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 846da6cb-de93-4f4c-b96b-0bf69adb4374
+          version: 1
+          score: 30.9
+          distM: 9.1
+          areaM2: 357.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.1m
+          centroid:
+          - -105.0166639
+          - 39.6139333
+        - gers: e4e85fec-9267-456f-9d5f-9253281c9992
+          version: 1
+          score: 30.8
+          distM: 9.2
+          areaM2: 165.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.2m
+          centroid:
+          - -105.0167897
+          - 39.6139304
+        - gers: f8e11f7a-0651-4425-bb2b-c7388b5b8dfb
+          version: 1
+          score: 27.4
+          distM: 12.6
+          areaM2: 280.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -105.0169073
+          - 39.6139209
+        - gers: ef660b3e-65ba-4e1f-a721-42c88e9ad416
+          version: 2
+          score: 24.6
+          distM: 15.4
+          areaM2: 2144.0
+          height: 5.937361717224121
+          name: Thomas House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.4m
+          centroid:
+          - -105.0167189
+          - 39.6134674
+        - gers: 0ad4f870-8a68-4b24-96a4-0fd15e5ec5c7
+          version: 1
+          score: 24.2
+          distM: 15.8
+          areaM2: 493.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -105.016455
+          - 39.6139262
+      review: null
+  825f06bb-0671-4bc9-a1d6-54c484ce8e34:
+    gersId: 825f06bb-0671-4bc9-a1d6-54c484ce8e34
+    nrhpRefs:
+    - '98000294'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98000294'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 825f06bb-0671-4bc9-a1d6-54c484ce8e34
+      version: 1
+    footprintProblem: none
+    modelFile: 98000294/candidate.gltf
+    modelPath: models/colorado/arapahoe/98000294/candidate.gltf
+    bytes: 168974
+    sha256: 093999862aba7e1842e089f4d5b653e6ff7a4e23ff4116d5658af2ffa1f9cc11
+    web:
+    - ref: '98000294'
+      name: Foster--Buell Estate
+      city: Cherry Hills Village
+      county: Arapahoe
+      address: 2700 E. Hampden Ave.
+      lon: -104.95076968205127
+      lat: 39.64726914102564
+      gers: 825f06bb-0671-4bc9-a1d6-54c484ce8e34
+      eave: 7.0
+      total: 10.4
+    anchor:
+      lon: -104.95076968205127
+      lat: 39.64726914102564
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000028000000BAE81A1CDB3C5AC09F15623FD5D243400D7448C5DA3C5AC0C8940F41D5D24340C063D3A5DA3C5AC05D54E641D5D24340B4FDD071DA3C5AC087D39343D5D24340B4A1AC29DA3C5AC01C936A44D5D243407F01182ADA3C5AC057AB1B94D5D24340E4E02DEBD93C5AC0812AC995D5D243405B423EE8D93C5AC052088959D4D243400EEDAD92D93C5AC07C87365BD4D243401A0E9590D93C5AC01133A083D3D24340CDBBA074D83C5AC023707F89D3D24340F63A4E76D83C5AC07C87365BD4D24340BB0B9414D83C5AC0A506E45CD4D2434038899C19D83C5AC0ECAC7191D6D243405CBE3FEFD73C5AC0806C4892D6D24340261EABEFD73C5AC0B623E6A3D6D24340E55C2FF2D73C5AC0CDD545C0D7D24340E55C2FF2D73C5AC0B59377C4D7D243409175DD00D83C5AC0B59377C4D7D24340AFD3A304D83C5AC002B5BD82D9D24340CD316A08D83C5AC00DE7751FDBD24340B5EF9B0CD83C5AC083B57B03DDD243409DADCD10D83C5AC03B17EBC0DED24340F1AB2814D83C5AC0C398993EE0D24340503E986FD83C5AC09919EC3CE0D2434079BD4571D83C5AC02EED2F16E1D24340373E4970D93C5AC0B16F2711E1D243400EBF9B6ED93C5AC09314FD46E0D243403DCD6ED2D93C5AC06A954F45E0D24340C04F66CDD93C5AC02F27B220DED24340C0DC3873D93C5AC059A65F22DED24340029EB470D93C5AC030B72000DDD24340432E8210DA3C5AC0DCB8C5FCDCD243408A0BF615DA3C5AC04002356BDFD2434054ADE012DB3C5AC0C3842C66DFD243400DD06C0DDB3C5AC047F9EEFBDCD243403C968801DC3C5AC0CA7BE6F6DCD243404EBC5EF5DB3C5AC00964C0A3D7D2434001C68E21DB3C5AC0F121F2A7D7D24340BAE81A1CDB3C5AC09F15623FD5D24340
+      bbox:
+      - -104.9509281
+      - 39.6470799
+      - -104.9506796
+      - 39.6474941
+    metadata:
+      nrhp:
+        ref: '98000294'
+        name: Foster--Buell Estate
+        resourceType: building
+        address: 2700 E. Hampden Ave.
+        city: Cherry Hills Village
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1998-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.95076881799997
+        - 39.64734157600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000294.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000294.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000294
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 825f06bb-0671-4bc9-a1d6-54c484ce8e34
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 700.9
+          height: 12.0
+          name: null
+          sources: &id046
+          - OpenStreetMap
+          evidence: &id047
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id048
+          - -104.9507885
+          - 39.6472834
+        topCandidates:
+        - gers: 825f06bb-0671-4bc9-a1d6-54c484ce8e34
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 700.9
+          height: 12.0
+          name: null
+          sources: *id046
+          evidence: *id047
+          centroid: *id048
+        - gers: aac504bb-e779-49ad-b0d8-ab9fc5887b61
+          version: 1
+          score: 8.2
+          distM: 31.8
+          areaM2: 250.3
+          height: 5.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9503136
+          - 39.647356
+        - gers: f1ba0e3b-ac1d-4842-b647-56f953fe5dc2
+          version: 1
+          score: 0
+          distM: 290.3
+          areaM2: 724.1
+          height: 7.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9476186
+          - 39.6486278
+        - gers: f928fe5d-0557-4e1e-8139-fc5cf654c48e
+          version: 1
+          score: 0
+          distM: 282.2
+          areaM2: 594.0
+          height: 7.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9481243
+          - 39.6490419
+        - gers: af86ae47-16dc-40b6-82fc-4101793ea580
+          version: 1
+          score: 0
+          distM: 234.3
+          areaM2: 443.1
+          height: 10.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9489272
+          - 39.6491213
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: symmetrical central block/double wings/intersecting gables flattened to long gable rectangle;
+          dormers and enclosed porch token-sized
+        judgeRounds: 1
+  86116c86-6457-4fb8-8826-e6d377fc3d5b:
+    gersId: 86116c86-6457-4fb8-8826-e6d377fc3d5b
+    nrhpRefs:
+    - '98000610'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98000610'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 86116c86-6457-4fb8-8826-e6d377fc3d5b
+      version: 2
+    footprintProblem: reassigned
+    modelFile: 98000610/candidate.gltf
+    modelPath: models/colorado/arapahoe/98000610/candidate.gltf
+    bytes: 118570
+    sha256: 9a86c3f87a63adc4e16e5f53bb1ea01e58304f98dacc74849d21edd94bdc5655
+    web:
+    - ref: '98000610'
+      name: Little Estate
+      city: Cherry Hills Village
+      county: Arapahoe
+      address: 1 Littleridge Ln.
+      lon: -104.96997577500001
+      lat: 39.64913142777778
+      gers: 86116c86-6457-4fb8-8826-e6d377fc3d5b
+      eave: 6.8
+      total: 10.2
+    anchor:
+      lon: -104.96997577500001
+      lat: 39.64913142777778
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000002500000073744B61143E5AC0C0B2D2A414D34340EABE524C143E5AC0FCD0BB6713D343408A880739143E5AC0A962CF4312D34340CC498336143E5AC080B50F1E12D343403D789219143E5AC0FD32182312D3434008C1F407143E5AC045B7031A11D343401416269D123E5AC0625AE55311D34340A9030FC2123E5AC02C836A8313D34340F1113125123E5AC09DF6949C13D3434026C9CE36123E5AC067AF88AB14D3434009821145123E5AC03D30DBA914D343406EBD4B4E123E5AC0542AF23515D34340D3E17C45123E5AC07EA99F3715D34340DF196D55123E5AC0C5B1892716D3434097DD38CE123E5AC0FB3A151516D34340DEE8BEF7123E5AC01DC3088618D343402C27463B133E5AC08E08217B18D34340731BC352133E5AC0CF9552E119D34340B50A5174133E5AC0BD5873DB19D343407FAFD7AA133E5AC0157E5F121DD3434067817687143E5AC03FCFFAEF1CD34340493AB995143E5AC080A4E3C51DD343407E78F1D9153E5AC009FEB7921DD343404EC642BE153E5AC0D44C52F41BD343401899DB18163E5AC0F2930FE61BD343400D1CD0D2153E5AC0BEA662BE17D34340546F0D6C153E5AC0CADE52CE17D34340484E266E153E5AC0CA0C65F217D3434037CC2B32153E5AC02F489FFB17D34340788DA72F153E5AC0475C5BD317D34340785F950B153E5AC0C4D963D817D34340BAF2FEE4143E5AC0487C389215D3434072439D03153E5AC0CBFE2F8D15D34340846973F7143E5AC0251C1FD214D343409C7D2FCF143E5AC0CC18D5D814D34340E95F92CA143E5AC01FBB0B9414D3434073744B61143E5AC0C0B2D2A414D34340
+      bbox:
+      - -104.9700987
+      - 39.6489594
+      - -104.9698575
+      - 39.6493461
+    metadata:
+      nrhp:
+        ref: '98000610'
+        name: Little Estate
+        resourceType: building
+        address: 1 Littleridge Ln.
+        city: Cherry Hills Village
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1998-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.96988293699997
+        - 39.64951064300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000610.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000610.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000610
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 86116c86-6457-4fb8-8826-e6d377fc3d5b
+          version: 2
+          score: 18.9
+          distM: 21.1
+          areaM2: 484.2
+          height: 4.8682379722595215
+          name: null
+          sources: &id049
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id050
+          - dist 21.1m
+          centroid: &id051
+          - -104.9699799
+          - 39.6491606
+        topCandidates:
+        - gers: 75ef37e8-85e9-40dd-87da-d9678fd6aa01
+          version: 1
+          score: 27.0
+          distM: 13.0
+          areaM2: 63.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 13.0m
+          centroid:
+          - -104.9700775
+          - 39.649579
+        - gers: 86116c86-6457-4fb8-8826-e6d377fc3d5b
+          version: 2
+          score: 18.9
+          distM: 21.1
+          areaM2: 484.2
+          height: 4.8682379722595215
+          name: null
+          sources: *id049
+          evidence: *id050
+          centroid: *id051
+        - gers: 0a9107bb-7624-436a-9494-a95dca27cd8d
+          version: 1
+          score: 18.8
+          distM: 21.2
+          areaM2: 62.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -104.969764
+          - 39.6492643
+        - gers: 99ba563e-d78f-4377-bd23-0185ad7ea991
+          version: 1
+          score: 18.0
+          distM: 22.0
+          areaM2: 4.6
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 22.0m
+          centroid:
+          - -104.969622
+          - 39.6495752
+        - gers: e834f455-185d-449a-a2af-feae6afeda21
+          version: 1
+          score: 9.6
+          distM: 30.4
+          areaM2: 510.7
+          height: 8.5
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -104.9701346
+          - 39.6499814
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: one-story north wing absorbed at full two-story height; Tudor intersecting gables, half-timber
+          dormers/gables and stone returns absent
+        judgeRounds: 1
+  ede815bb-7842-4ad0-bf94-12bf77b550f1:
+    gersId: ede815bb-7842-4ad0-bf94-12bf77b550f1
+    nrhpRefs:
+    - '98001130'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98001130'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: ede815bb-7842-4ad0-bf94-12bf77b550f1
+      version: 1
+    footprintProblem: oversize-merged
+    modelFile: 98001130/candidate.gltf
+    modelPath: models/colorado/arapahoe/98001130/candidate.gltf
+    bytes: 162365
+    sha256: f7d48b3f0e580d2f41d689f48a42c2c3e37ef4bbae555d2c27cb8aa5929a8567
+    web:
+    - ref: '98001130'
+      name: Maitland Estate
+      city: Cherry Hills Village
+      county: Arapahoe
+      address: 9 Sunset Dr.
+      lon: -104.96041193267325
+      lat: 39.648026508910895
+      gers: ede815bb-7842-4ad0-bf94-12bf77b550f1
+      eave: 6.8
+      total: 10.6
+    anchor:
+      lon: -104.96041193267325
+      lat: 39.648026508910895
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000066000000E94A5F63723D5AC052938554F6D243405A4B5C22723D5AC00053AB54F5D24340BA98B047723D5AC0A01C6041F5D243409002FA33723D5AC0D649C7E6F4D2434007A92567723D5AC0D016C6CCF4D24340D89A5203723D5AC08AFA6E04F3D24340A228D027723D5AC0BF83FAF1F2D24340E4480CA7713D5AC0C6A8C6A6F0D24340252191B6713D5AC0F62C639EF0D24340AE7A6583713D5AC0C16158B4EFD243400D839E72713D5AC0269D92BDEFD24340436BEAE1703D5AC0BC7C467DEDD24340790B7FE1703D5AC092FD987BEDD24340923C7C3E6F3D5AC09E49F663EED24340200E6D5B6F3D5AC074547FCEEED243407AB82E466E3D5AC0A9C36570EFD24340C11FD9B76E3D5AC0C71E903AF0D24340445DB57C6E3D5AC038C0CC77F0D24340F1E890E56E3D5AC04E588748F2D2434003F85DC76E3D5AC048539852F2D24340D3A1D3F36E3D5AC07EF09018F3D2434015634FF16E3D5AC06CB3B112F3D2434050F1C9D46E3D5AC0C5E40D30F3D24340442C071F6F3D5AC0124E0B5EF4D24340FD2081F56E3D5AC00C491C68F4D24340F1B7E2876F3D5AC0A51B17C4F6D2434019E9A0A6713D5AC0E86C01A1F5D24340195CCE00723D5AC00AE18739F7D24340BF9A0304733D5AC0227F7A7DF7D24340A13C3D00733D5AC010B22C98F8D243408E52AE95753D5AC09F6C14A3F8D24340EE71F096753D5AC0C28AAE66F8D24340C9C3E7F3763D5AC0FE463B6EF8D243401CD94B09773D5AC04B6EB99FF8D243403A0900E9763D5AC0F89D70C0F8D2434010429B77773D5AC0DFF94509FAD24340AB31D758783D5AC03FEE1120F9D24340F2E0383A783D5AC069119BD9F8D243403251291B7B3D5AC0EDCD14DFF5D2434038B5D8927A3D5AC0E82A82A4F4D243400ED76A0F7B3D5AC0F4AA2924F4D2434074CD89E27A3D5AC0DDDE24BCF3D24340F61B37467C3D5AC0A256E24BF2D243406D4C99E57C3D5AC0DDDE24BCF3D24340E33444157E3D5AC0D73B9281F2D243400798F90E7E3D5AC0F5824F73F2D2434078955A947E3D5AC09CC7BCE9F1D24340BA8784EF7D3D5AC03EC5BB6DF0D24340D82D02637D3D5AC067FCB1FFF0D2434002DE5DC27C3D5AC0D975148CEFD24340141B3DC87C3D5AC0CD3D247CEFD24340C638DACC7C3D5AC02C465D6BEFD24340E496A0D07C3D5AC08B4E965AEFD24340A2D524D37C3D5AC05697F848EFD2434002F566D47C3D5AC08C208436EFD2434002F566D47C3D5AC0C1A90F24EFD243406D3590D37C3D5AC08CF27112EFD24340AEF60BD17C3D5AC0C17BFDFFEED243405BF8B0CD7C3D5AC08CC45FEEEED24340733A7FC97C3D5AC0EBCC98DDEED2434061FD9FC37C3D5AC0DF94A8CDEED24340856055BD7C3D5AC0681C8FBEEED2434049A4C8B57C3D5AC086634CB0EED24340792865AD7C3D5AC0CD29B7A3EED2434014ED2AA47C3D5AC0AAAFF897EED24340E451859A7C3D5AC0B0B4E78DEED2434020F708907C3D5AC0DF388485EED24340C6DCB5847C3D5AC0393CCE7EEED243406DC262797C3D5AC0BCBEC579EED2434014A80F6E7C3D5AC068C06A76EED24340F02D51627C3D5AC0D3009475EED24340CCB392567C3D5AC0D3009475EED24340A939D44A7C3D5AC0923F1878EED24340CD5A0A487B3D5AC09F69D322ECD2434068AF3E1E7A3D5AC0FE0FB056EDD243403282D7787A3D5AC0C2679027EED2434050F7A68E7A3D5AC00F33EA10EED2434038FAF3C87A3D5AC015F02197EED24340626298B87A3D5AC0B6E7E8A7EED2434032F504D37A3D5AC0278925E5EED243402D66DF707A3D5AC08016A64AEFD243400FA958EB7A3D5AC06D495865F0D24340F18FAD1D7B3D5AC03D4FF2D9F0D24340B638190B793D5AC00D7D66FFF2D243402DDCA8047A3D5AC0779DB23FF5D24340EB3136197A3D5AC05928E329F5D243408C570F4E7A3D5AC0A6AB85A3F5D24340F11F1CFD793D5AC0CA8168F7F5D2434016720058783D5AC087E8C6AAF7D243402E2A98E7773D5AC057EE601FF8D24340CFDC43C2773D5AC075D9F9C8F7D24340C376418E773D5AC0407E80FFF7D24340288705AD763D5AC0CA8168F7F5D2434041704B9A753D5AC047FF70FCF5D24340292E7D9E753D5AC0A0D4A8D1F5D24340716D4D5F743D5AC04DD64DCEF5D2434089AF1B5B743D5AC077CBC463F5D243406C3DE87E733D5AC077CBC463F5D24340785ECF7C733D5AC035947FD2F5D2434072B8A008733D5AC0D05845C9F5D24340961B5602733D5AC058F49892F6D24340E94A5F63723D5AC052938554F6D24340
+      bbox:
+      - -104.9608508
+      - 39.6478313
+      - -104.9598556
+      - 39.6482555
+    metadata:
+      nrhp:
+        ref: '98001130'
+        name: Maitland Estate
+        resourceType: building
+        address: 9 Sunset Dr.
+        city: Cherry Hills Village
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1998-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.96020959499998
+        - 39.64770562600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001130.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001130.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001130
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ede815bb-7842-4ad0-bf94-12bf77b550f1
+          version: 1
+          score: 15.1
+          distM: 24.9
+          areaM2: 1099.7
+          height: 8.2
+          name: null
+          sources: &id052
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: &id053
+          - dist 24.9m
+          centroid: &id054
+          - -104.9603034
+          - 39.6480499
+        topCandidates:
+        - gers: ede815bb-7842-4ad0-bf94-12bf77b550f1
+          version: 1
+          score: 15.1
+          distM: 24.9
+          areaM2: 1099.7
+          height: 8.2
+          name: null
+          sources: *id052
+          evidence: *id053
+          centroid: *id054
+        - gers: f93be99f-aec5-41df-8098-df22416064f5
+          version: 4
+          score: 0
+          distM: 251.1
+          areaM2: 163.0
+          height: 2.850485324859619
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9629534
+          - 39.6467024
+        - gers: 3357da6e-2ed0-486f-9779-acaf478287e7
+          version: 2
+          score: 0
+          distM: 242.2
+          areaM2: 608.8
+          height: 3.6310324668884277
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.9630509
+          - 39.646921
+        - gers: 70de0265-e239-428e-b724-af2aca9e0dd5
+          version: 1
+          score: 0
+          distM: 246.5
+          areaM2: 32.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.9631015
+          - 39.6478948
+        - gers: 38bb8621-5ec3-4148-ab13-7acf0f616308
+          version: 2
+          score: 0
+          distM: 161.3
+          areaM2: 682.0
+          height: 5.716825485229492
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.962167
+          - 39.6471023
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: L-plan Tudor wings with half-timber upper story modelled as oversize low gable slab; entry gable/dormers
+          absent, windows tiny
+        judgeRounds: 1
+  unmatched-98001249:
+    gersId: null
+    nrhpRefs:
+    - '98001249'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001249'
+      name: Arapahoe Acres
+      city: Englewood
+      county: Arapahoe
+      address: Roughly bounded by W. Bates and Dartmouth Aves., and S. Marion and Franklin Sts.
+      lon: -104.97069325148817
+      lat: 39.66230568324521
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001249'
+        name: Arapahoe Acres
+        resourceType: district
+        address: Roughly bounded by W. Bates and Dartmouth Aves., and S. Marion and Franklin Sts.
+        city: Englewood
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1998-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 122
+        point:
+        - -104.97069325148817
+        - 39.66230568324521
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001249.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001249.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001249
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f6008d54-1c3d-47f5-a9e4-d4d628b22480
+          version: 1
+          score: 120.0
+          distM: 0.0
+          areaM2: 167.6
+          height: 4.9
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9707269
+          - 39.6623525
+        - gers: f7ce360b-a7cf-4699-aada-427ccf820c32
+          version: 1
+          score: 57.3
+          distM: 12.7
+          areaM2: 145.1
+          height: 5.8
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - dist 12.7m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9704598
+          - 39.6622964
+        - gers: 37f887ce-cad4-4584-8016-cc7dfdea2a0c
+          version: 2
+          score: 56.6
+          distM: 13.4
+          areaM2: 195.4
+          height: 3.0446927547454834
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.4m
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9709383
+          - 39.6623934
+        - gers: a87f1bbc-f143-4c92-bd6b-cdb2b9b7cebf
+          version: 1
+          score: 44.8
+          distM: 25.2
+          areaM2: 262.5
+          height: 5.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9709228
+          - 39.6620189
+        - gers: 02fc63b7-cef6-4052-9683-17d2a9198c38
+          version: 1
+          score: 35.2
+          distM: 34.8
+          areaM2: 159.6
+          height: 3.7
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -104.9706315
+          - 39.6619229
+      review: null
+  899c1616-73f3-41f5-8395-2f4536f17704:
+    gersId: 899c1616-73f3-41f5-8395-2f4536f17704
+    nrhpRefs:
+    - '98001635'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98001635'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: 899c1616-73f3-41f5-8395-2f4536f17704
+      version: 2
+    footprintProblem: oversize-merged
+    modelFile: 98001635/candidate.gltf
+    modelPath: models/colorado/arapahoe/98001635/candidate.gltf
+    bytes: 101949
+    sha256: 7d14cba18ea8a1a7d4051c5e100d99ee97cf84f91e2dfd540a1b46a4141c6af2
+    web:
+    - ref: '98001635'
+      name: Geneva Home
+      city: Littleton
+      county: Arapahoe
+      address: 2305 W. Berry Ave.
+      lon: -105.01508821578948
+      lat: 39.6180649
+      gers: 899c1616-73f3-41f5-8395-2f4536f17704
+      eave: 3.8
+      total: 7.0
+    anchor:
+      lon: -105.01508821578948
+      lat: 39.6180649
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000014000000DB8AFD65F7405AC0F57DDD8E15CF43401C4C7963F7405AC0735D424F14CF43402F75EB90F6405AC0C65B9D5214CF434058F49892F6405AC04820144A15CF43402F4A75A6F5405AC031DE454E15CF434035666DAEF5405AC0AC634B4519CF4340C3EFA65BF6405AC0ED24C74219CF43403A68C06AF6405AC0AE4A22FB20CF4340288705ADF6405AC0198B4BFA20CF4340645A9BC6F6405AC0A1CA7A7B21CF4340BD8BF7E3F6405AC0E3E71AC121CF434022F54311F7405AC0A787B20122CF43407033CB54F7405AC0712C393822CF43400A6BBEA5F7405AC066225B4C22CF43402E41A1F9F7405AC0F4AE303322CF4340AB48E06AF8405AC05A6034D021CF43403F4DD2A1F8405AC0AE1C10D720CF4340AABB0DC5F8405AC0195D39D620CF434057A6A9AFF8405AC0E340FE8815CF4340DB8AFD65F7405AC0F57DDD8E15CF4340
+      bbox:
+      - -105.0151837
+      - 39.6178073
+      - -105.0149933
+      - 39.6182342
+    metadata:
+      nrhp:
+        ref: '98001635'
+        name: Geneva Home
+        resourceType: building
+        address: 2305 W. Berry Ave.
+        city: Littleton
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1999-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.01521785699998
+        - 39.617886903000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001635.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001635.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001635
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 899c1616-73f3-41f5-8395-2f4536f17704
+          version: 2
+          score: 36.7
+          distM: 3.3
+          areaM2: 578.0
+          height: 5.254475116729736
+          name: null
+          sources: &id055
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id056
+          - dist 3.3m
+          centroid: &id057
+          - -105.0151006
+          - 39.6180142
+        topCandidates:
+        - gers: 899c1616-73f3-41f5-8395-2f4536f17704
+          version: 2
+          score: 36.7
+          distM: 3.3
+          areaM2: 578.0
+          height: 5.254475116729736
+          name: null
+          sources: *id055
+          evidence: *id056
+          centroid: *id057
+        - gers: af572ca2-2ca3-41c2-be46-df4df2eb15e2
+          version: 1
+          score: 18.9
+          distM: 21.1
+          areaM2: 176.9
+          height: 4.0
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - dist 21.1m
+          centroid:
+          - -105.0154868
+          - 39.6180646
+        - gers: be40f471-4b7f-4d27-a6c5-bb66afac3eaa
+          version: 1
+          score: 14.0
+          distM: 26.0
+          areaM2: 12.5
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -105.0153577
+          - 39.6181183
+        - gers: fa0f2876-f721-4b99-8769-636d666d9f0e
+          version: 1
+          score: 13.1
+          distM: 26.9
+          areaM2: 129.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.01546
+          - 39.6176333
+        - gers: c3eb7448-4256-4677-92d4-49e516b34dcd
+          version: 1
+          score: 6.8
+          distM: 33.2
+          areaM2: 411.8
+          height: 4.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.0154402
+          - 39.6183442
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.5
+        - 2.0
+        - 3.5
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: 1.5-story Craftsman house stretched into long merged block; gable porch, sunporches, vergeboards/brackets
+          and dormers absent/token
+        judgeRounds: 1
+  e1b96ca2-d80d-48e5-b99e-ec88a3972e8e:
+    gersId: e1b96ca2-d80d-48e5-b99e-ec88a3972e8e
+    nrhpRefs:
+    - '99001143'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '99001143'
+    county: Arapahoe
+    countySlug: arapahoe
+    alsoInCounties: []
+    overture:
+    - gersId: e1b96ca2-d80d-48e5-b99e-ec88a3972e8e
+      version: 2
+    footprintProblem: none
+    modelFile: 99001143/candidate.gltf
+    modelPath: models/colorado/arapahoe/99001143/candidate.gltf
+    bytes: 152268
+    sha256: d6379dc55627a7b195b75553b5edb348400efbba8c3a74c37834b9752d1b2b83
+    web:
+    - ref: '99001143'
+      name: Owen Estate
+      city: Cherry Hills Village
+      county: Arapahoe
+      address: 3901 S. Gilpin St.
+      lon: -104.96817652037036
+      lat: 39.646959098148145
+      gers: e1b96ca2-d80d-48e5-b99e-ec88a3972e8e
+      eave: 6.8
+      total: 10.8
+    anchor:
+      lon: -104.96817652037036
+      lat: 39.646959098148145
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000037000000756094FBF83D5AC0AC110BC6D2D24340FE2C9622F93D5AC041A3CFA2D2D2434057D11F9AF93D5AC0AC59C235D2D243403F30911CFA3D5AC08955CDBDD1D243406EFCE483F93D5AC04E1542BDCFD2434039A16BBAF93D5AC09C84775ECFD24340C88C0123F93D5AC06DEC6D8ECED24340392E3E60F93D5AC097E1E423CED243405D7D8681F83D5AC062BAB5F1CCD2434063C790ADF83D5AC07AA05FA5CCD24340AB1ACE46F83D5AC038279B17CCD243405E8022BBF73D5AC0D32DE00ACDD2434081CCCEA2F73D5AC0913E52E9CCD24340CFAE319EF73D5AC0CDFADEF0CCD24340E7DC92C1F63D5AC0561234C1CBD2434052C19778F63D5AC0B5D2B540CCD243406AEC5C62F63D5AC03222AC21CCD24340053EF5FEF53D5AC0628CA3CDCCD24340825FD9BBF53D5AC06E3A5D71CCD243404DABD7E3F43D5AC0E47E2CE9CDD2434017AC8262F53D5AC0D227A897CED2434094FB7843F53D5AC0070D58CDCED243401D835F34F53D5AC0131736B9CED24340B8191307F53D5AC037BF06E9CED24340776FA01BF53D5AC06671B504CFD24340EE748CD0F43D5AC0EF54C03DCFD24340C4DED5BCF43D5AC05562E822CFD24340474AC4A5F43D5AC0901E752ACFD2434036DFD27BF43D5AC0DE8DAACBCED2434059E6632DF43D5AC0A22D420CCFD24340BF38A748F43D5AC0CCDA0132CFD2434071283229F43D5AC0FB8CB04DCFD2434000E31934F43D5AC0A8BC676ECFD243400602AE75F33D5AC078F01307D0D243400619B787F33D5AC08456163BD0D243404822EAF4F23D5AC07DDB5DB1D0D243407847C66AF33D5AC0CA726D03D2D24340893CEE00F43D5AC042052C5ED1D243409BD5F14EF43D5AC08FE4F21FD2D24340F9C0E9B8F53D5AC07D0970D5D0D24340ACB07499F53D5AC00707205AD0D24340236B0DA5F63D5AC078AE940ACFD2434058C3EA34F73D5AC0420B64D1CFD243404C8BFA24F73D5AC072BD12EDCFD2434075C2F0B6F73D5AC066998FB5D0D24340400B53A5F73D5AC0E94999D4D0D24340698A00A7F73D5AC00C4E8E4CD1D24340C30078FAF73D5AC08F2CAA8FD1D24340BD129216F83D5AC0D6C4025FD1D24340B73BB544F83D5AC071E5EC9DD1D2434028AFDF5DF83D5AC0358584DED1D24340B724AC32F83D5AC0B863A021D2D243408DEA1967F83D5AC0FFE153A5D2D2434081F7448DF83D5AC05EA2D524D3D24340756094FBF83D5AC0AC110BC6D2D24340
+      bbox:
+      - -104.9683906
+      - 39.6468431
+      - -104.9679539
+      - 39.6470686
+    metadata:
+      nrhp:
+        ref: '99001143'
+        name: Owen Estate
+        resourceType: building
+        address: 3901 S. Gilpin St.
+        city: Cherry Hills Village
+        county: Arapahoe
+        state: COLORADO
+        certDate: 1999-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.96813570499995
+        - 39.647077351000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001143.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001143.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001143
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e1b96ca2-d80d-48e5-b99e-ec88a3972e8e
+          version: 2
+          score: 31.9
+          distM: 8.1
+          areaM2: 419.4
+          height: 4.854509353637695
+          name: null
+          sources: &id058
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id059
+          - dist 8.1m
+          centroid: &id060
+          - -104.9681984
+          - 39.6469541
+        topCandidates:
+        - gers: e1b96ca2-d80d-48e5-b99e-ec88a3972e8e
+          version: 2
+          score: 31.9
+          distM: 8.1
+          areaM2: 419.4
+          height: 4.854509353637695
+          name: null
+          sources: *id058
+          evidence: *id059
+          centroid: *id060
+        - gers: 0505eebc-8b84-4f75-a540-3635d4442859
+          version: 1
+          score: 18.5
+          distM: 21.5
+          areaM2: 17.0
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -104.9678785
+          - 39.6469673
+        - gers: b90850c9-386d-4805-af7b-a925691dae5e
+          version: 1
+          score: 5.9
+          distM: 34.1
+          areaM2: 61.1
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.9679107
+          - 39.6473812
+        - gers: 3110be60-9166-454d-b368-cb2e1d1f3544
+          version: 1
+          score: 0
+          distM: 296.7
+          areaM2: 1485.6
+          height: 6.4
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -104.9673155
+          - 39.6442133
+        - gers: 400bec69-228b-4064-afdb-9a9ff02df2e5
+          version: 1
+          score: 0
+          distM: 297.7
+          areaM2: 20.8
+          height: null
+          name: null
+          sources:
+          - Esri Community Maps
+          evidence: []
+          centroid:
+          - -104.9656989
+          - 39.645127
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: V-shaped Tudor wings with complex intersecting gables simplified to rectangle; half-timber gable
+          absent, dormers/chimneys token
+        judgeRounds: 1

@@ -1,0 +1,3037 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Gunnison
+countySlug: gunnison
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -107.498279
+- 38.310592
+- -106.38664
+- 39.082739
+counts:
+  entries: 21
+  finished: 1
+  held: 13
+  queued: 0
+  unmatched: 7
+  publishableRefs: 1
+models:
+  cbe88797-f026-475f-9b5f-2526b8bfd2df:
+    gersId: cbe88797-f026-475f-9b5f-2526b8bfd2df
+    nrhpRefs:
+    - 00001195
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: cbe88797-f026-475f-9b5f-2526b8bfd2df
+      version: 3
+    footprintProblem: none
+    modelFile: 00001195/candidate.gltf
+    modelPath: models/colorado/gunnison/00001195/candidate.gltf
+    bytes: 94636
+    sha256: a01bf585e32b27f458d9908e706075358cd422bc60c3ff5e4f1ca33ba9c14c26
+    web:
+    - ref: 00001195
+      name: Rimrock School
+      city: Sapinero
+      county: Gunnison
+      address: Cty. Rd. 24
+      lon: -107.485235
+      lat: 38.389189
+      gers: cbe88797-f026-475f-9b5f-2526b8bfd2df
+      eave: 3.6
+      total: 7.1
+    anchor:
+      lon: -107.485235
+      lat: 38.389189
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000bdab1e300fdf5ac04704e3e0d2314340bdab1e300fdf5ac03df20703cf314340354415fe0cdf5ac03df20703cf314340354415fe0cdf5ac04704e3e0d2314340bdab1e300fdf5ac04704e3e0d2314340
+      bbox:
+      - -107.485302
+      - 38.38913
+      - -107.485168
+      - 38.389248
+    metadata:
+      nrhp:
+        ref: 00001195
+        name: Rimrock School
+        resourceType: building
+        address: Cty. Rd. 24
+        city: Sapinero
+        county: Gunnison
+        state: COLORADO
+        certDate: 2000-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -107.48527850399995
+        - 38.38923036700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001195.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001195.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001195
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cbe88797-f026-475f-9b5f-2526b8bfd2df
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 153.4
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -107.485235
+          - 38.389189
+        topCandidates:
+        - gers: cbe88797-f026-475f-9b5f-2526b8bfd2df
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 153.4
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: inset southeast entry porch barely reads and chimney oversized vs photo
+        judgeRounds: 1
+  ad055cfe-afed-42d8-95f2-1135e21312cb:
+    gersId: ad055cfe-afed-42d8-95f2-1135e21312cb
+    nrhpRefs:
+    - '01000444'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '01000444'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: ad055cfe-afed-42d8-95f2-1135e21312cb
+      version: 2
+    footprintProblem: too-big
+    modelFile: 01000444/candidate.gltf
+    modelPath: models/colorado/gunnison/01000444/candidate.gltf
+    bytes: 167680
+    sha256: cbdd3167ed88c42bf1163ec0653ea73e8287cec72dcc65bc810e55920d54d9b6
+    web:
+    - ref: '01000444'
+      name: Crested Butte Denver and Rio Grande Railroad Depot
+      city: Crested Butte
+      county: Gunnison
+      address: 716 Elk Ave.
+      lon: -106.97856158125
+      lat: 38.86945533125
+      gers: ad055cfe-afed-42d8-95f2-1135e21312cb
+      eave: 4.1
+      total: 8.0
+    anchor:
+      lon: -106.97856158125
+      lat: 38.86945533125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000110000003d6766c19fbe5ac0ef377fb8506f4340a7cccd37a2be5ac06cb587bd506f4340306bbd3aa2be5ac09de96f534d6f4340b3637ec9a1be5ac0082a99524d6f43405a6034d0a1be5ac02abd80a8456f43408a743fa7a0be5ac06b7efca5456f434060f591a5a0be5ac06aa6d656476f4340c0e95dbc9fbe5ac0ac675254476f4340966ab0ba9fbe5ac04c87f315496f434001d64fa4a0be5ac00ac67718496f43403776e4a3a0be5ac02eca6c90496f4340787c7bd7a0be5ac0c3894391496f4340e3bca4d6a0be5ac05d34643c4a6f4340c0b8af5ea0be5ac0c8748d3b4a6f4340c0b8af5ea0be5ac015ca1d914a6f43408544dac69fbe5ac0810a47904a6f43403d6766c19fbe5ac0ef377fb8506f4340
+      bbox:
+      - -106.9786517
+      - 38.869313
+      - -106.9784991
+      - 38.8696515
+    metadata:
+      nrhp:
+        ref: '01000444'
+        name: Crested Butte Denver and Rio Grande Railroad Depot
+        resourceType: building
+        address: 716 Elk Ave.
+        city: Crested Butte
+        county: Gunnison
+        state: COLORADO
+        certDate: 2001-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.97867125399995
+        - 38.86970181800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000444.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000444.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000444
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ad055cfe-afed-42d8-95f2-1135e21312cb
+          version: 2
+          score: 34.1
+          distM: 5.9
+          areaM2: 380.7
+          height: 3.0670576095581055
+          name: The Depot
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 5.9m
+          centroid: &id006
+          - -106.9785729
+          - 38.8695025
+        topCandidates:
+        - gers: ad055cfe-afed-42d8-95f2-1135e21312cb
+          version: 2
+          score: 34.1
+          distM: 5.9
+          areaM2: 380.7
+          height: 3.0670576095581055
+          name: The Depot
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 5ee21509-e2f5-4f7a-8cc3-adfa33ca2297
+          version: 2
+          score: 15.3
+          distM: 24.7
+          areaM2: 143.4
+          height: 3.5914156436920166
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.7m
+          centroid:
+          - -106.9787258
+          - 38.8699837
+        - gers: dcd7361f-b324-427b-ad35-63a9a821ace4
+          version: 1
+          score: 14.5
+          distM: 234.7
+          areaM2: 710.1
+          height: null
+          name: Crested Butte Center for the Arts
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Crested Butte Center for the Arts'
+          centroid:
+          - -106.9801101
+          - 38.867735
+        - gers: 4dd17c95-c0bc-4c1d-9df5-b6b551430ea7
+          version: 2
+          score: 14.5
+          distM: 25.5
+          areaM2: 136.4
+          height: 4.440413951873779
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9785551
+          - 38.8699866
+        - gers: fd6cc069-66b3-4adf-9020-ac47bfab77db
+          version: 1
+          score: 9.9
+          distM: 30.1
+          areaM2: 130.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.9789083
+          - 38.8700021
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.5
+        - 1.5
+        - 3.0
+        - 3.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: four sunburst-pediment cross gables and flared siding collapsed into long plain gable; footprint
+          covers depot complex
+        judgeRounds: 1
+  unmatched-01000738:
+    gersId: null
+    nrhpRefs:
+    - 01000738
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000738
+      name: Town of Crested Butte (Boundary Increase and Boundary Decrease)
+      city: Crested Butte
+      county: Gunnison
+      address: Roughly bounded by Gothic Ave., 6th St., White Rock Ave., and First St.
+      lon: -106.98612949299996
+      lat: 38.86949581300007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01000738
+        name: Town of Crested Butte (Boundary Increase and Boundary Decrease)
+        resourceType: district
+        address: Roughly bounded by Gothic Ave., 6th St., White Rock Ave., and First St.
+        city: Crested Butte
+        county: Gunnison
+        state: COLORADO
+        certDate: 2002-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.98612949299996
+        - 38.86949581300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000738.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000738.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000738
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 1ab6084a-86b4-49ec-9aec-a6345083f3db
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 191.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -106.9861045
+          - 38.8695581
+        - gers: 375bd68e-d506-4b90-84cb-4709a2b7f67c
+          version: 2
+          score: 37.8
+          distM: 2.2
+          areaM2: 224.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.2m
+          centroid:
+          - -106.9862011
+          - 38.8695218
+        - gers: 5deaa66b-b6ae-4d7c-b48d-28cf7cda39f9
+          version: 2
+          score: 35.2
+          distM: 4.8
+          areaM2: 290.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.8m
+          centroid:
+          - -106.9860142
+          - 38.8695057
+        - gers: 75f78b71-56ba-487a-9e4c-f79c43009b23
+          version: 1
+          score: 30.2
+          distM: 9.8
+          areaM2: 762.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.8m
+          centroid:
+          - -106.9863715
+          - 38.8695045
+        - gers: 154ddaa7-5ea6-477a-a084-e4516af674ce
+          version: 1
+          score: 13.5
+          distM: 26.5
+          areaM2: 246.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.9861524
+          - 38.8692126
+      review: null
+  unmatched-02001151:
+    gersId: null
+    nrhpRefs:
+    - '02001151'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001151'
+      name: Gunnison River Bridge II
+      city: Gunnison
+      county: Gunnison
+      address: US-50 Service Rd. at milepost 155.59
+      lon: -106.94913450199999
+      lat: 38.533957325000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001151'
+        name: Gunnison River Bridge II
+        resourceType: structure
+        address: US-50 Service Rd. at milepost 155.59
+        city: Gunnison
+        county: Gunnison
+        state: COLORADO
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.94913450199999
+        - 38.533957325000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001151.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001151.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001151
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 5a75b0b4-db4c-4c07-ac36-60551dba8ccc
+          version: 4
+          score: 5.0
+          distM: 35.0
+          areaM2: 306.6
+          height: 4.4395341873168945
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9495806
+          - 38.5341505
+        - gers: 6351ee9e-71c9-4c20-a225-9473f9991ea6
+          version: 4
+          score: 0
+          distM: 264.6
+          areaM2: 180.6
+          height: 3.4019646644592285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9513681
+          - 38.532234
+        - gers: d61fb884-1428-4bab-ad12-c2911785306b
+          version: 2
+          score: 0
+          distM: 205.0
+          areaM2: 250.4
+          height: 2.8490724563598633
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.950756
+          - 38.532482
+        - gers: 7a40bdd4-28c0-4a14-8345-a5b5df961018
+          version: 4
+          score: 0
+          distM: 192.0
+          areaM2: 43.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9499749
+          - 38.532313
+        - gers: 48c609d7-f31b-4650-b588-7c3fea67051b
+          version: 4
+          score: 0
+          distM: 293.9
+          areaM2: 356.7
+          height: 3.2326130867004395
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9494005
+          - 38.5367238
+      review: null
+  unmatched-02001152:
+    gersId: null
+    nrhpRefs:
+    - '02001152'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001152'
+      name: Gunnison River Bridge I
+      city: Gunnison
+      county: Gunnison
+      address: US 50 Service Rd. at milepost 155.41
+      lon: -106.95231727999999
+      lat: 38.53286799800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001152'
+        name: Gunnison River Bridge I
+        resourceType: structure
+        address: US 50 Service Rd. at milepost 155.41
+        city: Gunnison
+        county: Gunnison
+        state: COLORADO
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.95231727999999
+        - 38.53286799800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001152.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001152.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001152
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: e35ec677-4ef3-4d46-b7af-54764b7c6349
+          version: 4
+          score: 0
+          distM: 277.5
+          areaM2: 139.7
+          height: 3.9417102336883545
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9545754
+          - 38.5310111
+        - gers: 992aa96c-671d-4349-91c4-08be9b47d067
+          version: 4
+          score: 0
+          distM: 283.4
+          areaM2: 116.5
+          height: 7.2424798011779785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.954332
+          - 38.5307737
+        - gers: 34899145-82ba-4423-970f-d052e2332384
+          version: 4
+          score: 0
+          distM: 247.6
+          areaM2: 132.4
+          height: 3.7564828395843506
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9538967
+          - 38.5309185
+        - gers: 96d38787-75a9-4560-8191-f13710dd3433
+          version: 2
+          score: 0
+          distM: 137.3
+          areaM2: 198.8
+          height: 4.2214250564575195
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9521023
+          - 38.5315637
+        - gers: 49cac2fc-5df4-4b3c-8c18-98692a6d6e94
+          version: 2
+          score: 0
+          distM: 146.8
+          areaM2: 146.0
+          height: 2.7772889137268066
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.9525881
+          - 38.5314882
+      review: null
+  02514f37-74f6-4c28-9def-6a0e40e61dbe:
+    gersId: 02514f37-74f6-4c28-9def-6a0e40e61dbe
+    nrhpRefs:
+    - '04001425'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '04001425'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 02514f37-74f6-4c28-9def-6a0e40e61dbe
+      version: 1
+    footprintProblem: none
+    modelFile: 04001425/candidate.gltf
+    modelPath: models/colorado/gunnison/04001425/candidate.gltf
+    bytes: 191931
+    sha256: 784f9000917b5f5e9a7d6e1faad735e204216916674bbbb78e2db96f1d094b8a
+    web:
+    - ref: '04001425'
+      name: Vienna Bakery--Johnson Restaurant
+      city: Gunnison
+      county: Gunnison
+      address: 122-124 N. Main St.
+      lon: -106.926664125
+      lat: 38.54487565
+      gers: 02514f37-74f6-4c28-9def-6a0e40e61dbe
+      eave: 6.8
+      total: 7.5
+    anchor:
+      lon: -106.926664125
+      lat: 38.54487565
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d316d7f84cbb5ac0aac596d4bf454340901bd9f04fbb5ac08046e9d2bf4543406cb823f74fbb5ac0a5564e31bd45434091555bfb4cbb5ac034e32318bd454340d316d7f84cbb5ac0aac596d4bf454340
+      bbox:
+      - -106.9267557
+      - 38.5448332
+      - -106.926573
+      - 38.5449167
+    metadata:
+      nrhp:
+        ref: '04001425'
+        name: Vienna Bakery--Johnson Restaurant
+        resourceType: building
+        address: 122-124 N. Main St.
+        city: Gunnison
+        county: Gunnison
+        state: COLORADO
+        certDate: 2005-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.92668816699995
+        - 38.54489005900007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001425.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001425.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001425
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 02514f37-74f6-4c28-9def-6a0e40e61dbe
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 144.0
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -106.9266635
+          - 38.5448756
+        topCandidates:
+        - gers: 02514f37-74f6-4c28-9def-6a0e40e61dbe
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 144.0
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: c568f8eb-acb6-4890-843e-fba9f0acb4de
+          version: 1
+          score: 37.1
+          distM: 2.9
+          areaM2: 207.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.9m
+          centroid:
+          - -106.9266023
+          - 38.5449519
+        - gers: ecc14e48-d9b3-4ca5-9f00-0b6112fae185
+          version: 1
+          score: 33.9
+          distM: 6.1
+          areaM2: 147.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.1m
+          centroid:
+          - -106.92662
+          - 38.5448061
+        - gers: 7be184bc-4cf5-41da-82d6-db5710d88320
+          version: 1
+          score: 29.2
+          distM: 10.8
+          areaM2: 173.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.8m
+          centroid:
+          - -106.9265853
+          - 38.5450216
+        - gers: 2361aa5a-18a6-4148-b36f-58587258d478
+          version: 1
+          score: 27.5
+          distM: 12.5
+          areaM2: 204.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.5m
+          centroid:
+          - -106.926606
+          - 38.5447419
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.5
+        - 2.0
+        - 2.5
+        - 4.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: false front with bracketed cornice and post-supported awning rendered with sloped roof and arched
+          windows
+        judgeRounds: 1
+  unmatched-16000667:
+    gersId: null
+    nrhpRefs:
+    - '16000667'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000667'
+      name: Johnson Stage Station
+      city: Powderhorn
+      county: Gunnison
+      address: 2.2 mi. S. of the jct. of Cty. Rd. 64 & US 149
+      lon: -107.2233976378819
+      lat: 38.320592127660376
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000667'
+        name: Johnson Stage Station
+        resourceType: district
+        address: 2.2 mi. S. of the jct. of Cty. Rd. 64 & US 149
+        city: Powderhorn
+        county: Gunnison
+        state: COLORADO
+        certDate: 2017-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -107.2233976378819
+        - 38.320592127660376
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000667.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000667.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000667
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  33fe13f4-f125-4469-b197-b22a989084dd:
+    gersId: 33fe13f4-f125-4469-b197-b22a989084dd
+    nrhpRefs:
+    - '16000783'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '16000783'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 33fe13f4-f125-4469-b197-b22a989084dd
+      version: 1
+    footprintProblem: none
+    modelFile: 16000783/candidate.gltf
+    modelPath: models/colorado/gunnison/16000783/candidate.gltf
+    bytes: 52941
+    sha256: b72e59577d8d61a7180276cea670e8388e0e4b1b100777a75bb4f4bb668dcf46
+    web:
+    - ref: '16000783'
+      name: Marble Jailhouse
+      city: Marble
+      county: Gunnison
+      address: 209 E. State St.
+      lon: -107.18491374999999
+      lat: 39.071392525
+      gers: 33fe13f4-f125-4469-b197-b22a989084dd
+      eave: 3.6
+      total: 5.5
+    anchor:
+      lon: -107.18491374999999
+      lat: 39.071392525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a5ec3e11d5cb5ac06a91a3ef2489434015a2e826d6cb5ac0a64d30f724894340b07db72fd6cb5ac0951cc1d72189434040c80d1ad5cb5ac0ef1f0bd121894340a5ec3e11d5cb5ac06a91a3ef24894340
+      bbox:
+      - -107.1849479
+      - 39.0713445
+      - -107.1848796
+      - 39.0714406
+    metadata:
+      nrhp:
+        ref: '16000783'
+        name: Marble Jailhouse
+        resourceType: building
+        address: 209 E. State St.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 2016-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.18502628899995
+        - 39.07124119700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000783.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000783.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000783
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 33fe13f4-f125-4469-b197-b22a989084dd
+          version: 1
+          score: 51.6
+          distM: 13.4
+          areaM2: 60.6
+          height: null
+          name: Marble Jailhouse
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 13.4m
+          - name-sim 1.00 'Marble Jailhouse'
+          centroid: &id012
+          - -107.1849138
+          - 39.0713925
+        topCandidates:
+        - gers: 33fe13f4-f125-4469-b197-b22a989084dd
+          version: 1
+          score: 51.6
+          distM: 13.4
+          areaM2: 60.6
+          height: null
+          name: Marble Jailhouse
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 066b0a2e-07f0-47c3-80ff-ad6e291cdf7e
+          version: 1
+          score: 34.4
+          distM: 5.6
+          areaM2: 85.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.6m
+          centroid:
+          - -107.1851684
+          - 39.0712406
+        - gers: 61673ff2-4779-4976-abe9-787ab53d06ec
+          version: 2
+          score: 1.8
+          distM: 38.2
+          areaM2: 321.0
+          height: 4.504069805145264
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.1848062
+          - 39.0708555
+        - gers: 383660d2-9003-4ad4-97b3-d5c1fe13ef18
+          version: 1
+          score: 0
+          distM: 293.8
+          areaM2: 116.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1835819
+          - 39.0736914
+        - gers: 281c2678-389b-414d-aea9-d0c6dae5dd9b
+          version: 2
+          score: 0
+          distM: 258.8
+          areaM2: 80.3
+          height: 2.8415796756744385
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.184671
+          - 39.073602
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 2.0
+        - 2.0
+        - 4.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: frame drop-siding jailhouse given stone palette, spurious chimney and invented rear openings
+        judgeRounds: 1
+  unmatched-74002279:
+    gersId: null
+    nrhpRefs:
+    - '74002279'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74002279'
+      name: Town of Crested Butte
+      city: Crested Butte
+      county: Gunnison
+      address: Roughly bounded by Maroon Ave., Eighth St., White Rock Ave., and First St.
+      lon: -106.97816204358065
+      lat: 38.87009436036857
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74002279'
+        name: Town of Crested Butte
+        resourceType: district
+        address: Roughly bounded by Maroon Ave., Eighth St., White Rock Ave., and First St.
+        city: Crested Butte
+        county: Gunnison
+        state: COLORADO
+        certDate: 1974-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 21
+        point:
+        - -106.97816204358065
+        - 38.87009436036857
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74002279.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74002279.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74002279
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 510d83f7-0cec-4fae-a64e-0e3187137e2f
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 225.8
+          height: 3.259226083755493
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.9781923
+          - 38.8700347
+        - gers: 769cdd46-0f86-4e44-9026-a62d0e838969
+          version: 1
+          score: 63.3
+          distM: 6.7
+          areaM2: 48.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.7m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.9780515
+          - 38.8701411
+        - gers: f79e228d-b2a3-43da-be30-5d15e4b2f3cd
+          version: 1
+          score: 60.2
+          distM: 9.8
+          areaM2: 123.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.8m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.9780177
+          - 38.8699627
+        - gers: ca0b3e26-51ec-4425-8ecf-32c9148e17df
+          version: 1
+          score: 55.5
+          distM: 14.5
+          areaM2: 69.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.5m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.9783778
+          - 38.870128
+        - gers: 4a2b9bae-1b64-47b6-82c5-f07853919697
+          version: 1
+          score: 52.9
+          distM: 17.1
+          areaM2: 16.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.1m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.9782168
+          - 38.8702673
+      review: null
+  unmatched-79000610:
+    gersId: null
+    nrhpRefs:
+    - '79000610'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79000610'
+      name: Marble Mill Site
+      city: Marble
+      county: Gunnison
+      address: Park and W. 3rd Sts.
+      lon: -107.19264943438154
+      lat: 39.069142898504246
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79000610'
+        name: Marble Mill Site
+        resourceType: site
+        address: Park and W. 3rd Sts.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1979-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -107.19264943438154
+        - 39.069142898504246
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000610.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000610.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000610
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 6234c1d5-3d1e-4778-a18f-e7ee4136fd02
+          version: 1
+          score: 34.8
+          distM: 257.9
+          areaM2: 110.6
+          height: null
+          name: Marble General Store
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.60
+          - name-sim 0.67 'Marble General Store'
+          centroid:
+          - -107.1954643
+          - 39.0700698
+        - gers: a929e9f1-bc79-4d6b-aecc-a616792cb6b3
+          version: 1
+          score: 30
+          distM: 44.3
+          areaM2: 34.8
+          height: null
+          name: Vault Building
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -107.1921008
+          - 39.0690851
+        - gers: b2162fa0-16a6-494c-a042-d0415e62732c
+          version: 4
+          score: 30.0
+          distM: 125.1
+          areaM2: 58.3
+          height: 6.431455612182617
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -107.1912034
+          - 39.0694574
+        - gers: 1ebd0970-ed79-42de-b7c8-0daf7918594c
+          version: 4
+          score: 30.0
+          distM: 239.7
+          areaM2: 34.4
+          height: 3.836498260498047
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -107.1899511
+          - 39.0697638
+        - gers: 13469f0b-3efd-49cf-8259-773379705424
+          version: 1
+          score: 17.2
+          distM: 278.5
+          areaM2: 170.5
+          height: null
+          name: Marble Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.69 'Marble Museum'
+          centroid:
+          - -107.192547
+          - 39.0716921
+      review: null
+  unmatched-80004632:
+    gersId: null
+    nrhpRefs:
+    - '80004632'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004632'
+      name: Alpine Tunnel Historic District
+      city: Pitkin
+      county: Gunnison
+      address: Along the Denver, South Park and Pacific RR tracks from Quartz to Hancock
+      lon: -106.39963973676147
+      lat: 38.63656651724202
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80004632'
+        name: Alpine Tunnel Historic District
+        resourceType: district
+        address: Along the Denver, South Park and Pacific RR tracks from Quartz to Hancock
+        city: Pitkin
+        county: Gunnison
+        state: COLORADO
+        certDate: 1996-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.39963973676147
+        - 38.63656651724202
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004632.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004632.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004632
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  9dc8e0d4-350b-4445-ab5a-7cb5cd9a42a8:
+    gersId: 9dc8e0d4-350b-4445-ab5a-7cb5cd9a42a8
+    nrhpRefs:
+    - '84000853'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000853'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 9dc8e0d4-350b-4445-ab5a-7cb5cd9a42a8
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 84000853/candidate.gltf
+    modelPath: models/colorado/gunnison/84000853/candidate.gltf
+    bytes: 193779
+    sha256: 6a9a3b3dcead072008d5bda688eb91099df6daa24c091313bf97d95bbb12a380
+    web:
+    - ref: '84000853'
+      name: Fisher-Zugelder House and Smith Cottage
+      city: Gunnison
+      county: Gunnison
+      address: 601 N. Wisconsin St.
+      lon: -106.92879666249999
+      lat: 38.5501085
+      gers: 9dc8e0d4-350b-4445-ab5a-7cb5cd9a42a8
+      eave: 6.8
+      total: 8.8
+    anchor:
+      lon: -106.92879666249999
+      lat: 38.5501085
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000c6ede1dc70bb5ac0c8e5e4ea6c4643400103f7f271bb5ac0f26492ec6c4643408aa1e6f571bb5ac0bed3090d69464340c01369d171bb5ac02a14330c69464340c01369d171bb5ac04d32cdcf684643401f1f3efa70bb5ac024b31fce684643401f1f3efa70bb5ac095545c0b69464340852c66df70bb5ac00095850a69464340c6ede1dc70bb5ac0c8e5e4ea6c464340
+      bbox:
+      - -106.9288306
+      - 38.5500734
+      - -106.9287636
+      - 38.5501991
+    metadata:
+      nrhp:
+        ref: '84000853'
+        name: Fisher-Zugelder House and Smith Cottage
+        resourceType: building
+        address: 601 N. Wisconsin St.
+        city: Gunnison
+        county: Gunnison
+        state: COLORADO
+        certDate: 1984-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.92874037999997
+        - 38.54998363300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000853.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000853.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000853
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9dc8e0d4-350b-4445-ab5a-7cb5cd9a42a8
+          version: 1
+          score: 29.7
+          distM: 10.3
+          areaM2: 79.5
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - dist 10.3m
+          centroid: &id015
+          - -106.928797
+          - 38.550137
+        topCandidates:
+        - gers: 9dc8e0d4-350b-4445-ab5a-7cb5cd9a42a8
+          version: 1
+          score: 29.7
+          distM: 10.3
+          areaM2: 79.5
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: d3a74d8d-158b-4436-ae1b-2a4ae6b71c53
+          version: 1
+          score: 25.0
+          distM: 15.0
+          areaM2: 149.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.0m
+          centroid:
+          - -106.9285268
+          - 38.5501252
+        - gers: a0136a23-c0f4-4aad-afa9-d231ad412f5b
+          version: 4
+          score: 19.0
+          distM: 21.0
+          areaM2: 121.2
+          height: 2.612666368484497
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.0m
+          centroid:
+          - -106.9287866
+          - 38.5497393
+        - gers: fcfd90bc-ea1c-4e59-bc2d-dec4fd6257f0
+          version: 4
+          score: 17.8
+          distM: 22.2
+          areaM2: 115.9
+          height: 2.595776319503784
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -106.9286354
+          - 38.549745
+        - gers: 4640f2c9-653a-4f33-b533-dc8260900429
+          version: 4
+          score: 17.7
+          distM: 22.3
+          areaM2: 59.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.3m
+          centroid:
+          - -106.9289555
+          - 38.5501682
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: L-plan two-part stone house with porch and Smith Cottage collapsed into single two-story block
+        judgeRounds: 1
+  4004deb1-cf91-45fc-a888-45f9d787fdff:
+    gersId: 4004deb1-cf91-45fc-a888-45f9d787fdff
+    nrhpRefs:
+    - '84000857'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000857'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 4004deb1-cf91-45fc-a888-45f9d787fdff
+      version: 1
+    footprintProblem: none
+    modelFile: 84000857/candidate.gltf
+    modelPath: models/colorado/gunnison/84000857/candidate.gltf
+    bytes: 216071
+    sha256: de28d6da0495533643665f8298fe4033a07096a9708c258a443c2490a33998b9
+    web:
+    - ref: '84000857'
+      name: Webster Building
+      city: Gunnison
+      county: Gunnison
+      address: 229 N. Main St.
+      lon: -106.9273396
+      lat: 38.545915083333334
+      gers: 4004deb1-cf91-45fc-a888-45f9d787fdff
+      eave: 9.9
+      total: 14.1
+    anchor:
+      lon: -106.9273396
+      lat: 38.545915083333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000fc81bc6859bb5ac0238d6555df45434069e8fa9955bb5ac0e1cbe957df454340220b879455bb5ac0a41d92b5e1454340b30ea2105cbb5ac0c89750c1e145434089d40f455cbb5ac01591bccee1454340f51439445cbb5ac0644ee152df454340fc81bc6859bb5ac0238d6555df454340
+      bbox:
+      - -106.9275067
+      - 38.5458778
+      - -106.9270984
+      - 38.5459536
+    metadata:
+      nrhp:
+        ref: '84000857'
+        name: Webster Building
+        resourceType: building
+        address: 229 N. Main St.
+        city: Gunnison
+        county: Gunnison
+        state: COLORADO
+        certDate: 1984-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.92719702799997
+        - 38.545899948000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000857.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000857.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000857
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4004deb1-cf91-45fc-a888-45f9d787fdff
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 288.8
+          height: null
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -106.9273038
+          - 38.5459148
+        topCandidates:
+        - gers: 4004deb1-cf91-45fc-a888-45f9d787fdff
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 288.8
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 7cd39b14-4cd7-473f-9cb4-586c62a1451b
+          version: 2
+          score: 37.6
+          distM: 2.4
+          areaM2: 420.9
+          height: null
+          name: BMO
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.4m
+          centroid:
+          - -106.9272095
+          - 38.54578
+        - gers: 0424e097-07d4-44a0-8a02-619effdc5fc5
+          version: 1
+          score: 34.3
+          distM: 5.7
+          areaM2: 225.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 5.7m
+          centroid:
+          - -106.9272961
+          - 38.5459807
+        - gers: defdac7f-3310-451b-84fb-8aaea689bb91
+          version: 1
+          score: 27.8
+          distM: 12.2
+          areaM2: 547.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.2m
+          centroid:
+          - -106.927284
+          - 38.5460827
+        - gers: 514052d6-ce80-462e-8d2a-b02e8487804e
+          version: 2
+          score: 11.8
+          distM: 28.2
+          areaM2: 191.9
+          height: null
+          name: Pawsitively Native
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.9272423
+          - 38.5461884
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.0
+        - 2.5
+        - 3.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: flat roof rendered as massive dark parapet mass; bracketed cornice, signage and red brick missing
+        judgeRounds: 1
+  ddf6b345-ca10-42de-a9df-38acb5876dba:
+    gersId: ddf6b345-ca10-42de-a9df-38acb5876dba
+    nrhpRefs:
+    - '85001493'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001493'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: ddf6b345-ca10-42de-a9df-38acb5876dba
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: 85001493/candidate.gltf
+    modelPath: models/colorado/gunnison/85001493/candidate.gltf
+    bytes: 121597
+    sha256: c0c94cfcf4e4fd90d10c3597677b92f14d23a64c67cd63385686968cea7e2064
+    web:
+    - ref: '85001493'
+      name: Crystal Mill
+      city: Crystal
+      county: Gunnison
+      address: Cty. Rd. 3, 7 mi. SE of Marble
+      lon: -107.10443115000001
+      lat: 39.058960275000004
+      gers: ddf6b345-ca10-42de-a9df-38acb5876dba
+      eave: 9.9
+      total: 14.1
+    anchor:
+      lon: -107.10443115000001
+      lat: 39.058960275000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004dc92885afc65ac0054713398e87434094ba0963b0c65ac0c4e7f3f68c874340362ed27aaec65ac0903cc6cb89874340ef3cf19cadc65ac0665bbc0e8b8743404dc92885afc65ac0054713398e874340
+      bbox:
+      - -107.1045158
+      - 39.0588927
+      - -107.1043465
+      - 39.0590278
+    metadata:
+      nrhp:
+        ref: '85001493'
+        name: Crystal Mill
+        resourceType: building
+        address: Cty. Rd. 3, 7 mi. SE of Marble
+        city: Crystal
+        county: Gunnison
+        state: COLORADO
+        certDate: 1985-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.10447170499998
+        - 39.05878785200008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001493.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001493.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001493
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ddf6b345-ca10-42de-a9df-38acb5876dba
+          version: 4
+          score: 26.8
+          distM: 13.2
+          areaM2: 92.1
+          height: 7.1068549156188965
+          name: null
+          sources: &id019
+          - Microsoft ML Buildings
+          evidence: &id020
+          - dist 13.2m
+          centroid: &id021
+          - -107.1044311
+          - 39.0589603
+        topCandidates:
+        - gers: ddf6b345-ca10-42de-a9df-38acb5876dba
+          version: 4
+          score: 26.8
+          distM: 13.2
+          areaM2: 92.1
+          height: 7.1068549156188965
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: d6d18834-4937-49c1-81d6-8159c8f4f898
+          version: 1
+          score: 0
+          distM: 209.7
+          areaM2: 77.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1021419
+          - 39.0594958
+        - gers: a92a128d-b8f2-4f86-a175-dd37376af13d
+          version: 1
+          score: 0
+          distM: 196.5
+          areaM2: 76.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.102338
+          - 39.0595419
+        - gers: 1a37cdbe-57bf-433a-bf76-97c9a7e50803
+          version: 1
+          score: 0
+          distM: 233.0
+          areaM2: 68.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.101822
+          - 39.0593864
+        - gers: 7816d543-cf61-427e-aedc-2d50823b3374
+          version: 1
+          score: 0
+          distM: 170.7
+          areaM2: 86.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1025136
+          - 39.0592422
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 1.5
+        - 3.0
+        - 3.0
+        mean: 2.3
+        verdict: HELD
+        largestDiscrepancy: log compressor house, gear house and penstock support over falls reduced to narrow three-story
+          house block
+        judgeRounds: 1
+  a42a13f3-ec46-4ee7-803c-42566b42637e:
+    gersId: a42a13f3-ec46-4ee7-803c-42566b42637e
+    nrhpRefs:
+    - '89000987'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000987'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: a42a13f3-ec46-4ee7-803c-42566b42637e
+      version: 1
+    footprintProblem: none
+    modelFile: 89000987/candidate.gltf
+    modelPath: models/colorado/gunnison/89000987/candidate.gltf
+    bytes: 91399
+    sha256: 94834919b82aa6b806864e7dfdf859ad0f44859a7ade3111210f73938a8d3b9d
+    web:
+    - ref: '89000987'
+      name: Parry, William D., House
+      city: Marble
+      county: Gunnison
+      address: 115 Main St.
+      lon: -107.188996
+      lat: 39.0720246
+      gers: a42a13f3-ec46-4ee7-803c-42566b42637e
+      eave: 3.6
+      total: 5.9
+    anchor:
+      lon: -107.188996
+      lat: 39.0720246
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001171732a19cc5ac025a71bcd368943408934e0e217cc5ac0c06be1c3368943408318e8da17cc5ac0c5da2967398943400b557b2219cc5ac02a166470398943401171732a19cc5ac025a71bcd36894340
+      bbox:
+      - -107.189036
+      - 39.0719838
+      - -107.188956
+      - 39.0720654
+    metadata:
+      nrhp:
+        ref: '89000987'
+        name: Parry, William D., House
+        resourceType: building
+        address: 115 Main St.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1989-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -107.18924051199997
+        - 39.07200299400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000987.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000987.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000987
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a42a13f3-ec46-4ee7-803c-42566b42637e
+          version: 1
+          score: 22.3
+          distM: 17.7
+          areaM2: 60.4
+          height: null
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - dist 17.7m
+          centroid: &id024
+          - -107.188996
+          - 39.0720246
+        topCandidates:
+        - gers: a42a13f3-ec46-4ee7-803c-42566b42637e
+          version: 1
+          score: 22.3
+          distM: 17.7
+          areaM2: 60.4
+          height: null
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 54a3b3fd-562a-48c2-98a1-a78b663b522f
+          version: 1
+          score: 3.0
+          distM: 37.0
+          areaM2: 157.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1889754
+          - 39.0716537
+        - gers: 6ff7df04-8ed8-41fe-a8ed-c436690c18a7
+          version: 1
+          score: 0
+          distM: 204.3
+          areaM2: 196.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1904385
+          - 39.0736858
+        - gers: 2dd44644-5925-4f35-b68e-e890d550d31e
+          version: 1
+          score: 0
+          distM: 189.8
+          areaM2: 35.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1896099
+          - 39.0737243
+        - gers: 02edd2be-04d1-4996-9353-8d69cd2c9280
+          version: 2
+          score: 0
+          distM: 192.8
+          areaM2: 112.4
+          height: 4.787013053894043
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.188476
+          - 39.0736995
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.0
+        - 2.0
+        - 3.5
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: full-width shed porch with pediment/balustrade absent; rectangular windows rendered arched
+        judgeRounds: 1
+  fceb5729-e382-4028-86d0-e3fcd1449880:
+    gersId: fceb5729-e382-4028-86d0-e3fcd1449880
+    nrhpRefs:
+    - '89000988'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000988'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: fceb5729-e382-4028-86d0-e3fcd1449880
+      version: 1
+    footprintProblem: none
+    modelFile: 89000988/candidate.gltf
+    modelPath: models/colorado/gunnison/89000988/candidate.gltf
+    bytes: 105490
+    sha256: d368a272d7d0dcc12be2cc5479e5c304ab10a86b39c748bc46c48895df9eb643
+    web:
+    - ref: '89000988'
+      name: Marble Town Hall
+      city: Marble
+      county: Gunnison
+      address: 407 Main St.
+      lon: -107.192319725
+      lat: 39.0720393
+      gers: fceb5729-e382-4028-86d0-e3fcd1449880
+      eave: 3.6
+      total: 6.0
+    anchor:
+      lon: -107.192319725
+      lat: 39.0720393
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f0294a534ecc5ac0d6fd63213a894340c57652ba4fcc5ac06b8f28fe3989434042c6489b4fcc5ac0028981093789434037d9ab344ecc5ac06df7bc2c37894340f0294a534ecc5ac0d6fd63213a894340
+      bbox:
+      - -107.1923662
+      - 39.0719921
+      - -107.1922733
+      - 39.0720865
+    metadata:
+      nrhp:
+        ref: '89000988'
+        name: Marble Town Hall
+        resourceType: building
+        address: 407 Main St.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1989-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.19247496299994
+        - 39.07194220400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000988.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000988.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000988
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fceb5729-e382-4028-86d0-e3fcd1449880
+          version: 1
+          score: 28.5
+          distM: 11.5
+          areaM2: 74.4
+          height: null
+          name: Crystal River Jeep Tours
+          sources: &id025
+          - OpenStreetMap
+          evidence: &id026
+          - dist 11.5m
+          centroid: &id027
+          - -107.1923197
+          - 39.0720393
+        topCandidates:
+        - gers: fceb5729-e382-4028-86d0-e3fcd1449880
+          version: 1
+          score: 28.5
+          distM: 11.5
+          areaM2: 74.4
+          height: null
+          name: Crystal River Jeep Tours
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: dd71c730-0829-440f-8ce1-2c1a398c93ce
+          version: 2
+          score: 20.5
+          distM: 33.0
+          areaM2: 439.6
+          height: 5.00405740737915
+          name: Marble Charter School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Marble Charter School'
+          centroid:
+          - -107.1929153
+          - 39.0716789
+        - gers: 13469f0b-3efd-49cf-8259-773379705424
+          version: 1
+          score: 17.1
+          distM: 22.9
+          areaM2: 170.5
+          height: null
+          name: Marble Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -107.192547
+          - 39.0716921
+        - gers: ecb812e1-4f27-478f-9363-d96a67910cf7
+          version: 1
+          score: 12.8
+          distM: 282.0
+          areaM2: 160.1
+          height: null
+          name: Marble Community Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.51 'Marble Community Church'
+          centroid:
+          - -107.1892227
+          - 39.0712644
+        - gers: cf1393b6-66e0-486d-b884-7dc65e0cb2c2
+          version: 1
+          score: 5.3
+          distM: 34.7
+          areaM2: 109.3
+          height: null
+          name: Marble Hideaway Cabin
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1929056
+          - 39.0721033
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 1.5
+        - 3.5
+        - 4.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: front gambrel roof rendered as hip and inset full-width porch absent
+        judgeRounds: 1
+  dd71c730-0829-440f-8ce1-2c1a398c93ce:
+    gersId: dd71c730-0829-440f-8ce1-2c1a398c93ce
+    nrhpRefs:
+    - '89000989'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000989'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: dd71c730-0829-440f-8ce1-2c1a398c93ce
+      version: 2
+    footprintProblem: none
+    modelFile: 89000989/candidate.gltf
+    modelPath: models/colorado/gunnison/89000989/candidate.gltf
+    bytes: 217562
+    sha256: ad534874fdff0394c8e6ed6b38ec4caa9ca148ee2d43a2392ee2f4c511c892ce
+    web:
+    - ref: '89000989'
+      name: Marble High School
+      city: Marble
+      county: Gunnison
+      address: 412 Main St.
+      lon: -107.19288648181818
+      lat: 39.07168588181818
+      gers: dd71c730-0829-440f-8ce1-2c1a398c93ce
+      eave: 6.8
+      total: 12.3
+    anchor:
+      lon: -107.19288648181818
+      lat: 39.07168588181818
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000170000006d7f1dee59cc5ac0e87981a32e89434072c3efa65bcc5ac000bc4f9f2e8943401fc594a35bcc5ac0023e89192b894340e42549215acc5ac0553ce41c2b89434019c6dd205acc5ac03238efa42a89434043a44ba459cc5ac0c6f7c5a52a894340aee474a359cc5ac0731310ee29894340261eabef57cc5ac05cd141f229894340f17d16f057cc5ac014f131b32a8943407a67599c56cc5ac067ef8cb62a8943400f27309d56cc5ac01f3d8f9b2b894340275591c055cc5ac049bc3c9d2b8943401c34aac255cc5ac05f6864462e8943409e6eea4d56cc5ac036e9b6442e89434069ce554e56cc5ac0e2a2a4d12e894340686f95cc56cc5ac04de3cdd02e89434033cf00cd56cc5ac05fd8f5662f8943404a253ca157cc5ac0355948652f89434080c5d0a057cc5ac04db5bbac2e8943409704036358cc5ac024360eab2e89434062646e6358cc5ac0e22cdb3d2f89434037df88ee59cc5ac08f2e803a2f8943406d7f1dee59cc5ac0e87981a32e894340
+      bbox:
+      - -107.193094
+      - 39.0715921
+      - -107.1927339
+      - 39.0717591
+    metadata:
+      nrhp:
+        ref: '89000989'
+        name: Marble High School
+        resourceType: building
+        address: 412 Main St.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1989-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -107.19269484499995
+        - 39.071577674000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000989.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000989.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000989
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: dd71c730-0829-440f-8ce1-2c1a398c93ce
+          version: 2
+          score: 51.2
+          distM: 8.1
+          areaM2: 439.6
+          height: 5.00405740737915
+          name: Marble Charter School
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - dist 8.1m
+          - name-sim 0.77 'Marble Charter School'
+          centroid: &id030
+          - -107.1929153
+          - 39.0716789
+        topCandidates:
+        - gers: dd71c730-0829-440f-8ce1-2c1a398c93ce
+          version: 2
+          score: 51.2
+          distM: 8.1
+          areaM2: 439.6
+          height: 5.00405740737915
+          name: Marble Charter School
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 13469f0b-3efd-49cf-8259-773379705424
+          version: 1
+          score: 44.1
+          distM: 8.8
+          areaM2: 170.5
+          height: null
+          name: Marble Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.8m
+          - name-sim 0.52 'Marble Museum'
+          centroid:
+          - -107.192547
+          - 39.0716921
+        - gers: cd3f898d-0f79-41b1-b9b6-bc321c906015
+          version: 1
+          score: 15.6
+          distM: 24.4
+          areaM2: 134.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.4m
+          centroid:
+          - -107.1927063
+          - 39.0713143
+        - gers: 6234c1d5-3d1e-4778-a18f-e7ee4136fd02
+          version: 1
+          score: 14.5
+          distM: 285.2
+          areaM2: 110.6
+          height: null
+          name: Marble General Store
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Marble General Store'
+          centroid:
+          - -107.1954643
+          - 39.0700698
+        - gers: cf1393b6-66e0-486d-b884-7dc65e0cb2c2
+          version: 1
+          score: 14.1
+          distM: 54.7
+          areaM2: 109.3
+          height: null
+          name: Marble Hideaway Cabin
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.56 'Marble Hideaway Cabin'
+          centroid:
+          - -107.1929056
+          - 39.0721033
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 3.5
+        - 4.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: U-plan, marble porch with elephantine piers and cupola bell tower barely read
+        judgeRounds: 1
+  ecb812e1-4f27-478f-9363-d96a67910cf7:
+    gersId: ecb812e1-4f27-478f-9363-d96a67910cf7
+    nrhpRefs:
+    - '89000990'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89000990'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: ecb812e1-4f27-478f-9363-d96a67910cf7
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 89000990/candidate.gltf
+    modelPath: models/colorado/gunnison/89000990/candidate.gltf
+    bytes: 66877
+    sha256: de5806dbf766491dbb4f0dd3b734ef184e1c6abf86ee15061bf1b8f76aa2a76e
+    web:
+    - ref: '89000990'
+      name: St. Paul's Church
+      city: Marble
+      county: Gunnison
+      address: 123 State St.
+      lon: -107.18922545
+      lat: 39.0712477375
+      gers: ecb812e1-4f27-478f-9363-d96a67910cf7
+      eave: 3.6
+      total: 7.8
+    anchor:
+      lon: -107.18922545
+      lat: 39.0712477375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000046afab6e1acc5ac03776e4a32089434032c280ca1dcc5ac04ee6c4c320894340033ee4d21dcc5ac07fb8509e1e894340d993c0e61ccc5ac0af3ced951e894340dfafb8ee1ccc5ac08c3e30911c8943409890c5ec1bcc5ac02703f6871c894340feb4f6e31bcc5ac0ea268cc11e894340816b38761acc5ac09d2d20b41e89434046afab6e1acc5ac03776e4a320894340
+      bbox:
+      - -107.1893203
+      - 39.0711832
+      - -107.1891133
+      - 39.0713124
+    metadata:
+      nrhp:
+        ref: '89000990'
+        name: St. Paul's Church
+        resourceType: building
+        address: 123 State St.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1989-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.18967474299996
+        - 39.071093854000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000990.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000990.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000990
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ecb812e1-4f27-478f-9363-d96a67910cf7
+          version: 1
+          score: 4.9
+          distM: 35.1
+          areaM2: 160.1
+          height: null
+          name: Marble Community Church
+          sources: &id031
+          - OpenStreetMap
+          evidence: &id032 []
+          centroid: &id033
+          - -107.1892227
+          - 39.0712644
+        topCandidates:
+        - gers: ecb812e1-4f27-478f-9363-d96a67910cf7
+          version: 1
+          score: 4.9
+          distM: 35.1
+          areaM2: 160.1
+          height: null
+          name: Marble Community Church
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 6ff7df04-8ed8-41fe-a8ed-c436690c18a7
+          version: 1
+          score: 0
+          distM: 287.1
+          areaM2: 196.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1904385
+          - 39.0736858
+        - gers: 2dd44644-5925-4f35-b68e-e890d550d31e
+          version: 1
+          score: 0
+          distM: 288.6
+          areaM2: 35.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1896099
+          - 39.0737243
+        - gers: 466b5d81-61e1-49a3-b09a-21b2cd3c1c64
+          version: 1
+          score: 0
+          distM: 239.3
+          areaM2: 63.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1878786
+          - 39.0727998
+        - gers: 9b78773f-eacf-4ae1-a2a4-0b2653379021
+          version: 2
+          score: 0
+          distM: 216.4
+          areaM2: 96.4
+          height: 2.7829430103302
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.1883901
+          - 39.0728353
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 1.5
+        - 4.0
+        - 2.5
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: front belfry tower absent (token cross only); weak 35.1m identity match
+        judgeRounds: 1
+  9b78773f-eacf-4ae1-a2a4-0b2653379021:
+    gersId: 9b78773f-eacf-4ae1-a2a4-0b2653379021
+    nrhpRefs:
+    - '96000355'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000355'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 9b78773f-eacf-4ae1-a2a4-0b2653379021
+      version: 2
+    footprintProblem: none
+    modelFile: 96000355/candidate.gltf
+    modelPath: models/colorado/gunnison/96000355/candidate.gltf
+    bytes: 108666
+    sha256: 239aaaa1f638c6a586d231fc2fd65534b72f8f053d60df63d9d4fb8b4990f69f
+    web:
+    - ref: '96000355'
+      name: Haxby House
+      city: Marble
+      county: Gunnison
+      address: 101 W. Silver
+      lon: -107.18839015
+      lat: 39.072835275
+      gers: 9b78773f-eacf-4ae1-a2a4-0b2653379021
+      eave: 6.8
+      total: 9.8
+    anchor:
+      lon: -107.18839015
+      lat: 39.072835275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b27966930dcc5ac0a593b60254894340da931ba00fcc5ac09a5bc6f2538943400a18b8970fcc5ac0e8ead85251894340e1fd028b0dcc5ac05f63f26151894340b27966930dcc5ac0a593b60254894340
+      bbox:
+      - -107.1884537
+      - 39.0727943
+      - -107.1883266
+      - 39.0728763
+    metadata:
+      nrhp:
+        ref: '96000355'
+        name: Haxby House
+        resourceType: building
+        address: 101 W. Silver
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1996-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -107.18845415399994
+        - 39.072738548000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000355.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000355.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000355
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9b78773f-eacf-4ae1-a2a4-0b2653379021
+          version: 2
+          score: 33.8
+          distM: 6.2
+          areaM2: 96.4
+          height: 2.7829430103302
+          name: null
+          sources: &id034
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id035
+          - dist 6.2m
+          centroid: &id036
+          - -107.1883901
+          - 39.0728353
+        topCandidates:
+        - gers: 9b78773f-eacf-4ae1-a2a4-0b2653379021
+          version: 2
+          score: 33.8
+          distM: 6.2
+          areaM2: 96.4
+          height: 2.7829430103302
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: 10406640-0196-4960-a61a-7ec297c8c37f
+          version: 4
+          score: 0
+          distM: 279.0
+          areaM2: 111.8
+          height: 4.139537811279297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.1853384
+          - 39.0735806
+        - gers: e2cda205-0ef6-4302-8cb3-b79d4a717f50
+          version: 4
+          score: 0
+          distM: 289.8
+          areaM2: 45.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.1853165
+          - 39.0737689
+        - gers: 78b21f28-f4a3-49fe-bdce-db0473bf825f
+          version: 4
+          score: 0
+          distM: 281.7
+          areaM2: 122.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.1863421
+          - 39.0747565
+        - gers: 6ff7df04-8ed8-41fe-a8ed-c436690c18a7
+          version: 1
+          score: 0
+          distM: 191.6
+          areaM2: 196.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1904385
+          - 39.0736858
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 2.0
+        - 4.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: one-and-half-story yellow clapboard house with offset gabled porch rendered as pale two-story
+          block without porch
+        judgeRounds: 1
+  89ff2b4f-2578-4372-9b8d-4061326f82e6:
+    gersId: 89ff2b4f-2578-4372-9b8d-4061326f82e6
+    nrhpRefs:
+    - '98000293'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98000293'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 89ff2b4f-2578-4372-9b8d-4061326f82e6
+      version: 4
+    footprintProblem: too-small
+    modelFile: 98000293/candidate.gltf
+    modelPath: models/colorado/gunnison/98000293/candidate.gltf
+    bytes: 81006
+    sha256: 61feafc1d7e3622c1df139145d205fc2dc91078be970637f842380860768d984
+    web:
+    - ref: '98000293'
+      name: Edgerton House
+      city: Gunnison
+      county: Gunnison
+      address: 514 W. Gunnison Ave.
+      lon: -106.9331291
+      lat: 38.542616775
+      gers: 89ff2b4f-2578-4372-9b8d-4061326f82e6
+      eave: 3.6
+      total: 6.5
+    anchor:
+      lon: -106.9331291
+      lat: 38.542616775
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008450943ab7bb5ac059f734cc75454340a7c17e99b9bb5ac0d6462bad754543408f68a78bb9bb5ac0ad8b3622734543406df7bc2cb7bb5ac0c5fb1642734543408450943ab7bb5ac059f734cc75454340
+      bbox:
+      - -106.9332031
+      - 38.5425761
+      - -106.9330551
+      - 38.5426574
+    metadata:
+      nrhp:
+        ref: '98000293'
+        name: Edgerton House
+        resourceType: building
+        address: 514 W. Gunnison Ave.
+        city: Gunnison
+        county: Gunnison
+        state: COLORADO
+        certDate: 1998-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -106.93330351599997
+        - 38.54255521700003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000293.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000293.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000293
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 89ff2b4f-2578-4372-9b8d-4061326f82e6
+          version: 4
+          score: 30.7
+          distM: 9.3
+          areaM2: 108.7
+          height: null
+          name: null
+          sources: &id037
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 9.3m
+          centroid: &id039
+          - -106.9331291
+          - 38.5426168
+        topCandidates:
+        - gers: 89ff2b4f-2578-4372-9b8d-4061326f82e6
+          version: 4
+          score: 30.7
+          distM: 9.3
+          areaM2: 108.7
+          height: null
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: dd1e8c43-a3cb-40fb-a738-ce025fcd743c
+          version: 4
+          score: 22.2
+          distM: 17.8
+          areaM2: 39.7
+          height: 2.504197359085083
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.8m
+          centroid:
+          - -106.9332073
+          - 38.5423672
+        - gers: 47428a3b-f541-46d1-bade-14b1b4d69b2f
+          version: 4
+          score: 19.2
+          distM: 20.8
+          areaM2: 64.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.8m
+          centroid:
+          - -106.9331186
+          - 38.5427425
+        - gers: 26a30bc7-37cc-4474-851c-64ad338253f0
+          version: 4
+          score: 17.5
+          distM: 22.5
+          areaM2: 253.8
+          height: 3.832918643951416
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -106.9329754
+          - 38.5423682
+        - gers: 935174a7-6ad3-4a42-a1b5-8ecb847a4c01
+          version: 4
+          score: 7.2
+          distM: 32.8
+          areaM2: 119.4
+          height: 3.30137038230896
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.93312
+          - 38.5428784
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.5
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: two-story 73x29ft boarding house with red side-gable roof modelled as one-story cabin on half-size
+          footprint
+        judgeRounds: 1
+  16c724ba-1937-44d9-8177-ba87d7d63842:
+    gersId: 16c724ba-1937-44d9-8177-ba87d7d63842
+    nrhpRefs:
+    - '99001146'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '99001146'
+    county: Gunnison
+    countySlug: gunnison
+    alsoInCounties: []
+    overture:
+    - gersId: 16c724ba-1937-44d9-8177-ba87d7d63842
+      version: 1
+    footprintProblem: none
+    modelFile: 99001146/candidate.gltf
+    modelPath: models/colorado/gunnison/99001146/candidate.gltf
+    bytes: 71522
+    sha256: f1a059ed67b444a05dc7d391c9f77ddc8021c1895fe5a306163fbf97d40bcc59
+    web:
+    - ref: '99001146'
+      name: Marble City State Bank Building
+      city: Marble
+      county: Gunnison
+      address: 105 W. Main St.
+      lon: -107.1884798
+      lat: 39.072004825
+      gers: 16c724ba-1937-44d9-8177-ba87d7d63842
+      eave: 7.7
+      total: 10.0
+    anchor:
+      lon: -107.1884798
+      lat: 39.072004825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ec8bdf6f0fcc5ac001df6dde388943409e4720b910cc5ac08a6654cf3889434086ee48ab10cc5ac0af48a70936894340d43208620fcc5ac0bb80971936894340ec8bdf6f0fcc5ac001df6dde38894340
+      bbox:
+      - -107.1885207
+      - 39.0719616
+      - -107.1884389
+      - 39.072048
+    metadata:
+      nrhp:
+        ref: '99001146'
+        name: Marble City State Bank Building
+        resourceType: building
+        address: 105 W. Main St.
+        city: Marble
+        county: Gunnison
+        state: COLORADO
+        certDate: 1999-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.18872068899998
+        - 39.07201275600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001146.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001146.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001146
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 16c724ba-1937-44d9-8177-ba87d7d63842
+          version: 1
+          score: 22.6
+          distM: 17.4
+          areaM2: 63.8
+          height: null
+          name: The Marble Hub
+          sources: &id040
+          - OpenStreetMap
+          evidence: &id041
+          - dist 17.4m
+          centroid: &id042
+          - -107.1884798
+          - 39.0720048
+        topCandidates:
+        - gers: 16c724ba-1937-44d9-8177-ba87d7d63842
+          version: 1
+          score: 22.6
+          distM: 17.4
+          areaM2: 63.8
+          height: null
+          name: The Marble Hub
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: f15bc283-3889-428c-b54c-c6c737cafad4
+          version: 2
+          score: 20.9
+          distM: 19.1
+          areaM2: 320.0
+          height: 4.104730129241943
+          name: Public Works Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.1m
+          centroid:
+          - -107.1884488
+          - 39.0722067
+        - gers: a42a13f3-ec46-4ee7-803c-42566b42637e
+          version: 1
+          score: 19.5
+          distM: 20.5
+          areaM2: 60.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.5m
+          centroid:
+          - -107.188996
+          - 39.0720246
+        - gers: d6d62142-750c-474d-9d2d-14f4b714f6d9
+          version: 3
+          score: 4.5
+          distM: 35.5
+          areaM2: 299.1
+          height: 3.900831460952759
+          name: Slow Groovin BBQ
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.1884096
+          - 39.0716645
+        - gers: 54a3b3fd-562a-48c2-98a1-a78b663b522f
+          version: 1
+          score: 2.3
+          distM: 37.7
+          areaM2: 157.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -107.1889754
+          - 39.0716537
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.5
+        - 4.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: large arched storefront openings and gable window absent; walls over-tall
+        judgeRounds: 1

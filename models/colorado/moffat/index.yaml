@@ -1,0 +1,1479 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Moffat
+countySlug: moffat
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -109.028833
+- 40.456636
+- -107.529804
+- 40.796648
+counts:
+  entries: 13
+  finished: 1
+  held: 4
+  queued: 1
+  unmatched: 7
+  publishableRefs: 1
+models:
+  unmatched-00000740:
+    gersId: null
+    nrhpRefs:
+    - '00000740'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '00000740'
+      name: Bromide Charcoal Kilns
+      city: Greystone
+      county: Moffat
+      address: Off Cty. Rd. 10
+      lon: -108.65727053999996
+      lat: 40.57741674000005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '00000740'
+        name: Bromide Charcoal Kilns
+        resourceType: structure
+        address: Off Cty. Rd. 10
+        city: Greystone
+        county: Moffat
+        state: COLORADO
+        certDate: 2000-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -108.65727053999996
+        - 40.57741674000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000740.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000740.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000740
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  766ac554-dd56-4bb6-9bbf-d869cec757c1:
+    gersId: 766ac554-dd56-4bb6-9bbf-d869cec757c1
+    nrhpRefs:
+    - '100008788'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched strong candidate, sculpt queued (wave continues); identity/evidence check at sculpt time
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture:
+    - gersId: 766ac554-dd56-4bb6-9bbf-d869cec757c1
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100008788'
+      name: 'Craig School #2'
+      city: Craig
+      county: Moffat
+      address: 775 Yampa Ave.
+      lon: -107.54690802699997
+      lat: 40.51923661200004
+      gers: 766ac554-dd56-4bb6-9bbf-d869cec757c1
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100008788'
+        name: 'Craig School #2'
+        resourceType: building
+        address: 775 Yampa Ave.
+        city: Craig
+        county: Moffat
+        state: COLORADO
+        certDate: 2023-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.54690802699997
+        - 40.51923661200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100008788.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100008788.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100008788
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 766ac554-dd56-4bb6-9bbf-d869cec757c1
+          version: 2
+          score: 105.4
+          distM: 0.0
+          areaM2: 1285.5
+          height: 4.940234661102295
+          name: Yampa School
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.62 'Yampa School'
+          centroid: &id003
+          - -107.5468538
+          - 40.5192623
+        topCandidates:
+        - gers: 766ac554-dd56-4bb6-9bbf-d869cec757c1
+          version: 2
+          score: 105.4
+          distM: 0.0
+          areaM2: 1285.5
+          height: 4.940234661102295
+          name: Yampa School
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 52a0552b-ad41-41cc-a3f1-8a662dbbf103
+          version: 2
+          score: 15.6
+          distM: 297.7
+          areaM2: 8371.3
+          height: 5.302192687988281
+          name: County High School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.62 'County High School'
+          centroid:
+          - -107.5463877
+          - 40.5224451
+        - gers: 7b550ef2-6311-4049-ae69-3f5bd8c5a5bd
+          version: 2
+          score: 0
+          distM: 295.1
+          areaM2: 107.6
+          height: 3.753160238265991
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5458305
+          - 40.5166434
+        - gers: 93ed9cc1-0524-4580-aca2-a82457536ae7
+          version: 2
+          score: 0
+          distM: 293.1
+          areaM2: 532.1
+          height: 3.90151047706604
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5463584
+          - 40.5165019
+        - gers: 7d58a94e-0ff3-4ff8-8108-97107a8f0e68
+          version: 2
+          score: 0
+          distM: 292.7
+          areaM2: 108.4
+          height: 3.2700774669647217
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.54674
+          - 40.5165454
+      review: null
+  19e26176-e61e-49b8-959d-a0dfef80ce55:
+    gersId: 19e26176-e61e-49b8-959d-a0dfef80ce55
+    nrhpRefs:
+    - '13000080'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '13000080'
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture:
+    - gersId: 19e26176-e61e-49b8-959d-a0dfef80ce55
+      version: 4
+    footprintProblem: none
+    modelFile: 13000080/candidate.gltf
+    modelPath: models/colorado/moffat/13000080/candidate.gltf
+    bytes: 38057
+    sha256: e97df20121fdec4dcee8d31e5bbcb527cf01fc9f970a3d463541ba2a5170544a
+    web:
+    - ref: '13000080'
+      name: Lay School
+      city: Lay
+      county: Moffat
+      address: 7 Eddy Ave.
+      lon: -107.88191348333334
+      lat: 40.52748831666667
+      gers: 19e26176-e61e-49b8-959d-a0dfef80ce55
+      eave: 3.0
+      total: 5.6
+    anchor:
+      lon: -107.88191348333334
+      lat: 40.52748831666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000858b266170f85ac0b50aac2d86434440136ee81c72f85ac098c3ee3b864344406c883b2872f85ac0c925e9f5824344407995b54d71f85ac0222933ef824344403dd9284671f85ac033182312854344406d49586570f85ac08c1b6d0b85434440858b266170f85ac0b50aac2d86434440
+      bbox:
+      - -107.8819676
+      - 40.5274333
+      - -107.8818591
+      - 40.527534
+    metadata:
+      nrhp:
+        ref: '13000080'
+        name: Lay School
+        resourceType: building
+        address: 7 Eddy Ave.
+        city: Lay
+        county: Moffat
+        state: COLORADO
+        certDate: 2013-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.88175442499994
+        - 40.527383257000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000080.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000080.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000080
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 19e26176-e61e-49b8-959d-a0dfef80ce55
+          version: 4
+          score: 25.3
+          distM: 14.7
+          areaM2: 66.5
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 14.7m
+          centroid: &id006
+          - -107.8819261
+          - 40.527492
+        topCandidates:
+        - gers: 19e26176-e61e-49b8-959d-a0dfef80ce55
+          version: 4
+          score: 25.3
+          distM: 14.7
+          areaM2: 66.5
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: d1d1acf8-55ce-4b97-a8ad-4ecc214d5136
+          version: 4
+          score: 0
+          distM: 57.2
+          areaM2: 122.6
+          height: 4.799983501434326
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.8811313
+          - 40.5277024
+        - gers: c0d99f03-6b46-4687-bd00-ecdacda04ac3
+          version: 4
+          score: 0
+          distM: 49.7
+          areaM2: 93.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.881776
+          - 40.5278825
+        - gers: 97cce92a-c39a-4641-bd1c-59ff0565122e
+          version: 4
+          score: 0
+          distM: 43.0
+          areaM2: 86.9
+          height: 3.6212451457977295
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.881951
+          - 40.5277953
+        - gers: 9dbfa3c1-1771-484b-ba1a-fa4eb9070fc6
+          version: 4
+          score: 0
+          distM: 84.7
+          areaM2: 170.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.8810285
+          - 40.528023
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'Text-only: original steep-gable block plus lower ells and stoop present, but 4/4 window rhythm
+          is sparse and chimney/roof intersections are crude.'
+        judgeRounds: 1
+  f5a4eae2-b42a-4773-9f40-7c0fed18f3ce:
+    gersId: f5a4eae2-b42a-4773-9f40-7c0fed18f3ce
+    nrhpRefs:
+    - '75000525'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture:
+    - gersId: f5a4eae2-b42a-4773-9f40-7c0fed18f3ce
+      version: 1
+    footprintProblem: none
+    modelFile: 75000525/candidate.gltf
+    modelPath: models/colorado/moffat/75000525/candidate.gltf
+    bytes: 54181
+    sha256: 8fe7c20b67139741dc1434af2ec6b92bfc8b87828122f4223da5bb2245aeb12c
+    web:
+    - ref: '75000525'
+      name: Old Ladore School
+      city: Brown's Park
+      county: Moffat
+      address: By Green River on SR 318
+      lon: -108.89287165
+      lat: 40.7800635
+      gers: f5a4eae2-b42a-4773-9f40-7c0fed18f3ce
+      eave: 3.4
+      total: 6.0
+    anchor:
+      lon: -108.89287165
+      lat: 40.7800635
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008335cea623395bc090c59162db634440a5619dcf25395bc0a230838cdb634440c3ed75f725395bc0158843dbd6634440a0c1a6ce23395bc0031d52b1d66344408335cea623395bc090c59162db634440
+      bbox:
+      - -108.8929423
+      - 40.7799894
+      - -108.892801
+      - 40.7801376
+    metadata:
+      nrhp:
+        ref: '75000525'
+        name: Old Ladore School
+        resourceType: building
+        address: By Green River on SR 318
+        city: Brown's Park
+        county: Moffat
+        state: COLORADO
+        certDate: 1975-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.89296471699998
+        - 40.78004132900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000525.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000525.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000525
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f5a4eae2-b42a-4773-9f40-7c0fed18f3ce
+          version: 1
+          score: 57.8
+          distM: 2.2
+          areaM2: 177.7
+          height: null
+          name: Lodore School
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 2.2m
+          - name-sim 0.80 'Lodore School'
+          centroid: &id009
+          - -108.8928717
+          - 40.7800635
+        topCandidates:
+        - gers: f5a4eae2-b42a-4773-9f40-7c0fed18f3ce
+          version: 1
+          score: 57.8
+          distM: 2.2
+          areaM2: 177.7
+          height: null
+          name: Lodore School
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Side window count is three rather than four in photo and chimney is not legible, but gable massing,
+          cupola with hip cap, front door/window, vent disc and steps match.
+        judgeRounds: 1
+  unmatched-75000526:
+    gersId: null
+    nrhpRefs:
+    - '75000526'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000526'
+      name: Marcia (pullman car)
+      city: Craig
+      county: Moffat
+      address: 341 E. Victory Way
+      lon: -107.54280359199998
+      lat: 40.514305679000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75000526'
+        name: Marcia (pullman car)
+        resourceType: structure
+        address: 341 E. Victory Way
+        city: Craig
+        county: Moffat
+        state: COLORADO
+        certDate: 1975-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -107.54280359199998
+        - 40.514305679000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000526.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000526.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000526
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: a209fbc5-6039-419f-a4e6-53e240cb7ef8
+          version: 4
+          score: 33.6
+          distM: 6.4
+          areaM2: 301.8
+          height: 6.092029571533203
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.4m
+          centroid:
+          - -107.5427724
+          - 40.5145096
+        - gers: c3c5ad8d-2673-4a77-88af-b07ac41e844b
+          version: 4
+          score: 25.4
+          distM: 14.6
+          areaM2: 215.3
+          height: 2.919884443283081
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.6m
+          centroid:
+          - -107.5426057
+          - 40.5144896
+        - gers: 725adf6a-03e8-4df5-843a-5699d50e99a6
+          version: 2
+          score: 13.5
+          distM: 26.5
+          areaM2: 230.0
+          height: 2.939196825027466
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5429184
+          - 40.5139883
+        - gers: 84350fb0-3197-4700-9663-6fc52b68a325
+          version: 2
+          score: 0
+          distM: 265.3
+          areaM2: 147.1
+          height: 3.6528096199035645
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.539602
+          - 40.5144504
+        - gers: 3c171c10-437a-4400-96ba-c3f1fcb9b37d
+          version: 4
+          score: 0
+          distM: 189.3
+          areaM2: 150.3
+          height: 3.1529698371887207
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5405008
+          - 40.5144804
+      review: null
+  unmatched-78000873:
+    gersId: null
+    nrhpRefs:
+    - '78000873'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78000873'
+      name: Two-Bar Ranch
+      city: Maybell
+      county: Moffat
+      address: W of Maybell off CO 318
+      lon: -108.89466378799995
+      lat: 40.786647997000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78000873'
+        name: Two-Bar Ranch
+        resourceType: site
+        address: W of Maybell off CO 318
+        city: Maybell
+        county: Moffat
+        state: COLORADO
+        certDate: 1978-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 10
+        point:
+        - -108.89466378799995
+        - 40.786647997000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78000873.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78000873.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78000873
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 74d9cc8f-9694-4f92-bc91-db478957722a
+          version: 1
+          score: 31.8
+          distM: 8.2
+          areaM2: 108.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.2m
+          centroid:
+          - -108.8945349
+          - 40.7865637
+        - gers: 699dffb3-7656-489d-b039-6252ae18ca3b
+          version: 1
+          score: 9.6
+          distM: 30.4
+          areaM2: 34.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.8949938
+          - 40.786804
+        - gers: ce7c108f-6610-4b90-abbf-25e44ce8f487
+          version: 1
+          score: 8.6
+          distM: 31.4
+          areaM2: 155.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.8950619
+          - 40.7864781
+        - gers: c5f3288c-79e0-41e2-9b7d-f055a1f16552
+          version: 1
+          score: 0
+          distM: 41.7
+          areaM2: 80.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.8952161
+          - 40.7867124
+        - gers: d82a94d7-3483-4189-9c04-54db58a0fab7
+          version: 1
+          score: 0
+          distM: 44.7
+          areaM2: 168.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -108.8948185
+          - 40.7861951
+      review: null
+  unmatched-86003392:
+    gersId: null
+    nrhpRefs:
+    - '86003392'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86003392'
+      name: Chew, Rial, Ranch Complex
+      city: Dinosaur
+      county: Moffat
+      address: US 40
+      lon: -109.01369570983869
+      lat: 40.4984627135634
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86003392'
+        name: Chew, Rial, Ranch Complex
+        resourceType: district
+        address: US 40
+        city: Dinosaur
+        county: Moffat
+        state: COLORADO
+        certDate: 1987-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -109.01369570983869
+        - 40.4984627135634
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003392.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003392.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003392
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-86003395:
+    gersId: null
+    nrhpRefs:
+    - '86003395'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86003395'
+      name: Julien, Denis, Inscription
+      city: Dinosaur
+      county: Moffat
+      address: US 40
+      lon: -109.01583288299997
+      lat: 40.54521957400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86003395'
+        name: Julien, Denis, Inscription
+        resourceType: site
+        address: US 40
+        city: Dinosaur
+        county: Moffat
+        state: COLORADO
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -109.01583288299997
+        - 40.54521957400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003395.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003395.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003395
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-86003399:
+    gersId: null
+    nrhpRefs:
+    - '86003399'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86003399'
+      name: Upper Wade and Curtis Cabin
+      city: Dinosaur
+      county: Moffat
+      address: US 40
+      lon: -108.87651366399996
+      lat: 40.72731453800003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86003399'
+        name: Upper Wade and Curtis Cabin
+        resourceType: district
+        address: US 40
+        city: Dinosaur
+        county: Moffat
+        state: COLORADO
+        certDate: 1986-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -108.87651366399996
+        - 40.72731453800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003399.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003399.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003399
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  7a748469-76d5-43d8-8c84-9c8e70440617:
+    gersId: 7a748469-76d5-43d8-8c84-9c8e70440617
+    nrhpRefs:
+    - '92000810'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000810'
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture:
+    - gersId: 7a748469-76d5-43d8-8c84-9c8e70440617
+      version: 4
+    footprintProblem: none
+    modelFile: 92000810/candidate.gltf
+    modelPath: models/colorado/moffat/92000810/candidate.gltf
+    bytes: 220318
+    sha256: 85c633bbf898aa33fda3ccddb547da4a9f023f4c3b02262a5ec2c9ee3031d39e
+    web:
+    - ref: '92000810'
+      name: State Armory
+      city: Craig
+      county: Moffat
+      address: 590 Yampa Ave.
+      lon: -107.54760283333333
+      lat: 40.51571066666667
+      gers: 7a748469-76d5-43d8-8c84-9c8e70440617
+      eave: 7.4
+      total: 8.6
+    anchor:
+      lon: -107.54760283333333
+      lat: 40.51571066666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000467bbc900ee35ac0b2bedc820042444090fa46cf08e35ac0b290ca5e00424440d8c0b1c208e35ac0577bd80b05424440a0ccf56c0ce35ac009b07e2205424440b209d5720ce35ac022122add024244409f7e068a0ee35ac0700b96ea02424440467bbc900ee35ac0b2bedc8200424440
+      bbox:
+      - -107.547764
+      - 40.5156363
+      - -107.5474097
+      - 40.5157817
+    metadata:
+      nrhp:
+        ref: '92000810'
+        name: State Armory
+        resourceType: building
+        address: 590 Yampa Ave.
+        city: Craig
+        county: Moffat
+        state: COLORADO
+        certDate: 1992-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.54757855599996
+        - 40.515731749000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000810.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000810.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000810
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7a748469-76d5-43d8-8c84-9c8e70440617
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 388.7
+          height: 4.756476402282715
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -107.547563
+          - 40.5157016
+        topCandidates:
+        - gers: 7a748469-76d5-43d8-8c84-9c8e70440617
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 388.7
+          height: 4.756476402282715
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 97a457ea-1c07-4fd7-a7f7-2dc372cbba77
+          version: 4
+          score: 33.2
+          distM: 6.8
+          areaM2: 36.4
+          height: 3.915715456008911
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.8m
+          centroid:
+          - -107.5475624
+          - 40.5158022
+        - gers: 600d56a7-40fa-44d6-b361-b679dde97103
+          version: 2
+          score: 31.1
+          distM: 8.9
+          areaM2: 553.3
+          height: 5.971989631652832
+          name: Museum of Northwest Colorado
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.9m
+          centroid:
+          - -107.5476495
+          - 40.5158819
+        - gers: afba7d55-c00c-4ac5-98ab-e9371d1f1f2d
+          version: 2
+          score: 8.9
+          distM: 31.1
+          areaM2: 935.3
+          height: 5.2763352394104
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5481769
+          - 40.5158219
+        - gers: 5f6264ad-9ca6-4e36-af90-814276e771f3
+          version: 2
+          score: 2.5
+          distM: 37.5
+          areaM2: 2215.5
+          height: 4.150982856750488
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5469279
+          - 40.5155343
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.5
+        - 4.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Photo p1 interior only; vs text, central round-arch trio/door present but triangular parapet is
+          a garbled box, side pilaster/window rhythm sparse, bowstring roof is a flat slab.
+        judgeRounds: 1
+  unmatched-94000394:
+    gersId: null
+    nrhpRefs:
+    - '94000394'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000394'
+      name: Mantle's Cave
+      city: Dinosaur
+      county: Moffat
+      address: Dinosaur NM
+      lon: -108.90185243199994
+      lat: 40.46663646300004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000394'
+        name: Mantle's Cave
+        resourceType: site
+        address: Dinosaur NM
+        city: Dinosaur
+        county: Moffat
+        state: COLORADO
+        certDate: 1994-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -108.90185243199994
+        - 40.46663646300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000394.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000394.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000394
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  b1c31f31-7bca-467a-879f-73b072f2d71a:
+    gersId: b1c31f31-7bca-467a-879f-73b072f2d71a
+    nrhpRefs:
+    - '95001511'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95001511'
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture:
+    - gersId: b1c31f31-7bca-467a-879f-73b072f2d71a
+      version: 2
+    footprintProblem: none
+    modelFile: 95001511/candidate.gltf
+    modelPath: models/colorado/moffat/95001511/candidate.gltf
+    bytes: 101645
+    sha256: 77c90e9635309fb634b3864188b3a7c1f64bdd753d91c317d8ff9558b1a598fb
+    web:
+    - ref: '95001511'
+      name: Vanatta Apartments
+      city: Craig
+      county: Moffat
+      address: 660 Yampa Ave.
+      lon: -107.547658
+      lat: 40.517195
+      gers: b1c31f31-7bca-467a-879f-73b072f2d71a
+      eave: 6.2
+      total: 9.0
+    anchor:
+      lon: -107.547658
+      lat: 40.517195
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ab5ad2510ee35ac01c25afce314244409b5775560be35ac01c25afce314244409b5775560be35ac080828b1535424440ab5ad2510ee35ac080828b1535424440ab5ad2510ee35ac01c25afce31424440
+      bbox:
+      - -107.547749
+      - 40.517145
+      - -107.547567
+      - 40.517245
+    metadata:
+      nrhp:
+        ref: '95001511'
+        name: Vanatta Apartments
+        resourceType: building
+        address: 660 Yampa Ave.
+        city: Craig
+        county: Moffat
+        state: COLORADO
+        certDate: 1996-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -107.54763138799996
+        - 40.51712677000006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001511.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001511.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001511
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b1c31f31-7bca-467a-879f-73b072f2d71a
+          version: 2
+          score: 38.0
+          distM: 2.0
+          areaM2: 171.3
+          height: 4.60581111907959
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 2.0m
+          centroid: &id015
+          - -107.547658
+          - 40.517195
+        topCandidates:
+        - gers: b1c31f31-7bca-467a-879f-73b072f2d71a
+          version: 2
+          score: 38.0
+          distM: 2.0
+          areaM2: 171.3
+          height: 4.60581111907959
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 4b26ef99-84c8-4fe0-9720-8fde589a96a8
+          version: 4
+          score: 33.8
+          distM: 6.2
+          areaM2: 79.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.2m
+          centroid:
+          - -107.5477392
+          - 40.517046
+        - gers: 0b175ff3-e840-48d5-8455-6cb4219dc523
+          version: 4
+          score: 27.4
+          distM: 12.6
+          areaM2: 125.4
+          height: 4.75732421875
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.6m
+          centroid:
+          - -107.5475725
+          - 40.5169712
+        - gers: 67dfad2d-228f-4631-bfc8-39537ce220fa
+          version: 2
+          score: 23.2
+          distM: 16.8
+          areaM2: 190.6
+          height: 3.6901497840881348
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.8m
+          centroid:
+          - -107.547627
+          - 40.5173195
+        - gers: 5c8496a5-1f18-4f95-80f6-661abc81f394
+          version: 4
+          score: 12.5
+          distM: 27.5
+          areaM2: 115.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5477954
+          - 40.5168412
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Front-gable, French doors, vestibule and paired side windows match photo, but chimney floats detached
+          above roof and some side windows float off wall.
+        judgeRounds: 1
+  e7fcc716-b371-446b-b525-ae25a712a20e:
+    gersId: e7fcc716-b371-446b-b525-ae25a712a20e
+    nrhpRefs:
+    - '97000793'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97000793'
+    county: Moffat
+    countySlug: moffat
+    alsoInCounties: []
+    overture:
+    - gersId: e7fcc716-b371-446b-b525-ae25a712a20e
+      version: 2
+    footprintProblem: none
+    modelFile: 97000793/candidate.gltf
+    modelPath: models/colorado/moffat/97000793/candidate.gltf
+    bytes: 136580
+    sha256: dd6edca2bed3dd91b77edce58398b074b134f63879f54daa8f14a4a9ec2407b4
+    web:
+    - ref: '97000793'
+      name: First National Bank Building
+      city: Craig
+      county: Moffat
+      address: 502-506 Yampa Ave.
+      lon: -107.5476631
+      lat: 40.51441516
+      gers: e7fcc716-b371-446b-b525-ae25a712a20e
+      eave: 7.8
+      total: 8.6
+    anchor:
+      lon: -107.5476631
+      lat: 40.51441516
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000060000004df910540de35ac0d2448e63da4144409eebfb7010e35ac0a8c5e061da414440ce6f986810e35ac0b1524145d5414440d84ae82e09e35ac0514a0856d5414440c0081a3309e35ac02543e966da4144404df910540de35ac0d2448e63da414440
+      bbox:
+      - -107.5478785
+      - 40.514321
+      - -107.5474355
+      - 40.5144776
+    metadata:
+      nrhp:
+        ref: '97000793'
+        name: First National Bank Building
+        resourceType: building
+        address: 502-506 Yampa Ave.
+        city: Craig
+        county: Moffat
+        state: COLORADO
+        certDate: 1997-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -107.54753083999998
+        - 40.514471730000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000793.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000793.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000793
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e7fcc716-b371-446b-b525-ae25a712a20e
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 645.4
+          height: 8.123079299926758
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -107.5476571
+          - 40.5143997
+        topCandidates:
+        - gers: e7fcc716-b371-446b-b525-ae25a712a20e
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 645.4
+          height: 8.123079299926758
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 9960a260-430e-4241-8a81-6589d950effb
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 1618.6
+          height: 3.704051971435547
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.6m
+          centroid:
+          - -107.5476284
+          - 40.5146927
+        - gers: cb5e0f1c-b431-4406-8f98-f1acd9293c4f
+          version: 2
+          score: 6.6
+          distM: 33.4
+          areaM2: 2076.6
+          height: 5.121858596801758
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.546951
+          - 40.5147899
+        - gers: 5755581b-8335-44f9-9601-e7968b77eb1f
+          version: 4
+          score: 5.4
+          distM: 34.6
+          areaM2: 65.8
+          height: 5.321101188659668
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.547971
+          - 40.5143788
+        - gers: 80bce5ab-f29f-425d-b096-6f59d2ddd9c8
+          version: 2
+          score: 0.7
+          distM: 39.3
+          areaM2: 398.4
+          height: 4.449185371398926
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -107.5476499
+          - 40.514066
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.5
+        - 4.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: Six upper east windows, stepped parapet, storefronts/awnings and recessed entry in photo are garbled
+          dark shapes/sparse; model is a plain flat-roof slab.
+        judgeRounds: 1

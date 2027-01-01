@@ -1,0 +1,1083 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Bent
+countySlug: bent
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -103.245261
+- 38.03229
+- -102.75492
+- 38.103534
+counts:
+  entries: 8
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 5
+  publishableRefs: 1
+models:
+  unmatched-04000388:
+    gersId: null
+    nrhpRefs:
+    - 04000388
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04000388
+      name: Fort Lyon
+      city: Las Animas
+      county: Bent
+      address: Jct. of Bent Cty. Rd. 15 and Fort Lyon Gate Rd.
+      lon: -103.13397198004058
+      lat: 38.080110355223745
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 04000388
+        name: Fort Lyon
+        resourceType: district
+        address: Jct. of Bent Cty. Rd. 15 and Fort Lyon Gate Rd.
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 2004-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 74
+        point:
+        - -103.13397198004058
+        - 38.080110355223745
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000388.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000388.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000388
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 66c54f5b-9fdf-4e85-b0a2-58b2f2596544
+          version: 4
+          score: 30.0
+          distM: 283.5
+          areaM2: 27.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.135892
+          - 38.0822125
+        - gers: 472ff0ac-6a70-4855-85c1-e2369c570eec
+          version: 4
+          score: 30.0
+          distM: 198.8
+          areaM2: 163.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.1332865
+          - 38.0819663
+        - gers: de675826-5a59-4e92-b932-1f2bf1d377fd
+          version: 4
+          score: 30.0
+          distM: 237.3
+          areaM2: 73.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.133309
+          - 38.0822565
+        - gers: ff3d47bb-26c7-4802-9e18-7520a19026ae
+          version: 4
+          score: 30.0
+          distM: 315.2
+          areaM2: 128.4
+          height: 5.6129374504089355
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.1305293
+          - 38.0791173
+        - gers: 30f98938-5b03-484e-8da2-8e2f99a56c9d
+          version: 4
+          score: 30
+          distM: 282.7
+          areaM2: 87.7
+          height: 4.038586616516113
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.1309961
+          - 38.0790349
+      review: null
+  7a6b55a1-b363-4180-a2f2-a083415a529a:
+    gersId: 7a6b55a1-b363-4180-a2f2-a083415a529a
+    nrhpRefs:
+    - 07001392
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture:
+    - gersId: 7a6b55a1-b363-4180-a2f2-a083415a529a
+      version: 3
+    footprintProblem: none
+    modelFile: 07001392/candidate.gltf
+    modelPath: models/colorado/bent/07001392/candidate.gltf
+    bytes: 102011
+    sha256: d023115a06068e0f33585bdc17c73521536fbee0ba8e35876d4644353eb0df73
+    web:
+    - ref: 07001392
+      name: Las Animas Post Office
+      city: Las Animas
+      county: Bent
+      address: 513 6th St.
+      lon: -103.22304086
+      lat: 38.06614614
+      gers: 7a6b55a1-b363-4180-a2f2-a083415a529a
+      eave: 5.4
+      total: 7.2
+    anchor:
+      lon: -103.22304086
+      lat: 38.06614614
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000005dec9a747ce59c08050cd9b790843404cbb3dad47ce59c0faf433507408434072ce3e4544ce59c02a79d047740843402af1ca3f44ce59c01b1593927908434005dec9a747ce59c08050cd9b79084340
+      bbox:
+      - -103.2231248
+      - 38.0660486
+      - -103.2229156
+      - 38.0662112
+    metadata:
+      nrhp:
+        ref: 07001392
+        name: Las Animas Post Office
+        resourceType: building
+        address: 513 6th St.
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 2008-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -103.22301544899994
+        - 38.06607352900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001392.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001392.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001392
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7a6b55a1-b363-4180-a2f2-a083415a529a
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 327.1
+          height: 4.449609756469727
+          name: Las Animas Post Office
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Las Animas Post Office'
+          centroid: &id003
+          - -103.2230202
+          - 38.0661299
+        topCandidates:
+        - gers: 7a6b55a1-b363-4180-a2f2-a083415a529a
+          version: 3
+          score: 115.0
+          distM: 0.0
+          areaM2: 327.1
+          height: 4.449609756469727
+          name: Las Animas Post Office
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 5c0021ff-93d6-4081-9662-dd1b68c6c970
+          version: 2
+          score: 16.3
+          distM: 70.2
+          areaM2: 618.9
+          height: 3.679697036743164
+          name: Las Animas Methodist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Las Animas Methodist Church'
+          centroid:
+          - -103.2236534
+          - 38.0667065
+        - gers: 26ed0b5b-3058-40ee-b79d-374cc6609bc5
+          version: 2
+          score: 15.3
+          distM: 136.0
+          areaM2: 468.3
+          height: 7.842100143432617
+          name: Las Animas Christian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.61 'Las Animas Christian Church'
+          centroid:
+          - -103.2235349
+          - 38.0673444
+        - gers: aa6d332f-4872-43c5-ab30-44dd6611eb26
+          version: 4
+          score: 13.0
+          distM: 27.0
+          areaM2: 173.3
+          height: 3.3402860164642334
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2229561
+          - 38.065782
+        - gers: 074a50d5-5591-4d85-a6a9-5afab4b9221c
+          version: 4
+          score: 6.1
+          distM: 33.9
+          areaM2: 47.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2234077
+          - 38.0659306
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: pilasters and limestone sill/lintel/cornice detail weak and rear flat roof section not differentiated;
+          square hipped massing/canopy match
+        judgeRounds: 1
+  unmatched-100000472:
+    gersId: null
+    nrhpRefs:
+    - '100000472'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100000472'
+      name: Fort Lyon National Cemetery
+      city: Las Animas
+      county: Bent
+      address: 15700 Cty. Rd. HH
+      lon: -103.20819915186665
+      lat: 38.08514412681212
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100000472'
+        name: Fort Lyon National Cemetery
+        resourceType: district
+        address: 15700 Cty. Rd. HH
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 2017-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 8
+        point:
+        - -103.20819915186665
+        - 38.08514412681212
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100000472.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100000472.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000472
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 39c2d149-6ddd-4ed9-bcd4-2ffb465ef8c4
+          version: 4
+          score: 0
+          distM: 273.1
+          areaM2: 205.1
+          height: 2.5971052646636963
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2096397
+          - 38.0874154
+        - gers: 3f44e38b-0e4a-4122-bf91-49f5f4f88a77
+          version: 4
+          score: 0
+          distM: 253.5
+          areaM2: 79.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2088894
+          - 38.0874101
+        - gers: e6f2c2e7-f79b-4056-9cfe-82848354ca36
+          version: 4
+          score: 0
+          distM: 295.5
+          areaM2: 259.6
+          height: 3.4401845932006836
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2098112
+          - 38.0876112
+        - gers: ad2df9d9-6ea6-47b7-aac7-3049ffbd21bd
+          version: 4
+          score: 0
+          distM: 264.9
+          areaM2: 221.2
+          height: 3.193671464920044
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2090962
+          - 38.0875565
+        - gers: 44b818d2-0df7-4d03-900b-c4126174cea4
+          version: 4
+          score: 0
+          distM: 251.1
+          areaM2: 244.2
+          height: 3.200626850128174
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2080573
+          - 38.0874553
+      review: null
+  0a9c838e-52aa-4122-b917-6fc6bd115ad1:
+    gersId: 0a9c838e-52aa-4122-b917-6fc6bd115ad1
+    nrhpRefs:
+    - '10000505'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '10000505'
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture:
+    - gersId: 0a9c838e-52aa-4122-b917-6fc6bd115ad1
+      version: 2
+    footprintProblem: too-big
+    modelFile: 10000505/candidate.gltf
+    modelPath: models/colorado/bent/10000505/candidate.gltf
+    bytes: 177133
+    sha256: 6ed4fb9a5ebe6c0708849b101d309ffd830fa954dcbe0f75e2234b47c43d7fc3
+    web:
+    - ref: '10000505'
+      name: Bent County High School
+      city: Las Animas
+      county: Bent
+      address: 1214 Ambassador Thompson Blvd
+      lon: -103.23229237999999
+      lat: 38.06564435
+      gers: 0a9c838e-52aa-4122-b917-6fc6bd115ad1
+      eave: 9.6
+      total: 10.8
+    anchor:
+      lon: -103.23229237999999
+      lat: 38.06564435
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000a000000870a1f5be0ce59c0652ce45b690843401ccaf55be0ce59c038e801e2640843401de736e1dece59c038e801e264084340b2a60de2dece59c0d5ec815660084340d78bfc55dbce59c0ab6dd45460084340786cba54dbce59c09c7928c066084340c63ab077dace59c09c7928c066084340671b6e76dace59c027309dd66d084340f24a485ae0ce59c0e66e21d96d084340870a1f5be0ce59c0652ce45b69084340
+      bbox:
+      - -103.2324438
+      - 38.0654398
+      - -103.2320839
+      - 38.0658523
+    metadata:
+      nrhp:
+        ref: '10000505'
+        name: Bent County High School
+        resourceType: building
+        address: 1214 Ambassador Thompson Blvd
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 2010-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -103.23226118199995
+        - 38.065546132000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000505.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000505.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000505
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0a9c838e-52aa-4122-b917-6fc6bd115ad1
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1220.8
+          height: 6.482463836669922
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -103.2322631
+          - 38.0656686
+        topCandidates:
+        - gers: 0a9c838e-52aa-4122-b917-6fc6bd115ad1
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1220.8
+          height: 6.482463836669922
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: a994719b-1583-41cb-94c7-acdbbb84adf3
+          version: 1
+          score: 24.0
+          distM: 16.0
+          areaM2: 563.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.0m
+          centroid:
+          - -103.2326021
+          - 38.0656238
+        - gers: 12204345-04ec-4345-856b-9742fd6e4363
+          version: 1
+          score: 0
+          distM: 296.1
+          areaM2: 45.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.2311228
+          - 38.0680997
+        - gers: f88145bd-fc24-4896-bddf-fa626d942047
+          version: 1
+          score: 0
+          distM: 293.0
+          areaM2: 19.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -103.231345
+          - 38.0681163
+        - gers: af0366cc-16c0-4409-8217-416b5d6e3a75
+          version: 4
+          score: 0
+          distM: 277.5
+          areaM2: 70.2
+          height: 3.1314010620117188
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2323714
+          - 38.0680855
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 2.0
+        - 3.5
+        - 2.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: 2-story portico with 4 Ionic columns, pilasters and 14 cheek-wall steps absent; footprint is 1221m2
+          education complex vs modelled school
+        judgeRounds: 1
+  unmatched-100005980:
+    gersId: null
+    nrhpRefs:
+    - '100005980'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100005980'
+      name: Boggsville (Boundary Increase)
+      city: Las Animas
+      county: Bent
+      address: 2 mi. south of Las Animas, east of CO 101
+      lon: -103.2097930187747
+      lat: 38.04253282678407
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100005980'
+        name: Boggsville (Boundary Increase)
+        resourceType: district
+        address: 2 mi. south of Las Animas, east of CO 101
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 2022-05-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 0
+        point:
+        - -103.2097930187747
+        - 38.04253282678407
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005980.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005980.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005980
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: a24689a8-4b0c-4f5e-91f8-49339faff544
+          version: 4
+          score: 30.0
+          distM: 239.9
+          areaM2: 211.0
+          height: 3.261981725692749
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2119229
+          - 38.0440207
+        - gers: ee382e7e-65cb-4d2b-a168-55cc8d19c54b
+          version: 4
+          score: 30.0
+          distM: 145.3
+          areaM2: 77.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2114629
+          - 38.0428693
+        - gers: 933260b5-8663-4328-8348-f4fe01f8eabe
+          version: 4
+          score: 30
+          distM: 135.2
+          areaM2: 17.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2105895
+          - 38.043605
+        - gers: 64d9d888-b309-4022-857d-fca2d70c52ad
+          version: 4
+          score: 30.0
+          distM: 48.4
+          areaM2: 318.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2100767
+          - 38.0430434
+        - gers: 49e62e1a-9df5-4af7-912a-f25b5831aa7e
+          version: 4
+          score: 30
+          distM: 147.5
+          areaM2: 165.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2092
+          - 38.0438215
+      review: null
+  61bcc11b-b930-4231-9028-05d9091dc86b:
+    gersId: 61bcc11b-b930-4231-9028-05d9091dc86b
+    nrhpRefs:
+    - '76000546'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76000546'
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture:
+    - gersId: 61bcc11b-b930-4231-9028-05d9091dc86b
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 76000546/candidate.gltf
+    modelPath: models/colorado/bent/76000546/candidate.gltf
+    bytes: 307750
+    sha256: 67ac9866a941bcb60a0456d1f85612341c3480a599f28af1f3aefa8351aa512c
+    web:
+    - ref: '76000546'
+      name: Bent County Courthouse and Jail
+      city: Las Animas
+      county: Bent
+      address: 725 Carson Ave.
+      lon: -103.22064058000001
+      lat: 38.06437022222222
+      gers: 61bcc11b-b930-4231-9028-05d9091dc86b
+      eave: 10.6
+      total: 14.0
+    anchor:
+      lon: -103.22064058000001
+      lat: 38.06437022222222
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000002d0000001b834e081dce59c0be2b27463b08434003b4ad661dce59c053ebfd463b084340385442661dce59c0c41671f03b084340fdf675e01cce59c02f579aef3b08434009185dde1cce59c0fe3c57a53e084340447529641dce59c093fc2da63e084340afb552631dce59c0e0dbf4673f0843408cc866fd1cce59c04b1c1e673f084340c268fbfc1cce59c0b570b43e40084340862238891cce59c021b1dd3d400843402703f6871cce59c0b53c6aa741084340c1374d9f1dce59c0debb17a94108434056f723a01dce59c05c53c5f9400843403e6d9e341ece59c0f1129cfa40084340740d33341ece59c09799886d41084340aec387c81fce59c0ea97e37041084340aec387c81fce59c04411f7fd4008434019ea0b7c20ce59c0d9d0cdfe40084340842a357b20ce59c0a9328cbb41084340192c8b7821ce59c0677110be41084340784bcd7921ce59c0687748314008434037e911fe20ce59c0d3b771304008434001497dfe20ce59c01b98816f3f084340c014d4a620ce59c086d8aa6e3f0843408a743fa720ce59c0a4390dac3e0843400765750621ce59c039f9e3ac3e084340fb438e0821ce59c06a1327f73b0843407e5358a920ce59c06a1327f73b08434049b3c3a920ce59c0f9e7b34d3b084340607fc81121ce59c08ea78a4e3b0843402bdf331221ce59c03b95c2723a0843400d22ad8c21ce59c0d05499733a0843406c41ef8d21ce59c042cefbff38084340ef81678c20ce59c0184f4efe380843402522fc8b20ce59c08fadc2c139084340c00067ce1fce59c0652e15c0390843408b60d2ce1fce59c0e3f3d4343908434050aa7d3a1ece59c024b5503239084340854a123a1ece59c0a7ef90bd390843403e8743801dce59c07d70e3bb3908434009e7ae801dce59c0e99c9fe238084340925a28991cce59c0bf1df2e038084340333be6971cce59c00ce313573a084340b04225091dce59c0a1a2ea573a0843401b834e081dce59c0be2b27463b084340
+      bbox:
+      - -103.220798
+      - 38.0642358
+      - -103.2204914
+      - 38.0645063
+    metadata:
+      nrhp:
+        ref: '76000546'
+        name: Bent County Courthouse and Jail
+        resourceType: building
+        address: 725 Carson Ave.
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 1976-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -103.22052053099998
+        - 38.06413427000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000546.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000546.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000546
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 61bcc11b-b930-4231-9028-05d9091dc86b
+          version: 2
+          score: 53.7
+          distM: 11.3
+          areaM2: 622.2
+          height: 4.133548259735107
+          name: Bent County Courthouse and Jail
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 11.3m
+          - name-sim 1.00 'Bent County Courthouse and Jail'
+          centroid: &id009
+          - -103.2206425
+          - 38.064372
+        topCandidates:
+        - gers: 61bcc11b-b930-4231-9028-05d9091dc86b
+          version: 2
+          score: 53.7
+          distM: 11.3
+          areaM2: 622.2
+          height: 4.133548259735107
+          name: Bent County Courthouse and Jail
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 27cfa0b7-683c-4a2c-9a82-6e121154fd65
+          version: 4
+          score: 0
+          distM: 290.3
+          areaM2: 80.5
+          height: 3.6279985904693604
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.220511
+          - 38.0667964
+        - gers: 1515a708-8107-44de-8e40-8238f20e26e9
+          version: 4
+          score: 0
+          distM: 280.8
+          areaM2: 54.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2193096
+          - 38.0665203
+        - gers: 324033ef-46a4-4882-92f8-fa885f5c6e87
+          version: 4
+          score: 0
+          distM: 280.6
+          areaM2: 293.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2191555
+          - 38.0665397
+        - gers: cc5fce33-edb1-4cfa-b39b-351a36d6e582
+          version: 4
+          score: 0
+          distM: 293.5
+          areaM2: 159.4
+          height: 4.0089640617370605
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2189809
+          - 38.0665653
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: modified mansard roof, setbacks and open corner towers replaced by plain hip with oversized rear
+          chimneys; jail is separate building not modelled
+        judgeRounds: 1
+  unmatched-85000189:
+    gersId: null
+    nrhpRefs:
+    - '85000189'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85000189'
+      name: Prowers Bridge
+      city: Prowers
+      county: Bent
+      address: Cty. Rd. 34
+      lon: -102.76792011299995
+      lat: 38.09353383800004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85000189'
+        name: Prowers Bridge
+        resourceType: structure
+        address: Cty. Rd. 34
+        city: Prowers
+        county: Bent
+        state: COLORADO
+        certDate: 1985-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -102.76792011299995
+        - 38.09353383800004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000189.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000189.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000189
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-86002841:
+    gersId: null
+    nrhpRefs:
+    - '86002841'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Bent
+    countySlug: bent
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86002841'
+      name: Boggsville
+      city: Las Animas
+      county: Bent
+      address: S of Las Animas on CO 101
+      lon: -103.20813312902635
+      lat: 38.04229004569769
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86002841'
+        name: Boggsville
+        resourceType: district
+        address: S of Las Animas on CO 101
+        city: Las Animas
+        county: Bent
+        state: COLORADO
+        certDate: 1986-10-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 3
+        point:
+        - -103.20813312902635
+        - 38.04229004569769
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002841.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002841.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002841
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 933260b5-8663-4328-8348-f4fe01f8eabe
+          version: 4
+          score: 30
+          distM: 259.0
+          areaM2: 17.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2105895
+          - 38.043605
+        - gers: 64d9d888-b309-4022-857d-fca2d70c52ad
+          version: 4
+          score: 30.0
+          distM: 176.6
+          areaM2: 318.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2100767
+          - 38.0430434
+        - gers: 49e62e1a-9df5-4af7-912a-f25b5831aa7e
+          version: 4
+          score: 30
+          distM: 184.3
+          areaM2: 165.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2092
+          - 38.0438215
+        - gers: 419dd70d-bdbb-4b31-bee7-90be198f1b21
+          version: 4
+          score: 30
+          distM: 142.6
+          areaM2: 245.0
+          height: 2.9641311168670654
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -103.2084613
+          - 38.043667
+        - gers: ee382e7e-65cb-4d2b-a168-55cc8d19c54b
+          version: 4
+          score: 0
+          distM: 293.3
+          areaM2: 77.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -103.2114629
+          - 38.0428693
+      review: null

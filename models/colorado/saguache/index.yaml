@@ -1,0 +1,918 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Saguache
+countySlug: saguache
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -106.428851
+- 37.84024
+- -105.68685
+- 38.414539
+counts:
+  entries: 7
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 4
+  publishableRefs: 0
+models:
+  57856bc9-8a9d-4c14-8ada-67a7313002fa:
+    gersId: 57856bc9-8a9d-4c14-8ada-67a7313002fa
+    nrhpRefs:
+    - 08000710
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 08000710
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture:
+    - gersId: 57856bc9-8a9d-4c14-8ada-67a7313002fa
+      version: 1
+    footprintProblem: none
+    modelFile: 08000710/candidate.gltf
+    modelPath: models/colorado/saguache/08000710/candidate.gltf
+    bytes: 101298
+    sha256: fb878bfc6a86a587339063821a07efa5be7c9989b76671e83c6eae3ffab7be95
+    web:
+    - ref: 08000710
+      name: First Baptist Church of Moffat
+      city: Moffat
+      county: Saguache
+      address: 401 Lincoln Ave.
+      lon: -105.9057135
+      lat: 37.998378887499996
+      gers: 57856bc9-8a9d-4c14-8ada-67a7313002fa
+      eave: 5.4
+      total: 8.8
+    anchor:
+      lon: -105.9057135
+      lat: 37.998378887499996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b67a9807fa795ac07b922a40caff4240e5d022dbf9795ac06aebf18cc7ff424024b9fc87f4795ac0947e0c67c8ff424053b0c6d9f4795ac091c88855cdff4240ff1e61bdf6795ac07f2f8507cdff424094c72eacf6795ac0b57691f8cbff42401059a489f7795ac04a0856d5cbff4240b1225976f7795ac0bcdddca9caff4240b67a9807fa795ac07b922a40caff4240
+      bbox:
+      - -105.9058856
+      - 37.9982773
+      - -105.90555
+      - 37.9984538
+    metadata:
+      nrhp:
+        ref: 08000710
+        name: First Baptist Church of Moffat
+        resourceType: building
+        address: 401 Lincoln Ave.
+        city: Moffat
+        county: Saguache
+        state: COLORADO
+        certDate: 2008-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.90564824099994
+        - 37.99827982800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000710.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000710.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000710
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 57856bc9-8a9d-4c14-8ada-67a7313002fa
+          version: 1
+          score: 63.3
+          distM: 1.7
+          areaM2: 359.5
+          height: null
+          name: First Baptist Church of Moffat
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 1.7m
+          - name-sim 1.00 'First Baptist Church of Moffat'
+          centroid: &id003
+          - -105.9056967
+          - 37.9983526
+        topCandidates:
+        - gers: 57856bc9-8a9d-4c14-8ada-67a7313002fa
+          version: 1
+          score: 63.3
+          distM: 1.7
+          areaM2: 359.5
+          height: null
+          name: First Baptist Church of Moffat
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 1bd708ba-ce13-4038-a405-29e89f211243
+          version: 1
+          score: 14.4
+          distM: 25.6
+          areaM2: 91.9
+          height: 1.8108108043670654
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.9055476
+          - 37.998028
+        - gers: f36ee726-7dc9-4b42-97c4-1bcad3c4f937
+          version: 3
+          score: 12.9
+          distM: 216.9
+          areaM2: 263.0
+          height: 3.248452663421631
+          name: Free Spirit Christian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Free Spirit Christian Church'
+          centroid:
+          - -105.9080099
+          - 37.9991222
+        - gers: ab947fd3-9ab1-4343-b9f5-cf1d6e6f1416
+          version: 1
+          score: 12.7
+          distM: 27.3
+          areaM2: 39.3
+          height: 1.6910111904144287
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.9057872
+          - 37.998021
+        - gers: a47fa204-c367-471a-8b44-bd8d88476d82
+          version: 4
+          score: 1.1
+          distM: 38.9
+          areaM2: 275.5
+          height: 4.151412010192871
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.9061844
+          - 37.9983431
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 1.5
+        - 2.5
+        - 3.5
+        - 3.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Corner steeple plus two secondary steeples are present but oversized with garbled intersecting
+          roofs, and stained-glass/Palladian/south three-window rhythm is almost absent.
+        judgeRounds: 1
+  unmatched-10000537:
+    gersId: null
+    nrhpRefs:
+    - '10000537'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '10000537'
+      name: Sargents Water Tank, Denver and Rio Grande Railroad, Western Line
+      city: Sargents
+      county: Saguache
+      address: 45 Front St
+      lon: -106.41585070899998
+      lat: 38.40453882000003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '10000537'
+        name: Sargents Water Tank, Denver and Rio Grande Railroad, Western Line
+        resourceType: structure
+        address: 45 Front St
+        city: Sargents
+        county: Saguache
+        state: COLORADO
+        certDate: 2010-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -106.41585070899998
+        - 38.40453882000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/10000537.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/10000537.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/10000537
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 5eb8a3cd-64db-493e-b39a-4f4f1ba7c004
+          version: 4
+          score: 37.4
+          distM: 2.6
+          areaM2: 36.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.6m
+          centroid:
+          - -106.415913
+          - 38.4045345
+        - gers: 0e2946e7-a359-4ee3-bc29-3ffc6de83c13
+          version: 4
+          score: 20.5
+          distM: 19.5
+          areaM2: 195.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.5m
+          centroid:
+          - -106.4158621
+          - 38.4047602
+        - gers: 17a48dbb-00d2-4779-9cce-1b0624a0d251
+          version: 4
+          score: 20.3
+          distM: 19.7
+          areaM2: 81.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.7m
+          centroid:
+          - -106.415616
+          - 38.4046821
+        - gers: 4eaed458-8029-46e9-ae4e-15e74f9dd519
+          version: 4
+          score: 8.3
+          distM: 31.7
+          areaM2: 78.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.4154605
+          - 38.404678
+        - gers: d6830295-36e7-440c-8b0e-61f857e39d22
+          version: 4
+          score: 7.7
+          distM: 32.3
+          areaM2: 80.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.4154303
+          - 38.4045201
+      review: null
+  unmatched-100009333:
+    gersId: null
+    nrhpRefs:
+    - '100009333'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100009333'
+      name: Baca Land Grant No. 4-Baca Ranch Rural Historic Landscape
+      city: Crestone
+      county: Saguache
+      address: Cty. Rd. T
+      lon: -105.77544358337481
+      lat: 37.89819478184443
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100009333'
+        name: Baca Land Grant No. 4-Baca Ranch Rural Historic Landscape
+        resourceType: district
+        address: Cty. Rd. T
+        city: Crestone
+        county: Saguache
+        state: COLORADO
+        certDate: 2023-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 30
+        point:
+        - -105.77544358337481
+        - 37.89819478184443
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009333.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009333.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009333
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-14000433:
+    gersId: null
+    nrhpRefs:
+    - '14000433'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000433'
+      name: Saguache Downtown Historic District
+      city: Saguache
+      county: Saguache
+      address: Roughly 300 & 400 blks. of 4th St.
+      lon: -106.13747521346212
+      lat: 38.08684082685352
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000433'
+        name: Saguache Downtown Historic District
+        resourceType: district
+        address: Roughly 300 & 400 blks. of 4th St.
+        city: Saguache
+        county: Saguache
+        state: COLORADO
+        certDate: 2014-07-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 32
+        point:
+        - -106.13747521346212
+        - 38.08684082685352
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000433.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000433.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000433
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: c5b2b338-61af-47d2-9241-3a793ddafe20
+          version: 3
+          score: 62.4
+          distM: 7.6
+          areaM2: 122.4
+          height: 3.295578718185425
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.6m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.13761
+          - 38.0868315
+        - gers: ea92788d-facf-4d07-8da2-565a137f9ab3
+          version: 4
+          score: 50.5
+          distM: 19.5
+          areaM2: 494.8
+          height: 6.242746353149414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.5m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.1371475
+          - 38.0868768
+        - gers: f8b6b74f-6f18-4293-9705-0f46d78885d5
+          version: 4
+          score: 45.6
+          distM: 24.4
+          areaM2: 297.9
+          height: 3.731025457382202
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.4m
+          - polygon-overlap 1.00
+          centroid:
+          - -106.1371764
+          - 38.0870758
+        - gers: fcb90273-2dbb-491a-945c-97ef762488da
+          version: 1
+          score: 42.8
+          distM: 27.2
+          areaM2: 11.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -106.1375488
+          - 38.0870992
+        - gers: 229fd357-9b88-45e9-af29-908e4e4e2cd0
+          version: 4
+          score: 31.6
+          distM: 38.4
+          areaM2: 397.7
+          height: 1.3461858034133911
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00
+          centroid:
+          - -106.1379529
+          - 38.087271
+      review: null
+  8096ddcd-bdc2-460e-ac5f-ff2065664b0a:
+    gersId: 8096ddcd-bdc2-460e-ac5f-ff2065664b0a
+    nrhpRefs:
+    - '75000541'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75000541'
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture:
+    - gersId: 8096ddcd-bdc2-460e-ac5f-ff2065664b0a
+      version: 3
+    footprintProblem: none
+    modelFile: 75000541/candidate.gltf
+    modelPath: models/colorado/saguache/75000541/candidate.gltf
+    bytes: 64444
+    sha256: 93d2b302f8617448bf2bbb75b0fdb53e4df828a59767a7a7a9cd12af072fffcf
+    web:
+    - ref: '75000541'
+      name: Saguache School and Jail Buildings
+      city: Saguache
+      county: Saguache
+      address: U.S. 285 and San Juan Ave.
+      lon: -106.14454375000001
+      lat: 38.08785373333333
+      gers: 8096ddcd-bdc2-460e-ac5f-ff2065664b0a
+      eave: 3.8
+      total: 5.8
+    anchor:
+      lon: -106.14454375000001
+      lat: 38.08785373333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000920dff4440895ac0517d31a53f0b434097546d3741895ac0a47b8ca83f0b43404a720a3c41895ac0e71a66683c0b4340d45ee9213f895ac0ac5ed9603c0b43408c81751c3f895ac015a7ff51400b434032eebc4340895ac0fd643156400b4340920dff4440895ac0517d31a53f0b4340
+      bbox:
+      - -106.1446066
+      - 38.0877801
+      - -106.144477
+      - 38.0879009
+    metadata:
+      nrhp:
+        ref: '75000541'
+        name: Saguache School and Jail Buildings
+        resourceType: building
+        address: U.S. 285 and San Juan Ave.
+        city: Saguache
+        county: Saguache
+        state: COLORADO
+        certDate: 1975-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -106.14441288999996
+        - 38.08772338500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000541.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000541.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000541
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8096ddcd-bdc2-460e-ac5f-ff2065664b0a
+          version: 3
+          score: 31.5
+          distM: 8.5
+          areaM2: 138.3
+          height: 3.313215970993042
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 8.5m
+          centroid: &id006
+          - -106.1445388
+          - 38.0878364
+        topCandidates:
+        - gers: 8096ddcd-bdc2-460e-ac5f-ff2065664b0a
+          version: 3
+          score: 31.5
+          distM: 8.5
+          areaM2: 138.3
+          height: 3.313215970993042
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: a0008d82-6790-48b8-8bdf-da921c3d909f
+          version: 1
+          score: 16.9
+          distM: 23.1
+          areaM2: 114.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.1m
+          centroid:
+          - -106.1442993
+          - 38.0879839
+        - gers: dc5def67-6f4d-447e-ab82-4eb3509c378b
+          version: 1
+          score: 11.8
+          distM: 28.2
+          areaM2: 83.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -106.1442273
+          - 38.0874179
+        - gers: 9caceea4-0285-472c-a159-abc91f1ee825
+          version: 4
+          score: 6.8
+          distM: 33.2
+          areaM2: 127.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.144657
+          - 38.087409
+        - gers: 1ef2eee3-85de-4ef8-966d-b022622e690d
+          version: 4
+          score: 0
+          distM: 260.2
+          areaM2: 159.3
+          height: 1.277066707611084
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.1438535
+          - 38.0853719
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: Adobe school, adjoining jail and joining entrance porch (photo caption) are not clearly divided;
+          roofs overshoot and deep-set high windows/bars are sparse.
+        judgeRounds: 1
+  unmatched-80000926:
+    gersId: null
+    nrhpRefs:
+    - '80000926'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 263.7m score 0'
+    heldRefs: []
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000926'
+      name: Capilla de San Juan Bautista
+      city: La Garita
+      county: Saguache
+      address: NW of La Garita
+      lon: -106.26346481631246
+      lat: 37.85024011130844
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000926'
+        name: Capilla de San Juan Bautista
+        resourceType: building
+        address: NW of La Garita
+        city: La Garita
+        county: Saguache
+        state: COLORADO
+        certDate: 1980-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -106.26346481631246
+        - 37.85024011130844
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000926.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000926.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000926
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 4562dd37-92fc-47ef-a165-078690482d09
+          version: 4
+          score: 0
+          distM: 263.7
+          areaM2: 122.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.26634
+          - 37.8511075
+        - gers: d1835bb2-59c3-4bad-b2c1-a62d06fe7cdf
+          version: 4
+          score: 0
+          distM: 235.5
+          areaM2: 120.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -106.266073
+          - 37.850938
+      review: null
+  0f824821-9a4e-43fe-93bb-e730aa5b5781:
+    gersId: 0f824821-9a4e-43fe-93bb-e730aa5b5781
+    nrhpRefs:
+    - '86000011'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86000011'
+    county: Saguache
+    countySlug: saguache
+    alsoInCounties: []
+    overture:
+    - gersId: 0f824821-9a4e-43fe-93bb-e730aa5b5781
+      version: 1
+    footprintProblem: none
+    modelFile: 86000011/candidate.gltf
+    modelPath: models/colorado/saguache/86000011/candidate.gltf
+    bytes: 63155
+    sha256: 2ddb51908a6d758b393853af8ab27656e81dff5505e3711952926b44bd219cf8
+    web:
+    - ref: '86000011'
+      name: Creststone School
+      city: Crestone
+      county: Saguache
+      address: Cottonwood St. and Carbonate Ave.
+      lon: -105.7000088
+      lat: 37.9965747
+      gers: 0f824821-9a4e-43fe-93bb-e730aa5b5781
+      eave: 3.9
+      total: 6.0
+    anchor:
+      lon: -105.7000088
+      lat: 37.9965747
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000df516342cc6c5ac0f0390bd693ff424061890794cd6c5ac06db713db93ff4240e42208a1cd6c5ac0714bf5ae8bff424062eb634fcc6c5ac0f4cdeca98bff4240df516342cc6c5ac0f0390bd693ff4240
+      bbox:
+      - -105.7000506
+      - 37.9964497
+      - -105.699967
+      - 37.9966997
+    metadata:
+      nrhp:
+        ref: '86000011'
+        name: Creststone School
+        resourceType: building
+        address: Cottonwood St. and Carbonate Ave.
+        city: Crestone
+        county: Saguache
+        state: COLORADO
+        certDate: 1986-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -105.69985018199998
+        - 37.99657409900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000011.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000011.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000011
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 0f824821-9a4e-43fe-93bb-e730aa5b5781
+          version: 1
+          score: 29.6
+          distM: 10.4
+          areaM2: 195.6
+          height: 3.7064971923828125
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 10.4m
+          centroid: &id009
+          - -105.7000088
+          - 37.9965747
+        topCandidates:
+        - gers: 0f824821-9a4e-43fe-93bb-e730aa5b5781
+          version: 1
+          score: 29.6
+          distM: 10.4
+          areaM2: 195.6
+          height: 3.7064971923828125
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: a02f70c2-943e-425a-81f9-0cc7f5c67c84
+          version: 4
+          score: 22.2
+          distM: 17.8
+          areaM2: 123.8
+          height: 4.307005882263184
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.8m
+          centroid:
+          - -105.6995941
+          - 37.9966917
+        - gers: 2c6a3393-8347-4940-b62a-4bad943c0060
+          version: 3
+          score: 16.1
+          distM: 163.2
+          areaM2: 268.9
+          height: null
+          name: Crestone Eagle
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.65 'Crestone Eagle'
+          centroid:
+          - -105.7001643
+          - 37.9950219
+        - gers: f85b2b4e-c875-4423-a8f1-9288871632fd
+          version: 2
+          score: 15.3
+          distM: 218.9
+          areaM2: 859.1
+          height: 2.7725508213043213
+          name: Crestone Mercantile
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.61 'Crestone Mercantile'
+          centroid:
+          - -105.6980901
+          - 37.9949132
+        - gers: bd8bb360-fa08-4010-907e-876eea616de2
+          version: 3
+          score: 15.2
+          distM: 299.6
+          areaM2: 109.8
+          height: 2.960750102996826
+          name: Crestone Spirits
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.61 'Crestone Spirits'
+          centroid:
+          - -105.6983729
+          - 37.9940713
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Long seven-bay form is right but side windows are fewer than seven per side and projecting gabled
+          vestibule is barely legible at far end.
+        judgeRounds: 1

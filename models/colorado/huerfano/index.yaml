@@ -1,0 +1,1476 @@
+schema: nrhp-county-index/v1
+state: colorado
+county: Huerfano
+countySlug: huerfano
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=COLORADO, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -105.218142
+- 37.497341
+- -104.76699
+- 37.675955
+counts:
+  entries: 10
+  finished: 0
+  held: 8
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-02001134:
+    gersId: null
+    nrhpRefs:
+    - '02001134'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '02001134'
+      name: Maitland Arroyo Bridge
+      city: Walsenburg
+      county: Huerfano
+      address: CO 69 at Milepost 3.0
+      lon: -104.83392695399999
+      lat: 37.66595519400005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '02001134'
+        name: Maitland Arroyo Bridge
+        resourceType: structure
+        address: CO 69 at Milepost 3.0
+        city: Walsenburg
+        county: Huerfano
+        state: COLORADO
+        certDate: 2002-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -104.83392695399999
+        - 37.66595519400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001134.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001134.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001134
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  b86169e8-1502-431e-8f1d-8d562c785fbe:
+    gersId: b86169e8-1502-431e-8f1d-8d562c785fbe
+    nrhpRefs:
+    - '05001200'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '05001200'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: b86169e8-1502-431e-8f1d-8d562c785fbe
+      version: 1
+    footprintProblem: main-block
+    modelFile: 05001200/candidate.gltf
+    modelPath: models/colorado/huerfano/05001200/candidate.gltf
+    bytes: 287710
+    sha256: 5661eed6dfa06ea8ea6154ec829451d72c592ca99764d4d030d19d6958489f05
+    web:
+    - ref: '05001200'
+      name: Huerfano County High School
+      city: Walsenburg
+      county: Huerfano
+      address: 415 Walsen Ave.
+      lon: -104.78657705
+      lat: 37.6309208
+      gers: b86169e8-1502-431e-8f1d-8d562c785fbe
+      eave: 10.5
+      total: 11.3
+    anchor:
+      lon: -104.78657705
+      lat: 37.6309208
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000326da41158325ac0696ff085c9d042406cefae0e5b325ac0bed5dfb7c6d042402d57e47c56325ac053ee9980bad04240f3d4d97f53325ac0fe87aa4ebdd04240326da41158325ac0696ff085c9d04240
+      bbox:
+      - -104.7868077
+      - 37.6306916
+      - -104.7863464
+      - 37.63115
+    metadata:
+      nrhp:
+        ref: '05001200'
+        name: Huerfano County High School
+        resourceType: building
+        address: 415 Walsen Ave.
+        city: Walsenburg
+        county: Huerfano
+        state: COLORADO
+        certDate: 2005-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -104.78660928499994
+        - 37.63087971900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001200.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001200.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001200
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b86169e8-1502-431e-8f1d-8d562c785fbe
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 899.4
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -104.786577
+          - 37.6309208
+        topCandidates:
+        - gers: b86169e8-1502-431e-8f1d-8d562c785fbe
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 899.4
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 70561aea-c640-40b9-9ac5-b2bb430e1a0d
+          version: 4
+          score: 13.6
+          distM: 26.4
+          areaM2: 380.0
+          height: 3.915698289871216
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7865262
+          - 37.6305269
+        - gers: d89ed5bc-36e7-4572-a3bd-bad3ab4a402a
+          version: 4
+          score: 0
+          distM: 280.0
+          areaM2: 59.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7892467
+          - 37.6294017
+        - gers: fdcaaf10-6528-45fd-b25e-06841c302598
+          version: 4
+          score: 0
+          distM: 246.0
+          areaM2: 390.3
+          height: 3.7580089569091797
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7891531
+          - 37.6320365
+        - gers: 4228a0bb-e708-4874-a5fb-dd0a9f5237a0
+          version: 4
+          score: 0
+          distM: 283.3
+          areaM2: 201.6
+          height: 3.3979148864746094
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7891461
+          - 37.6291627
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Central entry projection/parapet emphasis of the dark-brick 3-story front is missing; render is
+          a regular sash-bay block with heavy flat roof slab and no legible main entrance hierarchy.
+        judgeRounds: 1
+  8d9b17ac-c9f8-4ea9-b1f6-d08e312e5245:
+    gersId: 8d9b17ac-c9f8-4ea9-b1f6-d08e312e5245
+    nrhpRefs:
+    - '100005435'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100005435'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: 8d9b17ac-c9f8-4ea9-b1f6-d08e312e5245
+      version: 1
+    footprintProblem: none
+    modelFile: 100005435/candidate.gltf
+    modelPath: models/colorado/huerfano/100005435/candidate.gltf
+    bytes: 132739
+    sha256: cc0582e4de0bee01653692d5576c227450d29e31c5a6475d4c9d56860ce3f20f
+    web:
+    - ref: '100005435'
+      name: Smith, Edwin L. Building
+      city: La Veta
+      county: Huerfano
+      address: 300 South Main St.
+      lon: -105.00872747999999
+      lat: 37.508657619999994
+      gers: 8d9b17ac-c9f8-4ea9-b1f6-d08e312e5245
+      eave: 7.0
+      total: 7.8
+    anchor:
+      lon: -105.00872747999999
+      lat: 37.508657619999994
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000a0c959338d405ac056c9117c1dc1424074c23a4492405ac0bb044c851dc14240f13f434992405ac0b23a281719c142409af5189b8c405ac05e0ebbef18c14240dcb694988c405ac009d0a56e1dc14240a0c959338d405ac056c9117c1dc14240
+      bbox:
+      - -105.0089286
+      - 37.5085735
+      - -105.0085813
+      - 37.5087134
+    metadata:
+      nrhp:
+        ref: '100005435'
+        name: Smith, Edwin L. Building
+        resourceType: building
+        address: 300 South Main St.
+        city: La Veta
+        county: Huerfano
+        state: COLORADO
+        certDate: 2020-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -105.00861099999997
+        - 37.50861100000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100005435.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100005435.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005435
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8d9b17ac-c9f8-4ea9-b1f6-d08e312e5245
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 464.9
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -105.0087542
+          - 37.5086443
+        topCandidates:
+        - gers: 8d9b17ac-c9f8-4ea9-b1f6-d08e312e5245
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 464.9
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 0293db81-6abd-4fbe-a0c3-fd933f79c59e
+          version: 1
+          score: 30.0
+          distM: 10.0
+          areaM2: 57.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.0m
+          centroid:
+          - -105.0086201
+          - 37.5084883
+        - gers: a9cb6e22-112b-4421-a644-6f5a976e0380
+          version: 1
+          score: 28.7
+          distM: 11.3
+          areaM2: 99.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.3m
+          centroid:
+          - -105.0087854
+          - 37.5087298
+        - gers: 193a2413-7ecd-4469-8e3d-d6b0c8c681e9
+          version: 1
+          score: 25.2
+          distM: 14.8
+          areaM2: 417.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.8m
+          centroid:
+          - -105.008712
+          - 37.5087979
+        - gers: bc99954f-602d-400b-97ab-1b34413f4c5c
+          version: 1
+          score: 22.4
+          distM: 17.6
+          areaM2: 242.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.6m
+          centroid:
+          - -105.0088377
+          - 37.5084445
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.5
+        - 2.5
+        - 3.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: No digitized nomination; two-story brick commercial block with flat parapet is inference from
+          name/footprint only and cannot be verified against text/photos.
+        judgeRounds: 1
+  23c9a3a4-d4b4-4c76-8410-79c2a72eb92f:
+    gersId: 23c9a3a4-d4b4-4c76-8410-79c2a72eb92f
+    nrhpRefs:
+    - '100011000'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100011000'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: 23c9a3a4-d4b4-4c76-8410-79c2a72eb92f
+      version: 2
+    footprintProblem: complex
+    modelFile: 100011000/candidate.gltf
+    modelPath: models/colorado/huerfano/100011000/candidate.gltf
+    bytes: 350866
+    sha256: 460e7634ca99626499f74fcd0e4ae703cba9a6aa34293fcc802868845b5f9614
+    web:
+    - ref: '100011000'
+      name: Oxford Hotel
+      city: Walsenburg
+      county: Huerfano
+      address: 118 W. 6th Street
+      lon: -104.78191766923077
+      lat: 37.62365857692308
+      gers: 23c9a3a4-d4b4-4c76-8410-79c2a72eb92f
+      eave: 10.0
+      total: 10.8
+    anchor:
+      lon: -104.78191766923077
+      lat: 37.62365857692308
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000e000000764aac310d325ac0bb61dba2cccf42401045dcf703325ac094fd4eeed2cf42401b32795e05325ac0afeaac16d8cf4240f0d709d407325ac003c12d69d6cf424049939c5d08325ac002452c62d8cf42404ed4d2dc0a325ac0b01ef7add6cf424077ddb64a0b325ac07f942243d8cf4240116b96700d325ac0095053cbd6cf4240e833a0de0c325ac0871b4bb3d4cf4240c9737d1f0e325ac05e8830d9d3cf4240b2ef2f270d325ac0a7d0d446d0cf424046674fb80d325ac04e4354e1cfcf42408ea0e7050e325ac06c5cffaecfcf4240764aac310d325ac0bb61dba2cccf4240
+      bbox:
+      - -104.782112
+      - 37.6234325
+      - -104.7814922
+      - 37.623791
+    metadata:
+      nrhp:
+        ref: '100011000'
+        name: Oxford Hotel
+        resourceType: building
+        address: 118 W. 6th Street
+        city: Walsenburg
+        county: Huerfano
+        state: COLORADO
+        certDate: 2024-11-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -104.78172999999998
+        - 37.62357000000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011000.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011000.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011000
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 23c9a3a4-d4b4-4c76-8410-79c2a72eb92f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1300.0
+          height: 3.8749709129333496
+          name: La Plaza Inn
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -104.7818359
+          - 37.6236332
+        topCandidates:
+        - gers: 23c9a3a4-d4b4-4c76-8410-79c2a72eb92f
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1300.0
+          height: 3.8749709129333496
+          name: La Plaza Inn
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 089fe79c-9f6d-4d73-a69b-27925ea7acfc
+          version: 2
+          score: 12.9
+          distM: 27.1
+          areaM2: 2797.8
+          height: 5.002479076385498
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7814348
+          - 37.624069
+        - gers: 139d0535-014e-46d7-9d8f-4608ac276350
+          version: 2
+          score: 8.8
+          distM: 31.2
+          areaM2: 626.6
+          height: 3.865841865539551
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7818182
+          - 37.623145
+        - gers: 390849ac-250a-4c7d-9aee-ed0469aa914c
+          version: 4
+          score: 3.1
+          distM: 36.9
+          areaM2: 74.6
+          height: 2.7978880405426025
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7817414
+          - 37.6239397
+        - gers: e8f92801-8274-457e-9cdb-a14c70eee771
+          version: 1
+          score: 0
+          distM: 179.1
+          areaM2: 67.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.7822285
+          - 37.6219439
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.5
+        - 2.5
+        - 2.5
+        mean: 2.5
+        verdict: HELD
+        largestDiscrepancy: No digitized nomination; three-story flat-parapet hotel block is inference, and the 54x32m complex/merged
+          footprint is modelled as one undifferentiated slab with sparse windows.
+        judgeRounds: 1
+  b3e26910-cf5a-4b88-a0ad-b8c2a2c9a9a0:
+    gersId: b3e26910-cf5a-4b88-a0ad-b8c2a2c9a9a0
+    nrhpRefs:
+    - '100011507'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100011507'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: b3e26910-cf5a-4b88-a0ad-b8c2a2c9a9a0
+      version: 2
+    footprintProblem: none
+    modelFile: 100011507/candidate.gltf
+    modelPath: models/colorado/huerfano/100011507/candidate.gltf
+    bytes: 224612
+    sha256: d9c5722ba396649241a2553365da57be08ace579124c1d07d8dce7558b78738a
+    web:
+    - ref: '100011507'
+      name: Walsenburg Mercantile
+      city: Walsenburg
+      county: Huerfano
+      address: 408 Russell Avenue
+      lon: -104.779951625
+      lat: 37.62594505
+      gers: b3e26910-cf5a-4b88-a0ad-b8c2a2c9a9a0
+      eave: 7.2
+      total: 8.0
+    anchor:
+      lon: -104.779951625
+      lat: 37.62594505
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000cac0a673ea315ac06f34362a26d0424027a3ca30ee315ac02f3773a323d042407c968c08eb315ac0536639bf17d04240dddbe33be7315ac0b7ddba511ad04240cac0a673ea315ac06f34362a26d04240
+      bbox:
+      - -104.780163
+      - 37.6257247
+      - -104.7797384
+      - 37.6261647
+    metadata:
+      nrhp:
+        ref: '100011507'
+        name: Walsenburg Mercantile
+        resourceType: building
+        address: 408 Russell Avenue
+        city: Walsenburg
+        county: Huerfano
+        state: COLORADO
+        certDate: 2025-03-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -104.77998999999994
+        - 37.625950000000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011507.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011507.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011507
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b3e26910-cf5a-4b88-a0ad-b8c2a2c9a9a0
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 963.9
+          height: 4.4959259033203125
+          name: Walsenburg Mercantile
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Walsenburg Mercantile'
+          centroid: &id012
+          - -104.7799514
+          - 37.6259446
+        topCandidates:
+        - gers: b3e26910-cf5a-4b88-a0ad-b8c2a2c9a9a0
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 963.9
+          height: 4.4959259033203125
+          name: Walsenburg Mercantile
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 8ad8c647-58fe-41d8-9fcc-0de08b0662ca
+          version: 4
+          score: 20.4
+          distM: 19.6
+          areaM2: 178.4
+          height: 2.9077112674713135
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.6m
+          centroid:
+          - -104.7797819
+          - 37.6261257
+        - gers: e650029b-0066-4ad6-8613-7f72b13bdba1
+          version: 1
+          score: 14.4
+          distM: 242.8
+          areaM2: 192.0
+          height: null
+          name: Walsenburg Mining Museum
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Walsenburg Mining Museum'
+          centroid:
+          - -104.7823314
+          - 37.6246823
+        - gers: 3d2e7de0-7908-4201-84d0-23f934d60193
+          version: 4
+          score: 9.7
+          distM: 30.3
+          areaM2: 650.0
+          height: 3.336726188659668
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7795896
+          - 37.6260764
+        - gers: 582442a4-6630-415a-be4b-f6a1e82f495d
+          version: 2
+          score: 0
+          distM: 184.3
+          areaM2: 773.9
+          height: 4.141066551208496
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7822768
+          - 37.6257102
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.5
+        - 2.5
+        - 3.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: No digitized nomination; two-story mercantile flat-parapet form, bays and brick palette are inference
+          from name/footprint only, unverifiable against text/photos.
+        judgeRounds: 1
+  unmatched-11000607:
+    gersId: null
+    nrhpRefs:
+    - '11000607'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '11000607'
+      name: Veta Pass
+      city: La Veta
+      county: Huerfano
+      address: 3652, 3665, 3688 Cty. Rd. 443
+      lon: -105.20514210140409
+      lat: 37.58813078239825
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '11000607'
+        name: Veta Pass
+        resourceType: district
+        address: 3652, 3665, 3688 Cty. Rd. 443
+        city: La Veta
+        county: Huerfano
+        state: COLORADO
+        certDate: 2011-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 10
+        point:
+        - -105.20514210140409
+        - 37.58813078239825
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000607.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000607.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000607
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  4e927a3a-5d1c-4a75-8624-f7b7fa7bc486:
+    gersId: 4e927a3a-5d1c-4a75-8624-f7b7fa7bc486
+    nrhpRefs:
+    - '73000476'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '73000476'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: 4e927a3a-5d1c-4a75-8624-f7b7fa7bc486
+      version: 2
+    footprintProblem: footprint
+    modelFile: 73000476/candidate.gltf
+    modelPath: models/colorado/huerfano/73000476/candidate.gltf
+    bytes: 319004
+    sha256: e91f6d49baaf049c6dd22d559bb170db10b252585f546f100f8e9fd686d2405b
+    web:
+    - ref: '73000476'
+      name: Huerfano County Courthouse and Jail
+      city: Walsenburg
+      county: Huerfano
+      address: 400 Main St.
+      lon: -104.78203735
+      lat: 37.62482824166667
+      gers: 4e927a3a-5d1c-4a75-8624-f7b7fa7bc486
+      eave: 8.0
+      total: 27.4
+    anchor:
+      lon: -104.78203735
+      lat: 37.62482824166667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000e19ba6cf0e325ac01491065cfccf424010ecf82f10325ac04401367bfbcf4240cf5ec7c90e325ac035c291f6f5cf4240db85e63a0d325ac0c9c3e7f3f6cf424041930e200d325ac08878358af6cf4240a10040040b325ac0e64c24e2f7cf42403cf3171f0b325ac093d8ff4af8cf42402bbc708c09325ac07ad8b04bf9cf42406c49a2f20a325ac08a1755d0fecf42406b436a7f0c325ac01f95acd4fdcf42409af5189b0c325ac0489e9042fecf4240104e55eb0e325ac03d9aeac9fccf4240e19ba6cf0e325ac01491065cfccf4240
+      bbox:
+      - -104.782238
+      - 37.6246937
+      - -104.7818328
+      - 37.6249638
+    metadata:
+      nrhp:
+        ref: '73000476'
+        name: Huerfano County Courthouse and Jail
+        resourceType: building
+        address: 400 Main St.
+        city: Walsenburg
+        county: Huerfano
+        state: COLORADO
+        certDate: 1973-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -104.78183321399996
+        - 37.62476882100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000476.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000476.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000476
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4e927a3a-5d1c-4a75-8624-f7b7fa7bc486
+          version: 2
+          score: 57.8
+          distM: 2.7
+          areaM2: 652.0
+          height: 8.058796882629395
+          name: Huerfeno County Courthouse
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 2.7m
+          - name-sim 0.82 'Huerfeno County Courthouse'
+          centroid: &id015
+          - -104.7820358
+          - 37.6248291
+        topCandidates:
+        - gers: 4e927a3a-5d1c-4a75-8624-f7b7fa7bc486
+          version: 2
+          score: 57.8
+          distM: 2.7
+          areaM2: 652.0
+          height: 8.058796882629395
+          name: Huerfeno County Courthouse
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 4fbd2ff9-d67d-4350-894b-c8eda42330de
+          version: 2
+          score: 13.6
+          distM: 77.7
+          areaM2: 1094.6
+          height: 4.689656734466553
+          name: Huerfano County Judicial Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Huerfano County Judicial Center'
+          centroid:
+          - -104.7827208
+          - 37.6242495
+        - gers: e650029b-0066-4ad6-8613-7f72b13bdba1
+          version: 1
+          score: 3.3
+          distM: 36.7
+          areaM2: 192.0
+          height: null
+          name: Walsenburg Mining Museum
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -104.7823314
+          - 37.6246823
+        - gers: 089fe79c-9f6d-4d73-a69b-27925ea7acfc
+          version: 2
+          score: 2.1
+          distM: 37.9
+          areaM2: 2797.8
+          height: 5.002479076385498
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7814348
+          - 37.624069
+        - gers: 582442a4-6630-415a-be4b-f6a1e82f495d
+          version: 2
+          score: 0
+          distM: 100.5
+          areaM2: 773.9
+          height: 4.141066551208496
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -104.7822768
+          - 37.6257102
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.0
+        - 3.5
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Central 90-ft tower is a plain shaft with no pyramidal roof/finial, pedimented wing, open porch/balcony
+          or arched detail dominating the photo; adjacent jail omitted, hip roof reads as flat slab.
+        judgeRounds: 1
+  c69014e6-c0a8-4fb9-90de-d5599a31739c:
+    gersId: c69014e6-c0a8-4fb9-90de-d5599a31739c
+    nrhpRefs:
+    - '80000902'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000902'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: c69014e6-c0a8-4fb9-90de-d5599a31739c
+      version: 1
+    footprintProblem: footprint
+    modelFile: 80000902/candidate.gltf
+    modelPath: models/colorado/huerfano/80000902/candidate.gltf
+    bytes: 50216
+    sha256: 0caef5902be4489881a206219e83d1d4806362bc4b5b8643d398bdea833096a7
+    web:
+    - ref: '80000902'
+      name: La Veta Pass Narrow Gauge Railroad Depot
+      city: La Veta
+      county: Huerfano
+      address: Off U.S. 160
+      lon: -105.2036966
+      lat: 37.59315686666667
+      gers: c69014e6-c0a8-4fb9-90de-d5599a31739c
+      eave: 3.6
+      total: 5.4
+    anchor:
+      lon: -105.2036966
+      lat: 37.59315686666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000975ef646084d5ac0da67df26edcb42404ea95cf2094d5ac0f1193f43eecb4240953e19880a4d5ac016b4da0deccb42407299e491094d5ac0b7c5466aebcb4240a8dd5449094d5ac0d47c957ceccb424013382394084d5ac01cb9c903eccb4240975ef646084d5ac0da67df26edcb4240
+      bbox:
+      - -105.2037678
+      - 37.5931218
+      - -105.2036302
+      - 37.5932087
+    metadata:
+      nrhp:
+        ref: '80000902'
+        name: La Veta Pass Narrow Gauge Railroad Depot
+        resourceType: building
+        address: Off U.S. 160
+        city: La Veta
+        county: Huerfano
+        state: COLORADO
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -105.20382596699994
+        - 37.59306358200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000902.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000902.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000902
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c69014e6-c0a8-4fb9-90de-d5599a31739c
+          version: 1
+          score: 30.0
+          distM: 10.0
+          areaM2: 62.8
+          height: null
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          evidence: &id017
+          - dist 10.0m
+          centroid: &id018
+          - -105.2037042
+          - 37.5931651
+        topCandidates:
+        - gers: c69014e6-c0a8-4fb9-90de-d5599a31739c
+          version: 1
+          score: 30.0
+          distM: 10.0
+          areaM2: 62.8
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: cf5ed9b7-5b42-4eab-b378-fc14b5b8a65b
+          version: 1
+          score: 0
+          distM: 107.7
+          areaM2: 70.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.2033326
+          - 37.59399
+        - gers: 623b9030-a908-4f6e-ac0a-e76aad36fa72
+          version: 3
+          score: 0
+          distM: 44.8
+          areaM2: 484.9
+          height: 3.3517825603485107
+          name: Old Depot
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.203402
+          - 37.5934337
+        - gers: c74fa121-c8f0-4da9-bf98-7261dea30ffd
+          version: 2
+          score: 0
+          distM: 41.3
+          areaM2: 224.6
+          height: 3.064607620239258
+          name: Chapel-By-The-Wayside
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.2033558
+          - 37.592853
+        - gers: 1ad4a59b-a504-42b1-b1a5-7a48be387759
+          version: 1
+          score: 0
+          distM: 123.8
+          areaM2: 171.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -105.2023181
+          - 37.5930708
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: L-plan lost in rectangle and roof is an oversized steep plane dwarfing the small white stucco
+          depot; boarded-slat openings and 3-bay north facade rhythm not legible.
+        judgeRounds: 1
+  89f71dc3-9e7a-49a0-8659-2882d04d8da6:
+    gersId: 89f71dc3-9e7a-49a0-8659-2882d04d8da6
+    nrhpRefs:
+    - '86002950'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86002950'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: 89f71dc3-9e7a-49a0-8659-2882d04d8da6
+      version: 1
+    footprintProblem: shared
+    modelFile: 86002950/candidate.gltf
+    modelPath: models/colorado/huerfano/86002950/candidate.gltf
+    bytes: 101736
+    sha256: 6583f06059414e56c8af5dbb2a55767974d73d0bbaa4fd210d017cd966ffd56a
+    web:
+    - ref: '86002950'
+      name: Francisco Plaza
+      city: Le Veta
+      county: Huerfano
+      address: 312 S. Main St.
+      lon: -105.00968699
+      lat: 37.507602320000004
+      gers: 89f71dc3-9e7a-49a0-8659-2882d04d8da6
+      eave: 3.8
+      total: 5.6
+    anchor:
+      lon: -105.00968699
+      lat: 37.507602320000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000382394089e405ac02d3b6986f9c0424013109370a1405ac06e10525cfac042404e113baea1405ac0ab6285b6f7c04240077f1a52a0405ac02856574ff7c04240383701e19e405ac0940c4ae2f6c04240fdaebe709d405ac0ffc23c75f6c042400fa782409d405ac07b7c8c03f9c042406277cb1f9d405ac04a20cabcfac04240b65e1d119d405ac07fbdc282fbc04240e5f626e19d405ac01ab09a9dfbc04240382394089e405ac02d3b6986f9c04240
+      bbox:
+      - -105.0098682
+      - 37.5075213
+      - -105.0095866
+      - 37.5076787
+    metadata:
+      nrhp:
+        ref: '86002950'
+        name: Francisco Plaza
+        resourceType: building
+        address: 312 S. Main St.
+        city: Le Veta
+        county: Huerfano
+        state: COLORADO
+        certDate: 1986-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.00971710899995
+        - 37.50761113400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002950.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002950.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002950
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 89f71dc3-9e7a-49a0-8659-2882d04d8da6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 249.6
+          height: null
+          name: Fort East Wing
+          sources: &id019
+          - OpenStreetMap
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id021
+          - -105.0097156
+          - 37.5075902
+        topCandidates:
+        - gers: 89f71dc3-9e7a-49a0-8659-2882d04d8da6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 249.6
+          height: null
+          name: Fort East Wing
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 2e131342-0d7d-42c7-a98c-342f61c895f7
+          version: 1
+          score: 25.9
+          distM: 14.1
+          areaM2: 308.2
+          height: null
+          name: Fort West Wing
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.1m
+          centroid:
+          - -105.009991
+          - 37.5075699
+        - gers: 5321da82-70a5-43b5-b2d4-597156d863d6
+          version: 3
+          score: 25.5
+          distM: 14.5
+          areaM2: 382.9
+          height: 5.677523136138916
+          name: La Veta Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.5m
+          centroid:
+          - -105.0094021
+          - 37.50754
+        - gers: ae2229c7-22b8-4ed3-9640-0f83feeca296
+          version: 3
+          score: 21.0
+          distM: 19.0
+          areaM2: 659.1
+          height: 4.759243965148926
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.0m
+          centroid:
+          - -105.0094524
+          - 37.5078285
+        - gers: 19b6898e-9c59-4655-961e-00f2909ee822
+          version: 1
+          score: 18.5
+          distM: 21.5
+          areaM2: 122.1
+          height: null
+          name: Fire House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          centroid:
+          - -105.0098675
+          - 37.5078487
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.5
+        - 2.5
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Only east wing modelled as a gable-roofed block with floating porch slabs; U-shaped adobe plaza
+          around courtyard (west wing + courtyard) that defines the property is absent.
+        judgeRounds: 1
+  8ad90918-04ec-4019-a3f9-078e9b1046c8:
+    gersId: 8ad90918-04ec-4019-a3f9-078e9b1046c8
+    nrhpRefs:
+    - '93001376'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '93001376'
+    county: Huerfano
+    countySlug: huerfano
+    alsoInCounties: []
+    overture:
+    - gersId: 8ad90918-04ec-4019-a3f9-078e9b1046c8
+      version: 3
+    footprintProblem: none
+    modelFile: 93001376/candidate.gltf
+    modelPath: models/colorado/huerfano/93001376/candidate.gltf
+    bytes: 172039
+    sha256: 6eb572362f63dc7a921f65996868d4d9e2853f26e69a5be63e6e21a8cf1f1e37
+    web:
+    - ref: '93001376'
+      name: Lamme Hospital
+      city: La Veta
+      county: Huerfano
+      address: 314 S. Main St.
+      lon: -105.00937510714286
+      lat: 37.507282
+      gers: 8ad90918-04ec-4019-a3f9-078e9b1046c8
+      eave: 7.0
+      total: 9.6
+    anchor:
+      lon: -105.00937510714286
+      lat: 37.507282
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000db8bc3f498405ac0c0e556adf1c042406fe6a1009b405ac0a8a388b1f1c04240b1a71dfe9a405ac05ccaf962efc0424081542f649a405ac0740cc85eefc04240f8b53f619a405ac0f1d187d3eec042404698a25c9a405ac0744012f6edc04240ce61084a9b405ac0c83e6df9edc042408da08c4c9b405ac07c65deaaebc04240b23a281799405ac01c2f9397ebc042407079ac1999405ac0f8f65388ecc0424083a5ba8097405ac0f8f65388ecc04240be61478897405ac03e6fcf98eec042402fbe688f97405ac07f86376bf0c042409aca47f798405ac097c80567f0c04240db8bc3f498405ac0c0e556adf1c04240
+      bbox:
+      - -105.0094787
+      - 37.5071897
+      - -105.009247
+      - 37.5073759
+    metadata:
+      nrhp:
+        ref: '93001376'
+        name: Lamme Hospital
+        resourceType: building
+        address: 314 S. Main St.
+        city: La Veta
+        county: Huerfano
+        state: COLORADO
+        certDate: 1993-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -105.00926449099995
+        - 37.50734076200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001376.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001376.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001376
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8ad90918-04ec-4019-a3f9-078e9b1046c8
+          version: 3
+          score: 39.6
+          distM: 0.4
+          areaM2: 321.0
+          height: 5.949070453643799
+          name: 1899 Bed & Breakfast Inn
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - dist 0.4m
+          centroid: &id024
+          - -105.0093657
+          - 37.5072796
+        topCandidates:
+        - gers: 8ad90918-04ec-4019-a3f9-078e9b1046c8
+          version: 3
+          score: 39.6
+          distM: 0.4
+          areaM2: 321.0
+          height: 5.949070453643799
+          name: 1899 Bed & Breakfast Inn
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 5321da82-70a5-43b5-b2d4-597156d863d6
+          version: 3
+          score: 25.0
+          distM: 15.0
+          areaM2: 382.9
+          height: 5.677523136138916
+          name: La Veta Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.0m
+          centroid:
+          - -105.0094021
+          - 37.50754
+        - gers: 3c7a2add-16e9-4bb1-a895-a6412ad2a418
+          version: 1
+          score: 21.6
+          distM: 18.4
+          areaM2: 93.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.4m
+          centroid:
+          - -105.0095233
+          - 37.5073717
+        - gers: ccccaa54-7647-46c2-b1ac-c6593bff76f4
+          version: 1
+          score: 16.4
+          distM: 23.6
+          areaM2: 81.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -105.0095547
+          - 37.5072109
+        - gers: f10290b7-fbc6-4afc-8d20-366a634d3f99
+          version: 2
+          score: 12.6
+          distM: 27.4
+          areaM2: 132.6
+          height: 6.59224271774292
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -105.0093432
+          - 37.5070407
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.5
+        - 3.5
+        - 3.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: Front porch with cornice/posts on cut-stone base and prominent gabled fishscale dormers in photo
+          are not legible (one tiny dormer fragment); square hip-roof block reads generic Foursquare.
+        judgeRounds: 1
