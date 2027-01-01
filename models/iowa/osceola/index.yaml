@@ -1,0 +1,135 @@
+schema: nrhp-county-index/v1
+state: iowa
+county: Osceola
+countySlug: osceola
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=IOWA, deduped by ref)
+boundsEnvelopePlus1km:
+- -95.759922
+- 43.393064
+- -95.735922
+- 43.411064
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e:
+    gersId: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
+    nrhpRefs:
+    - '81000261'
+    status: held
+    publishable: false
+    held: true
+    heldReason: Portico now two storeys but columns read thin/clustered under a small triangular pediment; photos show flat
+      entablature/balustrade with oculi above paired tall sash, which still reads narrow.
+    heldRefs:
+    - '81000261'
+    county: Osceola
+    countySlug: osceola
+    alsoInCounties: []
+    overture:
+    - gersId: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
+      version: 2
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 374529
+    sha256: db5d1d6b624fdde108e83629f389c7c7e44a525bf6aa3811443c82b287718896
+    web:
+    - ref: '81000261'
+      name: Osceola County Courthouse
+      city: Sibley
+      county: Osceola
+      address: 3rd Ave. and 8th St.
+      lon: -95.74934854
+      lat: 43.40209264
+      gers: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
+      eave: 11.5
+      total: 13.0
+    anchor:
+      lon: -95.74934854
+      lat: 43.40209264
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000e000000be6081f9f5ef57c00ed76a0f7bb34540b17e7dbef7ef57c0cd71135a7bb3454081841733f8ef57c02f1c638275b34540caaf7a1bf6ef57c023884e2a75b34540bea59c2ff6ef57c03c889d2974b34540ffaecf9cf5ef57c05fd4491174b345401d554d10f5ef57c018e0ccf973b3454041a1f9f7f4ef57c089c3883375b3454090d14bd6f2ef57c053b0c6d974b34540d1089167f2ef57c05cea7b687ab345400c040132f4ef57c04404d2b47ab3454048927b15f4ef57c0550d67237cb345408eaed2ddf5ef57c0a967e66e7cb34540be6081f9f5ef57c00ed76a0f7bb34540
+      bbox:
+      - -95.7495239
+      - 43.4019768
+      - -95.7491702
+      - 43.4022349
+    metadata:
+      nrhp:
+        ref: '81000261'
+        name: Osceola County Courthouse
+        resourceType: building
+        address: 3rd Ave. and 8th St.
+        city: Sibley
+        county: Osceola
+        state: IOWA
+        certDate: 1981-07-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000261.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000261.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000261
+      match:
+        candidates:
+        - gers: f63bddd5-ab3e-4dcf-9a98-2dabc5f657ed
+          version: 4
+          score: 26.9
+          distM: 13.1
+          areaM2: 105.5
+          name: null
+          evidence:
+          - dist 13.1m
+        - gers: 5a4e4a7a-549a-49fe-af9d-e8b3e6ff1e6e
+          version: 2
+          score: 25.0
+          distM: 101.9
+          areaM2: 581.2
+          name: Osceola County Courthouse
+          evidence:
+          - name-sim 1.00 'Osceola County Courthouse'
+        - gers: bdd7c364-9f0b-42fe-90b8-8439b479778f
+          version: 2
+          score: 15.2
+          distM: 119.5
+          areaM2: 515.0
+          name: Osceola County Sheriff's Office
+          evidence:
+          - name-sim 0.61 'Osceola County Sheriff's Office'
+        - gers: c3140eab-b57c-4b7b-af36-1cf4bfe56585
+          version: 4
+          score: 11.4
+          distM: 28.6
+          areaM2: 155.4
+          name: null
+          evidence: []
+        - gers: be3585d3-b05e-4af3-9d37-2b08b724206e
+          version: 4
+          score: 10.6
+          distM: 29.4
+          areaM2: 138.6
+          name: null
+          evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: Portico now two storeys but columns read thin/clustered under a small triangular pediment; photos show
+          flat entablature/balustrade with oculi above paired tall sash, which still reads narrow.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

@@ -1,0 +1,432 @@
+schema: nrhp-county-index/v1
+state: iowa
+county: Wayne
+countySlug: wayne
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=IOWA, deduped by ref)
+boundsEnvelopePlus1km:
+- -93.508787
+- 40.614772
+- -93.307379
+- 40.766917
+counts:
+  entries: 4
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  b04dbb22-c65a-4a28-a17d-7bec71cb91c3:
+    gersId: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
+    nrhpRefs:
+    - '100004426'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Substitute evidence only (nomination not digitized): hotel red brick/frieze/cornice now read, but adjacent
+      bank renders as a whole cream block (only its cornice should be tan) and porch columns read dark/thin; outline merges
+      hotel+bank, split estimated, porch outside outline.'
+    heldRefs:
+    - '100004426'
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
+      version: 1
+    footprintProblem: too-big
+    modelFile: null
+    modelPath: null
+    bytes: 390433
+    sha256: b4efeb0e3a3d17e183fa1a83392be2109d7a3b6a96603483c03aa3ce5d7232a7
+    web:
+    - ref: '100004426'
+      name: Hotel Rea
+      city: Corydon
+      county: Wayne
+      address: 207 W. State St.
+      lon: -93.3193974
+      lat: 40.75799887
+      gers: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
+      eave: 8.8
+      total: 9.4
+    anchor:
+      lon: -93.3193974
+      lat: 40.75799887
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000090000005b96afcb705457c03db7d09508614440fa6afde3735457c0193d128a086144407dedf4de735457c0c245387705614440eed34c52745457c02d866176056144409bd5f14e745457c0e1acd22703614440e7d6b5076b5457c08ddc894803614440f913950d6b5457c06265d938076144409d572bc9705457c06d6fb724076144405b96afcb705457c03db7d09508614440
+      bbox:
+      - -93.3195997
+      - 40.7579088
+      - -93.3190326
+      - 40.7580745
+    metadata:
+      nrhp:
+        ref: '100004426'
+        name: Hotel Rea
+        resourceType: building
+        address: 207 W. State St.
+        city: Corydon
+        county: Wayne
+        state: IOWA
+        certDate: 2020-05-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004426.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004426.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004426
+      match:
+        candidates:
+        - gers: b04dbb22-c65a-4a28-a17d-7bec71cb91c3
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 702.8
+          name: null
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+        - gers: 25c4be38-b9d7-4cab-990a-5cb81a4fd0f4
+          version: 1
+          score: 27.4
+          distM: 12.6
+          areaM2: 1010.0
+          name: null
+          evidence:
+          - dist 12.6m
+        - gers: ab5a3937-b8bd-484e-b4d0-00646881d072
+          version: 1
+          score: 15.4
+          distM: 24.6
+          areaM2: 879.6
+          name: null
+          evidence:
+          - dist 24.6m
+        - gers: 28714611-bba3-4f35-8f21-f803e2abec36
+          version: 1
+          score: 3.5
+          distM: 36.5
+          areaM2: 370.2
+          name: Wayne Theatre
+          evidence: []
+        - gers: db66347c-5b68-4f50-930f-c847aa190b90
+          version: 4
+          score: 0.0
+          distM: 296.2
+          areaM2: 79.2
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: 'Substitute evidence only (nomination not digitized): hotel red brick/frieze/cornice now read, but adjacent
+          bank renders as a whole cream block (only its cornice should be tan) and porch columns read dark/thin; outline merges
+          hotel+bank, split estimated, porch outside outline.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  unmatched-75000701:
+    gersId: null
+    nrhpRefs:
+    - '75000701'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building: no defensible footprint match at/above threshold in Overture 2026-12-16.0 (tier by candidate score
+      in metadata)'
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000701'
+      name: Pleasant Hill School
+      city: Lineville
+      county: Wayne
+      address: 3 mi. N of Lineville on U.S. 65
+      lon: -93.49678695899996
+      lat: 40.62377217000005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75000701'
+        name: Pleasant Hill School
+        resourceType: building
+        address: 3 mi. N of Lineville on U.S. 65
+        city: Lineville
+        county: Wayne
+        state: IOWA
+        certDate: 1975-05-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000701.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000701.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000701
+      match:
+        candidates:
+        - gers: aa27e919-f532-4894-9c4a-0bd1cd9d9d61
+          version: 1
+          score: 0.0
+          distM: 175.4
+          areaM2: 93.1
+          name: null
+          evidence: []
+  69807a95-9ba8-453f-8dcd-c9716d31ec15:
+    gersId: 69807a95-9ba8-453f-8dcd-c9716d31ec15
+    nrhpRefs:
+    - '79000947'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Stage-5 fix verified in render: 1918 SW addition is now pale clapboard with a flat wide-eaved slab roof and
+      five-window band tight below the eaves, restoring brick-vs-frame contrast vs nomination photo 5. Still held: addition
+      slab/volume is oversized and cream-dominant, east porch spindle/frieze and blind triangular dormers/deck balustrade
+      remain token vs photos 1/3, and the unexplained SE lobe of the merged outline remains unmodelled, so footprint fit stays
+      below gate.'
+    heldRefs:
+    - '79000947'
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 69807a95-9ba8-453f-8dcd-c9716d31ec15
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: null
+    modelPath: null
+    bytes: 477137
+    sha256: 266c118ba5405e194a640aa2d55e904407bce7428b08b71a4b91436560095884
+    web:
+    - ref: '79000947'
+      name: Tedford, W. H., House
+      city: Corydon
+      county: Wayne
+      address: 312 S. West St.
+      lon: -93.32363563
+      lat: 40.75680206
+      gers: 69807a95-9ba8-453f-8dcd-c9716d31ec15
+      eave: 7.6
+      total: 10.2
+    anchor:
+      lon: -93.32363563
+      lat: 40.75680206
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000d000000f10cbf40b55457c06420cf2edf6044402194f771b45457c04cde0033df604440f10f5b7ab45457c003209331e360444085af54bcb65457c07465ab26e36044407f935cb4b65457c034ca445bdf6044409c470f8db85457c0cf8e0a52df604440546a9b87b85457c030890edcdc60444002898109b75457c0d685c4e2dc604440f6679a0bb75457c0d0f0660dde6044400e373badb65457c0fa6f140fde60444085984baab65457c01e1e1db2dc604440748fb63bb55457c0c51ad3b8dc604440f10cbf40b55457c06420cf2edf604440
+      bbox:
+      - -93.3237641
+      - 40.7567351
+      - -93.3235135
+      - 40.7569334
+    metadata:
+      nrhp:
+        ref: '79000947'
+        name: Tedford, W. H., House
+        resourceType: building
+        address: 312 S. West St.
+        city: Corydon
+        county: Wayne
+        state: IOWA
+        certDate: 1979-03-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000947.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000947.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000947
+      match:
+        candidates:
+        - gers: 69807a95-9ba8-453f-8dcd-c9716d31ec15
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 291.5
+          name: null
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+        - gers: ab2c1e2f-582d-449d-b31d-cf14d3d1f838
+          version: 4
+          score: 16.1
+          distM: 23.9
+          areaM2: 190.5
+          name: null
+          evidence:
+          - dist 23.9m
+        - gers: 71f1540f-a8fe-404e-bffa-5294dfe975ee
+          version: 4
+          score: 13.2
+          distM: 26.8
+          areaM2: 124.8
+          name: null
+          evidence: []
+        - gers: c077c0ea-df18-4e84-a9d7-8da762114055
+          version: 4
+          score: 3.3
+          distM: 36.7
+          areaM2: 69.6
+          name: null
+          evidence: []
+        - gers: c113a3d4-4fd3-4a16-8975-c0869897b7ca
+          version: 4
+          score: 0.0
+          distM: 294.0
+          areaM2: 206.8
+          name: null
+          evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: one-of-several
+        held_reason: 1918 SW addition renders as a large brick block with a pyramidal hip roof; nomination/photos show a two-storey
+          frame/clapboard addition with flat roof, wide eaves and a five-window band directly below the eaves. It dominates
+          the west silhouette and erases the brick-vs-frame contrast. Merged outline also has an unexplained SE lobe left
+          unmodelled.
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  411cfffe-6b07-4988-be10-361a38b01957:
+    gersId: 411cfffe-6b07-4988-be10-361a38b01957
+    nrhpRefs:
+    - '86003189'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'IDENTITY/FOOTPRINT GATE still fails: no Overture footprint is this barn; retained GERS is a 6.1x7.2 m (41.2
+      m2) rectangle, wrong for the documented 50-ft-diameter (~182 m2) true-round barn, and the model is centred on the NRHP
+      locator point offset from the footprint anchor. Stage-5 solid white siding now reads correctly (open-framing strips
+      removed), round drum/conical roof/cupola match inventory text, but photos are not digitized (placeholder only) so door/stable-window/loft
+      placement remains regularised invention.'
+    heldRefs:
+    - '86003189'
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 411cfffe-6b07-4988-be10-361a38b01957
+      version: 4
+    footprintProblem: missing
+    modelFile: null
+    modelPath: null
+    bytes: 143194
+    sha256: d807ed9fade445c7de742122a234b78f114a46bff450f291bd450e098d55d3be
+    web:
+    - ref: '86003189'
+      name: Nelson Round Barn
+      city: Allerton
+      county: Wayne
+      address: CR J46
+      lon: -93.34576118
+      lat: 40.7066261
+      gers: 411cfffe-6b07-4988-be10-361a38b01957
+      eave: 5.2
+      total: 11.7
+    anchor:
+      lon: -93.34576118
+      lat: 40.7066261
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008a88ac7f215657c0607825c9735a4440ad026b8b215657c01900aab8715a44405b947e67205657c0a28790a9715a44406cba545b205657c0e9ff0bba735a44408a88ac7f215657c0607825c9735a4440
+      bbox:
+      - -93.3457974
+      - 40.7065937
+      - -93.3457249
+      - 40.7066585
+    metadata:
+      nrhp:
+        ref: '86003189'
+        name: Nelson Round Barn
+        resourceType: building
+        address: CR J46
+        city: Allerton
+        county: Wayne
+        state: IOWA
+        certDate: 1986-11-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003189.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003189.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003189
+      match:
+        candidates:
+        - gers: 411cfffe-6b07-4988-be10-361a38b01957
+          version: 4
+          score: 32.6
+          distM: 7.4
+          areaM2: 41.2
+          name: null
+          evidence:
+          - dist 7.4m
+        - gers: c0f36a6e-344d-4c23-9d6e-5008131ded32
+          version: 1
+          score: 0.0
+          distM: 112.0
+          areaM2: 70.8
+          name: null
+          evidence: []
+        - gers: e03cea40-fa1b-4c40-9c7f-61067f5a6434
+          version: 4
+          score: 0.0
+          distM: 292.7
+          areaM2: 68.1
+          name: null
+          evidence: []
+        - gers: 91fc9797-c055-4f53-a932-3d12ee415f1c
+          version: 4
+          score: 0.0
+          distM: 61.9
+          areaM2: 96.0
+          name: null
+          evidence: []
+        - gers: 51b5441e-0101-440d-ba63-ec0433760f92
+          version: 1
+          score: 0.0
+          distM: 288.1
+          areaM2: 58.5
+          name: null
+          evidence: []
+      footprintNote: missing
+      quality:
+        verdict: HELD
+        mean: 2.8
+        scores:
+          massing_roof: 4.0
+          openings_bays: 2.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.0
+        footprint_problem: missing
+        held_reason: 'IDENTITY/FOOTPRINT GATE: no Overture footprint is this barn. Retained GERS 411cfffe is a 6.1x7.2 m (41.2
+          m2) rectangle, a wrong building for the documented 50-ft-diameter (~182 m2) true-round barn; model is centred on
+          the NRHP locator point, offset from the footprint anchor, so GERS link/placement are unverified. Nomination photos
+          are not digitized (placeholder only; tiny inventory photo in Text), so door/window placement is regularised invention.'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

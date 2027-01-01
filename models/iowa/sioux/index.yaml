@@ -1,0 +1,490 @@
+schema: nrhp-county-index/v1
+state: iowa
+county: Sioux
+countySlug: sioux
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=IOWA, deduped by ref)
+boundsEnvelopePlus1km:
+- -96.49725
+- 42.98464
+- -96.046157
+- 43.013448
+counts:
+  entries: 4
+  finished: 3
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 3
+models:
+  74c21ea1-c991-4554-8c83-3e42f4b93bed:
+    gersId: 74c21ea1-c991-4554-8c83-3e42f4b93bed
+    nrhpRefs:
+    - 09000107
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Sioux
+    countySlug: sioux
+    alsoInCounties: []
+    overture:
+    - gersId: 74c21ea1-c991-4554-8c83-3e42f4b93bed
+      version: 2
+    footprintProblem: too-big
+    modelFile: null
+    modelPath: null
+    bytes: 252062
+    sha256: a4802347fa76098bd02d64a3d3d0ee7f9b31fed702f130ec4120b36004daa4f3
+    web:
+    - ref: 09000107
+      name: Hawarden City Hall, Fire Station and Auditorium
+      city: Hawarden
+      county: Sioux
+      address: 715 Central Ave.
+      lon: -96.48483787
+      lat: 42.99366665
+      gers: 74c21ea1-c991-4554-8c83-3e42f4b93bed
+      eave: 9.6
+      total: 10.4
+    anchor:
+      lon: -96.48483787
+      lat: 42.99366665
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000003f0e9425041f58c0b96bae3f2e7f454004691030041f58c02da40dd1327f454036c016050b1f58c0817456b0327f45403cc505fb0a1f58c00c3cf71e2e7f45403f0e9425041f58c0b96bae3f2e7f4540
+      bbox:
+      - -96.4850476
+      - 42.993595
+      - -96.4846281
+      - 42.9937383
+    metadata:
+      nrhp:
+        ref: 09000107
+        name: Hawarden City Hall, Fire Station and Auditorium
+        resourceType: building
+        address: 715 Central Ave.
+        city: Hawarden
+        county: Sioux
+        state: IOWA
+        certDate: 2009-03-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000107.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000107.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000107
+      match:
+        candidates:
+        - gers: 74c21ea1-c991-4554-8c83-3e42f4b93bed
+          version: 2
+          score: 23.4
+          distM: 16.6
+          areaM2: 527.4
+          name: null
+          evidence:
+          - dist 16.6m
+        - gers: d2d7804f-c2f4-4e47-8c8e-3132d02c0db8
+          version: 1
+          score: 6.4
+          distM: 33.6
+          areaM2: 1047.2
+          name: null
+          evidence: []
+        - gers: 6bd26063-8e24-4321-94cb-cbb1f2e5c30b
+          version: 4
+          score: 0.0
+          distM: 258.0
+          areaM2: 182.6
+          name: null
+          evidence: []
+        - gers: 71397d66-04e0-40fb-b183-be29a176dd10
+          version: 2
+          score: 0.0
+          distM: 201.2
+          areaM2: 1658.1
+          name: null
+          evidence: []
+        - gers: e4fb69a4-263b-41f9-a49e-0b66c3c4367d
+          version: 4
+          score: 0.0
+          distM: 135.8
+          areaM2: 2014.1
+          name: null
+          evidence: []
+      footprintNote: 'CHECKED minor: merged main-block+entrance-wing outline 34.2x15.8m fits 50x90ft block+wing; split/stair
+        extent estimated; Overture height disregarded. No identity conflict.'
+      quality:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 4.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_problem: 'CHECKED minor: merged main-block+entrance-wing outline 34.2x15.8m fits 50x90ft block+wing; split/stair
+          extent estimated; Overture height disregarded. No identity conflict.'
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  85d9236d-d78e-4a66-a630-1561587334ec:
+    gersId: 85d9236d-d78e-4a66-a630-1561587334ec
+    nrhpRefs:
+    - '75000698'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'reassigned-footprint gate: index GERS/anchor update + orientation (north entry/NW circular vs modelled south)
+      unresolved'
+    heldRefs:
+    - '75000698'
+    county: Sioux
+    countySlug: sioux
+    alsoInCounties: []
+    overture:
+    - gersId: 85d9236d-d78e-4a66-a630-1561587334ec
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: null
+    modelPath: null
+    bytes: 565248
+    sha256: c8ba91d1204d33a91fa7c32dacedfc26871f25502df142e519ab691f2b1a2977
+    web:
+    - ref: '75000698'
+      name: Zwemer Hall, Northwestern College
+      city: Orange
+      county: Sioux
+      address: 101 7th St., SW
+      lon: -96.05830741
+      lat: 42.99794887
+      gers: 85d9236d-d78e-4a66-a630-1561587334ec
+      eave: 11.0
+      total: 27.4
+    anchor:
+      lon: -96.05830741
+      lat: 42.99794887
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000160000004edb7525b80358c0ebf6a3f2c07f454017e7b9cfbb0358c080b67af3c07f454088e41a55bc0358c05637cdf1c07f4540b1edfec2bc0358c0f7d26fbac07f4540d595cff2bc0358c0b559ab2cc07f4540d595cff2bc0358c0cee33098bf7f4540171230babc0358c0275d4425bf7f454088e41a55bc0358c0da35c6f3be7f454088e41a55bc0358c0f2d9f0aabd7f4540b18e3e41bd0358c0f2d9f0aabd7f4540464e1542bd0358c08258912cbb7f4540a029858abb0358c02f5a3629bb7f4540a029858abb0358c0e8db82a5ba7f4540b8544a74bb0358c0a15dcf21ba7f4540fad0aa3bbb0358c05adf1b9eb97f4540b86eefbfba0358c06088e64bb97f45408f37f92dba0358c00080ad5cb97f45408fc4cbd3b90358c0060fd3beb97f4540184f4efeb80358c0060fd3beb97f4540184f4efeb80358c09bb40474ba7f45407e5f121db80358c09bb40474ba7f45404edb7525b80358c0ebf6a3f2c07f4540
+      bbox:
+      - -96.0584264
+      - 42.9978423
+      - -96.0581124
+      - 42.9980759
+    metadata:
+      nrhp:
+        ref: '75000698'
+        name: Zwemer Hall, Northwestern College
+        resourceType: building
+        address: 101 7th St., SW
+        city: Orange
+        county: Sioux
+        state: IOWA
+        certDate: 1975-05-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000698.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000698.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000698
+      match:
+        candidates:
+        - gers: ba482972-4089-4ea8-ba80-bb75b53ae56b
+          version: 2
+          score: 25.1
+          distM: 14.9
+          areaM2: 950.6
+          name: Vogel Welcome Center
+          evidence:
+          - dist 14.9m
+        - gers: 181084a4-2ce3-44d0-b279-c9683d393cb7
+          version: 2
+          score: 14.5
+          distM: 205.7
+          areaM2: 1933.8
+          name: Northwestern College Science Building
+          evidence:
+          - name-sim 0.58 'Northwestern College Science Building'
+        - gers: 85d9236d-d78e-4a66-a630-1561587334ec
+          version: 2
+          score: 12.8
+          distM: 161.2
+          areaM2: 543.1
+          name: Zwemer Hall
+          evidence:
+          - name-sim 0.51 'Zwemer Hall'
+        - gers: 2fdbbe94-4146-441b-8310-eb2386035a99
+          version: 2
+          score: 1.6
+          distM: 38.4
+          areaM2: 1323.5
+          name: Christ Chapel
+          evidence: []
+        - gers: 959b75d6-3b40-41e7-8de1-627fa20cd475
+          version: 2
+          score: 0.0
+          distM: 285.9
+          areaM2: 2879.4
+          name: null
+          evidence: []
+      footprintNote: 'CHECKED reassigned+orientation gate (stage-5 re-judge, FAILS): county index still tops ba482972 ''Vogel
+        Welcome Center'' (wrong building); model uses 85d9236d named ''Zwemer Hall''. Text/photo require north Roman-arch
+        entry and NW circular extension; model puts entry, circular turret, tower tiers and front gable on the south (rot180
+        north face is a plain regular arch grid with tower behind roof). Coordinator must update index GERS/anchor AND resolve/rotate
+        orientation before publish; outline 543m2 vs nomination 454m2 additions now separated but south curve taken as turret.'
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: 'CHECKED reassigned+orientation gate (stage-5 re-judge, FAILS): county index still tops ba482972
+          ''Vogel Welcome Center'' (wrong building); model uses 85d9236d named ''Zwemer Hall''. Text/photo require north Roman-arch
+          entry and NW circular extension; model puts entry, circular turret, tower tiers and front gable on the south (rot180
+          north face is a plain regular arch grid with tower behind roof). Coordinator must update index GERS/anchor AND resolve/rotate
+          orientation before publish; outline 543m2 vs nomination 454m2 additions now separated but south curve taken as turret.'
+        held_reason: 'reassigned-footprint gate: index GERS/anchor update + orientation (north entry/NW circular vs modelled
+          south) unresolved'
+        review_status: independent RE-judge stage 5 (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  2da5a1ce-828e-4ca9-b52c-251a1d0ad381:
+    gersId: 2da5a1ce-828e-4ca9-b52c-251a1d0ad381
+    nrhpRefs:
+    - '77000559'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Sioux
+    countySlug: sioux
+    alsoInCounties: []
+    overture:
+    - gersId: 2da5a1ce-828e-4ca9-b52c-251a1d0ad381
+      version: 2
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 541840
+    sha256: e1786839090fdf095d1e0020b6f36ebfd602ff2100c31a4457e60215dc9b3ba4
+    web:
+    - ref: '77000559'
+      name: Sioux County Courthouse
+      city: Orange City
+      county: Sioux
+      address: Off IA 10
+      lon: -96.05884901
+      lat: 43.00463351
+      gers: 2da5a1ce-828e-4ca9-b52c-251a1d0ad381
+      eave: 13.5
+      total: 36.6
+    anchor:
+      lon: -96.05884901
+      lat: 43.00463351
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000100000009ba3d81bc60358c0b2e19f089880454023fa10afc60358c0f4a21b0698804540b8a2de9dc60358c0b0b211e390804540142e9a84c10358c051aad8f390804540b5256195c10358c08ae42b8194804540551d28a6c10358c053d9661998804540734a404cc20358c000db0b1698804540c6489b4fc20358c017e98f7a998045406c87d052c30358c0f36ed16e998045408ae59656c30358c087fa5dd89a804540965f0663c40358c04c3ed1d09a8045408f858d57c50358c0108244c99a8045403c873254c50358c0cff41263998045404dc17520c60358c0ff78af5a9980454059e25c1ec60358c0acc20bc7988045409ba3d81bc60358c0b2e19f0898804540
+      bbox:
+      - -96.0590017
+      - 43.0044216
+      - -96.0586864
+      - 43.0047255
+    metadata:
+      nrhp:
+        ref: '77000559'
+        name: Sioux County Courthouse
+        resourceType: building
+        address: Off IA 10
+        city: Orange City
+        county: Sioux
+        state: IOWA
+        certDate: 1977-04-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000559.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000559.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000559
+      match:
+        candidates:
+        - gers: 2da5a1ce-828e-4ca9-b52c-251a1d0ad381
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 745.8
+          name: null
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+        - gers: e1a81be9-5ade-413b-8700-e9ef98034581
+          version: 2
+          score: 17.8
+          distM: 54.9
+          areaM2: 824.6
+          name: Sioux County Treasurer
+          evidence:
+          - name-sim 0.71 'Sioux County Treasurer'
+        - gers: 12dcce9c-237e-42d5-8c48-5c944ab4c657
+          version: 2
+          score: 17.0
+          distM: 70.9
+          areaM2: 149.4
+          name: Sioux County Farm Bureau
+          evidence:
+          - name-sim 0.68 'Sioux County Farm Bureau'
+        - gers: 77f921fe-3cfa-4173-a6b8-b1451750aa8e
+          version: 2
+          score: 15.9
+          distM: 63.9
+          areaM2: 343.1
+          name: Sioux County Engineer
+          evidence:
+          - name-sim 0.64 'Sioux County Engineer'
+        - gers: 314356cc-0674-486b-80cb-2de0b0253c4b
+          version: 2
+          score: 15.2
+          distM: 24.8
+          areaM2: 74.7
+          name: null
+          evidence:
+          - dist 24.8m
+      footprintNote: 'CHECKED minor: point-in-footprint, area matches 80x100ft nomination, tower projects north in outline;
+        vertex-mean anchor skewed by tower projection only. No identity conflict.'
+      quality:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_problem: 'CHECKED minor: point-in-footprint, area matches 80x100ft nomination, tower projects north in outline;
+          vertex-mean anchor skewed by tower projection only. No identity conflict.'
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  27c2e789-dba4-482e-90ee-532ea6902e72:
+    gersId: 27c2e789-dba4-482e-90ee-532ea6902e72
+    nrhpRefs:
+    - '92001743'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Sioux
+    countySlug: sioux
+    alsoInCounties: []
+    overture:
+    - gersId: 27c2e789-dba4-482e-90ee-532ea6902e72
+      version: 4
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 195619
+    sha256: 3fd49e9352418ebd77691b75ed113ab182e7237f15037dd295beec39bfd377aa
+    web:
+    - ref: '92001743'
+      name: Fleshman, Charles M. and Emma M. Fischer, House
+      city: Hawarden
+      county: Sioux
+      address: 919 9th St.
+      lon: -96.48121907
+      lat: 42.99581597
+      gers: 27c2e789-dba4-482e-90ee-532ea6902e72
+      eave: 5.6
+      total: 8.8
+    anchor:
+      lon: -96.48121907
+      lat: 42.99581597
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000de3422bdcd1e58c02eb4ce53787f454061ce22cacd1e58c023128596757f4540152642d9ca1e58c035215278757f4540c82cd6cbca1e58c0ab03c534787f4540de3422bdcd1e58c02eb4ce53787f4540
+      bbox:
+      - -96.4813104
+      - 42.9957724
+      - -96.4811277
+      - 42.9958596
+    metadata:
+      nrhp:
+        ref: '92001743'
+        name: Fleshman, Charles M. and Emma M. Fischer, House
+        resourceType: building
+        address: 919 9th St.
+        city: Hawarden
+        county: Sioux
+        state: IOWA
+        certDate: 1993-01-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001743.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001743.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001743
+      match:
+        candidates:
+        - gers: 27c2e789-dba4-482e-90ee-532ea6902e72
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 136.2
+          name: null
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+        - gers: df99d3e5-db74-43e4-8a71-0d29ba6bddac
+          version: 4
+          score: 23.3
+          distM: 16.7
+          areaM2: 107.6
+          name: null
+          evidence:
+          - dist 16.7m
+        - gers: afd63249-e235-4b64-896e-c38eeaa682b9
+          version: 4
+          score: 20.8
+          distM: 19.2
+          areaM2: 89.2
+          name: null
+          evidence:
+          - dist 19.2m
+        - gers: 9953f86f-7b1f-4f67-aa83-5ed2130d075b
+          version: 4
+          score: 8.8
+          distM: 31.2
+          areaM2: 125.1
+          name: null
+          evidence: []
+        - gers: 6ef6beb5-219e-4b48-840d-0eed229355b8
+          version: 4
+          score: 0.0
+          distM: 261.8
+          areaM2: 153.5
+          name: null
+          evidence: []
+      footprintNote: 'CHECKED: point-in-footprint accepted; outline depth 9.6m vs nomination 12.2m, porches/kitchen wing fall
+        outside ML outline (modelled, E porch compressed), anchor unverified. Identity not in doubt.'
+      quality:
+        verdict: PASS
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: 'CHECKED: point-in-footprint accepted; outline depth 9.6m vs nomination 12.2m, porches/kitchen
+          wing fall outside ML outline (modelled, E porch compressed), anchor unverified. Identity not in doubt.'
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving

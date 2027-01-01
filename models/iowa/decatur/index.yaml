@@ -1,0 +1,698 @@
+schema: nrhp-county-index/v1
+state: iowa
+county: Decatur
+countySlug: decatur
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=IOWA, deduped by ref)
+boundsEnvelopePlus1km:
+- -93.964116
+- 40.616052
+- -93.590893
+- 40.908066
+counts:
+  entries: 7
+  finished: 3
+  held: 1
+  queued: 0
+  unmatched: 3
+  publishableRefs: 3
+models:
+  1518a327-5b05-43ea-88c5-8020e70b487d:
+    gersId: 1518a327-5b05-43ea-88c5-8020e70b487d
+    nrhpRefs:
+    - '76000759'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture:
+    - gersId: 1518a327-5b05-43ea-88c5-8020e70b487d
+      version: 4
+    footprintProblem: too-big
+    modelFile: null
+    modelPath: null
+    bytes: 99810
+    sha256: 57d7be5a9b7889a80849a76b844fd6f9c5ac08c1101be9c2294e3b64c9b7afe4
+    web:
+    - ref: '76000759'
+      name: Union Church
+      city: Davis City
+      county: Decatur
+      address: Clark at Sycamore St.
+      lon: -93.80611652
+      lat: 40.63838438
+      gers: 1518a327-5b05-43ea-88c5-8020e70b487d
+      eave: 7.0
+      total: 15.5
+    anchor:
+      lon: -93.80611652
+      lat: 40.63838438
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000e14b97b4987357c01e6b4606b951444070d86c9b987357c0eb692c06b4514440f535261f967357c0b0dbb122b45144409b49e537967357c04e1df521b9514440e14b97b4987357c01e6b4606b9514440
+      bbox:
+      - -93.8061954
+      - 40.6383064
+      - -93.8060377
+      - 40.6384623
+    metadata:
+      nrhp:
+        ref: '76000759'
+        name: Union Church
+        resourceType: building
+        address: Clark at Sycamore St.
+        city: Davis City
+        county: Decatur
+        state: IOWA
+        certDate: 1976-12-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76000759.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76000759.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/76000759
+      match:
+        candidates:
+        - gers: 09a530a7-2d31-4c55-ae90-274eb666ebc1
+          version: 5
+          score: 29.0
+          distM: 11.0
+          areaM2: 77.2
+          name: null
+          evidence:
+          - dist 11.0m
+        - gers: f5fff902-778e-4bed-8c10-dfe237cccfff
+          version: 4
+          score: 16.9
+          distM: 23.1
+          areaM2: 64.8
+          name: null
+          evidence:
+          - dist 23.1m
+        - gers: e3b97e30-6d87-4d23-9b98-ebc02638e933
+          version: 5
+          score: 16.6
+          distM: 23.4
+          areaM2: 96.0
+          name: null
+          evidence:
+          - dist 23.4m
+        - gers: 64f5e29e-e150-4c92-a7be-22018c04ee5c
+          version: 5
+          score: 5.6
+          distM: 34.4
+          areaM2: 383.5
+          name: null
+          evidence: []
+        - gers: d038e192-97d2-4d92-8196-72c8c3a4bc7a
+          version: 4
+          score: 0.0
+          distM: 271.3
+          areaM2: 94.8
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.0
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  7ba408e3-4253-4633-901b-9380f342210c:
+    gersId: 7ba408e3-4253-4633-901b-9380f342210c
+    nrhpRefs:
+    - '78001214'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'Below judge bar on independent re-judge (mean 3.10 < 3.5) and footprint fit 2.5 < 3: stage-5 stone bay first
+      storey/bell roof, brick chimneys, strapwork/diamond lights and shingle bands added, but main block still boxy/deep-hipped,
+      north bay/porch identity weak from render angle, and merged wrong-shape footprint 20.1x20.6 m far larger than 44x54
+      ft house; carriage house separate not modelled.'
+    heldRefs:
+    - '78001214'
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture:
+    - gersId: 7ba408e3-4253-4633-901b-9380f342210c
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: null
+    modelPath: null
+    bytes: 374663
+    sha256: 57b5da459abda19ba8d7b0ddee0d7f7592376c9029809b61443028736709f78e
+    web:
+    - ref: '78001214'
+      name: Stearns, C. S., House
+      city: Garden Grove
+      county: Decatur
+      address: Main St.
+      lon: -93.60296193
+      lat: 40.82659461
+      gers: 7ba408e3-4253-4633-901b-9380f342210c
+      eave: 8.4
+      total: 12.2
+    anchor:
+      lon: -93.60296193
+      lat: 40.82659461
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b0000000745f300966657c0cb924ac2cf694440dd9acf14956657c00d54c6bfcf694440b41b2213956657c0182a5a14d1694440d06adcf6986657c03ca41820d1694440e1a7bbfc986657c05c2b908fcc6944405fe34405986657c09dec0b8dcc69444053c25d07986657c01b704c05cb6944407d5e4c8e966657c033b21a01cb694440bf1fc88b966657c0c7c7ddd6cc694440ef022505966657c09d4830d5cc6944400745f300966657c0cb924ac2cf694440
+      bbox:
+      - -93.6030876
+      - 40.8265077
+      - -93.6028488
+      - 40.8266945
+    metadata:
+      nrhp:
+        ref: '78001214'
+        name: Stearns, C. S., House
+        resourceType: building
+        address: Main St.
+        city: Garden Grove
+        county: Decatur
+        state: IOWA
+        certDate: 1978-11-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001214.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001214.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001214
+      match:
+        candidates:
+        - gers: 7ba408e3-4253-4633-901b-9380f342210c
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 293.9
+          name: null
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+        - gers: 8b0a4116-80d2-4e06-a634-0f2be6ddea62
+          version: 4
+          score: 3.3
+          distM: 36.7
+          areaM2: 114.1
+          name: null
+          evidence: []
+        - gers: 0f1eb7ac-c275-4a53-94f9-f0bf41280e8c
+          version: 4
+          score: 0.0
+          distM: 277.3
+          areaM2: 76.8
+          name: null
+          evidence: []
+        - gers: 8cee4f91-4a6f-4632-aa49-007c36a8b1d3
+          version: 4
+          score: 0.0
+          distM: 267.9
+          areaM2: 148.4
+          name: null
+          evidence: []
+        - gers: 1c3453b6-3341-43c1-921e-ebdecb5d905c
+          version: 4
+          score: 0.0
+          distM: 256.2
+          areaM2: 169.0
+          name: null
+          evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: 'Below judge bar on independent re-judge (mean 3.10 < 3.5) and footprint fit 2.5 < 3: stage-5 stone bay
+          first storey/bell roof, brick chimneys, strapwork/diamond lights and shingle bands added, but main block still boxy/deep-hipped,
+          north bay/porch identity weak from render angle, and merged wrong-shape footprint 20.1x20.6 m far larger than 44x54
+          ft house; carriage house separate not modelled.'
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
+  f40fdcd4-eeb0-4d76-bc4b-c413d87eac93:
+    gersId: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
+    nrhpRefs:
+    - '81000233'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture:
+    - gersId: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
+      version: 2
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 348786
+    sha256: c27d313ca9229c7a95639e3b80ccb5d88ea25beafcb4ee29d885172a63f78cff
+    web:
+    - ref: '81000233'
+      name: Decatur County Courthouse
+      city: Leon
+      county: Decatur
+      address: 9th St.
+      lon: -93.74639733
+      lat: 40.74069015
+      gers: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
+      eave: 13.2
+      total: 25.0
+    anchor:
+      lon: -93.74639733
+      lat: 40.74069015
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000011000000a69311bcc66f57c02ca7f397cc5e444005b353bdc66f57c0e6b8aef3ca5e44403c702942c56f57c0277a2af1ca5e444037d03241c36f57c03fbcf8ecca5e4440a2105c40c36f57c0a99ac530cc5e4440f00c6487c26f57c0801b182fcc5e444031cedf84c26f57c007697c15cf5e4440084f3283c26f57c000169e3cd15e4440c645ff15c36f57c095d5743dd15e44409cc65114c36f57c0d6becaebd25e444030213020c56f57c0be7cfcefd25e4440069c4aabc66f57c0117b57f3d25e444065bb8cacc66f57c095038761d15e4440d0e11060c76f57c0bf823463d15e4440f960be61c76f57c03d7c3e6fcf5e4440ed3fd763c76f57c0c166ca98cc5e4440a69311bcc66f57c02ca7f397cc5e4440
+      bbox:
+      - -93.7465448
+      - 40.7405678
+      - -93.7462471
+      - 40.7408127
+    metadata:
+      nrhp:
+        ref: '81000233'
+        name: Decatur County Courthouse
+        resourceType: building
+        address: 9th St.
+        city: Leon
+        county: Decatur
+        state: IOWA
+        certDate: 1981-07-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000233.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000233.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000233
+      match:
+        candidates:
+        - gers: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 608.3
+          name: Decatur County Courthouse
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Decatur County Courthouse'
+        - gers: d1461be4-c03b-4336-8112-37b55dc09161
+          version: 1
+          score: 19.6
+          distM: 90.5
+          areaM2: 158.4
+          name: Decatur County Museum
+          evidence:
+          - name-sim 0.78 'Decatur County Museum'
+        - gers: dd722038-2b43-4303-81d5-53c8f002ea52
+          version: 2
+          score: 17.0
+          distM: 86.2
+          areaM2: 601.3
+          name: Decatur County Jail
+          evidence:
+          - name-sim 0.68 'Decatur County Jail'
+        - gers: f65e5ec7-ba90-44b9-a011-0cee6e112968
+          version: 2
+          score: 17.0
+          distM: 50.9
+          areaM2: 509.5
+          name: Decatur County Public Health
+          evidence:
+          - name-sim 0.68 'Decatur County Public Health'
+        - gers: 55199fab-0b3e-44db-870e-d4ee319c0e7b
+          version: 2
+          score: 15.5
+          distM: 49.3
+          areaM2: 560.4
+          name: Decatur County Sheriffs Office
+          evidence:
+          - name-sim 0.62 'Decatur County Sheriffs Office'
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  unmatched-83000350:
+    gersId: null
+    nrhpRefs:
+    - '83000350'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building: no defensible footprint match at/above threshold in Overture 2026-12-16.0 (tier by candidate score
+      in metadata)'
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83000350'
+      name: Liberty Hall
+      city: Lamoni
+      county: Decatur
+      address: Main St.
+      lon: -93.95211644199998
+      lat: 40.625051873000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83000350'
+        name: Liberty Hall
+        resourceType: building
+        address: Main St.
+        city: Lamoni
+        county: Decatur
+        state: IOWA
+        certDate: 1983-09-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000350.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000350.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000350
+      match:
+        candidates:
+        - gers: 779492b5-15c0-490b-a6a1-d6e202a2f8f6
+          version: 4
+          score: 0.0
+          distM: 238.3
+          areaM2: 84.5
+          name: null
+          evidence: []
+        - gers: 054f389d-d5e5-4342-bd37-a2e08e9bb3ef
+          version: 4
+          score: 0.0
+          distM: 232.6
+          areaM2: 141.3
+          name: null
+          evidence: []
+        - gers: 91f36134-5ac4-458b-a2a2-3c8ee4a08cae
+          version: 4
+          score: 0.0
+          distM: 208.3
+          areaM2: 54.5
+          name: null
+          evidence: []
+        - gers: c14ffe58-f0f6-4742-abd4-1b0c6b6919ce
+          version: 4
+          score: 0.0
+          distM: 176.3
+          areaM2: 112.4
+          name: null
+          evidence: []
+        - gers: fdf98ee1-86d3-4c34-a9fb-c7400816700d
+          version: 4
+          score: 0.0
+          distM: 171.7
+          areaM2: 48.4
+          name: null
+          evidence: []
+  f9618986-e977-4203-b280-5a5a629f99ed:
+    gersId: f9618986-e977-4203-b280-5a5a629f99ed
+    nrhpRefs:
+    - '90001856'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture:
+    - gersId: f9618986-e977-4203-b280-5a5a629f99ed
+      version: 5
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 221273
+    sha256: ef3f520521f189991cdb8ab653733ed55bb53ba3f45a7fa4f73c3c1e0ae32413
+    web:
+    - ref: '90001856'
+      name: McClung, J. J., House
+      city: Garden Grove
+      county: Decatur
+      address: Jct. of Main and Vine Sts.
+      lon: -93.61030005
+      lat: 40.82726933
+      gers: f9618986-e977-4203-b280-5a5a629f99ed
+      eave: 7.4
+      total: 10.6
+    anchor:
+      lon: -93.61030005
+      lat: 40.82726933
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 5
+      footprint_wkb_hex: 010300000001000000090000008828cbb50d6757c0fb986ac1e6694440694b6771106757c013db38bde6694440aa0ce36e106757c0af21382ee369444039f878d70f6757c044e10e2fe36944406f980dd70f6757c0d4b59b85e269444010f230a30e6757c0fd344987e2694440a5b107a40e6757c050471163e36944409449b2b30d6757c07ac6be64e36944408828cbb50d6757c0fb986ac1e6694440
+      bbox:
+      - -93.6103786
+      - 40.8272254
+      - -93.6102113
+      - 40.8273546
+    metadata:
+      nrhp:
+        ref: '90001856'
+        name: McClung, J. J., House
+        resourceType: building
+        address: Jct. of Main and Vine Sts.
+        city: Garden Grove
+        county: Decatur
+        state: IOWA
+        certDate: 1990-12-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001856.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001856.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001856
+      match:
+        candidates:
+        - gers: f9618986-e977-4203-b280-5a5a629f99ed
+          version: 5
+          score: 39.4
+          distM: 0.6
+          areaM2: 180.2
+          name: null
+          evidence:
+          - dist 0.6m
+        - gers: 376ed54f-f9ce-453c-aa27-7f24b4840233
+          version: 4
+          score: 2.2
+          distM: 37.8
+          areaM2: 73.2
+          name: null
+          evidence: []
+        - gers: 7080a38f-0082-477a-8074-1e2ed70e6807
+          version: 4
+          score: 0.0
+          distM: 264.6
+          areaM2: 122.8
+          name: null
+          evidence: []
+        - gers: 8dee9fa8-264e-400f-b42c-72d9daba9e29
+          version: 4
+          score: 0.0
+          distM: 274.8
+          areaM2: 218.2
+          name: null
+          evidence: []
+        - gers: 428583ef-180f-4ec4-867b-051102855c9f
+          version: 4
+          score: 0.0
+          distM: 254.1
+          areaM2: 54.8
+          name: null
+          evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-4 stage-5 PASS mean 3.50 (prior stage-3 3.00);
+          see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  unmatched-91001827:
+    gersId: null
+    nrhpRefs:
+    - '91001827'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building: no defensible footprint match at/above threshold in Overture 2026-12-16.0 (tier by candidate score
+      in metadata)'
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '91001827'
+      name: Missouri, Iowa & Nebraska Railway Co. Depot--Weldon
+      city: Weldon
+      county: Decatur
+      address: N. Main St. at Decatur County line
+      lon: -93.73396458899998
+      lat: 40.89906588700006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '91001827'
+        name: Missouri, Iowa & Nebraska Railway Co. Depot--Weldon
+        resourceType: building
+        address: N. Main St. at Decatur County line
+        city: Weldon
+        county: Decatur
+        state: IOWA
+        certDate: 1991-12-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001827.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001827.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001827
+      match:
+        candidates:
+        - gers: 73469cd2-917d-4657-b41c-a830cc6233e3
+          version: 2
+          score: 4.7
+          distM: 35.3
+          areaM2: 148.8
+          name: null
+          evidence: []
+        - gers: 9257234f-fd7d-485f-95d8-121aa66f7ef7
+          version: 1
+          score: 0.0
+          distM: 292.0
+          areaM2: 61.8
+          name: null
+          evidence: []
+        - gers: e932bea9-d016-4d18-b57b-c574bd6200ec
+          version: 4
+          score: 0.0
+          distM: 295.3
+          areaM2: 111.0
+          name: null
+          evidence: []
+        - gers: 45f34699-026b-4555-8064-5172bf225d06
+          version: 2
+          score: 0.0
+          distM: 296.4
+          areaM2: 153.8
+          name: null
+          evidence: []
+        - gers: f8044a99-7b9f-47a8-bcbf-fd1886ce2b77
+          version: 4
+          score: 0.0
+          distM: 262.4
+          areaM2: 233.4
+          name: null
+          evidence: []
+  unmatched-98000794:
+    gersId: null
+    nrhpRefs:
+    - '98000794'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Decatur
+    countySlug: decatur
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98000794'
+      name: Grand River Bridge
+      city: Leon
+      county: Decatur
+      address: County road over Grand R.
+      lon: -93.87605563999995
+      lat: 40.72177753700004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98000794'
+        name: Grand River Bridge
+        resourceType: structure
+        address: County road over Grand R.
+        city: Leon
+        county: Decatur
+        state: IOWA
+        certDate: 1998-06-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000794.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000794.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000794
+      match:
+        candidates: []

@@ -1,0 +1,644 @@
+schema: nrhp-county-index/v1
+state: iowa
+county: Kossuth
+countySlug: kossuth
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=IOWA, deduped by ref)
+boundsEnvelopePlus1km:
+- -94.454754
+- 42.901735
+- -94.071552
+- 43.354027
+counts:
+  entries: 6
+  finished: 3
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 3
+models:
+  8472d96a-fb13-4430-9d86-2a93adfa07b9:
+    gersId: 8472d96a-fb13-4430-9d86-2a93adfa07b9
+    nrhpRefs:
+    - '13001077'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Kossuth
+    countySlug: kossuth
+    alsoInCounties: []
+    overture:
+    - gersId: 8472d96a-fb13-4430-9d86-2a93adfa07b9
+      version: 2
+    footprintProblem: too-big
+    modelFile: null
+    modelPath: null
+    bytes: 130064
+    sha256: d102fe4798927ea6140faaee20692c19fba969a3c6be072a38852069c59e8436
+    web:
+    - ref: '13001077'
+      name: G.A.R. Memorial Hall
+      city: Algona
+      county: Kossuth
+      address: 122 S. Dodge St.
+      lon: -94.2369432
+      lat: 43.06801412
+      gers: 8472d96a-fb13-4430-9d86-2a93adfa07b9
+      eave: 7.0
+      total: 9.7
+    anchor:
+      lon: -94.2369432
+      lat: 43.06801412
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000153f2196288f57c0c0f8b369b688454001f6d1a92b8f57c073d13538b688454025427e912b8f57c08df161f6b2884540398bcd7d288f57c045590927b3884540153f2196288f57c0c0f8b369b6884540
+      bbox:
+      - -94.23704
+      - 43.0679615
+      - -94.2368464
+      - 43.0680668
+    metadata:
+      nrhp:
+        ref: '13001077'
+        name: G.A.R. Memorial Hall
+        resourceType: building
+        address: 122 S. Dodge St.
+        city: Algona
+        county: Kossuth
+        state: IOWA
+        certDate: 2014-01-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13001077.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13001077.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/13001077
+      match:
+        candidates:
+        - gers: 5c67b59f-f8d7-4cec-9e95-84d33af3c7d7
+          version: 4
+          score: 34.7
+          distM: 5.3
+          areaM2: 797.7
+          name: null
+          evidence:
+          - dist 5.3m
+        - gers: c7b9bdfd-d483-4822-80c4-328d9f8fe07d
+          version: 4
+          score: 15.5
+          distM: 24.5
+          areaM2: 374.3
+          name: null
+          evidence:
+          - dist 24.5m
+        - gers: 65fd99fe-4aa4-48cc-b5dc-74ee4569b854
+          version: 4
+          score: 7.9
+          distM: 32.1
+          areaM2: 768.7
+          name: null
+          evidence: []
+        - gers: d7bd7603-f1e4-49ad-a754-f93705d623a0
+          version: 4
+          score: 6.9
+          distM: 33.1
+          areaM2: 10.2
+          name: null
+          evidence: []
+        - gers: 4e66fb94-2b07-4b14-a8cc-dccd6bde600c
+          version: 4
+          score: 6.2
+          distM: 33.8
+          areaM2: 1306.4
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  ccb32636-80c0-41df-861c-6b6df9841966:
+    gersId: ccb32636-80c0-41df-861c-6b6df9841966
+    nrhpRefs:
+    - '14001006'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'complex-partial gate: only eastern strip of 1951 annex modelled on ccb32636-80c0-41df-861c-6b6df9841966,
+      annex fragmented across adjoining footprints, 1931 main school unmodelled; coordinator must scope full complex or record
+      partial before publish'
+    heldRefs:
+    - '14001006'
+    county: Kossuth
+    countySlug: kossuth
+    alsoInCounties: []
+    overture:
+    - gersId: ccb32636-80c0-41df-861c-6b6df9841966
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: null
+    modelPath: null
+    bytes: 198224
+    sha256: 537467a5d4aa6cc0ebd85c27ce2219e5d33e21228049f0d95999594c34a49a59
+    web:
+    - ref: '14001006'
+      name: Algona Junior and Senior High School Building and High School Building Annex
+      city: Algona
+      county: Kossuth
+      address: 213 & 301 S. Harlan St.
+      lon: -94.23452
+      lat: 43.0675544
+      gers: ccb32636-80c0-41df-861c-6b6df9841966
+      eave: 5.6
+      total: 6.1
+    anchor:
+      lon: -94.23452
+      lat: 43.0675544
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000029d83510018f57c0fc975aa5aa884540c31d5ec6038f57c0445ec598aa884540da4823b0038f57c0721b6899a08845404103fbf9008f57c02b55fda5a088454029d83510018f57c0fc975aa5aa884540
+      bbox:
+      - -94.2346054
+      - 43.0674011
+      - -94.2344346
+      - 43.0677077
+    metadata:
+      nrhp:
+        ref: '14001006'
+        name: Algona Junior and Senior High School Building and High School Building Annex
+        resourceType: building
+        address: 213 & 301 S. Harlan St.
+        city: Algona
+        county: Kossuth
+        state: IOWA
+        certDate: 2014-12-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001006.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001006.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001006
+      match:
+        candidates:
+        - gers: ccb32636-80c0-41df-861c-6b6df9841966
+          version: 4
+          score: 25.0
+          distM: 15.0
+          areaM2: 456.7
+          name: null
+          evidence:
+          - dist 15.0m
+        - gers: fe0e71e4-8c4a-4662-bf21-a7208ea4db96
+          version: 4
+          score: 15.2
+          distM: 24.8
+          areaM2: 2902.0
+          name: null
+          evidence:
+          - dist 24.8m
+        - gers: bbf2ab8b-a35b-4dbb-806b-723a1bddf3d9
+          version: 4
+          score: 7.5
+          distM: 32.5
+          areaM2: 539.8
+          name: null
+          evidence: []
+        - gers: b18f56c3-878b-44ee-afac-5657ca67b8f7
+          version: 4
+          score: 4.3
+          distM: 35.7
+          areaM2: 125.9
+          name: null
+          evidence: []
+        - gers: cad8de96-a893-4986-8209-5c3ea4e49b20
+          version: 4
+          score: 0.6
+          distM: 39.4
+          areaM2: 643.8
+          name: null
+          evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        mean: 2.7
+        scores:
+          massing_roof: 2.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.5
+        footprint_problem: one-of-several
+        held_reason: 'complex-partial gate: only eastern strip of 1951 annex modelled on ccb32636-80c0-41df-861c-6b6df9841966,
+          annex fragmented across adjoining footprints, 1931 main school unmodelled; coordinator must scope full complex or
+          record partial before publish'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  021d8222-d719-432f-8288-b5d83fdd6448:
+    gersId: 021d8222-d719-432f-8288-b5d83fdd6448
+    nrhpRefs:
+    - '92001662'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Kossuth
+    countySlug: kossuth
+    alsoInCounties: []
+    overture:
+    - gersId: 021d8222-d719-432f-8288-b5d83fdd6448
+      version: 1
+    footprintProblem: too-big
+    modelFile: null
+    modelPath: null
+    bytes: 64995
+    sha256: 590fde7a30d89b6e825795bf18f3183477ac6ad55ece9355b16a4aa128c65251
+    web:
+    - ref: '92001662'
+      name: Lu Verne City Jail
+      city: Lu Verne
+      county: Kossuth
+      address: 307 Third St.
+      lon: -94.0836907
+      lat: 42.91094797
+      gers: 021d8222-d719-432f-8288-b5d83fdd6448
+      eave: 2.3
+      total: 3.3
+    anchor:
+      lon: -94.0836907
+      lat: 42.91094797
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000005000000d1274dde5b8557c0105432a59a7445409b87b8de5b8557c03b072a3e997445408a952c825a8557c03b072a3e99744540c035c1815a8557c07b945ba49a744540d1274dde5b8557c0105432a59a744540
+      bbox:
+      - -94.0837323
+      - 42.9109266
+      - -94.0836491
+      - 42.9109694
+    metadata:
+      nrhp:
+        ref: '92001662'
+        name: Lu Verne City Jail
+        resourceType: building
+        address: 307 Third St.
+        city: Lu Verne
+        county: Kossuth
+        state: IOWA
+        certDate: 1992-12-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001662.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001662.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001662
+      match:
+        candidates:
+        - gers: 021d8222-d719-432f-8288-b5d83fdd6448
+          version: 1
+          score: 42.3
+          distM: 22.7
+          areaM2: 32.2
+          name: Lu Verne City Jail
+          evidence:
+          - dist 22.7m
+          - name-sim 1.00 'Lu Verne City Jail'
+        - gers: a93d064f-a150-445a-852b-ca3ea019947a
+          version: 4
+          score: 13.0
+          distM: 59.7
+          areaM2: 420.9
+          name: Lu Verne United Methodist Church
+          evidence:
+          - name-sim 0.52 'Lu Verne United Methodist Church'
+        - gers: 802759a5-5f0e-4c36-9222-bbef1be97f2d
+          version: 4
+          score: 10.7
+          distM: 29.3
+          areaM2: 139.1
+          name: null
+          evidence: []
+        - gers: 31927917-d2ca-4889-aea8-13a38d35427f
+          version: 1
+          score: 0.0
+          distM: 292.4
+          areaM2: 50.6
+          name: null
+          evidence: []
+        - gers: 9de4bf9f-6724-474b-86b2-16b9af5f8c60
+          version: 1
+          score: 0.0
+          distM: 271.6
+          areaM2: 84.7
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  45adab23-aff2-468f-b54d-6ed92cdd5b05:
+    gersId: 45adab23-aff2-468f-b54d-6ed92cdd5b05
+    nrhpRefs:
+    - '93000654'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'mean below pass bar: two-tier massing now reads, but upper roof caps as low pyramid vs flat fascia roof in
+      Photos 23-26, curved dining wall/round window weak in render, window bands oversize white grids vs narrow casements/glass
+      block'
+    heldRefs:
+    - '93000654'
+    county: Kossuth
+    countySlug: kossuth
+    alsoInCounties: []
+    overture:
+    - gersId: 45adab23-aff2-468f-b54d-6ed92cdd5b05
+      version: 4
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 160998
+    sha256: 52794f3be3aefe102047ba37839a6e03a88b2773d1cc8566183dfc71052c5d09
+    web:
+    - ref: '93000654'
+      name: Dau, William C. and Hertha, House
+      city: Algona
+      county: Kossuth
+      address: 315 S. Dodge St.
+      lon: -94.23646827
+      lat: 43.06611766
+      gers: 45adab23-aff2-468f-b54d-6ed92cdd5b05
+      eave: 6.35
+      total: 6.65
+    anchor:
+      lon: -94.23646827
+      lat: 43.06611766
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000009000000e934c126218f57c0707b82c47688454060adda35218f57c09fcbd424788845401ecf1db3228f57c0c91c700278884540ee3378a9228f57c04c8bfa247788454035536bab238f57c005977d0d77884540e842f68b238f57c0fac6212c74884540665309aa218f57c0ca709758748845406c860ac4218f57c08ec23fb676884540e934c126218f57c0707b82c476884540
+      bbox:
+      - -94.2365521
+      - 43.0660453
+      - -94.2363984
+      - 43.0661665
+    metadata:
+      nrhp:
+        ref: '93000654'
+        name: Dau, William C. and Hertha, House
+        resourceType: building
+        address: 315 S. Dodge St.
+        city: Algona
+        county: Kossuth
+        state: IOWA
+        certDate: 1993-07-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000654.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000654.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000654
+      match:
+        candidates:
+        - gers: 45adab23-aff2-468f-b54d-6ed92cdd5b05
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 118.7
+          name: null
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+        - gers: 442c7bc2-b775-4ff4-8ace-70a50fed19ff
+          version: 4
+          score: 23.9
+          distM: 16.1
+          areaM2: 160.2
+          name: null
+          evidence:
+          - dist 16.1m
+        - gers: a059a7c3-d3a9-4241-a911-0458b9d84907
+          version: 4
+          score: 14.4
+          distM: 25.6
+          areaM2: 74.0
+          name: null
+          evidence: []
+        - gers: 47c8b7ed-a4ed-4b16-ab84-c146d1d13914
+          version: 4
+          score: 6.8
+          distM: 33.2
+          areaM2: 39.9
+          name: null
+          evidence: []
+        - gers: 67567800-a6eb-4e29-8943-6f9cfa5fbb92
+          version: 4
+          score: 4.9
+          distM: 35.1
+          areaM2: 43.5
+          name: null
+          evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: 'mean below pass bar: two-tier massing now reads, but upper roof caps as low pyramid vs flat fascia roof
+          in Photos 23-26, curved dining wall/round window weak in render, window bands oversize white grids vs narrow casements/glass
+          block'
+        review_status: independent re-judge (did not sculpt/fix), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84:
+    gersId: d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84
+    nrhpRefs:
+    - '98000250'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Kossuth
+    countySlug: kossuth
+    alsoInCounties: []
+    overture:
+    - gersId: d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84
+      version: 1
+    footprintProblem: none
+    modelFile: null
+    modelPath: null
+    bytes: 195162
+    sha256: 9fd4406691c056112933e4d699e04c4aba3129dc0160f93dca0128ec21cc8e99
+    web:
+    - ref: '98000250'
+      name: Land and Loan Office Building
+      city: Algona
+      county: Kossuth
+      address: 123 W. State St.
+      lon: -94.23566693
+      lat: 43.0690622
+      gers: d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84
+      eave: 6.7
+      total: 6.95
+    anchor:
+      lon: -94.23566693
+      lat: 43.0690622
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000005000000c689af76148f57c079e51f22da884540fbf5f9de158f57c079e51f22da88454030968ede158f57c0527e52edd3884540c689af76148f57c0527e52edd3884540c689af76148f57c079e51f22da884540
+      bbox:
+      - -94.2357099
+      - 43.0689675
+      - -94.235624
+      - 43.0691569
+    metadata:
+      nrhp:
+        ref: '98000250'
+        name: Land and Loan Office Building
+        resourceType: building
+        address: 123 W. State St.
+        city: Algona
+        county: Kossuth
+        state: IOWA
+        certDate: 1998-03-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000250.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000250.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000250
+      match:
+        candidates:
+        - gers: d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84
+          version: 1
+          score: 51.4
+          distM: 2.9
+          areaM2: 147.0
+          name: Henry Adams Building
+          evidence:
+          - dist 2.9m
+          - name-sim 0.57 'Henry Adams Building'
+        - gers: fbb37479-0a67-4093-ad2b-8d1fc64501ba
+          version: 2
+          score: 36.7
+          distM: 3.3
+          areaM2: 2426.3
+          name: null
+          evidence:
+          - dist 3.3m
+        - gers: 5d8f1870-ec2b-4086-950b-190368280d92
+          version: 1
+          score: 16.1
+          distM: 23.9
+          areaM2: 135.2
+          name: null
+          evidence:
+          - dist 23.9m
+        - gers: 433c2c8a-001d-43f8-86e0-02c597ba3087
+          version: 4
+          score: 15.8
+          distM: 24.2
+          areaM2: 689.6
+          name: null
+          evidence:
+          - dist 24.2m
+        - gers: a059a7c3-d3a9-4241-a911-0458b9d84907
+          version: 4
+          score: 0.0
+          distM: 293.9
+          areaM2: 74.0
+          name: null
+          evidence: []
+      footprintNote: 'none - CHECKED: identity verified Henry C. Adams Building = Land and Loan Office Building (Section 7);
+        Overture name Henry Adams Building, footprint d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84 7.0x20.9 m vs nomination 22x70
+        ft. No identity conflict.'
+      quality:
+        verdict: PASS
+        mean: 3.8
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_problem: 'none - CHECKED: identity verified Henry C. Adams Building = Land and Loan Office Building (Section
+          7); Overture name Henry Adams Building, footprint d6ce60a0-6a07-44cc-b9e8-419fbfbb2a84 7.0x20.9 m vs nomination
+          22x70 ft. No identity conflict.'
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
+  unmatched-98000535:
+    gersId: null
+    nrhpRefs:
+    - '98000535'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Kossuth
+    countySlug: kossuth
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98000535'
+      name: Des Moines River Bridge
+      city: Swea City
+      county: Kossuth
+      address: Co. Rd. P14 over East Fork of Des Moines R.
+      lon: -94.44275399499998
+      lat: 43.34502690000005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98000535'
+        name: Des Moines River Bridge
+        resourceType: structure
+        address: Co. Rd. P14 over East Fork of Des Moines R.
+        city: Swea City
+        county: Kossuth
+        state: IOWA
+        certDate: 1998-05-
+        status: Listed
+      materials:
+        nomination_text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000535.pdf
+        nomination_photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000535.pdf
+        nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000535
+      match:
+        candidates: []
