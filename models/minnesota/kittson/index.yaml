@@ -1,0 +1,317 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Kittson
+countySlug: kittson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -97.216704
+- 48.591695
+- -96.43863
+- 49.004312
+counts:
+  entries: 4
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 3
+  publishableRefs: 0
+models:
+  e2531191-e96e-4dd5-85ee-3c3e9f60c6a3:
+    gersId: e2531191-e96e-4dd5-85ee-3c3e9f60c6a3
+    nrhpRefs:
+    - '100012386'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      score 31.2<34, exact plan-form match'
+    heldRefs:
+    - '100012386'
+    county: Kittson
+    countySlug: kittson
+    alsoInCounties: []
+    overture:
+    - gersId: e2531191-e96e-4dd5-85ee-3c3e9f60c6a3
+      version: 1
+    footprintProblem: none
+    modelFile: 100012386/candidate.gltf
+    modelPath: models/minnesota/kittson/100012386/candidate.gltf
+    bytes: 101292
+    sha256: ee4602ce5cbf3d000ab23562c23d192ea3c286ceae85a6f66253195915c474da
+    web:
+    - ref: '100012386'
+      name: Teien Central School
+      city: Teien Township
+      county: Kittson
+      address: 1395 160th Avenue
+      lon: -97.10620567
+      lat: 48.60182495
+      gers: e2531191-e96e-4dd5-85ee-3c3e9f60c6a3
+      eave: 6.5
+      total: 9.2
+    anchor:
+      lon: -97.10620567
+      lat: 48.60182495
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000043424aa2cd4658c0729648580a4d484043424aa2cd4658c0bb0cffe9064d4840dfb023c4cb4658c0bb0cffe9064d4840dfb023c4cb4658c01afb928d074d48404b22fb20cb4658c01afb928d074d48404b22fb20cb4658c025b78196094d4840dfb023c4cb4658c025b78196094d4840dfb023c4cb4658c0729648580a4d484043424aa2cd4658c0729648580a4d4840
+      bbox:
+      - -97.1063009
+      - 48.6017735
+      - -97.106148
+      - 48.6018782
+    metadata:
+      nrhp:
+        ref: '100012386'
+        name: Teien Central School
+        resourceType: building
+        address: 1395 160th Avenue
+        city: Teien Township
+        county: Kittson
+        state: MINNESOTA
+        certDate: 2025-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -97.10631655099996
+        - 48.60169466600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012386.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012386.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012386
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: score 31.2<34, exact plan-form match'
+        chosen:
+          gers: e2531191-e96e-4dd5-85ee-3c3e9f60c6a3
+          version: 1
+          score: 31.2
+          distM: 8.8
+          areaM2: 117.9
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 8.8m
+          centroid: &id003
+          - -97.106231
+          - 48.6018255
+        topCandidates:
+        - gers: e2531191-e96e-4dd5-85ee-3c3e9f60c6a3
+          version: 1
+          score: 31.2
+          distM: 8.8
+          areaM2: 117.9
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: cae1805f-20bd-448e-a4b1-7b85634520e7
+          version: 2
+          score: 0.0
+          distM: 92.0
+          areaM2: 351.3
+          height: 4.490849018096924
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.1067352
+          - 48.602652
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: openings fewer than documented east/south/west counts; near pass
+        judgeRounds: 1
+  unmatched-14000257:
+    gersId: null
+    nrhpRefs:
+    - '14000257'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Kittson
+    countySlug: kittson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000257'
+      name: U.S. Inspection Station-Noyes, Minnesota
+      city: Noyes
+      county: Kittson
+      address: US 75
+      lon: -97.20370414499996
+      lat: 48.994311708000055
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000257'
+        name: U.S. Inspection Station-Noyes, Minnesota
+        resourceType: building
+        address: US 75
+        city: Noyes
+        county: Kittson
+        state: MINNESOTA
+        certDate: 2014-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.20370414499996
+        - 48.994311708000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000257.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000257.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000257
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-84001480:
+    gersId: null
+    nrhpRefs:
+    - '84001480'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Kittson
+    countySlug: kittson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84001480'
+      name: St. Nicholas Orthodox Church
+      city: Lancaster
+      county: Kittson
+      address: Co. Hwy. 4
+      lon: -96.45163034499996
+      lat: 48.982241345000034
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84001480'
+        name: St. Nicholas Orthodox Church
+        resourceType: building
+        address: Co. Hwy. 4
+        city: Lancaster
+        county: Kittson
+        state: MINNESOTA
+        certDate: 1984-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.45163034499996
+        - 48.982241345000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001480.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001480.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001480
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-89001659:
+    gersId: null
+    nrhpRefs:
+    - '89001659'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Kittson
+    countySlug: kittson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89001659'
+      name: Lake Bronson State Park WPA/Rustic Style Historic Resources
+      city: Lake Bronson
+      county: Kittson
+      address: Off Co. Hwy. 28 E of Lake Bronson
+      lon: -96.61660284638563
+      lat: 48.72226110646246
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89001659'
+        name: Lake Bronson State Park WPA/Rustic Style Historic Resources
+        resourceType: district
+        address: Off Co. Hwy. 28 E of Lake Bronson
+        city: Lake Bronson
+        county: Kittson
+        state: MINNESOTA
+        certDate: 1989-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -96.61660284638563
+        - 48.72226110646246
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001659.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001659.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001659
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null

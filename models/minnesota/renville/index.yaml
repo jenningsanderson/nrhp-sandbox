@@ -1,0 +1,1030 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Renville
+countySlug: renville
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -95.363726
+- 44.516243
+- -94.707026
+- 44.794871
+counts:
+  entries: 9
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 6
+  publishableRefs: 0
+models:
+  6016477c-e2e3-4f70-9299-a4c08f19a784:
+    gersId: 6016477c-e2e3-4f70-9299-a4c08f19a784
+    nrhpRefs:
+    - 01000842
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      merged 1127m2 footprint, inferred SE sub-polygon'
+    heldRefs:
+    - 01000842
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture:
+    - gersId: 6016477c-e2e3-4f70-9299-a4c08f19a784
+      version: 2
+    footprintProblem: too-big
+    modelFile: 01000842/candidate.gltf
+    modelPath: models/minnesota/renville/01000842/candidate.gltf
+    bytes: 230574
+    sha256: 73d04018c1815ac8d46b092a5b91c7241fddbf05c67cca2cb59f683e2175688b
+    web:
+    - ref: 01000842
+      name: Heins Block
+      city: Olivia
+      county: Renville
+      address: 102-104 N. 9th St.
+      lon: -94.9900449
+      lat: 44.77673837
+      gers: 6016477c-e2e3-4f70-9299-a4c08f19a784
+      eave: 11.0
+      total: 11.6
+    anchor:
+      lon: -94.9900449
+      lat: 44.77673837
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000bcc9141857bf57c06bef5355686346406ee7b11c57bf57c0b5f8b946706346401195a1855fbf57c050bd7f3d7063464052561d835fbf57c075a50aeb6b634640f3ee231260bf57c0e1e533ea6b634640fe0f0b1060bf57c071f4424b68634640bcc9141857bf57c06bef535568634640
+      bbox:
+      - -94.9902387
+      - 44.7766203
+      - -94.9896908
+      - 44.7768639
+    metadata:
+      nrhp:
+        ref: 01000842
+        name: Heins Block
+        resourceType: building
+        address: 102-104 N. 9th St.
+        city: Olivia
+        county: Renville
+        state: MINNESOTA
+        certDate: 2001-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.98995518499999
+        - 44.776626812000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000842.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000842.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000842
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: merged 1127m2 footprint, inferred SE sub-polygon'
+        chosen:
+          gers: 6016477c-e2e3-4f70-9299-a4c08f19a784
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1127.4
+          height: 6.589895248413086
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -94.989956
+          - 44.7767402
+        topCandidates:
+        - gers: 6016477c-e2e3-4f70-9299-a4c08f19a784
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1127.4
+          height: 6.589895248413086
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 13e68425-b9f0-4e27-b082-ea6d80b3ec6e
+          version: 2
+          score: 14.2
+          distM: 25.8
+          areaM2: 214.7
+          height: null
+          name: Corncade
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.9898589
+          - 44.7763611
+        - gers: b550fb9b-453c-432e-9edd-05d592de2f65
+          version: 2
+          score: 10.1
+          distM: 29.9
+          areaM2: 1728.0
+          height: 5.617411136627197
+          name: Armory
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.9906387
+          - 44.7768054
+        - gers: 64eb71e5-1561-42ad-b3ea-d8b0b27ce52c
+          version: 1
+          score: 6.5
+          distM: 33.5
+          areaM2: 154.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.9898081
+          - 44.7762929
+        - gers: 25f0076b-acda-4aeb-8630-3f15380e76cc
+          version: 2
+          score: 0.0
+          distM: 191.8
+          areaM2: 72.3
+          height: 4.372281074523926
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.9913107
+          - 44.775133
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Overture footprint is merged with neighbours (1127 m2 vs documented 82x55 ft / ~419 m2); model
+          is an inferred SE sub-polygon, and south-facade bay rhythm is sparse/irregular versus the photo
+        judgeRounds: 1
+  7ca6d8c7-ee10-4f11-8b6c-bc7eb114353a:
+    gersId: 7ca6d8c7-ee10-4f11-8b6c-bc7eb114353a
+    nrhpRefs:
+    - '100006437'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100006437'
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture:
+    - gersId: 7ca6d8c7-ee10-4f11-8b6c-bc7eb114353a
+      version: 4
+    footprintProblem: too-big
+    modelFile: 100006437/candidate.gltf
+    modelPath: models/minnesota/renville/100006437/candidate.gltf
+    bytes: 104855
+    sha256: c0fe02ab0f73df059fbbbbad6399a95d8036b8735a4655996bc3be6f3e0b666a
+    web:
+    - ref: '100006437'
+      name: Tinnes-Baker House
+      city: Bird Island
+      county: Renville
+      address: 801 Highway Ave.
+      lon: -94.89673605
+      lat: 44.76734787
+      gers: 7ca6d8c7-ee10-4f11-8b6c-bc7eb114353a
+      eave: 3.7
+      total: 6.6
+    anchor:
+      lon: -94.89673605
+      lat: 44.76734787
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006270839062b957c0caf385353a6246403dea549e65b957c0faa534513a6246401382b0ae65b957c0b433f1b3366246403908dfa062b957c0f0c16b97366246406270839062b957c0caf385353a624640
+      bbox:
+      - -94.8968312
+      - 44.767291
+      - -94.8966409
+      - 44.7674047
+    metadata:
+      nrhp:
+        ref: '100006437'
+        name: Tinnes-Baker House
+        resourceType: building
+        address: 801 Highway Ave.
+        city: Bird Island
+        county: Renville
+        state: MINNESOTA
+        certDate: 2021-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.89679970899994
+        - 44.76729151400008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006437.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006437.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006437
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7ca6d8c7-ee10-4f11-8b6c-bc7eb114353a
+          version: 4
+          score: 39.7
+          distM: 0.3
+          areaM2: 181.0
+          height: 5.399158477783203
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.3m
+          centroid: &id006
+          - -94.896736
+          - 44.7673479
+        topCandidates:
+        - gers: 7ca6d8c7-ee10-4f11-8b6c-bc7eb114353a
+          version: 4
+          score: 39.7
+          distM: 0.3
+          areaM2: 181.0
+          height: 5.399158477783203
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 719f8ef1-3dcf-4501-83d0-259e0aecda1f
+          version: 4
+          score: 24.9
+          distM: 15.1
+          areaM2: 90.8
+          height: 4.5027241706848145
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.1m
+          centroid:
+          - -94.8970521
+          - 44.7673351
+        - gers: 39c35bda-0069-4a74-9d5a-ee2f9262884a
+          version: 4
+          score: 20.7
+          distM: 19.3
+          areaM2: 342.9
+          height: 4.416961669921875
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.3m
+          centroid:
+          - -94.8967487
+          - 44.7670074
+        - gers: 53c7727f-de12-4421-85a7-d0f843c16cdf
+          version: 4
+          score: 16.0
+          distM: 24.0
+          areaM2: 28.8
+          height: 4.339062690734863
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -94.8971152
+          - 44.7671944
+        - gers: ce47796a-01a1-42fd-9608-67c9ab4b3af1
+          version: 4
+          score: 1.4
+          distM: 38.6
+          areaM2: 79.3
+          height: 3.1973907947540283
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.8973426
+          - 44.7672936
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: porch roof reads as an oversize flat plane extending the main slope and the dormer is a small
+          pyramid rather than the documented shallow front-gable dormer; no NPS photos exist to verify elevations
+        judgeRounds: 1
+  unmatched-14000869:
+    gersId: null
+    nrhpRefs:
+    - '14000869'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 140.2m score 0.0'
+    heldRefs: []
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000869'
+      name: Sacred Heart Public School
+      city: Sacred Heart
+      county: Renville
+      address: 100 Elm St.
+      lon: -95.35026775999995
+      lat: 44.78136952300008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000869'
+        name: Sacred Heart Public School
+        resourceType: building
+        address: 100 Elm St.
+        city: Sacred Heart
+        county: Renville
+        state: MINNESOTA
+        certDate: 2014-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.35026775999995
+        - 44.78136952300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000869.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000869.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000869
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: f5964d86-d7a2-4674-b839-8110f9c38831
+          version: 4
+          score: 0.0
+          distM: 140.2
+          areaM2: 37.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.3506445
+          - 44.7801095
+        - gers: 2b30cf82-f6b2-4efa-bb2f-44df1a0e4235
+          version: 4
+          score: 0.0
+          distM: 136.9
+          areaM2: 26.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.350371
+          - 44.7801115
+        - gers: 11f7b7a5-034a-4eb6-a9e9-c13d4d57e1be
+          version: 4
+          score: 0.0
+          distM: 126.9
+          areaM2: 126.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.3502105
+          - 44.7801645
+        - gers: b220e388-8bb4-4fff-a234-b3d972e339fc
+          version: 4
+          score: 0.0
+          distM: 119.4
+          areaM2: 175.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.3504785
+          - 44.780233
+        - gers: 35f38729-b480-4ea9-a596-6856720f779b
+          version: 4
+          score: 0.0
+          distM: 86.0
+          areaM2: 202.6
+          height: 3.641906976699829
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.3504095
+          - 44.7805525
+      review: null
+  unmatched-16000279:
+    gersId: null
+    nrhpRefs:
+    - '16000279'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 16.7m score 23.3'
+    heldRefs: []
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '16000279'
+      name: Hotel Sacred Heart
+      city: Sacred Heart
+      county: Renville
+      address: 112 W. Maple St.
+      lon: -95.35072592199998
+      lat: 44.78487094800005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '16000279'
+        name: Hotel Sacred Heart
+        resourceType: building
+        address: 112 W. Maple St.
+        city: Sacred Heart
+        county: Renville
+        state: MINNESOTA
+        certDate: 2016-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.35072592199998
+        - 44.78487094800005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/16000279.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/16000279.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/16000279
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 8cb4b346-7a8d-4b8b-96e9-8d47ececcb2f
+          version: 4
+          score: 23.3
+          distM: 16.7
+          areaM2: 242.3
+          height: 4.234369277954102
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.7m
+          centroid:
+          - -95.350436
+          - 44.7850265
+        - gers: 9217783e-836e-48fb-aa6a-7d8c292980cf
+          version: 4
+          score: 14.4
+          distM: 25.6
+          areaM2: 97.5
+          height: 4.409343242645264
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.350973
+          - 44.785104
+        - gers: ff9706e7-5619-4feb-9824-e9b608afb191
+          version: 4
+          score: 5.5
+          distM: 34.5
+          areaM2: 103.4
+          height: 5.387012958526611
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.3512285
+          - 44.784965
+        - gers: c7b3d359-e2fe-4a5e-9834-d4a6e84e0e25
+          version: 4
+          score: 4.8
+          distM: 35.2
+          areaM2: 155.7
+          height: 3.8288261890411377
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.350358
+          - 44.784568
+        - gers: 313a3df8-aa5d-4de9-8c25-4b609cbd8302
+          version: 4
+          score: 2.9
+          distM: 37.1
+          areaM2: 101.3
+          height: 3.0625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.351109
+          - 44.784581
+      review: null
+  unmatched-73000995:
+    gersId: null
+    nrhpRefs:
+    - '73000995'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73000995'
+      name: Birch Coulee
+      city: Morton
+      county: Renville
+      address: Off Co. Hwys. 18 and 2
+      lon: -94.97486321838375
+      lat: 44.57634528285205
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73000995'
+        name: Birch Coulee
+        resourceType: site
+        address: Off Co. Hwys. 18 and 2
+        city: Morton
+        county: Renville
+        state: MINNESOTA
+        certDate: 1973-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -94.97486321838375
+        - 44.57634528285205
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000995.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000995.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000995
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-86001281:
+    gersId: null
+    nrhpRefs:
+    - '86001281'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 142.4m score 0.0'
+    heldRefs: []
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001281'
+      name: Renville County Courthouse and Jail
+      city: Olivia
+      county: Renville
+      address: 500 E. DePue Ave.
+      lon: -94.91955234399995
+      lat: 44.77648196900003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001281'
+        name: Renville County Courthouse and Jail
+        resourceType: building
+        address: 500 E. DePue Ave.
+        city: Olivia
+        county: Renville
+        state: MINNESOTA
+        certDate: 1986-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -94.91955234399995
+        - 44.77648196900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001281.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001281.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001281
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 730f974b-4a20-46eb-b15b-1d4d6a9ed77f
+          version: 4
+          score: 0.0
+          distM: 142.4
+          areaM2: 795.3
+          height: 6.974215984344482
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.9179663
+          - 44.7755711
+      review: null
+  861b1abf-e7ba-4ca3-8c09-bfda6727723e:
+    gersId: 861b1abf-e7ba-4ca3-8c09-bfda6727723e
+    nrhpRefs:
+    - '86001921'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86001921'
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture:
+    - gersId: 861b1abf-e7ba-4ca3-8c09-bfda6727723e
+      version: 4
+    footprintProblem: none
+    modelFile: 86001921/candidate.gltf
+    modelPath: models/minnesota/renville/86001921/candidate.gltf
+    bytes: 118722
+    sha256: 3a31885e163d189d8cff048dbf47ce0edd2883e01dd52c0d77c5b2cef7d1e8d7
+    web:
+    - ref: '86001921'
+      name: Minneapolis and St. Louis Depot
+      city: Fairfax
+      county: Renville
+      address: Park St. and Second Ave. S
+      lon: -94.72019973
+      lat: 44.52632215
+      gers: 861b1abf-e7ba-4ca3-8c09-bfda6727723e
+      eave: 3.5
+      total: 5.8
+    anchor:
+      lon: -94.72019973
+      lat: 44.52632215
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001f5c4b1215ae57c06bb8c83d5d434640258f4c2c15ae57c0ed003e2e60434640100f176f1aae57c0a5b09cce5f434640407caa541aae57c0246827de5c4346401f5c4b1215ae57c06bb8c83d5d434640
+      bbox:
+      - -94.7203634
+      - 44.5262716
+      - -94.7200361
+      - 44.5263727
+    metadata:
+      nrhp:
+        ref: '86001921'
+        name: Minneapolis and St. Louis Depot
+        resourceType: building
+        address: Park St. and Second Ave. S
+        city: Fairfax
+        county: Renville
+        state: MINNESOTA
+        certDate: 1986-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.72002554999995
+        - 44.52624252800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001921.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001921.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001921
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 861b1abf-e7ba-4ca3-8c09-bfda6727723e
+          version: 4
+          score: 35.4
+          distM: 4.6
+          areaM2: 254.9
+          height: 3.9390547275543213
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 4.6m
+          centroid: &id009
+          - -94.7201997
+          - 44.5263222
+        topCandidates:
+        - gers: 861b1abf-e7ba-4ca3-8c09-bfda6727723e
+          version: 4
+          score: 35.4
+          distM: 4.6
+          areaM2: 254.9
+          height: 3.9390547275543213
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 1ed34249-d4c5-4e50-905e-d22c27538a12
+          version: 4
+          score: 23.8
+          distM: 16.2
+          areaM2: 80.3
+          height: 1.9131416082382202
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.2m
+          centroid:
+          - -94.7199733
+          - 44.52606
+        - gers: da151d50-8998-4005-a2d3-23ea613fa0c2
+          version: 4
+          score: 7.3
+          distM: 32.7
+          areaM2: 1172.6
+          height: 2.0333333015441895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7202335
+          - 44.5258184
+        - gers: 0a9e7e7a-a214-4c64-a4de-6a10cabc1756
+          version: 4
+          score: 6.7
+          distM: 33.3
+          areaM2: 158.3
+          height: 3.110285758972168
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7195504
+          - 44.5260633
+        - gers: 403abfb4-e820-4e1c-93cb-0b47ba8de2f6
+          version: 4
+          score: 0.0
+          distM: 200.5
+          areaM2: 42.9
+          height: 6.405490875244141
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.7185879
+          - 44.5247056
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: stickwork gable facades and FAIRFAX sign lettering are absent (sign is a blank band) and the trackside
+          bay projection/opening rhythm are weakly legible
+        judgeRounds: 1
+  unmatched-86001924:
+    gersId: null
+    nrhpRefs:
+    - '86001924'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 67.9m score 0.0'
+    heldRefs: []
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001924'
+      name: Rudi, Lars, House
+      city: Sacred Heart
+      county: Renville
+      address: CR 15
+      lon: -95.29381394599994
+      lat: 44.67180748000004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001924'
+        name: Rudi, Lars, House
+        resourceType: building
+        address: CR 15
+        city: Sacred Heart
+        county: Renville
+        state: MINNESOTA
+        certDate: 1986-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.29381394599994
+        - 44.67180748000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001924.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001924.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001924
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: bbb58a1d-c508-4d09-9ce3-44ea7b62f8d2
+          version: 4
+          score: 0.0
+          distM: 67.9
+          areaM2: 390.9
+          height: 3.587132215499878
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.2947861
+          - 44.6715513
+        - gers: e5060694-fa8e-44f1-a301-381bbb76a340
+          version: 4
+          score: 0.0
+          distM: 90.4
+          areaM2: 236.5
+          height: 3.5162057876586914
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.2950512
+          - 44.6720485
+      review: null
+  unmatched-86002838:
+    gersId: null
+    nrhpRefs:
+    - '86002838'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Renville
+    countySlug: renville
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86002838'
+      name: Brown, Joseph, House Ruins
+      city: Sacred Heart
+      county: Renville
+      address: CR 15
+      lon: -95.32471317599999
+      lat: 44.750313463000055
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86002838'
+        name: Brown, Joseph, House Ruins
+        resourceType: site
+        address: CR 15
+        city: Sacred Heart
+        county: Renville
+        state: MINNESOTA
+        certDate: 1986-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -95.32471317599999
+        - 44.750313463000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002838.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002838.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002838
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null

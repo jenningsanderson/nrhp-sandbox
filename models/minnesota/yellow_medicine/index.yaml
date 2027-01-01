@@ -1,0 +1,707 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Yellow Medicine
+countySlug: yellow_medicine
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.289529
+- 44.649382
+- -95.526529
+- 44.819112
+counts:
+  entries: 5
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  497afc9d-33b8-4150-b70a-d269f68eadcf:
+    gersId: 497afc9d-33b8-4150-b70a-d269f68eadcf
+    nrhpRefs:
+    - '74001046'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      named OSM footprint chosen over point-in ML candidate; judge accepted named identity'
+    heldRefs:
+    - '74001046'
+    county: Yellow Medicine
+    countySlug: yellow_medicine
+    alsoInCounties: []
+    overture:
+    - gersId: 497afc9d-33b8-4150-b70a-d269f68eadcf
+      version: 2
+    footprintProblem: none
+    modelFile: 74001046/candidate.gltf
+    modelPath: models/minnesota/yellow_medicine/74001046/candidate.gltf
+    bytes: 140673
+    sha256: a8a9294b295840e8e50174c80367fee961d571c80e14e410fd594cf1fb6f4a25
+    web:
+    - ref: '74001046'
+      name: Volstead, Andrew John, House
+      city: Granite Falls
+      county: Yellow Medicine
+      address: 163 9th Ave.
+      lon: -95.53998227
+      lat: 44.8092004
+      gers: 497afc9d-33b8-4150-b70a-d269f68eadcf
+      eave: 6.4
+      total: 10.2
+    anchor:
+      lon: -95.53998227
+      lat: 44.8092004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f1a19f0491e257c0b52792f9916746407bbc900e8fe257c07ae1ce8591674640d57abfd18ee257c0a9177c9a9367464017cca9ae8de257c02639605793674640dbb3f85e8de257c01e9eca0e966746400f481d7890e257c0ddc2a9c596674640f1a19f0491e257c0b52792f991674640
+      bbox:
+      - -95.5401012
+      - 44.8091285
+      - -95.5398786
+      - 44.8092887
+    metadata:
+      nrhp:
+        ref: '74001046'
+        name: Volstead, Andrew John, House
+        resourceType: building
+        address: 163 9th Ave.
+        city: Granite Falls
+        county: Yellow Medicine
+        state: MINNESOTA
+        certDate: 1974-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.53952904899995
+        - 44.80911152900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001046.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001046.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001046
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: named OSM footprint chosen over point-in ML candidate; judge
+          accepted named identity'
+        chosen:
+          gers: 497afc9d-33b8-4150-b70a-d269f68eadcf
+          version: 2
+          score: 26.1
+          distM: 30.3
+          areaM2: 210.1
+          height: 5.876580715179443
+          name: Andrew John Volstead House
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - name-sim 0.65 'Andrew John Volstead House'
+          centroid: &id003
+          - -95.5399994
+          - 44.8092138
+        topCandidates:
+        - gers: eb4ea00a-9b69-4bd5-9cc9-7eebbb68c14d
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 134.5
+          height: 3.694739580154419
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -95.5395834
+          - 44.809163
+        - gers: 497afc9d-33b8-4150-b70a-d269f68eadcf
+          version: 2
+          score: 26.1
+          distM: 30.3
+          areaM2: 210.1
+          height: 5.876580715179443
+          name: Andrew John Volstead House
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 453b304d-124a-47df-a522-6b786c881c38
+          version: 4
+          score: 7.4
+          distM: 32.6
+          areaM2: 77.2
+          height: 5.221209526062012
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.5399875
+          - 44.8089952
+        - gers: 009e2a91-632e-48b9-b01b-0e21163bce5e
+          version: 4
+          score: 1.3
+          distM: 38.7
+          areaM2: 2289.7
+          height: 5.318563938140869
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.5395776
+          - 44.8096493
+        - gers: 51237700-9735-47a8-a0c7-b1da20abb024
+          version: 4
+          score: 0.0
+          distM: 186.9
+          areaM2: 313.2
+          height: 4.687778472900391
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.5409114
+          - 44.8076118
+      review:
+        sculptorAgent: 3a7b7c8e-76aa-44ba-a64b-f5df94ceb460
+        judgeAgent: b07b229b-cf9f-406c-9d57-f13fcc00b429
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 3.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: Steep L-shaped gabled-hip roof and open two-tier east veranda read in render as a near-flat dark
+          slab over a solid block; stair tower is not legible as the projecting front-centre tower with round-arched plate
+          glass.
+        judgeRounds: 1
+  14935bee-2532-4011-885a-3f4b7759a2fe:
+    gersId: 14935bee-2532-4011-885a-3f4b7759a2fe
+    nrhpRefs:
+    - '78001575'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '78001575'
+    county: Yellow Medicine
+    countySlug: yellow_medicine
+    alsoInCounties: []
+    overture:
+    - gersId: 14935bee-2532-4011-885a-3f4b7759a2fe
+      version: 4
+    footprintProblem: none
+    modelFile: 78001575/candidate.gltf
+    modelPath: models/minnesota/yellow_medicine/78001575/candidate.gltf
+    bytes: 197934
+    sha256: 29fb7f3625979ba14e25a17080a565bf11109b4017c534335463959ef5db5916
+    web:
+    - ref: '78001575'
+      name: Lund, John G., House
+      city: Canby
+      county: Yellow Medicine
+      address: 101 W. 4th St.
+      lon: -96.272863
+      lat: 44.71160925
+      gers: 14935bee-2532-4011-885a-3f4b7759a2fe
+      eave: 6.6
+      total: 10.6
+    anchor:
+      lon: -96.272863
+      lat: 44.71160925
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000be66b96c741158c0e23ac615175b4640707b82c4761158c06aa2cf47195b46402d3e05c0781158c02b4f20ec145b46407c293c68761158c073637ac2125b4640be66b96c741158c0e23ac615175b4640
+      bbox:
+      - -96.272995
+      - 44.71151
+      - -96.272731
+      - 44.711709
+    metadata:
+      nrhp:
+        ref: '78001575'
+        name: Lund, John G., House
+        resourceType: building
+        address: 101 W. 4th St.
+        city: Canby
+        county: Yellow Medicine
+        state: MINNESOTA
+        certDate: 1978-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.27271547699996
+        - 44.71159706600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001575.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001575.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001575
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 14935bee-2532-4011-885a-3f4b7759a2fe
+          version: 4
+          score: 36.2
+          distM: 3.8
+          areaM2: 237.9
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 3.8m
+          centroid: &id006
+          - -96.272863
+          - 44.7116093
+        topCandidates:
+        - gers: 14935bee-2532-4011-885a-3f4b7759a2fe
+          version: 4
+          score: 36.2
+          distM: 3.8
+          areaM2: 237.9
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: b1e65e66-08d1-4028-bb7e-3cd1c1469061
+          version: 4
+          score: 8.8
+          distM: 31.2
+          areaM2: 227.5
+          height: 5.505759239196777
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2730906
+          - 44.7118207
+        - gers: 5bddff1a-f76c-4ff1-9c15-7b3d6a92243d
+          version: 4
+          score: 5.8
+          distM: 34.2
+          areaM2: 100.7
+          height: 3.385125160217285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2728691
+          - 44.7119463
+        - gers: 40e68b12-9592-419a-a096-0b9ee1a26724
+          version: 4
+          score: 3.0
+          distM: 37.0
+          areaM2: 175.8
+          height: 4.6184892654418945
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2722143
+          - 44.7114137
+        - gers: 73d33477-a792-4bbb-bfeb-95fe1699d782
+          version: 4
+          score: 1.0
+          distM: 39.0
+          areaM2: 157.7
+          height: 5.1987786293029785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2723826
+          - 44.7112412
+      review:
+        sculptorAgent: 3a7b7c8e-76aa-44ba-a64b-f5df94ceb460
+        judgeAgent: b07b229b-cf9f-406c-9d57-f13fcc00b429
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: Seven-gable Queen Anne composition with two-storey encircling porches/balustrades is reduced to
+          a plain box under two large roof masses and a single-storey porch slab.
+        judgeRounds: 1
+  unmatched-80002189:
+    gersId: null
+    nrhpRefs:
+    - '80002189'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Yellow Medicine
+    countySlug: yellow_medicine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002189'
+      name: Canby Commercial Historic District
+      city: Canby
+      county: Yellow Medicine
+      address: Roughly 1st and 2nd Sts. and St. Olaf Ave.
+      lon: -96.27652882803268
+      lat: 44.70925058863886
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002189'
+        name: Canby Commercial Historic District
+        resourceType: district
+        address: Roughly 1st and 2nd Sts. and St. Olaf Ave.
+        city: Canby
+        county: Yellow Medicine
+        state: MINNESOTA
+        certDate: 1980-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 24
+        point:
+        - -96.27652882803268
+        - 44.70925058863886
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002189.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002189.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002189
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: a2eec454-4ba0-452b-9379-a42cc645fa2e
+          version: 3
+          score: 66.9
+          distM: 3.1
+          areaM2: 1368.1
+          height: 4.69409704208374
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 3.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -96.2763276
+          - 44.7091087
+        - gers: 894613f7-badc-459f-b54c-04929fc44311
+          version: 2
+          score: 30.0
+          distM: 62.9
+          areaM2: 280.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -96.2760719
+          - 44.7086691
+        - gers: 2263fa74-6284-4ab6-aced-366b61024ac4
+          version: 3
+          score: 27.8
+          distM: 61.5
+          areaM2: 452.6
+          height: null
+          name: Canby Theatre
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.93 of footprint
+          centroid:
+          - -96.2758903
+          - 44.7087307
+        - gers: 19676cf9-0c03-49f7-83f5-0d216f289fd6
+          version: 2
+          score: 26.9
+          distM: 61.5
+          areaM2: 628.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.90 of footprint
+          centroid:
+          - -96.2757373
+          - 44.708851
+        - gers: cd7b63c2-827c-44ac-b4e1-516311d30596
+          version: 3
+          score: 20.3
+          distM: 66.3
+          areaM2: 1648.5
+          height: 6.7708892822265625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.68 of footprint
+          centroid:
+          - -96.2753436
+          - 44.7091399
+      review: null
+  unmatched-86001331:
+    gersId: null
+    nrhpRefs:
+    - '86001331'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building unmatched: zero candidates; needs rematch'
+    heldRefs: []
+    county: Yellow Medicine
+    countySlug: yellow_medicine
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001331'
+      name: Swede Prairie Progressive Farmers' Club
+      city: Clarkfield
+      county: Yellow Medicine
+      address: Co. Hwy. 9
+      lon: -95.90368207799997
+      lat: 44.65938181100006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001331'
+        name: Swede Prairie Progressive Farmers' Club
+        resourceType: building
+        address: Co. Hwy. 9
+        city: Clarkfield
+        county: Yellow Medicine
+        state: MINNESOTA
+        certDate: 1986-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.90368207799997
+        - 44.65938181100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001331.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001331.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001331
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  0981af2d-3209-4928-a4da-5a2592b9afcb:
+    gersId: 0981af2d-3209-4928-a4da-5a2592b9afcb
+    nrhpRefs:
+    - '86001356'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 14.5m score25.5'
+    heldRefs:
+    - '86001356'
+    county: Yellow Medicine
+    countySlug: yellow_medicine
+    alsoInCounties: []
+    overture:
+    - gersId: 0981af2d-3209-4928-a4da-5a2592b9afcb
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 86001356/candidate.gltf
+    modelPath: models/minnesota/yellow_medicine/86001356/candidate.gltf
+    bytes: 89357
+    sha256: ab20b5b13992d3b996f748de1f3f1c8d7e75ea8a4c495318efc07750c242fb3b
+    web:
+    - ref: '86001356'
+      name: Lundring Service Station
+      city: Canby
+      county: Yellow Medicine
+      address: 201 First St. E
+      lon: -96.27542707
+      lat: 44.70763375
+      gers: 0981af2d-3209-4928-a4da-5a2592b9afcb
+      eave: 3.4
+      total: 5.4
+    anchor:
+      lon: -96.27542707
+      lat: 44.70763375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c0481e3e9f1158c0f0f15366945a4640c08a9d3aa01158c07e4adfb5955a46408f2edbf3a11158c0cdd9f115935a4640c58cf0f6a01158c03e8166c6915a4640c0481e3e9f1158c0f0f15366945a4640
+      bbox:
+      - -96.2755098
+      - 44.7075737
+      - -96.2753444
+      - 44.7076938
+    metadata:
+      nrhp:
+        ref: '86001356'
+        name: Lundring Service Station
+        resourceType: building
+        address: 201 First St. E
+        city: Canby
+        county: Yellow Medicine
+        state: MINNESOTA
+        certDate: 1986-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.27517112799995
+        - 44.707694712000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001356.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001356.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001356
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 14.5m score25.5'
+        chosen:
+          gers: 0981af2d-3209-4928-a4da-5a2592b9afcb
+          version: 4
+          score: 25.5
+          distM: 14.5
+          areaM2: 79.6
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 14.5m
+          centroid: &id009
+          - -96.2754271
+          - 44.7076337
+        topCandidates:
+        - gers: 0981af2d-3209-4928-a4da-5a2592b9afcb
+          version: 4
+          score: 25.5
+          distM: 14.5
+          areaM2: 79.6
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: c4908f44-c3e7-43be-978e-8a809cd88c6c
+          version: 2
+          score: 17.8
+          distM: 22.2
+          areaM2: 610.4
+          height: 4.340855121612549
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -96.2756683
+          - 44.707734
+        - gers: 284793a6-d9e1-4f4e-bcf1-9f10bd286090
+          version: 4
+          score: 16.6
+          distM: 23.4
+          areaM2: 173.8
+          height: 3.7279746532440186
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.4m
+          centroid:
+          - -96.2748584
+          - 44.7078788
+        - gers: 01fb0d44-a500-4586-a479-0cc6d38ed57a
+          version: 4
+          score: 14.0
+          distM: 26.0
+          areaM2: 124.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2747308
+          - 44.7077561
+        - gers: 8e50a9dc-0e58-4a22-a5d7-6b44fced993f
+          version: 4
+          score: 8.8
+          distM: 31.2
+          areaM2: 73.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2754246
+          - 44.7074319
+      review:
+        sculptorAgent: 3a7b7c8e-76aa-44ba-a64b-f5df94ceb460
+        judgeAgent: b07b229b-cf9f-406c-9d57-f13fcc00b429
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.5
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Low jerkinhead thatch-simulating roof with curved eaves renders as a huge flat brown slab, and
+          the brick base is rendered green.
+        judgeRounds: 1

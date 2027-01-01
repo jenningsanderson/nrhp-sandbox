@@ -1,0 +1,668 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Benton
+countySlug: benton
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -94.17598
+- 45.569492
+- -93.932232
+- 45.746576
+counts:
+  entries: 4
+  finished: 0
+  held: 4
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  cd857914-2854-448f-ab1c-a77cfddd246c:
+    gersId: cd857914-2854-448f-ab1c-a77cfddd246c
+    nrhpRefs:
+    - '82002932'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues; complex: church
+      only, school/rectory unmodelled'
+    heldRefs:
+    - '82002932'
+    county: Benton
+    countySlug: benton
+    alsoInCounties: []
+    overture:
+    - gersId: cd857914-2854-448f-ab1c-a77cfddd246c
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 82002932/candidate.gltf
+    modelPath: models/minnesota/benton/82002932/candidate.gltf
+    bytes: 391791
+    sha256: 301e4cdaee0454c06adfac4d8b89a6878bf4707df2ab6c92bbbe78849a03d081
+    web:
+    - ref: '82002932'
+      name: Church of Sts. Peter and Paul--Catholic
+      city: Gilman
+      county: Benton
+      address: State St.
+      lon: -93.94546304
+      lat: 45.7365547
+      gers: cd857914-2854-448f-ab1c-a77cfddd246c
+      eave: 9.5
+      total: 23.5
+    anchor:
+      lon: -93.94546304
+      lat: 45.7365547
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000223da0c7837c57c080a8ead44bde4640b6696caf857c57c0caae0f4647de4640a098068f807c57c0032269dc40de4640f5fb59877e7c57c0dd67f05245de4640223da0c7837c57c080a8ead44bde4640
+      bbox:
+      - -93.9456595
+      - 45.7363544
+      - -93.9452227
+      - 45.7366892
+    metadata:
+      nrhp:
+        ref: '82002932'
+        name: Church of Sts. Peter and Paul--Catholic
+        resourceType: building
+        address: State St.
+        city: Gilman
+        county: Benton
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -93.94523194599998
+        - 45.73657586200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002932.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002932.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002932
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; complex: church only, school/rectory unmodelled'
+        chosen:
+          gers: cd857914-2854-448f-ab1c-a77cfddd246c
+          version: 1
+          score: 49.8
+          distM: 6.6
+          areaM2: 581.5
+          height: null
+          name: Saints Peter-Paul Catholic Church
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 6.6m
+          - name-sim 0.66 'Saints Peter-Paul Catholic Church'
+          centroid: &id003
+          - -93.9454426
+          - 45.7365212
+        topCandidates:
+        - gers: cd857914-2854-448f-ab1c-a77cfddd246c
+          version: 1
+          score: 49.8
+          distM: 6.6
+          areaM2: 581.5
+          height: null
+          name: Saints Peter-Paul Catholic Church
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 1a2959d0-0834-4ef2-9b3e-af4091066341
+          version: 4
+          score: 0.0
+          distM: 163.2
+          areaM2: 61.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9444836
+          - 45.7351544
+        - gers: 6a966e64-628e-415c-83ac-453ab05bc508
+          version: 4
+          score: 0.0
+          distM: 153.9
+          areaM2: 60.5
+          height: 2.5014634132385254
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9448255
+          - 45.7351746
+        - gers: 4c2531a0-ced1-41f4-8c22-579a1b76ef35
+          version: 4
+          score: 0.0
+          distM: 151.4
+          areaM2: 189.5
+          height: 3.9872004985809326
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9459339
+          - 45.7352296
+        - gers: eb376374-aa0c-4824-ba9c-bc12f0008484
+          version: 4
+          score: 0.0
+          distM: 164.6
+          areaM2: 294.2
+          height: 3.3361575603485107
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9463884
+          - 45.7352211
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.0
+        - 3.0
+        - 2.0
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: twin tower caps crude, arched openings sparse, brick beige; school/rectory in complex unmodelled
+        judgeRounds: 1
+  466d9160-ee68-4f1e-b342-329233d43b35:
+    gersId: 466d9160-ee68-4f1e-b342-329233d43b35
+    nrhpRefs:
+    - '82002933'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002933'
+    county: Benton
+    countySlug: benton
+    alsoInCounties: []
+    overture:
+    - gersId: 466d9160-ee68-4f1e-b342-329233d43b35
+      version: 4
+    footprintProblem: none
+    modelFile: 82002933/candidate.gltf
+    modelPath: models/minnesota/benton/82002933/candidate.gltf
+    bytes: 141967
+    sha256: c16984362c0972e18d776f0c827973e22c047be0064f9b081ed9d58905375c99
+    web:
+    - ref: '82002933'
+      name: Esselman Brothers General Store
+      city: Rice
+      county: Benton
+      address: Co. Hwys. 1 and 13
+      lon: -94.11069328
+      lat: 45.71335548
+      gers: 466d9160-ee68-4f1e-b342-329233d43b35
+      eave: 6.2
+      total: 8.8
+    anchor:
+      lon: -94.11069328
+      lat: 45.71335548
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000036afeaac168757c0566bbccf4cdb4640fc9f0d0a148757c032f1fdc34cdb464019e7cafb138757c029a61cdd52db464054f6a79e168757c04d20dbe852db464036afeaac168757c0566bbccf4cdb4640
+      bbox:
+      - -94.110759
+      - 45.7132802
+      - -94.1105947
+      - 45.7134677
+    metadata:
+      nrhp:
+        ref: '82002933'
+        name: Esselman Brothers General Store
+        resourceType: building
+        address: Co. Hwys. 1 and 13
+        city: Rice
+        county: Benton
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.11058850399996
+        - 45.71339520600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002933.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002933.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002933
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 466d9160-ee68-4f1e-b342-329233d43b35
+          version: 4
+          score: 39.4
+          distM: 0.6
+          areaM2: 259.0
+          height: 4.616832733154297
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.6m
+          centroid: &id006
+          - -94.1106769
+          - 45.7133739
+        topCandidates:
+        - gers: 466d9160-ee68-4f1e-b342-329233d43b35
+          version: 4
+          score: 39.4
+          distM: 0.6
+          areaM2: 259.0
+          height: 4.616832733154297
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 343ff6ad-c5d5-43c9-9e9e-29b16a36fbdd
+          version: 4
+          score: 37.1
+          distM: 2.9
+          areaM2: 752.3
+          height: 5.099123477935791
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.9m
+          centroid:
+          - -94.1104435
+          - 45.7134233
+        - gers: 0af933d4-66c0-4a26-a7c8-816289cc835a
+          version: 4
+          score: 3.6
+          distM: 36.4
+          areaM2: 106.3
+          height: 4.310836315155029
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.1111341
+          - 45.7132859
+        - gers: 5352fa41-8ca2-42a6-8216-762db02cf190
+          version: 4
+          score: 0.0
+          distM: 123.5
+          areaM2: 445.9
+          height: 4.501536846160889
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.1115821
+          - 45.7123865
+        - gers: bf12744b-90b7-41b1-b3f8-2d60891f8f21
+          version: 4
+          score: 0.0
+          distM: 91.3
+          areaM2: 102.7
+          height: 4.472430229187012
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.1105406
+          - 45.7125248
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 2.0
+        - 3.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: dark wood store rendered beige; porch/storefront detail thin
+        judgeRounds: 1
+  2069f152-2ba3-45f9-b34d-7c9c2a62a617:
+    gersId: 2069f152-2ba3-45f9-b34d-7c9c2a62a617
+    nrhpRefs:
+    - '82002935'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002935'
+    county: Benton
+    countySlug: benton
+    alsoInCounties: []
+    overture:
+    - gersId: 2069f152-2ba3-45f9-b34d-7c9c2a62a617
+      version: 2
+    footprintProblem: too-big
+    modelFile: 82002935/candidate.gltf
+    modelPath: models/minnesota/benton/82002935/candidate.gltf
+    bytes: 120518
+    sha256: 86466e73674a837e622cd9ad7685a0b9656184916781bbf9bdccd894874db2ad
+    web:
+    - ref: '82002935'
+      name: Robinson, Leonard, House
+      city: Sauk Rapids
+      county: Benton
+      address: 202 2nd Ave., S.
+      lon: -94.16293364
+      lat: 45.58793391
+      gers: 2069f152-2ba3-45f9-b34d-7c9c2a62a617
+      eave: 7.0
+      total: 9.4
+    anchor:
+      lon: -94.16293364
+      lat: 45.58793391
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000e5266a696e8a57c0ff428f183dcb4640dac69fa86c8a57c04bac8c463ecb4640b0ff3a376d8a57c0fddafae93fcb46400a65e1eb6b8a57c0f7e978cc40cb4640637c98bd6c8a57c090bc732843cb46408786c5a86b8a57c0786000e143cb4640ab4203b16c8a57c088635ddc46cb46404415fe0c6f8a57c0a7b0524145cb4640399b8e006e8a57c0c631923d42cb46401477bcc96f8a57c0a94c310741cb4640e5266a696e8a57c0ff428f183dcb4640
+      bbox:
+      - -94.163073
+      - 45.587802
+      - -94.162821
+      - 45.5881
+    metadata:
+      nrhp:
+        ref: '82002935'
+        name: Robinson, Leonard, House
+        resourceType: building
+        address: 202 2nd Ave., S.
+        city: Sauk Rapids
+        county: Benton
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.16297976699997
+        - 45.58793939200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002935.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002935.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002935
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2069f152-2ba3-45f9-b34d-7c9c2a62a617
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 339.4
+          height: 7.578711032867432
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -94.1629419
+          - 45.5879523
+        topCandidates:
+        - gers: 2069f152-2ba3-45f9-b34d-7c9c2a62a617
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 339.4
+          height: 7.578711032867432
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: faff7515-e32e-4eed-9fcd-cc577cbe57eb
+          version: 2
+          score: 13.3
+          distM: 26.7
+          areaM2: 134.5
+          height: 6.234679698944092
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.162781
+          - 45.5876985
+        - gers: be2083d4-f792-407f-81df-611e7f1f086b
+          version: 2
+          score: 0.0
+          distM: 162.0
+          areaM2: 58.4
+          height: 3.3715627193450928
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.1629138
+          - 45.586435
+        - gers: ded04bfe-de6d-4832-b587-d476e061b07f
+          version: 2
+          score: 0.0
+          distM: 165.4
+          areaM2: 25.5
+          height: 3.0759494304656982
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.1626109
+          - 45.586443
+        - gers: 117811f3-a282-4696-8fa8-e20b62bbece6
+          version: 2
+          score: 0.0
+          distM: 157.2
+          areaM2: 93.1
+          height: 4.849999904632568
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.1625047
+          - 45.586504
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 2.5
+        - 2.5
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: merged stepped footprint incl rear additions/garage; bay window/porch weak
+        judgeRounds: 1
+  08af78d3-ca3c-4ffa-b9de-dd8323b4b601:
+    gersId: 08af78d3-ca3c-4ffa-b9de-dd8323b4b601
+    nrhpRefs:
+    - '82002936'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; western barn
+      inferred by diameter; eastern barn unmodelled
+    heldRefs:
+    - '82002936'
+    county: Benton
+    countySlug: benton
+    alsoInCounties: []
+    overture:
+    - gersId: 08af78d3-ca3c-4ffa-b9de-dd8323b4b601
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 82002936/candidate.gltf
+    modelPath: models/minnesota/benton/82002936/candidate.gltf
+    bytes: 128108
+    sha256: a96bf4847f2b0030a640878d1fe3962e189efb4d97ba47d54d0a5f433df30de1
+    web:
+    - ref: '82002936'
+      name: Cota Round Barns
+      city: St. Cloud
+      county: Benton
+      address: Co. Hwy. 48
+      lon: -93.9472985
+      lat: 45.57951705
+      gers: 08af78d3-ca3c-4ffa-b9de-dd8323b4b601
+      eave: 3.8
+      total: 10.7
+    anchor:
+      lon: -93.9472985
+      lat: 45.57951705
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000140000004310316f9f7c57c05b272ec72bca46407321a00c9f7c57c02556eb692cca46404a5dd7d49e7c57c05af3e32f2dca4640a36021ce9e7c57c071491f042eca4640498be9f89e7c57c0b823f7cf2eca46408bbf92509f7c57c0110d9c7d2fca4640cc214ecc9f7c57c0b28e99fa2fca4640f558445ea07c57c02330d63730ca464031cd19f6a07c57c0e773493030ca46403ca64984a17c57c06a9a1ce32fca46400cace3f8a17c57c0a69e605a2fca46401e45e746a27c57c0e87981a32eca464036b5c766a27c57c02422a1d22dca46406b3e5354a27c57c0a28b3cff2cca4640b3bfa211a27c57c07e2b233f2cca464048f542a6a17c57c0d87624a82bca464084f9861da17c57c0baa5304a2bca4640a8a4f386a07c57c0b4722f302bca4640f6ce0df29f7c57c05b9df75a2bca46404310316f9f7c57c05b272ec72bca4640
+      bbox:
+      - -93.9474122
+      - 45.579443
+      - -93.9471927
+      - 45.5795965
+    metadata:
+      nrhp:
+        ref: '82002936'
+        name: Cota Round Barns
+        resourceType: building
+        address: Co. Hwy. 48
+        city: St. Cloud
+        county: Benton
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -93.94720712899999
+        - 45.57949172300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002936.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002936.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002936
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; western barn inferred by diameter; eastern barn unmodelled
+        chosen:
+          gers: 08af78d3-ca3c-4ffa-b9de-dd8323b4b601
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 227.3
+          height: null
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -93.9473021
+          - 45.57952
+        topCandidates:
+        - gers: 08af78d3-ca3c-4ffa-b9de-dd8323b4b601
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 227.3
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 0f43b690-cba2-4c96-89d7-41dcf12f20fd
+          version: 1
+          score: 4.0
+          distM: 36.0
+          areaM2: 130.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -93.9469012
+          - 45.5798269
+        - gers: 427affe2-bfe9-4bf5-b8f8-b7dea9eeebeb
+          version: 2
+          score: 0.8
+          distM: 39.2
+          areaM2: 123.1
+          height: 5.270198822021484
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9472843
+          - 45.5798967
+        - gers: 65528346-a875-4764-8d88-2d9142d5af1f
+          version: 2
+          score: 0.0
+          distM: 73.8
+          areaM2: 382.3
+          height: 6.83914852142334
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -93.9470296
+          - 45.5802234
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: black cube dormer/window blocks protrude unnaturally; western barn inferred, eastern unmodelled
+        judgeRounds: 1

@@ -1,0 +1,794 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Watonwan
+countySlug: watonwan
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -94.652759
+- 43.945825
+- -94.404821
+- 44.118691
+counts:
+  entries: 6
+  finished: 1
+  held: 3
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  0d655ff8-5d47-477c-ada7-b6de451a72f4:
+    gersId: 0d655ff8-5d47-477c-ada7-b6de451a72f4
+    nrhpRefs:
+    - 09001152
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      merged downtown block, modelled sub-rectangle'
+    heldRefs:
+    - 09001152
+    county: Watonwan
+    countySlug: watonwan
+    alsoInCounties: []
+    overture:
+    - gersId: 0d655ff8-5d47-477c-ada7-b6de451a72f4
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 09001152/candidate.gltf
+    modelPath: models/minnesota/watonwan/09001152/candidate.gltf
+    bytes: 161532
+    sha256: 5b8906790b7487c02ce823e60014468e20ce2a4fa32d7400459712623812f7a3
+    web:
+    - ref: 09001152
+      name: Grand Opera House
+      city: St. James
+      county: Watonwan
+      address: 502 First Ave. S.
+      lon: -94.62958795
+      lat: 43.98109115
+      gers: 0d655ff8-5d47-477c-ada7-b6de451a72f4
+      eave: 8.6
+      total: 11.4
+    anchor:
+      lon: -94.62958795
+      lat: 43.98109115
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000c8bc44ab49a857c049b65fe39ffd4540bd00fbe854a857c0c4c25ac697fd45404ecaee1351a857c00b804cc68cfd4540804cc68c4ba857c0984231c390fd454044ec5dcd4ba857c080e6bd7b91fd45400490dac449a857c0f62a8df392fd4540692739164aa857c00277eadb93fd4540d57036c247a857c04260408a95fd4540be761f3647a857c0312999f793fd45400ca4d5da45a857c007ec6af294fd4540c8bc44ab49a857c049b65fe39ffd4540
+      bbox:
+      - -94.6301825
+      - 43.9808586
+      - -94.6292636
+      - 43.9814419
+    metadata:
+      nrhp:
+        ref: 09001152
+        name: Grand Opera House
+        resourceType: building
+        address: 502 First Ave. S.
+        city: St. James
+        county: Watonwan
+        state: MINNESOTA
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.63025058299996
+        - 43.98088678000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001152.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001152.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001152
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: merged downtown block, modelled sub-rectangle'
+        chosen:
+          gers: 0d655ff8-5d47-477c-ada7-b6de451a72f4
+          version: 2
+          score: 19.8
+          distM: 20.2
+          areaM2: 2458.1
+          height: 5.576874256134033
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 20.2m
+          centroid: &id003
+          - -94.629734
+          - 43.9811544
+        topCandidates:
+        - gers: 0d655ff8-5d47-477c-ada7-b6de451a72f4
+          version: 2
+          score: 19.8
+          distM: 20.2
+          areaM2: 2458.1
+          height: 5.576874256134033
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 55f7c497-792e-46e9-a349-1c50aa7a6393
+          version: 4
+          score: 17.8
+          distM: 22.2
+          areaM2: 98.2
+          height: 4.93330192565918
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -94.6301724
+          - 43.9806552
+        - gers: bd223d49-1faa-4918-9c7b-88561a71be9e
+          version: 4
+          score: 7.0
+          distM: 33.0
+          areaM2: 983.1
+          height: 5.342370510101318
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6308344
+          - 43.9807636
+        - gers: fd499ec2-0e0c-4feb-b64f-733ef1058238
+          version: 4
+          score: 0.8
+          distM: 39.2
+          areaM2: 123.1
+          height: 5.874063014984131
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6298878
+          - 43.9805606
+        - gers: 5e05bd76-cf99-4e6e-8f2d-231cc47830ff
+          version: 4
+          score: 0.0
+          distM: 202.7
+          areaM2: 201.1
+          height: 3.1012396812438965
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6317696
+          - 43.9792691
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: merged downtown-block footprint (2,458 m2) modelled as an inferred 15.2x30.5 m NW sub-rectangle;
+          placement/identity not verified by the footprint itself
+        judgeRounds: 1
+  unmatched-13000883:
+    gersId: null
+    nrhpRefs:
+    - '13000883'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Watonwan
+    countySlug: watonwan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000883'
+      name: West Bridge
+      city: Madelia
+      county: Watonwan
+      address: Adj. to Cty. Rd. 116 over Watonwan R.
+      lon: -94.43190936199994
+      lat: 44.04440040000003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '13000883'
+        name: West Bridge
+        resourceType: structure
+        address: Adj. to Cty. Rd. 116 over Watonwan R.
+        city: Madelia
+        county: Watonwan
+        state: MINNESOTA
+        certDate: 2013-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -94.43190936199994
+        - 44.04440040000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000883.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000883.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000883
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  babe2146-b806-4194-8bca-103b7a097775:
+    gersId: babe2146-b806-4194-8bca-103b7a097775
+    nrhpRefs:
+    - '84001714'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Watonwan
+    countySlug: watonwan
+    alsoInCounties: []
+    overture:
+    - gersId: babe2146-b806-4194-8bca-103b7a097775
+      version: 2
+    footprintProblem: none
+    modelFile: 84001714/candidate.gltf
+    modelPath: models/minnesota/watonwan/84001714/candidate.gltf
+    bytes: 134668
+    sha256: 6262f5698d127864e30fa499262f55428356d6cc97421741c18eef5499a0035d
+    web:
+    - ref: '84001714'
+      name: Flanders' Block
+      city: Madelia
+      county: Watonwan
+      address: 30 W. Main St.
+      lon: -94.4178591
+      lat: 44.05056099
+      gers: babe2146-b806-4194-8bca-103b7a097775
+      eave: 8.2
+      total: 8.8
+    anchor:
+      lon: -94.4178591
+      lat: 44.05056099
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001000000036c41d14b99a57c01979b4cc7d0646403dc1b45ec29a57c07e86dcb17d064640cc649357c29a57c01ca501727806464068b9c72dc19a57c06fa35c757806464073daae2bc19a57c03af2f6d676064640083e61e4c09a57c0406daf6076064640808ea042bf9a57c0bdeab76576064640694cd246bf9a57c063dbfd8579064640abfc7ca5bd9a57c04b992f8a79064640ecbdf8a2bd9a57c0990e9d9e770646400a4d6d04bd9a57c0c38d4aa077064640bd6a0a09bd9a57c0506ad4e87a064640dce51192bb9a57c0382806ed7a0646406a89f08abb9a57c047ba55c675064640dda9ca08b99a57c08276e2cd7506464036c41d14b99a57c01979b4cc7d064640
+      bbox:
+      - -94.4181134
+      - 44.0504692
+      - -94.4175436
+      - 44.0507141
+    metadata:
+      nrhp:
+        ref: '84001714'
+        name: Flanders' Block
+        resourceType: building
+        address: 30 W. Main St.
+        city: Madelia
+        county: Watonwan
+        state: MINNESOTA
+        certDate: 1984-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.41782057599994
+        - 44.05061881700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001714.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001714.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001714
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: babe2146-b806-4194-8bca-103b7a097775
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 910.2
+          height: 4.910396575927734
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -94.4178176
+          - 44.0506131
+        topCandidates:
+        - gers: babe2146-b806-4194-8bca-103b7a097775
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 910.2
+          height: 4.910396575927734
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 7f3621ac-67c8-4ef4-a07e-29ea2f52154e
+          version: 1
+          score: 5.3
+          distM: 34.7
+          areaM2: 1871.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.4174883
+          - 44.0510737
+        - gers: f49db80a-5082-423c-81b2-237773915f3e
+          version: 1
+          score: 5.2
+          distM: 34.8
+          areaM2: 190.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.4179048
+          - 44.0510437
+        - gers: d607281f-a986-4209-bf5d-13506f86ef56
+          version: 1
+          score: 4.7
+          distM: 35.3
+          areaM2: 254.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.4172945
+          - 44.0505986
+        - gers: a11c506b-6920-4b13-bc40-aeb3b56d9b90
+          version: 1
+          score: 3.9
+          distM: 36.1
+          areaM2: 524.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.4180527
+          - 44.0510711
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: stepped rear footprint is extruded full-height and side-elevation arched windows are inferred,
+          neither documented in Section 7/photos
+        judgeRounds: 1
+  1027da71-bb36-4f5c-a4ea-4abf2fa2403e:
+    gersId: 1027da71-bb36-4f5c-a4ea-4abf2fa2403e
+    nrhpRefs:
+    - '86003591'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86003591'
+    county: Watonwan
+    countySlug: watonwan
+    alsoInCounties: []
+    overture:
+    - gersId: 1027da71-bb36-4f5c-a4ea-4abf2fa2403e
+      version: 1
+    footprintProblem: wrong-shape
+    modelFile: 86003591/candidate.gltf
+    modelPath: models/minnesota/watonwan/86003591/candidate.gltf
+    bytes: 287291
+    sha256: 4429a3ae65b3441e7f0964422898db8eb43b524623ebbc54d424f1ce89efce70
+    web:
+    - ref: '86003591'
+      name: Watonwan County Courthouse
+      city: St. James
+      county: Watonwan
+      address: Seventh St., S. and Second Ave., S.
+      lon: -94.62569278
+      lat: 43.98129087
+      gers: 1027da71-bb36-4f5c-a4ea-4abf2fa2403e
+      eave: 9.0
+      total: 13.2
+    anchor:
+      lon: -94.62569278
+      lat: 43.98129087
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009bb635d80aa857c048f8dedfa0fd4540a53b3e100fa857c0f7d7e19e9dfd454041f56adb0ba857c07e64840195fd45406d10f7a207a857c03bc5aa4198fd45409bb635d80aa857c048f8dedfa0fd4540
+      bbox:
+      - -94.6259194
+      - 43.9811098
+      - -94.6254661
+      - 43.981472
+    metadata:
+      nrhp:
+        ref: '86003591'
+        name: Watonwan County Courthouse
+        resourceType: building
+        address: Seventh St., S. and Second Ave., S.
+        city: St. James
+        county: Watonwan
+        state: MINNESOTA
+        certDate: 1987-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.62583315399996
+        - 43.98121985500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003591.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003591.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003591
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1027da71-bb36-4f5c-a4ea-4abf2fa2403e
+          version: 1
+          score: 38.1
+          distM: 1.9
+          areaM2: 776.6
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 1.9m
+          centroid: &id009
+          - -94.6256928
+          - 43.9812909
+        topCandidates:
+        - gers: 1027da71-bb36-4f5c-a4ea-4abf2fa2403e
+          version: 1
+          score: 38.1
+          distM: 1.9
+          areaM2: 776.6
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: bc2bf2b2-70c2-459e-84d1-e0bdd38cb675
+          version: 1
+          score: 19.1
+          distM: 20.9
+          areaM2: 897.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -94.6253195
+          - 43.9811521
+        - gers: dc1a904c-810b-42e3-81c0-8e1b314f09db
+          version: 4
+          score: 0.0
+          distM: 167.9
+          areaM2: 279.1
+          height: 4.120475769042969
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6262736
+          - 43.9796244
+        - gers: 349b1494-9054-4e15-8731-a294a29ec57b
+          version: 4
+          score: 0.0
+          distM: 163.9
+          areaM2: 79.0
+          height: 2.4085330963134766
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.625983
+          - 43.9796921
+        - gers: 6f2dd7fd-bf70-4293-ad58-6471e84c9c2a
+          version: 4
+          score: 0.0
+          distM: 189.5
+          areaM2: 45.3
+          height: 6.427263259887695
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6271866
+          - 43.9797694
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: main rectangle is 23.6x33.0 m against documented 60x120 ft (18.3x36.6 m), so towers sit inside
+          a too-wide/too-short block and south projecting bays are absent
+        judgeRounds: 1
+  5df40a0b-088f-4873-8234-d73a62e7c127:
+    gersId: 5df40a0b-088f-4873-8234-d73a62e7c127
+    nrhpRefs:
+    - '86003599'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues; 1896 addition
+      merged; warehouse unmodelled
+    heldRefs:
+    - '86003599'
+    county: Watonwan
+    countySlug: watonwan
+    alsoInCounties: []
+    overture:
+    - gersId: 5df40a0b-088f-4873-8234-d73a62e7c127
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: 86003599/candidate.gltf
+    modelPath: models/minnesota/watonwan/86003599/candidate.gltf
+    bytes: 112048
+    sha256: 537f15a6999241a1f2ce2048f5e81c75442250d6b549a0acaff5d31fdb8fd432
+    web:
+    - ref: '86003599'
+      name: Nelson and Albin Cooperative Mercantile Association Store
+      city: LaSalle
+      county: Watonwan
+      address: Co. Hwy. 6
+      lon: -94.63976933
+      lat: 44.10868925
+      gers: 5df40a0b-088f-4873-8234-d73a62e7c127
+      eave: 7.0
+      total: 10.2
+    anchor:
+      lon: -94.63976933
+      lat: 44.10868925
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000324b4c61efa857c060e811a3e70d46408560b076efa857c06a28ffa4eb0d4640a752fd94f4a857c0e144f46beb0d464089dd2d7ff4a857c0d704076ae70d4640324b4c61efa857c060e811a3e70d4640
+      bbox:
+      - -94.6399281
+      - 44.1086247
+      - -94.6396106
+      - 44.1087538
+    metadata:
+      nrhp:
+        ref: '86003599'
+        name: Nelson and Albin Cooperative Mercantile Association Store
+        resourceType: building
+        address: Co. Hwy. 6
+        city: LaSalle
+        county: Watonwan
+        state: MINNESOTA
+        certDate: 1987-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -94.63975947299997
+        - 44.10869056100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003599.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003599.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003599
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; 1896 addition merged; warehouse unmodelled
+        chosen:
+          gers: 5df40a0b-088f-4873-8234-d73a62e7c127
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 340.0
+          height: 3.9724323749542236
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -94.6397693
+          - 44.1086893
+        topCandidates:
+        - gers: 5df40a0b-088f-4873-8234-d73a62e7c127
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 340.0
+          height: 3.9724323749542236
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 5dc26b74-99e7-42bf-a4dd-acc9b9bee973
+          version: 4
+          score: 16.7
+          distM: 23.3
+          areaM2: 22.5
+          height: 1.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -94.6400561
+          - 44.108794
+        - gers: 06ef640c-183f-4d6b-ad43-7f1341bf55ca
+          version: 4
+          score: 13.5
+          distM: 26.5
+          areaM2: 153.8
+          height: 3.258122205734253
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6399237
+          - 44.1084112
+        - gers: 218d271e-02dc-429c-a9f9-77d0bdf247e4
+          version: 4
+          score: 2.2
+          distM: 37.8
+          areaM2: 100.5
+          height: 3.77600359916687
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6397355
+          - 44.1083138
+        - gers: b2bc9f59-8d84-47af-bf11-155c9da8cf4f
+          version: 4
+          score: 0.0
+          distM: 125.3
+          areaM2: 275.7
+          height: 5.884166717529297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.6385012
+          - 44.1078447
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: 1896 L-shaped north/rear addition is flattened into one long gabled rectangle and the contributing
+          1895 warehouse west is not modelled
+        judgeRounds: 1
+  unmatched-88002054:
+    gersId: null
+    nrhpRefs:
+    - '88002054'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'unmatched complex: no candidates, 13-building farmstead'
+    heldRefs: []
+    county: Watonwan
+    countySlug: watonwan
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88002054'
+      name: Voss, Alfred R., Farmstead
+      city: St. James
+      county: Watonwan
+      address: Cty. Hwy. 27
+      lon: -94.61348709190165
+      lat: 43.95582464433142
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88002054'
+        name: Voss, Alfred R., Farmstead
+        resourceType: building
+        address: Cty. Hwy. 27
+        city: St. James
+        county: Watonwan
+        state: MINNESOTA
+        certDate: 1988-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -94.61348709190165
+        - 43.95582464433142
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002054.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002054.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002054
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

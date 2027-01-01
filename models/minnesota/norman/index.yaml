@@ -1,0 +1,565 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Norman
+countySlug: norman
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.803088
+- 47.288196
+- -96.499184
+- 47.46553
+counts:
+  entries: 4
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb:
+    gersId: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
+    nrhpRefs:
+    - '83000923'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83000923'
+    county: Norman
+    countySlug: norman
+    alsoInCounties: []
+    overture:
+    - gersId: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
+      version: 2
+    footprintProblem: none
+    modelFile: 83000923/candidate.gltf
+    modelPath: models/minnesota/norman/83000923/candidate.gltf
+    bytes: 222980
+    sha256: dbe5926fdcc226dd1bfad5c70e97c1ccdbccaa8fea3e3f8a35c5a98c8dc72282
+    web:
+    - ref: '83000923'
+      name: Norman County Courthouse
+      city: Ada
+      county: Norman
+      address: 16 E.3rd Ave.
+      lon: -96.5133885
+      lat: 47.2983762
+      gers: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
+      eave: 8.5
+      total: 19.0
+    anchor:
+      lon: -96.5133885
+      lat: 47.2983762
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000001f589fbcd92058c06149038937a6474052256f25e02058c09d0bc80336a64740f93bca77df2058c0e72b92c030a64740d685c4e2dc2058c09f1d705d31a64740bfa2b668dc2058c0d1f533ab2da647407295dd82db2058c09b9abae12da64740dd4bd015db2058c0a1cdbbfb2da64740ef2c8bd3da2058c0dc4191932ea64740d701c6e9da2058c00cac883f2fa64740844b2256da2058c0e25aed612fa64740d860866bda2058c0bec6890a30a647405b2b35d6d92058c02935c52d30a64740d2d16009da2058c0936fb6b931a64740cd73e904d92058c099d0c9f731a647401f589fbcd92058c06149038937a64740
+      bbox:
+      - -96.5136808
+      - 47.2982687
+      - -96.5132458
+      - 47.2985698
+    metadata:
+      nrhp:
+        ref: '83000923'
+        name: Norman County Courthouse
+        resourceType: building
+        address: 16 E.3rd Ave.
+        city: Ada
+        county: Norman
+        state: MINNESOTA
+        certDate: 1983-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.51308767599994
+        - 47.29866533200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000923.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000923.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000923
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
+          version: 2
+          score: 46.4
+          distM: 18.6
+          areaM2: 687.9
+          height: null
+          name: Norman County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 18.6m
+          - name-sim 1.00 'Norman County Courthouse'
+          centroid: &id003
+          - -96.5134491
+          - 47.2984407
+        topCandidates:
+        - gers: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
+          version: 2
+          score: 46.4
+          distM: 18.6
+          areaM2: 687.9
+          height: null
+          name: Norman County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 5db84e2a-1459-45d2-93ee-207afe56493f
+          version: 2
+          score: 14.8
+          distM: 49.3
+          areaM2: 914.3
+          height: null
+          name: Norman County Sheriff's Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.59 'Norman County Sheriff's Office'
+          centroid:
+          - -96.5135014
+          - 47.2981516
+        - gers: 287af009-ae37-4faa-90a1-ba094b477807
+          version: 4
+          score: 0.8
+          distM: 39.2
+          areaM2: 769.0
+          height: 5.527614116668701
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5123208
+          - 47.2988329
+        - gers: bf48e1d0-2981-4034-8e90-d230954890c1
+          version: 4
+          score: 0.0
+          distM: 151.2
+          areaM2: 211.8
+          height: 4.632388591766357
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5128719
+          - 47.2972712
+        - gers: f64bb9d7-01d4-4bf2-b943-bb77da886f2f
+          version: 4
+          score: 0.0
+          distM: 139.9
+          areaM2: 32.7
+          height: 4.601203441619873
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5129902
+          - 47.2973879
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.5
+        - 2.0
+        - 3.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: central clock tower height/form missing; corner turrets crude pyramids
+        judgeRounds: 1
+  ae38614a-c8d4-40c0-a24b-423938c85e26:
+    gersId: ae38614a-c8d4-40c0-a24b-423938c85e26
+    nrhpRefs:
+    - '84000236'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000236'
+    county: Norman
+    countySlug: norman
+    alsoInCounties: []
+    overture:
+    - gersId: ae38614a-c8d4-40c0-a24b-423938c85e26
+      version: 4
+    footprintProblem: none
+    modelFile: 84000236/candidate.gltf
+    modelPath: models/minnesota/norman/84000236/candidate.gltf
+    bytes: 152810
+    sha256: 3805e7d86f67adb790a3aba96ac7754aba21d00887775a0dd7b16a2ce0865d5e
+    web:
+    - ref: '84000236'
+      name: Congregational Church of Ada
+      city: Ada
+      county: Norman
+      address: E. 2nd Ave. and 1st St.
+      lon: -96.5124331
+      lat: 47.2982612
+      gers: ae38614a-c8d4-40c0-a24b-423938c85e26
+      eave: 4.2
+      total: 13.0
+    anchor:
+      lon: -96.5124331
+      lat: 47.2982612
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004a1cc3adcc2058c0e97fb9162da6474032ace28dcc2058c05b5540eb2ba64740f9742b3ac82058c084e85ac52ca6474040aec387c82058c041bf4a992fa647409757aeb7cd2058c0dc4191932ea6474032ee618acd2058c0ad951aeb2ca647404a1cc3adcc2058c0e97fb9162da64740
+      bbox:
+      - -96.512556
+      - 47.2982153
+      - -96.5122209
+      - 47.2983276
+    metadata:
+      nrhp:
+        ref: '84000236'
+        name: Congregational Church of Ada
+        resourceType: building
+        address: E. 2nd Ave. and 1st St.
+        city: Ada
+        county: Norman
+        state: MINNESOTA
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.51218373499995
+        - 47.29819573300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000236.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000236.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000236
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ae38614a-c8d4-40c0-a24b-423938c85e26
+          version: 4
+          score: 34.2
+          distM: 5.8
+          areaM2: 218.7
+          height: 6.45191764831543
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 5.8m
+          centroid: &id006
+          - -96.5123791
+          - 47.2982717
+        topCandidates:
+        - gers: ae38614a-c8d4-40c0-a24b-423938c85e26
+          version: 4
+          score: 34.2
+          distM: 5.8
+          areaM2: 218.7
+          height: 6.45191764831543
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: a4fb2f81-bc3e-4647-a2ba-0efe35b4ad7c
+          version: 4
+          score: 27.8
+          distM: 12.2
+          areaM2: 243.1
+          height: 4.88645076751709
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.2m
+          centroid:
+          - -96.511959
+          - 47.2983551
+        - gers: 584411b4-57da-4c1c-bbe9-65f05add16b1
+          version: 4
+          score: 8.7
+          distM: 31.3
+          areaM2: 134.6
+          height: 5.469797611236572
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5124821
+          - 47.2984817
+        - gers: d7aed576-5fad-439d-a4f5-16d73a6cf89e
+          version: 4
+          score: 4.2
+          distM: 35.8
+          areaM2: 55.3
+          height: 3.64342999458313
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5120809
+          - 47.2985583
+        - gers: ffa79688-29d5-4745-90f8-ad16bc9dd658
+          version: 4
+          score: 0.0
+          distM: 165.0
+          areaM2: 325.1
+          height: 5.07468318939209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5126251
+          - 47.2966103
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 2.0
+        - 3.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: crenellated tower and Gothic arched windows weak
+        judgeRounds: 1
+  4edde44d-102e-40c2-8d19-1b42beaa0855:
+    gersId: 4edde44d-102e-40c2-8d19-1b42beaa0855
+    nrhpRefs:
+    - '98000154'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Norman
+    countySlug: norman
+    alsoInCounties: []
+    overture:
+    - gersId: 4edde44d-102e-40c2-8d19-1b42beaa0855
+      version: 4
+    footprintProblem: none
+    modelFile: 98000154/candidate.gltf
+    modelPath: models/minnesota/norman/98000154/candidate.gltf
+    bytes: 248716
+    sha256: 42eecfd3b9e326274e75c2a69a03d207979da340f3c06d64add8d078303b45d0
+    web:
+    - ref: '98000154'
+      name: Ada Village Hall
+      city: Ada
+      county: Norman
+      address: 404 W. Main St.
+      lon: -96.5165699
+      lat: 47.2999703
+      gers: 4edde44d-102e-40c2-8d19-1b42beaa0855
+      eave: 7.4
+      total: 10.2
+    anchor:
+      lon: -96.5165699
+      lat: 47.2999703
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b15fc1470e2158c0df0495a762a64740f867ab370f2158c0f9d115116aa6474009409248112158c083cfc59569a647408c971359102158c06902452c62a64740b15fc1470e2158c0df0495a762a64740
+      bbox:
+      - -96.5166799
+      - 47.299871
+      - -96.5164966
+      - 47.3001119
+    metadata:
+      nrhp:
+        ref: '98000154'
+        name: Ada Village Hall
+        resourceType: building
+        address: 404 W. Main St.
+        city: Ada
+        county: Norman
+        state: MINNESOTA
+        certDate: 1998-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.51686946299998
+        - 47.29982733700007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000154.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000154.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000154
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4edde44d-102e-40c2-8d19-1b42beaa0855
+          version: 4
+          score: 20.7
+          distM: 19.3
+          areaM2: 247.2
+          height: 4.546668529510498
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 19.3m
+          centroid: &id009
+          - -96.5165883
+          - 47.2999914
+        topCandidates:
+        - gers: 4edde44d-102e-40c2-8d19-1b42beaa0855
+          version: 4
+          score: 20.7
+          distM: 19.3
+          areaM2: 247.2
+          height: 4.546668529510498
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: bae17ad8-1429-41f2-a4ff-2203b941a5e7
+          version: 4
+          score: 0.0
+          distM: 166.2
+          areaM2: 1097.2
+          height: 4.882084369659424
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5159685
+          - 47.2981153
+        - gers: 66b58f6b-2554-4cd7-b77e-3499917b8342
+          version: 4
+          score: 0.0
+          distM: 166.4
+          areaM2: 325.3
+          height: 5.461585521697998
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5172762
+          - 47.2982305
+        - gers: ae9a4786-c1fe-475e-97cd-cef35df695b3
+          version: 4
+          score: 0.0
+          distM: 156.8
+          areaM2: 668.4
+          height: 4.312938690185547
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5166943
+          - 47.298305
+        - gers: 3e49c3fa-e45a-45af-8445-8076982a65fa
+          version: 1
+          score: 0.0
+          distM: 172.0
+          areaM2: 2268.7
+          height: 6.2271294593811035
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5152437
+          - 47.29838
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: side bay rhythm slightly sparse; otherwise identifiable
+        judgeRounds: 1
+  unmatched-99001269:
+    gersId: null
+    nrhpRefs:
+    - '99001269'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Norman
+    countySlug: norman
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99001269'
+      name: Zion Lutheran Church
+      city: Shelly
+      county: Norman
+      address: Co. Hwy. 3
+      lon: -96.7900878884643
+      lat: 47.4555299537399
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99001269'
+        name: Zion Lutheran Church
+        resourceType: building
+        address: Co. Hwy. 3
+        city: Shelly
+        county: Norman
+        state: MINNESOTA
+        certDate: 1999-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.7900878884643
+        - 47.4555299537399
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001269.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001269.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001269
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

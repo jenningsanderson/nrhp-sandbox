@@ -1,0 +1,246 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Red Lake
+countySlug: red_lake
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.288607
+- 47.87441
+- -95.761633
+- 47.938025
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  7d3a1172-3dc6-439e-907a-2e8e91b2c56e:
+    gersId: 7d3a1172-3dc6-439e-907a-2e8e91b2c56e
+    nrhpRefs:
+    - '83000941'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83000941'
+    county: Red Lake
+    countySlug: red_lake
+    alsoInCounties: []
+    overture:
+    - gersId: 7d3a1172-3dc6-439e-907a-2e8e91b2c56e
+      version: 2
+    footprintProblem: none
+    modelFile: 83000941/candidate.gltf
+    modelPath: models/minnesota/red_lake/83000941/candidate.gltf
+    bytes: 307820
+    sha256: b816ffe92b8ffc44b8a95e3a3f173d227b6110e0ec0aaac614cb81f847638734
+    web:
+    - ref: '83000941'
+      name: Red Lake County Courthouse
+      city: Red Lake Falls
+      county: Red Lake
+      address: 124 Langevin
+      lon: -96.27427
+      lat: 47.88490735
+      gers: 7d3a1172-3dc6-439e-907a-2e8e91b2c56e
+      eave: 9.0
+      total: 12.6
+    anchor:
+      lon: -96.27427
+      lat: 47.88490735
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000243e1cc98a1158c0f3b7f3b347f14740f80b87ef8e1158c04cb5053a49f14740ece4677e901158c07f85cc9541f147401717fd578c1158c02788ba0f40f14740243e1cc98a1158c0f3b7f3b347f14740
+      bbox:
+      - -96.2744442
+      - 47.8847675
+      - -96.2740958
+      - 47.8850472
+    metadata:
+      nrhp:
+        ref: '83000941'
+        name: Red Lake County Courthouse
+        resourceType: building
+        address: 124 Langevin
+        city: Red Lake Falls
+        county: Red Lake
+        state: MINNESOTA
+        certDate: 1983-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.27560681499995
+        - 47.88441020800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000941.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000941.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000941
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7d3a1172-3dc6-439e-907a-2e8e91b2c56e
+          version: 2
+          score: 25.0
+          distM: 97.9
+          areaM2: 528.3
+          height: 9.097938537597656
+          name: Red Lake County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - name-sim 1.00 'Red Lake County Courthouse'
+          centroid: &id003
+          - -96.27427
+          - 47.8849073
+        topCandidates:
+        - gers: 7d3a1172-3dc6-439e-907a-2e8e91b2c56e
+          version: 2
+          score: 25.0
+          distM: 97.9
+          areaM2: 528.3
+          height: 9.097938537597656
+          name: Red Lake County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9cbc1723-3cb0-4420-8ab9-02bee20f11a2
+          version: 2
+          score: 17.7
+          distM: 128.5
+          areaM2: 239.2
+          height: 4.107036113739014
+          name: Red Lake County Agency
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.71 'Red Lake County Agency'
+          centroid:
+          - -96.2743386
+          - 47.883499
+        - gers: 7c49ba73-8287-4537-ac0f-03a6197aa206
+          version: 2
+          score: 16.7
+          distM: 56.7
+          areaM2: 334.6
+          height: 5.804878234863281
+          name: Red Lake County Social Services
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'Red Lake County Social Services'
+          centroid:
+          - -96.2748291
+          - 47.8847562
+        - gers: 7a82da22-f577-4054-83ce-848f82c77c94
+          version: 2
+          score: 2.9
+          distM: 37.1
+          areaM2: 1025.3
+          height: 3.5919721126556396
+          name: St. Joseph's School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2749661
+          - 47.8841897
+        - gers: 05afd224-7650-4c29-8ca6-9a75b9cf2b2c
+          version: 2
+          score: 0.0
+          distM: 179.4
+          areaM2: 389.3
+          height: 6.115983009338379
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2744405
+          - 47.8828616
+      review:
+        sculptorAgent: mn1 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: front pediment/portico and regular arched bays not readable; brick rendered beige
+        judgeRounds: 1
+  unmatched-99001386:
+    gersId: null
+    nrhpRefs:
+    - '99001386'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Red Lake
+    countySlug: red_lake
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99001386'
+      name: Clearwater Evangelical Lutheran Church
+      city: Oklee
+      county: Red Lake
+      address: Co. Hwy 10 (Equality Township)
+      lon: -95.77463305562159
+      lat: 47.92802545091247
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99001386'
+        name: Clearwater Evangelical Lutheran Church
+        resourceType: building
+        address: Co. Hwy 10 (Equality Township)
+        city: Oklee
+        county: Red Lake
+        state: MINNESOTA
+        certDate: 1999-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.77463305562159
+        - 47.92802545091247
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001386.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001386.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001386
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

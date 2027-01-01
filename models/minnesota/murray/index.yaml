@@ -1,0 +1,1010 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Murray
+countySlug: murray
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -95.769239
+- 43.853708
+- -95.486575
+- 44.118195
+counts:
+  entries: 8
+  finished: 2
+  held: 2
+  queued: 1
+  unmatched: 3
+  publishableRefs: 2
+models:
+  27a7b0bf-7fd9-4618-8c30-d15fad4345ea:
+    gersId: 27a7b0bf-7fd9-4618-8c30-d15fad4345ea
+    nrhpRefs:
+    - '05001436'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '05001436'
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture:
+    - gersId: 27a7b0bf-7fd9-4618-8c30-d15fad4345ea
+      version: 6
+    footprintProblem: none
+    modelFile: 05001436/candidate.gltf
+    modelPath: models/minnesota/murray/05001436/candidate.gltf
+    bytes: 90487
+    sha256: d44acec5c120e468b9ff48156f911bb787adb17782fbd4965ad3feeea6eab85e
+    web:
+    - ref: '05001436'
+      name: 4-H Club Building, Murray County Fairgrounds
+      city: Slayton
+      county: Murray
+      address: off Broadway Ave.
+      lon: -95.75612957
+      lat: 43.98259058
+      gers: 27a7b0bf-7fd9-4618-8c30-d15fad4345ea
+      eave: 6.2
+      total: 9.2
+    anchor:
+      lon: -95.75612957
+      lat: 43.98259058
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000a3b899c063f057c0345c2e2cc9fd4540af8e2d1565f057c064e0ca23c9fd4540f67f0ef365f057c076ad1809c8fd45407e1efef565f057c02a029cdec5fd4540ba7e66b565f057c0f4eed984c5fd4540ae5d7fb765f057c0fd0ba947bffd4540e5c1cc2d63f057c03fcd2445bffd4540f1e2b32b63f057c0183b866cc5fd4540d328c9df62f057c071c806d2c5fd4540d328c9df62f057c0e1911dc0c7fd4540a3b899c063f057c0345c2e2cc9fd4540
+      bbox:
+      - -95.7562232
+      - 43.9823996
+      - -95.7560348
+      - 43.9827018
+    metadata:
+      nrhp:
+        ref: '05001436'
+        name: 4-H Club Building, Murray County Fairgrounds
+        resourceType: building
+        address: off Broadway Ave.
+        city: Slayton
+        county: Murray
+        state: MINNESOTA
+        certDate: 2005-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.75623870799996
+        - 43.98250058100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001436.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001436.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001436
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 27a7b0bf-7fd9-4618-8c30-d15fad4345ea
+          version: 6
+          score: 37.5
+          distM: 2.5
+          areaM2: 429.8
+          height: 3.726583957672119
+          name: Round Barn
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 2.5m
+          centroid: &id003
+          - -95.7561302
+          - 43.9825518
+        topCandidates:
+        - gers: 27a7b0bf-7fd9-4618-8c30-d15fad4345ea
+          version: 6
+          score: 37.5
+          distM: 2.5
+          areaM2: 429.8
+          height: 3.726583957672119
+          name: Round Barn
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 183204e7-30ad-4f0b-8d13-013a9a5e7cdd
+          version: 4
+          score: 34.8
+          distM: 5.2
+          areaM2: 433.2
+          height: 5.238532066345215
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.2m
+          centroid:
+          - -95.7563899
+          - 43.9825378
+        - gers: ec220944-de06-4cb8-98c5-e039146d237f
+          version: 3
+          score: 28.0
+          distM: 27.8
+          areaM2: 323.6
+          height: 4.058906555175781
+          name: Murray County Fairgrounds & Parks Shop
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Murray County Fairgrounds & Parks Shop'
+          centroid:
+          - -95.7559135
+          - 43.9822209
+        - gers: 23f00cc2-e259-425f-abb9-d353895d40e9
+          version: 6
+          score: 15.5
+          distM: 24.5
+          areaM2: 447.2
+          height: 4.273795127868652
+          name: Cattle Barn
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -95.7563404
+          - 43.9821951
+        - gers: 10ab286d-18a6-4073-a4ad-be48db27eea5
+          version: 4
+          score: 7.9
+          distM: 32.1
+          areaM2: 19.7
+          height: 2.388235330581665
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7565149
+          - 43.9822468
+      review:
+        sculptorAgent: mn13 3421f5a9
+        judgeAgent: mn13 judge 3870acae (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: front windows and sign board sit on the rectangular frame's front plane, floating in front of
+          the octagon facets instead of on them
+        judgeRounds: 1
+  unmatched-77000758:
+    gersId: null
+    nrhpRefs:
+    - '77000758'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000758'
+      name: Chicago, St. Paul, Minneapolis, and Omaha Turntable
+      city: Currie
+      county: Murray
+      address: Co. Hwy. 38
+      lon: -95.66550273699994
+      lat: 44.07513475500008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '77000758'
+        name: Chicago, St. Paul, Minneapolis, and Omaha Turntable
+        resourceType: structure
+        address: Co. Hwy. 38
+        city: Currie
+        county: Murray
+        state: MINNESOTA
+        certDate: 1977-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -95.66550273699994
+        - 44.07513475500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000758.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000758.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000758
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 935a6110-fe65-4c67-9dad-82796481b3e9
+          version: 5
+          score: 22.6
+          distM: 17.4
+          areaM2: 248.6
+          height: 4.0775532722473145
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.4m
+          centroid:
+          - -95.6651666
+          - 44.0752749
+        - gers: a37887a7-157d-4118-be5b-a43df1b376b3
+          version: 4
+          score: 21.7
+          distM: 18.3
+          areaM2: 234.0
+          height: 8.072892189025879
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.3m
+          centroid:
+          - -95.6651026
+          - 44.0750865
+        - gers: 48fe707e-1dfd-4a4b-9fa3-80b7827ca808
+          version: 4
+          score: 0.0
+          distM: 126.3
+          areaM2: 81.1
+          height: 3.717045545578003
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6666139
+          - 44.0742419
+        - gers: 423a3bdc-c80a-48ac-8acf-ecc22696f78f
+          version: 5
+          score: 0.0
+          distM: 127.5
+          areaM2: 123.9
+          height: 3.162885904312134
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6643804
+          - 44.0742487
+        - gers: 185cee9a-354d-4913-8d57-092c625f7bcb
+          version: 4
+          score: 0.0
+          distM: 123.8
+          areaM2: 49.9
+          height: 2.501384973526001
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6666116
+          - 44.0742992
+      review: null
+  4a130b01-f922-4159-962a-083feb5b762b:
+    gersId: 4a130b01-f922-4159-962a-083feb5b762b
+    nrhpRefs:
+    - '79003715'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture:
+    - gersId: 4a130b01-f922-4159-962a-083feb5b762b
+      version: 4
+    footprintProblem: none
+    modelFile: 79003715/candidate.gltf
+    modelPath: models/minnesota/murray/79003715/candidate.gltf
+    bytes: 124100
+    sha256: c5f952ad84b0636e805e78b4311b545acef3e0a2c341abf6f4c71bba51fb35f2
+    web:
+    - ref: '79003715'
+      name: Avoca Public School
+      city: Avoca
+      county: Murray
+      address: Cole Ave. and 2nd St.
+      lon: -95.64754308
+      lat: 43.94713035
+      gers: 4a130b01-f922-4159-962a-083feb5b762b
+      eave: 7.5
+      total: 12.5
+    anchor:
+      lon: -95.64754308
+      lat: 43.94713035
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000601c018173e957c0f39a0de83bf945408a45c2ad71e957c0d1d09a7a38f94540af8339306fe957c09ab1683a3bf94540bafa0c0371e957c0bc7bdba73ef94540601c018173e957c0f39a0de83bf94540
+      bbox:
+      - -95.6476748
+      - 43.9470361
+      - -95.6474114
+      - 43.9472246
+    metadata:
+      nrhp:
+        ref: '79003715'
+        name: Avoca Public School
+        resourceType: building
+        address: Cole Ave. and 2nd St.
+        city: Avoca
+        county: Murray
+        state: MINNESOTA
+        certDate: 1979-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.64755739799995
+        - 43.94707755100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003715.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003715.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003715
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4a130b01-f922-4159-962a-083feb5b762b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 225.3
+          height: 5.968423366546631
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -95.6475431
+          - 43.9471304
+        topCandidates:
+        - gers: 4a130b01-f922-4159-962a-083feb5b762b
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 225.3
+          height: 5.968423366546631
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f7e688b3-e9ff-49d4-bfa5-b7b1e87b87ec
+          version: 4
+          score: 5.5
+          distM: 34.5
+          areaM2: 80.4
+          height: 5.911545276641846
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.647526
+          - 43.9474468
+        - gers: b80468e1-3353-43ca-8f45-7822bb78ff32
+          version: 4
+          score: 3.0
+          distM: 37.0
+          areaM2: 142.7
+          height: 3.96702241897583
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6474087
+          - 43.9474739
+        - gers: a4efab2a-c7ef-445d-9889-d6473c91db0f
+          version: 4
+          score: 1.9
+          distM: 38.1
+          areaM2: 51.2
+          height: 2.033273458480835
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6479715
+          - 43.9468414
+        - gers: a5e1c77b-1d6b-44f6-a22a-33fc9d869286
+          version: 4
+          score: 0.0
+          distM: 119.7
+          areaM2: 25.7
+          height: 3.350719451904297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6466927
+          - 43.9461788
+      review:
+        sculptorAgent: mn13 3421f5a9
+        judgeAgent: mn13 judge 3870acae (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        - 4.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: bell tower is a small solid stage with pyramid cap rather than the open belfry in the photo, and
+          the five arched gable windows appear only on the front, not in each end gable
+        judgeRounds: 1
+  17ba7f64-0583-4e93-8dcf-75fea147618e:
+    gersId: 17ba7f64-0583-4e93-8dcf-75fea147618e
+    nrhpRefs:
+    - '79003716'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture:
+    - gersId: 17ba7f64-0583-4e93-8dcf-75fea147618e
+      version: 4
+    footprintProblem: none
+    modelFile: 79003716/candidate.gltf
+    modelPath: models/minnesota/murray/79003716/candidate.gltf
+    bytes: 91354
+    sha256: c7f5e757c68b88156043ae12b4f8d99ebc599a7a921c6f500cab3e3dd86aba46
+    web:
+    - ref: '79003716'
+      name: Chicago, Milwaukee, St. Paul, and Pacific Depot
+      city: Fulda
+      county: Murray
+      address: St. Paul and Front Sts.
+      lon: -95.60100875
+      lat: 43.86956337
+      gers: 17ba7f64-0583-4e93-8dcf-75fea147618e
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -95.60100875
+      lat: 43.86956337
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000b6662b2f79e657c0cda156e24bef45404e976a0b74e657c0bb3665b84bef4540955dd5fe73e657c06155bdfc4eef454087d1bd9877e657c0ba86191a4fef4540b1506b9a77e657c0e47b90af4eef45405d4cd82379e657c09cb525bc4eef4540b6662b2f79e657c0cda156e24bef4540
+      bbox:
+      - -95.6011465
+      - 43.8694983
+      - -95.6008298
+      - 43.8696015
+    metadata:
+      nrhp:
+        ref: '79003716'
+        name: Chicago, Milwaukee, St. Paul, and Pacific Depot
+        resourceType: building
+        address: St. Paul and Front Sts.
+        city: Fulda
+        county: Murray
+        state: MINNESOTA
+        certDate: 1979-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.60080832499995
+        - 43.869461767000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003716.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003716.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003716
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 17ba7f64-0583-4e93-8dcf-75fea147618e
+          version: 4
+          score: 35.5
+          distM: 4.5
+          areaM2: 268.8
+          height: 4.968620777130127
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 4.5m
+          centroid: &id009
+          - -95.6009838
+          - 43.8695489
+        topCandidates:
+        - gers: 17ba7f64-0583-4e93-8dcf-75fea147618e
+          version: 4
+          score: 35.5
+          distM: 4.5
+          areaM2: 268.8
+          height: 4.968620777130127
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: f9f4d7e5-bda5-4699-9fad-bc6923347bc2
+          version: 4
+          score: 17.8
+          distM: 22.2
+          areaM2: 356.1
+          height: 5.073360919952393
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.2m
+          centroid:
+          - -95.600762
+          - 43.8691868
+        - gers: 80478406-5891-4fd0-996e-43c050de81aa
+          version: 4
+          score: 15.9
+          distM: 24.1
+          areaM2: 322.6
+          height: 5.825168609619141
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -95.6012067
+          - 43.8692834
+        - gers: 87ad6505-4c3d-4a9e-b39b-b3b4bf39292a
+          version: 4
+          score: 1.1
+          distM: 38.9
+          areaM2: 525.3
+          height: 4.718162536621094
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6006611
+          - 43.8698709
+        - gers: 47810f7d-9c66-483c-979f-93d976e0d619
+          version: 4
+          score: 0.0
+          distM: 185.1
+          areaM2: 122.7
+          height: 5.816843032836914
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6020375
+          - 43.8679833
+      review:
+        sculptorAgent: mn13 3421f5a9
+        judgeAgent: mn13 judge 3870acae (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Stick/Eastlake detail and diagonal-siding panels are reduced to token dado bands, and the cream
+          wall colour is paler than the weathered frame in the photo
+        judgeRounds: 1
+  909bfd59-407f-41e2-a8ff-ffd0c3536c73:
+    gersId: 909bfd59-407f-41e2-a8ff-ffd0c3536c73
+    nrhpRefs:
+    - '82000562'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; footprint may
+      include museum additions
+    heldRefs:
+    - '82000562'
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture:
+    - gersId: 909bfd59-407f-41e2-a8ff-ffd0c3536c73
+      version: 4
+    footprintProblem: too-big
+    modelFile: 82000562/candidate.gltf
+    modelPath: models/minnesota/murray/82000562/candidate.gltf
+    bytes: 118034
+    sha256: 7cc9a0a4656233ba8876a513b74d1ab9060910cf8754fa349591de49b96eae39
+    web:
+    - ref: '82000562'
+      name: Dinehart-Holt House
+      city: Slayton
+      county: Murray
+      address: 2812 Linden Ave.
+      lon: -95.75526379
+      lat: 43.9849872
+      gers: 909bfd59-407f-41e2-a8ff-ffd0c3536c73
+      eave: 6.0
+      total: 9.6
+    anchor:
+      lon: -95.75526379
+      lat: 43.9849872
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000004496163f57f057c05a8b057415fe454044d5f90159f057c06cc8e47915fe4540c152020759f057c0dfeb5a3112fe454063f7787c56f057c00f70f72812fe454098970d7c56f057c09781148612fe454099cb571355f057c01a040c8112fe4540cf6bec1255f057c00e5652dd12fe45405e6e8b8d54f057c0e4d6a4db12fe45406a8f728b54f057c05bed612f14fe4540a5ec3e1155f057c0856c0f3114fe4540b10d260f55f057c08a0fa26b15fe45407bf42b4256f057c0dd0dfd6e15fe4540b094c04156f057c0a7e095c915fe45407a36ab3e57f057c0661f1acc15fe45404496163f57f057c05a8b057415fe4540
+      bbox:
+      - -95.7554338
+      - 43.9849292
+      - -95.7551602
+      - 43.9850402
+    metadata:
+      nrhp:
+        ref: '82000562'
+        name: Dinehart-Holt House
+        resourceType: building
+        address: 2812 Linden Ave.
+        city: Slayton
+        county: Murray
+        state: MINNESOTA
+        certDate: 1982-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.75491461099995
+        - 43.984873364000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000562.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000562.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000562
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; footprint may include museum additions
+        chosen:
+          gers: 909bfd59-407f-41e2-a8ff-ffd0c3536c73
+          version: 4
+          score: 43.5
+          distM: 21.5
+          areaM2: 223.9
+          height: 5.829999923706055
+          name: Dinehart-Holt House
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 21.5m
+          - name-sim 1.00 'Dinehart-Holt House'
+          centroid: &id012
+          - -95.7553082
+          - 43.9849822
+        topCandidates:
+        - gers: 909bfd59-407f-41e2-a8ff-ffd0c3536c73
+          version: 4
+          score: 43.5
+          distM: 21.5
+          areaM2: 223.9
+          height: 5.829999923706055
+          name: Dinehart-Holt House
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 13701a92-c4a7-4197-ab4e-0499fabfdc9a
+          version: 4
+          score: 18.8
+          distM: 21.2
+          areaM2: 297.7
+          height: 4.059699058532715
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -95.7545058
+          - 43.9849586
+        - gers: 46964ef6-9ec0-49eb-920d-622250ab8ed9
+          version: 4
+          score: 15.9
+          distM: 24.1
+          areaM2: 37.5
+          height: 2.564575672149658
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -95.7545644
+          - 43.9848691
+        - gers: 96cda67a-752c-4c8d-864a-f349eead562b
+          version: 4
+          score: 14.8
+          distM: 25.2
+          areaM2: 119.1
+          height: 5.088846206665039
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7545451
+          - 43.9847807
+        - gers: 958e87f0-7b4f-4e36-8401-0377fe794ead
+          version: 4
+          score: 11.2
+          distM: 28.8
+          areaM2: 156.5
+          height: 5.4340901374816895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.7545474
+          - 43.9850977
+      review:
+        sculptorAgent: mn13 3421f5a9
+        judgeAgent: mn13 judge 3870acae (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: complex irregular plan/roofline is simplified into two rectangular gabled blocks filling a footprint
+          that may include later museum additions
+        judgeRounds: 1
+  unmatched-82000563:
+    gersId: null
+    nrhpRefs:
+    - '82000563'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82000563'
+      name: First National Bank
+      city: Fulda
+      county: Murray
+      address: 115 N. St. Paul Ave.
+      lon: -95.49957542199996
+      lat: 43.863708159000055
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82000563'
+        name: First National Bank
+        resourceType: building
+        address: 115 N. St. Paul Ave.
+        city: Fulda
+        county: Murray
+        state: MINNESOTA
+        certDate: 1982-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.49957542199996
+        - 43.863708159000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82000563.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82000563.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82000563
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-89001656:
+    gersId: null
+    nrhpRefs:
+    - '89001656'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89001656'
+      name: Lake Shetek State Park WPA/Rustic Style Historic District
+      city: Currie
+      county: Murray
+      address: Off Co. Hwy. 37 on E side of Lake Shetek
+      lon: -95.6992295477374
+      lat: 44.107163599428254
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89001656'
+        name: Lake Shetek State Park WPA/Rustic Style Historic District
+        resourceType: district
+        address: Off Co. Hwy. 37 on E side of Lake Shetek
+        city: Currie
+        county: Murray
+        state: MINNESOTA
+        certDate: 1992-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -95.6992295477374
+        - 44.107163599428254
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001656.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001656.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001656
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-92000777:
+    gersId: null
+    nrhpRefs:
+    - '92000777'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: 'queued complex: two-building WPA camp, no defensible single footprint'
+    heldRefs: []
+    county: Murray
+    countySlug: murray
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000777'
+      name: Lake Shetak State Park WPA/Rustic Style Group Camp
+      city: Currie
+      county: Murray
+      address: Off Co. Hwy. 37 on Lake Shetek, Murray and Shetek Townships
+      lon: -95.69535338099996
+      lat: 44.108195272000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000777'
+        name: Lake Shetak State Park WPA/Rustic Style Group Camp
+        resourceType: building
+        address: Off Co. Hwy. 37 on Lake Shetek, Murray and Shetek Townships
+        city: Currie
+        county: Murray
+        state: MINNESOTA
+        certDate: 1992-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -95.69535338099996
+        - 44.108195272000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000777.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000777.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000777
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen: null
+        topCandidates:
+        - gers: 6e27cea7-1ed2-4dbb-8576-104f89d359f5
+          version: 4
+          score: 12.4
+          distM: 27.6
+          areaM2: 25.8
+          height: 7.372549057006836
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6952353
+          - 44.1079254
+        - gers: 96ce2128-50e8-44c2-844e-afe90fb54a22
+          version: 4
+          score: 0.0
+          distM: 51.4
+          areaM2: 99.6
+          height: 5.240313529968262
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.6946268
+          - 44.108254
+      review: null

@@ -1,0 +1,189 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Clearwater
+countySlug: clearwater
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -95.497894
+- 47.183981
+- -95.204664
+- 47.553392
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-73000972:
+    gersId: null
+    nrhpRefs:
+    - '73000972'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clearwater
+    countySlug: clearwater
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73000972'
+      name: Itasca State Park
+      city: Park Rapids
+      county: Clearwater
+      address: 21 mi. N of Park Rapids off U.S. 71
+      lon: -95.21766415967255
+      lat: 47.19398092191455
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73000972'
+        name: Itasca State Park
+        resourceType: district
+        address: 21 mi. N of Park Rapids off U.S. 71
+        city: Park Rapids
+        county: Clearwater
+        state: MINNESOTA
+        certDate: 1973-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 45
+        point:
+        - -95.21766415967255
+        - 47.19398092191455
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000972.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000972.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000972
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  9c1ad620-630c-43df-8c84-81b12f574b29:
+    gersId: 9c1ad620-630c-43df-8c84-81b12f574b29
+    nrhpRefs:
+    - '88000593'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      sole candidate 80.1m away, score 0'
+    heldRefs:
+    - '88000593'
+    county: Clearwater
+    countySlug: clearwater
+    alsoInCounties: []
+    overture:
+    - gersId: 9c1ad620-630c-43df-8c84-81b12f574b29
+      version: 4
+    footprintProblem: unsure-match
+    leaveOffMap: identity unproven - sole candidate 80.1m from NRHP point
+    modelFile: 88000593/candidate.gltf
+    modelPath: models/minnesota/clearwater/88000593/candidate.gltf
+    bytes: 44389
+    sha256: b73701967c6b8767f83d9f783c65ad39f77de8b1ecaee98df52f16a0b314c8b6
+    web:
+    - ref: '88000593'
+      name: Gran Evangelical Lutheran Church
+      city: Bagley
+      county: Clearwater
+      address: CR 92 and CH 20
+      lon: -95.4842645
+      lat: 47.5427425
+      gers: 9c1ad620-630c-43df-8c84-81b12f574b29
+      eave: 2.9
+      total: 5.1
+    anchor:
+      lon: -95.4842645
+      lat: 47.5427425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000957d5704ffde57c064cdc82077c54740fb90b75cfdde57c064cdc82077c54740fb90b75cfdde57c0d3d85e0b7ac54740957d5704ffde57c0d3d85e0b7ac54740957d5704ffde57c064cdc82077c54740
+      bbox:
+      - -95.484315
+      - 47.542698
+      - -95.484214
+      - 47.542787
+    metadata:
+      nrhp:
+        ref: '88000593'
+        name: Gran Evangelical Lutheran Church
+        resourceType: building
+        address: CR 92 and CH 20
+        city: Bagley
+        county: Clearwater
+        state: MINNESOTA
+        certDate: 1988-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.48489446099995
+        - 47.54339163100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000593.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000593.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000593
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: sole candidate 80.1m away, score 0'
+        chosen:
+          gers: 9c1ad620-630c-43df-8c84-81b12f574b29
+          version: 4
+          score: 0.0
+          distM: 80.1
+          areaM2: 75.2
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002 []
+          centroid: &id003
+          - -95.4842645
+          - 47.5427425
+        topCandidates:
+        - gers: 9c1ad620-630c-43df-8c84-81b12f574b29
+          version: 4
+          score: 0.0
+          distM: 80.1
+          areaM2: 75.2
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        sculptorAgent: mn1 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.0
+        - 2.0
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: sole candidate 80.1m away; identity/footprint unproven and log walls rendered plain beige
+        judgeRounds: 1

@@ -1,0 +1,955 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Lincoln
+countySlug: lincoln
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.395887
+- 44.249906
+- -96.120818
+- 44.472642
+counts:
+  entries: 8
+  finished: 2
+  held: 3
+  queued: 0
+  unmatched: 3
+  publishableRefs: 2
+models:
+  unmatched-75000993:
+    gersId: null
+    nrhpRefs:
+    - '75000993'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000993'
+      name: Danebod
+      city: Tyler
+      county: Lincoln
+      address: Danebod Ct.
+      lon: -96.13381778599995
+      lat: 44.26814828100004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75000993'
+        name: Danebod
+        resourceType: district
+        address: Danebod Ct.
+        city: Tyler
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1975-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -96.13381778599995
+        - 44.26814828100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000993.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000993.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000993
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: a4e6ae69-7971-4472-8e3a-7d1645a18dc8
+          version: 4
+          score: 17.2
+          distM: 22.8
+          areaM2: 390.2
+          height: 7.094909191131592
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -96.134241
+          - 44.2682233
+        - gers: 1353af0d-8a74-4bd3-ba3e-3aa8ccc9c133
+          version: 4
+          score: 12.7
+          distM: 27.3
+          areaM2: 152.8
+          height: 5.636746406555176
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1333968
+          - 44.2681427
+        - gers: fe8d19bc-820f-4a0c-9ceb-2048b83d0ef8
+          version: 4
+          score: 0.0
+          distM: 177.5
+          areaM2: 146.8
+          height: 4.099088191986084
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1351445
+          - 44.2667816
+        - gers: 09627c5b-eb20-4309-b3e3-a0f789e9a55d
+          version: 4
+          score: 0.0
+          distM: 146.8
+          areaM2: 108.6
+          height: 3.2287845611572266
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1343882
+          - 44.2668373
+        - gers: 05e23422-1090-4c52-a9fb-509a89d649fd
+          version: 4
+          score: 0.0
+          distM: 113.5
+          areaM2: 269.2
+          height: 4.139314651489258
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1343753
+          - 44.2671057
+      review: null
+  3696eef0-6520-4a35-a66f-ba4dad76e937:
+    gersId: 3696eef0-6520-4a35-a66f-ba4dad76e937
+    nrhpRefs:
+    - '77000753'
+    - '82002979'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      inferred west sub-polygon of merged Opera+Kimball footprint; duplicate GERS with 82002979, leaveOffMap'
+    heldRefs:
+    - '77000753'
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture:
+    - gersId: 3696eef0-6520-4a35-a66f-ba4dad76e937
+      version: 2
+    footprintProblem: one-of-several
+    leaveOffMap: true
+    modelFile: 77000753/candidate.gltf
+    modelPath: models/minnesota/lincoln/77000753/candidate.gltf
+    bytes: 106754
+    sha256: 857a77b83968b620c8bfb51b7f4da62bf98af54fb222f0713e371960524d822e
+    web:
+    - ref: '77000753'
+      name: Lake Benton Opera House
+      city: Lake Benton
+      county: Lincoln
+      address: Benton St. between Fremont and Center Sts.
+      lon: -96.28630797
+      lat: 44.26075532
+      gers: 3696eef0-6520-4a35-a66f-ba4dad76e937
+      eave: 8.2
+      total: 8.8
+    - ref: '82002979'
+      name: Lake Benton Opera House and Kimball Building (Boundary Increase)
+      city: Lake Benton
+      county: Lincoln
+      address: Benton St.
+      lon: -96.28638974199998
+      lat: 44.26071586200004
+      gers: 3696eef0-6520-4a35-a66f-ba4dad76e937
+      eave: null
+      total: null
+    anchor:
+      lon: -96.28630797
+      lat: 44.26075532
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e3d17c84501258c0d6f8f13c5d214640064c3b90501258c056911b8f63214640c3781739551258c0f788e29f63214640d49eed2c551258c0e230e24c5d214640e3d17c84501258c0d6f8f13c5d214640
+      bbox:
+      - -96.2864516
+      - 44.2606579
+      - -96.2861644
+      - 44.2608528
+    metadata:
+      nrhp:
+        ref: '77000753'
+        name: Lake Benton Opera House
+        resourceType: building
+        address: Benton St. between Fremont and Center Sts.
+        city: Lake Benton
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1977-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.28639801999998
+        - 44.26053600300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000753.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000753.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000753
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: inferred west sub-polygon of merged Opera+Kimball footprint;
+          duplicate GERS with 82002979, leaveOffMap'
+        chosen:
+          gers: 3696eef0-6520-4a35-a66f-ba4dad76e937
+          version: 2
+          score: 66.3
+          distM: 13.7
+          areaM2: 487.2
+          height: 5.8177595138549805
+          name: Lake Benton Opera House
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 13.7m
+          - name-sim 1.00 'Lake Benton Opera House'
+          - house-number in building name
+          centroid: &id003
+          - -96.286308
+          - 44.2607553
+        topCandidates:
+        - gers: 3696eef0-6520-4a35-a66f-ba4dad76e937
+          version: 2
+          score: 66.3
+          distM: 13.7
+          areaM2: 487.2
+          height: 5.8177595138549805
+          name: Lake Benton Opera House
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 14feed88-33d8-4657-8b52-e157b92113f4
+          version: 4
+          score: 34.4
+          distM: 5.6
+          areaM2: 106.1
+          height: 4.2892327308654785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.6m
+          centroid:
+          - -96.2862737
+          - 44.2605851
+        - gers: b84b7200-1147-4d8f-a763-82ee44ba7c8c
+          version: 2
+          score: 18.3
+          distM: 21.7
+          areaM2: 369.8
+          height: 4.032446384429932
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          centroid:
+          - -96.2867306
+          - 44.2607672
+        - gers: eed27446-d394-4e8f-a906-68207250124d
+          version: 4
+          score: 12.8
+          distM: 27.2
+          areaM2: 105.5
+          height: 4.050391674041748
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2864918
+          - 44.2602412
+        - gers: 0353b034-9fb1-473c-bf56-adaf1117dbcb
+          version: 2
+          score: 12.8
+          distM: 27.2
+          areaM2: 554.5
+          height: 4.460299968719482
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.285962
+          - 44.2606785
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: model occupies an inferred west sub-polygon of the merged Opera+Kimball footprint (duplicate GERS
+          with 82002979) and reads too deep/square against the documented 48x60 ft opera house
+        judgeRounds: 1
+  unmatched-80002088:
+    gersId: null
+    nrhpRefs:
+    - '80002088'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002088'
+      name: Lincoln County Fairgrounds
+      city: Tyler
+      county: Lincoln
+      address: Strong and Marsh Sts.
+      lon: -96.13787880117573
+      lat: 44.28256458623571
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002088'
+        name: Lincoln County Fairgrounds
+        resourceType: building
+        address: Strong and Marsh Sts.
+        city: Tyler
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 18
+        point:
+        - -96.13787880117573
+        - 44.28256458623571
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002088.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002088.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002088
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-80002089:
+    gersId: null
+    nrhpRefs:
+    - '80002089'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 159.4m score 0.0'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002089'
+      name: Tyler Public School
+      city: Tyler
+      county: Lincoln
+      address: Strong St.
+      lon: -96.13404663499995
+      lat: 44.281478081000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002089'
+        name: Tyler Public School
+        resourceType: building
+        address: Strong St.
+        city: Tyler
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.13404663499995
+        - 44.281478081000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002089.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002089.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002089
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: bb1fb39a-714e-4c0c-9385-24b6c2b4a593
+          version: 4
+          score: 0.0
+          distM: 159.4
+          areaM2: 115.4
+          height: 6.04754114151001
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1340567
+          - 44.2799947
+        - gers: b3651524-2ff7-4548-9bd2-96d3e6433dc1
+          version: 4
+          score: 0.0
+          distM: 159.0
+          areaM2: 230.5
+          height: 3.617196798324585
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.133047
+          - 44.2800957
+        - gers: 890d04ff-a592-49f9-ac53-371c4cdab209
+          version: 4
+          score: 0.0
+          distM: 142.4
+          areaM2: 49.7
+          height: 5.419668674468994
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1339847
+          - 44.2801744
+        - gers: b1da93ea-06b7-4352-bdd4-974fceb6dcc4
+          version: 4
+          score: 0.0
+          distM: 171.3
+          areaM2: 86.0
+          height: 5.559223175048828
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1353656
+          - 44.2801924
+        - gers: bcc5e29e-ddd0-47b1-909b-74edb8b7de8d
+          version: 4
+          score: 0.0
+          distM: 129.0
+          areaM2: 167.6
+          height: 5.180177688598633
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.133946
+          - 44.2802681
+      review: null
+  e1da3bfe-77f7-44c8-ada1-6881f707e41e:
+    gersId: e1da3bfe-77f7-44c8-ada1-6881f707e41e
+    nrhpRefs:
+    - '80004539'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive 33.5/6.5m only candidate'
+    heldRefs:
+    - '80004539'
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture:
+    - gersId: e1da3bfe-77f7-44c8-ada1-6881f707e41e
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 80004539/candidate.gltf
+    modelPath: models/minnesota/lincoln/80004539/candidate.gltf
+    bytes: 121225
+    sha256: 9c4885089706b2858a43ec58b476076b00c0e38b397767ad617fac79516edfc8
+    web:
+    - ref: '80004539'
+      name: Drammen Farmers' Club
+      city: Lake Benton
+      county: Lincoln
+      address: Co. Hwy. 13
+      lon: -96.38279065
+      lat: 44.32772511
+      gers: e1da3bfe-77f7-44c8-ada1-6881f707e41e
+      eave: 3.5
+      total: 6.3
+    anchor:
+      lon: -96.38279065
+      lat: 44.32772511
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000005ac1cafc7e1858c02b2680acf1294640bf44bc757e1858c019e9a0a6f1294640a8d4db557e1858c0b73e517ef72946403b8bdea9801858c028b27b97f7294640899b53c9801858c01f1ca2c0f12946405388916f801858c0375e70bcf129464065c57075801858c0af66f8aaf0294640a19e3e027f1858c0a32e089bf02946405ac1cafc7e1858c02b2680acf1294640
+      bbox:
+      - -96.3828605
+      - 44.3276552
+      - -96.3827109
+      - 44.3278684
+    metadata:
+      nrhp:
+        ref: '80004539'
+        name: Drammen Farmers' Club
+        resourceType: building
+        address: Co. Hwy. 13
+        city: Lake Benton
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.38288699099996
+        - 44.327608689000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004539.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004539.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004539
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive 33.5/6.5m only candidate'
+        chosen:
+          gers: e1da3bfe-77f7-44c8-ada1-6881f707e41e
+          version: 4
+          score: 33.5
+          distM: 6.5
+          areaM2: 250.5
+          height: 3.263080358505249
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 6.5m
+          centroid: &id006
+          - -96.3827867
+          - 44.327767
+        topCandidates:
+        - gers: e1da3bfe-77f7-44c8-ada1-6881f707e41e
+          version: 4
+          score: 33.5
+          distM: 6.5
+          areaM2: 250.5
+          height: 3.263080358505249
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: long-side windows are sparse and irregular in size/spacing versus the photo's regular row of six
+          1/1 windows; gable sign is a blank window-like panel, lettering absent
+        judgeRounds: 1
+  a755f9f4-870f-4c3a-b18f-61694f71066f:
+    gersId: a755f9f4-870f-4c3a-b18f-61694f71066f
+    nrhpRefs:
+    - '80004540'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive 30.9/9.1m shallow ML footprint'
+    heldRefs:
+    - '80004540'
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture:
+    - gersId: a755f9f4-870f-4c3a-b18f-61694f71066f
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 80004540/candidate.gltf
+    modelPath: models/minnesota/lincoln/80004540/candidate.gltf
+    bytes: 120436
+    sha256: efd99808c38929cb011eb8dedc0ffc16a37adf1162986fd5951f3bbdeddd4c37
+    web:
+    - ref: '80004540'
+      name: Osbeck, Ernst, House
+      city: Lake Benton
+      county: Lincoln
+      address: 106 S. Fremont St.
+      lon: -96.28634605
+      lat: 44.260019
+      gers: a755f9f4-870f-4c3a-b18f-61694f71066f
+      eave: 6.1
+      total: 9.4
+    anchor:
+      lon: -96.28634605
+      lat: 44.260019
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000286f360c551258c028976b76492146407568a219551258c070abc54c47214640359c8df0511258c088bf812447214640e8a221e3511258c040ab274e49214640286f360c551258c028976b7649214640
+      bbox:
+      - -96.2864441
+      - 44.2599836
+      - -96.286248
+      - 44.2600544
+    metadata:
+      nrhp:
+        ref: '80004540'
+        name: Osbeck, Ernst, House
+        resourceType: building
+        address: 106 S. Fremont St.
+        city: Lake Benton
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.28642698999994
+        - 44.25990649800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004540.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004540.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004540
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive 30.9/9.1m shallow ML footprint'
+        chosen:
+          gers: a755f9f4-870f-4c3a-b18f-61694f71066f
+          version: 4
+          score: 30.9
+          distM: 9.1
+          areaM2: 113.2
+          height: 5.516224384307861
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 9.1m
+          centroid: &id009
+          - -96.286346
+          - 44.260019
+        topCandidates:
+        - gers: a755f9f4-870f-4c3a-b18f-61694f71066f
+          version: 4
+          score: 30.9
+          distM: 9.1
+          areaM2: 113.2
+          height: 5.516224384307861
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 0a2989e1-a6bf-443d-86c4-372bd6d21071
+          version: 4
+          score: 21.6
+          distM: 18.4
+          areaM2: 134.3
+          height: 4.804858684539795
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.4m
+          centroid:
+          - -96.2861115
+          - 44.2599798
+        - gers: 60d595e1-768a-46c6-bd39-2565dc46396e
+          version: 4
+          score: 18.6
+          distM: 21.4
+          areaM2: 94.6
+          height: 3.441159725189209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -96.2867481
+          - 44.2597997
+        - gers: e97b8fb4-9603-4367-806f-603dcab8d540
+          version: 4
+          score: 16.4
+          distM: 23.6
+          areaM2: 108.7
+          height: 4.249905109405518
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -96.2860804
+          - 44.2597876
+        - gers: 3696eef0-6520-4a35-a66f-ba4dad76e937
+          version: 2
+          score: 13.4
+          distM: 83.7
+          areaM2: 487.2
+          height: 5.8177595138549805
+          name: Lake Benton Opera House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Lake Benton Opera House'
+          centroid:
+          - -96.286308
+          - 44.2607553
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: shallow rectangular ML footprint (15.4x7.3 m) cannot carry the irregular Queen Anne plan; tower/porch/bays
+          are squeezed against a plain box and openings are sparse/irregular versus the photos
+        judgeRounds: 1
+  6612dc35-6351-42d1-8c06-746a4996d5ba:
+    gersId: 6612dc35-6351-42d1-8c06-746a4996d5ba
+    nrhpRefs:
+    - '80004541'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture:
+    - gersId: 6612dc35-6351-42d1-8c06-746a4996d5ba
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 80004541/candidate.gltf
+    modelPath: models/minnesota/lincoln/80004541/candidate.gltf
+    bytes: 309361
+    sha256: 7a570398745dcd4819d3e5597759c5d3cb53ba71368d4567b1958f3bde298716
+    web:
+    - ref: '80004541'
+      name: Lincoln County Courthouse and Jail
+      city: Ivanhoe
+      county: Lincoln
+      address: 319 N. Rebecca St.
+      lon: -96.25216018
+      lat: 44.46279049
+      gers: 6612dc35-6351-42d1-8c06-746a4996d5ba
+      eave: 13.2
+      total: 14.6
+    anchor:
+      lon: -96.25216018
+      lat: 44.46279049
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000b3d6ab23221058c07f57ba71413b464064a021d2251058c0734ddc85413b4640bdba74dd251058c0ecb7c02f3f3b4640a530ef71261058c05dfdd8243f3b4640c993a46b261058c095980c6c3a3b464076dd00d8251058c089601c5c3a3b4640871ae0dd251058c0c0db72e4373b464000b90e1f221058c09029c4c8373b4640427a8a1c221058c08f650b523a3b464042d94a9e211058c0ee9b56653a3b4640665309aa211058c01158946d3b3b464001d3b36a211058c0054eb6813b3b46405ad6fd63211058c0c8cd70033e3b46403ceb64ba211058c07bd404f63d3b46407eace0b7211058c0fdc68d113f3b4640e35a481b221058c015095c0d3f3b4640b3d6ab23221058c07f57ba71413b4640
+      bbox:
+      - -96.2523465
+      - 44.4626399
+      - -96.252038
+      - 44.4629371
+    metadata:
+      nrhp:
+        ref: '80004541'
+        name: Lincoln County Courthouse and Jail
+        resourceType: building
+        address: 319 N. Rebecca St.
+        city: Ivanhoe
+        county: Lincoln
+        state: MINNESOTA
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.25240926699996
+        - 44.46264242600006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004541.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004541.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004541
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6612dc35-6351-42d1-8c06-746a4996d5ba
+          version: 1
+          score: 50.7
+          distM: 7.8
+          areaM2: 684.5
+          height: null
+          name: Lincoln County Court
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - dist 7.8m
+          - name-sim 0.74 'Lincoln County Court'
+          centroid: &id012
+          - -96.2521963
+          - 44.4627888
+        topCandidates:
+        - gers: 6612dc35-6351-42d1-8c06-746a4996d5ba
+          version: 1
+          score: 50.7
+          distM: 7.8
+          areaM2: 684.5
+          height: null
+          name: Lincoln County Court
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 0bc4e427-c17a-442e-9841-e69a0c283eea
+          version: 4
+          score: 29.7
+          distM: 10.3
+          areaM2: 63.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.3m
+          centroid:
+          - -96.2525658
+          - 44.4627291
+        - gers: f5f2c3ee-3cde-46d3-b07b-ff7198e4fcf8
+          version: 2
+          score: 19.0
+          distM: 36.2
+          areaM2: 892.1
+          height: 5.102533340454102
+          name: Lincoln County Sheriff
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.61 'Lincoln County Sheriff'
+          centroid:
+          - -96.2525531
+          - 44.463071
+        - gers: 35ee3bef-257e-497d-99a0-cfc52a646546
+          version: 1
+          score: 13.6
+          distM: 92.6
+          areaM2: 4645.7
+          height: null
+          name: Lincoln Elementary School
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.54 'Lincoln Elementary School'
+          centroid:
+          - -96.2522851
+          - 44.4640795
+        - gers: cb5bd73a-6bd5-438d-8759-c8ba262d4f03
+          version: 4
+          score: 0.0
+          distM: 165.0
+          areaM2: 174.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2527067
+          - 44.4610926
+      review:
+        sculptorAgent: mn14 50b89f2e
+        judgeAgent: mn14 judge 0c88e5df (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: 1904 jail/sheriff residence west on the block is absent (matched footprint is courthouse only);
+          pediment eagle not modelled and low dome reads small/sunk in the render
+        judgeRounds: 1

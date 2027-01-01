@@ -1,0 +1,997 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Polk
+countySlug: polk
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -97.037642
+- 47.763549
+- -96.435119
+- 47.940065
+counts:
+  entries: 6
+  finished: 0
+  held: 5
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  bd7cb0f6-f8db-4f6f-92a3-40ec55bf0ed1:
+    gersId: bd7cb0f6-f8db-4f6f-92a3-40ec55bf0ed1
+    nrhpRefs:
+    - '82002994'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest, merged church+rectory'
+    heldRefs:
+    - '82002994'
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: bd7cb0f6-f8db-4f6f-92a3-40ec55bf0ed1
+      version: 2
+    footprintProblem: too-big
+    modelFile: 82002994/candidate.gltf
+    modelPath: models/minnesota/polk/82002994/candidate.gltf
+    bytes: 152219
+    sha256: 86a151d76ac253ae4e0fc5de7e1d2146f56253520dd9c4465f9cfc2061d49ee3
+    web:
+    - ref: '82002994'
+      name: Church of St. Peter--Catholic
+      city: Crookston
+      county: Polk
+      address: Off US 2
+      lon: -96.4483396
+      lat: 47.79247682
+      gers: bd7cb0f6-f8db-4f6f-92a3-40ec55bf0ed1
+      eave: 7.5
+      total: 26.0
+    anchor:
+      lon: -96.4483396
+      lat: 47.79247682
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000c8ef6dfab31c58c0bb59cd8470e5474069ead044b31c58c02067f56970e547404b5b5ce3b31c58c0cadde7f868e54740461dc29db01c58c02a5cea7b68e5474029f0a9f7af1c58c02039e34570e547407d08aa46af1c58c01a06e22b70e547405f4ebffaae1c58c07dbfe2ba73e547408e6d63fdb01c58c0fa980f0874e54740f3d6af2ab11c58c0a8e8a3e771e54740d4e242d4b31c58c09635fb4d72e54740c8ef6dfab31c58c0bb59cd8470e54740
+      bbox:
+      - -96.448485
+      - 47.7922511
+      - -96.4481799
+      - 47.7926035
+    metadata:
+      nrhp:
+        ref: '82002994'
+        name: Church of St. Peter--Catholic
+        resourceType: building
+        address: Off US 2
+        city: Crookston
+        county: Polk
+        state: MINNESOTA
+        certDate: 1982-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.44811863699994
+        - 47.792465467000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002994.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002994.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002994
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest, merged church+rectory'
+        chosen:
+          gers: bd7cb0f6-f8db-4f6f-92a3-40ec55bf0ed1
+          version: 2
+          score: 33.6
+          distM: 6.4
+          areaM2: 577.3
+          height: 7.3112077713012695
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 6.4m
+          centroid: &id003
+          - -96.4483432
+          - 47.792426
+        topCandidates:
+        - gers: bd7cb0f6-f8db-4f6f-92a3-40ec55bf0ed1
+          version: 2
+          score: 33.6
+          distM: 6.4
+          areaM2: 577.3
+          height: 7.3112077713012695
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d23df1b1-319d-49ad-bedd-5468f9547eb6
+          version: 2
+          score: 4.9
+          distM: 35.1
+          areaM2: 236.5
+          height: 4.639519214630127
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.4477538
+          - 47.7921296
+        - gers: cb7ed55e-e8bd-4f6b-9557-45f255c607c7
+          version: 1
+          score: 0.0
+          distM: 166.4
+          areaM2: 60.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.4482548
+          - 47.7909336
+        - gers: 3ab2cc52-64f8-4805-8947-c5dd96409903
+          version: 1
+          score: 0.0
+          distM: 169.2
+          areaM2: 40.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.4485512
+          - 47.7909428
+        - gers: 107b00a9-ed07-4254-886b-65b7a2c1579b
+          version: 2
+          score: 0.0
+          distM: 149.9
+          areaM2: 148.0
+          height: 3.9526174068450928
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.4484722
+          - 47.7910689
+      review:
+        sculptorAgent: 26c8012e-e4eb-497a-8d5a-a3e614d3facf
+        judgeAgent: efd0872e-b2c2-45c7-b1a2-73b29234e4f9
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.5
+        - 2.0
+        - 2.5
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: 'merged church+rectory footprint and blank rectory mass: no porch, paired Doric columns or windows;
+          church side lancets sparse/distorted'
+        judgeRounds: 1
+  62fbbb7b-13ef-4d87-96b0-ee8077b746f3:
+    gersId: 62fbbb7b-13ef-4d87-96b0-ee8077b746f3
+    nrhpRefs:
+    - '84001646'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84001646'
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: 62fbbb7b-13ef-4d87-96b0-ee8077b746f3
+      version: 2
+    footprintProblem: none
+    modelFile: 84001646/candidate.gltf
+    modelPath: models/minnesota/polk/84001646/candidate.gltf
+    bytes: 125107
+    sha256: d6d6f6fb746fc91ba434fb89e98c9a0541252c1364b5a4f6d7fce58912d4b5b9
+    web:
+    - ref: '84001646'
+      name: Crookston Carnegie Public Library
+      city: Crookston
+      county: Polk
+      address: N. Ash St. at 2nd Ave.
+      lon: -96.60482718
+      lat: 47.77375519
+      gers: 62fbbb7b-13ef-4d87-96b0-ee8077b746f3
+      eave: 6.2
+      total: 7.6
+    anchor:
+      lon: -96.60482718
+      lat: 47.77375519
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000003d00f3dab62658c05a828c800ae347407286e28eb72658c04318e4d308e3474014b58f70b52658c0cda5023807e34740f7e39b12b52658c00876fc1708e34740d3c89d88b42658c05bea20af07e3474063e5e14eb32658c0cbf5b6990ae34740bca074d8b32658c0778192020be347403fb03e79b32658c0719010e50be3474002a6c28eb52658c041063c7a0de34740ccbd761fb62658c04d7276210ce3474020741ab3b62658c035bade910ce347402b7b5c65b72658c0060e68e90ae347403d00f3dab62658c05a828c800ae34740
+      bbox:
+      - -96.6049535
+      - 47.7736578
+      - -96.6046941
+      - 47.7738488
+    metadata:
+      nrhp:
+        ref: '84001646'
+        name: Crookston Carnegie Public Library
+        resourceType: building
+        address: N. Ash St. at 2nd Ave.
+        city: Crookston
+        county: Polk
+        state: MINNESOTA
+        certDate: 1984-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.60496380199999
+        - 47.77373162300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001646.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001646.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001646
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 62fbbb7b-13ef-4d87-96b0-ee8077b746f3
+          version: 2
+          score: 38.0
+          distM: 2.0
+          areaM2: 252.7
+          height: 7.430614948272705
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 2.0m
+          centroid: &id006
+          - -96.6048241
+          - 47.7737521
+        topCandidates:
+        - gers: 6070c963-a3ac-473b-ae1a-865ffeb88afc
+          version: 2
+          score: 46.3
+          distM: 14.8
+          areaM2: 1518.3
+          height: 6.08058500289917
+          name: Crookston Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.8m
+          - name-sim 0.84 'Crookston Public Library'
+          centroid:
+          - -96.6046698
+          - 47.7734281
+        - gers: 62fbbb7b-13ef-4d87-96b0-ee8077b746f3
+          version: 2
+          score: 38.0
+          distM: 2.0
+          areaM2: 252.7
+          height: 7.430614948272705
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: ff02222c-0fa8-4377-a16e-286bc14aef47
+          version: 2
+          score: 13.5
+          distM: 81.5
+          areaM2: 665.0
+          height: 5.139530658721924
+          name: Crookston City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Crookston City Hall'
+          centroid:
+          - -96.606134
+          - 47.7733221
+        - gers: c2cc2dfc-afc6-40c1-a3f6-47c09b85d50a
+          version: 2
+          score: 13.4
+          distM: 26.6
+          areaM2: 898.0
+          height: 7.781655788421631
+          name: Grand Theatre
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6052199
+          - 47.7741237
+        - gers: bf351a6a-b1b3-4b1d-b9c5-6a74c6350fea
+          version: 2
+          score: 0.0
+          distM: 103.8
+          areaM2: 3542.5
+          height: 6.186363697052002
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.606791
+          - 47.7732473
+      review:
+        sculptorAgent: 26c8012e-e4eb-497a-8d5a-a3e614d3facf
+        judgeAgent: efd0872e-b2c2-45c7-b1a2-73b29234e4f9
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 1.5
+        - 2.5
+        - 3.5
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: pedimented four-Ionic-column portico and round tympanum window are not readable; blank rear projection
+          dominates the render
+        judgeRounds: 1
+  cbd5a078-6dd3-436e-9d23-4ad25f9c874f:
+    gersId: cbd5a078-6dd3-436e-9d23-4ad25f9c874f
+    nrhpRefs:
+    - '84001648'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 15.5m'
+    heldRefs:
+    - '84001648'
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: cbd5a078-6dd3-436e-9d23-4ad25f9c874f
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 84001648/candidate.gltf
+    modelPath: models/minnesota/polk/84001648/candidate.gltf
+    bytes: 205701
+    sha256: cb40b2bfe02a2532772b3f1d43bc9b69dca659464c4c7612f6a9b35cf277451f
+    web:
+    - ref: '84001648'
+      name: Davis, E. C., House
+      city: Crookston
+      county: Polk
+      address: 406 Grant St.
+      lon: -96.60540121
+      lat: 47.7828361
+      gers: cbd5a078-6dd3-436e-9d23-4ad25f9c874f
+      eave: 7.0
+      total: 9.4
+    anchor:
+      lon: -96.60540121
+      lat: 47.7828361
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000ec754133be2658c08495af7037e4474021109ebfbf2658c05b16026f37e447408c50c7bebf2658c0af1a95e535e44740200d0286c02658c01a5bbee435e447402c2ee983c02658c0fe39162532e44740cdb2823ac02658c0fe39162532e4474038f3ab39c02658c005453d8e30e447400aeb1049be2658c02fc4ea8f30e44740690a534abe2658c09fbb13a232e44740a53ca9e5bd2658c0337beaa232e44740a53ca9e5bd2658c0e667d94933e447406adfdc5fbd2658c07b27b04a33e44740c9fe1e61bd2658c02060adda35e4474057b66a32be2658c08ba0d6d935e44740ec754133be2658c08495af7037e44740
+      bbox:
+      - -96.6055007
+      - 47.7827318
+      - -96.6053085
+      - 47.7829419
+    metadata:
+      nrhp:
+        ref: '84001648'
+        name: Davis, E. C., House
+        resourceType: building
+        address: 406 Grant St.
+        city: Crookston
+        county: Polk
+        state: MINNESOTA
+        certDate: 1984-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.60529020999996
+        - 47.782601828000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001648.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001648.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001648
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 15.5m'
+        chosen:
+          gers: cbd5a078-6dd3-436e-9d23-4ad25f9c874f
+          version: 2
+          score: 24.5
+          distM: 15.5
+          areaM2: 255.2
+          height: 4.540655612945557
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 15.5m
+          centroid: &id009
+          - -96.605412
+          - 47.7828359
+        topCandidates:
+        - gers: cbd5a078-6dd3-436e-9d23-4ad25f9c874f
+          version: 2
+          score: 24.5
+          distM: 15.5
+          areaM2: 255.2
+          height: 4.540655612945557
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 46f2ce5e-319f-4797-bc38-8b13639ee8ab
+          version: 2
+          score: 14.8
+          distM: 25.2
+          areaM2: 148.8
+          height: 3.2986559867858887
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6052885
+          - 47.7823115
+        - gers: f985107e-f61c-4daa-a808-e0a0537bf246
+          version: 2
+          score: 11.7
+          distM: 28.3
+          areaM2: 230.7
+          height: 3.3833436965942383
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6057509
+          - 47.7827914
+        - gers: 03a21039-0e52-4169-90c8-a5b026532476
+          version: 2
+          score: 4.4
+          distM: 35.6
+          areaM2: 134.5
+          height: 4.231690406799316
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6056516
+          - 47.7823037
+        - gers: ea21f80c-6d07-4109-afcc-c5316300e96f
+          version: 1
+          score: 0.8
+          distM: 39.2
+          areaM2: 93.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.605328
+          - 47.7829924
+      review:
+        sculptorAgent: 26c8012e-e4eb-497a-8d5a-a3e614d3facf
+        judgeAgent: efd0872e-b2c2-45c7-b1a2-73b29234e4f9
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.5
+        - 2.5
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: two-story semi-octagonal east bay is modelled as a rectangular block and the full-width front
+          porch/porthole arch are barely readable
+        judgeRounds: 1
+  7e87092a-203a-48ca-9fc3-ce6d20e61e22:
+    gersId: 7e87092a-203a-48ca-9fc3-ce6d20e61e22
+    nrhpRefs:
+    - '84001651'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 1.9, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 7.6m score32.4'
+    heldRefs:
+    - '84001651'
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: 7e87092a-203a-48ca-9fc3-ce6d20e61e22
+      version: 2
+    footprintProblem: too-big
+    modelFile: 84001651/candidate.gltf
+    modelPath: models/minnesota/polk/84001651/candidate.gltf
+    bytes: 133495
+    sha256: 5db7ff42fcd3526db77862b8516522e43569e8c9fe596d0e06e7269600720534
+    web:
+    - ref: '84001651'
+      name: Hamm Brewing Company Beer Depot
+      city: East Grand Forks
+      county: Polk
+      address: 401 DeMers Ave.
+      lon: -97.02470507
+      lat: 47.93025635
+      gers: 7e87092a-203a-48ca-9fc3-ce6d20e61e22
+      eave: 7.6
+      total: 8.6
+    anchor:
+      lon: -97.02470507
+      lat: 47.93025635
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000079d8fad8934158c070c1638918f747403bab05f6984158c00f481d7810f747406c0d00b0954158c0056454be0cf74740759a6093904158c066dd9acf14f7474079d8fad8934158c070c1638918f74740
+      bbox:
+      - -97.024961
+      - 47.9300764
+      - -97.0244492
+      - 47.9304363
+    metadata:
+      nrhp:
+        ref: '84001651'
+        name: Hamm Brewing Company Beer Depot
+        resourceType: building
+        address: 401 DeMers Ave.
+        city: East Grand Forks
+        county: Polk
+        state: MINNESOTA
+        certDate: 1984-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.02464151799995
+        - 47.93006532600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001651.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001651.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001651
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 7.6m score32.4'
+        chosen:
+          gers: 7e87092a-203a-48ca-9fc3-ce6d20e61e22
+          version: 2
+          score: 32.4
+          distM: 7.6
+          areaM2: 704.4
+          height: 6.131022930145264
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 7.6m
+          centroid: &id012
+          - -97.0247051
+          - 47.9302563
+        topCandidates:
+        - gers: 7e87092a-203a-48ca-9fc3-ce6d20e61e22
+          version: 2
+          score: 32.4
+          distM: 7.6
+          areaM2: 704.4
+          height: 6.131022930145264
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: adb492be-8dc3-479a-be50-59e18cfc03bf
+          version: 3
+          score: 17.5
+          distM: 22.5
+          areaM2: 1450.1
+          height: 10.429835319519043
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -97.0239951
+          - 47.930042
+        - gers: aa8d631a-b2e7-4a04-b27f-fa829095eb3c
+          version: 2
+          score: 0.1
+          distM: 39.9
+          areaM2: 171.7
+          height: 5.337430953979492
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.0252604
+          - 47.9299366
+        - gers: 807699b4-b090-4f49-a0f1-c3341efd05b4
+          version: 3
+          score: 0.0
+          distM: 169.1
+          areaM2: 6211.0
+          height: 8.471748352050781
+          name: Cabela's
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.0256087
+          - 47.928254
+        - gers: 724a726b-ecb8-4130-8403-0adf0e345f72
+          version: 1
+          score: 0.0
+          distM: 171.1
+          areaM2: 178.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -97.0241283
+          - 47.9284958
+      review:
+        sculptorAgent: 26c8012e-e4eb-497a-8d5a-a3e614d3facf
+        judgeAgent: efd0872e-b2c2-45c7-b1a2-73b29234e4f9
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 1.5
+        - 1.5
+        - 2.0
+        - 2.5
+        mean: 1.9
+        verdict: HELD
+        largestDiscrepancy: flat parapeted roof reads as large pitched beige slabs and street-facade openings, central pediment
+          and Hamm eagle are absent
+        judgeRounds: 1
+  unmatched-84002709:
+    gersId: null
+    nrhpRefs:
+    - '84002709'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84002709'
+      name: Crookston Commercial Historic District
+      city: Crookston
+      county: Polk
+      address: Roughly Main St. and Broadway between Fletcher and W. 2nd St.
+      lon: -96.60578387910097
+      lat: 47.77354870261968
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84002709'
+        name: Crookston Commercial Historic District
+        resourceType: district
+        address: Roughly Main St. and Broadway between Fletcher and W. 2nd St.
+        city: Crookston
+        county: Polk
+        state: MINNESOTA
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 39
+        point:
+        - -96.60578387910097
+        - 47.77354870261968
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002709.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002709.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002709
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ff02222c-0fa8-4377-a16e-286bc14aef47
+          version: 2
+          score: 50.8
+          distM: 19.2
+          areaM2: 665.0
+          height: 5.139530658721924
+          name: Crookston City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -96.606134
+          - 47.7733221
+        - gers: 6070c963-a3ac-473b-ae1a-865ffeb88afc
+          version: 2
+          score: 42.9
+          distM: 60.0
+          areaM2: 1518.3
+          height: 6.08058500289917
+          name: Crookston Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.52 'Crookston Public Library'
+          centroid:
+          - -96.6046698
+          - 47.7734281
+        - gers: 44d9621a-46e7-4a76-a0ec-2079a2b8f9bd
+          version: 1
+          score: 30.2
+          distM: 39.8
+          areaM2: 1228.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -96.6062988
+          - 47.7739575
+        - gers: bf351a6a-b1b3-4b1d-b9c5-6a74c6350fea
+          version: 2
+          score: 30.0
+          distM: 40.3
+          areaM2: 3542.5
+          height: 6.186363697052002
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -96.606791
+          - 47.7732473
+        - gers: 62fbbb7b-13ef-4d87-96b0-ee8077b746f3
+          version: 2
+          score: 30.0
+          distM: 64.7
+          areaM2: 252.7
+          height: 7.430614948272705
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -96.6048241
+          - 47.7737521
+      review: null
+  cd4caf44-6002-4354-85ce-61cfb849ded4:
+    gersId: cd4caf44-6002-4354-85ce-61cfb849ded4
+    nrhpRefs:
+    - '98001219'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98001219'
+    county: Polk
+    countySlug: polk
+    alsoInCounties: []
+    overture:
+    - gersId: cd4caf44-6002-4354-85ce-61cfb849ded4
+      version: 2
+    footprintProblem: none
+    modelFile: 98001219/candidate.gltf
+    modelPath: models/minnesota/polk/98001219/candidate.gltf
+    bytes: 138510
+    sha256: 7597a3348150bacafa5b90fc97b7d71b1d57d950f24622b4be4f5e5c6263dd6f
+    web:
+    - ref: '98001219'
+      name: Cathedral of the Immaculate Conception
+      city: Crookston
+      county: Polk
+      address: N. Ash St. at 2nd Ave.
+      lon: -96.60422091
+      lat: 47.77425772
+      gers: cd4caf44-6002-4354-85ce-61cfb849ded4
+      eave: 11.0
+      total: 37.5
+    anchor:
+      lon: -96.60422091
+      lat: 47.77425772
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000d037b3a7ae2658c0e38bf67821e3474011ab3fc2b02658c0c299a95a1ce34740dd2d24bbad2658c0ed38341b1ae3474000d6f4eaad2658c08873c3a519e34740deee40f8ab2658c08eacfc3218e34740d8481284ab2658c0e71fd84c19e34740ba1bfaddaa2658c0701d88d118e347400ea72787aa2658c0f3b3eca419e34740eb32a1eea82658c07ccb417518e347404be251cfa72658c05deedd301be3474086538b2da92658c098ece9341ce34740aa4313cda82658c06277cb1f1de34740d037b3a7ae2658c0e38bf67821e34740
+      bbox:
+      - -96.6045385
+      - 47.774176
+      - -96.6039923
+      - 47.774459
+    metadata:
+      nrhp:
+        ref: '98001219'
+        name: Cathedral of the Immaculate Conception
+        resourceType: building
+        address: N. Ash St. at 2nd Ave.
+        city: Crookston
+        county: Polk
+        state: MINNESOTA
+        certDate: 1998-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.60433061199996
+        - 47.77443826200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001219.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001219.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001219
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cd4caf44-6002-4354-85ce-61cfb849ded4
+          version: 2
+          score: 39.1
+          distM: 0.9
+          areaM2: 686.3
+          height: 9.480113983154297
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 0.9m
+          centroid: &id015
+          - -96.604273
+          - 47.7743062
+        topCandidates:
+        - gers: cd4caf44-6002-4354-85ce-61cfb849ded4
+          version: 2
+          score: 39.1
+          distM: 0.9
+          areaM2: 686.3
+          height: 9.480113983154297
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 77e04ebe-1b4c-4f2b-83fe-4c368ed9036d
+          version: 2
+          score: 33.9
+          distM: 6.1
+          areaM2: 334.8
+          height: 4.126250743865967
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.1m
+          centroid:
+          - -96.6041213
+          - 47.7745146
+        - gers: a89a51f9-7ac6-4517-b852-815997515a59
+          version: 2
+          score: 0.7
+          distM: 39.3
+          areaM2: 2022.3
+          height: 5.097708225250244
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.605136
+          - 47.774693
+        - gers: 99aa653f-c2de-438e-a5be-fd5e889cf49f
+          version: 1
+          score: 0.6
+          distM: 39.4
+          areaM2: 219.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.6037003
+          - 47.7744063
+        - gers: 6070c963-a3ac-473b-ae1a-865ffeb88afc
+          version: 2
+          score: 0.0
+          distM: 93.3
+          areaM2: 1518.3
+          height: 6.08058500289917
+          name: Crookston Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6046698
+          - 47.7734281
+      review:
+        sculptorAgent: 26c8012e-e4eb-497a-8d5a-a3e614d3facf
+        judgeAgent: efd0872e-b2c2-45c7-b1a2-73b29234e4f9
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.0
+        - 2.5
+        - 2.0
+        - 4.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: triple spires are too squat for documented 123 ft central / 98 ft flanking towers and five-bay
+          buttressed nave fenestration is absent
+        judgeRounds: 1

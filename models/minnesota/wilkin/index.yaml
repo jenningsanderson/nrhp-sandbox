@@ -1,0 +1,978 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Wilkin
+countySlug: wilkin
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.748477
+- 46.029121
+- -96.270189
+- 46.627328
+counts:
+  entries: 7
+  finished: 2
+  held: 3
+  queued: 0
+  unmatched: 2
+  publishableRefs: 2
+models:
+  f2ca6e5a-0212-41dc-be09-e5547965d50f:
+    gersId: f2ca6e5a-0212-41dc-be09-e5547965d50f
+    nrhpRefs:
+    - '80002182'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture:
+    - gersId: f2ca6e5a-0212-41dc-be09-e5547965d50f
+      version: 1
+    footprintProblem: none
+    modelFile: 80002182/candidate.gltf
+    modelPath: models/minnesota/wilkin/80002182/candidate.gltf
+    bytes: 289265
+    sha256: a6f1ad3365a3c10bda89d0e5206762da8c93ce85980ede2a1b8f025ae6a44755
+    web:
+    - ref: '80002182'
+      name: Wilkin County Courthouse
+      city: Breckenridge
+      county: Wilkin
+      address: 316 S. 5th
+      lon: -96.58718172
+      lat: 46.26044058
+      gers: f2ca6e5a-0212-41dc-be09-e5547965d50f
+      eave: 11.0
+      total: 12.2
+    anchor:
+      lon: -96.58718172
+      lat: 46.26044058
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004ffd288f932558c03d409c2c5a214740ac21cc48982558c0840607205a21474094c8f43a982558c00c512a865021474098fa7953912558c06c877599502147405c55f65d912558c09202b0a657214740329f628b932558c080c5d0a0572147404ffd288f932558c03d409c2c5a214740
+      bbox:
+      - -96.5874197
+      - 46.2602699
+      - -96.586995
+      - 46.2605644
+    metadata:
+      nrhp:
+        ref: '80002182'
+        name: Wilkin County Courthouse
+        resourceType: building
+        address: 316 S. 5th
+        city: Breckenridge
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1980-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.58733952899996
+        - 46.26033755900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002182.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002182.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002182
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f2ca6e5a-0212-41dc-be09-e5547965d50f
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 970.4
+          height: null
+          name: Wilkin County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Wilkin County Courthouse'
+          centroid: &id003
+          - -96.5872204
+          - 46.2604076
+        topCandidates:
+        - gers: f2ca6e5a-0212-41dc-be09-e5547965d50f
+          version: 1
+          score: 115.0
+          distM: 0.0
+          areaM2: 970.4
+          height: null
+          name: Wilkin County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c085a189-34fb-4545-b749-5264e0cdc50a
+          version: 1
+          score: 26.8
+          distM: 26.5
+          areaM2: 528.2
+          height: null
+          name: Wilkin County Law Enforcement Center
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.53 'Wilkin County Law Enforcement Center'
+          centroid:
+          - -96.5868816
+          - 46.2603638
+        - gers: 3ad1e6c7-bb7f-4e76-a0b3-6c037c466ab3
+          version: 2
+          score: 0.0
+          distM: 165.6
+          areaM2: 191.3
+          height: 4.395399570465088
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5868927
+          - 46.2588153
+        - gers: 40486db7-5c00-4348-bd30-e55d96afc952
+          version: 1
+          score: 0.0
+          distM: 191.5
+          areaM2: 100.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.5859497
+          - 46.2588349
+        - gers: ba081d86-b161-427d-856f-f00f825673d8
+          version: 2
+          score: 0.0
+          distM: 153.2
+          areaM2: 353.2
+          height: 4.413657188415527
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.587683
+          - 46.2588872
+      review:
+        sculptorAgent: mn12 7dd7866a
+        judgeAgent: mn12 judge b5a9ca16 (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: raised brick pilasters with stone caps, garlands and polychrome ceramic/floral frieze are absent;
+          eagle is a blank block
+        judgeRounds: 1
+  unmatched-80002183:
+    gersId: null
+    nrhpRefs:
+    - '80002183'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 33.2m score 6.8'
+    heldRefs: []
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002183'
+      name: Stiklestad United Lutheran Church
+      city: Doran
+      county: Wilkin
+      address: CR 17
+      lon: -96.41007110399994
+      lat: 46.177451243000064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002183'
+        name: Stiklestad United Lutheran Church
+        resourceType: building
+        address: CR 17
+        city: Doran
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1980-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.41007110399994
+        - 46.177451243000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002183.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002183.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002183
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: ac3af880-532c-4b21-aeba-d2c77c9f53a5
+          version: 1
+          score: 6.8
+          distM: 33.2
+          areaM2: 157.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.4095849
+          - 46.1772642
+      review: null
+  d56615b5-884a-4174-8e6a-3b5afccdcb6d:
+    gersId: d56615b5-884a-4174-8e6a-3b5afccdcb6d
+    nrhpRefs:
+    - '80002184'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80002184'
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture:
+    - gersId: d56615b5-884a-4174-8e6a-3b5afccdcb6d
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: 80002184/candidate.gltf
+    modelPath: models/minnesota/wilkin/80002184/candidate.gltf
+    bytes: 77149
+    sha256: e9bf58fac6f9232e109d054547b4a6b21a5234bbb6413c76875b5657f461f1cc
+    web:
+    - ref: '80002184'
+      name: Femco Farm No. 2
+      city: Kent
+      county: Wilkin
+      address: CR 153
+      lon: -96.6596961
+      lat: 46.4575615
+      gers: d56615b5-884a-4174-8e6a-3b5afccdcb6d
+      eave: 6.2
+      total: 9.0
+    anchor:
+      lon: -96.6596961
+      lat: 46.4575615
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000009be5b2d1392a58c05a2c45f2953a47409be5b2d1392a58c0b4ab90f2933a4740292499d53b2a58c0b4ab90f2933a4740416667d13b2a58c02332ace28d3a4740069ca564392a58c0f3ad0feb8d3a4740ef59d768392a58c0d42cd0ee903a4740eaea8ec5362a58c0a4a833f7903a4740022d5dc1362a58c0d594641d8e3a4740f10f5b7a342a58c0d594641d8e3a4740c18bbe82342a58c02aa8a8fa953a47409be5b2d1392a58c05a2c45f2953a4740
+      bbox:
+      - -96.659902
+      - 46.457455
+      - -96.659453
+      - 46.457702
+    metadata:
+      nrhp:
+        ref: '80002184'
+        name: Femco Farm No. 2
+        resourceType: building
+        address: CR 153
+        city: Kent
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1980-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -96.65971019599999
+        - 46.457418232000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002184.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002184.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002184
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d56615b5-884a-4174-8e6a-3b5afccdcb6d
+          version: 4
+          score: 34.7
+          distM: 5.3
+          areaM2: 741.0
+          height: 3.953601121902466
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 5.3m
+          centroid: &id006
+          - -96.659666
+          - 46.4575849
+        topCandidates:
+        - gers: d56615b5-884a-4174-8e6a-3b5afccdcb6d
+          version: 4
+          score: 34.7
+          distM: 5.3
+          areaM2: 741.0
+          height: 3.953601121902466
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: eda0602d-87e3-40cd-893c-cbd561751fa4
+          version: 4
+          score: 5.4
+          distM: 34.6
+          areaM2: 313.0
+          height: 3.096621513366699
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6594795
+          - 46.457029
+        - gers: 59df348e-00f9-4cec-ae2e-04b7118930a1
+          version: 4
+          score: 4.4
+          distM: 35.6
+          areaM2: 332.9
+          height: 4.367505073547363
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6590815
+          - 46.4574135
+        - gers: 064ebaaf-c0ca-46c4-9c6a-fddfae9300e5
+          version: 4
+          score: 0.0
+          distM: 101.2
+          areaM2: 35.7
+          height: 4.281359672546387
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.658508
+          - 46.456973
+        - gers: 27365b6f-98ab-43ff-a5f2-6066a52c9dea
+          version: 4
+          score: 0.0
+          distM: 94.4
+          areaM2: 35.8
+          height: 3.372340440750122
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6585233
+          - 46.457081
+      review:
+        sculptorAgent: mn12 7dd7866a
+        judgeAgent: mn12 judge b5a9ca16 (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: only the dairy barn of a nine-building farm complex is modelled, and its gambrel roofs are gables
+          with a shoulder box, not true gambrels
+        judgeRounds: 1
+  unmatched-80002186:
+    gersId: null
+    nrhpRefs:
+    - '80002186'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80002186'
+      name: Tenney Fire Hall
+      city: Tenney
+      county: Wilkin
+      address: Concord Ave.
+      lon: -96.45284902699996
+      lat: 46.03912059900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80002186'
+        name: Tenney Fire Hall
+        resourceType: building
+        address: Concord Ave.
+        city: Tenney
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1980-07-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.45284902699996
+        - 46.03912059900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002186
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  b93b8eb8-7ff6-49c2-9b3c-f08b0cb82ee7:
+    gersId: b93b8eb8-7ff6-49c2-9b3c-f08b0cb82ee7
+    nrhpRefs:
+    - '80002187'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80002187'
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture:
+    - gersId: b93b8eb8-7ff6-49c2-9b3c-f08b0cb82ee7
+      version: 4
+    footprintProblem: too-big
+    modelFile: 80002187/candidate.gltf
+    modelPath: models/minnesota/wilkin/80002187/candidate.gltf
+    bytes: 149476
+    sha256: 0f05ff83dea0dd5bc2981f1591ea2d8afb0c45e5ae3c703f842d940433043c8a
+    web:
+    - ref: '80002187'
+      name: Peet, David N., Farmstead
+      city: Wolverton
+      county: Wilkin
+      address: CR 32
+      lon: -96.645571
+      lat: 46.61734133
+      gers: b93b8eb8-7ff6-49c2-9b3c-f08b0cb82ee7
+      eave: 6.8
+      total: 10.6
+    anchor:
+      lon: -96.645571
+      lat: 46.61734133
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000b4e386df4d2958c059fd1186014f47400e15e3fc4d2958c0c2172653054f4740899ae8f3512958c00fb56d18054f4740e2cb4411522958c055f99e91084f4740ffb0a547532958c0b401d880084f47404d4eed0c532958c005a3923a014f4740b4e386df4d2958c059fd1186014f4740
+      bbox:
+      - -96.645708
+      - 46.617225
+      - -96.645378
+      - 46.617449
+    metadata:
+      nrhp:
+        ref: '80002187'
+        name: Peet, David N., Farmstead
+        resourceType: building
+        address: CR 32
+        city: Wolverton
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1980-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -96.64557728599999
+        - 46.617327774000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002187.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002187.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002187
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b93b8eb8-7ff6-49c2-9b3c-f08b0cb82ee7
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 380.1
+          height: null
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -96.6455622
+          - 46.6173065
+        topCandidates:
+        - gers: b93b8eb8-7ff6-49c2-9b3c-f08b0cb82ee7
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 380.1
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 331b4067-8cc1-4883-a44c-967c1f37242b
+          version: 4
+          score: 16.4
+          distM: 23.6
+          areaM2: 46.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -96.6452315
+          - 46.6172915
+        - gers: ce43e479-25a6-472b-94b7-f596dce9029f
+          version: 4
+          score: 10.7
+          distM: 29.3
+          areaM2: 571.0
+          height: 4.9111504554748535
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6454943
+          - 46.617668
+        - gers: 62cd9ea7-4f98-4128-acae-ade7a0c5e85f
+          version: 4
+          score: 9.9
+          distM: 30.1
+          areaM2: 132.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.64575
+          - 46.6170155
+        - gers: 6b2fe49f-5646-44e4-8885-398e3869b59e
+          version: 4
+          score: 8.4
+          distM: 31.6
+          areaM2: 56.9
+          height: 3.327380895614624
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.6459585
+          - 46.6175295
+      review:
+        sculptorAgent: mn12 7dd7866a
+        judgeAgent: mn12 judge b5a9ca16 (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: footprint 380 m2 is roughly double the modelled house (15.5x12.5 m) and Palladian window is placed
+          as an arch on the side, not the front gable
+        judgeRounds: 1
+  af6c9c2b-0672-4ee8-89d8-da91badfdac5:
+    gersId: af6c9c2b-0672-4ee8-89d8-da91badfdac5
+    nrhpRefs:
+    - '80002188'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture:
+    - gersId: af6c9c2b-0672-4ee8-89d8-da91badfdac5
+      version: 2
+    footprintProblem: none
+    modelFile: 80002188/candidate.gltf
+    modelPath: models/minnesota/wilkin/80002188/candidate.gltf
+    bytes: 141862
+    sha256: 8807ad6b21c0c4f0cba858c8316368c067d7ea4f2dd18b9b2b6e93176ce9e2bf
+    web:
+    - ref: '80002188'
+      name: Wolverton Public School
+      city: Wolverton
+      county: Wilkin
+      address: N. 1st St.
+      lon: -96.7354745
+      lat: 46.5653355
+      gers: af6c9c2b-0672-4ee8-89d8-da91badfdac5
+      eave: 8.2
+      total: 11.0
+    anchor:
+      lon: -96.7354745
+      lat: 46.5653355
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f627f1b9132f58c058cb9d9960484740f627f1b9132f58c038f92d3a59484740691d554d102f58c038f92d3a59484740691d554d102f58c058cb9d9960484740f627f1b9132f58c058cb9d9960484740
+      bbox:
+      - -96.735579
+      - 46.565223
+      - -96.73537
+      - 46.565448
+    metadata:
+      nrhp:
+        ref: '80002188'
+        name: Wolverton Public School
+        resourceType: building
+        address: N. 1st St.
+        city: Wolverton
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1980-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.73547741199997
+        - 46.565325030000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80002188.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80002188.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80002188
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: af6c9c2b-0672-4ee8-89d8-da91badfdac5
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 401.3
+          height: 9.018915176391602
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -96.7354745
+          - 46.5653355
+        topCandidates:
+        - gers: af6c9c2b-0672-4ee8-89d8-da91badfdac5
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 401.3
+          height: 9.018915176391602
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 25d09b28-8043-46ea-86aa-20cc3c6873ab
+          version: 2
+          score: 9.9
+          distM: 30.1
+          areaM2: 66.4
+          height: 3.813096046447754
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7359322
+          - 46.5652526
+        - gers: 22865101-f871-49f3-8bbd-e80fa6fff51b
+          version: 2
+          score: 0.0
+          distM: 180.2
+          areaM2: 804.1
+          height: 4.637044429779053
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7343324
+          - 46.5637025
+        - gers: 21470b6f-a0e9-4fd7-95ce-080ecdca0b16
+          version: 2
+          score: 0.0
+          distM: 190.5
+          areaM2: 133.4
+          height: 4.953841209411621
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7369526
+          - 46.5638642
+        - gers: abd4fecf-7548-4182-bf9b-136c7bd76a77
+          version: 2
+          score: 0.0
+          distM: 168.6
+          areaM2: 92.1
+          height: 4.13391637802124
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.736329
+          - 46.56387
+      review:
+        sculptorAgent: mn12 7dd7866a
+        judgeAgent: mn12 judge b5a9ca16 (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: transoms on old-wing windows, stone sills/brick lintels and differing stone-vs-concrete foundations
+          are not distinguished
+        judgeRounds: 1
+  2e8fd9fc-29d3-4634-bfd8-227518141fe6:
+    gersId: 2e8fd9fc-29d3-4634-bfd8-227518141fe6
+    nrhpRefs:
+    - '96000174'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 28.3 score 11.7m'
+    heldRefs:
+    - '96000174'
+    county: Wilkin
+    countySlug: wilkin
+    alsoInCounties: []
+    overture:
+    - gersId: 2e8fd9fc-29d3-4634-bfd8-227518141fe6
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 96000174/candidate.gltf
+    modelPath: models/minnesota/wilkin/96000174/candidate.gltf
+    bytes: 58265
+    sha256: b152393258ec4c922eff6474e668870525d6d8bb4411116f9fe17d96e9919115
+    web:
+    - ref: '96000174'
+      name: Johnson, J. A., Blacksmith Shop
+      city: Rothsay
+      county: Wilkin
+      address: Jct. of Main Ave. W. and 2nd St. W.
+      lon: -96.28311555
+      lat: 46.47518455
+      gers: 2e8fd9fc-29d3-4634-bfd8-227518141fe6
+      eave: 4.6
+      total: 7.4
+    anchor:
+      lon: -96.28311555
+      lat: 46.47518455
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000007427d87f1d1258c08dd88239d53c47402be56b851f1258c0400d2950d53c474025f785a11f1258c0f5f75278d03c47406e39f29b1d1258c042c3ac61d03c47407427d87f1d1258c08dd88239d53c4740
+      bbox:
+      - -96.2831806
+      - 46.4751093
+      - -96.2830505
+      - 46.4752598
+    metadata:
+      nrhp:
+        ref: '96000174'
+        name: Johnson, J. A., Blacksmith Shop
+        resourceType: building
+        address: Jct. of Main Ave. W. and 2nd St. W.
+        city: Rothsay
+        county: Wilkin
+        state: MINNESOTA
+        certDate: 1996-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.28318910899998
+        - 46.47500695900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000174.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000174.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000174
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 28.3 score 11.7m'
+        chosen:
+          gers: 2e8fd9fc-29d3-4634-bfd8-227518141fe6
+          version: 1
+          score: 28.3
+          distM: 11.7
+          areaM2: 156.0
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - dist 11.7m
+          centroid: &id015
+          - -96.2831156
+          - 46.4751846
+        topCandidates:
+        - gers: 2e8fd9fc-29d3-4634-bfd8-227518141fe6
+          version: 1
+          score: 28.3
+          distM: 11.7
+          areaM2: 156.0
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 50df7532-1ea4-4048-b883-ab3a96021a80
+          version: 4
+          score: 17.1
+          distM: 22.9
+          areaM2: 104.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -96.2834954
+          - 46.4751748
+        - gers: f18f2b80-c2d8-4c39-a884-b968d5e8611c
+          version: 2
+          score: 13.4
+          distM: 26.6
+          areaM2: 171.0
+          height: 4.497157096862793
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2834513
+          - 46.4747465
+        - gers: 0363a53f-c562-40c0-b2d5-58cbbf0683a5
+          version: 2
+          score: 12.0
+          distM: 28.0
+          areaM2: 970.7
+          height: 5.53616189956665
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2826774
+          - 46.4747192
+        - gers: 7ccf6695-f52f-47ee-b8bc-86895666692c
+          version: 2
+          score: 0.0
+          distM: 148.3
+          areaM2: 342.5
+          height: 3.3804938793182373
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.2832005
+          - 46.4735485
+      review:
+        sculptorAgent: mn12 7dd7866a
+        judgeAgent: mn12 judge b5a9ca16 (independent)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: identity is assumptive nearest (score 28.3, 11.7 m) and footprint bbox 10.0x16.6 m / 156 m2 does
+          not match documented 7.3x18.3 m / 134 m2 modelled
+        judgeRounds: 1

@@ -1,0 +1,410 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Mahnomen
+countySlug: mahnomen
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -95.991949
+- 47.304181
+- -95.95629
+- 47.333372
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  f8de17b2-f915-4946-8a35-fbb19fc50f02:
+    gersId: f8de17b2-f915-4946-8a35-fbb19fc50f02
+    nrhpRefs:
+    - '84001488'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 1.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84001488'
+    county: Mahnomen
+    countySlug: mahnomen
+    alsoInCounties: []
+    overture:
+    - gersId: f8de17b2-f915-4946-8a35-fbb19fc50f02
+      version: 2
+    footprintProblem: too-big
+    modelFile: 84001488/candidate.gltf
+    modelPath: models/minnesota/mahnomen/84001488/candidate.gltf
+    bytes: 228692
+    sha256: a5ea8d3d0c85d194fe91d23fc811f12e4bf0c04dcf1cf5c845e5fda4b97e8da4
+    web:
+    - ref: '84001488'
+      name: Mahnomen County Courthouse
+      city: Mahnomen
+      county: Mahnomen
+      address: 311 N. Main St.
+      lon: -95.96950534
+      lat: 47.31781049
+      gers: f8de17b2-f915-4946-8a35-fbb19fc50f02
+      eave: 9.4
+      total: 10.6
+    anchor:
+      lon: -95.96950534
+      lat: 47.31781049
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000012000000eec8fdb30bfe57c0226fb9fab1a84740e0675c3810fe57c099e7d209b2a84740bc04a73e10fe57c0362ed27aaea84740039a63d410fe57c05fad7f7caea8474021f829d810fe57c07e141a2daca84740b0fac85210fe57c055956c2baca84740c237a85810fe57c0a46c36fba8a847402a5778970bfe57c0983446eba8a84740181a99910bfe57c0ae98b624aca847404eee77280afe57c0311bae1faca84740ad0dba290afe57c0d2fe0758aba84740cd32d5dd06fe57c04344204daba84740d337c4d306fe57c0e7429bd2b0a847402513a6de09fe57c0e13dacdcb0a847408432e8df09fe57c02f51bd35b0a8474030455e7b0bfe57c0accec53ab0a84740dc4603780bfe57c08dafe2f9b1a84740eec8fdb30bfe57c0226fb9fab1a84740
+      bbox:
+      - -95.9697781
+      - 47.317655
+      - -95.9691667
+      - 47.3179333
+    metadata:
+      nrhp:
+        ref: '84001488'
+        name: Mahnomen County Courthouse
+        resourceType: building
+        address: 311 N. Main St.
+        city: Mahnomen
+        county: Mahnomen
+        state: MINNESOTA
+        certDate: 1984-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.96929037999996
+        - 47.31769110100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001488.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001488.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001488
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f8de17b2-f915-4946-8a35-fbb19fc50f02
+          version: 2
+          score: 35.8
+          distM: 4.2
+          areaM2: 1064.5
+          height: 7.664012908935547
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 4.2m
+          centroid: &id003
+          - -95.9694984
+          - 47.3178005
+        topCandidates:
+        - gers: f8de17b2-f915-4946-8a35-fbb19fc50f02
+          version: 2
+          score: 35.8
+          distM: 4.2
+          areaM2: 1064.5
+          height: 7.664012908935547
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d9c89f5d-dfa5-4937-ad74-751098b24190
+          version: 1
+          score: 0.0
+          distM: 184.7
+          areaM2: 124.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.9680943
+          - 47.316168
+        - gers: 6a16cfc5-6dab-4092-ad06-c9008305018e
+          version: 1
+          score: 0.0
+          distM: 191.3
+          areaM2: 80.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.9679334
+          - 47.3161724
+        - gers: e1d79ef6-6a21-4d3a-89ff-a5114490ea9c
+          version: 1
+          score: 0.0
+          distM: 166.4
+          areaM2: 2091.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.9690765
+          - 47.3158891
+        - gers: 4987b91b-16c1-4cd2-9989-e2c30065fe7d
+          version: 1
+          score: 0.0
+          distM: 197.9
+          areaM2: 83.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.9707586
+          - 47.3161461
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 1.5
+        - 2.0
+        - 2.0
+        mean: 1.9
+        verdict: HELD
+        largestDiscrepancy: historic 2-story block flattened into slabs; merged original+1977 addition footprint
+        judgeRounds: 1
+  69fd8e84-317a-4c70-9bca-91c51b5a68e4:
+    gersId: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
+    nrhpRefs:
+    - '88003011'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88003011'
+    county: Mahnomen
+    countySlug: mahnomen
+    alsoInCounties: []
+    overture:
+    - gersId: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
+      version: 1
+    footprintProblem: one-of-several
+    modelFile: 88003011/candidate.gltf
+    modelPath: models/minnesota/mahnomen/88003011/candidate.gltf
+    bytes: 109157
+    sha256: 76b8ec135c6102f51f558be1de2856b1132c6ef41833e1cf274e032ac77b1abb
+    web:
+    - ref: '88003011'
+      name: Mahnomen City Hall
+      city: Mahnomen
+      county: Mahnomen
+      address: 104 W. Madison Ave.
+      lon: -95.96918128
+      lat: 47.31406603
+      gers: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
+      eave: 7.0
+      total: 10.2
+    anchor:
+      lon: -95.96918128
+      lat: 47.31406603
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000571fb4c304fe57c0e4d132f735a847408a09c5b109fe57c0d39453f135a84740962aacaf09fe57c0b1cae08332a84740a9a10dc006fe57c004c93b8732a84740df41a2bf06fe57c0a550717731a84740ce80c4c004fe57c0648ff57931a84740571fb4c304fe57c0e4d132f735a84740
+      bbox:
+      - -95.9693417
+      - 47.3140096
+      - -95.9690401
+      - 47.3141469
+    metadata:
+      nrhp:
+        ref: '88003011'
+        name: Mahnomen City Hall
+        resourceType: building
+        address: 104 W. Madison Ave.
+        city: Mahnomen
+        county: Mahnomen
+        state: MINNESOTA
+        certDate: 1988-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.96929218499997
+        - 47.314181329000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003011.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003011.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003011
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
+          version: 1
+          score: 36.1
+          distM: 3.9
+          areaM2: 297.9
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 3.9m
+          centroid: &id006
+          - -95.969181
+          - 47.3140866
+        topCandidates:
+        - gers: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
+          version: 1
+          score: 36.1
+          distM: 3.9
+          areaM2: 297.9
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 000d7c0b-9277-42db-9b91-0dd8dae92cd1
+          version: 1
+          score: 32.7
+          distM: 22.0
+          areaM2: 153.1
+          height: null
+          name: Mahnomen Public Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.0m
+          - name-sim 0.59 'Mahnomen Public Library'
+          centroid:
+          - -95.9689249
+          - 47.314053
+        - gers: 5b8a4e0c-35c2-4cac-96d0-ebead9142f02
+          version: 2
+          score: 18.3
+          distM: 21.7
+          areaM2: 568.7
+          height: 3.2116026878356934
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          centroid:
+          - -95.9697132
+          - 47.3140287
+        - gers: e5748305-1deb-49a9-82c0-9f24a2dcbbac
+          version: 3
+          score: 18.0
+          distM: 22.0
+          areaM2: 447.9
+          height: 3.9738528728485107
+          name: Wild Rice Lounge
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.0m
+          centroid:
+          - -95.9690001
+          - 47.3139205
+        - gers: 79cc6322-ff67-4880-a7a0-aede12afdc83
+          version: 2
+          score: 17.6
+          distM: 103.2
+          areaM2: 1213.6
+          height: null
+          name: Mahnomen True Value
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.70 'Mahnomen True Value'
+          centroid:
+          - -95.9681336
+          - 47.3150106
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.5
+        - 2.5
+        mean: 2.3
+        verdict: HELD
+        largestDiscrepancy: garage apparatus doors and stone tower detail weak; building split across two footprints
+        judgeRounds: 1
+  unmatched-89000077:
+    gersId: null
+    nrhpRefs:
+    - '89000077'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Mahnomen
+    countySlug: mahnomen
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89000077'
+      name: Mahnomen County Fairgrounds Historic District
+      city: Mahnomen
+      county: Mahnomen
+      address: Jct. MN 200 and Co. Hwy. 137
+      lon: -95.97894924900854
+      lat: 47.32337198690633
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89000077'
+        name: Mahnomen County Fairgrounds Historic District
+        resourceType: district
+        address: Jct. MN 200 and Co. Hwy. 137
+        city: Mahnomen
+        county: Mahnomen
+        state: MINNESOTA
+        certDate: 1989-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -95.97894924900854
+        - 47.32337198690633
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000077.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000077.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000077
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null

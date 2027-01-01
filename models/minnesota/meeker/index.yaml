@@ -1,0 +1,1379 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Meeker
+countySlug: meeker
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -94.617273
+- 45.054945
+- -94.248049
+- 45.212162
+counts:
+  entries: 10
+  finished: 3
+  held: 3
+  queued: 0
+  unmatched: 4
+  publishableRefs: 3
+models:
+  unmatched-100011871:
+    gersId: null
+    nrhpRefs:
+    - '100011871'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100011871'
+      name: Ness Lutheran Church and Cemetery
+      city: Litchfield
+      county: Meeker
+      address: 24040 580th Avenue
+      lon: -94.60427295524815
+      lat: 45.0954239890431
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100011871'
+        name: Ness Lutheran Church and Cemetery
+        resourceType: district
+        address: 24040 580th Avenue
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 2025-05-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -94.60427295524815
+        - 45.0954239890431
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100011871.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100011871.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011871
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  b05d3e1d-143e-42af-a566-0a7c7c92db95:
+    gersId: b05d3e1d-143e-42af-a566-0a7c7c92db95
+    nrhpRefs:
+    - '75000995'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75000995'
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture:
+    - gersId: b05d3e1d-143e-42af-a566-0a7c7c92db95
+      version: 2
+    footprintProblem: too-big
+    modelFile: 75000995/candidate.gltf
+    modelPath: models/minnesota/meeker/75000995/candidate.gltf
+    bytes: 119655
+    sha256: 42a2f7e5cc27b434dc6183c2f08c96163a92ff337250827872972f65ae661c17
+    web:
+    - ref: '75000995'
+      name: Grand Army of the Republic Hall
+      city: Litchfield
+      county: Meeker
+      address: 370 N. Marshall St.
+      lon: -94.5263904909091
+      lat: 45.12828401818182
+      gers: b05d3e1d-143e-42af-a566-0a7c7c92db95
+      eave: 5.5
+      total: 7.0
+    anchor:
+      lon: -94.5263904909091
+      lat: 45.12828401818182
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000c000000413278f3afa157c0981359106f90464076d20cf3afa157c06334e14d6d904640e7e6768ab0a157c06334e14d6d9046405e00d017b1a157c0ec8db51a6d904640fe81cd94b1a157c0d4939e8e6c9046409fd5b8edb1a157c07677f8c66b904640b773ab31b2a157c0290efb986a90464075988ae8b2a157c0290efb986a904640e0d8b3e7b2a157c01f44d72a66904640ba015592aba157c0de825b2d6690464019219793aba157c02cd32f116f904640413278f3afa157c0981359106f904640
+      bbox:
+      - -94.5265447
+      - 45.1281179
+      - -94.5260969
+      - 45.1283895
+    metadata:
+      nrhp:
+        ref: '75000995'
+        name: Grand Army of the Republic Hall
+        resourceType: building
+        address: 370 N. Marshall St.
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1975-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.52639312499997
+        - 45.12857180000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000995.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000995.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000995
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b05d3e1d-143e-42af-a566-0a7c7c92db95
+          version: 2
+          score: 19.6
+          distM: 20.4
+          areaM2: 925.1
+          height: 5.54063081741333
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 20.4m
+          centroid: &id003
+          - -94.5262984
+          - 45.1282411
+        topCandidates:
+        - gers: b05d3e1d-143e-42af-a566-0a7c7c92db95
+          version: 2
+          score: 19.6
+          distM: 20.4
+          areaM2: 925.1
+          height: 5.54063081741333
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 86de7b53-ddcf-427b-b678-51aa99303d28
+          version: 1
+          score: 12.1
+          distM: 27.9
+          areaM2: 107.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.5263761
+          - 45.1288712
+        - gers: 309dfa06-b64e-477b-a23b-4b9a40bf5111
+          version: 2
+          score: 6.5
+          distM: 33.5
+          areaM2: 586.7
+          height: 3.9416725635528564
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5270956
+          - 45.1284902
+        - gers: 632a31b6-d50d-43a3-840c-50e780a06543
+          version: 4
+          score: 3.5
+          distM: 36.5
+          areaM2: 186.0
+          height: 4.854554176330566
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5261224
+          - 45.1289366
+        - gers: 2b74aa38-214c-4a47-977f-572a5771ee42
+          version: 4
+          score: 0.0
+          distM: 116.8
+          areaM2: 131.8
+          height: 5.66251277923584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5254793
+          - 45.1276456
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: merged 925 m2 hall+museum footprint with inferred subdivision; hall modelled inside it, and flat
+          top reads hollow/open in render
+        judgeRounds: 1
+  d3b4696d-ebdb-44b0-aa2b-9247b226817a:
+    gersId: d3b4696d-ebdb-44b0-aa2b-9247b226817a
+    nrhpRefs:
+    - '75000996'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75000996'
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture:
+    - gersId: d3b4696d-ebdb-44b0-aa2b-9247b226817a
+      version: 2
+    footprintProblem: none
+    modelFile: 75000996/candidate.gltf
+    modelPath: models/minnesota/meeker/75000996/candidate.gltf
+    bytes: 66359
+    sha256: 576fe7e4fccfb68fecd8a88aa2e5a3e34cb30e2bc64f62b69277571bc1b891ed
+    web:
+    - ref: '75000996'
+      name: Trinity Episcopal Church
+      city: Litchfield
+      county: Meeker
+      address: 400 N. Sibley Ave.
+      lon: -94.5277083
+      lat: 45.1301207375
+      gers: d3b4696d-ebdb-44b0-aa2b-9247b226817a
+      eave: 4.6
+      total: 9.5
+    anchor:
+      lon: -94.5277083
+      lat: 45.1301207375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000008849b890c7a157c039d62027a790464016fbcbeec9a157c05118ef22a79046408d5cdcebc9a157c0a6f4a7e8a3904640b4dda925c2a157c088adeaf6a3904640263acb2cc2a157c08a1ef818ac904640cbd1883ec4a157c037209d15ac904640ad73c23ac4a157c0e0e64306a890464052a92391c7a157c0cea96400a89046408849b890c7a157c039d62027a7904640
+      bbox:
+      - -94.52795
+      - 45.1300021
+      - -94.5274748
+      - 45.130252
+    metadata:
+      nrhp:
+        ref: '75000996'
+        name: Trinity Episcopal Church
+        resourceType: building
+        address: 400 N. Sibley Ave.
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1975-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -94.52750105999996
+        - 45.13006029700006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000996.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000996.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000996
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d3b4696d-ebdb-44b0-aa2b-9247b226817a
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 619.7
+          height: 4.373481273651123
+          name: Trinity Episcopal Church
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Trinity Episcopal Church'
+          centroid: &id006
+          - -94.5276656
+          - 45.1300901
+        topCandidates:
+        - gers: d3b4696d-ebdb-44b0-aa2b-9247b226817a
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 619.7
+          height: 4.373481273651123
+          name: Trinity Episcopal Church
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: e0ff83c7-5214-4620-a46c-73c2bda3aff3
+          version: 4
+          score: 18.8
+          distM: 21.2
+          areaM2: 192.7
+          height: 4.603452205657959
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -94.5277318
+          - 45.1303066
+        - gers: ecf9c86c-2fa1-43dc-98fb-e44694489367
+          version: 2
+          score: 0.0
+          distM: 165.6
+          areaM2: 637.1
+          height: 3.920938014984131
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.529095
+          - 45.1288547
+        - gers: ce045fd0-18f7-4e52-9feb-40bc99feed3c
+          version: 2
+          score: 0.0
+          distM: 133.2
+          areaM2: 804.1
+          height: 6.191803455352783
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.528475
+          - 45.1288593
+        - gers: 86de7b53-ddcf-427b-b678-51aa99303d28
+          version: 1
+          score: 0.0
+          distM: 152.8
+          areaM2: 107.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.5263761
+          - 45.1288712
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: complex footprint merges church and parish hall with inferred internal subdivision; dormers modelled
+          on one roof slope only
+        judgeRounds: 1
+  unmatched-78001551:
+    gersId: null
+    nrhpRefs:
+    - '78001551'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest candidate 110.4m score0; no defensible footprint
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78001551'
+      name: Brightwood Beach Cottage
+      city: Litchfield
+      county: Meeker
+      address: S. Ripley Dr.
+      lon: -94.53923873599996
+      lat: 45.09839617600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78001551'
+        name: Brightwood Beach Cottage
+        resourceType: building
+        address: S. Ripley Dr.
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1978-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.53923873599996
+        - 45.09839617600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78001551.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78001551.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78001551
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 357ac174-bdde-4485-ac4c-e76845effcb4
+          version: 4
+          score: 0.0
+          distM: 151.6
+          areaM2: 85.9
+          height: 3.8392765522003174
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5385778
+          - 45.0970431
+        - gers: 9a68b9b6-2478-4ccb-98d5-498109f83829
+          version: 4
+          score: 0.0
+          distM: 166.2
+          areaM2: 53.4
+          height: 3.4900331497192383
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5379637
+          - 45.0971458
+        - gers: ac20bdbe-1e63-4a4a-81de-5440d8b68bdd
+          version: 4
+          score: 0.0
+          distM: 166.4
+          areaM2: 111.4
+          height: 6.377591609954834
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5376797
+          - 45.0972863
+        - gers: 368c5015-bfcb-47bc-8586-cf009b4825cc
+          version: 4
+          score: 0.0
+          distM: 120.0
+          areaM2: 67.7
+          height: 5.30804443359375
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5389508
+          - 45.0972918
+        - gers: 103f27e7-76da-404d-a711-2e647f1589d2
+          version: 4
+          score: 0.0
+          distM: 110.4
+          areaM2: 101.2
+          height: 2.8955681324005127
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5396044
+          - 45.0973742
+      review: null
+  dbf58be6-6a14-4391-a334-681c303d5fab:
+    gersId: dbf58be6-6a14-4391-a334-681c303d5fab
+    nrhpRefs:
+    - '84000019'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture:
+    - gersId: dbf58be6-6a14-4391-a334-681c303d5fab
+      version: 2
+    footprintProblem: none
+    modelFile: 84000019/candidate.gltf
+    modelPath: models/minnesota/meeker/84000019/candidate.gltf
+    bytes: 155593
+    sha256: 21d82204730836ac184db5e10dd1dcaf29555e0cbe50f6e775d33e17a25a417b
+    web:
+    - ref: '84000019'
+      name: Litchfield Opera House
+      city: Litchfield
+      county: Meeker
+      address: 136 N. Marshall Ave.
+      lon: -94.5262867
+      lat: 45.1272917
+      gers: dbf58be6-6a14-4391-a334-681c303d5fab
+      eave: 6.2
+      total: 8.0
+    anchor:
+      lon: -94.5262867
+      lat: 45.1272917
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f073d76daba157c091b17f434d904640fef4faeeb1a157c091b17f434d904640fef4faeeb1a157c0cfdbd8ec48904640f073d76daba157c0cfdbd8ec48904640f073d76daba157c091b17f434d904640
+      bbox:
+      - -94.5264852
+      - 45.1272255
+      - -94.5260882
+      - 45.1273579
+    metadata:
+      nrhp:
+        ref: '84000019'
+        name: Litchfield Opera House
+        resourceType: building
+        address: 136 N. Marshall Ave.
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1984-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.52615299899998
+        - 45.12719772600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000019.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000019.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000019
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: dbf58be6-6a14-4391-a334-681c303d5fab
+          version: 2
+          score: 61.9
+          distM: 3.1
+          areaM2: 459.4
+          height: 5.8563761711120605
+          name: Litchfield Opera House
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 3.1m
+          - name-sim 1.00 'Litchfield Opera House'
+          centroid: &id009
+          - -94.5262867
+          - 45.1272917
+        topCandidates:
+        - gers: dbf58be6-6a14-4391-a334-681c303d5fab
+          version: 2
+          score: 61.9
+          distM: 3.1
+          areaM2: 459.4
+          height: 5.8563761711120605
+          name: Litchfield Opera House
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: ef77be2d-5a89-4979-9e3f-e38385784d87
+          version: 4
+          score: 9.4
+          distM: 30.6
+          areaM2: 874.0
+          height: 6.230488300323486
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5262364
+          - 45.1268246
+        - gers: 65526df6-90e2-4e1a-968b-8f830723ddc1
+          version: 4
+          score: 0.0
+          distM: 155.9
+          areaM2: 325.3
+          height: 3.6026761531829834
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5248038
+          - 45.1260007
+        - gers: 4fe82483-89ea-447a-8de6-d688aa21bb0c
+          version: 4
+          score: 0.0
+          distM: 122.7
+          areaM2: 200.2
+          height: 4.783712387084961
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5254819
+          - 45.1261155
+        - gers: d3385767-2184-4a2f-81d6-7ad35e12f746
+          version: 4
+          score: 0.0
+          distM: 100.9
+          areaM2: 3090.6
+          height: 9.965133666992188
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.5245582
+          - 45.1268483
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: solid red lower band overstates the rusticated/striped lower wall; side arched-window rhythm is
+          more regular than photo evidence
+        judgeRounds: 1
+  6a957794-0aed-4722-b490-1d1cede3ecc7:
+    gersId: 6a957794-0aed-4722-b490-1d1cede3ecc7
+    nrhpRefs:
+    - '84001623'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture:
+    - gersId: 6a957794-0aed-4722-b490-1d1cede3ecc7
+      version: 4
+    footprintProblem: none
+    modelFile: 84001623/candidate.gltf
+    modelPath: models/minnesota/meeker/84001623/candidate.gltf
+    bytes: 155203
+    sha256: a1f374f6508366748d9194b6b3737b0b5a3ae8f6d315e2f210191211b7f08ec1
+    web:
+    - ref: '84001623'
+      name: Ames, Henry, House
+      city: Litchfield
+      county: Meeker
+      address: MN 24
+      lon: -94.4987571
+      lat: 45.14847955
+      gers: 6a957794-0aed-4722-b490-1d1cede3ecc7
+      eave: 6.4
+      total: 10.0
+    anchor:
+      lon: -94.4987571
+      lat: 45.14847955
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e7a8a3e3ea9f57c0176aa8ac0193464065e42cece99f57c041e955ae019346408e63daede99f57c004c5347804934640228d0a9cec9f57c0b0c6d97404934640c26dc89aec9f57c01193cbda019346405dead621ed9f57c07cd3f4d9019346409eab521fed9f57c0bafd4d83fd924640f3c98ae1ea9f57c0783cd285fd924640e7a8a3e3ea9f57c0176aa8ac01934640
+      bbox:
+      - -94.4988484
+      - 45.1483616
+      - -94.4986525
+      - 45.1485739
+    metadata:
+      nrhp:
+        ref: '84001623'
+        name: Ames, Henry, House
+        resourceType: building
+        address: MN 24
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.49873428399997
+        - 45.14844505900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001623.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001623.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001623
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6a957794-0aed-4722-b490-1d1cede3ecc7
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 274.8
+          height: 6.393514156341553
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -94.49876
+          - 45.1484725
+        topCandidates:
+        - gers: 6a957794-0aed-4722-b490-1d1cede3ecc7
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 274.8
+          height: 6.393514156341553
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 0e7042d1-053c-4943-8a0b-8cf79437a652
+          version: 4
+          score: 0.0
+          distM: 160.4
+          areaM2: 221.4
+          height: 6.130730628967285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.4971951
+          - 45.1473305
+        - gers: 94425e8c-460f-41f8-b1cb-3e12f14b346a
+          version: 4
+          score: 0.0
+          distM: 43.7
+          areaM2: 82.3
+          height: 2.0970873832702637
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.4988433
+          - 45.1488693
+        - gers: 1912f970-30fe-4c08-b4fc-10f3c8c4d885
+          version: 4
+          score: 0.0
+          distM: 48.2
+          areaM2: 110.5
+          height: 4.18491792678833
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.4990614
+          - 45.1488814
+        - gers: bd681455-c3b9-4c60-8cb4-e723f69b0dbc
+          version: 4
+          score: 0.0
+          distM: 65.8
+          areaM2: 76.0
+          height: 3.258892059326172
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.4986574
+          - 45.1490777
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: two-story front bay is a rectangular box, not the documented three-sided bay with pedimented gable/fish-scale
+          shingling
+        judgeRounds: 1
+  29bb3174-e428-43c1-8ade-a6b04bc1b828:
+    gersId: 29bb3174-e428-43c1-8ade-a6b04bc1b828
+    nrhpRefs:
+    - '96000191'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '96000191'
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture:
+    - gersId: 29bb3174-e428-43c1-8ade-a6b04bc1b828
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 96000191/candidate.gltf
+    modelPath: models/minnesota/meeker/96000191/candidate.gltf
+    bytes: 71250
+    sha256: 3868126919bfb18afebdc67a839acfd6e73bceda1f4c29c6ae14092b8cf53420
+    web:
+    - ref: '96000191'
+      name: Universal Laboratories Building
+      city: Dassel
+      county: Meeker
+      address: 901 First St. N.
+      lon: -94.3078084625
+      lat: 45.0862353125
+      gers: 29bb3174-e428-43c1-8ade-a6b04bc1b828
+      eave: 7.0
+      total: 10.5
+    anchor:
+      lon: -94.3078084625
+      lat: 45.0862353125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000000f266a0eb59357c0f1530bdb058b4640d489bac5b29357c0924bd2eb058b46405723bbd2b29357c0efffe384098b4640bd337ff1b19357c096fc998b098b4640cf705ef7b19357c095f661180b8b464004f74dabb29357c0187959130b8b46404bd4c1b0b29357c00b3b31900c8b4640207a5226b59357c0d683937e0c8b46400f266a0eb59357c0f1530bdb058b4640
+      bbox:
+      - -94.3079315
+      - 45.0861162
+      - -94.3077358
+      - 45.0863209
+    metadata:
+      nrhp:
+        ref: '96000191'
+        name: Universal Laboratories Building
+        resourceType: building
+        address: 901 First St. N.
+        city: Dassel
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.30789852499998
+        - 45.08624739600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000191.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000191.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000191
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 29bb3174-e428-43c1-8ade-a6b04bc1b828
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 273.5
+          height: 5.41104793548584
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -94.3078501
+          - 45.0862225
+        topCandidates:
+        - gers: 29bb3174-e428-43c1-8ade-a6b04bc1b828
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 273.5
+          height: 5.41104793548584
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 9b4fe4ba-bbb5-4efa-ac87-94fb5ccaaa46
+          version: 4
+          score: 33.2
+          distM: 6.8
+          areaM2: 553.8
+          height: 4.6137566566467285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.8m
+          centroid:
+          - -94.3081534
+          - 45.0862784
+        - gers: e6b829ae-0c49-4395-a3bf-6d428b443923
+          version: 1
+          score: 1.4
+          distM: 38.6
+          areaM2: 1575.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -94.3079754
+          - 45.0856546
+        - gers: 94755b16-7146-4f88-844b-f52dc183fd1d
+          version: 4
+          score: 0.5
+          distM: 39.5
+          areaM2: 384.1
+          height: 5.038394927978516
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.307633
+          - 45.0858017
+        - gers: 4d4fb89f-0952-4811-a201-8b0c1bbc3eff
+          version: 4
+          score: 0.0
+          distM: 157.7
+          areaM2: 109.7
+          height: 3.791008472442627
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.3079934
+          - 45.0847769
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: model is a near-rectangular 22x10 m pair of blocks and does not follow the L-shaped footprint/two-block
+          orientation; regular window grid contradicts irregular mostly-boarded openings
+        judgeRounds: 1
+  unmatched-96000192:
+    gersId: null
+    nrhpRefs:
+    - '96000192'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96000192'
+      name: Litchfield Commercial Historic District
+      city: Litchfield
+      county: Meeker
+      address: 134 N Sibley Ave.
+      lon: -94.5279683689945
+      lat: 45.127467053579956
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96000192'
+        name: Litchfield Commercial Historic District
+        resourceType: district
+        address: 134 N Sibley Ave.
+        city: Litchfield
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1996-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 36
+        point:
+        - -94.5279683689945
+        - 45.127467053579956
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96000192.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96000192.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000192
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 47d2848f-ffac-43bf-88e4-57ea1f6f0491
+          version: 2
+          score: 63.1
+          distM: 6.9
+          areaM2: 236.6
+          height: 7.326577663421631
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -94.5277782
+          - 45.1275641
+        - gers: acaa6e10-732b-4414-9033-c96d25f95024
+          version: 2
+          score: 55.5
+          distM: 14.5
+          areaM2: 326.6
+          height: 4.797203540802002
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -94.5276907
+          - 45.1273021
+        - gers: e79f1698-bccc-476b-9da9-dd451a9d446c
+          version: 1
+          score: 55.4
+          distM: 14.6
+          areaM2: 106.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.6m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -94.5278805
+          - 45.1276313
+        - gers: 9854333b-20b5-411c-ad27-2d9c6d231211
+          version: 1
+          score: 48.2
+          distM: 21.8
+          areaM2: 671.2
+          height: null
+          name: Hollywood Theater
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -94.5276989
+          - 45.1277338
+        - gers: 282441c7-f61d-4d15-b6ad-3154aa1eacbf
+          version: 2
+          score: 40.5
+          distM: 29.5
+          areaM2: 1111.2
+          height: 5.662309646606445
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -94.5277159
+          - 45.1270552
+      review: null
+  unmatched-96001560:
+    gersId: null
+    nrhpRefs:
+    - '96001560'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96001560'
+      name: Bridge No. 90980
+      city: Forest City
+      county: Meeker
+      address: Co. Rd. 190 over the N fork of Crow River, Kingston Township
+      lon: -94.37918352899999
+      lat: 45.202162240000064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96001560'
+        name: Bridge No. 90980
+        resourceType: structure
+        address: Co. Rd. 190 over the N fork of Crow River, Kingston Township
+        city: Forest City
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -94.37918352899999
+        - 45.202162240000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001560.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001560.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001560
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  af21b85d-ee2f-4e69-9071-7484780e06be:
+    gersId: af21b85d-ee2f-4e69-9071-7484780e06be
+    nrhpRefs:
+    - '96001612'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Meeker
+    countySlug: meeker
+    alsoInCounties: []
+    overture:
+    - gersId: af21b85d-ee2f-4e69-9071-7484780e06be
+      version: 4
+    footprintProblem: none
+    modelFile: 96001612/candidate.gltf
+    modelPath: models/minnesota/meeker/96001612/candidate.gltf
+    bytes: 57110
+    sha256: 799a7a6e94fd90ce2b3facfb5348c53a6ecbd9beea1ede33695e6769692f6e4e
+    web:
+    - ref: '96001612'
+      name: District No. 48 School
+      city: Dassel
+      county: Meeker
+      address: off Co. Hwy. 6, approximately 1 mi. S of US 12, Collinwood Township
+      lon: -94.261040875
+      lat: 45.064983225
+      gers: af21b85d-ee2f-4e69-9071-7484780e06be
+      eave: 3.9
+      total: 7.2
+    anchor:
+      lon: -94.261040875
+      lat: 45.064983225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c2323674b39057c0ff9c386f528846403e1a9826b69057c02fab0bd35288464002a32655b69057c0adeccc4e50884640511b30a3b39057c0e91e23ea4f884640c2323674b39057c0ff9c386f52884640
+      bbox:
+      - -94.2611287
+      - 45.0649388
+      - -94.260953
+      - 45.0650276
+    metadata:
+      nrhp:
+        ref: '96001612'
+        name: District No. 48 School
+        resourceType: building
+        address: off Co. Hwy. 6, approximately 1 mi. S of US 12, Collinwood Township
+        city: Dassel
+        county: Meeker
+        state: MINNESOTA
+        certDate: 1997-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -94.26104883699998
+        - 45.06494477900003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001612.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001612.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001612
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: af21b85d-ee2f-4e69-9071-7484780e06be
+          version: 4
+          score: 40.0
+          distM: 0.0
+          areaM2: 111.8
+          height: 5.737574577331543
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 0.0m
+          centroid: &id018
+          - -94.2610409
+          - 45.0649832
+        topCandidates:
+        - gers: af21b85d-ee2f-4e69-9071-7484780e06be
+          version: 4
+          score: 40.0
+          distM: 0.0
+          areaM2: 111.8
+          height: 5.737574577331543
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 6cb5453e-4152-4e9c-921a-7ae3ecea235b
+          version: 4
+          score: 0.0
+          distM: 156.8
+          areaM2: 211.1
+          height: 3.3873209953308105
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.2605928
+          - 45.0634767
+        - gers: 632ba740-35ad-4420-bf18-e669602121d8
+          version: 4
+          score: 0.0
+          distM: 80.0
+          areaM2: 52.0
+          height: 5.402052879333496
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.2620561
+          - 45.06471
+        - gers: 82054de4-8347-443e-9f7c-bd5750d43a81
+          version: 4
+          score: 0.0
+          distM: 47.0
+          areaM2: 164.6
+          height: 7.141119003295898
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.2617456
+          - 45.0649283
+        - gers: c42ef3e8-e939-446b-877c-8da46383f2fd
+          version: 4
+          score: 0.0
+          distM: 79.6
+          areaM2: 146.4
+          height: 3.86850905418396
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -94.2621257
+          - 45.0651503
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: belfry is slightly tall/heavy for the roof and the photographed side door is missing
+        judgeRounds: 1
