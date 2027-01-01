@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 37.695993
 counts:
   entries: 9
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 8
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-01000775:
     gersId: null
@@ -597,10 +597,10 @@ models:
     gersId: 00a17756-0fb2-4143-9127-79c103aed838
     nrhpRefs:
     - '81000608'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Summers
     countySlug: summers
@@ -608,23 +608,34 @@ models:
     overture:
     - gersId: 00a17756-0fb2-4143-9127-79c103aed838
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 81000608/candidate.gltf
+    modelPath: models/west-virginia/summers/81000608/candidate.gltf
+    bytes: 702354
+    sha256: 0ab1fb71ddd19da3033bd057f1b996d253af5f5b5a23777f2826fb4f2f321fc1
     web:
     - ref: '81000608'
       name: Summers County Courthouse
       city: Hinton
       county: Summers
       address: Ballangee St. and 1st Ave.
-      lon: -80.89112229399996
-      lat: 37.672439739000026
+      lon: -80.89125872982456
+      lat: 37.67226806666667
       gers: 00a17756-0fb2-4143-9127-79c103aed838
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.0
+      total: 13.8
+    anchor:
+      lon: -80.89125872982456
+      lat: 37.67226806666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000003a0000001d6107840c3954c06e92d56311d64240ac32f8a00c3954c07a9cb34f11d642407cdc6dcd0c3954c050792a9611d64240764aac310d3954c003dce2d011d64240c9d23da10d3954c01bc28c8411d64240d53840d50d3954c080176cd910d642408e16b1990d3954c057b2632310d64240e78fc4260d3954c0b68c8aee0fd64240becbfbee0c3954c0fe80070610d6424006ac0b2e0c3954c07c66a4390dd64240d655815a0c3954c011f868160dd64240a6fff6860c3954c00c0d1f6c0cd64240d655815a0c3954c0e2a716b60bd642404d2d5beb0b3954c065fcfb8c0bd64240ca4e3fa80b3954c0d06a37b00bd6424030174c570b3954c072c45a7c0ad64240f443b63d0b3954c001f50b1b0ad64240ddeade2f0b3954c060cf32e609d642404eebdbee0a3954c0de0abcee08d642403cf3171f0b3954c04f22c2bf08d64240422619390b3954c05b74571b08d64240fa038afd0a3954c0fc57b15307d64240547d9d8a0a3954c07fac962a07d64240d18778350a3954c0320f4f6507d6424066193d120a3954c0e58baceb06d64240bf057ef9093954c00377459506d6424025fc9ccc093954c0df443ef905d642406c66e377093954c06357a4d304d64240d28db0a8083954c01b49827005d64240389e74c7073954c02134cc1a06d6424002188513073954c0e52f88a306d6424049db53cd073954c0a2aa532f09d642403e755199073954c00d198f5209d64240506d1569073954c0d1b8269309d642404a3a144f073954c05a2668380ad64240f04dd367073954c084013a820ad64240afa3607c073954c060e39fbe0ad64240915ca38a073954c0714e91e80ad64240d8953bd8073954c012746a1d0bd64240088d052a083954c000378b170bd64240a24e2fe7083954c0e12b15af0dd64240eacf7ea4083954c08251eee30dd64240e49c7d8a083954c0997917940ed642400d6146c2083954c0c3de1f4a0fd64240b4e73235093954c07541d8840fd64240fb09c270093954c06304f97e0fd64240786d252a0a3954c06e4a1ef411d642406c0723f6093954c0fd32182312d64240d7193ad1093954c0857247a412d64240f57700d5093954c091065cfc12d64240adf6b0170a3954c0f02202c413d64240c5c2b57f0a3954c05b913de713d642406c49a2f20a3954c085b4c6a013d642403cf3171f0b3954c0dfa3a3c112d642408fda69100b3954c0d30f8f6912d64240d0532e9e0b3954c0a301bc0512d6424030a182c30b3954c09ecebaeb11d642401d6107840c3954c06e92d56311d64240
+      bbox:
+      - -80.8914693
+      - 37.6720223
+      - -80.8910569
+      - 37.6724824
     metadata:
       nrhp:
         ref: '81000608'
@@ -648,7 +659,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000608
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 00a17756-0fb2-4143-9127-79c103aed838
           version: 1
@@ -734,7 +745,22 @@ models:
           centroid:
           - -80.8910614
           - 37.6739999
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Squat tower proportions and absent peacock-grille/transom detail remain the largest shortfall.
+        judgeRounds: 2
   unmatched-84003670:
     gersId: null
     nrhpRefs:

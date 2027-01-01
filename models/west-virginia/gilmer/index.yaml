@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 38.960608
 counts:
   entries: 10
-  finished: 0
+  finished: 4
   held: 0
-  queued: 4
+  queued: 0
   unmatched: 6
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   unmatched-79002575:
     gersId: null
@@ -133,10 +133,10 @@ models:
     gersId: 84857c7a-5aa8-4dc1-afc8-334cad37fa7d
     nrhpRefs:
     - '91001012'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Gilmer
     countySlug: gilmer
@@ -144,23 +144,34 @@ models:
     overture:
     - gersId: 84857c7a-5aa8-4dc1-afc8-334cad37fa7d
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 91001012/candidate.gltf
+    modelPath: models/west-virginia/gilmer/91001012/candidate.gltf
+    bytes: 174942
+    sha256: b7401f2cd85feca037249128d0dc15dda63963efe1a722e5dcde65fc21fbf9da
     web:
     - ref: '91001012'
       name: Little Kanawha Valley Bank
       city: Glenville
       county: Gilmer
       address: 5 Howard St.
-      lon: -80.83599461899996
-      lat: 38.93375294100008
+      lon: -80.83608275
+      lat: 38.933646525
       gers: 84857c7a-5aa8-4dc1-afc8-334cad37fa7d
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 5.1
+    anchor:
+      lon: -80.83608275
+      lat: 38.933646525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a54f06a2823554c0fec2e1bb83774340d4152296833554c09f1c05888277434052b06b20823554c0f482f4b97f77434023ea4f2c813554c0be69faec80774340a54f06a2823554c0fec2e1bb83774340
+      bbox:
+      - -80.8361564
+      - 38.9335854
+      - -80.8360091
+      - 38.9337077
     metadata:
       nrhp:
         ref: '91001012'
@@ -184,7 +195,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001012
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 84857c7a-5aa8-4dc1-afc8-334cad37fa7d
           version: 1
@@ -267,15 +278,31 @@ models:
           centroid:
           - -80.836274
           - 38.9335697
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: The facade sash and canted entrance still read as a coarse dark mass rather than crisp glazing
+          and door detail.
+        judgeRounds: 2
   8f8b66a0-0bbc-4b9b-8c88-5d70b1caaa99:
     gersId: 8f8b66a0-0bbc-4b9b-8c88-5d70b1caaa99
     nrhpRefs:
     - '91001729'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Gilmer
     countySlug: gilmer
@@ -283,23 +310,34 @@ models:
     overture:
     - gersId: 8f8b66a0-0bbc-4b9b-8c88-5d70b1caaa99
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 91001729/candidate.gltf
+    modelPath: models/west-virginia/gilmer/91001729/candidate.gltf
+    bytes: 260528
+    sha256: f9876cc98a6ff017b3cb54cefae91693fb171a2ff7e56bc65681a757f7d23155
     web:
     - ref: '91001729'
       name: Arbuckle, John E., House
       city: Glenville
       county: Gilmer
       address: 213 Court St.
-      lon: -80.83525679099995
-      lat: 38.93517076300003
+      lon: -80.83527876000001
+      lat: 38.93514806
       gers: 8f8b66a0-0bbc-4b9b-8c88-5d70b1caaa99
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 12.6
+    anchor:
+      lon: -80.83527876000001
+      lat: 38.93514806
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000060000007786a92d753554c0af038cd3b577434093516518773554c0e01dcf1db377434005b4be92753554c0ac2aea82b0774340ee186888743554c0b72e90fbb1774340e9e802a8733554c07b10a738b37743407786a92d753554c0af038cd3b5774340
+      bbox:
+      - -80.835394
+      - 38.9350742
+      - -80.8351841
+      - 38.9352364
     metadata:
       nrhp:
         ref: '91001729'
@@ -323,7 +361,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001729
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 8f8b66a0-0bbc-4b9b-8c88-5d70b1caaa99
           version: 1
@@ -407,15 +445,31 @@ models:
           centroid:
           - -80.8349867
           - 38.935345
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Porch roof slabs and generic side grids obscure the symmetrical facade and segmental bay that
+          the nomination emphasises.
+        judgeRounds: 1
   ea375069-4675-448e-876e-921e6dee152d:
     gersId: ea375069-4675-448e-876e-921e6dee152d
     nrhpRefs:
     - '94000210'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Gilmer
     countySlug: gilmer
@@ -423,23 +477,34 @@ models:
     overture:
     - gersId: ea375069-4675-448e-876e-921e6dee152d
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 94000210/candidate.gltf
+    modelPath: models/west-virginia/gilmer/94000210/candidate.gltf
+    bytes: 646489
+    sha256: 87f7dbbac7ac5ea7cba4255c6573e1926cd3d20288cc58fc7fbce92001c0186f
     web:
     - ref: '94000210'
       name: Cedarville School
       city: Cedarville
       county: Gilmer
       address: Jct. of Smith Ave. and Edmond St.
-      lon: -80.81869380199998
-      lat: 38.84045912300007
+      lon: -80.81865583333334
+      lat: 38.8404815
       gers: ea375069-4675-448e-876e-921e6dee152d
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.2
+      total: 10.4
+    anchor:
+      lon: -80.81865583333334
+      lat: 38.8404815
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000001e83baed673454c0068a0e37966b43400d045ceb663454c033631b02916b43406256de44633454c044c8d4b8926b43407a50f5d0633454c06cdfed8b956b4340fd48b65f633454c0a2c49dc1956b4340f7cdfdd5633454c04dd47723986b43401e83baed673454c0068a0e37966b4340
+      bbox:
+      - -80.8188433
+      - 38.8403628
+      - -80.8185589
+      - 38.8405804
     metadata:
       nrhp:
         ref: '94000210'
@@ -463,7 +528,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000210
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: ea375069-4675-448e-876e-921e6dee152d
           version: 2
@@ -547,7 +612,23 @@ models:
           centroid:
           - -80.8183296
           - 38.8383058
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: The hip roof is still steep/heavy for the documented shallow hips and partly dominates the stucco
+          block.
+        judgeRounds: 2
   unmatched-97000783:
     gersId: null
     nrhpRefs:
@@ -1180,38 +1261,49 @@ models:
           - -80.8359401
           - 38.9342715
       review: null
-  5460843d-0cbc-4a0d-a9d0-09b4b3a81ee6:
-    gersId: 5460843d-0cbc-4a0d-a9d0-09b4b3a81ee6
+  981cb929-b78f-48ff-8398-96bd15775866:
+    gersId: 981cb929-b78f-48ff-8398-96bd15775866
     nrhpRefs:
     - '98001480'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Gilmer
     countySlug: gilmer
     alsoInCounties: []
     overture:
-    - gersId: 5460843d-0cbc-4a0d-a9d0-09b4b3a81ee6
-      version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    - gersId: 981cb929-b78f-48ff-8398-96bd15775866
+      version: 1
+    footprintProblem: none
+    modelFile: 98001480/candidate.gltf
+    modelPath: models/west-virginia/gilmer/98001480/candidate.gltf
+    bytes: 612516
+    sha256: 765a85e3ca2273b05a8b18b41dcadd7b4516bedad4ba81f8e2728a27dd82e182
     web:
     - ref: '98001480'
       name: Whiting House
       city: Glenville
       county: Gilmer
       address: 301 E. Main St.
-      lon: -80.83645874999996
-      lat: 38.93260913600005
-      gers: 5460843d-0cbc-4a0d-a9d0-09b4b3a81ee6
-      eave: null
-      total: null
-    anchor: null
+      lon: -80.8363202
+      lat: 38.93242223
+      gers: 981cb929-b78f-48ff-8398-96bd15775866
+      eave: 8.6
+      total: 14.5
+    anchor:
+      lon: -80.8363202
+      lat: 38.93242223
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000c1841b3a873554c05c8d9191587743409dc2a5be873554c0d9243fe257774340f1506fa1863554c0ce6850d955774340e6c52ef6833554c0b4a4486359774340e0d4acd8843554c05496d7005b774340270e4526853554c06649809a5a7743403f085cb2853554c024ca83995b774340b594e299863554c05be37d665a774340204839f3863554c025123b095b77434091cfd0e4873554c00e32c9c859774340c1841b3a873554c05c8d919158774340
+      bbox:
+      - -80.8364193
+      - 38.9323074
+      - -80.8361793
+      - 38.9324829
     metadata:
       nrhp:
         ref: '98001480'
@@ -1235,24 +1327,23 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001480
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: 5460843d-0cbc-4a0d-a9d0-09b4b3a81ee6
-          version: 2
-          score: 90.0
-          distM: 0.0
-          areaM2: 793.7
-          height: 5.816945552825928
-          name: First Baptist Church of Glenville
+          gers: 981cb929-b78f-48ff-8398-96bd15775866
+          version: 1
+          score: 45.9
+          distM: 19.1
+          areaM2: 214.7
+          height: null
+          name: Whiting House
           sources: &id010
           - OpenStreetMap
-          - Microsoft ML Buildings
           evidence: &id011
-          - point-in-footprint
-          - dist 0.0m
+          - dist 19.1m
+          - name-sim 1.00 'Whiting House'
           centroid: &id012
-          - -80.8365928
-          - 38.9325931
+          - -80.8363086
+          - 38.9324017
         topCandidates:
         - gers: 5460843d-0cbc-4a0d-a9d0-09b4b3a81ee6
           version: 2
@@ -1261,9 +1352,15 @@ models:
           areaM2: 793.7
           height: 5.816945552825928
           name: First Baptist Church of Glenville
-          sources: *id010
-          evidence: *id011
-          centroid: *id012
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -80.8365928
+          - 38.9325931
         - gers: 981cb929-b78f-48ff-8398-96bd15775866
           version: 1
           score: 45.9
@@ -1271,14 +1368,9 @@ models:
           areaM2: 214.7
           height: null
           name: Whiting House
-          sources:
-          - OpenStreetMap
-          evidence:
-          - dist 19.1m
-          - name-sim 1.00 'Whiting House'
-          centroid:
-          - -80.8363086
-          - 38.9324017
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: a45ea2b1-dc95-4c3a-8ba8-d39c7fb4099a
           version: 1
           score: 17.4
@@ -1322,4 +1414,20 @@ models:
           centroid:
           - -80.8340754
           - 38.9365006
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Model extensions still slightly exceed the reassigned footprint outline, and the pale tower drum
+          reads plainer than the documented shingled tower.
+        judgeRounds: 3

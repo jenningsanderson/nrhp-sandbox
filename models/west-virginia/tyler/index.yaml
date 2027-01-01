@@ -12,44 +12,55 @@ boundsEnvelopePlus1km:
 - 39.575263
 counts:
   entries: 10
-  finished: 0
+  finished: 2
   held: 0
-  queued: 2
+  queued: 0
   unmatched: 8
-  publishableRefs: 0
+  publishableRefs: 2
 models:
-  b7d01853-2572-4bed-a0d9-a233c4d8d275:
-    gersId: b7d01853-2572-4bed-a0d9-a233c4d8d275
+  ff53db59-703a-4702-ae06-b6cfbb6a735b:
+    gersId: ff53db59-703a-4702-ae06-b6cfbb6a735b
     nrhpRefs:
     - '72001292'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tyler
     countySlug: tyler
     alsoInCounties: []
     overture:
-    - gersId: b7d01853-2572-4bed-a0d9-a233c4d8d275
-      version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    - gersId: ff53db59-703a-4702-ae06-b6cfbb6a735b
+      version: 2
+    footprintProblem: assumptive
+    modelFile: 72001292/candidate.gltf
+    modelPath: models/west-virginia/tyler/72001292/candidate.gltf
+    bytes: 304047
+    sha256: 6fc1e5ae4b96b062372360fd239979b98b9b60614902a1f6c69ef6bdb908e3fa
     web:
     - ref: '72001292'
       name: Sistersville City Hall
       city: Sistersville
       county: Tyler
       address: City Sq., Main and Diamond Sts.
-      lon: -80.99680260199995
-      lat: 39.56490286500008
-      gers: b7d01853-2572-4bed-a0d9-a233c4d8d275
-      eave: null
-      total: null
-    anchor: null
+      lon: -80.99640530416667
+      lat: 39.56477840833333
+      gers: ff53db59-703a-4702-ae06-b6cfbb6a735b
+      eave: 7.6
+      total: 10.2
+    anchor:
+      lon: -80.99640530416667
+      lat: 39.56477840833333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000019000000890ad5cdc53f54c08dbe38a748c843408392b87dc53f54c03ada82ef47c8434077d09101c53f54c02e5adb6f48c8434054b59377c43f54c02efeb62748c8434048217f1fc43f54c058d9887148c84340a8cd93c6c33f54c0ab3308bd48c843408a6fcdc2c33f54c06f8be88d49c843402baf4b43c33f54c0630b410e4ac843408425c396c33f54c003e962d34ac8434049522d7dc33f54c02d7c7dad4bc84340251d8aa7c33f54c0bbc09b244cc84340ba217cdec33f54c0b573f5be4cc843400dd81f72c43f54c09d5f39e74cc84340d18ec0c4c43f54c05b84189e4dc84340a1945a39c53f54c0bb021b214dc843400055dcb8c53f54c0203e552a4dc843406503441cc63f54c014aa40d24cc8434083bd2e68c63f54c0fd0b4e8e4cc84340a0490790c63f54c0a4f496bc4bc843407c879114c73f54c0a43c4e2c4bc8434000975bb5c63f54c00a641b5d4ac8434065d295bec63f54c0c389439149c843401d82f45ec63f54c05835adb948c843406b083312c63f54c0f3f972b048c84340890ad5cdc53f54c08dbe38a748c84340
+      bbox:
+      - -80.9965259
+      - 39.5646953
+      - -80.9962929
+      - 39.5648687
     metadata:
       nrhp:
         ref: '72001292'
@@ -73,23 +84,24 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/72001292
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: b7d01853-2572-4bed-a0d9-a233c4d8d275
-          version: 4
-          score: 90.0
-          distM: 0.0
-          areaM2: 89.6
-          height: 2.456674575805664
-          name: null
+          gers: ff53db59-703a-4702-ae06-b6cfbb6a735b
+          version: 2
+          score: 47.1
+          distM: 32.9
+          areaM2: 247.1
+          height: 5.421941757202148
+          name: Sistersville City Hall
           sources: &id001
+          - OpenStreetMap
           - Microsoft ML Buildings
           evidence: &id002
-          - point-in-footprint
-          - dist 0.0m
+          - name-sim 1.00 'Sistersville City Hall'
+          - house-number in building name
           centroid: &id003
-          - -80.9968131
-          - 39.5649236
+          - -80.9964065
+          - 39.5647803
         topCandidates:
         - gers: b7d01853-2572-4bed-a0d9-a233c4d8d275
           version: 4
@@ -98,9 +110,14 @@ models:
           areaM2: 89.6
           height: 2.456674575805664
           name: null
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -80.9968131
+          - 39.5649236
         - gers: ff53db59-703a-4702-ae06-b6cfbb6a735b
           version: 2
           score: 47.1
@@ -108,15 +125,9 @@ models:
           areaM2: 247.1
           height: 5.421941757202148
           name: Sistersville City Hall
-          sources:
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence:
-          - name-sim 1.00 'Sistersville City Hall'
-          - house-number in building name
-          centroid:
-          - -80.9964065
-          - 39.5647803
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
         - gers: 2b97b8a9-29b2-4b27-b675-00c112f067fb
           version: 4
           score: 31.4
@@ -160,7 +171,22 @@ models:
           centroid:
           - -80.9945722
           - 39.5646348
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Text-only evidence and the assumptive exact-name footprint reassignment remain unconfirmed.
+        judgeRounds: 2
   unmatched-72001293:
     gersId: null
     nrhpRefs:
@@ -289,10 +315,10 @@ models:
     gersId: 34f1bac3-916f-4046-be06-7077880a506a
     nrhpRefs:
     - '73001924'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tyler
     countySlug: tyler
@@ -300,23 +326,34 @@ models:
     overture:
     - gersId: 34f1bac3-916f-4046-be06-7077880a506a
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: assumptive
+    modelFile: 73001924/candidate.gltf
+    modelPath: models/west-virginia/tyler/73001924/candidate.gltf
+    bytes: 316683
+    sha256: e614953f1ca5bf0204c758c978faac445cc0bd0fde762e999fe07837eb62f749
     web:
     - ref: '73001924'
       name: Durham, E. A., House
       city: Sistersville
       county: Tyler
       address: 110 Chelsea St.
-      lon: -81.00041182299998
-      lat: 39.55174739600005
+      lon: -81.0004007
+      lat: 39.55167326666667
       gers: 34f1bac3-916f-4046-be06-7077880a506a
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.8
+      total: 10.4
+    anchor:
+      lon: -81.0004007
+      lat: 39.55167326666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000b4d3c55c084054c02d95b7239cc6434008c14fc1064054c00b3bd6d699c64340216816b2044054c0c1c41f459dc64340f1982611064054c06d4ac33a9fc643401ad01ca3064054c0d3437e479ec64340f7b182df064054c04a18bc9e9ec64340b4d3c55c084054c02d95b7239cc64340
+      bbox:
+      - -81.0005104
+      - 39.5515698
+      - -81.0002866
+      - 39.5517343
     metadata:
       nrhp:
         ref: '73001924'
@@ -340,7 +377,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001924
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 34f1bac3-916f-4046-be06-7077880a506a
           version: 4
@@ -420,7 +457,23 @@ models:
           centroid:
           - -81.0031096
           - 39.5479372
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Low-margin provisional footprint match with rectangular wings, plus inferred rear/side window
+          rhythm, remains the weakest link.
+        judgeRounds: 3
   unmatched-75001899:
     gersId: null
     nrhpRefs:

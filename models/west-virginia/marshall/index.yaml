@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.999271
 counts:
   entries: 12
-  finished: 0
+  finished: 1
   held: 0
-  queued: 1
+  queued: 0
   unmatched: 11
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-02001521:
     gersId: null
@@ -518,10 +518,10 @@ models:
     gersId: 6fa89685-956a-4d40-9bce-9a6e479ec30e
     nrhpRefs:
     - '86003678'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Marshall
     countySlug: marshall
@@ -529,23 +529,34 @@ models:
     overture:
     - gersId: 6fa89685-956a-4d40-9bce-9a6e479ec30e
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 86003678/candidate.gltf
+    modelPath: models/west-virginia/marshall/86003678/candidate.gltf
+    bytes: 236625
+    sha256: f579c1480ff28b7fff95abb88cee04e9ad9cd95b42e0693df299750078544930
     web:
     - ref: '86003678'
       name: Ferrell-Holt House
       city: Moundsville
       county: Marshall
       address: 609 Jefferson Ave.
-      lon: -80.74753429699996
-      lat: 39.91900582100004
+      lon: -80.74755676
+      lat: 39.91899146
       gers: 6fa89685-956a-4d40-9bce-9a6e479ec30e
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.0
+    anchor:
+      lon: -80.74755676
+      lat: 39.91899146
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000600000021787c7bd72f54c02ad9fb9ea2f543401a259ea2d92f54c024a6fa84a2f5434002ccc694d92f54c055c03dcf9ff543406f2f698cd62f54c055ee4ff39ff543408688409ad62f54c024d40ca9a2f5434021787c7bd72f54c02ad9fb9ea2f54340
+      bbox:
+      - -80.7476584
+      - 39.9189395
+      - -80.74747
+      - 39.9190265
     metadata:
       nrhp:
         ref: '86003678'
@@ -569,7 +580,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003678
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 6fa89685-956a-4d40-9bce-9a6e479ec30e
           version: 1
@@ -656,7 +667,23 @@ models:
           centroid:
           - -80.7456845
           - 39.9189555
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Segmental window heads and door hood/sidelights are simplified to plain arches, though massing
+          and bay rhythm are sound.
+        judgeRounds: 1
   unmatched-92001485:
     gersId: null
     nrhpRefs:

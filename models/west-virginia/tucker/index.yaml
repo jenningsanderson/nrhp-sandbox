@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.173622
 counts:
   entries: 10
-  finished: 0
-  held: 0
-  queued: 6
+  finished: 5
+  held: 1
+  queued: 0
   unmatched: 4
-  publishableRefs: 0
+  publishableRefs: 5
 models:
   unmatched-01001333:
     gersId: null
@@ -146,10 +146,10 @@ models:
     gersId: 59f192b7-ce19-4b82-a99a-d605c5342a4d
     nrhpRefs:
     - 09001195
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tucker
     countySlug: tucker
@@ -157,23 +157,34 @@ models:
     overture:
     - gersId: 59f192b7-ce19-4b82-a99a-d605c5342a4d
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 09001195/candidate.gltf
+    modelPath: models/west-virginia/tucker/09001195/candidate.gltf
+    bytes: 170110
+    sha256: 7714770b298f67b7c4d30c5fce5d08579b40a0891dc5c6f438240d389c6f5629
     web:
     - ref: 09001195
       name: Meyer, Herman August, House
       city: Davis
       county: Tucker
       address: 287 Thomas Ave.
-      lon: -79.46295706599994
-      lat: 39.12983598200003
+      lon: -79.46296431666667
+      lat: 39.129809533333336
       gers: 59f192b7-ce19-4b82-a99a-d605c5342a4d
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 11.0
+    anchor:
+      lon: -79.46296431666667
+      lat: 39.129809533333336
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000d19332a9a1dd53c05d8f1daf9b90434049884dbf9fdd53c0e0f76f5e9c9043400d840948a0dd53c0132dd4f59f904340dd274701a2dd53c0c67b1f589f9043404e113baea1dd53c0d3d3ec269d9043403c1977dea1dd53c09e1c4f159d904340d19332a9a1dd53c05d8f1daf9b904340
+      bbox:
+      - -79.463013
+      - 39.1297511
+      - -79.4628752
+      - 39.1298816
     metadata:
       nrhp:
         ref: 09001195
@@ -197,7 +208,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001195
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 59f192b7-ce19-4b82-a99a-d605c5342a4d
           version: 2
@@ -284,15 +295,30 @@ models:
           centroid:
           - -79.4627526
           - 39.1300644
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Missing French-window/shutter and molded-surround detail keeps the Italianate front generic.
+        judgeRounds: 2
   635873f2-161c-4de3-aa70-4816215347d5:
     gersId: 635873f2-161c-4de3-aa70-4816215347d5
     nrhpRefs:
     - '100005315'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tucker
     countySlug: tucker
@@ -300,23 +326,34 @@ models:
     overture:
     - gersId: 635873f2-161c-4de3-aa70-4816215347d5
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: assumptive
+    modelFile: 100005315/candidate.gltf
+    modelPath: models/west-virginia/tucker/100005315/candidate.gltf
+    bytes: 507167
+    sha256: 18c53f6b7a575fd435e99b8dd7dd65ab4888a5b17f342e7c1a3361c2a2077dd0
     web:
     - ref: '100005315'
       name: National Bank of Davis
       city: Davis
       county: Tucker
       address: 417 William Ave.
-      lon: -79.46488492877744
-      lat: 39.128674784929274
+      lon: -79.46508956
+      lat: 39.12859181
       gers: 635873f2-161c-4de3-aa70-4816215347d5
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.2
+      total: 13.4
+    anchor:
+      lon: -79.46508956
+      lat: 39.12859181
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000f6e34059c2dd53c018c627ae74904340d8b38c79c2dd53c0e222f77475904340a344a6d7c1dd53c07c43e1b375904340430bbf8ac2dd53c080da03087a9043408a100d41c4dd53c0e62fe35c7990434082ffad64c7dd53c00a0cfe2378904340ee146179c6dd53c0e961687572904340c556d0b4c4dd53c0018a912573904340d7aab8ccc4dd53c0e9ff0bba73904340c6b82c70c3dd53c0183cf14174904340f6e34059c2dd53c018c627ae74904340
+      bbox:
+      - -79.465295
+      - 39.128493
+      - -79.4649562
+      - 39.1287241
     metadata:
       nrhp:
         ref: '100005315'
@@ -340,7 +377,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100005315
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 635873f2-161c-4de3-aa70-4816215347d5
           version: 2
@@ -426,7 +463,23 @@ models:
           centroid:
           - -79.4641837
           - 39.1280192
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Substitute-only evidence with no photo reviewed, plus 24 m modelled width against the 26.4 m footprint
+          frame, keeps the geometry partly assumptive.
+        judgeRounds: 3
   unmatched-10000579:
     gersId: null
     nrhpRefs:
@@ -556,10 +609,10 @@ models:
     gersId: d54c3d75-7292-44ae-a1fb-3ed102ccbf35
     nrhpRefs:
     - '100007612'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tucker
     countySlug: tucker
@@ -567,23 +620,34 @@ models:
     overture:
     - gersId: d54c3d75-7292-44ae-a1fb-3ed102ccbf35
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100007612/candidate.gltf
+    modelPath: models/west-virginia/tucker/100007612/candidate.gltf
+    bytes: 374566
+    sha256: c6742849982e22c65a45631a7f8e8cc5b4ece2aeccb7fdf25a4115266c21e937
     web:
     - ref: '100007612'
       name: Buxton and Landstreet Company Store
       city: Thomas
       county: Tucker
       address: 571 Douglas Rd.
-      lon: -79.50690416099997
-      lat: 39.14213296300005
+      lon: -79.50695354999999
+      lat: 39.14210955
       gers: d54c3d75-7292-44ae-a1fb-3ed102ccbf35
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 9.3
+    anchor:
+      lon: -79.50695354999999
+      lat: 39.14210955
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000036e275b6ee053c03046240a2d9243400f8f0e596ee053c056ef703b34924340a67d737f75e053c0d36c7940349243409a5c8c8175e053c0adc32c0f2d924340036e275b6ee053c03046240a2d924340
+      bbox:
+      - -79.507172
+      - 39.1419995
+      - -79.5067351
+      - 39.1422196
     metadata:
       nrhp:
         ref: '100007612'
@@ -607,7 +671,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007612
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d54c3d75-7292-44ae-a1fb-3ed102ccbf35
           version: 2
@@ -692,7 +756,23 @@ models:
           centroid:
           - -79.5033541
           - 39.1390007
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Upper front arch count and storefront glazing do not quite match the substitute photo, and the
+          panelized flat roof shows gap artefacts.
+        judgeRounds: 1
   unmatched-11000733:
     gersId: null
     nrhpRefs:
@@ -823,10 +903,10 @@ models:
     gersId: 1d74504f-19dc-4f03-abcd-0bdc6137e268
     nrhpRefs:
     - '79002602'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tucker
     countySlug: tucker
@@ -834,23 +914,34 @@ models:
     overture:
     - gersId: 1d74504f-19dc-4f03-abcd-0bdc6137e268
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 79002602/candidate.gltf
+    modelPath: models/west-virginia/tucker/79002602/candidate.gltf
+    bytes: 298008
+    sha256: 8b2672ae3d3eea1c426d6120022ce6f697369bebc685fb50bbcbb773526fe741
     web:
     - ref: '79002602'
       name: Cottrill Opera House
       city: Thomas
       county: Tucker
       address: East Ave.
-      lon: -79.49775132999997
-      lat: 39.15049615800007
+      lon: -79.49777036
+      lat: 39.15047382
       gers: 1d74504f-19dc-4f03-abcd-0bdc6137e268
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.2
+      total: 15.0
+    anchor:
+      lon: -79.49777036
+      lat: 39.15047382
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000a1134207dddf53c08fb0034246934340e7d37487dedf53c0f02609d341934340fc500e0bdadf53c0b1b9b42b3e934340b590db8ad8df53c04f43af9a42934340969c6e34dbdf53c030ae02c644934340a1134207dddf53c08fb0034246934340
+      bbox:
+      - -79.4979571
+      - 39.1503348
+      - -79.4975917
+      - 39.1505816
     metadata:
       nrhp:
         ref: '79002602'
@@ -874,7 +965,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002602
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 1d74504f-19dc-4f03-abcd-0bdc6137e268
           version: 1
@@ -958,39 +1049,66 @@ models:
           centroid:
           - -79.4977061
           - 39.1506751
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Plain circular end-bay discs and unverified dark name-panel colour are the remaining detail gaps.
+        judgeRounds: 2
   c2ad8cdf-a264-4971-9aba-fe2fbf791377:
     gersId: c2ad8cdf-a264-4971-9aba-fe2fbf791377
     nrhpRefs:
     - '84003680'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84003680'
     county: Tucker
     countySlug: tucker
     alsoInCounties: []
     overture:
     - gersId: c2ad8cdf-a264-4971-9aba-fe2fbf791377
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 84003680/candidate.gltf
+    modelPath: models/west-virginia/tucker/84003680/candidate.gltf
+    bytes: 420406
+    sha256: 7f607c8b4c2999d5321aa36491a65287281514182c1b0c8163bea9376cb7ad39
     web:
     - ref: '84003680'
       name: Tucker County Courthouse and Jail
       city: Parsons
       county: Tucker
       address: 1st and Walnut Sts.
-      lon: -79.68059679299995
-      lat: 39.09691696800007
+      lon: -79.68067268
+      lat: 39.09679058
       gers: c2ad8cdf-a264-4971-9aba-fe2fbf791377
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.6
+      total: 19.5
+    anchor:
+      lon: -79.68067268
+      lat: 39.09679058
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000007b325aa28eeb53c0425c397b678c43400aeaa5738feb53c0acaa97df698c4340eb515d6592eb53c072e0d572678c4340f716201b92eb53c0dd0c9299668c4340557545df93eb53c0bac61d25658c434045a0fa0791eb53c0122b48d85c8c4340d535a49b8eeb53c023ec25d75e8c43404c80ab868eeb53c03543aa285e8c4340949169238deb53c088b1964c5f8c4340ecd0faa58feb53c0018750a5668c43407b325aa28eeb53c0425c397b678c4340
+      bbox:
+      - -79.6809004
+      - 39.0965834
+      - -79.6804894
+      - 39.096981
     metadata:
       nrhp:
         ref: '84003680'
@@ -1014,7 +1132,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003680
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: c2ad8cdf-a264-4971-9aba-fe2fbf791377
           version: 1
@@ -1099,15 +1217,31 @@ models:
           centroid:
           - -79.6805153
           - 39.0973231
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The merged courthouse-plus-jail-plus-grounds polygon is not traced by the two modelled volumes,
+          so footprint fit honestly stays below 3.
+        judgeRounds: 2
   cec47d82-ebcf-414d-85e2-17baae9066d3:
     gersId: cec47d82-ebcf-414d-85e2-17baae9066d3
     nrhpRefs:
     - '96000444'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Tucker
     countySlug: tucker
@@ -1115,23 +1249,34 @@ models:
     overture:
     - gersId: cec47d82-ebcf-414d-85e2-17baae9066d3
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 96000444/candidate.gltf
+    modelPath: models/west-virginia/tucker/96000444/candidate.gltf
+    bytes: 327084
+    sha256: 0a416a1d8e610f776b2dc07796df3d692adac73f313f8f6add48c6bb00f950f4
     web:
     - ref: '96000444'
       name: Western Maryland Depot
       city: Parsons
       county: Tucker
       address: 166 1/2 Main St.
-      lon: -79.68038855699996
-      lat: 39.095680137000045
+      lon: -79.680380825
+      lat: 39.09568315
       gers: cec47d82-ebcf-414d-85e2-17baae9066d3
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.9
+      total: 6.4
+    anchor:
+      lon: -79.680380825
+      lat: 39.09568315
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c46059c48beb53c05b33e83a438c4340826b932f8deb53c01d00169e3c8c4340cb68e4f38aeb53c0e2d3f7753b8c434043fe3e8889eb53c02007ca12428c4340c46059c48beb53c05b33e83a438c4340
+      bbox:
+      - -79.6804923
+      - 39.0955646
+      - -79.6802693
+      - 39.0958017
     metadata:
       nrhp:
         ref: '96000444'
@@ -1155,7 +1300,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/96000444
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: cec47d82-ebcf-414d-85e2-17baae9066d3
           version: 2
@@ -1239,7 +1384,23 @@ models:
           centroid:
           - -79.6822827
           - 39.0920027
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Footprint length underfill and unread batten-seam/Stick trim remain, though the platform width
+          is now modelled.
+        judgeRounds: 2
   unmatched-98001072:
     gersId: null
     nrhpRefs:

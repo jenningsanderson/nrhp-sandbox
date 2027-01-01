@@ -12,44 +12,56 @@ boundsEnvelopePlus1km:
 - 38.344743
 counts:
   entries: 13
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 3
+  held: 1
+  queued: 0
   unmatched: 9
-  publishableRefs: 0
+  publishableRefs: 3
 models:
   4f512671-5486-4ebc-8e0f-e18083c3f9af:
     gersId: 4f512671-5486-4ebc-8e0f-e18083c3f9af
     nrhpRefs:
     - '00001314'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '00001314'
     county: Nicholas
     countySlug: nicholas
     alsoInCounties: []
     overture:
     - gersId: 4f512671-5486-4ebc-8e0f-e18083c3f9af
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 00001314/candidate.gltf
+    modelPath: models/west-virginia/nicholas/00001314/candidate.gltf
+    bytes: 413292
+    sha256: e0e97ff52919e5a791d2585bcd41f1b995c3c617c7b7fed574a92f407f924adf
     web:
     - ref: '00001314'
       name: Nicholas County Bank
       city: Summerville
       county: Nicholas
       address: 800 Main St.
-      lon: -80.85063842899996
-      lat: 38.28091564600004
+      lon: -80.850656275
+      lat: 38.280966649999996
       gers: 4f512671-5486-4ebc-8e0f-e18083c3f9af
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.2
+      total: 9.2
+    anchor:
+      lon: -80.850656275
+      lat: 38.280966649999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000031ccae20723654c0242fc61bf4234340a9d7d248703654c0dc3a4904f42343407925242d703654c021d56652f9234340cc796b05723654c069c9e369f923434031ccae20723654c0242fc61bf4234340
+      bbox:
+      - -80.8507158
+      - 38.2808843
+      - -80.8505967
+      - 38.281049
     metadata:
       nrhp:
         ref: '00001314'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001314
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 4f512671-5486-4ebc-8e0f-e18083c3f9af
           version: 4
@@ -161,7 +173,22 @@ models:
           centroid:
           - -80.8546448
           - 38.2815773
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Documented-width plan exceeds the partial footprint trace, which remains about 20% too narrow.
+        judgeRounds: 2
   unmatched-01000773:
     gersId: null
     nrhpRefs:
@@ -472,10 +499,10 @@ models:
     gersId: 325842ea-bcf1-4aa2-9be5-12b12699edd4
     nrhpRefs:
     - '02001053'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Nicholas
     countySlug: nicholas
@@ -483,23 +510,34 @@ models:
     overture:
     - gersId: 325842ea-bcf1-4aa2-9be5-12b12699edd4
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 02001053/candidate.gltf
+    modelPath: models/west-virginia/nicholas/02001053/candidate.gltf
+    bytes: 168666
+    sha256: 33b8fd717478d499db96430854ea45c31d9361cf638f118b59c9bed9c9c9d37e
     web:
     - ref: '02001053'
       name: Brown, Dr. Flavius, House
       city: Summersville
       county: Nicholas
       address: Old Wilderness Rd.
-      lon: -80.84991439199996
-      lat: 38.277138550000075
+      lon: -80.8499047125
+      lat: 38.277193600000004
       gers: 325842ea-bcf1-4aa2-9be5-12b12699edd4
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -80.8499047125
+      lat: 38.277193600000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000014b35e0c653654c0aab5d5517a23434085ca64dd643654c06984c83379234340682dbb16633654c0bc687eeb79234340b5de6fb4633654c043ca4faa7d23434096ed9e97653654c0cc6bdbe67c234340140f8354653654c07f78a74c7b234340676902a0653654c0fdc79d2d7b234340f6dece74653654c0038b0d277a23434014b35e0c653654c0aab5d5517a234340
+      bbox:
+      - -80.8499527
+      - 38.2771363
+      - -80.8497979
+      - 38.2772725
     metadata:
       nrhp:
         ref: '02001053'
@@ -523,7 +561,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001053
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 325842ea-bcf1-4aa2-9be5-12b12699edd4
           version: 2
@@ -605,7 +643,22 @@ models:
           centroid:
           - -80.8478163
           - 38.2733852
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Centre second-floor window behind the portico breaks the documented six-window west facade.
+        judgeRounds: 1
   unmatched-74002018:
     gersId: null
     nrhpRefs:
@@ -667,10 +720,10 @@ models:
     gersId: bef1986e-87c1-4c61-806e-6ea6275f5c51
     nrhpRefs:
     - '89000185'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Nicholas
     countySlug: nicholas
@@ -678,23 +731,34 @@ models:
     overture:
     - gersId: bef1986e-87c1-4c61-806e-6ea6275f5c51
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: assumptive
+    modelFile: 89000185/candidate.gltf
+    modelPath: models/west-virginia/nicholas/89000185/candidate.gltf
+    bytes: 685525
+    sha256: f5bfab88cc8fc70319d7a47c525ce1133fe2c8a32f6eb7bcea5b35425ab85072
     web:
     - ref: '89000185'
       name: Nicholas County High School
       city: Summerville
       county: Nicholas
       address: Main St.
-      lon: -80.85736130599997
-      lat: 38.28095994300003
+      lon: -80.857671425
+      lat: 38.2808673375
       gers: bef1986e-87c1-4c61-806e-6ea6275f5c51
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.4
+      total: 11.6
+    anchor:
+      lon: -80.857671425
+      lat: 38.2808673375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000cd34ab88e43654c0b23f9afbf5234340604436ebe73654c0dd54ee4ff32343401fa0fb72e63654c0c11fd9b7ee2343408cd58b46e33654c0859f9339f1234340ebc9575de23654c04b4b9b60ee234340c9fc48b6df3654c038c0cc77f0234340df77c201e33654c0f11c80c3fa2343400200b672e53654c0aad216d7f8234340cd34ab88e43654c0b23f9afbf5234340
+      bbox:
+      - -80.8579052
+      - 38.2807122
+      - -80.8574043
+      - 38.2810902
     metadata:
       nrhp:
         ref: '89000185'
@@ -718,7 +782,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000185
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: bef1986e-87c1-4c61-806e-6ea6275f5c51
           version: 2
@@ -807,7 +871,23 @@ models:
           centroid:
           - -80.8591241
           - 38.2814471
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: From above, the inset flat decks with grey triangular patches and battlement-like parapet rim
+          still read heavier than the plain deep cornice/parapet in the photo.
+        judgeRounds: 4
   unmatched-91001014:
     gersId: null
     nrhpRefs:
@@ -1302,10 +1382,10 @@ models:
     gersId: b0435059-ecd0-42d3-8eb0-38b65c3663f9
     nrhpRefs:
     - '99001403'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Nicholas
     countySlug: nicholas
@@ -1313,23 +1393,34 @@ models:
     overture:
     - gersId: b0435059-ecd0-42d3-8eb0-38b65c3663f9
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 99001403/candidate.gltf
+    modelPath: models/west-virginia/nicholas/99001403/candidate.gltf
+    bytes: 125191
+    sha256: 975ffb89b61db03e2345bef786698abd2c3e486cb169939219d0c2b21d2271c4
     web:
     - ref: '99001403'
       name: Hamilton, Martin, House
       city: Summersville
       county: Nicholas
       address: WV 39
-      lon: -80.86009310599997
-      lat: 38.287407029000065
+      lon: -80.86001258
+      lat: 38.2873648
       gers: b0435059-ecd0-42d3-8eb0-38b65c3663f9
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.3
+      total: 5.6
+    anchor:
+      lon: -80.86001258
+      lat: 38.2873648
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000193a7650093754c06a7528f9c7244340d25f9e84083754c0b79ca62ac8244340c683d2bc083754c07bc03c64ca244340b9cc446c0b3754c0341477bcc924434018d57d5b0b3754c016e75e16c924434071d52b1b0c3754c087fe64e7c82443401288d7f50b3754c0bebb3a6cc7244340b92b05ee0a3754c0825bd2acc7244340837467dc0a3754c017354ef9c6244340d861f140093754c0db02f85dc7244340193a7650093754c06a7528f9c7244340
+      bbox:
+      - -80.8601139
+      - 38.2873222
+      - -80.8598949
+      - 38.2874265
     metadata:
       nrhp:
         ref: '99001403'
@@ -1353,7 +1444,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001403
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: b0435059-ecd0-42d3-8eb0-38b65c3663f9
           version: 2
@@ -1436,4 +1527,20 @@ models:
           centroid:
           - -80.8623185
           - 38.2833947
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: 'Rear elevation: documented rear off-centre gable and recessed porch are absent, leaving a plain
+          back wall.'
+        judgeRounds: 1

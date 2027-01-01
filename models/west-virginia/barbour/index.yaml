@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 39.211337
 counts:
   entries: 13
-  finished: 0
-  held: 0
-  queued: 5
+  finished: 4
+  held: 1
+  queued: 0
   unmatched: 8
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   a029325c-271e-4474-8eee-7c53ca0655c5:
     gersId: a029325c-271e-4474-8eee-7c53ca0655c5
     nrhpRefs:
     - 05001348
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Barbour
     countySlug: barbour
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: a029325c-271e-4474-8eee-7c53ca0655c5
       version: 3
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 05001348/candidate.gltf
+    modelPath: models/west-virginia/barbour/05001348/candidate.gltf
+    bytes: 353044
+    sha256: b590e5039e2ba1db9766fe61b023715a3b88a0982ea761efddb845108cf40969
     web:
     - ref: 05001348
       name: Wilmoth, Bernard E., House
       city: Belington
       county: Barbour
       address: 303 Dayton Blvd.
-      lon: -79.93841126799998
-      lat: 39.02924127800003
+      lon: -79.93842988333333
+      lat: 39.0292117
       gers: a029325c-271e-4474-8eee-7c53ca0655c5
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 11.0
+    anchor:
+      lon: -79.93842988333333
+      lat: 39.0292117
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000fd38509610fc53c0edf4de73bb834340755b7dd00efc53c0e8c1dd59bb834340cf5ec7c90efc53c082f63471bc83434028efe3680efc53c070b9556bbc83434034f9c1540efc53c039526cbbbf83434098e60c7b10fc53c050c24cdbbf834340fd38509610fc53c0edf4de73bb834340
+      bbox:
+      - -79.9385124
+      - 39.029155
+      - -79.9383747
+      - 39.0292925
     metadata:
       nrhp:
         ref: 05001348
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001348
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: a029325c-271e-4474-8eee-7c53ca0655c5
           version: 3
@@ -159,39 +170,68 @@ models:
           centroid:
           - -79.9384809
           - 39.0296685
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Palladian dormer glazing and patterned-shingle cheeks remain coarse compared with the photographed
+          dominant front dormer.
+        judgeRounds: 3
   50414702-b6bb-4d2e-8ec4-4afc1d836336:
     gersId: 50414702-b6bb-4d2e-8ec4-4afc1d836336
     nrhpRefs:
     - '100003667'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100003667'
     county: Barbour
     countySlug: barbour
     alsoInCounties: []
     overture:
     - gersId: 50414702-b6bb-4d2e-8ec4-4afc1d836336
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 100003667/candidate.gltf
+    modelPath: models/west-virginia/barbour/100003667/candidate.gltf
+    bytes: 626063
+    sha256: 6c0481156854bec962fcb55f3472f4b2d6d5a90f8a30c26a59a76bceaf80c228
     web:
     - ref: '100003667'
       name: Golden Rule, The
       city: Belington
       county: Barbour
       address: 122 Crim Avenue
-      lon: -79.93679041599995
-      lat: 39.023587760000055
+      lon: -79.936799437
+      lat: 39.023582962
       gers: 50414702-b6bb-4d2e-8ec4-4afc1d836336
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.8
+      total: 12.6
+    anchor:
+      lon: -79.936799437
+      lat: 39.023582962
+      method: pole-of-inaccessibility inside modelled main block (stage-5 deviation; ring vertex-mean fell outside merged
+        polygon)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000be7dc27ef4fb53c0ff0d3565028343407f839b31f1fb53c059bb92890083434008e00b38f0fb53c0695c93c9048343402828452bf7fb53c02bd615d808834340b11fbd3cf8fb53c0f2875572048343406b65c22ff5fb53c0056f48a3028343400b15d2d0f5fb53c059bb928900834340156f641ef9fb53c0d560753f02834340c8725cd7f9fb53c0607e0283ff824340d0b46911f6fb53c0b4ca4c69fd824340be7dc27ef4fb53c0ff0d356502834340
+      bbox:
+      - -79.9371241
+      - 39.0233585
+      - -79.9365368
+      - 39.0237074
     metadata:
       nrhp:
         ref: '100003667'
@@ -215,7 +255,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100003667
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 50414702-b6bb-4d2e-8ec4-4afc1d836336
           version: 2
@@ -301,7 +341,23 @@ models:
           centroid:
           - -79.9375068
           - 39.0197929
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The rebuilt painted-sign band is barely legible in the render and the merged trace still exceeds
+          the modelled main block plus addition.
+        judgeRounds: 3
   unmatched-100009138:
     gersId: null
     nrhpRefs:
@@ -428,10 +484,10 @@ models:
     gersId: c2af8cb1-4a90-49fe-a08b-94af5d0596a8
     nrhpRefs:
     - '100012522'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Barbour
     countySlug: barbour
@@ -439,23 +495,34 @@ models:
     overture:
     - gersId: c2af8cb1-4a90-49fe-a08b-94af5d0596a8
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100012522/candidate.gltf
+    modelPath: models/west-virginia/barbour/100012522/candidate.gltf
+    bytes: 609663
+    sha256: fbfab38e5b19d3af8c95d369999d6ff43d1433f01493a673cf5ea6177efe5901
     web:
     - ref: '100012522'
       name: Citizens National Bank of Belington
       city: Belington
       county: Barbour
       address: 5 Crim Avenue
-      lon: -79.93568265321892
-      lat: 39.02534260279317
+      lon: -79.935692375
+      lat: 39.025335975
       gers: c2af8cb1-4a90-49fe-a08b-94af5d0596a8
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.4
+      total: 12.2
+    anchor:
+      lon: -79.935692375
+      lat: 39.025335975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b0f6c143e2fb53c04f8b660a42834340623c39f9e3fb53c0d068064c3b83434074965984e2fb53c0c41ca9633a83434051f4c0c7e0fb53c032022a1c41834340b0f6c143e2fb53c04f8b660a42834340
+      bbox:
+      - -79.9357894
+      - 39.0252194
+      - -79.9355945
+      - 39.0254529
     metadata:
       nrhp:
         ref: '100012522'
@@ -479,7 +546,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012522
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: c2af8cb1-4a90-49fe-a08b-94af5d0596a8
           version: 1
@@ -565,7 +632,23 @@ models:
           centroid:
           - -79.9356099
           - 39.0256183
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Storefront glazing and rusticated arch detail are still token dark slabs/notched arches rather
+          than the photographed Romanesque stonework.
+        judgeRounds: 2
   unmatched-72001284:
     gersId: null
     nrhpRefs:
@@ -696,10 +779,10 @@ models:
     gersId: 68471ba1-79e4-4883-81c5-c65f9be20b6b
     nrhpRefs:
     - '80004014'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Barbour
     countySlug: barbour
@@ -707,23 +790,34 @@ models:
     overture:
     - gersId: 68471ba1-79e4-4883-81c5-c65f9be20b6b
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 80004014/candidate.gltf
+    modelPath: models/west-virginia/barbour/80004014/candidate.gltf
+    bytes: 658155
+    sha256: 6d9f0364540a8aa837b35b6e1f1731d7b2c4d4656ebe14de6347de635e480976
     web:
     - ref: '80004014'
       name: Barbour County Courthouse
       city: Philippi
       county: Barbour
       address: Court Sq.
-      lon: -80.03925059599999
-      lat: 39.15254441400003
+      lon: -80.039245325
+      lat: 39.15251740833333
       gers: 68471ba1-79e4-4883-81c5-c65f9be20b6b
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.6
+      total: 19.5
+    anchor:
+      lon: -80.039245325
+      lat: 39.15251740833333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000004c6661f4810254c06b8544358093434059cfff61810254c04162bb7b809343403c32569b7f0254c00ae12c80849343402937f691800254c0031ebd8685934340a00b34e9800254c061623dff879343406aad1ee6810254c0e454c61a8993434093ca6f2c830254c0c0acf5ea88934340a477e052840254c0727f3f468a9343408084bc79850254c097ebc8ec8793434003774595860254c0034ccfaa85934340a45a9fcd850254c039c1edbf84934340993ff042840254c08d695cee829343404c6661f4810254c06b85443580934340
+      bbox:
+      - -80.0394643
+      - 39.1523501
+      - -80.0390385
+      - 39.1526573
     metadata:
       nrhp:
         ref: '80004014'
@@ -747,7 +841,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004014
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 68471ba1-79e4-4883-81c5-c65f9be20b6b
           version: 2
@@ -832,7 +926,22 @@ models:
           centroid:
           - -80.0366797
           - 39.1486316
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: The oversized smooth hip roof still swamps the dormers and weakens the Romanesque courthouse silhouette.
+        judgeRounds: 2
   unmatched-81000595:
     gersId: null
     nrhpRefs:
@@ -1082,10 +1191,10 @@ models:
     gersId: 551df5fd-1a74-4be0-a0d8-c6f9bed145ab
     nrhpRefs:
     - '84003464'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Barbour
     countySlug: barbour
@@ -1093,23 +1202,34 @@ models:
     overture:
     - gersId: 551df5fd-1a74-4be0-a0d8-c6f9bed145ab
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 84003464/candidate.gltf
+    modelPath: models/west-virginia/barbour/84003464/candidate.gltf
+    bytes: 611081
+    sha256: f971454143f110501fb3d1d07f4041428bfe79980999e91d369f1996279281b3
     web:
     - ref: '84003464'
       name: Peck-Crim-Chesser House
       city: Philippi
       county: Barbour
       address: 14 N. Walnut St.
-      lon: -80.03900875299996
-      lat: 39.15330834200006
+      lon: -80.03898538888888
+      lat: 39.15320372222222
       gers: 551df5fd-1a74-4be0-a0d8-c6f9bed145ab
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 11.6
+    anchor:
+      lon: -80.03898538888888
+      lat: 39.15320372222222
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000013000000e9eedf617f0254c0d38b35b79d934340d0d4eb16810254c028deb7109a9343401e19abcd7f0254c02f17f19d98934340b33742507f0254c03a9160aa99934340363003df7e0254c07090b52b99934340efdf617f7e0254c0b76a8df799934340609b43087e0254c0b1ad557199934340e9c605b17d0254c0c3d08f2b9a934340e3d81fcd7d0254c0e0fda7d19a93434031a479b67d0254c093bc84549b93434007567a127d0254c003ce52b29c93434037925f9a7d0254c0d301ff4a9d934340f55db6427d0254c07ae40f069e934340894567f47e0254c06d301eef9f9343408f8f71207f0254c0e41e01929f934340542f09617f0254c0793afcda9f9343409b96b3d27f0254c073f38de89e934340e27327d87f0254c014a9d5fc9d934340e9eedf617f0254c0d38b35b79d934340
+      bbox:
+      - -80.039129
+      - 39.153095
+      - -80.0388838
+      - 39.1533183
     metadata:
       nrhp:
         ref: '84003464'
@@ -1133,7 +1253,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003464
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 551df5fd-1a74-4be0-a0d8-c6f9bed145ab
           version: 2
@@ -1217,7 +1337,23 @@ models:
           centroid:
           - -80.0374253
           - 39.1493716
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The merged footprint extent still governs placement while the dependency within it is omitted,
+          and the green cross-gable roofs remain one heavy mass.
+        judgeRounds: 3
   unmatched-86001082:
     gersId: null
     nrhpRefs:

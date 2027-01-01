@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 38.876681
 counts:
   entries: 13
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 2
+  held: 2
+  queued: 0
   unmatched: 9
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   unmatched-00000250:
     gersId: null
@@ -331,34 +331,46 @@ models:
     gersId: d8bd5b8f-1626-4272-aaa5-0d55bb8ea18f
     nrhpRefs:
     - '76001944'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '76001944'
     county: Pendleton
     countySlug: pendleton
     alsoInCounties: []
     overture:
     - gersId: d8bd5b8f-1626-4272-aaa5-0d55bb8ea18f
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 76001944/candidate.gltf
+    modelPath: models/west-virginia/pendleton/76001944/candidate.gltf
+    bytes: 81374
+    sha256: 3b584bb3c23d9ec038d178ac788bc1f284ad5f49d0d1a1ce274a313cba1c4499
     web:
     - ref: '76001944'
       name: Old Judy Church
       city: Petersburg
       county: Pendleton
       address: 10 mi. S of Petersburg on U.S. 220
-      lon: -79.21839702599993
-      lat: 38.86668107000003
+      lon: -79.2183682
+      lat: 38.86675425
       gers: d8bd5b8f-1626-4272-aaa5-0d55bb8ea18f
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 7.0
+    anchor:
+      lon: -79.2183682
+      lat: 38.86675425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000092fd3dc2facd53c09c3d867df16e434092d56311f9cd53c026b1ff95f06e4340b0c0fcbaf8cd53c0a82dbf1df26e4340b0e8d66bfacd53c01eba4505f36e434092fd3dc2facd53c09c3d867df16e4340
+      bbox:
+      - -79.2184301
+      - 38.8667171
+      - -79.2183063
+      - 38.8667914
     metadata:
       nrhp:
         ref: '76001944'
@@ -382,7 +394,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001944
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d8bd5b8f-1626-4272-aaa5-0d55bb8ea18f
           version: 4
@@ -461,15 +473,31 @@ models:
           centroid:
           - -79.2162894
           - 38.8675528
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: Correct documented plan no longer matches the shape-mismatched footprint trace it is anchored
+          to.
+        judgeRounds: 2
   daa570b5-660d-4ce9-91d9-5bd97e11b384:
     gersId: daa570b5-660d-4ce9-91d9-5bd97e11b384
     nrhpRefs:
     - '82004328'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Pendleton
     countySlug: pendleton
@@ -477,23 +505,34 @@ models:
     overture:
     - gersId: daa570b5-660d-4ce9-91d9-5bd97e11b384
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 82004328/candidate.gltf
+    modelPath: models/west-virginia/pendleton/82004328/candidate.gltf
+    bytes: 539054
+    sha256: 732f64667db1ca1c053500a68114e7ef473923a49eb90bf3125a6b5db9e40ba2
     web:
     - ref: '82004328'
       name: McCoy House
       city: Franklin
       county: Pendleton
       address: Main St.
-      lon: -79.33095378499996
-      lat: 38.64154008300005
+      lon: -79.33100746666666
+      lat: 38.64157125
       gers: daa570b5-660d-4ce9-91d9-5bd97e11b384
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 9.6
+    anchor:
+      lon: -79.33100746666666
+      lat: 38.64157125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000179925a630d553c00cc3ec0a2252434082d6b26b31d553c086f1892b1d5243404e8a45c22dd553c05da626c11b524340248161542dd553c0560b91781e5243401de967452fd553c0796baa381f524340dcb4beed2ed553c09c97796121524340179925a630d553c00cc3ec0a22524340
+      bbox:
+      - -79.3311414
+      - 38.641472
+      - -79.3308917
+      - 38.6416639
     metadata:
       nrhp:
         ref: '82004328'
@@ -517,7 +556,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004328
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: daa570b5-660d-4ce9-91d9-5bd97e11b384
           version: 2
@@ -603,15 +642,30 @@ models:
           centroid:
           - -79.3322559
           - 38.6436944
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Wall grey renders darker/flatter than the painted-grey brick in the photos.
+        judgeRounds: 2
   9d550990-56fa-45db-9764-00cfb4f4605a:
     gersId: 9d550990-56fa-45db-9764-00cfb4f4605a
     nrhpRefs:
     - '85001593'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Pendleton
     countySlug: pendleton
@@ -619,23 +673,34 @@ models:
     overture:
     - gersId: 9d550990-56fa-45db-9764-00cfb4f4605a
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 85001593/candidate.gltf
+    modelPath: models/west-virginia/pendleton/85001593/candidate.gltf
+    bytes: 386971
+    sha256: a3b9f73c59138e88262f045c44c4e55e50d2eacd415402354ea217353a6e3394
     web:
     - ref: '85001593'
       name: Bowers House
       city: Sugar Grove
       county: Pendleton
       address: Brandywine-Sugar Grove Rd.
-      lon: -79.30997531299994
-      lat: 38.51211112100003
+      lon: -79.31001271666666
+      lat: 38.512162225000004
       gers: 9d550990-56fa-45db-9764-00cfb4f4605a
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 11.4
+    anchor:
+      lon: -79.31001271666666
+      lat: 38.512162225000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000026d6f37fd8d353c0d5a8d1f58e41434038899c19d8d353c0ff9d488b8e414340de6badd4d8d353c0c4b9e1d28c414340981ea8aed7d353c08f92b2a08b4143406281afe8d6d353c03bea43728d414340f7b64f7dd6d353c0e761b2028d414340c84c58d1d5d353c0b7d7dd978e4143407bdd2230d6d353c0bd6603fa8e414340a42ebe0dd6d353c022fe614b8f414340b6db2e34d7d353c0c265ba7c904143408685a460d7d353c0811a081390414340f76bfcd3d7d353c0a41efd8a9041434026d6f37fd8d353c0d5a8d1f58e414340
+      bbox:
+      - -79.3101093
+      - 38.5120736
+      - -79.3099254
+      - 38.5122236
     metadata:
       nrhp:
         ref: '85001593'
@@ -659,7 +724,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001593
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 9d550990-56fa-45db-9764-00cfb4f4605a
           version: 1
@@ -741,7 +806,23 @@ models:
           centroid:
           - -79.3096133
           - 38.5122762
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Tall tower shaft remains partly hidden behind the main roof rather than protruding full-height
+          at the front corner as photographed.
+        judgeRounds: 3
   unmatched-85001595:
     gersId: null
     nrhpRefs:
@@ -1008,34 +1089,46 @@ models:
     gersId: a6d31536-e2d3-4888-a39a-53313dfac053
     nrhpRefs:
     - '86000775'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86000775'
     county: Pendleton
     countySlug: pendleton
     alsoInCounties: []
     overture:
     - gersId: a6d31536-e2d3-4888-a39a-53313dfac053
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 86000775/candidate.gltf
+    modelPath: models/west-virginia/pendleton/86000775/candidate.gltf
+    bytes: 207271
+    sha256: f2ec7710a8f907c28ef54be7ff5ef8dea75c87871140f4d910ed2765ad84b803
     web:
     - ref: '86000775'
       name: Pendleton County Poor Farm
       city: Upper Tract
       county: Pendleton
       address: US 220
-      lon: -79.28724190899999
-      lat: 38.74975927200006
+      lon: -79.2871835
+      lat: 38.749886133333334
       gers: a6d31536-e2d3-4888-a39a-53313dfac053
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 9.0
+    anchor:
+      lon: -79.2871835
+      lat: 38.749886133333334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000063a4cd2761d253c02f089bf00160434056f0db1063d253c0be384c8f016043400399f8fe61d253c04705a96ff45f4340935cb4b65fd253c0834b6ce3f45f43402819ef7d60d253c084882f6efe5f4340a50925dd60d253c0b911bb5bfe5f434063a4cd2761d253c02f089bf001604340
+      bbox:
+      - -79.2872965
+      - 38.7496471
+      - -79.2870919
+      - 38.7500592
     metadata:
       nrhp:
         ref: '86000775'
@@ -1059,7 +1152,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000775
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: a6d31536-e2d3-4888-a39a-53313dfac053
           version: 2
@@ -1143,7 +1236,22 @@ models:
           centroid:
           - -79.2883816
           - 38.7504908
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Merged footprint still contains both houses and the porch as a single outline.
+        judgeRounds: 2
   unmatched-86000779:
     gersId: null
     nrhpRefs:

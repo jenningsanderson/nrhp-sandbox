@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.55387
 counts:
   entries: 11
-  finished: 0
+  finished: 4
   held: 0
-  queued: 4
+  queued: 0
   unmatched: 7
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   unmatched-00000776:
     gersId: null
@@ -146,10 +146,10 @@ models:
     gersId: d5fa1f5b-c58b-427a-8f69-a970b9ccc9ff
     nrhpRefs:
     - 02000900
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Mineral
     countySlug: mineral
@@ -157,23 +157,34 @@ models:
     overture:
     - gersId: d5fa1f5b-c58b-427a-8f69-a970b9ccc9ff
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 02000900/candidate.gltf
+    modelPath: models/west-virginia/mineral/02000900/candidate.gltf
+    bytes: 367435
+    sha256: 39fc4b83c7f8c09e66b2ebc503ca69be2ca9e076fd37decac5d316805267c43b
     web:
     - ref: 02000900
       name: Carskadon, Thomas R., House
       city: Keyser
       county: Mineral
       address: Carskadon Rd.
-      lon: -78.98769492399998
-      lat: 39.43143045200003
+      lon: -78.98766610000001
+      lat: 39.4314958
       gers: d5fa1f5b-c58b-427a-8f69-a970b9ccc9ff
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 10.4
+    anchor:
+      lon: -78.98766610000001
+      lat: 39.4314958
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006765fb9037bf53c0be17ba6d3ab74340eb7afda435bf53c03c3fd69d38b74340b009c44634bf53c0c34483143cb743402cf4c13236bf53c0461d67e43db743406765fb9037bf53c0be17ba6d3ab74340
+      bbox:
+      - -78.9877665
+      - 39.4314153
+      - -78.9875657
+      - 39.4315763
     metadata:
       nrhp:
         ref: 02000900
@@ -197,7 +208,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000900
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d5fa1f5b-c58b-427a-8f69-a970b9ccc9ff
           version: 4
@@ -278,7 +289,22 @@ models:
           centroid:
           - -78.9909864
           - 39.427643
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Ell, bays and porch extend beyond the main-block-only footprint trace.
+        judgeRounds: 2
   unmatched-05001005:
     gersId: null
     nrhpRefs:
@@ -414,10 +440,10 @@ models:
     gersId: b5ab58e6-f2dd-452e-9667-aabaabe22335
     nrhpRefs:
     - '06000655'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Mineral
     countySlug: mineral
@@ -425,23 +451,34 @@ models:
     overture:
     - gersId: b5ab58e6-f2dd-452e-9667-aabaabe22335
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 06000655/candidate.gltf
+    modelPath: models/west-virginia/mineral/06000655/candidate.gltf
+    bytes: 181722
+    sha256: 61d890e7ca057d2fabc9857aaed5f078a0d6e8c686436099ae4c691610e4e3e1
     web:
     - ref: '06000655'
       name: Travelers Rest
       city: Burlington
       county: Mineral
       address: 1 mi. E of Ridgeville on US 50
-      lon: -78.97683390199995
-      lat: 39.340120927000044
+      lon: -78.97680795000001
+      lat: 39.34014461666667
       gers: b5ab58e6-f2dd-452e-9667-aabaabe22335
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.6
+      total: 9.4
+    anchor:
+      lon: -78.97680795000001
+      lat: 39.34014461666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000002711e15f84be53c013edcfea89ab434041d24c9c81be53c0134f2ca688ab43407cd6901381be53c0adab5d6e8bab434098f49c9985be53c0462234828dab43403e33d29c86be53c014c5f53988ab4340d4b3c5da84be53c00eac996b87ab43402711e15f84be53c013edcfea89ab4340
+      bbox:
+      - -78.9769661
+      - 39.3400702
+      - -78.9766282
+      - 39.340256
     metadata:
       nrhp:
         ref: '06000655'
@@ -465,7 +502,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000655
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: b5ab58e6-f2dd-452e-9667-aabaabe22335
           version: 4
@@ -544,15 +581,30 @@ models:
           centroid:
           - -78.9727805
           - 39.338
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Attic gable windows absent and a fourth chimney added beyond the three photographed.
+        judgeRounds: 1
   d7644e64-9707-4fe9-bd45-e5b4d70a3170:
     gersId: d7644e64-9707-4fe9-bd45-e5b4d70a3170
     nrhpRefs:
     - 08001239
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Mineral
     countySlug: mineral
@@ -560,23 +612,34 @@ models:
     overture:
     - gersId: d7644e64-9707-4fe9-bd45-e5b4d70a3170
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 08001239/candidate.gltf
+    modelPath: models/west-virginia/mineral/08001239/candidate.gltf
+    bytes: 728035
+    sha256: d7226943c9b7299fa9a64c359b8d35fb05f71766a343465ad5f27042e0e6e88e
     web:
     - ref: 08001239
       name: Davis, Henry Glassaway, House
       city: Piedmont
       county: Mineral
       address: 15-17 Jones St.
-      lon: -79.04937890499997
-      lat: 39.482096273000025
+      lon: -79.049321475
+      lat: 39.48215975
       gers: d7644e64-9707-4fe9-bd45-e5b4d70a3170
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.6
+      total: 15.8
+    anchor:
+      lon: -79.049321475
+      lat: 39.48215975
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000079b93e622ac353c0aa60f998b4bd43407a9400eb27c353c02dbb16e3b2bd43406aa510c825c353c0e8514c39babd4340332aba3f28c353c064f72eefbbbd434079b93e622ac353c0aa60f998b4bd4340
+      bbox:
+      - -79.0494619
+      - 39.4820217
+      - -79.049181
+      - 39.4822978
     metadata:
       nrhp:
         ref: 08001239
@@ -600,7 +663,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001239
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d7644e64-9707-4fe9-bd45-e5b4d70a3170
           version: 4
@@ -681,15 +744,30 @@ models:
           centroid:
           - -79.0489248
           - 39.4819705
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Brick colour is assumed with no digitized photo to verify the painted finish.
+        judgeRounds: 3
   f58c80d7-773a-4614-baad-d74d1c16fba6:
     gersId: f58c80d7-773a-4614-baad-d74d1c16fba6
     nrhpRefs:
     - '70000657'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Mineral
     countySlug: mineral
@@ -697,23 +775,34 @@ models:
     overture:
     - gersId: f58c80d7-773a-4614-baad-d74d1c16fba6
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 70000657/candidate.gltf
+    modelPath: models/west-virginia/mineral/70000657/candidate.gltf
+    bytes: 174119
+    sha256: 1e1f8abd98b10b6167ea7e2c4235878c2bae45dbdd99a53ad76eff8cc4ca68ba
     web:
     - ref: '70000657'
       name: Fort Ashby
       city: Fort Ashby
       county: Mineral
       address: South St.
-      lon: -78.76547400399994
-      lat: 39.505327503000046
+      lon: -78.76546185
+      lat: 39.505279200000004
       gers: f58c80d7-773a-4614-baad-d74d1c16fba6
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.6
+      total: 8.2
+    anchor:
+      lon: -78.76546185
+      lat: 39.505279200000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ea4207b8fbb053c07e9e5099acc0434031033a38fdb053c0712cde7eafc043400cc85eeffeb053c0ddbaf660adc04340c6072c6ffdb053c0ea2c697baac04340ea4207b8fbb053c07e9e5099acc04340
+      bbox:
+      - -78.76556
+      - 39.5052027
+      - -78.7653637
+      - 39.5053557
     metadata:
       nrhp:
         ref: '70000657'
@@ -737,7 +826,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000657
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: f58c80d7-773a-4614-baad-d74d1c16fba6
           version: 4
@@ -818,7 +907,22 @@ models:
           centroid:
           - -78.766626
           - 39.5014299
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Ridge chimney mass still reads as a dark slab rather than a stone stack.
+        judgeRounds: 2
   unmatched-79002592:
     gersId: null
     nrhpRefs:

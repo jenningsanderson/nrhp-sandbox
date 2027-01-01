@@ -12,44 +12,56 @@ boundsEnvelopePlus1km:
 - 37.786864
 counts:
   entries: 10
-  finished: 0
-  held: 0
-  queued: 2
+  finished: 1
+  held: 1
+  queued: 0
   unmatched: 8
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   8d119a06-c524-4707-a250-43ddde30acd7:
     gersId: 8d119a06-c524-4707-a250-43ddde30acd7
     nrhpRefs:
     - 00001309
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 00001309
     county: Raleigh
     countySlug: raleigh
     alsoInCounties: []
     overture:
     - gersId: 8d119a06-c524-4707-a250-43ddde30acd7
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 00001309/candidate.gltf
+    modelPath: models/west-virginia/raleigh/00001309/candidate.gltf
+    bytes: 408125
+    sha256: 4a02f39f451f6c4a03eb35cf82a20fa74b25ca4950fdea240d5c312e430c4334
     web:
     - ref: 00001309
       name: Beckley Feed and Hardware Company
       city: Beckley
       county: Raleigh
       address: 405 Prince St.
-      lon: -81.19393192099994
-      lat: 37.77363743500007
+      lon: -81.1940704
+      lat: 37.77366266666667
       gers: 8d119a06-c524-4707-a250-43ddde30acd7
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 7.6
+    anchor:
+      lon: -81.1940704
+      lat: 37.77366266666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000008e1887446b4c54c08613e2db05e342409a2265306b4c54c07f5072e206e342406a5c493c6a4c54c086274fb406e34240f9d115116a4c54c0494be5ed08e342406362f3716d4c54c03df94f9209e34240c8e248b16d4c54c08098295206e342408e1887446b4c54c08613e2db05e34240
+      bbox:
+      - -81.1941951
+      - 37.7736163
+      - -81.1939738
+      - 37.7737296
     metadata:
       nrhp:
         ref: 00001309
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001309
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 8d119a06-c524-4707-a250-43ddde30acd7
           version: 4
@@ -154,7 +166,23 @@ models:
           centroid:
           - -81.1936037
           - 37.7739401
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: A ~715 m2 two-section complex is still represented only within a 183.9 m2 footprint fragment,
+          so scale and extent remain wrong.
+        judgeRounds: 2
   unmatched-06000163:
     gersId: null
     nrhpRefs:
@@ -479,10 +507,10 @@ models:
     gersId: 7d7bb783-e377-45a4-9ec4-58ef0319ce28
     nrhpRefs:
     - '70000665'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Raleigh
     countySlug: raleigh
@@ -490,23 +518,34 @@ models:
     overture:
     - gersId: 7d7bb783-e377-45a4-9ec4-58ef0319ce28
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: assumptive
+    modelFile: 70000665/candidate.gltf
+    modelPath: models/west-virginia/raleigh/70000665/candidate.gltf
+    bytes: 139220
+    sha256: e4378e78ec2ebb1d470ae5083da411d9bacffca8e1ce9d0ec669f36d3764893d
     web:
     - ref: '70000665'
       name: Wildwood
       city: Beckley
       county: Raleigh
       address: 117 Laurel Ter.
-      lon: -81.18660103899998
-      lat: 37.77094539600006
+      lon: -81.186537975
+      lat: 37.7709301
       gers: 7d7bb783-e377-45a4-9ec4-58ef0319ce28
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.9
+      total: 8.4
+    anchor:
+      lon: -81.186537975
+      lat: 37.7709301
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f618f6c5ef4b54c01785b8cdafe242404f16084cf14b54c0ac5e341aafe2424014a232b4f04b54c06d7b16dfabe24240f144b52def4b54c0d7a19a92ace24240f618f6c5ef4b54c01785b8cdafe24240
+      bbox:
+      - -81.1866026
+      - 37.7708701
+      - -81.1864733
+      - 37.7709901
     metadata:
       nrhp:
         ref: '70000665'
@@ -530,7 +569,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000665
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 7d7bb783-e377-45a4-9ec4-58ef0319ce28
           version: 4
@@ -612,7 +651,23 @@ models:
           centroid:
           - -81.1863983
           - 37.770587
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Low-margin footprint match and unevidenced dark roof colour remain, though the porch/chimney defects
+          are fixed.
+        judgeRounds: 2
   unmatched-84003658:
     gersId: null
     nrhpRefs:

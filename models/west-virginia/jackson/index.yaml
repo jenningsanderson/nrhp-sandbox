@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 38.958878
 counts:
   entries: 11
-  finished: 0
+  finished: 4
   held: 0
-  queued: 4
+  queued: 0
   unmatched: 7
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   unmatched-04000919:
     gersId: null
@@ -415,10 +415,10 @@ models:
     gersId: 6d749933-97f5-4a35-8988-71fb7235df77
     nrhpRefs:
     - '100012517'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Jackson
     countySlug: jackson
@@ -426,23 +426,34 @@ models:
     overture:
     - gersId: 6d749933-97f5-4a35-8988-71fb7235df77
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100012517/candidate.gltf
+    modelPath: models/west-virginia/jackson/100012517/candidate.gltf
+    bytes: 128705
+    sha256: 3238535604fee615fc8e656ca51f106ce4f3ed753740305c7aeabd33bc109da5
     web:
     - ref: '100012517'
       name: Hutchinson-Parsons-Fulk Mail Pouch Barn
       city: Sandyville
       county: Jackson
       address: 8881 Parkersburg Road
-      lon: -81.64584903099995
-      lat: 38.92898107800005
+      lon: -81.6458889
+      lat: 38.92899075
       gers: 6d749933-97f5-4a35-8988-71fb7235df77
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 8.4
+    anchor:
+      lon: -81.6458889
+      lat: 38.92899075
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000977accf6576954c02488a9e3e7764340f2b4fcc0556954c0c052a74de676434022b2fe85546954c03501d072ea764340c877cebb566954c09936d208ec764340977accf6576954c02488a9e3e7764340
+      bbox:
+      - -81.6459939
+      - 38.9289033
+      - -81.6457839
+      - 38.9290782
     metadata:
       nrhp:
         ref: '100012517'
@@ -466,7 +477,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012517
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 6d749933-97f5-4a35-8988-71fb7235df77
           version: 4
@@ -546,7 +557,23 @@ models:
           centroid:
           - -81.6464645
           - 38.9260533
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Sign lettering bands are glitchy abstract triangles without the documented blue/yellow Mail Pouch
+          colours.
+        judgeRounds: 2
   unmatched-79002582:
     gersId: null
     nrhpRefs:
@@ -673,10 +700,10 @@ models:
     gersId: 14dbc22f-3348-4820-8ece-bf76ba230dfb
     nrhpRefs:
     - '80004023'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Jackson
     countySlug: jackson
@@ -684,23 +711,34 @@ models:
     overture:
     - gersId: 14dbc22f-3348-4820-8ece-bf76ba230dfb
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 80004023/candidate.gltf
+    modelPath: models/west-virginia/jackson/80004023/candidate.gltf
+    bytes: 126596
+    sha256: 95bd5c088f43b0f339c3dac1eb778ee64a96d56e093045d9e737dd120705cb65
     web:
     - ref: '80004023'
       name: Armstrong House
       city: Ripley
       county: Jackson
       address: 315 North St.
-      lon: -81.71425786499998
-      lat: 38.82011223500007
+      lon: -81.7141305875
+      lat: 38.820141025
       gers: 14dbc22f-3348-4820-8ece-bf76ba230dfb
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.6
+      total: 9.0
+    anchor:
+      lon: -81.7141305875
+      lat: 38.820141025
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000c1b9d0a6b46d54c0f649496afc68434091bccee1b56d54c03d10b45dfc684340328683ceb56d54c016d1c0d9f76843408d1f741ab36d54c0b1c398f4f768434027fb4223b36d54c039fd8f02fa68434045fa48a5b36d54c0bc7f87fdf9684340c27751aab36d54c0fcdea63ffb684340443cc8a1b46d54c097a36c36fb684340c1b9d0a6b46d54c0f649496afc684340
+      bbox:
+      - -81.7142262
+      - 38.8200638
+      - -81.7140566
+      - 38.8202031
     metadata:
       nrhp:
         ref: '80004023'
@@ -724,7 +762,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004023
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 14dbc22f-3348-4820-8ece-bf76ba230dfb
           version: 4
@@ -806,7 +844,23 @@ models:
           centroid:
           - -81.7140883
           - 38.8197183
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 4.0
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Facade rhythm is right but sash, shutters and doorway transom/sidelights are missing, leaving
+          dark slots.
+        judgeRounds: 1
   unmatched-81000602:
     gersId: null
     nrhpRefs:
@@ -933,10 +987,10 @@ models:
     gersId: 15244132-1393-4ffd-bc2c-4700f19e274d
     nrhpRefs:
     - '85001551'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Jackson
     countySlug: jackson
@@ -944,23 +998,34 @@ models:
     overture:
     - gersId: 15244132-1393-4ffd-bc2c-4700f19e274d
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 85001551/candidate.gltf
+    modelPath: models/west-virginia/jackson/85001551/candidate.gltf
+    bytes: 52881
+    sha256: ba28b47787228a02721b02ea9efa104c310c4fb1bdc8e1d71a120dc9d103a297
     web:
     - ref: '85001551'
       name: Rankin Octagonal Barn
       city: Silverton
       county: Jackson
       address: CR 3
-      lon: -81.69544108099996
-      lat: 38.94602428700006
+      lon: -81.695490525
+      lat: 38.9459939375
       gers: 15244132-1393-4ffd-bc2c-4700f19e274d
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.4
+      total: 10.6
+    anchor:
+      lon: -81.695490525
+      lat: 38.9459939375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000017b25f1c816c54c05458045a157943402301593e816c54c0472e49af17794340295fd042826c54c0b83f170d197943407b40eac0836c54c0767e9b0f19794340c87bd5ca846c54c07756c15e17794340a4ea0dad846c54c0f5c594fe147943409f5e8484836c54c09dc88278137943402903acfa816c54c097f1a5a61379434017b25f1c816c54c05458045a15794340
+      bbox:
+      - -81.695605
+      - 38.9459067
+      - -81.6953803
+      - 38.9460773
     metadata:
       nrhp:
         ref: '85001551'
@@ -984,7 +1049,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001551
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 15244132-1393-4ffd-bc2c-4700f19e274d
           version: 4
@@ -1065,7 +1130,22 @@ models:
           centroid:
           - -81.696866
           - 38.9457068
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Flat brown siding and a glitchy door face understate the weathered board barn in the photos.
+        judgeRounds: 2
   unmatched-85003409:
     gersId: null
     nrhpRefs:
@@ -1316,10 +1396,10 @@ models:
     gersId: 1e372535-9642-4314-8c38-0001326dd3bc
     nrhpRefs:
     - '98000286'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Jackson
     countySlug: jackson
@@ -1327,23 +1407,34 @@ models:
     overture:
     - gersId: 1e372535-9642-4314-8c38-0001326dd3bc
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 98000286/candidate.gltf
+    modelPath: models/west-virginia/jackson/98000286/candidate.gltf
+    bytes: 90586
+    sha256: 84453457007cc38b9c8269c121648809d8b7c07321713ef2769e543ce2bf45d9
     web:
     - ref: '98000286'
       name: Otterbein Church
       city: Evans
       county: Jackson
       address: Co Rd. 87/11, near jct. with WV 5
-      lon: -81.79329268199996
-      lat: 38.83167678600006
+      lon: -81.7933067
+      lat: 38.8317668
       gers: 1e372535-9642-4314-8c38-0001326dd3bc
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.4
+      total: 9.2
+    anchor:
+      lon: -81.7933067
+      lat: 38.8317668
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000cbe5f516c57254c0cdd36f157a6a434082e8a452c77254c0edf88ac9766a43408333f8fbc57254c03b12d495746a4340cb3049c0c37254c01cedb8e1776a4340cbe5f516c57254c0cdd36f157a6a4340
+      bbox:
+      - -81.7934157
+      - 38.8316829
+      - -81.7931977
+      - 38.8318507
     metadata:
       nrhp:
         ref: '98000286'
@@ -1367,7 +1458,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000286
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 1e372535-9642-4314-8c38-0001326dd3bc
           version: 4
@@ -1446,4 +1537,20 @@ models:
           centroid:
           - -81.7925194
           - 38.8285712
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: Tower vents and bay-gable shingling/dentils are token, though nave, bay, doors and Gothic rhythm
+          read clearly.
+        judgeRounds: 1
