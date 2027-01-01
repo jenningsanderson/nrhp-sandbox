@@ -1,0 +1,525 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Tattnall
+countySlug: tattnall
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.133268
+- 31.925231
+- -81.912989
+- 32.095945
+counts:
+  entries: 3
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  033a559e-721c-4ce5-a6e7-6bafd2a6584e:
+    gersId: 033a559e-721c-4ce5-a6e7-6bafd2a6584e
+    nrhpRefs:
+    - '01000305'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '01000305'
+    county: Tattnall
+    countySlug: tattnall
+    alsoInCounties: []
+    overture:
+    - gersId: 033a559e-721c-4ce5-a6e7-6bafd2a6584e
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 01000305/candidate.gltf
+    modelPath: models/georgia/tattnall/01000305/candidate.gltf
+    bytes: 297631
+    sha256: 279e46185ecf7cb23add645212812ccc4807d176a56ab48c3367caea1b43b06c
+    web:
+    - ref: '01000305'
+      name: Smith--Nelson Hotel
+      city: Reidsville
+      county: Tattnall
+      address: 118 S. Main St.
+      lon: -82.11664405
+      lat: 32.0857996
+      gers: 033a559e-721c-4ce5-a6e7-6bafd2a6584e
+      eave: 6.9
+      total: 9.8
+    anchor:
+      lon: -82.11664405
+      lat: 32.0857996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000288705ad768754c0f88903e8f70a40406504aff1748754c01a828879fb0a4040c97b3084778754c08f78680eff0a40408cfe863f798754c06d80e37cfb0a4040288705ad768754c0f88903e8f70a4040
+      bbox:
+      - -82.1167754
+      - 32.0856905
+      - -82.1165127
+      - 32.0859087
+    metadata:
+      nrhp:
+        ref: '01000305'
+        name: Smith--Nelson Hotel
+        resourceType: building
+        address: 118 S. Main St.
+        city: Reidsville
+        county: Tattnall
+        state: GEORGIA
+        certDate: 2001-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.11660106399995
+        - 32.08571723700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000305.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000305.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000305
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 033a559e-721c-4ce5-a6e7-6bafd2a6584e
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 298.7
+          height: 7.208944320678711
+          name: Smith-Nelson Hotel
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Smith-Nelson Hotel'
+          centroid: &id003
+          - -82.116644
+          - 32.0857996
+        topCandidates:
+        - gers: 033a559e-721c-4ce5-a6e7-6bafd2a6584e
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 298.7
+          height: 7.208944320678711
+          name: Smith-Nelson Hotel
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 1062a239-9d3c-40ad-9c8d-7052a83f196c
+          version: 2
+          score: 17.3
+          distM: 22.7
+          areaM2: 486.5
+          height: 4.969296932220459
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.7m
+          centroid:
+          - -82.1169042
+          - 32.0855073
+        - gers: eb203250-d9cc-4e78-86f6-bf2062a57909
+          version: 2
+          score: 10.8
+          distM: 29.2
+          areaM2: 441.9
+          height: 3.9019269943237305
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.1162629
+          - 32.0854071
+        - gers: 92aefde7-7994-4cec-9125-8a33518af9f7
+          version: 4
+          score: 8.7
+          distM: 31.3
+          areaM2: 75.9
+          height: 3.155909538269043
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.1168907
+          - 32.0859184
+        - gers: 7e93049d-4126-4522-b0cb-8732025556fb
+          version: 4
+          score: 4.4
+          distM: 35.6
+          areaM2: 159.6
+          height: 3.5718836784362793
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.1161443
+          - 32.0858573
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Simple rectangle footprint forces main block, wrap porch and ells to be compressed inside it;
+          centre gables reduced to a dormer.
+        judgeRounds: 2
+  340e942b-fe16-4eb8-a9fe-7454eaf47a90:
+    gersId: 340e942b-fe16-4eb8-a9fe-7454eaf47a90
+    nrhpRefs:
+    - 03000199
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 03000199
+    county: Tattnall
+    countySlug: tattnall
+    alsoInCounties: []
+    overture:
+    - gersId: 340e942b-fe16-4eb8-a9fe-7454eaf47a90
+      version: 4
+    footprintProblem: none
+    modelFile: 03000199/candidate.gltf
+    modelPath: models/georgia/tattnall/03000199/candidate.gltf
+    bytes: 173315
+    sha256: 24f6d14e346bf6ebffac2e56b7289fb25194ac898b25c10e20b6b8c40a369a46
+    web:
+    - ref: 03000199
+      name: Glennwanis Hotel
+      city: Glennville
+      county: Tattnall
+      address: 209-215 E. Barnard St.
+      lon: -81.92598085
+      lat: 31.93533824
+      gers: 340e942b-fe16-4eb8-a9fe-7454eaf47a90
+      eave: 6.9
+      total: 9.4
+    anchor:
+      lon: -81.92598085
+      lat: 31.93533824
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000fcff3861427b54c024fe17be74ef3f40ae765e74437b54c0d5c7e8256bef3f402682829c417b54c0be77e5c468ef3f4027439fd93f7b54c03f1fc07d78ef3f40a1c50897447b54c01e92109b7eef3f406b4d4e48467b54c0979d8f7c6fef3f402431f77f447b54c07543ae2f6def3f40a8716f7e437b54c0f345312f76ef3f40fcff3861427b54c024fe17be74ef3f40
+      bbox:
+      - -81.9261647
+      - 31.9351924
+      - -81.9257721
+      - 31.9355256
+    metadata:
+      nrhp:
+        ref: 03000199
+        name: Glennwanis Hotel
+        resourceType: building
+        address: 209-215 E. Barnard St.
+        city: Glennville
+        county: Tattnall
+        state: GEORGIA
+        certDate: 2003-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.92598892199999
+        - 31.935231207000072
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000199.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000199.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000199
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 340e942b-fe16-4eb8-a9fe-7454eaf47a90
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 698.4
+          height: 5.414224624633789
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -81.9259642
+          - 31.9353683
+        topCandidates:
+        - gers: 340e942b-fe16-4eb8-a9fe-7454eaf47a90
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 698.4
+          height: 5.414224624633789
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 96a13a81-42c4-468c-9f47-e5be48f5a1d9
+          version: 4
+          score: 22.0
+          distM: 18.0
+          areaM2: 53.2
+          height: 9.453781127929688
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.0m
+          centroid:
+          - -81.9262168
+          - 31.9351525
+        - gers: f7a7f9bb-9b9b-4bea-b31a-87307e69ecde
+          version: 4
+          score: 16.6
+          distM: 23.4
+          areaM2: 164.5
+          height: 6.6429123878479
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.4m
+          centroid:
+          - -81.9261024
+          - 31.9349935
+        - gers: 64acd1e1-ca26-426c-80c6-b14565a12667
+          version: 4
+          score: 7.6
+          distM: 32.4
+          areaM2: 538.8
+          height: 5.598060131072998
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.9254876
+          - 31.9350948
+        - gers: 3128019f-3e2c-4164-ae3d-2a566ec75dc7
+          version: 4
+          score: 0.0
+          distM: 50.2
+          areaM2: 1553.4
+          height: 4.283891201019287
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.9256719
+          - 31.9359918
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Loggia arches are flat applique on the front plane with the entry door overlaid on the centre
+          arch; gable-on-hip roof approximated by three hips.
+        judgeRounds: 2
+  ab266c30-0c53-4e8b-bfc8-7a45e799ef54:
+    gersId: ab266c30-0c53-4e8b-bfc8-7a45e799ef54
+    nrhpRefs:
+    - '82002481'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002481'
+    county: Tattnall
+    countySlug: tattnall
+    alsoInCounties: []
+    overture:
+    - gersId: ab266c30-0c53-4e8b-bfc8-7a45e799ef54
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 82002481/candidate.gltf
+    modelPath: models/georgia/tattnall/82002481/candidate.gltf
+    bytes: 239732
+    sha256: 153986ff5d333035d73369351adcbd8c7a18615910ebba65f3fbcc57af92be4e
+    web:
+    - ref: '82002481'
+      name: Alexander Hotel
+      city: Reidsville
+      county: Tattnall
+      address: 204 W. Brazell St.
+      lon: -82.11933763
+      lat: 32.08582968
+      gers: ab266c30-0c53-4e8b-bfc8-7a45e799ef54
+      eave: 6.9
+      total: 9.9
+    anchor:
+      lon: -82.11933763
+      lat: 32.08582968
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000d6613bcea38754c00d58cdcefd0a4040dbd31faba58754c021bbc106fa0a404029d3c32ba48754c08d49dae8f70a4040d64dcef5a28754c0988fff5dfa0a4040eea9413da28754c05d91f359f90a4040e9d89cdea08754c0612e4e21fc0a4040669824e0a18754c0b4f85e8dfd0a40400101c68ea18754c0a8a6c931fe0a40401163e30ba48754c0a62490b7010b4040943e6315a58754c065b1039dff0a4040d6613bcea38754c00d58cdcefd0a4040
+      bbox:
+      - -82.1194866
+      - 32.0856906
+      - -82.1191937
+      - 32.0859899
+    metadata:
+      nrhp:
+        ref: '82002481'
+        name: Alexander Hotel
+        resourceType: building
+        address: 204 W. Brazell St.
+        city: Reidsville
+        county: Tattnall
+        state: GEORGIA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -82.1202677576938
+        - 32.085945128085626
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002481.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002481.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002481
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ab266c30-0c53-4e8b-bfc8-7a45e799ef54
+          version: 2
+          score: 55.0
+          distM: 76.6
+          areaM2: 438.7
+          height: 3.6121184825897217
+          name: Alexander Hotel
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - polygon-overlap 1.00 of footprint
+          - name-sim 1.00 'Alexander Hotel'
+          centroid: &id009
+          - -82.1193454
+          - 32.0858326
+        topCandidates:
+        - gers: ab266c30-0c53-4e8b-bfc8-7a45e799ef54
+          version: 2
+          score: 55.0
+          distM: 76.6
+          areaM2: 438.7
+          height: 3.6121184825897217
+          name: Alexander Hotel
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 510efc75-eb95-4e7e-8891-35c0a2e413e9
+          version: 4
+          score: 38.4
+          distM: 31.6
+          areaM2: 89.9
+          height: 4.472084999084473
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -82.1200917
+          - 32.086247
+        - gers: f425794e-19b7-44d1-a015-41d271938b25
+          version: 4
+          score: 30.0
+          distM: 67.5
+          areaM2: 83.6
+          height: 6.464231491088867
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -82.1197458
+          - 32.0854608
+        - gers: 42517bae-be65-49cc-8609-5f6e4900ac6b
+          version: 4
+          score: 30.0
+          distM: 69.3
+          areaM2: 178.6
+          height: 5.228520393371582
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -82.119841
+          - 32.0853024
+        - gers: 960a346d-535f-41b4-8a0b-47590a874758
+          version: 2
+          score: 30.0
+          distM: 83.0
+          areaM2: 314.1
+          height: 3.594233512878418
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -82.1202405
+          - 32.085079
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Two-story L porches flanking forward wing/long axis simplified to a front porch, and near-square
+          envelope compresses the long rectangular hotel in Photo 1.
+        judgeRounds: 2

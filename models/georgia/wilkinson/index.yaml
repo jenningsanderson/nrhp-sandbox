@@ -1,0 +1,187 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Wilkinson
+countySlug: wilkinson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.349778
+- 32.873259
+- -83.323778
+- 32.893259
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  029cf282-c584-4f40-bb1f-200818321c59:
+    gersId: 029cf282-c584-4f40-bb1f-200818321c59
+    nrhpRefs:
+    - '82002498'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002498'
+    county: Wilkinson
+    countySlug: wilkinson
+    alsoInCounties: []
+    overture:
+    - gersId: 029cf282-c584-4f40-bb1f-200818321c59
+      version: 2
+    footprintProblem: none
+    modelFile: 82002498/candidate.gltf
+    modelPath: models/georgia/wilkinson/82002498/candidate.gltf
+    bytes: 247058
+    sha256: e0bb977e2e4969501b444e4439df3aec076c1f5d0db56d455f301f19ae80fb81
+    web:
+    - ref: '82002498'
+      name: Elam-Camp House
+      city: Gordon
+      county: Wilkinson
+      address: 216 Jackson St.
+      lon: -83.3368054
+      lat: 32.8833328
+      gers: 029cf282-c584-4f40-bb1f-200818321c59
+      eave: 8.6
+      total: 9.0
+    anchor:
+      lon: -83.3368054
+      lat: 32.8833328
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d5f088658ed554c052fb63100e7140408ea61f798cd554c0c24eb16a107140400b1ef00a8ed554c09c80cb0814714040516859f78fd554c02d2d7eae11714040d5f088658ed554c052fb63100e714040
+      bbox:
+      - -83.336912
+      - 32.8832417
+      - -83.3366988
+      - 32.8834239
+    metadata:
+      nrhp:
+        ref: '82002498'
+        name: Elam-Camp House
+        resourceType: building
+        address: 216 Jackson St.
+        city: Gordon
+        county: Wilkinson
+        state: GEORGIA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.33677760999996
+        - 32.883258598000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002498.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002498.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002498
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 029cf282-c584-4f40-bb1f-200818321c59
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 205.0
+          height: 5.272007465362549
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 0.6m
+          centroid: &id003
+          - -83.3368054
+          - 32.8833328
+        topCandidates:
+        - gers: 029cf282-c584-4f40-bb1f-200818321c59
+          version: 2
+          score: 39.4
+          distM: 0.6
+          areaM2: 205.0
+          height: 5.272007465362549
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: f879ce00-2d7c-4da9-8e07-03a53d44feb1
+          version: 4
+          score: 31.4
+          distM: 8.6
+          areaM2: 25.4
+          height: 3.2530713081359863
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.6m
+          centroid:
+          - -83.3369016
+          - 32.8832906
+        - gers: a46823a5-4203-44fe-9753-c2f231c179a4
+          version: 4
+          score: 22.7
+          distM: 17.3
+          areaM2: 22.4
+          height: 1.603878140449524
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.3m
+          centroid:
+          - -83.3369154
+          - 32.8833853
+        - gers: b77a7cf3-ca4b-401f-b1fd-0a7fd9de05db
+          version: 4
+          score: 6.3
+          distM: 33.7
+          areaM2: 155.9
+          height: 7.5983967781066895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3365646
+          - 32.8835962
+        - gers: 62e84fe0-44f5-461e-b67d-47bcab82e0fe
+          version: 2
+          score: 6.1
+          distM: 33.9
+          areaM2: 636.1
+          height: 5.17868709564209
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3364508
+          - 32.8829187
+      review:
+        sculptorAgent: ee1e1ab6-433a-4b17-be90-514a73be551a
+        judgeAgent: bc2448d5-6475-4305-80ff-5a687b6cd1ac
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: upper side/front walls are sparsely fenestrated (one shuttered window and a slit on the rendered
+          elevation) and the roof is a pitched hip rather than the documented virtually flat roof
+        judgeRounds: 2

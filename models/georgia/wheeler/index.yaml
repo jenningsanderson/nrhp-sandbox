@@ -1,0 +1,519 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Wheeler
+countySlug: wheeler
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.795242
+- 31.987068
+- -82.628291
+- 32.188128
+counts:
+  entries: 3
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  cf6b7793-cc61-4bd2-a6ec-f9581c1444af:
+    gersId: cf6b7793-cc61-4bd2-a6ec-f9581c1444af
+    nrhpRefs:
+    - '80001263'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001263'
+    county: Wheeler
+    countySlug: wheeler
+    alsoInCounties: []
+    overture:
+    - gersId: cf6b7793-cc61-4bd2-a6ec-f9581c1444af
+      version: 2
+    footprintProblem: none
+    modelFile: 80001263/candidate.gltf
+    modelPath: models/georgia/wheeler/80001263/candidate.gltf
+    bytes: 324086
+    sha256: 6f045ffda1c9afe6748eb5762b83df7b78b99fe009f09db7ac8eeacdd477147f
+    web:
+    - ref: '80001263'
+      name: Wheeler County Courthouse
+      city: Alamo
+      county: Wheeler
+      address: Pearl St.
+      lon: -82.78225105
+      lat: 32.14817643
+      gers: cf6b7793-cc61-4bd2-a6ec-f9581c1444af
+      eave: 8.0
+      total: 11.6
+    anchor:
+      lon: -82.78225105
+      lat: 32.14817643
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e1fd028b0db254c0336e6aa0f91240405d13776110b254c0d85eb0c0fc1240409d83674213b254c05f5be443f5124040216ef36b10b254c025abc722f2124040e1fd028b0db254c0336e6aa0f9124040
+      bbox:
+      - -82.7824255
+      - 32.1480144
+      - -82.7820766
+      - 32.1483384
+    metadata:
+      nrhp:
+        ref: '80001263'
+        name: Wheeler County Courthouse
+        resourceType: building
+        address: Pearl St.
+        city: Alamo
+        county: Wheeler
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.78224153699995
+        - 32.14804982800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001263.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001263.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001263
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cf6b7793-cc61-4bd2-a6ec-f9581c1444af
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 587.1
+          height: 5.862817764282227
+          name: Wheeler County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Wheeler County Courthouse'
+          centroid: &id003
+          - -82.7822511
+          - 32.1481764
+        topCandidates:
+        - gers: cf6b7793-cc61-4bd2-a6ec-f9581c1444af
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 587.1
+          height: 5.862817764282227
+          name: Wheeler County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 914a3423-1afd-4aea-87bc-1d9491a672e1
+          version: 2
+          score: 15.0
+          distM: 46.5
+          areaM2: 764.1
+          height: 3.128560781478882
+          name: Wheeler County Sheriff's Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.60 'Wheeler County Sheriff's Department'
+          centroid:
+          - -82.7827755
+          - 32.1483536
+        - gers: 5407a19e-9811-4b91-ab6c-aed80adc1570
+          version: 4
+          score: 0.0
+          distM: 52.4
+          areaM2: 224.5
+          height: 3.1773691177368164
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.7818043
+          - 32.1476406
+        - gers: 6130ca84-6b08-49b0-be26-8f88a007ce04
+          version: 4
+          score: 0.0
+          distM: 58.9
+          areaM2: 40.7
+          height: 2.0
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.781951
+          - 32.1475289
+        - gers: be544413-2773-428a-b50d-e08bbbbddcf6
+          version: 4
+          score: 0.0
+          distM: 70.3
+          areaM2: 166.5
+          height: 3.8057143688201904
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.7816797
+          - 32.1485772
+      review:
+        sculptorAgent: 7cfaefce-f3b8-4ee6-87e4-691d437e7d5b
+        judgeAgent: ce66972c-40a4-407c-b29d-eec628c88f29
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: central raised section's hipped roof still reads as a tilted overlapping slab inside its parapet
+          frame, and half the long elevation is blank (text-only evidence, bay count inferred)
+        judgeRounds: 2
+  5d353ac9-ba88-4f9f-bed1-eacac4fb8cad:
+    gersId: 5d353ac9-ba88-4f9f-bed1-eacac4fb8cad
+    nrhpRefs:
+    - '84001301'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wheeler
+    countySlug: wheeler
+    alsoInCounties: []
+    overture:
+    - gersId: 5d353ac9-ba88-4f9f-bed1-eacac4fb8cad
+      version: 4
+    footprintProblem: none
+    modelFile: 84001301/candidate.gltf
+    modelPath: models/georgia/wheeler/84001301/candidate.gltf
+    bytes: 433784
+    sha256: 320c501c8fc2968359df2d13b3c695c2c1325960254a91e8355fd7eeeaf39411
+    web:
+    - ref: '84001301'
+      name: Woodland
+      city: Lumber City
+      county: Wheeler
+      address: GA 19
+      lon: -82.64119796
+      lat: 31.99704488
+      gers: 5d353ac9-ba88-4f9f-bed1-eacac4fb8cad
+      eave: 7.0
+      total: 10.6
+    anchor:
+      lon: -82.64119796
+      lat: 31.99704488
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000d2623abe07a954c087269a513dff3f40c0536ddc07a954c0e56a1aca3fff3f40aeb7cd5408a954c08c0bac883fff3f40795c548b08a954c0604c440944ff3f403c7d4e8b0ba954c0021c316942ff3f40f443b63d0ba954c0234dbc033cff3f40245525db0aa954c058326c393cff3f40181d35cb0aa954c0cad9e0e93aff3f40f0a65b7608a954c05e375b2f3cff3f408b822a7f08a954c046dbe7e73cff3f40d2623abe07a954c087269a513dff3f40
+      bbox:
+      - -82.6413296
+      - 31.9969927
+      - -82.6410976
+      - 31.9971319
+    metadata:
+      nrhp:
+        ref: '84001301'
+        name: Woodland
+        resourceType: building
+        address: GA 19
+        city: Lumber City
+        county: Wheeler
+        state: GEORGIA
+        certDate: 1984-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -82.64129144099996
+        - 31.997067892000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001301.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001301.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001301
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 5d353ac9-ba88-4f9f-bed1-eacac4fb8cad
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 234.8
+          height: 5.282266616821289
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -82.6412207
+          - 31.9970617
+        topCandidates:
+        - gers: 5d353ac9-ba88-4f9f-bed1-eacac4fb8cad
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 234.8
+          height: 5.282266616821289
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: e23778b1-2aaa-4871-ac04-6bede2770141
+          version: 4
+          score: 14.9
+          distM: 25.1
+          areaM2: 130.2
+          height: 5.509535312652588
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.640942
+          - 31.9970979
+        - gers: f9113475-1da2-41ae-87b8-a30f02180d08
+          version: 4
+          score: 0.0
+          distM: 54.7
+          areaM2: 51.1
+          height: 7.425373077392578
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.6409282
+          - 31.997511
+        - gers: 4f87fa64-cdf2-4d8e-9ae4-c48a6eb85bc9
+          version: 4
+          score: 0.0
+          distM: 60.7
+          areaM2: 147.8
+          height: 4.878983497619629
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.6406158
+          - 31.9972741
+        - gers: 09ed35d2-4909-4514-9e17-8b700993ff2f
+          version: 4
+          score: 0.0
+          distM: 68.7
+          areaM2: 54.3
+          height: 1.8862837553024292
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.6406759
+          - 31.9966541
+      review:
+        sculptorAgent: 7cfaefce-f3b8-4ee6-87e4-691d437e7d5b
+        judgeAgent: ce66972c-40a4-407c-b29d-eec628c88f29
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: five-bay front is partly obscured by the porch roof and rear/side elevations remain sparse, with
+          sawnwork discs slightly over-regular
+        judgeRounds: 2
+  eb7daeff-d7da-4e2f-ac0f-9fc28388fd87:
+    gersId: eb7daeff-d7da-4e2f-ac0f-9fc28388fd87
+    nrhpRefs:
+    - '97000923'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97000923'
+    county: Wheeler
+    countySlug: wheeler
+    alsoInCounties: []
+    overture:
+    - gersId: eb7daeff-d7da-4e2f-ac0f-9fc28388fd87
+      version: 4
+    footprintProblem: none
+    modelFile: 97000923/candidate.gltf
+    modelPath: models/georgia/wheeler/97000923/candidate.gltf
+    bytes: 449647
+    sha256: a6d368e88ce6060a43365f3759a6ad1ef6c9f817b37bfb33abbfac9f992eda09
+    web:
+    - ref: '97000923'
+      name: Glenwood High School
+      city: Glenwood
+      county: Wheeler
+      address: 505 3rd Ave.
+      lon: -82.67600683
+      lat: 32.17855973
+      gers: eb7daeff-d7da-4e2f-ac0f-9fc28388fd87
+      eave: 4.4
+      total: 9.2
+    anchor:
+      lon: -82.67600683
+      lat: 32.17855973
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000000cd2e7fe45ab54c02b8a5759db1640405a72cbfd44ab54c031a072a7cf16404020f0c00042ab54c06c425a63d0164040028f5ec342ab54c05557f43dd91640402b98423143ab54c0bb641c23d91640404336357543ab54c08fd9fe3adc1640403e99daad40ab54c07d827ae9dc1640401a7b40ea40ab54c0f364eda5df164040384c344841ab54c0ab70708edf1640400e29ab8e41ab54c04557d8c2e216404075ef970549ab54c04501ecede016404046b3b27d48ab54c0729879bcda1640400cd2e7fe45ab54c02b8a5759db164040
+      bbox:
+      - -82.6763319
+      - 32.1782121
+      - -82.6758227
+      - 32.1787952
+    metadata:
+      nrhp:
+        ref: '97000923'
+        name: Glenwood High School
+        resourceType: building
+        address: 505 3rd Ave.
+        city: Glenwood
+        county: Wheeler
+        state: GEORGIA
+        certDate: 1997-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.67593593749427
+        - 32.178128041153045
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97000923.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97000923.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97000923
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eb7daeff-d7da-4e2f-ac0f-9fc28388fd87
+          version: 4
+          score: 58.8
+          distM: 11.2
+          areaM2: 1591.7
+          height: 4.766411781311035
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 11.2m
+          - polygon-overlap 1.00 of footprint
+          centroid: &id009
+          - -82.6760607
+          - 32.1785571
+        topCandidates:
+        - gers: eb7daeff-d7da-4e2f-ac0f-9fc28388fd87
+          version: 4
+          score: 58.8
+          distM: 11.2
+          areaM2: 1591.7
+          height: 4.766411781311035
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 967f7818-91a2-45f1-8129-34de228af184
+          version: 4
+          score: 30.0
+          distM: 45.5
+          areaM2: 62.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -82.6756151
+          - 32.178501
+        - gers: cf122e46-aa7f-4703-9bf5-54b8d05849e8
+          version: 4
+          score: 30.0
+          distM: 81.9
+          areaM2: 956.1
+          height: 4.466207027435303
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -82.6750774
+          - 32.1787019
+        - gers: 748b57b5-5568-4fea-8c39-b96976a05b33
+          version: 4
+          score: 11.9
+          distM: 159.7
+          areaM2: 275.7
+          height: 3.2337393760681152
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.40 of footprint
+          centroid:
+          - -82.6766211
+          - 32.1767133
+        - gers: b326078a-6869-4dc0-a1ff-7ff8c6096809
+          version: 4
+          score: 0.5
+          distM: 95.4
+          areaM2: 162.3
+          height: 3.313817262649536
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 0.02 of footprint
+          centroid:
+          - -82.6766672
+          - 32.1788428
+      review:
+        sculptorAgent: 7cfaefce-f3b8-4ee6-87e4-691d437e7d5b
+        judgeAgent: ce66972c-40a4-407c-b29d-eec628c88f29
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: ribbon windows read as pale blank trim bands rather than five glazed 12/6 (wings) / 9/9 (sides-rear)
+          / 9/6 (addition) units, and the Spanish Colonial entrance parapet/pediment is small at the far end
+        judgeRounds: 2

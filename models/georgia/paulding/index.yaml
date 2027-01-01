@@ -1,0 +1,544 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Paulding
+countySlug: paulding
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.854252
+- 33.87145
+- -84.723442
+- 33.990998
+counts:
+  entries: 4
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  e9f875d8-4d8b-4c7d-be56-6462e266a1fb:
+    gersId: e9f875d8-4d8b-4c7d-be56-6462e266a1fb
+    nrhpRefs:
+    - 01000494
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 01000494
+    county: Paulding
+    countySlug: paulding
+    alsoInCounties: []
+    overture:
+    - gersId: e9f875d8-4d8b-4c7d-be56-6462e266a1fb
+      version: 2
+    footprintProblem: none
+    modelFile: 01000494/candidate.gltf
+    modelPath: models/georgia/paulding/01000494/candidate.gltf
+    bytes: 95846
+    sha256: a3b06638d4ce663ba8a7ccf877958c8140db2ae9ad95e8bcc2c5f5d5023b3dad
+    web:
+    - ref: 01000494
+      name: Hiram Colored School
+      city: Hiram
+      county: Paulding
+      address: W of GA 92 bet. jct. of Fitzgerald and Ragsdale Sts.
+      lon: -84.75987016
+      lat: 33.88152999
+      gers: e9f875d8-4d8b-4c7d-be56-6462e266a1fb
+      eave: 4.3
+      total: 6.9
+    anchor:
+      lon: -84.75987016
+      lat: 33.88152999
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000007e50bc6fa13055c050583dbbd7f04040b3f0506fa13055c020ce6850d9f04040e26eb5f3a23055c0494d1652d9f04040a1ad39f6a23055c00ba47a21d3f040404ee3288aa13055c0e124cd1fd3f040404ee3288aa13055c0461850b9d3f0404037d208eca03055c0b15879b8d3f040400d535beaa03055c050583dbbd7f040407e50bc6fa13055c050583dbbd7f04040
+      bbox:
+      - -84.7599464
+      - 33.881443
+      - -84.7598215
+      - 33.8816321
+    metadata:
+      nrhp:
+        ref: 01000494
+        name: Hiram Colored School
+        resourceType: building
+        address: W of GA 92 bet. jct. of Fitzgerald and Ragsdale Sts.
+        city: Hiram
+        county: Paulding
+        state: GEORGIA
+        certDate: 2001-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.76002454399998
+        - 33.88144996300008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000494.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000494.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000494
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e9f875d8-4d8b-4c7d-be56-6462e266a1fb
+          version: 2
+          score: 47.9
+          distM: 7.2
+          areaM2: 217.4
+          height: 3.7063188552856445
+          name: The Hiram Rosenwald School & Museum
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 7.2m
+          - name-sim 0.60 'The Hiram Rosenwald School & Museum'
+          centroid: &id003
+          - -84.7598886
+          - 33.8815352
+        topCandidates:
+        - gers: e9f875d8-4d8b-4c7d-be56-6462e266a1fb
+          version: 2
+          score: 47.9
+          distM: 7.2
+          areaM2: 217.4
+          height: 3.7063188552856445
+          name: The Hiram Rosenwald School & Museum
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 03386c14-fd68-4c9c-9cc7-a8d26e6f908c
+          version: 1
+          score: 2.0
+          distM: 38.0
+          areaM2: 96.9
+          height: 4.5
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -84.7601053
+          - 33.8818385
+        - gers: e7ecc488-e249-441b-9f57-6bd07dee700d
+          version: 1
+          score: 0.0
+          distM: 51.8
+          areaM2: 110.6
+          height: 5.6
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -84.7602969
+          - 33.8809727
+        - gers: f922b19d-6ebb-4c24-b7b1-dfdc4f299537
+          version: 4
+          score: 0.0
+          distM: 78.9
+          areaM2: 145.8
+          height: 4.147749900817871
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.759713
+          - 33.8821766
+        - gers: 9d47cb01-40fc-4ce5-aa36-5e99e1683ad4
+          version: 2
+          score: 0.0
+          distM: 87.5
+          areaM2: 198.4
+          height: 3.5300846099853516
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7603195
+          - 33.882276
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: roof planes intersect awkwardly over porch/east room and classroom banks render as irregular X-braced
+          openings; walls tan not white weatherboard
+        judgeRounds: 3
+  unmatched-12000411:
+    gersId: null
+    nrhpRefs:
+    - '12000411'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Paulding
+    countySlug: paulding
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '12000411'
+      name: Fannin--Cooper Farm
+      city: Hiram
+      county: Paulding
+      address: 620 & 511 Smith Rd.
+      lon: -84.73644161942694
+      lat: 33.912590499869204
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '12000411'
+        name: Fannin--Cooper Farm
+        resourceType: district
+        address: 620 & 511 Smith Rd.
+        city: Hiram
+        county: Paulding
+        state: GEORGIA
+        certDate: 2012-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -84.73644161942694
+        - 33.912590499869204
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000411.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000411.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000411
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: def61639-6317-4e08-92bf-7e737456e4d4
+          version: 2
+          score: 30.0
+          distM: 77.1
+          areaM2: 111.5
+          height: 2.503976345062256
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.73656
+          - 33.913339
+        - gers: e3f33972-167b-4c02-9f08-83e2fecadd8b
+          version: 1
+          score: 30.0
+          distM: 93.3
+          areaM2: 109.6
+          height: 5.7
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.736101
+          - 33.913469
+        - gers: 99779dcc-942e-4846-94a8-8d8fe47b9348
+          version: 4
+          score: 30.0
+          distM: 104.2
+          areaM2: 48.5
+          height: 7.532557964324951
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.7357599
+          - 33.9133949
+        - gers: 669323bb-66fa-4110-b9bc-4fdc57e0a6a6
+          version: 1
+          score: 30.0
+          distM: 80.1
+          areaM2: 409.4
+          height: 6.8
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.7372661
+          - 33.9130937
+        - gers: 2ab401b2-655e-4810-b9c7-acc38478fb36
+          version: 2
+          score: 30.0
+          distM: 178.0
+          areaM2: 159.0
+          height: 2.9948980808258057
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.7366047
+          - 33.9142549
+      review: null
+  unmatched-73000637:
+    gersId: null
+    nrhpRefs:
+    - '73000637'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Paulding
+    countySlug: paulding
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73000637'
+      name: Pickett's Mill Battlefield Site
+      city: Dallas
+      county: Paulding
+      address: NE of Dallas off GA 92
+      lon: -84.75535546992683
+      lat: 33.98099787088931
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73000637'
+        name: Pickett's Mill Battlefield Site
+        resourceType: site
+        address: NE of Dallas off GA 92
+        city: Dallas
+        county: Paulding
+        state: GEORGIA
+        certDate: 1973-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -84.75535546992683
+        - 33.98099787088931
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73000637.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73000637.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000637
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  fc68e978-1694-421c-9747-63ae5764b88e:
+    gersId: fc68e978-1694-421c-9747-63ae5764b88e
+    nrhpRefs:
+    - '80001218'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001218'
+    county: Paulding
+    countySlug: paulding
+    alsoInCounties: []
+    overture:
+    - gersId: fc68e978-1694-421c-9747-63ae5764b88e
+      version: 3
+    footprintProblem: none
+    modelFile: 80001218/candidate.gltf
+    modelPath: models/georgia/paulding/80001218/candidate.gltf
+    bytes: 271313
+    sha256: 95c5023acfef21bb32268ad868bc238a7904f6d046c07a13881f150a286fd854
+    web:
+    - ref: '80001218'
+      name: Paulding County Courthouse
+      city: Dallas
+      county: Paulding
+      address: Courthouse Sq.
+      lon: -84.8413674
+      lat: 33.9240334
+      gers: fc68e978-1694-421c-9747-63ae5764b88e
+      eave: 9.2
+      total: 19.0
+    anchor:
+      lon: -84.8413674
+      lat: 33.9240334
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000022000000d9243fe2d73555c080947dfc4af640403e2fcb8dd83555c0196140e54ef640400ebf9b6ed93555c0d8158e7b4ef64040fc98c57ad93555c0aef204c24ef64040fbeeb14fdb3555c031618fe44df64040efb6c13fdb3555c014909b864df64040efb32506dc3555c08b7e7e294df6404054f2fb48db3555c02ee411dc48f64040ae26f49fda3555c069fcc22b49f64040de938785da3555c0db89929048f640406caa93d8da3555c0885d256948f640403d29931ada3555c01986d91544f64040550ca194da3555c0fbe2f7db43f64040f5a7435dda3555c025c4019942f640406ddb4136da3555c00236d6b441f6404020e57162d93555c0c603801942f6404079baa937d93555c0fc5ef9e241f64040735996f9d83555c091f0bdbf41f640403858eebbd83555c0492a53cc41f64040e5147882d83555c0af939ff941f6404062646e63d83555c0c02ca34742f64040f63a4e76d83555c03d34e2b842f640405cec5113d83555c0a29d2ee642f640409835b1c0d73555c0f6c99b0d43f64040689a0bb7d73555c096653ed642f6404039a6dd9ed63555c007639f5b43f64040390202e7d63555c06693b2fb44f64040e5d594bfd63555c0c5c9fd0e45f6404068b4b002d73555c08907399446f6404003626de7d63555c04141cea046f64040c72f174cd73555c0649bafed48f640408c457820d73555c0ed50a80249f640403ed6427fd73555c00f7d772b4bf64040d9243fe2d73555c080947dfc4af64040
+      bbox:
+      - -84.8415542
+      - 33.9238802
+      - -84.8412244
+      - 33.9242827
+    metadata:
+      nrhp:
+        ref: '80001218'
+        name: Paulding County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Dallas
+        county: Paulding
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.84125218199995
+        - 33.92407016000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001218.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001218.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001218
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: fc68e978-1694-421c-9747-63ae5764b88e
+          version: 3
+          score: 39.7
+          distM: 0.3
+          areaM2: 835.4
+          height: 9.0
+          name: Dallas City Hall
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 0.3m
+          centroid: &id006
+          - -84.8413815
+          - 33.9240846
+        topCandidates:
+        - gers: fc68e978-1694-421c-9747-63ae5764b88e
+          version: 3
+          score: 39.7
+          distM: 0.3
+          areaM2: 835.4
+          height: 9.0
+          name: Dallas City Hall
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 414d1a40-3cd3-4817-878e-c669fe2d470d
+          version: 1
+          score: 30.8
+          distM: 9.2
+          areaM2: 41.8
+          height: 15.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 9.2m
+          centroid:
+          - -84.8412677
+          - 33.9239509
+        - gers: 7e34f957-7fdd-4aec-aafa-2435cd5499a3
+          version: 3
+          score: 21.0
+          distM: 19.0
+          areaM2: 311.7
+          height: 6.066506385803223
+          name: Dallas Police Station
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.0m
+          centroid:
+          - -84.8409417
+          - 33.9241028
+        - gers: c07720ff-3801-4700-9c51-3dbedac72994
+          version: 1
+          score: 17.2
+          distM: 22.8
+          areaM2: 134.6
+          height: 7.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -84.8409253
+          - 33.923988
+        - gers: f2edfbf7-c355-475a-bef6-60fab5fce9b9
+          version: 1
+          score: 12.8
+          distM: 27.2
+          areaM2: 253.6
+          height: 7.0
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.8408877
+          - 33.923895
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: five-stage tower/open belfry and huge round-arch entry do not read; tower placement SE vs nomination
+          SW unresolved (text-only)
+        judgeRounds: 3

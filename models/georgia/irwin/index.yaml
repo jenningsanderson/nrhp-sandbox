@@ -1,0 +1,491 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Irwin
+countySlug: irwin
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.400041
+- 31.581771
+- -83.238135
+- 31.674622
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  2e7ec3d1-3673-49e1-98fd-614cfac70f88:
+    gersId: 2e7ec3d1-3673-49e1-98fd-614cfac70f88
+    nrhpRefs:
+    - 04001186
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 04001186
+    county: Irwin
+    countySlug: irwin
+    alsoInCounties: []
+    overture:
+    - gersId: 2e7ec3d1-3673-49e1-98fd-614cfac70f88
+      version: 2
+    footprintProblem: none
+    modelFile: 04001186/candidate.gltf
+    modelPath: models/georgia/irwin/04001186/candidate.gltf
+    bytes: 235153
+    sha256: c5714f50544458582150b62985d4cde60feef25f8e8875173ae414b6a8d7371f
+    web:
+    - ref: 04001186
+      name: Ocilla Public School
+      city: Ocilla
+      county: Irwin
+      address: 4th and Alder Sts.
+      lon: -83.2537584
+      lat: 31.5949216
+      gers: 2e7ec3d1-3673-49e1-98fd-614cfac70f88
+      eave: 4.6
+      total: 8.4
+    anchor:
+      lon: -83.2537584
+      lat: 31.5949216
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b00000007b64ab038d054c036069d103a983f406c95607138d054c034f5ba4560983f40a6457d923bd054c0b7d3d68860983f40882cd2c43bd054c04e7ff62345983f401651137d3ed054c030664b5645983f401c28f04e3ed054c099ba2bbb60983f409d9e776341d054c01c9947fe60983f405001309e41d054c02d793c2d3f983f4003b2d7bb3fd054c04b92e7fa3e983f40d32d3bc43fd054c03bc3d4963a983f4007b64ab038d054c036069d103a983f40
+      bbox:
+      - -83.254005
+      - 31.594636
+      - -83.253445
+      - 31.59523
+    metadata:
+      nrhp:
+        ref: 04001186
+        name: Ocilla Public School
+        resourceType: building
+        address: 4th and Alder Sts.
+        city: Ocilla
+        county: Irwin
+        state: GEORGIA
+        certDate: 2004-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -83.25362912899999
+        - 31.59470371100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001186
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 2e7ec3d1-3673-49e1-98fd-614cfac70f88
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 2532.0
+          height: 4.376407623291016
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -83.2537188
+          - 31.5949169
+        topCandidates:
+        - gers: 2e7ec3d1-3673-49e1-98fd-614cfac70f88
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 2532.0
+          height: 4.376407623291016
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 096a404f-6f47-4ca9-a304-628e191ee53c
+          version: 2
+          score: 13.0
+          distM: 124.6
+          areaM2: 1051.2
+          height: 4.695976257324219
+          name: Ocilla United Methodist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Ocilla United Methodist Church'
+          centroid:
+          - -83.252197
+          - 31.5940462
+        - gers: 4bc997cf-e2ef-4c63-9ffc-a592f7d1819e
+          version: 2
+          score: 0.0
+          distM: 48.6
+          areaM2: 142.9
+          height: 3.6903226375579834
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.253047
+          - 31.594783
+        - gers: 9d1f3339-1e02-427e-817d-05dc5b9d86e5
+          version: 2
+          score: 0.0
+          distM: 50.0
+          areaM2: 108.2
+          height: 3.6336514949798584
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.253044
+          - 31.5946535
+        - gers: aada658c-af38-4357-bc18-379c8503e0ce
+          version: 1
+          score: 0.0
+          distM: 51.2
+          areaM2: 135.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.25306
+          - 31.594496
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: U-plan classroom wings/auditorium read in massing but banks of sash and ornate arched auditorium
+          entrances/windows remain small/sparse, so the Colonial Revival facade does not fully read; c.1960 block simplified
+          to a low link
+        judgeRounds: 2
+  unmatched-80001094:
+    gersId: null
+    nrhpRefs:
+    - '80001094'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Irwin
+    countySlug: irwin
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80001094'
+      name: Davis, Jefferson, Capture Site
+      city: Irwinville
+      county: Irwin
+      address: N of Irwinville
+      lon: -83.38704058933328
+      lat: 31.66462236100006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80001094'
+        name: Davis, Jefferson, Capture Site
+        resourceType: site
+        address: N of Irwinville
+        city: Irwinville
+        county: Irwin
+        state: GEORGIA
+        certDate: 1980-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -83.38704058933328
+        - 31.66462236100006
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001094.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001094.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001094
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: f52ea7a8-2248-445c-9c39-3a87e2f8520b
+          version: 1
+          score: 30.0
+          distM: 71.8
+          areaM2: 27.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.3870099
+          - 31.6639324
+        - gers: ec21dbb6-8d88-4cdd-8d6d-156416287c1a
+          version: 2
+          score: 30.0
+          distM: 67.5
+          areaM2: 307.8
+          height: 3.5002188682556152
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.3871377
+          - 31.6639391
+        - gers: 820f7246-bb77-41c5-bcea-4203e4e834a3
+          version: 1
+          score: 30.0
+          distM: 80.7
+          areaM2: 13.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.3873446
+          - 31.6639181
+        - gers: 21359eaf-dac9-47c6-b836-5c5345cafbf9
+          version: 1
+          score: 30.0
+          distM: 83.1
+          areaM2: 26.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.3878651
+          - 31.6642765
+        - gers: a5a8039e-2e84-4028-9327-481bc00a4bee
+          version: 2
+          score: 30.0
+          distM: 119.6
+          areaM2: 201.0
+          height: 3.5304934978485107
+          name: Manager's House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.3875119
+          - 31.6635189
+      review: null
+  e8fbe796-9f12-4077-a893-7382a1c5ae03:
+    gersId: e8fbe796-9f12-4077-a893-7382a1c5ae03
+    nrhpRefs:
+    - '80001095'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001095'
+    county: Irwin
+    countySlug: irwin
+    alsoInCounties: []
+    overture:
+    - gersId: e8fbe796-9f12-4077-a893-7382a1c5ae03
+      version: 2
+    footprintProblem: none
+    modelFile: 80001095/candidate.gltf
+    modelPath: models/georgia/irwin/80001095/candidate.gltf
+    bytes: 452289
+    sha256: c3b3aa046b512364a3013e7eb7973e6e1a3b9aa7415cb3b8139bf4516ae9dd9f
+    web:
+    - ref: '80001095'
+      name: Irwin County Courthouse
+      city: Ocilla
+      county: Irwin
+      address: 2nd St.
+      lon: -83.2511515
+      lat: 31.5917674
+      gers: e8fbe796-9f12-4077-a893-7382a1c5ae03
+      eave: 8.0
+      total: 17.0
+    anchor:
+      lon: -83.2511515
+      lat: 31.5917674
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000009cc24a0515d054c098c3ee3b86973f40e388b5f814d054c0ed9c668176973f40e4bcff8f13d054c08e942d9276973f40fcfecd8b13d054c0ee04fbaf73973f40271422e010d054c08ffcc1c073973f40f78f85e810d054c0fb03e5b67d973f40bc5d2f4d11d054c0fb03e5b67d973f408cd9925511d054c0ccd0782288973f40cc7a319413d054c02bd9b11188973f40e4bcff8f13d054c038bbb54c86973f409cc24a0515d054c098c3ee3b86973f40
+      bbox:
+      - -83.251283
+      - 31.591609
+      - -83.25103
+      - 31.591921
+    metadata:
+      nrhp:
+        ref: '80001095'
+        name: Irwin County Courthouse
+        resourceType: building
+        address: 2nd St.
+        city: Ocilla
+        county: Irwin
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.25113500399993
+        - 31.591771424000058
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001095.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001095.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001095
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e8fbe796-9f12-4077-a893-7382a1c5ae03
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 708.2
+          height: 7.037797451019287
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -83.2511556
+          - 31.5917628
+        topCandidates:
+        - gers: e8fbe796-9f12-4077-a893-7382a1c5ae03
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 708.2
+          height: 7.037797451019287
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 692915e2-fdea-4f98-910f-e20a87157191
+          version: 2
+          score: 29.2
+          distM: 27.1
+          areaM2: 776.0
+          height: 3.6588850021362305
+          name: Irwin County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Irwin County Library'
+          centroid:
+          - -83.2515761
+          - 31.5915654
+        - gers: 13629bc5-ca8c-4035-aa5b-a27b9f929d41
+          version: 2
+          score: 25.0
+          distM: 90.8
+          areaM2: 481.5
+          height: 4.914663791656494
+          name: Ocilla Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -83.2503321
+          - 31.5924457
+        - gers: 26adadc0-a6c9-4f14-bdb7-f1a9244f8fde
+          version: 2
+          score: 16.2
+          distM: 110.0
+          areaM2: 694.1
+          height: 3.6300926208496094
+          name: Irwin County Jail
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Irwin County Jail'
+          centroid:
+          - -83.2501444
+          - 31.5909424
+        - gers: 77bfcf46-4dda-4668-8b8b-d9b61760cff3
+          version: 2
+          score: 0.0
+          distM: 63.6
+          areaM2: 346.7
+          height: 5.180983543395996
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.250866
+          - 31.5924055
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: tetrastyle pedimented facades are present on the visible sides but pediments are thin/floating
+          slabs and columns stand detached from the wall plane; hooded clocks do not read on the domed tower
+        judgeRounds: 2

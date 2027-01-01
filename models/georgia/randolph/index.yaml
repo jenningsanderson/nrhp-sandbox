@@ -1,0 +1,443 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Randolph
+countySlug: randolph
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.817089
+- 31.750473
+- -84.601439
+- 31.789325
+counts:
+  entries: 3
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  unmatched-75000607:
+    gersId: null
+    nrhpRefs:
+    - '75000607'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000607'
+      name: Cuthbert Historic District
+      city: Cuthbert
+      county: Randolph
+      address: Centered around U.S. 82 and U.S. 27
+      lon: -84.80408879699996
+      lat: 31.77932465500004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75000607'
+        name: Cuthbert Historic District
+        resourceType: district
+        address: Centered around U.S. 82 and U.S. 27
+        city: Cuthbert
+        county: Randolph
+        state: GEORGIA
+        certDate: 1975-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 34
+        point:
+        - -84.80408879699996
+        - 31.77932465500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000607.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000607.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000607
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f8ed6304-dcce-492c-9be0-be2d044e8158
+          version: 4
+          score: 13.5
+          distM: 26.5
+          areaM2: 75.1
+          height: 3.7793867588043213
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.803771
+          - 31.7792372
+        - gers: 712e6a0e-3096-45a7-be1f-b3bfb1daf433
+          version: 4
+          score: 0.0
+          distM: 50.9
+          areaM2: 141.5
+          height: 2.6401805877685547
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8038404
+          - 31.7788423
+        - gers: 38005a36-1ffc-4983-a1a9-19bf4711695b
+          version: 4
+          score: 0.0
+          distM: 63.0
+          areaM2: 114.9
+          height: 2.1839599609375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8035173
+          - 31.7788744
+        - gers: 7b79fe2e-65f0-41bc-ae0d-43b9529de4c7
+          version: 4
+          score: 0.0
+          distM: 64.0
+          areaM2: 94.4
+          height: 3.3843417167663574
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8033534
+          - 31.7792221
+        - gers: fac9786a-a126-4ced-a483-f2283df4f496
+          version: 4
+          score: 0.0
+          distM: 66.5
+          areaM2: 39.9
+          height: 5.065810680389404
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8033989
+          - 31.7790909
+      review: null
+  938f3410-4b80-4713-89a4-22dfb8e1c9d7:
+    gersId: 938f3410-4b80-4713-89a4-22dfb8e1c9d7
+    nrhpRefs:
+    - '82002460'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 938f3410-4b80-4713-89a4-22dfb8e1c9d7
+      version: 4
+    footprintProblem: none
+    modelFile: 82002460/candidate.gltf
+    modelPath: models/georgia/randolph/82002460/candidate.gltf
+    bytes: 144513
+    sha256: d643d3b280e0e25446750a49ff261655161612fcb1f0749b7d8386e222360d77
+    web:
+    - ref: '82002460'
+      name: Henderson, Fletcher, House
+      city: Cuthbert
+      county: Randolph
+      address: 1016 Andrew St.
+      lon: -84.79532078
+      lat: 31.76367595
+      gers: 938f3410-4b80-4713-89a4-22dfb8e1c9d7
+      eave: 3.9
+      total: 7.4
+    anchor:
+      lon: -84.79532078
+      lat: 31.76367595
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000013549e8ae53255c071708edf80c33f4031afc854e63255c03be702f280c33f407e912b50e63255c0a535615683c33f406c2002b3e73255c0bda5417683c33f408379d9c0e73255c0fc9353967cc33f40ae2f6d93e53255c0432cac657cc33f4013549e8ae53255c071708edf80c33f40
+      bbox:
+      - -84.7953951
+      - 31.7636169
+      - -84.7952601
+      - 31.7637247
+    metadata:
+      nrhp:
+        ref: '82002460'
+        name: Henderson, Fletcher, House
+        resourceType: building
+        address: 1016 Andrew St.
+        city: Cuthbert
+        county: Randolph
+        state: GEORGIA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.79528308199997
+        - 31.763749661000077
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002460.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002460.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002460
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 938f3410-4b80-4713-89a4-22dfb8e1c9d7
+          version: 4
+          score: 36.3
+          distM: 3.7
+          areaM2: 127.4
+          height: 4.526579856872559
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.7m
+          centroid: &id003
+          - -84.7953333
+          - 31.763666
+        topCandidates:
+        - gers: 938f3410-4b80-4713-89a4-22dfb8e1c9d7
+          version: 4
+          score: 36.3
+          distM: 3.7
+          areaM2: 127.4
+          height: 4.526579856872559
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c838b50d-2491-44ce-9f00-92ef3bef962b
+          version: 4
+          score: 30.6
+          distM: 9.4
+          areaM2: 177.6
+          height: 2.583754539489746
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.4m
+          centroid:
+          - -84.795317
+          - 31.7638876
+        - gers: fa152135-c7e2-4f23-9837-cef5c89d0efc
+          version: 4
+          score: 17.3
+          distM: 22.7
+          areaM2: 137.2
+          height: 2.311131715774536
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.7m
+          centroid:
+          - -84.7953273
+          - 31.7634965
+        - gers: 2152e2d1-b168-4c35-8082-73fe6bdf7c04
+          version: 4
+          score: 3.6
+          distM: 36.4
+          areaM2: 227.5
+          height: 3.118191957473755
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7951288
+          - 31.7641483
+        - gers: 395af088-3c60-4ee4-957a-077946858897
+          version: 4
+          score: 0.0
+          distM: 43.8
+          areaM2: 220.7
+          height: 2.9738903045654297
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7953281
+          - 31.7632877
+      review:
+        sculptorAgent: 7ea453e9-37c2-4583-896e-1bcd7c5c23ed
+        judgeAgent: af25f5ea-612d-480f-9311-b79bd9ebb779
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: main roof still reads pyramidal/hipped in isometric render rather than a clear tin gable, though
+          stage-5 steepening, cornice/eave-return blocks and screened-porch panels landed
+        judgeRounds: 2
+  unmatched-85001935:
+    gersId: null
+    nrhpRefs:
+    - '85001935'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85001935'
+      name: Shellman Historic District
+      city: Shellman
+      county: Randolph
+      address: Roughly bounded by Dean, Church, Mary Lou, Ward, Pecan and Pine Sts.
+      lon: -84.61443907178679
+      lat: 31.760473498357463
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85001935'
+        name: Shellman Historic District
+        resourceType: district
+        address: Roughly bounded by Dean, Church, Mary Lou, Ward, Pecan and Pine Sts.
+        city: Shellman
+        county: Randolph
+        state: GEORGIA
+        certDate: 1985-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 163
+        point:
+        - -84.61443907178679
+        - 31.760473498357463
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001935.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001935.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001935
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 41407d9f-41b9-4848-af71-a3ba49bff841
+          version: 1
+          score: 61.7
+          distM: 8.3
+          areaM2: 70.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.6143198
+          - 31.7604028
+        - gers: 2936b213-68c4-4f91-98d9-ff02d202da1a
+          version: 1
+          score: 58.0
+          distM: 12.0
+          areaM2: 31.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.6142945
+          - 31.7605539
+        - gers: 7ad37c03-c848-4e23-98c3-94e76a5ed3fa
+          version: 2
+          score: 49.3
+          distM: 20.7
+          areaM2: 477.2
+          height: 4.37217378616333
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.6141071
+          - 31.7606782
+        - gers: c66ad3f1-b69f-4e9c-b22d-4f8741d1d354
+          version: 2
+          score: 40.2
+          distM: 29.8
+          areaM2: 283.1
+          height: 4.73297119140625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.6140585
+          - 31.760302
+        - gers: d3808dd0-c9e1-472e-8a82-4e8953609477
+          version: 1
+          score: 30.0
+          distM: 41.9
+          areaM2: 99.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.6144053
+          - 31.7608819
+      review: null

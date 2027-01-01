@@ -1,0 +1,539 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Houston
+countySlug: houston
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.830736
+- 32.37601
+- -83.587032
+- 32.629973
+counts:
+  entries: 4
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  bc9941ca-29e2-4e26-831a-008ebe0e0ea8:
+    gersId: bc9941ca-29e2-4e26-831a-008ebe0e0ea8
+    nrhpRefs:
+    - '04000241'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; assumptive <=25m
+      score23
+    heldRefs:
+    - '04000241'
+    county: Houston
+    countySlug: houston
+    alsoInCounties: []
+    overture:
+    - gersId: bc9941ca-29e2-4e26-831a-008ebe0e0ea8
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 04000241/candidate.gltf
+    modelPath: models/georgia/houston/04000241/candidate.gltf
+    bytes: 230807
+    sha256: 005ec14f01fe05fb664da1f7a403b91af77cd049b20849acd48bd758d12f0401
+    web:
+    - ref: '04000241'
+      name: New Perry Hotel
+      city: Perry
+      county: Houston
+      address: 800 Main St.
+      lon: -83.73341725
+      lat: 32.4569445
+      gers: bc9941ca-29e2-4e26-831a-008ebe0e0ea8
+      eave: 10.4
+      total: 13.2
+    anchor:
+      lon: -83.73341725
+      lat: 32.4569445
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000003fff3d78edee54c005fc1a49823a4040bd8bf7e3f6ee54c01ff46c567d3a4040828debdff5ee54c0342f87dd773a4040d314014eefee54c0a9f7544e7b3a404097e2aab2efee54c0c0eb33677d3a404021cced5eeeee54c0d7135d177e3a404027a3ca30eeee54c09c1551137d3a4040cea5b8aaecee54c0f52c08e57d3a40403fff3d78edee54c005fc1a49823a4040
+      bbox:
+      - -83.733819
+      - 32.456783
+      - -83.733195
+      - 32.457101
+    metadata:
+      nrhp:
+        ref: '04000241'
+        name: New Perry Hotel
+        resourceType: building
+        address: 800 Main St.
+        city: Perry
+        county: Houston
+        state: GEORGIA
+        certDate: 2004-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -83.73326572599996
+        - 32.45675509700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000241.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000241.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000241
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive <=25m score23
+        chosen:
+          gers: bc9941ca-29e2-4e26-831a-008ebe0e0ea8
+          version: 2
+          score: 23.0
+          distM: 17.0
+          areaM2: 1000.8
+          height: 4.889333248138428
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 17.0m
+          centroid: &id003
+          - -83.7335201
+          - 32.4569427
+        topCandidates:
+        - gers: ef6f4000-08eb-46f0-8d5a-8d0b5ec4b61e
+          version: 2
+          score: 23.1
+          distM: 16.9
+          areaM2: 886.1
+          height: 4.5404744148254395
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.9m
+          centroid:
+          - -83.7332641
+          - 32.456488
+        - gers: bc9941ca-29e2-4e26-831a-008ebe0e0ea8
+          version: 2
+          score: 23.0
+          distM: 17.0
+          areaM2: 1000.8
+          height: 4.889333248138428
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 27a37ce3-44bd-4324-b364-57701699e3e6
+          version: 2
+          score: 0.0
+          distM: 58.0
+          areaM2: 245.4
+          height: 3.6724343299865723
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.732571
+          - 32.4569388
+        - gers: 38ea45f0-192c-458c-8f2d-abf3d25daa12
+          version: 2
+          score: 0.0
+          distM: 42.0
+          areaM2: 771.7
+          height: 4.981381416320801
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.733005
+          - 32.4563045
+        - gers: 96a83bdd-515c-452e-a0e0-7914faac7313
+          version: 2
+          score: 0.0
+          distM: 75.6
+          areaM2: 584.1
+          height: 5.006278038024902
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.7325775
+          - 32.4573765
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: identity assumptive (score 23.0, near-equidistant motel-court candidate) and portico still recessed/under-scaled
+          vs monumental three-part facade
+        judgeRounds: 3
+  a2f32a01-aef3-4c33-930f-4d54d882a898:
+    gersId: a2f32a01-aef3-4c33-930f-4d54d882a898
+    nrhpRefs:
+    - '07001336'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '07001336'
+    county: Houston
+    countySlug: houston
+    alsoInCounties: []
+    overture:
+    - gersId: a2f32a01-aef3-4c33-930f-4d54d882a898
+      version: 2
+    footprintProblem: none
+    modelFile: 07001336/candidate.gltf
+    modelPath: models/georgia/houston/07001336/candidate.gltf
+    bytes: 116619
+    sha256: b73b73dc2144fa387ce52a4121b99df599d1619aca942cb51c54036eb5ffdaa1
+    web:
+    - ref: '07001336'
+      name: Warner Robins Depot
+      city: Warner Robins
+      county: Houston
+      address: 1st St.
+      lon: -83.60013763
+      lat: 32.6201059
+      gers: a2f32a01-aef3-4c33-930f-4d54d882a898
+      eave: 3.9
+      total: 6.1
+    anchor:
+      lon: -83.60013763
+      lat: 32.6201059
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004c88b9a46ae654c09c37a9c3654f404065ea645f68e654c00ec237a8584f40404864c4aa66e654c0e456f77e594f404065a2adef68e654c072cc689a664f40404c88b9a46ae654c09c37a9c3654f4040
+      bbox:
+      - -83.600259
+      - 32.6198931
+      - -83.6000163
+      - 32.6203187
+    metadata:
+      nrhp:
+        ref: '07001336'
+        name: Warner Robins Depot
+        resourceType: building
+        address: 1st St.
+        city: Warner Robins
+        county: Houston
+        state: GEORGIA
+        certDate: 2008-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.60003197999998
+        - 32.61997335500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001336.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001336.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001336
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a2f32a01-aef3-4c33-930f-4d54d882a898
+          version: 2
+          score: 39.7
+          distM: 0.3
+          areaM2: 468.5
+          height: 3.8335070610046387
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.3m
+          centroid: &id006
+          - -83.6001376
+          - 32.6201059
+        topCandidates:
+        - gers: a2f32a01-aef3-4c33-930f-4d54d882a898
+          version: 2
+          score: 39.7
+          distM: 0.3
+          areaM2: 468.5
+          height: 3.8335070610046387
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 873c98a8-527c-48d3-aa38-82d83a699111
+          version: 4
+          score: 0.0
+          distM: 59.7
+          areaM2: 79.5
+          height: 4.551424026489258
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.600271
+          - 32.6205074
+        - gers: 9c524bd2-bc70-4e46-8555-e6de7e9c7040
+          version: 4
+          score: 0.0
+          distM: 74.9
+          areaM2: 188.9
+          height: 5.015307903289795
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.6003335
+          - 32.6207093
+        - gers: 0a006649-8121-43d9-a654-0e33a2b67d17
+          version: 4
+          score: 0.0
+          distM: 99.4
+          areaM2: 14.5
+          height: 3.382608652114868
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.6011124
+          - 32.6199148
+        - gers: e4ea6fad-f4bf-482e-8e7b-12812c98875e
+          version: 2
+          score: 0.0
+          distM: 92.0
+          areaM2: 318.2
+          height: 3.25522518157959
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.600262
+          - 32.6190273
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 2.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: concourse roof reads as separate wedge and brick renders tan; projecting office bay weak
+        judgeRounds: 3
+  unmatched-79000731:
+    gersId: null
+    nrhpRefs:
+    - '79000731'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Houston
+    countySlug: houston
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79000731'
+      name: Davis-Felton Plantation
+      city: Henderson
+      county: Houston
+      address: NW of Henderson on Felton Rd.
+      lon: -83.81773615992579
+      lat: 32.386009878459504
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79000731'
+        name: Davis-Felton Plantation
+        resourceType: district
+        address: NW of Henderson on Felton Rd.
+        city: Henderson
+        county: Houston
+        state: GEORGIA
+        certDate: 1979-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -83.81773615992579
+        - 32.386009878459504
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000731.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000731.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000731
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: cdd224a3-d157-4978-8c46-beec3b2ab5f8
+          version: 4
+          score: 30.0
+          distM: 92.6
+          areaM2: 51.9
+          height: 4.443361759185791
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.81865
+          - 32.3855976
+        - gers: 1ddadff5-891a-4752-8195-d78e8546fd3e
+          version: 4
+          score: 30.0
+          distM: 93.4
+          areaM2: 353.7
+          height: 6.774487018585205
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.8182343
+          - 32.385122
+        - gers: 3555b926-3bde-4ad6-a90f-1d0b255971f7
+          version: 4
+          score: 30.0
+          distM: 142.3
+          areaM2: 163.8
+          height: 3.708012342453003
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.8170513
+          - 32.387257
+        - gers: 454636d6-f01d-4a1e-8ebf-665ff3a75ddb
+          version: 4
+          score: 30.0
+          distM: 156.7
+          areaM2: 155.3
+          height: 1.8405855894088745
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.8186582
+          - 32.3872813
+        - gers: ae213601-28ab-4a05-87d1-d0eb3fba9f0a
+          version: 4
+          score: 30.0
+          distM: 183.4
+          areaM2: 120.6
+          height: 2.9780218601226807
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.8172209
+          - 32.3876911
+      review: null
+  unmatched-91000681:
+    gersId: null
+    nrhpRefs:
+    - '91000681'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: zero candidates
+    heldRefs: []
+    county: Houston
+    countySlug: houston
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '91000681'
+      name: Log Dogtrot House
+      city: Kathleen
+      county: Houston
+      address: 0.5 mi. E of jct. of GA 247 and Story St.
+      lon: -83.60108778099999
+      lat: 32.49607462500006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '91000681'
+        name: Log Dogtrot House
+        resourceType: building
+        address: 0.5 mi. E of jct. of GA 247 and Story St.
+        city: Kathleen
+        county: Houston
+        state: GEORGIA
+        certDate: 1991-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -83.60108778099999
+        - 32.49607462500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91000681.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91000681.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91000681
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

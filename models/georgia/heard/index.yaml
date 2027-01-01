@@ -1,0 +1,186 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Heard
+countySlug: heard
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -85.112126
+- 33.270226
+- -85.086126
+- 33.290226
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  b42d944c-412b-4a98-b392-90bd36d45b29:
+    gersId: b42d944c-412b-4a98-b392-90bd36d45b29
+    nrhpRefs:
+    - '81000199'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Heard
+    countySlug: heard
+    alsoInCounties: []
+    overture:
+    - gersId: b42d944c-412b-4a98-b392-90bd36d45b29
+      version: 2
+    footprintProblem: none
+    modelFile: 81000199/candidate.gltf
+    modelPath: models/georgia/heard/81000199/candidate.gltf
+    bytes: 195937
+    sha256: 428fa15447cdab1131955819f3a03a50f2f566592bb50ecedfccec46e4160e75
+    web:
+    - ref: '81000199'
+      name: Heard County Jail
+      city: Franklin
+      county: Heard
+      address: Court Sq. and Shady Lane
+      lon: -85.0992165
+      lat: 33.280327
+      gers: b42d944c-412b-4a98-b392-90bd36d45b29
+      eave: 6.8
+      total: 13.5
+    anchor:
+      lon: -85.0992165
+      lat: 33.280327
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000037c5e3a25a4655c0a5f5b704e0a3404068976f7d584655c0a5f5b704e0a3404068976f7d584655c0eb39e97de3a3404037c5e3a25a4655c0eb39e97de3a3404037c5e3a25a4655c0a5f5b704e0a34040
+      bbox:
+      - -85.099282
+      - 33.280274
+      - -85.099151
+      - 33.28038
+    metadata:
+      nrhp:
+        ref: '81000199'
+        name: Heard County Jail
+        resourceType: building
+        address: Court Sq. and Shady Lane
+        city: Franklin
+        county: Heard
+        state: GEORGIA
+        certDate: 1981-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -85.09912610899994
+        - 33.28022623700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000199.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000199.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000199
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b42d944c-412b-4a98-b392-90bd36d45b29
+          version: 2
+          score: 34.2
+          distM: 5.8
+          areaM2: 142.8
+          height: 4.769009113311768
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 5.8m
+          centroid: &id003
+          - -85.0992165
+          - 33.280327
+        topCandidates:
+        - gers: b42d944c-412b-4a98-b392-90bd36d45b29
+          version: 2
+          score: 34.2
+          distM: 5.8
+          areaM2: 142.8
+          height: 4.769009113311768
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c43385d1-2609-47e6-b45d-337956954daa
+          version: 1
+          score: 20.1
+          distM: 19.9
+          areaM2: 284.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.9m
+          centroid:
+          - -85.0993104
+          - 33.2799653
+        - gers: f51739ab-bb34-40a8-a63a-c23c2f7c1090
+          version: 2
+          score: 11.6
+          distM: 28.4
+          areaM2: 118.7
+          height: 2.866506576538086
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -85.0991695
+          - 33.2805425
+        - gers: 2c3c2b91-cce1-4f3f-9476-547223c97472
+          version: 1
+          score: 11.4
+          distM: 28.6
+          areaM2: 393.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -85.0987348
+          - 33.28039
+        - gers: 992f8ce9-ddb1-49c3-bece-65ca3f28a9a4
+          version: 2
+          score: 0.0
+          distM: 46.4
+          areaM2: 702.2
+          height: 3.9874565601348877
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -85.0985791
+          - 33.2806111
+      review:
+        sculptorAgent: 7ea453e9-37c2-4583-896e-1bcd7c5c23ed
+        judgeAgent: af25f5ea-612d-480f-9311-b79bd9ebb779
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: side-elevation barred-window rhythm still reads sparse against Photo 1 and the red brick washes
+          pale in render, though the stage-5 corbelled cornice, window bars and smaller chimneys landed
+        judgeRounds: 2

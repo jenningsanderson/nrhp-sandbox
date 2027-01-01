@@ -1,0 +1,527 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Cook
+countySlug: cook
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.43803
+- 31.126751
+- -83.409575
+- 31.149158
+counts:
+  entries: 3
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  097c1a8e-1a24-49f0-bdc8-37f9a8b9f479:
+    gersId: 097c1a8e-1a24-49f0-bdc8-37f9a8b9f479
+    nrhpRefs:
+    - 08001319
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 08001319
+    county: Cook
+    countySlug: cook
+    alsoInCounties: []
+    overture:
+    - gersId: 097c1a8e-1a24-49f0-bdc8-37f9a8b9f479
+      version: 2
+    footprintProblem: too-big
+    modelFile: 08001319/candidate.gltf
+    modelPath: models/georgia/cook/08001319/candidate.gltf
+    bytes: 159139
+    sha256: 09ce9c1c04a00cce68848cdd5a1faacaf446939de415bff168d28f8cca707d36
+    web:
+    - ref: 08001319
+      name: United States Post Office-Adel, Georgia
+      city: Adel
+      county: Cook
+      address: 115 E. 4th St.
+      lon: -83.4226459
+      lat: 31.1369353
+      gers: 097c1a8e-1a24-49f0-bdc8-37f9a8b9f479
+      eave: 5.8
+      total: 8.6
+    anchor:
+      lon: -83.4226459
+      lat: 31.1369353
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000002ab638190bdb54c0ab5d13d21a233f40c2c47afe0fdb54c0fbdef0cc15233f40cfbd874b0edb54c0a039460d01233f401f11532209db54c0b535221807233f402ab638190bdb54c0ab5d13d21a233f40
+      bbox:
+      - -83.4228512
+      - 31.1367348
+      - -83.4224325
+      - 31.137128
+    metadata:
+      nrhp:
+        ref: 08001319
+        name: United States Post Office-Adel, Georgia
+        resourceType: building
+        address: 115 E. 4th St.
+        city: Adel
+        county: Cook
+        state: GEORGIA
+        certDate: 2009-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.42257501399996
+        - 31.13705728000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001319.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001319.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001319
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 097c1a8e-1a24-49f0-bdc8-37f9a8b9f479
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1097.6
+          height: 4.180906295776367
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -83.4226461
+          - 31.1369334
+        topCandidates:
+        - gers: 097c1a8e-1a24-49f0-bdc8-37f9a8b9f479
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1097.6
+          height: 4.180906295776367
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b1ef49f5-f1f8-4b1b-8223-dbba50851faf
+          version: 1
+          score: 7.4
+          distM: 32.6
+          areaM2: 308.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.4230015
+          - 31.1369527
+        - gers: c86b9d0c-97f1-43a8-8a24-7ac92b001684
+          version: 1
+          score: 2.1
+          distM: 37.9
+          areaM2: 293.0
+          height: null
+          name: Cook County Historical Society Museum and Genealogical Library
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.4228547
+          - 31.1374166
+        - gers: 4a0dbd8d-76f0-4872-83e7-49bde8c88a10
+          version: 2
+          score: 0.0
+          distM: 54.9
+          areaM2: 832.4
+          height: 3.707547187805176
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.4221994
+          - 31.1376366
+        - gers: e80456bc-0819-4fb7-9907-3b9d9c6c997d
+          version: 1
+          score: 0.0
+          distM: 63.4
+          areaM2: 143.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.4220247
+          - 31.1366237
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: oversize block still dwarfs the one-story five-bay post office under a huge dark shallow-pyramid
+          roof slab, with the square cupola a sunken notch at its centre instead of standing on a flat parapeted roof
+        judgeRounds: 2
+  6f72df29-5720-48f9-a36f-12e6ac7edbf6:
+    gersId: 6f72df29-5720-48f9-a36f-12e6ac7edbf6
+    nrhpRefs:
+    - '90000546'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '90000546'
+    county: Cook
+    countySlug: cook
+    alsoInCounties: []
+    overture:
+    - gersId: 6f72df29-5720-48f9-a36f-12e6ac7edbf6
+      version: 1
+    footprintProblem: none
+    modelFile: 90000546/candidate.gltf
+    modelPath: models/georgia/cook/90000546/candidate.gltf
+    bytes: 412367
+    sha256: f4e6c7b7f68b67eb06a535e4afebea69fc2a701899738243558ded8367057617
+    web:
+    - ref: '90000546'
+      name: SOWEGA Building
+      city: Adel
+      county: Cook
+      address: 100 S. Hutchinson Ave.
+      lon: -83.42346322
+      lat: 31.13680414
+      gers: 6f72df29-5720-48f9-a36f-12e6ac7edbf6
+      eave: 11.2
+      total: 12.0
+    anchor:
+      lon: -83.42346322
+      lat: 31.13680414
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000006000000ced1996a1cdb54c0dc8882740c233f40f89b9a151bdb54c0d1257733fe223f4005227a0819db54c0477eb38300233f406b323e2718db54c0dc7f098101233f40a070766b19db54c0ab9c514e0f233f40ced1996a1cdb54c0dc8882740c233f40
+      bbox:
+      - -83.4236094
+      - 31.1366913
+      - -83.4233492
+      - 31.1369523
+    metadata:
+      nrhp:
+        ref: '90000546'
+        name: SOWEGA Building
+        resourceType: building
+        address: 100 S. Hutchinson Ave.
+        city: Adel
+        county: Cook
+        state: GEORGIA
+        certDate: 1990-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.42350045199998
+        - 31.136751204000063
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000546.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000546.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000546
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6f72df29-5720-48f9-a36f-12e6ac7edbf6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 447.0
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -83.4234789
+          - 31.1368235
+        topCandidates:
+        - gers: 6f72df29-5720-48f9-a36f-12e6ac7edbf6
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 447.0
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 9c741be7-b90e-403a-8c7a-b29ac4a18faa
+          version: 1
+          score: 35.5
+          distM: 4.5
+          areaM2: 471.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 4.5m
+          centroid:
+          - -83.4236616
+          - 31.1367741
+        - gers: bb50d1cc-ed77-4672-a759-bb3e09a0e7d4
+          version: 2
+          score: 34.5
+          distM: 5.5
+          areaM2: 2779.5
+          height: 5.10817813873291
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.5m
+          centroid:
+          - -83.423402
+          - 31.1362525
+        - gers: eb90d4d6-d85d-41f5-84f1-8b0b27bef4ca
+          version: 2
+          score: 9.2
+          distM: 30.8
+          areaM2: 3674.4
+          height: 4.421475410461426
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.4238201
+          - 31.136233
+        - gers: d9b1f480-410b-4e3a-8c6c-ee5e459ecc71
+          version: 1
+          score: 7.2
+          distM: 32.8
+          areaM2: 196.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.4231302
+          - 31.1368712
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: tan shallow-pyramid roof cap and floating dark awning slab contradict the flat parapeted Commercial
+          Style block; green terra-cotta watermelon lozenges/tracery read as green window panels rather than ornament between
+          floors
+        judgeRounds: 2
+  3153652f-3b47-4199-8d64-81a5fcd47ae0:
+    gersId: 3153652f-3b47-4199-8d64-81a5fcd47ae0
+    nrhpRefs:
+    - '95000714'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; exact-name candidate
+      103m from NRHP point; point offset
+    heldRefs:
+    - '95000714'
+    county: Cook
+    countySlug: cook
+    alsoInCounties: []
+    overture:
+    - gersId: 3153652f-3b47-4199-8d64-81a5fcd47ae0
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 95000714/candidate.gltf
+    modelPath: models/georgia/cook/95000714/candidate.gltf
+    bytes: 212566
+    sha256: a4f05edd0a5cfb0fda0e1d52b8dbdc8d54dec70f402e66fe80bf8b3fe78faa2d
+    web:
+    - ref: '95000714'
+      name: Cook County Courthouse
+      city: Adel
+      county: Cook
+      address: 212 N. Hutchinson Ave.
+      lon: -83.42375447
+      lat: 31.13921542
+      gers: 3153652f-3b47-4199-8d64-81a5fcd47ae0
+      eave: 8.2
+      total: 9.9
+    anchor:
+      lon: -83.42375447
+      lat: 31.13921542
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000006700b90e1fdb54c0223e6656a5233f40960bf03820db54c05efd33deb1233f409b070b8222db54c0833bab60af233f4043df821120db54c096d4642195233f40b51666a11ddb54c08301dfc897233f40141c03571edb54c026b26a6b9f233f40e68931fa1bdb54c0f56915fda1233f40b0a1e58a1cdb54c003610212a8233f406700b90e1fdb54c0223e6656a5233f40
+      bbox:
+      - -83.4239812
+      - 31.1389943
+      - -83.4235826
+      - 31.1394328
+    metadata:
+      nrhp:
+        ref: '95000714'
+        name: Cook County Courthouse
+        resourceType: building
+        address: 212 N. Hutchinson Ave.
+        city: Adel
+        county: Cook
+        state: GEORGIA
+        certDate: 1995-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.42502972599993
+        - 31.13915759200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000714.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000714.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000714
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; exact-name candidate 103m from NRHP point; point offset
+        chosen:
+          gers: 3153652f-3b47-4199-8d64-81a5fcd47ae0
+          version: 2
+          score: 25.0
+          distM: 103.3
+          areaM2: 825.8
+          height: 5.796669006347656
+          name: Cook County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - name-sim 1.00 'Cook County Courthouse'
+          centroid: &id009
+          - -83.423803
+          - 31.1392122
+        topCandidates:
+        - gers: d56485dc-3909-4c04-b6d1-2a91d75038b1
+          version: 2
+          score: 38.7
+          distM: 1.3
+          areaM2: 535.6
+          height: 2.6607143878936768
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.3m
+          centroid:
+          - -83.4248483
+          - 31.1391711
+        - gers: 3153652f-3b47-4199-8d64-81a5fcd47ae0
+          version: 2
+          score: 25.0
+          distM: 103.3
+          areaM2: 825.8
+          height: 5.796669006347656
+          name: Cook County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: e447f39a-6f33-4592-b9d1-6754bab0a0ed
+          version: 2
+          score: 22.3
+          distM: 17.7
+          areaM2: 320.2
+          height: 3.8645007610321045
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.7m
+          centroid:
+          - -83.4247527
+          - 31.1390231
+        - gers: b1268117-e642-43da-b103-017461ec9715
+          version: 1
+          score: 20.4
+          distM: 19.6
+          areaM2: 28.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.6m
+          centroid:
+          - -83.4252461
+          - 31.1391091
+        - gers: 93b88c2e-e56d-4c16-958a-0d7bd2c11c14
+          version: 2
+          score: 18.1
+          distM: 21.9
+          areaM2: 348.2
+          height: 4.020606994628906
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.9m
+          centroid:
+          - -83.4253427
+          - 31.1390057
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: central block and side wing are differentiated but capped by dark pitched roof slabs instead of
+          the flat limestone massing; curved triangular parapet/carved cornice do not read and tall windows are sparse
+        judgeRounds: 2

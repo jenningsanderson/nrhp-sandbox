@@ -1,0 +1,359 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Gilmer
+countySlug: gilmer
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.496265
+- 34.634378
+- -84.376791
+- 34.705113
+counts:
+  entries: 2
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  c85a8664-87ea-48c0-94fb-1feb8a04d610:
+    gersId: c85a8664-87ea-48c0-94fb-1feb8a04d610
+    nrhpRefs:
+    - 01000383
+    status: held
+    publishable: false
+    held: true
+    heldReason: assumptive nearest, modern church rejected
+    heldRefs:
+    - 01000383
+    county: Gilmer
+    countySlug: gilmer
+    alsoInCounties: []
+    overture:
+    - gersId: c85a8664-87ea-48c0-94fb-1feb8a04d610
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 01000383/candidate.gltf
+    modelPath: models/georgia/gilmer/01000383/candidate.gltf
+    bytes: 84748
+    sha256: 82096a7e6155a81e1db773f8f61e46026f56a4ff766884a96e631f1e153070a2
+    web:
+    - ref: 01000383
+      name: Cartecay Methodist Church and Cemetery
+      city: Ellijay
+      county: Gilmer
+      address: Jct. of Roy Rd and GA 52
+      lon: -84.3896276
+      lat: 34.64430695
+      gers: c85a8664-87ea-48c0-94fb-1feb8a04d610
+      eave: 3.7
+      total: 7.0
+    anchor:
+      lon: -84.3896276
+      lat: 34.64430695
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a91cee7ef01855c0444651b17b524140fb8adaa2f11855c04b6b1d667952414092b245d2ee1855c0a08f8d9b755241403f4459aeed1855c0996ac1e677524140a91cee7ef01855c0444651b17b524140
+      bbox:
+      - -84.3897483
+      - 34.6442141
+      - -84.3895069
+      - 34.6443998
+    metadata:
+      nrhp:
+        ref: 01000383
+        name: Cartecay Methodist Church and Cemetery
+        resourceType: building
+        address: Jct. of Roy Rd and GA 52
+        city: Ellijay
+        county: Gilmer
+        state: GEORGIA
+        certDate: 2001-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.38979086099994
+        - 34.644377527000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000383.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000383.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000383
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest, modern church rejected
+        chosen:
+          gers: c85a8664-87ea-48c0-94fb-1feb8a04d610
+          version: 2
+          score: 33.6
+          distM: 6.4
+          areaM2: 203.3
+          height: 3.6406121253967285
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 6.4m
+          centroid: &id003
+          - -84.3896276
+          - 34.6443069
+        topCandidates:
+        - gers: c85a8664-87ea-48c0-94fb-1feb8a04d610
+          version: 2
+          score: 33.6
+          distM: 6.4
+          areaM2: 203.3
+          height: 3.6406121253967285
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 2986049a-fead-4f51-95da-71be8557be62
+          version: 2
+          score: 17.9
+          distM: 62.2
+          areaM2: 1214.7
+          height: 4.017207622528076
+          name: Cartecay United Methodist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.71 'Cartecay United Methodist Church'
+          centroid:
+          - -84.3888217
+          - 34.644383
+        - gers: b7d8187b-ab7e-445c-ab87-1713f8df39a7
+          version: 1
+          score: 0.0
+          distM: 62.3
+          areaM2: 135.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.390189
+          - 34.6448866
+        - gers: b5acc791-f1ca-4cf2-ae1b-09238bd1a75b
+          version: 2
+          score: 0.0
+          distM: 83.4
+          areaM2: 572.2
+          height: 4.700754165649414
+          name: Stanley's
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3902639
+          - 34.6451263
+        - gers: 24b4f57b-2616-480e-beb0-188ea266dbaa
+          version: 2
+          score: 0.0
+          distM: 116.8
+          areaM2: 145.4
+          height: 4.034618377685547
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3898353
+          - 34.6455101
+      review:
+        sculptorAgent: fe2303c2-e522-4ce7-9a6d-01b1a276a40a
+        judgeAgent: f566b2a0-7fb2-4759-91ef-fd833796fd4a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: identity remains assumptive (score 33.6, nearest 6.4 m; modern named church rejected) — geometry
+          cannot confirm it
+        judgeRounds: 2
+  f5de05da-a601-4478-91c0-8a53d94997f6:
+    gersId: f5de05da-a601-4478-91c0-8a53d94997f6
+    nrhpRefs:
+    - '80001081'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001081'
+    county: Gilmer
+    countySlug: gilmer
+    alsoInCounties: []
+    overture:
+    - gersId: f5de05da-a601-4478-91c0-8a53d94997f6
+      version: 2
+    footprintProblem: too-big
+    modelFile: 80001081/candidate.gltf
+    modelPath: models/georgia/gilmer/80001081/candidate.gltf
+    bytes: 303775
+    sha256: 140d4d2351fe2394292d8c4927a5fbde227b89de5c6cdb768769a975f4fbe1ab
+    web:
+    - ref: '80001081'
+      name: Gilmer County Courthouse
+      city: Ellijay
+      county: Gilmer
+      address: Courthouse Sq.
+      lon: -84.48360392
+      lat: 34.69507311
+      gers: f5de05da-a601-4478-91c0-8a53d94997f6
+      eave: 7.8
+      total: 11.2
+    anchor:
+      lon: -84.48360392
+      lat: 34.69507311
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001200000058c0a9b4ea1e55c086387b0cfb58414009707a17ef1e55c053e4b5b700594140baccfadef01e55c0d259c1cafc5841403dd92846f11e55c0ae974b4ffd58414043098e26f21e55c0af134d56fb584140721afdc3f11e55c03811fddafa584140e95ecc3bf31e55c046274badf75841407775d88ef31e55c046b18119f858414001cfac5bf31e55c0dafa8e86f8584140eed34c52f41e55c0622019bcf958414059fad005f51e55c0c28aae66f858414065bf93bbf41e55c0abbea9fef75841403491e398f61e55c0ca598e46f4584140626298b8fa1e55c0ced60b4ff9584140432674f2fd1e55c0ae8ed25bf25841400056478ef41e55c00da837a3e65841407571c053ed1e55c005b4be92f558414058c0a9b4ea1e55c086387b0cfb584140
+      bbox:
+      - -84.4842497
+      - 34.6945385
+      - -84.4830753
+      - 34.6953344
+    metadata:
+      nrhp:
+        ref: '80001081'
+        name: Gilmer County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Ellijay
+        county: Gilmer
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.48326528199999
+        - 34.69511346400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001081.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001081.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001081
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f5de05da-a601-4478-91c0-8a53d94997f6
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 3943.8
+          height: 6.772609710693359
+          name: Gilmer County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Gilmer County Courthouse'
+          - house-number in building name
+          centroid: &id006
+          - -84.4836458
+          - 34.6949319
+        topCandidates:
+        - gers: f5de05da-a601-4478-91c0-8a53d94997f6
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 3943.8
+          height: 6.772609710693359
+          name: Gilmer County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 6f892710-155f-4557-bbf1-80fdd8d27b4d
+          version: 2
+          score: 5.8
+          distM: 34.2
+          areaM2: 298.6
+          height: 4.56945276260376
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.4830488
+          - 34.6954924
+        - gers: c4e5e31a-2b28-4e20-adfa-a34de5a15687
+          version: 1
+          score: 0.0
+          distM: 62.5
+          areaM2: 1085.2
+          height: 6.3
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -84.4826718
+          - 34.6957988
+        - gers: 1174aefe-6600-4c8a-a1ad-608dffbbe473
+          version: 1
+          score: 0.0
+          distM: 66.0
+          areaM2: 122.5
+          height: 5.2
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -84.4828811
+          - 34.6956975
+        - gers: 17312994-6aae-49d0-a1cd-8ddb922766b9
+          version: 1
+          score: 0.0
+          distM: 60.6
+          areaM2: 519.0
+          height: 10.3
+          name: null
+          sources:
+          - OpenStreetMap
+          - USGS Lidar
+          evidence: []
+          centroid:
+          - -84.4824931
+          - 34.6954588
+      review:
+        sculptorAgent: fe2303c2-e522-4ce7-9a6d-01b1a276a40a
+        judgeAgent: f566b2a0-7fb2-4759-91ef-fd833796fd4a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: 36x19 m modelled subset of merged footprint still reads as a long low slab under an oversize hip
+          roof, with a largely blank end wall; portico, though now dominant, is small against the block
+        judgeRounds: 2

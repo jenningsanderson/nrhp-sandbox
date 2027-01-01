@@ -1,0 +1,646 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Berrien
+countySlug: berrien
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.265573
+- 31.194282
+- -83.210762
+- 31.388408
+counts:
+  entries: 4
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  381a9422-8cb7-4712-ac33-9e2a4e5d5245:
+    gersId: 381a9422-8cb7-4712-ac33-9e2a4e5d5245
+    nrhpRefs:
+    - 02000758
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Berrien
+    countySlug: berrien
+    alsoInCounties: []
+    overture:
+    - gersId: 381a9422-8cb7-4712-ac33-9e2a4e5d5245
+      version: 4
+    footprintProblem: none
+    modelFile: 02000758/candidate.gltf
+    modelPath: models/georgia/berrien/02000758/candidate.gltf
+    bytes: 135615
+    sha256: 4107beca8421d3e5f39c4494d88aefcb1217305a46db44bf40d24ca7a5ff1980
+    web:
+    - ref: 02000758
+      name: Alapaha Colored School
+      city: Alapaha
+      county: Berrien
+      address: Henry St., S of jct. with George St.
+      lon: -83.22381742
+      lat: 31.37849012
+      gers: 381a9422-8cb7-4712-ac33-9e2a4e5d5245
+      eave: 6.8
+      total: 7.9
+    anchor:
+      lon: -83.22381742
+      lat: 31.37849012
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000b715b13e54ce54c095997741e9603f4064cf9ecb54ce54c0f1587dbfe2603f40e8b92af551ce54c046bf6cf1df603f4059a31ea251ce54c02c5789c3e3603f401d8535df52ce54c073bb97fbe4603f403582e8a452ce54c05ae322ade7603f40b715b13e54ce54c095997741e9603f40
+      bbox:
+      - -83.2239255
+      - 31.3784171
+      - -83.2237325
+      - 31.3785592
+    metadata:
+      nrhp:
+        ref: 02000758
+        name: Alapaha Colored School
+        resourceType: building
+        address: Henry St., S of jct. with George St.
+        city: Alapaha
+        county: Berrien
+        state: GEORGIA
+        certDate: 2002-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.22376245699996
+        - 31.378407551000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000758.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000758.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000758
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 381a9422-8cb7-4712-ac33-9e2a4e5d5245
+          version: 4
+          score: 38.7
+          distM: 1.3
+          areaM2: 160.6
+          height: 4.6877007484436035
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 1.3m
+          centroid: &id003
+          - -83.223835
+          - 31.3784844
+        topCandidates:
+        - gers: 381a9422-8cb7-4712-ac33-9e2a4e5d5245
+          version: 4
+          score: 38.7
+          distM: 1.3
+          areaM2: 160.6
+          height: 4.6877007484436035
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d19a8186-01f8-4880-920e-cb9ab3c36028
+          version: 2
+          score: 25.0
+          distM: 57.9
+          areaM2: 164.9
+          height: 2.249704599380493
+          name: Alapaha Colored School
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Alapaha Colored School'
+          centroid:
+          - -83.22418
+          - 31.3779377
+        - gers: e0f7e59b-b176-4a9d-8306-d716827f12ef
+          version: 4
+          score: 0.0
+          distM: 40.6
+          areaM2: 28.1
+          height: 2.483944892883301
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2242026
+          - 31.3784817
+        - gers: 16ea36d1-c24b-44ec-ae71-c580852ab1cd
+          version: 4
+          score: 0.0
+          distM: 57.0
+          areaM2: 342.7
+          height: 3.419992446899414
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2237886
+          - 31.3790614
+        - gers: 834b300a-86a4-495e-be81-8b7173127ffc
+          version: 4
+          score: 0.0
+          distM: 52.5
+          areaM2: 91.4
+          height: 6.988011360168457
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2237859
+          - 31.3779077
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: front shed porch and single/paired window rhythm remain simplified versus Photos 1-2, and siding
+          colour is the weathered photographed condition (original paint unknown, honestly flagged).
+        judgeRounds: 2
+  unmatched-77000409:
+    gersId: null
+    nrhpRefs:
+    - '77000409'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: footprint absent/fragment, coords 276m east rematch Town Square
+    heldRefs: []
+    county: Berrien
+    countySlug: berrien
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '77000409'
+      name: Berrien County Courthouse
+      city: Nashville
+      county: Berrien
+      address: Town Square
+      lon: -83.25257263999998
+      lat: 31.207331301000067
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '77000409'
+        name: Berrien County Courthouse
+        resourceType: building
+        address: Town Square
+        city: Nashville
+        county: Berrien
+        state: GEORGIA
+        certDate: 1977-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.25257263999998
+        - 31.207331301000067
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/77000409.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/77000409.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000409
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 0d5a1f34-ba97-4451-ac04-d09cb1ee152f
+          version: 4
+          score: 28.4
+          distM: 11.6
+          areaM2: 95.4
+          height: 1.799185872077942
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -83.2525576
+          - 31.2071674
+        - gers: e30836a6-0dba-46c3-96dd-fb292cfb7696
+          version: 2
+          score: 19.0
+          distM: 21.0
+          areaM2: 1487.0
+          height: 7.117802619934082
+          name: First Baptist Church of Nashville
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.0m
+          centroid:
+          - -83.2522171
+          - 31.2070506
+        - gers: 4042d4e7-8e8f-43ed-9207-8b55eb3431a4
+          version: 2
+          score: 1.6
+          distM: 38.4
+          areaM2: 1470.6
+          height: 3.5709917545318604
+          name: Carrie Dorsey Perry Memorial Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2522245
+          - 31.2077762
+        - gers: 10126bf5-14d2-4c19-8359-91b306324564
+          version: 4
+          score: 0.0
+          distM: 94.8
+          areaM2: 137.4
+          height: 2.602830171585083
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2521427
+          - 31.2081836
+        - gers: b0ebbd9b-3867-400a-9d79-94d9ba507e72
+          version: 2
+          score: 0.0
+          distM: 92.8
+          areaM2: 557.8
+          height: 3.8881304264068604
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2514474
+          - 31.2076167
+      review: null
+  e58a1b25-35be-4348-b0e5-ab04ebce9fbe:
+    gersId: e58a1b25-35be-4348-b0e5-ab04ebce9fbe
+    nrhpRefs:
+    - '82002384'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Berrien
+    countySlug: berrien
+    alsoInCounties: []
+    overture:
+    - gersId: e58a1b25-35be-4348-b0e5-ab04ebce9fbe
+      version: 2
+    footprintProblem: none
+    modelFile: 82002384/candidate.gltf
+    modelPath: models/georgia/berrien/82002384/candidate.gltf
+    bytes: 274415
+    sha256: 947ce04c1c008f0120b721e32bf30109fe7f88cd2bc5d7892c4a9154401c09ee
+    web:
+    - ref: '82002384'
+      name: Berrien County Jail
+      city: Nashville
+      county: Berrien
+      address: N. Jefferson St.
+      lon: -83.2489748
+      lat: 31.20795102
+      gers: e58a1b25-35be-4348-b0e5-ab04ebce9fbe
+      eave: 8.3
+      total: 14.2
+    anchor:
+      lon: -83.2489748
+      lat: 31.20795102
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d9c06735eecf54c0da0418963f353f40d3fa5b02f0cf54c0b03db32440353f40c1029832f0cf54c0725298f738353f40c8c8a365eecf54c0c598aa6a38353f40d9c06735eecf54c0da0418963f353f40
+      bbox:
+      - -83.2490355
+      - 31.2078921
+      - -83.2489141
+      - 31.20801
+    metadata:
+      nrhp:
+        ref: '82002384'
+        name: Berrien County Jail
+        resourceType: building
+        address: N. Jefferson St.
+        city: Nashville
+        county: Berrien
+        state: GEORGIA
+        certDate: 1982-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.24891406199998
+        - 31.207936671000027
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002384.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002384.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002384
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e58a1b25-35be-4348-b0e5-ab04ebce9fbe
+          version: 2
+          score: 64.4
+          distM: 0.6
+          areaM2: 127.6
+          height: 5.768325328826904
+          name: Berrien County Jail
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.6m
+          - name-sim 1.00 'Berrien County Jail'
+          centroid: &id006
+          - -83.2489748
+          - 31.207951
+        topCandidates:
+        - gers: e58a1b25-35be-4348-b0e5-ab04ebce9fbe
+          version: 2
+          score: 64.4
+          distM: 0.6
+          areaM2: 127.6
+          height: 5.768325328826904
+          name: Berrien County Jail
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 21927677-c4e6-4e59-9bab-3afee4d6c450
+          version: 2
+          score: 20.6
+          distM: 19.4
+          areaM2: 329.0
+          height: 2.4324703216552734
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.4m
+          centroid:
+          - -83.2490309
+          - 31.2076639
+        - gers: 1ad34d90-fdda-44b2-89d8-85666ba5a26b
+          version: 2
+          score: 15.8
+          distM: 53.5
+          areaM2: 2096.6
+          height: 10.279003143310547
+          name: Berrien County Administration Building
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Berrien County Administration Building'
+          centroid:
+          - -83.2494805
+          - 31.2084972
+        - gers: 27e5cc92-bf2f-4887-9b93-72ef6a3f2675
+          version: 4
+          score: 11.8
+          distM: 28.2
+          areaM2: 317.1
+          height: 6.037597179412842
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2488509
+          - 31.2083229
+        - gers: d8feabcb-ae3a-4f85-a4e0-60fa91466ac1
+          version: 2
+          score: 8.3
+          distM: 31.7
+          areaM2: 632.8
+          height: 3.67170786857605
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2489059
+          - 31.2074128
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: southwest tower cap is still a dark plain steep pyramid versus the concave, light metal-shingled
+          cap in Photos 1-2, and dormer faces are inferred front/rear.
+        judgeRounds: 2
+  82fe8e70-0aad-47e5-a86c-29dffec6f9ee:
+    gersId: 82fe8e70-0aad-47e5-a86c-29dffec6f9ee
+    nrhpRefs:
+    - '94001636'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '94001636'
+    county: Berrien
+    countySlug: berrien
+    alsoInCounties: []
+    overture:
+    - gersId: 82fe8e70-0aad-47e5-a86c-29dffec6f9ee
+      version: 2
+    footprintProblem: none
+    modelFile: 94001636/candidate.gltf
+    modelPath: models/georgia/berrien/94001636/candidate.gltf
+    bytes: 188434
+    sha256: fe028d604010ea516a4bc34a6ecf4ebee61f94463c948381a4eb71402387556e
+    web:
+    - ref: '94001636'
+      name: Harrison, William G., House
+      city: Nashville
+      county: Berrien
+      address: 313 S. Bartow St.
+      lon: -83.25155605
+      lat: 31.2042194
+      gers: 82fe8e70-0aad-47e5-a86c-29dffec6f9ee
+      eave: 4.7
+      total: 7.6
+    anchor:
+      lon: -83.25155605
+      lat: 31.2042194
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000fa4be6b317d054c09e5104824a343f407b1e92101bd054c033af7ec74b343f4039a231491bd054c04219f4ef44343f40b8cf85ec17d054c0aebb79aa43343f40fa4be6b317d054c09e5104824a343f40
+      bbox:
+      - -83.2516654
+      - 31.2041575
+      - -83.2514467
+      - 31.2042813
+    metadata:
+      nrhp:
+        ref: '94001636'
+        name: Harrison, William G., House
+        resourceType: building
+        address: 313 S. Bartow St.
+        city: Nashville
+        county: Berrien
+        state: GEORGIA
+        certDate: 1995-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.25155588799998
+        - 31.20428238200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001636.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001636.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001636
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 82fe8e70-0aad-47e5-a86c-29dffec6f9ee
+          version: 2
+          score: 54.5
+          distM: 1.1
+          areaM2: 228.2
+          height: 4.367167949676514
+          name: William G. Harrison House
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 1.1m
+          - name-sim 0.62 'William G. Harrison House'
+          centroid: &id009
+          - -83.2515561
+          - 31.2042194
+        topCandidates:
+        - gers: 82fe8e70-0aad-47e5-a86c-29dffec6f9ee
+          version: 2
+          score: 54.5
+          distM: 1.1
+          areaM2: 228.2
+          height: 4.367167949676514
+          name: William G. Harrison House
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 350fcaec-bf58-4923-83e4-e165c617c718
+          version: 4
+          score: 10.1
+          distM: 29.9
+          areaM2: 205.0
+          height: 3.3939969539642334
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2516052
+          - 31.2039506
+        - gers: cbd013c4-655b-46ca-a859-690d6e21a5c6
+          version: 4
+          score: 0.0
+          distM: 42.8
+          areaM2: 472.5
+          height: 3.16497540473938
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2516069
+          - 31.2047656
+        - gers: 3fd7b137-be22-40a2-943b-1f9dabd8fc56
+          version: 4
+          score: 0.0
+          distM: 43.6
+          areaM2: 152.5
+          height: 4.102716445922852
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2510969
+          - 31.2040583
+        - gers: 4e07dd32-443f-4c85-a021-0c774401840d
+          version: 4
+          score: 0.0
+          distM: 57.5
+          areaM2: 200.9
+          height: 4.328714370727539
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.2508192
+          - 31.204149
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: lowered main hip still overwhelms the multi-gabled cottage in render and partly submerges the
+          projecting gable bays (Photos 1-2); L-porch spindlework/brackets simplified and rear ell/screened porch not separately
+          massed inside the rectangular footprint.
+        judgeRounds: 2

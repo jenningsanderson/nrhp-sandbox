@@ -1,0 +1,189 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Lanier
+countySlug: lanier
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.085164
+- 31.03295
+- -83.059164
+- 31.05295
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  2fa3d027-7b5f-419f-9f8c-c960a70729dd:
+    gersId: 2fa3d027-7b5f-419f-9f8c-c960a70729dd
+    nrhpRefs:
+    - '86000743'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; auditorium modelled,
+      grammar school not modelled
+    heldRefs:
+    - '86000743'
+    county: Lanier
+    countySlug: lanier
+    alsoInCounties: []
+    overture:
+    - gersId: 2fa3d027-7b5f-419f-9f8c-c960a70729dd
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 86000743/candidate.gltf
+    modelPath: models/georgia/lanier/86000743/candidate.gltf
+    bytes: 149172
+    sha256: 4882f7d89f59a9cc5ed249b259bf0ab21056e77d06f7fabb16b0e79cab145cbd
+    web:
+    - ref: '86000743'
+      name: Lanier County Auditorium and Grammar School
+      city: Lakeland
+      county: Lanier
+      address: E. Church Ave.
+      lon: -83.07208968
+      lat: 31.0430188
+      gers: 2fa3d027-7b5f-419f-9f8c-c960a70729dd
+      eave: 5.6
+      total: 8.0
+    anchor:
+      lon: -83.07208968
+      lat: 31.0430188
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e4abd3379fc454c05962afc10c0b3f4044728d2a9ec454c00ac7e2edf70a3f40c3e4fc039bc454c098d7b6cdf90a3f402d7eae119cc454c0e77283a10e0b3f40e4abd3379fc454c05962afc10c0b3f40
+      bbox:
+      - -83.0722179
+      - 31.0428456
+      - -83.0719614
+      - 31.043192
+    metadata:
+      nrhp:
+        ref: '86000743'
+        name: Lanier County Auditorium and Grammar School
+        resourceType: building
+        address: E. Church Ave.
+        city: Lakeland
+        county: Lanier
+        state: GEORGIA
+        certDate: 1986-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -83.07216433999997
+        - 31.042949855000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000743.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000743.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000743
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; auditorium modelled, grammar school not modelled
+        chosen:
+          gers: 2fa3d027-7b5f-419f-9f8c-c960a70729dd
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 663.5
+          height: 4.299980640411377
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -83.0720897
+          - 31.0430188
+        topCandidates:
+        - gers: 2fa3d027-7b5f-419f-9f8c-c960a70729dd
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 663.5
+          height: 4.299980640411377
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a56c430c-7151-496c-a773-c6c53dd8eb78
+          version: 2
+          score: 24.6
+          distM: 15.4
+          areaM2: 307.3
+          height: 4.709442615509033
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.4m
+          centroid:
+          - -83.0724166
+          - 31.0430047
+        - gers: 72690658-0c11-4c23-96fc-a0cc431f535d
+          version: 1
+          score: 22.4
+          distM: 17.6
+          areaM2: 87.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.6m
+          centroid:
+          - -83.072311
+          - 31.0431228
+        - gers: a190fd5f-9cf7-45ba-b9f5-6bcb949ee7b2
+          version: 1
+          score: 12.5
+          distM: 27.5
+          areaM2: 508.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.0716746
+          - 31.0429786
+        - gers: d88b73ef-16eb-465d-a516-e98c611792da
+          version: 1
+          score: 9.2
+          distM: 30.8
+          areaM2: 570.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.0717165
+          - 31.0431205
+      review:
+        sculptorAgent: ee1e1ab6-433a-4b17-be90-514a73be551a
+        judgeAgent: bc2448d5-6475-4305-80ff-5a687b6cd1ac
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: only one of the two contributing buildings (auditorium) is modelled; the grammar school on its
+          separate footprint is missing and auditorium-vs-grammar identity rests on overview position
+        judgeRounds: 2

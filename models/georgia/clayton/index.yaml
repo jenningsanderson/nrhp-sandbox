@@ -1,0 +1,617 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Clayton
+countySlug: clayton
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.384478
+- 33.443252
+- -84.255935
+- 33.603196
+counts:
+  entries: 4
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-72000381:
+    gersId: null
+    nrhpRefs:
+    - '72000381'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clayton
+    countySlug: clayton
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '72000381'
+      name: Jonesboro Historic District
+      city: Jonesboro
+      county: Clayton
+      address: GA 54 and 3
+      lon: -84.35398389914636
+      lat: 33.52391669185055
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '72000381'
+        name: Jonesboro Historic District
+        resourceType: district
+        address: GA 54 and 3
+        city: Jonesboro
+        county: Clayton
+        state: GEORGIA
+        certDate: 1972-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 13
+        point:
+        - -84.35398389914636
+        - 33.52391669185055
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000381.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000381.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000381
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 7f4628d4-92a3-4748-a229-44e0c102f106
+          version: 2
+          score: 45.5
+          distM: 24.5
+          areaM2: 269.4
+          height: 6.287741184234619
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.3538115
+          - 33.5236465
+        - gers: 020fbcc6-dfa0-4534-a001-ee59af37fad8
+          version: 2
+          score: 43.1
+          distM: 26.9
+          areaM2: 399.1
+          height: 5.7771477699279785
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.3537615
+          - 33.5242301
+        - gers: 512a4590-9d82-40e6-a55e-f9c45b9c8082
+          version: 2
+          score: 30.0
+          distM: 44.9
+          areaM2: 190.1
+          height: 5.438327312469482
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.3538335
+          - 33.5234645
+        - gers: f5c87281-eb24-477a-ac19-a77ca46c6ce5
+          version: 2
+          score: 30.0
+          distM: 48.7
+          areaM2: 112.5
+          height: 4.523892879486084
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.3533975
+          - 33.5240025
+        - gers: 55c4c7d6-c1ae-4807-aea9-7522bf8761c7
+          version: 1
+          score: 30.0
+          distM: 64.5
+          areaM2: 171.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.3538535
+          - 33.524549
+      review: null
+  5458e6d0-e793-4146-9aff-9bf5a161468d:
+    gersId: 5458e6d0-e793-4146-9aff-9bf5a161468d
+    nrhpRefs:
+    - '72000382'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; reassigned assumptive
+      identity, 22.4m score 17.6, nearest named McDonald's rejected, no name/address convergence
+    heldRefs:
+    - '72000382'
+    county: Clayton
+    countySlug: clayton
+    alsoInCounties: []
+    overture:
+    - gersId: 5458e6d0-e793-4146-9aff-9bf5a161468d
+      version: 4
+    footprintProblem: unsure-match
+    leaveOffMap: identity unverified — reassigned 22.4m candidate (score 17.6, no name/address convergence); do not publish
+      until identity is confirmed
+    modelFile: 72000382/candidate.gltf
+    modelPath: models/georgia/clayton/72000382/candidate.gltf
+    bytes: 125390
+    sha256: a013af1631261dca1dfce09aee4fc0e595e0453cb336af66723947469acbac99
+    web:
+    - ref: '72000382'
+      name: Stately Oaks
+      city: Jonesboro
+      county: Clayton
+      address: Jodeco Rd.
+      lon: -84.37121245
+      lat: 33.57265615
+      gers: 5458e6d0-e793-4146-9aff-9bf5a161468d
+      eave: 6.4
+      total: 8.9
+    anchor:
+      lon: -84.37121245
+      lat: 33.57265615
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000316f1f03c31755c0725e526b50c94040ba241818c31755c0c9320e3f49c94040ebdf9ae0c01755c0febb992c49c94040622aa2cbc01755c0a7e7dd5850c94040316f1f03c31755c0725e526b50c94040
+      bbox:
+      - -84.3712826
+      - 33.5725456
+      - -84.3711423
+      - 33.5727667
+    metadata:
+      nrhp:
+        ref: '72000382'
+        name: Stately Oaks
+        resourceType: building
+        address: Jodeco Rd.
+        city: Jonesboro
+        county: Clayton
+        state: GEORGIA
+        certDate: 1972-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -84.37147793099996
+        - 33.572428771000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; reassigned assumptive identity, 22.4m score 17.6, nearest named McDonald's rejected,
+          no name/address convergence
+        chosen:
+          gers: 5458e6d0-e793-4146-9aff-9bf5a161468d
+          version: 4
+          score: 17.6
+          distM: 22.4
+          areaM2: 303.8
+          height: 5.062853813171387
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 22.4m
+          centroid: &id003
+          - -84.3712125
+          - 33.5726562
+        topCandidates:
+        - gers: b48da282-e726-4a51-959e-1d450122e20d
+          version: 2
+          score: 25.7
+          distM: 14.3
+          areaM2: 392.0
+          height: 5.012670516967773
+          name: McDonald's
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.3m
+          centroid:
+          - -84.3712588
+          - 33.572254
+        - gers: 5458e6d0-e793-4146-9aff-9bf5a161468d
+          version: 4
+          score: 17.6
+          distM: 22.4
+          areaM2: 303.8
+          height: 5.062853813171387
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a2865623-4a03-4b06-85d5-64cbcd4ee0bf
+          version: 4
+          score: 0.0
+          distM: 53.9
+          areaM2: 125.3
+          height: 2.7556207180023193
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3713426
+          - 33.5719042
+        - gers: b27daaf6-4012-4e8b-a36c-e9ad03dbb8dd
+          version: 2
+          score: 0.0
+          distM: 57.4
+          areaM2: 337.6
+          height: 4.164290428161621
+          name: La Oaxaquena Taqueria
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3707942
+          - 33.5726598
+        - gers: 176e476a-94cd-4c5d-9775-6fb3a6bc1461
+          version: 4
+          score: 0.0
+          distM: 71.4
+          areaM2: 301.8
+          height: 2.394458055496216
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3713684
+          - 33.5717365
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: reassigned assumptive identity (22.4 m, score 17.6, nearest named McDonald's rejected) and gallery-front
+          wall reads blank behind the pillars
+        judgeRounds: 2
+  20a7b2d2-c67b-40da-b644-08c7b3f122b4:
+    gersId: 20a7b2d2-c67b-40da-b644-08c7b3f122b4
+    nrhpRefs:
+    - '79000712'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues; assumptive identity,
+      21.8m score 18.2, no name/address evidence
+    heldRefs:
+    - '79000712'
+    county: Clayton
+    countySlug: clayton
+    alsoInCounties: []
+    overture:
+    - gersId: 20a7b2d2-c67b-40da-b644-08c7b3f122b4
+      version: 2
+    footprintProblem: unsure-match
+    leaveOffMap: identity unverified — assumptive 21.8m match (score 18.2, no name/address evidence); do not publish until
+      identity is confirmed
+    modelFile: 79000712/candidate.gltf
+    modelPath: models/georgia/clayton/79000712/candidate.gltf
+    bytes: 105517
+    sha256: 84dbe7b40c9144f60d4f5b7d264ad1ee43a23eab743b787834b843c10ed286a5
+    web:
+    - ref: '79000712'
+      name: Rex Mill
+      city: Rex
+      county: Clayton
+      address: Rex Rd.
+      lon: -84.2686169
+      lat: 33.5932189
+      gers: 20a7b2d2-c67b-40da-b644-08c7b3f122b4
+      eave: 3.8
+      total: 6.4
+    anchor:
+      lon: -84.2686169
+      lat: 33.5932189
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000011f3f631301155c0e9ee3a1bf2cb4040632d99be321155c0cc37ec08f1cb40408160e9d7311155c094ef6316ebcb40402f26474b2f1155c0b1a6b228eccb404011f3f631301155c0e9ee3a1bf2cb4040
+      bbox:
+      - -84.2687222
+      - 33.5931118
+      - -84.2685116
+      - 33.593326
+    metadata:
+      nrhp:
+        ref: '79000712'
+        name: Rex Mill
+        resourceType: building
+        address: Rex Rd.
+        city: Rex
+        county: Clayton
+        state: GEORGIA
+        certDate: 1979-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.26893538699994
+        - 33.59319627000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79000712.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79000712.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79000712
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive identity, 21.8m score 18.2, no name/address evidence
+        chosen:
+          gers: 20a7b2d2-c67b-40da-b644-08c7b3f122b4
+          version: 2
+          score: 18.2
+          distM: 21.8
+          areaM2: 307.9
+          height: 3.987867832183838
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 21.8m
+          centroid: &id006
+          - -84.2686169
+          - 33.5932189
+        topCandidates:
+        - gers: 20a7b2d2-c67b-40da-b644-08c7b3f122b4
+          version: 2
+          score: 18.2
+          distM: 21.8
+          areaM2: 307.9
+          height: 3.987867832183838
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: d7589664-f928-409f-b291-9d17049088f8
+          version: 2
+          score: 0.0
+          distM: 41.0
+          areaM2: 336.4
+          height: 3.7641966342926025
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2684307
+          - 33.5929383
+        - gers: e428c954-b1d9-4271-877d-6cadfc337998
+          version: 1
+          score: 0.0
+          distM: 52.1
+          areaM2: 2787.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.2681248
+          - 33.5935603
+        - gers: 588059a3-d76a-4189-b091-28e3c4738437
+          version: 2
+          score: 0.0
+          distM: 59.3
+          areaM2: 216.1
+          height: 5.062538146972656
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2691566
+          - 33.5925763
+        - gers: 9365fcc6-bc00-4f34-9b32-2ee8a8ddd226
+          version: 2
+          score: 0.0
+          distM: 80.8
+          areaM2: 492.8
+          height: 4.906404495239258
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2679439
+          - 33.5929672
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.5
+        - 2.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: identity assumptive (21.8 m, score 18.2) and walls still render pale tan, not the documented traditional
+          red weatherboarding; main roof reads hip-like vs the steep pitch roof in Photo 1
+        judgeRounds: 2
+  unmatched-84000972:
+    gersId: null
+    nrhpRefs:
+    - '84000972'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: demolished burned 1984
+    heldRefs: []
+    county: Clayton
+    countySlug: clayton
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84000972'
+      name: Crawford-Dorsey House and Cemetery
+      city: Lovejoy
+      county: Clayton
+      address: Freeman and McDonough Rds.
+      lon: -84.31233627289805
+      lat: 33.453252457501485
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84000972'
+        name: Crawford-Dorsey House and Cemetery
+        resourceType: building
+        address: Freeman and McDonough Rds.
+        city: Lovejoy
+        county: Clayton
+        state: GEORGIA
+        certDate: 1984-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.31233627289805
+        - 33.453252457501485
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000972.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000972.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000972
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: bec2a63a-66f4-4adb-bf72-702081b31594
+          version: 3
+          score: 0.0
+          distM: 138.6
+          areaM2: 580.9
+          height: 4.323785305023193
+          name: Shell
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3111624
+          - 33.452315
+        - gers: 3b8c04e8-002a-4f59-a12b-83733d87ad1c
+          version: 1
+          score: 0.0
+          distM: 185.1
+          areaM2: 199.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.3104579
+          - 33.4525236
+        - gers: e783fe3b-c1f0-4bbf-889a-b032b79de01c
+          version: 2
+          score: 0.0
+          distM: 197.8
+          areaM2: 172.1
+          height: 3.396064519882202
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3106327
+          - 33.4520457
+        - gers: de14cff6-abd9-4a05-ad81-6b15adbb60a9
+          version: 1
+          score: 0.0
+          distM: 199.8
+          areaM2: 211.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.3103057
+          - 33.4524677
+        - gers: 39194f82-2b29-4b6f-b2e6-a91ac7e09585
+          version: 1
+          score: 0.0
+          distM: 211.0
+          areaM2: 214.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.3104403
+          - 33.4520396
+      review: null

@@ -1,0 +1,187 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Glascock
+countySlug: glascock
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.607784
+- 33.223149
+- -82.581784
+- 33.243149
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  07e0ea59-3a67-4793-bccf-fdaa4a149f9d:
+    gersId: 07e0ea59-3a67-4793-bccf-fdaa4a149f9d
+    nrhpRefs:
+    - '80001082'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001082'
+    county: Glascock
+    countySlug: glascock
+    alsoInCounties: []
+    overture:
+    - gersId: 07e0ea59-3a67-4793-bccf-fdaa4a149f9d
+      version: 2
+    footprintProblem: none
+    modelFile: 80001082/candidate.gltf
+    modelPath: models/georgia/glascock/80001082/candidate.gltf
+    bytes: 187318
+    sha256: 4cefbace72f52cc8fc0528413b82098b2daa8ccfb784481aa2d5f73435f7e43b
+    web:
+    - ref: '80001082'
+      name: Glascock County Courthouse
+      city: Gibson
+      county: Glascock
+      address: Main St.
+      lon: -82.59463278
+      lat: 33.23309875
+      gers: 07e0ea59-3a67-4793-bccf-fdaa4a149f9d
+      eave: 7.4
+      total: 9.8
+    anchor:
+      lon: -82.59463278
+      lat: 33.23309875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000017e64efa0ca654c0f02f270dda9d40409fee97aa0fa654c007ce1951da9d404069aa27f30fa654c01dcdec4ed29d4040174273420da654c0062ffa0ad29d404017e64efa0ca654c0f02f270dda9d4040
+      bbox:
+      - -82.5947235
+      - 33.2329725
+      - -82.5945421
+      - 33.233225
+    metadata:
+      nrhp:
+        ref: '80001082'
+        name: Glascock County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Gibson
+        county: Glascock
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.59478410799994
+        - 33.23314868400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001082.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001082.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001082
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 07e0ea59-3a67-4793-bccf-fdaa4a149f9d
+          version: 2
+          score: 58.3
+          distM: 6.7
+          areaM2: 414.4
+          height: 6.317549705505371
+          name: Glascock County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 6.7m
+          - name-sim 1.00 'Glascock County Courthouse'
+          centroid: &id003
+          - -82.5946328
+          - 33.2330987
+        topCandidates:
+        - gers: 07e0ea59-3a67-4793-bccf-fdaa4a149f9d
+          version: 2
+          score: 58.3
+          distM: 6.7
+          areaM2: 414.4
+          height: 6.317549705505371
+          name: Glascock County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 3117f6e5-b939-41a9-b971-f47a73d0178d
+          version: 4
+          score: 15.9
+          distM: 24.1
+          areaM2: 1476.2
+          height: 4.559298515319824
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -82.5953143
+          - 33.2332119
+        - gers: d3dbc7f6-4535-4fbc-839b-b421f20ae457
+          version: 4
+          score: 0.0
+          distM: 42.7
+          areaM2: 397.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5948522
+          - 33.2336171
+        - gers: 817c6234-d0ed-4045-8b8a-db7afe057ac8
+          version: 2
+          score: 0.0
+          distM: 55.2
+          areaM2: 307.6
+          height: 6.4191508293151855
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.594337
+          - 33.2336327
+        - gers: 20a86d73-77b3-4792-bcf9-40a40ec38767
+          version: 4
+          score: 0.0
+          distM: 49.0
+          areaM2: 280.1
+          height: 3.300088405609131
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.5944469
+          - 33.2326869
+      review:
+        sculptorAgent: ee1e1ab6-433a-4b17-be90-514a73be551a
+        judgeAgent: bc2448d5-6475-4305-80ff-5a687b6cd1ac
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: broader side elevations are largely blank/sparse versus the text's 'similar, but broader' side
+          elevations, and front orientation remains inferred from text-only evidence
+        judgeRounds: 2

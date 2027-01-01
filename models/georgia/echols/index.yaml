@@ -1,0 +1,319 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Echols
+countySlug: echols
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.120675
+- 30.683517
+- -83.011555
+- 30.712899
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-00001455:
+    gersId: null
+    nrhpRefs:
+    - '00001455'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Echols
+    countySlug: echols
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '00001455'
+      name: Corbett Farm
+      city: Lake Park
+      county: Echols
+      address: Rte 2
+      lon: -83.10767475262571
+      lat: 30.693516724424388
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '00001455'
+        name: Corbett Farm
+        resourceType: district
+        address: Rte 2
+        city: Lake Park
+        county: Echols
+        state: GEORGIA
+        certDate: 2000-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -83.10767475262571
+        - 30.693516724424388
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001455.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001455.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001455
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 0879588e-86cb-4cba-b4a2-ff4df234a05b
+          version: 2
+          score: 30.0
+          distM: 46.2
+          areaM2: 154.5
+          height: 4.789550304412842
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.108153
+          - 30.6932437
+        - gers: 17464265-d80d-4861-9b31-a60fa43c9314
+          version: 1
+          score: 30.0
+          distM: 69.9
+          areaM2: 131.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.1080835
+          - 30.6929125
+        - gers: 9f83bf9e-8be2-430c-875c-ba6f6aff4033
+          version: 4
+          score: 30.0
+          distM: 81.3
+          areaM2: 60.7
+          height: 3.4650912284851074
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.1083037
+          - 30.69295
+        - gers: 345ce618-8b7c-4276-8910-b85d42c9b9f1
+          version: 2
+          score: 30.0
+          distM: 260.7
+          areaM2: 261.2
+          height: 3.2565460205078125
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.109796
+          - 30.695114
+        - gers: ac3a30ae-dc6f-4c10-95ab-9be75e382760
+          version: 4
+          score: 30.0
+          distM: 240.1
+          areaM2: 717.1
+          height: 5.319310188293457
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.109998
+          - 30.6946939
+      review: null
+  0bf7554f-05f6-4648-b111-4e4f725785cc:
+    gersId: 0bf7554f-05f6-4648-b111-4e4f725785cc
+    nrhpRefs:
+    - '88000606'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; merged 3415.8m2
+      footprint, sub-block boundaries identity_held (final judge; no leaveOffMap)
+    heldRefs:
+    - '88000606'
+    county: Echols
+    countySlug: echols
+    alsoInCounties: []
+    overture:
+    - gersId: 0bf7554f-05f6-4648-b111-4e4f725785cc
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 88000606/candidate.gltf
+    modelPath: models/georgia/echols/88000606/candidate.gltf
+    bytes: 145214
+    sha256: 603f89455a2583781ae9dc2abe0e4a91f19af1b3e44aaeccd7e889f06af7ecc5
+    web:
+    - ref: '88000606'
+      name: Statenville Consolidated School
+      city: Statenville
+      county: Echols
+      address: GA 94
+      lon: -83.02443921
+      lat: 30.70283292
+      gers: 0bf7554f-05f6-4648-b111-4e4f725785cc
+      eave: 3.8
+      total: 6.6
+    anchor:
+      lon: -83.02443921
+      lat: 30.70283292
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001d00000038656ebe91c154c0c4b5357dd1b33e40e30973718ac154c0d8d07245ceb33e40b92ea1278ac154c069723106d6b33e400b24287e8cc154c0f76e980dd7b33e40a7eb89ae8bc154c0e010aad4ecb33e40409072e68dc154c02114a5ceedb33e408856ddd98dc154c0d9ebdd1fefb33e40882b67ef8cc154c0c11fd9b7eeb33e40eedc6a8c8cc154c092ec6c23f9b33e40ff13121f8ec154c0aa1496d3f9b33e40580053068ec154c0f0445a74fcb33e40e62acc318fc154c0a20337f7fcb33e4063bfdd488fc154c098bd1182fab33e409ee85f3791c154c097d17e5afbb33e4051aad8f390c154c088c32d7a02b43e40a32996b693c154c07b29e1ae03b43e40d20957f693c154c0a20337f7fcb33e40d070146a97c154c013431779feb33e4023cb93b597c154c0d5438f73f6b33e401327f73b94c154c03b8501f0f4b33e40d795e01e95c154c04dfeddf1dcb33e402c58f49892c154c0f58a02d8dbb33e4014ff1c8b92c154c06bcfd14fddb33e4038efa42a92c154c05964e025ddb33e405622f54391c154c017c38b74f5b33e40c8c969f48fc154c0ee8b95e2f4b33e40802e75eb90c154c0370affd8dab33e40a4326a6391c154c04370010ddbb33e4038656ebe91c154c0c4b5357dd1b33e40
+      bbox:
+      - -83.0248846
+      - 30.7023662
+      - -83.0240573
+      - 30.7031812
+    metadata:
+      nrhp:
+        ref: '88000606'
+        name: Statenville Consolidated School
+        resourceType: building
+        address: GA 94
+        city: Statenville
+        county: Echols
+        state: GEORGIA
+        certDate: 1988-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.02455481499999
+        - 30.70289940300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000606.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000606.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000606
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; merged 3415.8m2 footprint, sub-block boundaries identity_held (final judge; no
+          leaveOffMap)
+        chosen:
+          gers: 0bf7554f-05f6-4648-b111-4e4f725785cc
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 3415.8
+          height: 3.7925992012023926
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -83.0244419
+          - 30.7027727
+        topCandidates:
+        - gers: 0bf7554f-05f6-4648-b111-4e4f725785cc
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 3415.8
+          height: 3.7925992012023926
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: ac5124ed-673f-483c-b56f-dea218aeee92
+          version: 1
+          score: 15.2
+          distM: 183.3
+          areaM2: 929.1
+          height: null
+          name: Statenville Church of God
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.61 'Statenville Church of God'
+          centroid:
+          - -83.0237407
+          - 30.7046132
+        - gers: fa693769-3289-425b-b12b-4a9256fd03eb
+          version: 4
+          score: 5.1
+          distM: 34.9
+          areaM2: 37.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.0242504
+          - 30.7031372
+        - gers: b198571a-04c7-404a-8381-818db80ea9b8
+          version: 1
+          score: 0.0
+          distM: 47.2
+          areaM2: 1597.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.0239377
+          - 30.7028835
+        - gers: 840ef63e-1b21-41dc-83c0-439c964fd17f
+          version: 4
+          score: 0.0
+          distM: 84.6
+          areaM2: 111.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.0241576
+          - 30.7036823
+      review:
+        sculptorAgent: fe2303c2-e522-4ce7-9a6d-01b1a276a40a
+        judgeAgent: f566b2a0-7fb2-4759-91ef-fd833796fd4a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: separated ranges still read as vast low slabs with shallow flat-cap roofs; classroom windows remain
+          sparse/small on long walls vs photos 1/3/5, and gabled-parapet arched entries/SCS cartouche are barely legible at
+          campus scale
+        judgeRounds: 2

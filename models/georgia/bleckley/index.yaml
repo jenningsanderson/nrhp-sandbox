@@ -1,0 +1,523 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Bleckley
+countySlug: bleckley
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.368382
+- 32.377343
+- -83.338511
+- 32.404046
+counts:
+  entries: 3
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  c154c409-9128-49f5-b0ca-1343201fcb59:
+    gersId: c154c409-9128-49f5-b0ca-1343201fcb59
+    nrhpRefs:
+    - '03000704'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues; one-of-several
+      complex; 1942 school modelled, 1928 building second candidate
+    heldRefs:
+    - '03000704'
+    county: Bleckley
+    countySlug: bleckley
+    alsoInCounties: []
+    overture:
+    - gersId: c154c409-9128-49f5-b0ca-1343201fcb59
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 03000704/candidate.gltf
+    modelPath: models/georgia/bleckley/03000704/candidate.gltf
+    bytes: 174781
+    sha256: 3975f77376d2c2a7712d22c1fe5d2434aa767a460a0132bba57b5735af02dae2
+    web:
+    - ref: '03000704'
+      name: Cochran Municipal Building and School
+      city: Cochran
+      county: Bleckley
+      address: Jct. of Dykes St. and Second St.
+      lon: -83.35436375
+      lat: 32.38721212
+      gers: c154c409-9128-49f5-b0ca-1343201fcb59
+      eave: 4.3
+      total: 8.2
+    anchor:
+      lon: -83.35436375
+      lat: 32.38721212
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e17f2bd9b1d654c0e69480988431404062f3716da8d654c07f501729943140401af9bce2a9d654c02a8e03af9631404013ee9579abd654c00eddec0f94314040f5ba4560acd654c04e98309a95314040299485afafd654c0334fae29903140405feffe78afd654c06f8104c58f314040b0ad9ffeb3d654c0de3b6a4c88314040e17f2bd9b1d654c0e694809884314040
+      bbox:
+      - -83.354736
+      - 32.386859
+      - -83.35403
+      - 32.387411
+    metadata:
+      nrhp:
+        ref: '03000704'
+        name: Cochran Municipal Building and School
+        resourceType: building
+        address: Jct. of Dykes St. and Second St.
+        city: Cochran
+        county: Bleckley
+        state: GEORGIA
+        certDate: 2003-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -83.35454681999994
+        - 32.38734313200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000704.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000704.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000704
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; one-of-several complex; 1942 school modelled, 1928 building second candidate
+        chosen:
+          gers: c154c409-9128-49f5-b0ca-1343201fcb59
+          version: 2
+          score: 24.8
+          distM: 15.2
+          areaM2: 1297.5
+          height: 4.644872665405273
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 15.2m
+          centroid: &id003
+          - -83.354393
+          - 32.387145
+        topCandidates:
+        - gers: c154c409-9128-49f5-b0ca-1343201fcb59
+          version: 2
+          score: 24.8
+          distM: 15.2
+          areaM2: 1297.5
+          height: 4.644872665405273
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 661f0028-3e22-470d-a2d8-2f49a6c69479
+          version: 1
+          score: 22.3
+          distM: 17.7
+          areaM2: 724.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.7m
+          centroid:
+          - -83.354798
+          - 32.3872235
+        - gers: e2a6b3fe-e2bd-4ed7-a3a5-98f652e1ccd1
+          version: 2
+          score: 3.9
+          distM: 36.1
+          areaM2: 794.9
+          height: 7.486210823059082
+          name: Tessie W. Norris /Cochran-Bleckley Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3540708
+          - 32.3875701
+        - gers: 19bc1a04-ea33-4585-b853-ae215d459fcf
+          version: 2
+          score: 0.0
+          distM: 67.9
+          areaM2: 125.7
+          height: 2.641913414001465
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3545237
+          - 32.388029
+        - gers: 5143989a-1c85-45dc-9cc2-627f6db23d7a
+          version: 1
+          score: 0.0
+          distM: 85.2
+          areaM2: 68.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.3549265
+          - 32.3881042
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: still a flattened 65 m one-story slab with pin-sized cupola in the stage-5 render; symmetrical
+          facade/arched entry/gable returns are not legible and only one of two contributing buildings is modelled
+        judgeRounds: 2
+  8f51fb9a-4b01-4f3c-9d49-ffad27b0d4b3:
+    gersId: 8f51fb9a-4b01-4f3c-9d49-ffad27b0d4b3
+    nrhpRefs:
+    - '80000975'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000975'
+    county: Bleckley
+    countySlug: bleckley
+    alsoInCounties: []
+    overture:
+    - gersId: 8f51fb9a-4b01-4f3c-9d49-ffad27b0d4b3
+      version: 3
+    footprintProblem: none
+    modelFile: 80000975/candidate.gltf
+    modelPath: models/georgia/bleckley/80000975/candidate.gltf
+    bytes: 298513
+    sha256: 82c29573772fc2e7c5c93dd2fd6cca24df1e1a6ecdc76df93a9806ce25705c28
+    web:
+    - ref: '80000975'
+      name: Bleckley County Courthouse
+      city: Cochran
+      county: Bleckley
+      address: Courthouse Sq.
+      lon: -83.35534012
+      lat: 32.387542
+      gers: 8f51fb9a-4b01-4f3c-9d49-ffad27b0d4b3
+      eave: 7.6
+      total: 16.4
+    anchor:
+      lon: -83.35534012
+      lat: 32.387542
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000009888b7cebfd654c0460bd0b69a3140400473f4f8bdd654c00684d6c3973140405ebef561bdd654c011fe45d098314040ac8f87bebbd654c0f54c2f31963140407d59daa9b9d654c0edf318e599314040bc92e4b9bed654c0c5e57805a23140407a5567b5c0d654c0dfa9807b9e314040691ec022bfd654c063f030ed9b3140409888b7cebfd654c0460bd0b69a314040
+      bbox:
+      - -83.355512
+      - 32.387396
+      - -83.355082
+      - 32.387757
+    metadata:
+      nrhp:
+        ref: '80000975'
+        name: Bleckley County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Cochran
+        county: Bleckley
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.35538178999997
+        - 32.387570968000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000975.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000975.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000975
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8f51fb9a-4b01-4f3c-9d49-ffad27b0d4b3
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 751.9
+          height: 12.305906295776367
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -83.3553057
+          - 32.3875693
+        topCandidates:
+        - gers: 8f51fb9a-4b01-4f3c-9d49-ffad27b0d4b3
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 751.9
+          height: 12.305906295776367
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 278c3ff2-db2c-4e7c-aba3-d3c9ad87bdf5
+          version: 2
+          score: 0.0
+          distM: 45.7
+          areaM2: 213.6
+          height: 2.7767012119293213
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3551232
+          - 32.3880017
+        - gers: 5143989a-1c85-45dc-9cc2-627f6db23d7a
+          version: 1
+          score: 0.0
+          distM: 69.0
+          areaM2: 68.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.3549265
+          - 32.3881042
+        - gers: 6163c9e9-5de0-47df-82b1-90a26d770814
+          version: 2
+          score: 0.0
+          distM: 69.8
+          areaM2: 274.0
+          height: 5.114840507507324
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.355403
+          - 32.3883075
+        - gers: 661f0028-3e22-470d-a2d8-2f49a6c69479
+          version: 1
+          score: 0.0
+          distM: 44.5
+          areaM2: 724.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.354798
+          - 32.3872235
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: steep oversize hip roof still dominates and the three-stage domed clock tower rises from a notched,
+          sunken base; Doric tetrastyle portico is only partly legible at the render edge and clock discs do not read
+        judgeRounds: 2
+  d6cafdba-5f84-44af-92ca-0e310f30d0cd:
+    gersId: d6cafdba-5f84-44af-92ca-0e310f30d0cd
+    nrhpRefs:
+    - '83000184'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; assumptive nearest
+      footprint, score 18.9
+    heldRefs:
+    - '83000184'
+    county: Bleckley
+    countySlug: bleckley
+    alsoInCounties: []
+    overture:
+    - gersId: d6cafdba-5f84-44af-92ca-0e310f30d0cd
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 83000184/candidate.gltf
+    modelPath: models/georgia/bleckley/83000184/candidate.gltf
+    bytes: 270829
+    sha256: 592e586d29b9d4923b36f50907fbd0c875f1f9682c53570472f6af6a5e3f7bca
+    web:
+    - ref: '83000184'
+      name: Hillcrest
+      city: Cochran
+      county: Bleckley
+      address: 706 Beech St.
+      lon: -83.35120082
+      lat: 32.39407802
+      gers: d6cafdba-5f84-44af-92ca-0e310f30d0cd
+      eave: 7.2
+      total: 10.6
+    anchor:
+      lon: -83.35120082
+      lat: 32.39407802
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000441bdbc67ad654c06e1ee27a6f324040f7c2ae377bd654c09eea35e26e32404027c0b0fc79d654c02d211ff46c3240400a7f2b7e78d654c0c17861c66f32404057bdb2c178d654c0d23f77387032404057d7570d78d654c00795b88e713240408c43a27579d654c0cbb84ec873324040c25664cf79d654c08f447930733240405c46a0b07ad654c0062d24607432404091cc8f647bd654c06697b90a73324040441bdbc67ad654c0195cce007232404079a1ca7a7bd654c0bb59cd8470324040441bdbc67ad654c06e1ee27a6f324040
+      bbox:
+      - -83.3512866
+      - 32.39395
+      - -83.3510774
+      - 32.3941765
+    metadata:
+      nrhp:
+        ref: '83000184'
+        name: Hillcrest
+        resourceType: building
+        address: 706 Beech St.
+        city: Cochran
+        county: Bleckley
+        state: GEORGIA
+        certDate: 1983-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.35151086799993
+        - 32.39404611500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83000184.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83000184.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000184
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest footprint, score 18.9
+        chosen:
+          gers: d6cafdba-5f84-44af-92ca-0e310f30d0cd
+          version: 4
+          score: 18.9
+          distM: 21.1
+          areaM2: 276.1
+          height: 8.155113220214844
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 21.1m
+          centroid: &id009
+          - -83.3511905
+          - 32.3940681
+        topCandidates:
+        - gers: d6cafdba-5f84-44af-92ca-0e310f30d0cd
+          version: 4
+          score: 18.9
+          distM: 21.1
+          areaM2: 276.1
+          height: 8.155113220214844
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: ce9bacc3-1107-4d4d-bc89-3c0918c31efd
+          version: 4
+          score: 2.1
+          distM: 37.9
+          areaM2: 276.9
+          height: 2.5696518421173096
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3519921
+          - 32.3942014
+        - gers: 4f89a8d6-4f6d-4e53-af0e-510c20fba322
+          version: 4
+          score: 2.0
+          distM: 38.0
+          areaM2: 151.4
+          height: 3.765904426574707
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3517968
+          - 32.3943829
+        - gers: 5113e64d-2ada-4e19-afb3-3873d568eea4
+          version: 4
+          score: 0.0
+          distM: 56.7
+          areaM2: 106.9
+          height: 2.1444251537323
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3518123
+          - 32.394582
+        - gers: 0aa5d186-18dd-4a12-9bf5-4b75ec4b1782
+          version: 4
+          score: 0.0
+          distM: 70.8
+          areaM2: 59.7
+          height: 1.0221519470214844
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3517059
+          - 32.3947077
+      review:
+        sculptorAgent: f06ec53f-1097-44e6-ad82-463ea9ae87f6
+        judgeAgent: 3c130870-5ee9-442d-a481-1cfcd2a11bce
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: front two-story Ionic portico/pediment is visible only behind/above the roof in this render, while
+          the visible rear is sparse-windowed with a blank kitchen-ell slab; match identity remains assumptive
+        judgeRounds: 2

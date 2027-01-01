@@ -1,0 +1,449 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Seminole
+countySlug: seminole
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.897701
+- 31.031873
+- -84.867624
+- 31.060916
+counts:
+  entries: 3
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-02000190:
+    gersId: null
+    nrhpRefs:
+    - 02000190
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Seminole
+    countySlug: seminole
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 02000190
+      name: Donalsonville Historic District
+      city: Donalsonville
+      county: Seminole
+      address: Roughly bounded by the Seaboard RR line, W. Thirt St., and Morris and S. Tennille Aves.
+      lon: -84.88232846267458
+      lat: 31.042585163569555
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 02000190
+        name: Donalsonville Historic District
+        resourceType: district
+        address: Roughly bounded by the Seaboard RR line, W. Thirt St., and Morris and S. Tennille Aves.
+        city: Donalsonville
+        county: Seminole
+        state: GEORGIA
+        certDate: 2002-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 48
+        point:
+        - -84.88232846267458
+        - 31.042585163569555
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000190.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000190.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000190
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 0cc95a2a-4faa-4065-ae67-2b824f83fe12
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 954.3
+          height: 5.056337833404541
+          name: Alf's Garden Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.8821987
+          - 31.0426286
+        - gers: 818257f5-0f0a-4c27-af3b-ed7dfeff768b
+          version: 1
+          score: 48.1
+          distM: 21.9
+          areaM2: 376.6
+          height: null
+          name: Image Makers
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.8822561
+          - 31.0423021
+        - gers: 207ba725-1478-4b9a-ab4e-11fa334a959c
+          version: 1
+          score: 47.9
+          distM: 159.2
+          areaM2: 292.0
+          height: null
+          name: Donalsonville Police Dept
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.71 'Donalsonville Police Dept'
+          centroid:
+          - -84.8811681
+          - 31.0414005
+        - gers: 6db40b43-9b60-409e-a75e-a5b2192e6b46
+          version: 2
+          score: 47.0
+          distM: 64.2
+          areaM2: 424.2
+          height: 4.729376316070557
+          name: Donalsonville Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.68 'Donalsonville Post Office'
+          centroid:
+          - -84.8829117
+          - 31.0421073
+        - gers: 4fc618e9-b863-4e82-80eb-f01bf27f2e6e
+          version: 1
+          score: 45.3
+          distM: 182.6
+          areaM2: 182.4
+          height: null
+          name: Donalsonville News
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.61 'Donalsonville News'
+          centroid:
+          - -84.8819579
+          - 31.0409055
+      review: null
+  1b9c2b19-7706-4153-9eb8-70d62f7a6085:
+    gersId: 1b9c2b19-7706-4153-9eb8-70d62f7a6085
+    nrhpRefs:
+    - '80001231'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001231'
+    county: Seminole
+    countySlug: seminole
+    alsoInCounties: []
+    overture:
+    - gersId: 1b9c2b19-7706-4153-9eb8-70d62f7a6085
+      version: 1
+    footprintProblem: none
+    modelFile: 80001231/candidate.gltf
+    modelPath: models/georgia/seminole/80001231/candidate.gltf
+    bytes: 249950
+    sha256: 7223594aa4bd773eefea7ccc2f32c19f2ab90c07635f0705f5df57f797ad0d4a
+    web:
+    - ref: '80001231'
+      name: Seminole County Courthouse
+      city: Donalsonville
+      county: Seminole
+      address: Courthouse Sq.
+      lon: -84.8848852
+      lat: 31.04188178
+      gers: 1b9c2b19-7706-4153-9eb8-70d62f7a6085
+      eave: 9.0
+      total: 10.4
+    anchor:
+      lon: -84.8848852
+      lat: 31.04188178
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000015000000966ab0ba9f3855c0d118f730c50a3f40f32f93f2a43855c08f858d57c50a3f40118e59f6a43855c0d48cfb45bf0a3f4088653387a43855c0808ea042bf0a3f4047a4b789a43855c08e90813cbb0a3f403c44edc8a23855c04197152fbb0a3f407d0569c6a23855c0808ea042bf0a3f401e17d522a23855c00311983dbf0a3f408f73f629a23855c0338cbb41b40a3f4006178623a33855c0d9887148b40a3f40faf59e25a33855c08896862bb10a3f40a1b0d52fa23855c0e199d024b10a3f402a4fc532a23855c025c918c4ac0a3f40e3a59bc4a03855c02bce07baac0a3f40256717c2a03855c058fe7c5bb00a3f40ea961de29f3855c0b201c754b00a3f402b5899df9f3855c09efaf664b40a3f403d0b42799f3855c008910c39b60a3f40970e8c729f3855c03ec7ecd1c00a3f401f09a0bd9f3855c068469ad3c00a3f40966ab0ba9f3855c0d118f730c50a3f40
+      bbox:
+      - -84.8850685
+      - 31.0416981
+      - -84.8847319
+      - 31.0420737
+    metadata:
+      nrhp:
+        ref: '80001231'
+        name: Seminole County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Donalsonville
+        county: Seminole
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.88470092099999
+        - 31.041872709000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001231.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001231.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001231
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1b9c2b19-7706-4153-9eb8-70d62f7a6085
+          version: 1
+          score: 76.9
+          distM: 3.1
+          areaM2: 836.5
+          height: null
+          name: Seminole County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 3.1m
+          - name-sim 1.00 'Seminole County Courthouse'
+          - house-number in building name
+          centroid: &id003
+          - -84.884872
+          - 31.0419238
+        topCandidates:
+        - gers: 1b9c2b19-7706-4153-9eb8-70d62f7a6085
+          version: 1
+          score: 76.9
+          distM: 3.1
+          areaM2: 836.5
+          height: null
+          name: Seminole County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0cffad13-ed65-420b-a465-9a2ecd352cd0
+          version: 1
+          score: 28.7
+          distM: 26.8
+          areaM2: 895.5
+          height: null
+          name: Seminole County Sheriff's Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.62 'Seminole County Sheriff's Office'
+          centroid:
+          - -84.8851598
+          - 31.0418131
+        - gers: f0ea114d-bf8e-4c56-9425-f52213fe7f90
+          version: 2
+          score: 17.4
+          distM: 60.0
+          areaM2: 646.1
+          height: 5.5697197914123535
+          name: Seminole County Jail
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.70 'Seminole County Jail'
+          centroid:
+          - -84.8854524
+          - 31.041878
+        - gers: e4fe6b5d-7dee-467f-b0f5-917e67a01118
+          version: 2
+          score: 0.0
+          distM: 51.8
+          areaM2: 309.6
+          height: 2.8991012573242188
+          name: Alltel
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8846183
+          - 31.0413528
+        - gers: 856316b3-d623-4906-969c-c8cc06f4d015
+          version: 2
+          score: 0.0
+          distM: 66.7
+          areaM2: 1105.7
+          height: 4.517378330230713
+          name: Commerial State Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8837871
+          - 31.0416565
+      review:
+        sculptorAgent: 8fa42212-29d3-46ac-97c3-1d34dafa0a16
+        judgeAgent: 378a1bf2-2a64-4333-8c3f-c5490d86ba0e
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: The broad hip-roof planes still dominate the two-story Beaux Arts core/wings, the right-hand front
+          bays do not read (blank wall beside the portico), and the clock is not legible centred in the balustrade above the
+          entrance.
+        judgeRounds: 2
+  unmatched-82002463:
+    gersId: null
+    nrhpRefs:
+    - '82002463'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest 63.6m shed, all candidates score 0, no 3-story height; possibly demolished/missing'
+    heldRefs: []
+    county: Seminole
+    countySlug: seminole
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82002463'
+      name: Southeastern Holiness Institute
+      city: Donalsonville
+      county: Seminole
+      address: 102 Hospital Circle
+      lon: -84.88062422999997
+      lat: 31.050916347000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82002463'
+        name: Southeastern Holiness Institute
+        resourceType: building
+        address: 102 Hospital Circle
+        city: Donalsonville
+        county: Seminole
+        state: GEORGIA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.88062422999997
+        - 31.050916347000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002463.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002463.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002463
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 353ed40a-379b-434b-982f-5c8953e37b39
+          version: 4
+          score: 0.0
+          distM: 63.6
+          areaM2: 23.7
+          height: 1.744444489479065
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8807592
+          - 31.0515258
+        - gers: e2a1d95d-8fe3-45cb-b650-5a8f8f156b29
+          version: 4
+          score: 0.0
+          distM: 77.5
+          areaM2: 639.6
+          height: 3.8199899196624756
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8796867
+          - 31.0506687
+        - gers: 1e79b449-4b9c-49f6-a6ef-414b9cf3ac29
+          version: 4
+          score: 0.0
+          distM: 80.0
+          areaM2: 293.3
+          height: 3.5329926013946533
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8814969
+          - 31.0512517
+        - gers: 1fb7c84e-dc06-4f7d-919c-a1a565cbd2b0
+          version: 4
+          score: 0.0
+          distM: 95.1
+          areaM2: 561.4
+          height: 2.648773670196533
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.879656
+          - 31.050342
+        - gers: 00de7336-d087-47bb-a6a0-043b73c7fff5
+          version: 4
+          score: 0.0
+          distM: 89.3
+          areaM2: 207.6
+          height: 2.836772918701172
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.8815112
+          - 31.0514125
+      review: null

@@ -1,0 +1,311 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Calhoun
+countySlug: calhoun
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.753523
+- 31.429306
+- -84.714173
+- 31.567876
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-00000528:
+    gersId: null
+    nrhpRefs:
+    - 00000528
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 00000528
+      name: Edison Commercial Historic District
+      city: Edison
+      county: Calhoun
+      address: Hartford St./GA 37 and Turner St./GA216
+      lon: -84.74052298799995
+      lat: 31.55787609500004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 00000528
+        name: Edison Commercial Historic District
+        resourceType: district
+        address: Hartford St./GA 37 and Turner St./GA216
+        city: Edison
+        county: Calhoun
+        state: GEORGIA
+        certDate: 2000-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 22
+        point:
+        - -84.74052298799995
+        - 31.55787609500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000528.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000528.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000528
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: f33a01d3-759a-4501-9439-bba4f28e7e04
+          version: 4
+          score: 37.8
+          distM: 2.2
+          areaM2: 93.3
+          height: 4.5878705978393555
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.2m
+          centroid:
+          - -84.7406049
+          - 31.5578598
+        - gers: 033c0f9c-fee9-4724-aa7b-780fbada5997
+          version: 4
+          score: 35.4
+          distM: 4.6
+          areaM2: 297.4
+          height: 4.559446811676025
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 4.6m
+          centroid:
+          - -84.7405002
+          - 31.5579803
+        - gers: bf8e8240-d698-47d3-bc38-2634d2e7a911
+          version: 4
+          score: 26.1
+          distM: 13.9
+          areaM2: 57.8
+          height: 8.886540412902832
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.9m
+          centroid:
+          - -84.74071
+          - 31.5578645
+        - gers: e1bcdaf5-1e6d-4455-8925-9b992753a49e
+          version: 4
+          score: 15.0
+          distM: 25.0
+          areaM2: 281.4
+          height: 4.3694658279418945
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 25.0m
+          centroid:
+          - -84.7401875
+          - 31.5579944
+        - gers: 3c29fb90-8c37-429b-b41d-295b42718912
+          version: 4
+          score: 0.0
+          distM: 50.5
+          areaM2: 372.9
+          height: 4.1034955978393555
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7398611
+          - 31.5579064
+      review: null
+  602d71b7-0f0d-47c3-bfda-cbb80623c351:
+    gersId: 602d71b7-0f0d-47c3-bfda-cbb80623c351
+    nrhpRefs:
+    - '90000572'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '90000572'
+    county: Calhoun
+    countySlug: calhoun
+    alsoInCounties: []
+    overture:
+    - gersId: 602d71b7-0f0d-47c3-bfda-cbb80623c351
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 90000572/candidate.gltf
+    modelPath: models/georgia/calhoun/90000572/candidate.gltf
+    bytes: 190300
+    sha256: a9ed7bd1cbe2d1b45ad9442fa426cedd79641cb8961c7cb6f0f05dd23c8584d0
+    web:
+    - ref: '90000572'
+      name: Arlington Methodist Episcopal Church, South
+      city: Arlington
+      county: Calhoun
+      address: Pioneer Rd. at Dogwood Dr.
+      lon: -84.72735054
+      lat: 31.4391963
+      gers: 602d71b7-0f0d-47c3-bfda-cbb80623c351
+      eave: 8.2
+      total: 21.0
+    anchor:
+      lon: -84.72735054
+      lat: 31.4391963
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000006f126648c2e55c094066d286b703f40d683937e8c2e55c016b13ed46c703f4048e988328a2e55c0445db57c6e703f404ed4d2dc8a2e55c0b67d344179703f401c2785798f2e55c02fa699ee75703f405814c0de8e2e55c0a585cb2a6c703f40dbf813958d2e55c0c20e08196d703f40ff2db76a8d2e55c05864856c6a703f4006f126648c2e55c094066d286b703f40
+      bbox:
+      - -84.727507
+      - 31.4391239
+      - -84.7271849
+      - 31.4393502
+    metadata:
+      nrhp:
+        ref: '90000572'
+        name: Arlington Methodist Episcopal Church, South
+        resourceType: building
+        address: Pioneer Rd. at Dogwood Dr.
+        city: Arlington
+        county: Calhoun
+        state: GEORGIA
+        certDate: 1990-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.72717324599995
+        - 31.439306341000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90000572.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90000572.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90000572
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 602d71b7-0f0d-47c3-bfda-cbb80623c351
+          version: 4
+          score: 36.2
+          distM: 3.8
+          areaM2: 511.5
+          height: 5.071932315826416
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.8m
+          centroid: &id003
+          - -84.727344
+          - 31.4392417
+        topCandidates:
+        - gers: 602d71b7-0f0d-47c3-bfda-cbb80623c351
+          version: 4
+          score: 36.2
+          distM: 3.8
+          areaM2: 511.5
+          height: 5.071932315826416
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 31062b8c-a45d-48d8-b007-a9cb4298f838
+          version: 4
+          score: 16.1
+          distM: 23.9
+          areaM2: 340.4
+          height: 5.01381254196167
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.9m
+          centroid:
+          - -84.7272794
+          - 31.4389835
+        - gers: ade567d6-7bbc-4736-828e-d55381d85fe8
+          version: 4
+          score: 0.0
+          distM: 58.2
+          areaM2: 231.7
+          height: 3.062291383743286
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7269777
+          - 31.4399284
+        - gers: 09c52538-db2c-46d7-9f61-f8c90e9387e5
+          version: 4
+          score: 0.0
+          distM: 58.3
+          areaM2: 523.7
+          height: 3.3946354389190674
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7264229
+          - 31.439375
+        - gers: 107338f8-ba8d-451c-814b-7fbff9ab9826
+          version: 4
+          score: 0.0
+          distM: 58.8
+          areaM2: 158.4
+          height: 4.385429382324219
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.7271999
+          - 31.4387118
+      review:
+        sculptorAgent: 7ea453e9-37c2-4583-896e-1bcd7c5c23ed
+        judgeAgent: af25f5ea-612d-480f-9311-b79bd9ebb779
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: front gable and large art-glass facade between the towers still read blank/illegible in render
+          and the two tower caps remain similarly pyramidal, despite stage-5 steepening/raising
+        judgeRounds: 2

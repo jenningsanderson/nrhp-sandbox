@@ -1,0 +1,490 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Pierce
+countySlug: pierce
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.255948
+- 31.292744
+- -82.227378
+- 31.316515
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  45795ff6-5d7d-4504-910a-f95a82275201:
+    gersId: 45795ff6-5d7d-4504-910a-f95a82275201
+    nrhpRefs:
+    - '00000070'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '00000070'
+    county: Pierce
+    countySlug: pierce
+    alsoInCounties: []
+    overture:
+    - gersId: 45795ff6-5d7d-4504-910a-f95a82275201
+      version: 2
+    footprintProblem: too-big
+    modelFile: 00000070/candidate.gltf
+    modelPath: models/georgia/pierce/00000070/candidate.gltf
+    bytes: 88224
+    sha256: 1a354bcdd4033ec1eb4b12bcd2a1e2df8e2d3dfb0c2a0107e42c621673959056
+    web:
+    - ref: '00000070'
+      name: Blackshear Depot
+      city: Blackshear
+      county: Pierce
+      address: 200 S. Central Ave.
+      lon: -82.24112317
+      lat: 31.302808
+      gers: 45795ff6-5d7d-4504-910a-f95a82275201
+      eave: 3.9
+      total: 6.4
+    anchor:
+      lon: -82.24112317
+      lat: 31.302808
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000055185b08728f54c01d210379764d3f40217365506d8f54c0fdbca948854d3f40e65ab4006d8f54c0514b732b844d3f40f3565d876a8f54c00667f0f78b4d3f40dac69fa86c8f54c05b7a34d5934d3f4018b2bad5738f54c0c6c210397d4d3f4055185b08728f54c01d210379764d3f40
+      bbox:
+      - -82.241445
+      - 31.302589
+      - -82.240877
+      - 31.303037
+    metadata:
+      nrhp:
+        ref: '00000070'
+        name: Blackshear Depot
+        resourceType: building
+        address: 200 S. Central Ave.
+        city: Blackshear
+        county: Pierce
+        state: GEORGIA
+        certDate: 2000-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.24111213599997
+        - 31.302743923000037
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000070.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000070.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000070
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 45795ff6-5d7d-4504-910a-f95a82275201
+          version: 2
+          score: 38.4
+          distM: 1.6
+          areaM2: 927.6
+          height: 4.500348091125488
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 1.6m
+          centroid: &id003
+          - -82.241159
+          - 31.302816
+        topCandidates:
+        - gers: 45795ff6-5d7d-4504-910a-f95a82275201
+          version: 2
+          score: 38.4
+          distM: 1.6
+          areaM2: 927.6
+          height: 4.500348091125488
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a1790683-359f-4bfb-ad4b-e38a6341b845
+          version: 2
+          score: 18.4
+          distM: 189.5
+          areaM2: 411.9
+          height: 4.658915996551514
+          name: Blackshear Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.74 'Blackshear Post Office'
+          centroid:
+          - -82.2391746
+          - 31.3035375
+        - gers: e81efb3f-f44a-4e35-96ec-d2adefcce51c
+          version: 2
+          score: 17.9
+          distM: 84.2
+          areaM2: 342.6
+          height: 4.027416229248047
+          name: Blackshear Lodge No. 270
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.72 'Blackshear Lodge No. 270'
+          centroid:
+          - -82.240635
+          - 31.3019424
+        - gers: ed0eb55e-3ad8-458c-85b7-ca25cc5bee17
+          version: 2
+          score: 16.7
+          distM: 46.2
+          areaM2: 466.8
+          height: 4.137940406799316
+          name: Blackshear City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'Blackshear City Hall'
+          centroid:
+          - -82.2404559
+          - 31.3026875
+        - gers: 8bf977ce-4df5-44c0-ac03-bffc1460b004
+          version: 2
+          score: 14.1
+          distM: 195.8
+          areaM2: 1093.5
+          height: 5.025195598602295
+          name: Blackshear Presbyterian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.57 'Blackshear Presbyterian Church'
+          centroid:
+          - -82.238817
+          - 31.3022106
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Footprint polygon is 928 m2 vs nomination 6,300 sq ft (585 m2), apparently platform/merged; model
+          shrunk to nomination area sits inside the polygon at wrong map scale.
+        judgeRounds: 2
+  71c59078-9695-42e0-b6fd-b7915e2e5b9e:
+    gersId: 71c59078-9695-42e0-b6fd-b7915e2e5b9e
+    nrhpRefs:
+    - '80001220'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001220'
+    county: Pierce
+    countySlug: pierce
+    alsoInCounties: []
+    overture:
+    - gersId: 71c59078-9695-42e0-b6fd-b7915e2e5b9e
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 80001220/candidate.gltf
+    modelPath: models/georgia/pierce/80001220/candidate.gltf
+    bytes: 202116
+    sha256: 3b72ce8d000cd69df7d1144a5260b4134fbe7a0b113af0c34d78ca99ffbd86ac
+    web:
+    - ref: '80001220'
+      name: Pierce County Courthouse
+      city: Blackshear
+      county: Pierce
+      address: Main St.
+      lon: -82.24298791
+      lat: 31.30662497
+      gers: 71c59078-9695-42e0-b6fd-b7915e2e5b9e
+      eave: 7.8
+      total: 10.4
+    anchor:
+      lon: -82.24298791
+      lat: 31.30662497
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000013000000f2006086908f54c080118f1f854e3f40e59425df918f54c0173f32c2804e3f40bd3b8d0f8e8f54c013995e07734e3f401d3059268d8f54c0532058fa754e3f400b218c448d8f54c0e7696567764e3f40b898fad48c8f54c0e6351bd0774e3f403bd6d6998c8f54c0649fb6fc764e3f4077ddb64a8b8f54c0df80e03b7b4e3f40c504357c8b8f54c02028b7ed7b4e3f40ad3830148b8f54c0d8ffef3e7d4e3f40d789cbf18a8f54c0cc3dc9c27c4e3f400dffe9068a8f54c0dc4026be7f4e3f40be58ce948c8f54c0c0acf5ea884e3f4023ab11b08c8f54c049d8b793884e3f405803ef3f8d8f54c09555229a8a4e3f40b7369e198e8f54c038b57dd9874e3f409adb734f8d8f54c092205c01854e3f40b1451cfc8e8f54c0a15687927f4e3f40f2006086908f54c080118f1f854e3f40
+      bbox:
+      - -82.2432783
+      - 31.3064427
+      - -82.2427995
+      - 31.3068024
+    metadata:
+      nrhp:
+        ref: '80001220'
+        name: Pierce County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Blackshear
+        county: Pierce
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -82.24294791399996
+        - 31.306515304000072
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001220.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001220.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001220
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 71c59078-9695-42e0-b6fd-b7915e2e5b9e
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 798.7
+          height: 6.846872806549072
+          name: Pierce County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Pierce County Courthouse'
+          centroid: &id006
+          - -82.2430267
+          - 31.3066193
+        topCandidates:
+        - gers: 71c59078-9695-42e0-b6fd-b7915e2e5b9e
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 798.7
+          height: 6.846872806549072
+          name: Pierce County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: cf9b5b1d-d36f-468e-9ab0-8b9a1b60a7d5
+          version: 1
+          score: 0.0
+          distM: 64.9
+          areaM2: 61.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.2436362
+          - 31.3062762
+        - gers: 7eda1b60-5968-4584-b568-598d0770a392
+          version: 2
+          score: 0.0
+          distM: 71.2
+          areaM2: 292.6
+          height: 4.328799724578857
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.2437457
+          - 31.3067484
+        - gers: 37d22844-7794-4f7f-a7e0-13cd98c91433
+          version: 2
+          score: 0.0
+          distM: 54.9
+          areaM2: 577.9
+          height: 3.5009748935699463
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.2435417
+          - 31.3061084
+        - gers: c8cf6235-24bb-4fa2-a599-c7aa9aa4bc71
+          version: 1
+          score: 0.0
+          distM: 96.0
+          areaM2: 351.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.2418708
+          - 31.3065368
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 18-vertex outline still modelled as area-scaled rectangle plus rear addition; hipped roof inferred
+          (text silent) and gold county name/wreath reduced to a disc.
+        judgeRounds: 2
+  unmatched-80001221:
+    gersId: null
+    nrhpRefs:
+    - '80001221'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest 30.3 score 467m2 named Blackshear City Hall vs 89m2 jail; merged/repurposed
+      complex, rematch needed'
+    heldRefs: []
+    county: Pierce
+    countySlug: pierce
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80001221'
+      name: Pierce County Jail
+      city: Blackshear
+      county: Pierce
+      address: Taylor St.
+      lon: -82.24037790999995
+      lat: 31.302841241000067
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80001221'
+        name: Pierce County Jail
+        resourceType: building
+        address: Taylor St.
+        city: Blackshear
+        county: Pierce
+        state: GEORGIA
+        certDate: 1980-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.24037790999995
+        - 31.302841241000067
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001221.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001221.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001221
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: ed0eb55e-3ad8-458c-85b7-ca25cc5bee17
+          version: 2
+          score: 30.3
+          distM: 9.7
+          areaM2: 466.8
+          height: 4.137940406799316
+          name: Blackshear City Hall
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.7m
+          centroid:
+          - -82.2404559
+          - 31.3026875
+        - gers: a1790683-359f-4bfb-ad4b-e38a6341b845
+          version: 2
+          score: 25.0
+          distM: 124.3
+          areaM2: 411.9
+          height: 4.658915996551514
+          name: Blackshear Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -82.2391746
+          - 31.3035375
+        - gers: 910a63ad-0b99-4fac-82fb-9c7200419904
+          version: 2
+          score: 16.4
+          distM: 23.6
+          areaM2: 74.1
+          height: 4.940052032470703
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -82.2401394
+          - 31.3029962
+        - gers: b90a2136-5da8-4b37-9497-d0dd575c6b26
+          version: 1
+          score: 14.1
+          distM: 25.9
+          areaM2: 26.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.2406144
+          - 31.3026892
+        - gers: 84328572-ebc0-4d54-bc8f-aed574cba741
+          version: 2
+          score: 9.4
+          distM: 30.6
+          areaM2: 69.1
+          height: 3.0773584842681885
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.2404712
+          - 31.3025227
+      review: null

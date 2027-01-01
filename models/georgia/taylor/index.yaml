@@ -1,0 +1,711 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Taylor
+countySlug: taylor
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.436284
+- 32.491617
+- -84.079939
+- 32.647278
+counts:
+  entries: 5
+  finished: 2
+  held: 0
+  queued: 0
+  unmatched: 3
+  publishableRefs: 2
+models:
+  unmatched-01000941:
+    gersId: null
+    nrhpRefs:
+    - 01000941
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Taylor
+    countySlug: taylor
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000941
+      name: Union Methodist Church Cemetery--Hays Campground Cemetery
+      city: Butler
+      county: Taylor
+      address: Union Church Rd.
+      lon: -84.26299394299997
+      lat: 32.63727834600007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01000941
+        name: Union Methodist Church Cemetery--Hays Campground Cemetery
+        resourceType: site
+        address: Union Church Rd.
+        city: Butler
+        county: Taylor
+        state: GEORGIA
+        certDate: 2001-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -84.26299394299997
+        - 32.63727834600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000941.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000941.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000941
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 622dbf84-b059-41af-88bf-70bf281cdece
+          version: 4
+          score: 0.0
+          distM: 84.5
+          areaM2: 124.2
+          height: 4.2234578132629395
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2635456
+          - 32.6379662
+        - gers: 7f0a07fe-51a2-4db3-b3f5-8fe8f59b920c
+          version: 4
+          score: 0.0
+          distM: 95.4
+          areaM2: 180.1
+          height: 4.663877487182617
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2635862
+          - 32.6380794
+        - gers: d468814a-401c-4e16-9f42-6f7fb8040862
+          version: 4
+          score: 0.0
+          distM: 237.2
+          areaM2: 100.3
+          height: 1.6296992301940918
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2617132
+          - 32.6353575
+      review: null
+  unmatched-04001466:
+    gersId: null
+    nrhpRefs:
+    - '04001466'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Taylor
+    countySlug: taylor
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '04001466'
+      name: Butler Downtown Historic district
+      city: Butler
+      county: Taylor
+      address: Downtown Butler centered on the courthouse square and includes resources on Main St., Broad St. and Ivey ST.
+      lon: -84.2370674029966
+      lat: 32.55686907410454
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '04001466'
+        name: Butler Downtown Historic district
+        resourceType: district
+        address: Downtown Butler centered on the courthouse square and includes resources on Main St., Broad St. and Ivey
+          ST.
+        city: Butler
+        county: Taylor
+        state: GEORGIA
+        certDate: 2005-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 46
+        point:
+        - -84.2370674029966
+        - 32.55686907410454
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001466.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001466.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001466
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 85fd16dc-5832-4ad7-85d0-86ff48598e01
+          version: 2
+          score: 65.3
+          distM: 17.4
+          areaM2: 290.4
+          height: 4.0720624923706055
+          name: Butler Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.4m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.51 'Butler Post Office'
+          centroid:
+          - -84.2371665
+          - 32.5566263
+        - gers: 9961471f-ed9f-477f-a365-37c9cee6994f
+          version: 1
+          score: 52.9
+          distM: 17.1
+          areaM2: 14.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.2371072
+          - 32.55671
+        - gers: 3c98baf1-01ea-4a57-8eb9-8a9ee635dfaf
+          version: 1
+          score: 48.9
+          distM: 21.1
+          areaM2: 5.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.2370622
+          - 32.556664
+        - gers: 3768a51f-0a3c-47f4-8b10-9e7f019a74c9
+          version: 1
+          score: 47.6
+          distM: 22.4
+          areaM2: 238.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.2373491
+          - 32.5566401
+        - gers: 0f42b1e2-2d6e-4e99-a906-a78c203d351a
+          version: 1
+          score: 41.5
+          distM: 28.5
+          areaM2: 123.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.2374113
+          - 32.556705
+      review: null
+  unmatched-08001248:
+    gersId: null
+    nrhpRefs:
+    - 08001248
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: named candidates rejected, point 199m off
+    heldRefs: []
+    county: Taylor
+    countySlug: taylor
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08001248
+      name: Mauk School
+      city: Mauk
+      county: Taylor
+      address: 37 GA 127 S.
+      lon: -84.42328428799999
+      lat: 32.50161684600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08001248
+        name: Mauk School
+        resourceType: building
+        address: 37 GA 127 S.
+        city: Mauk
+        county: Taylor
+        state: GEORGIA
+        certDate: 2008-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.42328428799999
+        - 32.50161684600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001248.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001248.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001248
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 723f451d-271f-4b60-bdef-b98a207521fc
+          version: 1
+          score: 13.0
+          distM: 187.2
+          areaM2: 94.6
+          height: null
+          name: Mauk Post Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'Mauk Post Office'
+          centroid:
+          - -84.4212201
+          - 32.5014994
+        - gers: 2582ec80-9bc1-4b92-931a-6a4d286ce3ff
+          version: 1
+          score: 12.9
+          distM: 238.4
+          areaM2: 355.0
+          height: null
+          name: Maulk Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'Maulk Baptist Church'
+          centroid:
+          - -84.421368
+          - 32.5000226
+        - gers: 37d84f67-3f38-4b53-b231-c01f224cf144
+          version: 4
+          score: 0.0
+          distM: 114.8
+          areaM2: 274.7
+          height: 5.1022233963012695
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.4222244
+          - 32.5010052
+        - gers: 00dcd2d1-3ba0-4916-b23e-bf3a283d8f5f
+          version: 4
+          score: 0.0
+          distM: 126.0
+          areaM2: 201.7
+          height: 4.800936222076416
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.4218417
+          - 32.5014269
+        - gers: 4915a346-3c62-4d4b-9dd9-3f135c5394b8
+          version: 4
+          score: 0.0
+          distM: 150.4
+          areaM2: 310.7
+          height: 4.79164981842041
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.4215779
+          - 32.5017673
+      review: null
+  ed6a70ff-9660-4c45-ba29-e1fcc0215d82:
+    gersId: ed6a70ff-9660-4c45-ba29-e1fcc0215d82
+    nrhpRefs:
+    - '82002482'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Taylor
+    countySlug: taylor
+    alsoInCounties: []
+    overture:
+    - gersId: ed6a70ff-9660-4c45-ba29-e1fcc0215d82
+      version: 4
+    footprintProblem: none
+    modelFile: 82002482/candidate.gltf
+    modelPath: models/georgia/taylor/82002482/candidate.gltf
+    bytes: 418387
+    sha256: 3e4a8a9d25de82eb95389ea7e5cc40a1cdb214e426eb1f39050df3074b7d4efe
+    web:
+    - ref: '82002482'
+      name: Ricks, Ferdinand A., House
+      city: Reynolds
+      county: Taylor
+      address: S. Collins and E. Calhoun Sts.
+      lon: -84.09293347
+      lat: 32.55768703
+      gers: ed6a70ff-9660-4c45-ba29-e1fcc0215d82
+      eave: 7.1
+      total: 8.7
+    anchor:
+      lon: -84.09293347
+      lat: 32.55768703
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000005a626534f20555c06195c10765474040c6a28e33f20555c049af175465474040ca87a06af40555c0eaa6de64654740400c60257af40555c022d2808b5f474040ef91cd55f30555c0bd9646825f4740409b937252f30555c0347ff1b16047404025abc722f20555c0cf43b7a8604740405a4b5c22f20555c05727c2e160474040e479ba04f10555c087ab5ed9604740408b5f67f9f00555c0fc5987fe644740405a626534f20555c06195c10765474040
+      bbox:
+      - -84.0930467
+      - 32.5576022
+      - -84.0928329
+      - 32.5577818
+    metadata:
+      nrhp:
+        ref: '82002482'
+        name: Ricks, Ferdinand A., House
+        resourceType: building
+        address: S. Collins and E. Calhoun Sts.
+        city: Reynolds
+        county: Taylor
+        state: GEORGIA
+        certDate: 1982-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -84.09293926799995
+        - 32.55772015300005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002482.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002482.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002482
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ed6a70ff-9660-4c45-ba29-e1fcc0215d82
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 324.8
+          height: 5.853908538818359
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -84.0929477
+          - 32.5577015
+        topCandidates:
+        - gers: ed6a70ff-9660-4c45-ba29-e1fcc0215d82
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 324.8
+          height: 5.853908538818359
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a03e2053-6a1d-417e-be10-78b86fd5cc96
+          version: 4
+          score: 31.7
+          distM: 8.3
+          areaM2: 16.3
+          height: 4.899613857269287
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.3m
+          centroid:
+          - -84.0930124
+          - 32.5577981
+        - gers: ad23ea32-3f30-40d1-b037-be8f1c00aa66
+          version: 4
+          score: 22.5
+          distM: 17.5
+          areaM2: 60.4
+          height: 3.1247401237487793
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.5m
+          centroid:
+          - -84.0928405
+          - 32.5579104
+        - gers: 9899598e-26b7-4302-8b1a-bfa92f1c7a95
+          version: 4
+          score: 15.9
+          distM: 24.1
+          areaM2: 53.9
+          height: 2.8249707221984863
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.1m
+          centroid:
+          - -84.0928312
+          - 32.5574835
+        - gers: 409fff4b-81ac-42bf-b89b-1e3c186c00f1
+          version: 4
+          score: 0.0
+          distM: 40.1
+          areaM2: 199.5
+          height: 3.2038156986236572
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.0929833
+          - 32.5581731
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: north screened sunroom panels read as solid walls rather than screening, balcony balusters are
+          sparse, and rear-wing interior division is inferred from the outline
+        judgeRounds: 2
+  dc47b7d5-386a-4bd9-af71-6f6786f05c3d:
+    gersId: dc47b7d5-386a-4bd9-af71-6f6786f05c3d
+    nrhpRefs:
+    - '95000719'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Taylor
+    countySlug: taylor
+    alsoInCounties: []
+    overture:
+    - gersId: dc47b7d5-386a-4bd9-af71-6f6786f05c3d
+      version: 4
+    footprintProblem: none
+    modelFile: 95000719/candidate.gltf
+    modelPath: models/georgia/taylor/95000719/candidate.gltf
+    bytes: 443420
+    sha256: 8a78c26e9050ae8ff7a405e74ece9e35446f34c3995feb065c51684d9d220bda
+    web:
+    - ref: '95000719'
+      name: Taylor County Courthouse
+      city: Butler
+      county: Taylor
+      address: Main St.
+      lon: -84.23739096470588
+      lat: 32.55720324705882
+      gers: dc47b7d5-386a-4bd9-af71-6f6786f05c3d
+      eave: 7.6
+      total: 16.2
+    anchor:
+      lon: -84.23739096470588
+      lat: 32.55720324705882
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001200000081fe8c1c330f55c07172bf435147404010012c97320f55c09590590751474040e0efbcf9320f55c0a8bf03a84e474040936fb6b9310f55c0550960144e474040b7ec10ff300f55c008b4cfbe4d4740401d9e149c300f55c0dd42572250474040236184952f0f55c0e3bd0fac4f474040e243e44f2f0f55c089e29f6351474040532dd8fc2e0f55c0295e656d5347404011aedbfb2f0f55c0cfe451e053474040f4c5de8b2f0f55c07a223e66564740408e70ff36300f55c09ef820ba564740405e8a0684310f55c0fde6b45d574740400411f3f6310f55c0873254c55447404051bf0b5b330f55c028e2636655474040809fcc9a330f55c0ab6a93d45347404021f3b7f3330f55c0e2410ea55147404081fe8c1c330f55c07172bf4351474040
+      bbox:
+      - -84.2375459
+      - 32.5570601
+      - -84.2372429
+      - 32.5573537
+    metadata:
+      nrhp:
+        ref: '95000719'
+        name: Taylor County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Butler
+        county: Taylor
+        state: GEORGIA
+        certDate: 1995-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -84.23742808599997
+        - 32.55719288700004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000719.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000719.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000719
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: dc47b7d5-386a-4bd9-af71-6f6786f05c3d
+          version: 4
+          score: 115.0
+          distM: 0.0
+          areaM2: 543.0
+          height: 6.146007537841797
+          name: Taylor County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Taylor County Courthouse'
+          centroid: &id006
+          - -84.2373895
+          - 32.5572072
+        topCandidates:
+        - gers: dc47b7d5-386a-4bd9-af71-6f6786f05c3d
+          version: 4
+          score: 115.0
+          distM: 0.0
+          areaM2: 543.0
+          height: 6.146007537841797
+          name: Taylor County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 85fd16dc-5832-4ad7-85d0-86ff48598e01
+          version: 2
+          score: 25.0
+          distM: 54.2
+          areaM2: 290.4
+          height: 4.0720624923706055
+          name: Butler Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -84.2371665
+          - 32.5566263
+        - gers: 6bbc82a8-ae5b-4b4e-921a-e158ba7cc86d
+          version: 2
+          score: 16.7
+          distM: 89.1
+          areaM2: 1426.5
+          height: 4.891819000244141
+          name: Taylor County Jail
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.67 'Taylor County Jail'
+          centroid:
+          - -84.2371191
+          - 32.5580867
+        - gers: 38b6120e-9f17-489b-b5cf-9c8cb8fb064c
+          version: 3
+          score: 14.8
+          distM: 56.4
+          areaM2: 528.7
+          height: null
+          name: Taylor County Sheriff's Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.59 'Taylor County Sheriff's Office'
+          centroid:
+          - -84.2368391
+          - 32.5576127
+        - gers: e2a32446-fd8b-4ffc-9f51-0a142e6942fb
+          version: 1
+          score: 0.0
+          distM: 48.6
+          areaM2: 313.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.2372993
+          - 32.5577106
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 5.0
+        mean: 4.2
+        verdict: PASS
+        largestDiscrepancy: cupola/clock tower remains simplified versus Photos 1-3 and portico columns are plain, without
+          capital detail
+        judgeRounds: 2

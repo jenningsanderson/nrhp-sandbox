@@ -1,0 +1,484 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Long
+countySlug: long
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.758549
+- 31.697826
+- -81.600896
+- 31.760187
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  db284d48-27d0-446d-ad35-4a5181b9aa73:
+    gersId: db284d48-27d0-446d-ad35-4a5181b9aa73
+    nrhpRefs:
+    - '80001107'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80001107'
+    county: Long
+    countySlug: long
+    alsoInCounties: []
+    overture:
+    - gersId: db284d48-27d0-446d-ad35-4a5181b9aa73
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 80001107/candidate.gltf
+    modelPath: models/georgia/long/80001107/candidate.gltf
+    bytes: 134460
+    sha256: 0cd2637b0428ff1668c2a6ee6394c8892e0112853d8078bc574f9bd4dfb2246e
+    web:
+    - ref: '80001107'
+      name: Long County Courthouse
+      city: Ludowici
+      county: Long
+      address: GA 99
+      lon: -81.74140533
+      lat: 31.70774053
+      gers: db284d48-27d0-446d-ad35-4a5181b9aa73
+      eave: 7.3
+      total: 9.6
+    anchor:
+      lon: -81.74140533
+      lat: 31.70774053
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000bf219e36746f54c03386de8728b53f400647c9ab736f54c05c751daa29b53f40ad742d10736f54c0dba2714d26b53f408b7ca87e6f6f54c09567b9c72db53f40bb2bbb60706f54c0da77a0a932b53f406c5a2904726f54c08f2e803a2fb53f407259e086736f54c0ef03eb9337b53f40b29e5a7d756f54c0b6114f7633b53f4024fe17be746f54c07d1fb3582fb53f40d6bcf440756f54c0f4273b472eb53f40bf219e36746f54c03386de8728b53f40
+      bbox:
+      - -81.741546
+      - 31.7076157
+      - -81.7411801
+      - 31.7078793
+    metadata:
+      nrhp:
+        ref: '80001107'
+        name: Long County Courthouse
+        resourceType: building
+        address: GA 99
+        city: Ludowici
+        county: Long
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.74152186599997
+        - 31.707826441000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001107.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001107.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001107
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: db284d48-27d0-446d-ad35-4a5181b9aa73
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 494.5
+          height: 7.215340614318848
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -81.7413848
+          - 31.7077424
+        topCandidates:
+        - gers: db284d48-27d0-446d-ad35-4a5181b9aa73
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 494.5
+          height: 7.215340614318848
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 5312b502-892d-426b-8f8d-8a76aa27b359
+          version: 4
+          score: 38.5
+          distM: 1.5
+          areaM2: 112.0
+          height: 4.508299827575684
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.5m
+          centroid:
+          - -81.741543
+          - 31.7078879
+        - gers: b93a3dbb-6567-4782-a33f-c5dfbf698c93
+          version: 4
+          score: 27.1
+          distM: 12.9
+          areaM2: 279.6
+          height: 3.6256587505340576
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.9m
+          centroid:
+          - -81.7416318
+          - 31.7080032
+        - gers: 92405371-ee84-4ad6-ad03-a6a9f3159f09
+          version: 2
+          score: 13.5
+          distM: 69.3
+          areaM2: 398.3
+          height: 4.850883960723877
+          name: Long County Board of Education
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'Long County Board of Education'
+          centroid:
+          - -81.7420713
+          - 31.70729
+        - gers: 14b86d7f-0653-4e63-9ac4-45946a0db776
+          version: 4
+          score: 6.9
+          distM: 33.1
+          areaM2: 408.4
+          height: 3.8487842082977295
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.7412279
+          - 31.7081349
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Three separate hip roofs (plus ell hip) fragment the box-like massing and the portico projects
+          beyond the outline; roof form is invented (text silent).
+        judgeRounds: 2
+  unmatched-84001153:
+    gersId: null
+    nrhpRefs:
+    - '84001153'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Long
+    countySlug: long
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84001153'
+      name: Ludowici Well Pavilion
+      city: Ludowici
+      county: Long
+      address: McQueen St.
+      lon: -81.74554923899996
+      lat: 31.709968186000026
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84001153'
+        name: Ludowici Well Pavilion
+        resourceType: structure
+        address: McQueen St.
+        city: Ludowici
+        county: Long
+        state: GEORGIA
+        certDate: 1984-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -81.74554923899996
+        - 31.709968186000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84001153.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84001153.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001153
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 5ad6da61-8a3b-4283-a99b-efb4ad5ad516
+          version: 1
+          score: 44.3
+          distM: 20.7
+          areaM2: 100.9
+          height: null
+          name: Ludowici Well pavilion
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.7m
+          - name-sim 1.00 'Ludowici Well pavilion'
+          centroid:
+          - -81.745432
+          - 31.7097495
+        - gers: 28313be2-c3e4-4f06-97f1-3ec648dc6f7a
+          version: 2
+          score: 25.0
+          distM: 186.8
+          areaM2: 368.4
+          height: 4.8723249435424805
+          name: Ludowici United Methodist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.7443425
+          - 31.7085204
+        - gers: 2861ede6-ba84-4940-acca-aaac0e5baf77
+          version: 2
+          score: 25.0
+          distM: 220.3
+          areaM2: 270.4
+          height: 3.995227336883545
+          name: Fowlers Service Station
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.7447298
+          - 31.7119425
+        - gers: 925b6742-1b83-4cd8-b6db-da117aff6fd6
+          version: 4
+          score: 0.0
+          distM: 50.8
+          areaM2: 190.4
+          height: 5.051515102386475
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.7459223
+          - 31.7103967
+        - gers: b5672256-7d6e-4a7a-974f-ceb13b3c6a8e
+          version: 4
+          score: 0.0
+          distM: 63.9
+          areaM2: 497.4
+          height: 3.287958860397339
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.7447434
+          - 31.7102409
+      review: null
+  8f4c88fb-cf0b-45df-9c87-c9ab4098fe17:
+    gersId: 8f4c88fb-cf0b-45df-9c87-c9ab4098fe17
+    nrhpRefs:
+    - '87001357'
+    status: held
+    publishable: false
+    held: true
+    heldReason: identity unsure-match, score 37.8 margin 9.7 over neighbour; geometry PASS but identity thin
+    heldRefs:
+    - '87001357'
+    county: Long
+    countySlug: long
+    alsoInCounties: []
+    overture:
+    - gersId: 8f4c88fb-cf0b-45df-9c87-c9ab4098fe17
+      version: 2
+    footprintProblem: unsure-match
+    leaveOffMap: identity unsure-match (score 37.8, margin 9.7) - do not publish until match confirmed
+    modelFile: 87001357/candidate.gltf
+    modelPath: models/georgia/long/87001357/candidate.gltf
+    bytes: 84799
+    sha256: 7b7e467e5f99550608649082145311a24d71d3c1292b6fb1ae87463cd30594c0
+    web:
+    - ref: '87001357'
+      name: Walthourville Presbyterian Church
+      city: Walthourville
+      county: Long
+      address: Allenhurst Antioch Rd.
+      lon: -81.61388315
+      lat: 31.75010137
+      gers: 8f4c88fb-cf0b-45df-9c87-c9ab4098fe17
+      eave: 5.6
+      total: 13.2
+    anchor:
+      lon: -81.61388315
+      lat: 31.75010137
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000819719364a6754c088f7771101c03f40bdb89e32486754c0cdd3145c07c03f40e0d00083496754c09566f3380cc03f40a4af7b864b6754c0270ba9ec05c03f40819719364a6754c088f7771101c03f40
+      bbox:
+      - -81.6139847
+      - 31.7500163
+      - -81.6137816
+      - 31.7501865
+    metadata:
+      nrhp:
+        ref: '87001357'
+        name: Walthourville Presbyterian Church
+        resourceType: building
+        address: Allenhurst Antioch Rd.
+        city: Walthourville
+        county: Long
+        state: GEORGIA
+        certDate: 1987-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.61389561399994
+        - 31.75018741100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001357.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001357.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001357
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity unsure-match, score 37.8 margin 9.7 over neighbour; geometry PASS but
+          identity thin
+        chosen:
+          gers: 8f4c88fb-cf0b-45df-9c87-c9ab4098fe17
+          version: 2
+          score: 37.8
+          distM: 2.2
+          areaM2: 176.0
+          height: 5.163451194763184
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 2.2m
+          centroid: &id006
+          - -81.6138831
+          - 31.7501014
+        topCandidates:
+        - gers: 8f4c88fb-cf0b-45df-9c87-c9ab4098fe17
+          version: 2
+          score: 37.8
+          distM: 2.2
+          areaM2: 176.0
+          height: 5.163451194763184
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 6d0a1dda-978a-4c84-91db-d504bab023d9
+          version: 2
+          score: 28.1
+          distM: 11.9
+          areaM2: 137.6
+          height: 4.20335054397583
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.9m
+          centroid:
+          - -81.6140583
+          - 31.7502688
+        - gers: aa03cf97-625a-4219-a353-0de35ad675c8
+          version: 1
+          score: 0.0
+          distM: 66.5
+          areaM2: 124.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.6145443
+          - 31.7498531
+        - gers: d0faea80-4393-46d1-9223-46e90e0ccaa8
+          version: 4
+          score: 0.0
+          distM: 107.4
+          areaM2: 84.3
+          height: 3.2613637447357178
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.6130987
+          - 31.7494331
+        - gers: 7a63bf4a-ebef-4c06-b397-06aa60a17bf4
+          version: 4
+          score: 0.0
+          distM: 86.1
+          areaM2: 93.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.614878
+          - 31.7501266
+      review:
+        sculptorAgent: 849eb630-3028-4036-9f0e-87c7120f58c4
+        judgeAgent: 8e7fc25d-0fe5-4061-ab78-e54f798aa0f0
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: 'Identity is not publishable yet: match score 37.8, margin 9.7 (unsure-match); louvered shutters
+          missing and roof-vs-steeple height follows Photo 1 over text (''only slightly lower'').'
+        judgeRounds: 2

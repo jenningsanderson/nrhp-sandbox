@@ -1,0 +1,655 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Fannin
+countySlug: fannin
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.340202
+- 34.853874
+- -84.266605
+- 34.923
+counts:
+  entries: 4
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  99aca1cd-6ea3-430b-bf1c-b50bfd6353f6:
+    gersId: 99aca1cd-6ea3-430b-bf1c-b50bfd6353f6
+    nrhpRefs:
+    - 07000089
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 07000089
+    county: Fannin
+    countySlug: fannin
+    alsoInCounties: []
+    overture:
+    - gersId: 99aca1cd-6ea3-430b-bf1c-b50bfd6353f6
+      version: 4
+    footprintProblem: too-big
+    modelFile: 07000089/candidate.gltf
+    modelPath: models/georgia/fannin/07000089/candidate.gltf
+    bytes: 119176
+    sha256: b1678c2705f6ae2b298632a8e32d612f174b1cc48e82a26f558d358f78582b1a
+    web:
+    - ref: 07000089
+      name: Mineral Bluff Depot
+      city: Mineral Bluff
+      county: Fannin
+      address: 150 Railroad Ave.
+      lon: -84.27963465
+      lat: 34.91309385
+      gers: 99aca1cd-6ea3-430b-bf1c-b50bfd6353f6
+      eave: 3.6
+      total: 6.2
+    anchor:
+      lon: -84.27963465
+      lat: 34.91309385
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000865ad3bce31155c0d4e9e51ce1744140aebc3f39e51155c04a141049e374414084efa254e71155c0ed03da67df7441405b8d36d8e51155c077d9af3bdd744140865ad3bce31155c0d4e9e51ce1744140
+      bbox:
+      - -84.2797443
+      - 34.9130015
+      - -84.279525
+      - 34.9131862
+    metadata:
+      nrhp:
+        ref: 07000089
+        name: Mineral Bluff Depot
+        resourceType: building
+        address: 150 Railroad Ave.
+        city: Mineral Bluff
+        county: Fannin
+        state: GEORGIA
+        certDate: 2007-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.27960524199995
+        - 34.913000304000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07000089.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07000089.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07000089
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 99aca1cd-6ea3-430b-bf1c-b50bfd6353f6
+          version: 4
+          score: 36.6
+          distM: 3.4
+          areaM2: 194.4
+          height: 3.5270683765411377
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.4m
+          centroid: &id003
+          - -84.2796347
+          - 34.9130938
+        topCandidates:
+        - gers: 99aca1cd-6ea3-430b-bf1c-b50bfd6353f6
+          version: 4
+          score: 36.6
+          distM: 3.4
+          areaM2: 194.4
+          height: 3.5270683765411377
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: bed0dfc4-00db-4588-af32-ab1bd99d3d41
+          version: 2
+          score: 17.0
+          distM: 277.1
+          areaM2: 346.7
+          height: 4.56549596786499
+          name: Mineral Bluff Baptist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.68 'Mineral Bluff Baptist Church'
+          centroid:
+          - -84.2772639
+          - 34.9147863
+        - gers: 49e184b6-bab1-45b6-83e5-b94fe0d7763c
+          version: 4
+          score: 0.0
+          distM: 62.9
+          areaM2: 111.3
+          height: 2.5822417736053467
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2788788
+          - 34.913193
+        - gers: 0fcb45ec-09c5-4104-bb2e-37e513c6fdc8
+          version: 4
+          score: 0.0
+          distM: 74.9
+          areaM2: 215.0
+          height: 2.6650075912475586
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2787381
+          - 34.9133144
+        - gers: cbcf8545-c5a2-435d-b16b-1f10d7955a1d
+          version: 4
+          score: 0.0
+          distM: 73.9
+          areaM2: 111.2
+          height: 2.512211322784424
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.2787334
+          - 34.9128446
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: ML footprint/roof still far wider than nomination 55x25 ft depot; brick reads pale tan
+        judgeRounds: 3
+  09341951-2438-4212-8d54-af2eebecdfc9:
+    gersId: 09341951-2438-4212-8d54-af2eebecdfc9
+    nrhpRefs:
+    - '82002413'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002413'
+    county: Fannin
+    countySlug: fannin
+    alsoInCounties: []
+    overture:
+    - gersId: 09341951-2438-4212-8d54-af2eebecdfc9
+      version: 2
+    footprintProblem: none
+    modelFile: 82002413/candidate.gltf
+    modelPath: models/georgia/fannin/82002413/candidate.gltf
+    bytes: 179851
+    sha256: 921e6570bd4376d56d53dc79f2676407f6fbccc211dd913712afd845ddc44238
+    web:
+    - ref: '82002413'
+      name: Blue Ridge Depot
+      city: Blue Ridge
+      county: Fannin
+      address: Depot St.
+      lon: -84.32473754
+      lat: 34.86555366
+      gers: 09341951-2438-4212-8d54-af2eebecdfc9
+      eave: 3.8
+      total: 6.6
+    anchor:
+      lon: -84.32473754
+      lat: 34.86555366
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000c4f473f9c51455c0145fed28ce6e4140a05d7468c71455c042af3f89cf6e4140b78201dfc81455c0863aac70cb6e4140abd4473bc91455c0278e97c9cb6e4140100de60aca1455c0d4af1985c96e41401cd2a8c0c91455c0fed2a23ec96e4140dac87553ca1455c01d2098a3c76e414005094092c81455c0b3b794f3c56e4140534dff48c71455c0a52b7d8dc96e41404d8d2b89c71455c016cdb9cac96e4140c4f473f9c51455c0145fed28ce6e4140
+      bbox:
+      - -84.324849
+      - 34.865416
+      - -84.3245834
+      - 34.8657085
+    metadata:
+      nrhp:
+        ref: '82002413'
+        name: Blue Ridge Depot
+        resourceType: building
+        address: Depot St.
+        city: Blue Ridge
+        county: Fannin
+        state: GEORGIA
+        certDate: 1982-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.32463023099996
+        - 34.86562065500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002413.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002413.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002413
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 09341951-2438-4212-8d54-af2eebecdfc9
+          version: 2
+          score: 104.6
+          distM: 0.0
+          areaM2: 334.7
+          height: 5.455367088317871
+          name: Blue Ridge Scenic Railway
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.59 'Blue Ridge Scenic Railway'
+          centroid: &id006
+          - -84.3247198
+          - 34.8655584
+        topCandidates:
+        - gers: 09341951-2438-4212-8d54-af2eebecdfc9
+          version: 2
+          score: 104.6
+          distM: 0.0
+          areaM2: 334.7
+          height: 5.455367088317871
+          name: Blue Ridge Scenic Railway
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f3f6f6f2-c9e6-4cc0-90f1-406fa4e0fa8c
+          version: 1
+          score: 31.5
+          distM: 8.5
+          areaM2: 73.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.5m
+          centroid:
+          - -84.3245659
+          - 34.8657387
+        - gers: 9d6d2518-38c5-49e5-976c-80a5165ff52c
+          version: 1
+          score: 25.0
+          distM: 40.1
+          areaM2: 492.8
+          height: null
+          name: Gartrell Gallery & Chester Brunnenmeyer's Bar & Grill
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -84.3244115
+          - 34.8651392
+        - gers: b6382381-e487-4d8b-a1b6-bc687667e9d0
+          version: 2
+          score: 25.0
+          distM: 102.8
+          areaM2: 497.5
+          height: 3.955845594406128
+          name: Ansley Real Estate
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -84.3258138
+          - 34.8660196
+        - gers: 6e0fae03-d628-4054-a042-ccc6f5adb175
+          version: 1
+          score: 6.8
+          distM: 33.2
+          areaM2: 252.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -84.3241427
+          - 34.8655178
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: cross-gable reads as oversized dormer without open truss; weatherboard siding bands/signs/brackets
+          not legible
+        judgeRounds: 3
+  1a73e8a5-ef73-46c9-9e43-ad97ce0e1673:
+    gersId: 1a73e8a5-ef73-46c9-9e43-ad97ce0e1673
+    nrhpRefs:
+    - '95000716'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '95000716'
+    county: Fannin
+    countySlug: fannin
+    alsoInCounties: []
+    overture:
+    - gersId: 1a73e8a5-ef73-46c9-9e43-ad97ce0e1673
+      version: 2
+    footprintProblem: none
+    modelFile: 95000716/candidate.gltf
+    modelPath: models/georgia/fannin/95000716/candidate.gltf
+    bytes: 207067
+    sha256: 82d0611d978254cc0193b6ab1a89add80df9c88b9e046be2fe0809d7e673a49f
+    web:
+    - ref: '95000716'
+      name: Fannin County Courthouse
+      city: Blue Ridge
+      county: Fannin
+      address: Jct. of W. Main and Summit Sts.
+      lon: -84.32726504
+      lat: 34.86392234
+      gers: 1a73e8a5-ef73-46c9-9e43-ad97ce0e1673
+      eave: 8.2
+      total: 12.0
+    anchor:
+      lon: -84.32726504
+      lat: 34.86392234
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000f50c86dff21455c01717a29e996e414053ca6b25f41455c06f14b4249b6e414076b11f18f61455c0661c7e92966e4140fa394f86f41455c0fbb37ae2946e4140d6a88768f41455c0c6580119956e4140e9a683abf21455c0c7d40220936e414095607138f31455c0df782dd7916e4140ae073829f11455c0fe83a33f8f6e41406d606177f01455c068eca6ef906e41403e699725f01455c0c293cca0906e41409ed32cd0ee1455c038a45181936e4140e5f5bb0bef1455c085f9e1d6936e4140d9ee7959ee1455c0cbe7267b956e414091f12895f01455c0beeb7df4976e414055d6db0bf11455c07de882fa966e41408afa6e04f31455c0b8843243996e4140f50c86dff21455c01717a29e996e4140
+      bbox:
+      - -84.3275204
+      - 34.8637466
+      - -84.3270477
+      - 34.8641096
+    metadata:
+      nrhp:
+        ref: '95000716'
+        name: Fannin County Courthouse
+        resourceType: building
+        address: Jct. of W. Main and Summit Sts.
+        city: Blue Ridge
+        county: Fannin
+        state: GEORGIA
+        certDate: 1995-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.32720225299994
+        - 34.863874374000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000716.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000716.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000716
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1a73e8a5-ef73-46c9-9e43-ad97ce0e1673
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 783.2
+          height: 8.005766868591309
+          name: The Arts Center
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -84.3272773
+          - 34.8639298
+        topCandidates:
+        - gers: 1a73e8a5-ef73-46c9-9e43-ad97ce0e1673
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 783.2
+          height: 8.005766868591309
+          name: The Arts Center
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 73842429-1ac9-4595-aceb-1587d882faa7
+          version: 2
+          score: 43.5
+          distM: 21.5
+          areaM2: 2214.6
+          height: 7.427518367767334
+          name: Fannin County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.5m
+          - name-sim 1.00 'Fannin County Courthouse'
+          centroid:
+          - -84.3268397
+          - 34.8643009
+        - gers: 89fb6677-4e72-4dfa-9590-4bc00be4dc91
+          version: 1
+          score: 33.9
+          distM: 21.5
+          areaM2: 626.8
+          height: null
+          name: Fannin County Public Library
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          - name-sim 0.62 'Fannin County Public Library'
+          centroid:
+          - -84.3270109
+          - 34.8641195
+        - gers: 759e466f-bc46-4819-af76-c5cd2de1451f
+          version: 2
+          score: 16.3
+          distM: 121.5
+          areaM2: 197.5
+          height: 4.855301856994629
+          name: Fannin County 9-1-1
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.65 'Fannin County 9-1-1'
+          centroid:
+          - -84.3266718
+          - 34.8649627
+        - gers: 1e7eb5cc-4e70-4f64-9d25-4ff5f6a9c718
+          version: 2
+          score: 8.3
+          distM: 31.7
+          areaM2: 316.7
+          height: 4.394332408905029
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3275435
+          - 34.8640997
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: central/rear courtroom roof planes intersect awkwardly and do not resolve documented three-part
+          plan
+        judgeRounds: 3
+  unmatched-99000658:
+    gersId: null
+    nrhpRefs:
+    - '99000658'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: top candidates wrong buildings Blue Ridge Station/Hampton Inn
+    heldRefs: []
+    county: Fannin
+    countySlug: fannin
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99000658'
+      name: Baugh, James W., Homeplace
+      city: Blue Ridge
+      county: Fannin
+      address: Jct. of W. First St. and Messer St.
+      lon: -84.32369166299998
+      lat: 34.867583137000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99000658'
+        name: Baugh, James W., Homeplace
+        resourceType: building
+        address: Jct. of W. First St. and Messer St.
+        city: Blue Ridge
+        county: Fannin
+        state: GEORGIA
+        certDate: 1999-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.32369166299998
+        - 34.867583137000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000658.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000658.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000658
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 4632c045-5349-4864-9ea3-45304a1e4f2e
+          version: 2
+          score: 38.3
+          distM: 1.7
+          areaM2: 677.0
+          height: 11.635822296142578
+          name: Blue Ridge Station
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.7m
+          centroid:
+          - -84.3238827
+          - 34.8675094
+        - gers: 6e38379f-7279-4ed9-97f5-d018071e5764
+          version: 2
+          score: 22.4
+          distM: 17.6
+          areaM2: 1524.4
+          height: 14.009888648986816
+          name: Hampton Inn
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.6m
+          centroid:
+          - -84.3234046
+          - 34.8680346
+        - gers: dcd95021-aec2-4ab9-8660-1c700ce004e2
+          version: 2
+          score: 2.1
+          distM: 37.9
+          areaM2: 354.7
+          height: 5.255824565887451
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3241977
+          - 34.8678242
+        - gers: 4f911bda-7d5d-4046-8944-a755ee275271
+          version: 4
+          score: 1.2
+          distM: 38.8
+          areaM2: 91.4
+          height: 5.446755886077881
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3236825
+          - 34.8679973
+        - gers: 305c5cf0-2049-4463-8696-1302f8708e69
+          version: 2
+          score: 0.0
+          distM: 45.8
+          areaM2: 397.2
+          height: 8.263667106628418
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.3231816
+          - 34.8672362
+      review: null

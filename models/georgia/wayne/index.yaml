@@ -1,0 +1,654 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Wayne
+countySlug: wayne
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.038443
+- 31.59047
+- -81.866844
+- 31.673993
+counts:
+  entries: 4
+  finished: 2
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  7fc51e25-7d23-4ebd-a697-01ae6f7fad9c:
+    gersId: 7fc51e25-7d23-4ebd-a697-01ae6f7fad9c
+    nrhpRefs:
+    - '80001261'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 7fc51e25-7d23-4ebd-a697-01ae6f7fad9c
+      version: 1
+    footprintProblem: none
+    modelFile: 80001261/candidate.gltf
+    modelPath: models/georgia/wayne/80001261/candidate.gltf
+    bytes: 251134
+    sha256: e5a729f22f440a401f3d4998a6385adbaecc191dd1feb737bd751c5ebbdf331e
+    web:
+    - ref: '80001261'
+      name: Wayne County Courthouse
+      city: Jesup
+      county: Wayne
+      address: Courthouse Sq.
+      lon: -81.8799634
+      lat: 31.6041436
+      gers: 7fc51e25-7d23-4ebd-a697-01ae6f7fad9c
+      eave: 8.5
+      total: 22.0
+    anchor:
+      lon: -81.8799634
+      lat: 31.6041436
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006b532b02527854c0c2604898b39a3f409f01f566547854c0910f7a36ab9a3f403c03d9a1507854c026cc0fb79e9a3f4008550f3d4e7854c0571dde18a79a3f406b532b02527854c0c2604898b39a3f40
+      bbox:
+      - -81.8801515
+      - 31.6039843
+      - -81.8797753
+      - 31.6043029
+    metadata:
+      nrhp:
+        ref: '80001261'
+        name: Wayne County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Jesup
+        county: Wayne
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.87984385199996
+        - 31.604094995000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001261.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001261.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001261
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7fc51e25-7d23-4ebd-a697-01ae6f7fad9c
+          version: 1
+          score: 130.0
+          distM: 0.0
+          areaM2: 600.4
+          height: null
+          name: Wayne County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Wayne County Courthouse'
+          - house-number in building name
+          centroid: &id003
+          - -81.8799634
+          - 31.6041436
+        topCandidates:
+        - gers: 7fc51e25-7d23-4ebd-a697-01ae6f7fad9c
+          version: 1
+          score: 130.0
+          distM: 0.0
+          areaM2: 600.4
+          height: null
+          name: Wayne County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 71d09343-ed34-436f-bd05-e2893dc85ef4
+          version: 2
+          score: 22.2
+          distM: 17.8
+          areaM2: 665.3
+          height: 4.963931083679199
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.8m
+          centroid:
+          - -81.8796867
+          - 31.6037966
+        - gers: 9d78176e-1dcf-4add-aeb8-a11971294887
+          version: 1
+          score: 14.2
+          distM: 231.9
+          areaM2: 93.6
+          height: null
+          name: Wayne County Rail Fan Platform
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.57 'Wayne County Rail Fan Platform'
+          centroid:
+          - -81.8808975
+          - 31.6060421
+        - gers: 880cc8ca-ca18-47b9-afc1-b5503bdd5c84
+          version: 2
+          score: 7.1
+          distM: 32.9
+          areaM2: 1549.3
+          height: 5.192882537841797
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8792772
+          - 31.6038025
+        - gers: 1264cb5f-3e38-4650-b7bc-687ccfc28c6b
+          version: 2
+          score: 0.0
+          distM: 62.4
+          areaM2: 253.0
+          height: 4.137720108032227
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8792076
+          - 31.604468
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: hooded clocks sit below the open belfry rather than on the cap as the text states, and tower height/proportions
+          remain unverified on a text-only record
+        judgeRounds: 2
+  8b111605-1b30-441b-a257-38ddb1a3038a:
+    gersId: 8b111605-1b30-441b-a257-38ddb1a3038a
+    nrhpRefs:
+    - '89001212'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: 8b111605-1b30-441b-a257-38ddb1a3038a
+      version: 2
+    footprintProblem: none
+    modelFile: 89001212/candidate.gltf
+    modelPath: models/georgia/wayne/89001212/candidate.gltf
+    bytes: 296427
+    sha256: 49588cd7dced6ac1d26a945dee7f18e3934e9245d0fe0982ab1ab3ecaec5b850
+    web:
+    - ref: '89001212'
+      name: Carter, Leonard, House
+      city: Jesup
+      county: Wayne
+      address: 311 S. Wayne St.
+      lon: -81.88212467
+      lat: 31.600448
+      gers: 8b111605-1b30-441b-a257-38ddb1a3038a
+      eave: 7.6
+      total: 13.5
+    anchor:
+      lon: -81.88212467
+      lat: 31.600448
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000093516518777854c0c09657aeb7993f40d0d1aa96747854c023d74d29af993f406669a7e6727854c062f6b2edb4993f40e256410c747854c06c088ecbb8993f400c040132747854c0664b5645b8993f405396218e757854c0f9f884ecbc993f4093516518777854c0c09657aeb7993f40
+      bbox:
+      - -81.882269
+      - 31.600329
+      - -81.882013
+      - 31.600539
+    metadata:
+      nrhp:
+        ref: '89001212'
+        name: Carter, Leonard, House
+        resourceType: building
+        address: 311 S. Wayne St.
+        city: Jesup
+        county: Wayne
+        state: GEORGIA
+        certDate: 1989-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -81.88212872599996
+        - 31.600470398000027
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001212.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001212.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001212
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8b111605-1b30-441b-a257-38ddb1a3038a
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 267.2
+          height: 4.668025016784668
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -81.8821417
+          - 31.6004343
+        topCandidates:
+        - gers: 8b111605-1b30-441b-a257-38ddb1a3038a
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 267.2
+          height: 4.668025016784668
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 3a5ad27b-e072-439d-ae24-e76a40267e9d
+          version: 2
+          score: 12.1
+          distM: 27.9
+          areaM2: 212.0
+          height: 6.22387170791626
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8819145
+          - 31.600209
+        - gers: cdcad1a2-f253-4f68-a6ab-b0cf0cbd298d
+          version: 2
+          score: 7.7
+          distM: 32.3
+          areaM2: 330.3
+          height: 4.835531234741211
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.881732
+          - 31.6007033
+        - gers: dc332986-b92e-4869-bea9-0ad0601a9771
+          version: 2
+          score: 7.3
+          distM: 32.7
+          areaM2: 237.5
+          height: 8.154409408569336
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8823326
+          - 31.6001499
+        - gers: 51ad30bd-9471-4cdd-90be-2b8f237561c6
+          version: 2
+          score: 0.7
+          distM: 39.3
+          areaM2: 78.7
+          height: 4.126427173614502
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8820515
+          - 31.6000628
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: turret cone and dark roof mass still dominate the side render and fishscale shingles/stained-glass
+          transoms/red-brick foundation are generic or lost to the dark accent palette
+        judgeRounds: 2
+  unmatched-93000944:
+    gersId: null
+    nrhpRefs:
+    - '93000944'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: point-in is First Baptist Church 4178m2 rejected
+    heldRefs: []
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000944'
+      name: Trowell, John W. C., House
+      city: Jesup
+      county: Wayne
+      address: 256 E. Cherry St.
+      lon: -81.88109851699994
+      lat: 31.603003683000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000944'
+        name: Trowell, John W. C., House
+        resourceType: building
+        address: 256 E. Cherry St.
+        city: Jesup
+        county: Wayne
+        state: GEORGIA
+        certDate: 1993-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.88109851699994
+        - 31.603003683000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000944.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000944.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000944
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: cd4f9fcd-e0c1-4dd0-a2e0-08aed0acb879
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 4178.2
+          height: 6.744126796722412
+          name: First Baptist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -81.8813464
+          - 31.6029181
+        - gers: 7c8d938d-d54c-41c9-b474-0b535ed6abb3
+          version: 2
+          score: 15.4
+          distM: 24.6
+          areaM2: 135.9
+          height: 3.67057728767395
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.6m
+          centroid:
+          - -81.880766
+          - 31.6030797
+        - gers: bf202eba-34ac-4f07-9695-3042f8d8fc99
+          version: 2
+          score: 2.1
+          distM: 37.9
+          areaM2: 245.2
+          height: 6.602105140686035
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8806066
+          - 31.6029133
+        - gers: 313f8205-ed1e-4693-a9c7-bcd0495f9979
+          version: 2
+          score: 0.0
+          distM: 68.0
+          areaM2: 1495.8
+          height: 6.3680949211120605
+          name: First Methodist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8804739
+          - 31.6036911
+        - gers: 6bea20d9-2fcc-4744-ae91-6d545b46427c
+          version: 2
+          score: 0.0
+          distM: 44.4
+          areaM2: 97.5
+          height: 3.1528327465057373
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8810877
+          - 31.6025395
+      review: null
+  d2056bc6-2d07-441f-957a-2376cccaab48:
+    gersId: d2056bc6-2d07-441f-957a-2376cccaab48
+    nrhpRefs:
+    - '98001484'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98001484'
+    county: Wayne
+    countySlug: wayne
+    alsoInCounties: []
+    overture:
+    - gersId: d2056bc6-2d07-441f-957a-2376cccaab48
+      version: 2
+    footprintProblem: none
+    modelFile: 98001484/candidate.gltf
+    modelPath: models/georgia/wayne/98001484/candidate.gltf
+    bytes: 254685
+    sha256: f7ca8bae7c0bb904f4c2398cca8c1709768efaae4dd80266d9344635ef40b432
+    web:
+    - ref: '98001484'
+      name: Ritch--Carter--Martin House
+      city: Odum
+      county: Wayne
+      address: Jct. of US 341, GA 27, and Tillman St.
+      lon: -82.02559333
+      lat: 31.66391117
+      gers: d2056bc6-2d07-441f-957a-2376cccaab48
+      eave: 7.2
+      total: 10.6
+    anchor:
+      lon: -82.02559333
+      lat: 31.66391117
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000089997d1ea38154c0faf19716f5a93f40e9d500a5a18154c0a20e2bdcf2a93f408ae76c01a18154c0b79a75c6f7a93f40f30181cea48154c0b4ca4c69fda93f4016bebed6a58154c01dc87a6af5a93f404d672783a38154c0d88349f1f1a93f4089997d1ea38154c0faf19716f5a93f40
+      bbox:
+      - -82.025747
+      - 31.663848
+      - -82.025452
+      - 31.664023
+    metadata:
+      nrhp:
+        ref: '98001484'
+        name: Ritch--Carter--Martin House
+        resourceType: building
+        address: Jct. of US 341, GA 27, and Tillman St.
+        city: Odum
+        county: Wayne
+        state: GEORGIA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -82.02544318899999
+        - 31.66399307900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001484.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001484.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001484
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d2056bc6-2d07-441f-957a-2376cccaab48
+          version: 2
+          score: 34.0
+          distM: 6.0
+          areaM2: 300.3
+          height: 6.0550618171691895
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 6.0m
+          centroid: &id009
+          - -82.0256087
+          - 31.6639302
+        topCandidates:
+        - gers: d2056bc6-2d07-441f-957a-2376cccaab48
+          version: 2
+          score: 34.0
+          distM: 6.0
+          areaM2: 300.3
+          height: 6.0550618171691895
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 72863f92-870b-417b-ad05-78cfd84e09f9
+          version: 2
+          score: 15.6
+          distM: 24.4
+          areaM2: 57.9
+          height: 6.427253246307373
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.4m
+          centroid:
+          - -82.0253976
+          - 31.6637278
+        - gers: 83d97bca-eadd-4d77-a4b7-942b0e7edf17
+          version: 1
+          score: 0.0
+          distM: 49.2
+          areaM2: 71.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.0249693
+          - 31.6642814
+        - gers: 63783fa6-2116-4acc-8a77-73c71ea99a25
+          version: 4
+          score: 0.0
+          distM: 68.8
+          areaM2: 72.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.0248245
+          - 31.6644093
+        - gers: 6dda44eb-600d-4033-ae8e-5adc62702fdf
+          version: 1
+          score: 0.0
+          distM: 61.9
+          areaM2: 49.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.0257666
+          - 31.6634648
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 3.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: rear kitchen addition still dominates the render and windows render brick-red from the accent
+          palette against the white clapboard house in Photos 1-2
+        judgeRounds: 2

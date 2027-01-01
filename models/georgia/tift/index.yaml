@@ -1,0 +1,592 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Tift
+countySlug: tift
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.522371
+- 31.441267
+- -83.494628
+- 31.472102
+counts:
+  entries: 4
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 3
+  publishableRefs: 1
+models:
+  unmatched-08000355:
+    gersId: null
+    nrhpRefs:
+    - 08000355
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Tift
+    countySlug: tift
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08000355
+      name: Tifton Residential Historic District
+      city: Tifton
+      county: Tift
+      address: Roughly Bounded by 14th, Goff, & 2nd Sts.& Forrest Ave.
+      lon: -83.50762800579251
+      lat: 31.462101634720725
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08000355
+        name: Tifton Residential Historic District
+        resourceType: district
+        address: Roughly Bounded by 14th, Goff, & 2nd Sts.& Forrest Ave.
+        city: Tifton
+        county: Tift
+        state: GEORGIA
+        certDate: 2008-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 624
+        point:
+        - -83.50762800579251
+        - 31.462101634720725
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000355.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000355.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000355
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: db384f92-69c9-47d4-baad-77a54c0c887e
+          version: 4
+          score: 47.9
+          distM: 22.1
+          areaM2: 572.1
+          height: 5.474087238311768
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5072387
+          - 31.4619788
+        - gers: 6edc7b48-4169-4394-980c-c9bea9d96406
+          version: 4
+          score: 45.6
+          distM: 24.4
+          areaM2: 409.1
+          height: 5.5658745765686035
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.4m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5079359
+          - 31.4623137
+        - gers: 10034223-32ae-48df-9dd6-74919a34e0f2
+          version: 4
+          score: 30.0
+          distM: 57.6
+          areaM2: 182.4
+          height: 7.479689121246338
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5071397
+          - 31.462531
+        - gers: f2b41411-6900-42ed-8d50-22f3c9808ebe
+          version: 4
+          score: 30.0
+          distM: 49.4
+          areaM2: 219.6
+          height: 4.459078788757324
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5076227
+          - 31.4615495
+        - gers: 8aba8912-2c67-4e46-9af4-ba922c11bc4a
+          version: 4
+          score: 30.0
+          distM: 70.1
+          areaM2: 275.4
+          height: 5.950631618499756
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5077112
+          - 31.4628242
+      review: null
+  1aa6ae83-111e-46fd-a24e-467feaf33649:
+    gersId: 1aa6ae83-111e-46fd-a24e-467feaf33649
+    nrhpRefs:
+    - '80001245'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Tift
+    countySlug: tift
+    alsoInCounties: []
+    overture:
+    - gersId: 1aa6ae83-111e-46fd-a24e-467feaf33649
+      version: 3
+    footprintProblem: none
+    modelFile: 80001245/candidate.gltf
+    modelPath: models/georgia/tift/80001245/candidate.gltf
+    bytes: 336583
+    sha256: f426c32971c0080306d49b48f63962684c5183fa6ea441b099cb3d716cb2f6ca
+    web:
+    - ref: '80001245'
+      name: Tift County Courthouse
+      city: Tifton
+      county: Tift
+      address: Courthouse Sq.
+      lon: -83.5079759
+      lat: 31.45441992
+      gers: 1aa6ae83-111e-46fd-a24e-467feaf33649
+      eave: 11.0
+      total: 12.2
+    anchor:
+      lon: -83.5079759
+      lat: 31.45441992
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004106973380e054c0d56afe4e49743f402a5437177fe054c0059ceff153743f404087f9f282e054c008bd48b258743f4076f97bce82e054c06791370a5a743f4086d162df84e054c08f4c2c955c743f4050cf712486e054c02ac6f99b50743f404106973380e054c0d56afe4e49743f40
+      bbox:
+      - -83.5081874
+      - 31.4542436
+      - -83.507757
+      - 31.4545377
+    metadata:
+      nrhp:
+        ref: '80001245'
+        name: Tift County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Tifton
+        county: Tift
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.50781866299997
+        - 31.45440640100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001245.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001245.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001245
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1aa6ae83-111e-46fd-a24e-467feaf33649
+          version: 3
+          score: 130.0
+          distM: 0.0
+          areaM2: 727.2
+          height: 6.001010417938232
+          name: Tift County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Tift County Courthouse'
+          - house-number in building name
+          centroid: &id003
+          - -83.5079753
+          - 31.4543858
+        topCandidates:
+        - gers: 1aa6ae83-111e-46fd-a24e-467feaf33649
+          version: 3
+          score: 130.0
+          distM: 0.0
+          areaM2: 727.2
+          height: 6.001010417938232
+          name: Tift County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: f549cdf8-91eb-4ccb-9b6c-4729bf5bf3cc
+          version: 2
+          score: 12.7
+          distM: 64.9
+          areaM2: 2027.4
+          height: 6.611006736755371
+          name: Tifton-Tift County Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.51 'Tifton-Tift County Public Library'
+          centroid:
+          - -83.5083728
+          - 31.4551555
+        - gers: 7bae8b96-fc15-44af-ba63-94e59334cf12
+          version: 2
+          score: 0.0
+          distM: 41.2
+          areaM2: 1262.9
+          height: 6.053966045379639
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.5072227
+          - 31.4542462
+        - gers: 421e4907-b4f9-4a04-b72a-43340982747b
+          version: 2
+          score: 0.0
+          distM: 76.4
+          areaM2: 2161.0
+          height: 8.061891555786133
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.5067296
+          - 31.4547794
+        - gers: bbfd3acd-2c0f-4d20-a43a-224974fb713e
+          version: 2
+          score: 0.0
+          distM: 89.0
+          areaM2: 1672.2
+          height: 9.43532657623291
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.5067334
+          - 31.4540312
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: H-plan recess and tetrastyle now read, but the low hip roof/parapet slab dominates the massing
+          and the entry steps render detached from the columns
+        judgeRounds: 2
+  unmatched-86000382:
+    gersId: null
+    nrhpRefs:
+    - '86000382'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Tift
+    countySlug: tift
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86000382'
+      name: Tifton Commercial Historic District
+      city: Tifton
+      county: Tift
+      address: Roughly bounded by Second and Third Sts., Love, and Central Aves.
+      lon: -83.50923682462164
+      lat: 31.453473097309733
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86000382'
+        name: Tifton Commercial Historic District
+        resourceType: district
+        address: Roughly bounded by Second and Third Sts., Love, and Central Aves.
+        city: Tifton
+        county: Tift
+        state: GEORGIA
+        certDate: 1986-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 57
+        point:
+        - -83.50923682462164
+        - 31.453473097309733
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000382.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000382.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000382
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 2adc5e13-9871-48b9-a910-f01fc287c78c
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 1681.2
+          height: 7.9341044425964355
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5092372
+          - 31.4536411
+        - gers: 1a86d8e4-f345-454e-b656-79c45963b0a8
+          version: 2
+          score: 49.5
+          distM: 20.5
+          areaM2: 2112.1
+          height: 5.912811756134033
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5086362
+          - 31.453574
+        - gers: 0cc29a27-b34b-4435-8f92-fef9cf6006fb
+          version: 2
+          score: 30.0
+          distM: 54.7
+          areaM2: 3898.2
+          height: 6.791534900665283
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5085349
+          - 31.4539317
+        - gers: 31679d80-1742-497e-baf6-89dd050d515d
+          version: 2
+          score: 30.0
+          distM: 103.5
+          areaM2: 1724.8
+          height: 7.229533672332764
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5087055
+          - 31.454441
+        - gers: 95e6dd03-5f05-46c5-82c1-268d149e25f4
+          version: 2
+          score: 30.0
+          distM: 62.5
+          areaM2: 866.6
+          height: 4.803352355957031
+          name: Tifton Railway Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5085955
+          - 31.4528149
+      review: null
+  unmatched-94000371:
+    gersId: null
+    nrhpRefs:
+    - '94000371'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Tift
+    countySlug: tift
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000371'
+      name: Tifton Commercial Historic District (Boundary Increase)
+      city: Tifton
+      county: Tift
+      address: Roughly bounded by Third St., Tift Ave., Ninth St. and Commerce Way
+      lon: -83.50937116735957
+      lat: 31.451266577498334
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000371'
+        name: Tifton Commercial Historic District (Boundary Increase)
+        resourceType: district
+        address: Roughly bounded by Third St., Tift Ave., Ninth St. and Commerce Way
+        city: Tifton
+        county: Tift
+        state: GEORGIA
+        certDate: 1994-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 28
+        point:
+        - -83.50937116735957
+        - 31.451266577498334
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000371.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000371.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000371
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 1233377d-f2ae-4f4d-912c-58f088261ce7
+          version: 2
+          score: 68.5
+          distM: 1.5
+          areaM2: 6366.0
+          height: 4.251437664031982
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5096382
+          - 31.4513408
+        - gers: 3bb3d434-7436-4070-8f91-3c7861d8f193
+          version: 2
+          score: 48.5
+          distM: 21.5
+          areaM2: 3133.3
+          height: 5.222548961639404
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5088285
+          - 31.4509967
+        - gers: ed363666-063d-4866-b9bc-cd36f0b57123
+          version: 2
+          score: 38.1
+          distM: 31.9
+          areaM2: 3363.8
+          height: 4.898520469665527
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5091388
+          - 31.4519084
+        - gers: c6da68e6-f035-4653-aa1a-e237432771a6
+          version: 2
+          score: 30.0
+          distM: 77.4
+          areaM2: 1509.0
+          height: 4.9869890213012695
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5083914
+          - 31.4514572
+        - gers: 8f6cd9e9-d5b1-4afb-97ab-dee6e91bf576
+          version: 2
+          score: 30.0
+          distM: 94.3
+          areaM2: 985.9
+          height: 4.257199287414551
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.5087811
+          - 31.4521758
+      review: null

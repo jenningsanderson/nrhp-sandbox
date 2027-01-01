@@ -1,0 +1,865 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Appling
+countySlug: appling
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.362862
+- 31.714456
+- -82.185521
+- 31.79069
+counts:
+  entries: 5
+  finished: 0
+  held: 5
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  a65977dc-b9c6-46d3-b154-b022d217bc06:
+    gersId: a65977dc-b9c6-46d3-b154-b022d217bc06
+    nrhpRefs:
+    - '00000755'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; assumptive nearest
+      match, score 28.5 dist 11.5m, not secure identity (final judge identity_held; no leaveOffMap)
+    heldRefs:
+    - '00000755'
+    county: Appling
+    countySlug: appling
+    alsoInCounties: []
+    overture:
+    - gersId: a65977dc-b9c6-46d3-b154-b022d217bc06
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 00000755/candidate.gltf
+    modelPath: models/georgia/appling/00000755/candidate.gltf
+    bytes: 140793
+    sha256: f4a8adec90119efc57c4a937d7a971b78e441bb9bcda0524c159096a7066adb0
+    web:
+    - ref: '00000755'
+      name: United States Post Office--Baxley, Georgia
+      city: Baxley
+      county: Appling
+      address: 124 Tippins St.
+      lon: -82.35005775
+      lat: 31.7783039
+      gers: a65977dc-b9c6-46d3-b154-b022d217bc06
+      eave: 5.2
+      total: 7.6
+    anchor:
+      lon: -82.35005775
+      lat: 31.7783039
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000118aada0699654c019f329b638c73f40b90501e8669654c03ec10f1835c73f408a11d3cf659654c099011d9c3ec73f40fb253d67669654c0219d70653fc73f4049957208669654c03701e19e42c73f40e96ff893679654c02a7b01ac44c73f4036c588e9679654c0bb6f6bc141c73f407d5a457f689654c0198c118942c73f40118aada0699654c019f329b638c73f40
+      bbox:
+      - -82.350197
+      - 31.7781539
+      - -82.3499641
+      - 31.7783916
+    metadata:
+      nrhp:
+        ref: '00000755'
+        name: United States Post Office--Baxley, Georgia
+        resourceType: building
+        address: 124 Tippins St.
+        city: Baxley
+        county: Appling
+        state: GEORGIA
+        certDate: 2000-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.34986173099998
+        - 31.778236720000052
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000755.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000755.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000755
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest match, score 28.5 dist 11.5m, not secure identity (final judge
+          identity_held; no leaveOffMap)
+        chosen:
+          gers: a65977dc-b9c6-46d3-b154-b022d217bc06
+          version: 2
+          score: 28.5
+          distM: 11.5
+          areaM2: 348.8
+          height: 4.934009075164795
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 11.5m
+          centroid: &id003
+          - -82.3500736
+          - 31.7782702
+        topCandidates:
+        - gers: a65977dc-b9c6-46d3-b154-b022d217bc06
+          version: 2
+          score: 28.5
+          distM: 11.5
+          areaM2: 348.8
+          height: 4.934009075164795
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8fd6e40c-4a22-4d11-b074-69b0d06fa9ce
+          version: 2
+          score: 2.8
+          distM: 37.2
+          areaM2: 1401.7
+          height: 9.211569786071777
+          name: Baxley Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.3502263
+          - 31.7778136
+        - gers: 59d113ae-5cdb-456e-96f5-f65cd85b8119
+          version: 1
+          score: 0.0
+          distM: 66.9
+          areaM2: 2178.1
+          height: null
+          name: First Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.3491118
+          - 31.7788631
+        - gers: a257fc95-c05c-447d-b06d-39b412d374be
+          version: 2
+          score: 0.0
+          distM: 50.8
+          areaM2: 702.9
+          height: 11.126648902893066
+          name: Appling County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.349217
+          - 31.7780795
+        - gers: 89c73706-a561-467d-aa67-8aa93b4890af
+          version: 2
+          score: 0.0
+          distM: 43.1
+          areaM2: 1242.3
+          height: 5.253681182861328
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.349624
+          - 31.7776705
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Flat roof/parapet now exists, but the dark roof plane still dominates and the five-bay front with
+          broken pediment/fluted pilasters is at the render edge and not legible; side sash are clipped by wall triangulation.
+        judgeRounds: 2
+  e193551f-9b2b-44c3-b014-2fe5bf6332df:
+    gersId: e193551f-9b2b-44c3-b014-2fe5bf6332df
+    nrhpRefs:
+    - '02001742'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; thin-margin
+      assumptive match, score 30.1 margin 0.4, identity unsure (final judge identity_held; no leaveOffMap)
+    heldRefs:
+    - '02001742'
+    county: Appling
+    countySlug: appling
+    alsoInCounties: []
+    overture:
+    - gersId: e193551f-9b2b-44c3-b014-2fe5bf6332df
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 02001742/candidate.gltf
+    modelPath: models/georgia/appling/02001742/candidate.gltf
+    bytes: 135057
+    sha256: e688eae8a02dc2164f44d651c8b3908059b56edb52a39a8b1fede3f21517710d
+    web:
+    - ref: '02001742'
+      name: Bank of Surrency
+      city: Surrency
+      county: Appling
+      address: 80 Hart St.
+      lon: -82.198555
+      lat: 31.724648
+      gers: e193551f-9b2b-44c3-b014-2fe5bf6332df
+      eave: 4.6
+      total: 5.6
+    anchor:
+      lon: -82.198555
+      lat: 31.724648
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004f57772cb68c54c0904df2237eb93f408cbd175fb48c54c0f67af7c77bb93f402de92807b38c54c0d87e32c687b93f40fd169d2cb58c54c0d7169e978ab93f404f57772cb68c54c07689eaad81b93f4044c362d4b58c54c011c4793881b93f404f57772cb68c54c0904df2237eb93f40
+      bbox:
+      - -82.198619
+      - 31.724545
+      - -82.198427
+      - 31.724771
+    metadata:
+      nrhp:
+        ref: '02001742'
+        name: Bank of Surrency
+        resourceType: building
+        address: 80 Hart St.
+        city: Surrency
+        county: Appling
+        state: GEORGIA
+        certDate: 2003-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.19852136999998
+        - 31.72445601800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001742.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001742.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001742
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; thin-margin assumptive match, score 30.1 margin 0.4, identity unsure (final judge
+          identity_held; no leaveOffMap)
+        chosen:
+          gers: e193551f-9b2b-44c3-b014-2fe5bf6332df
+          version: 2
+          score: 30.1
+          distM: 9.9
+          areaM2: 276.1
+          height: 4.183088779449463
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 9.9m
+          centroid: &id006
+          - -82.1985299
+          - 31.7246601
+        topCandidates:
+        - gers: e193551f-9b2b-44c3-b014-2fe5bf6332df
+          version: 2
+          score: 30.1
+          distM: 9.9
+          areaM2: 276.1
+          height: 4.183088779449463
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f6bffff3-9aba-41bd-b537-fdaa35f36d5e
+          version: 1
+          score: 29.7
+          distM: 10.3
+          areaM2: 93.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 10.3m
+          centroid:
+          - -82.1983959
+          - 31.7245682
+        - gers: 2211fd05-d777-43d9-a528-c10ef3ef6471
+          version: 2
+          score: 20.0
+          distM: 20.0
+          areaM2: 176.5
+          height: 4.46458101272583
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.0m
+          centroid:
+          - -82.1982164
+          - 31.7245087
+        - gers: 63758624-ce4b-4837-a145-350cc76f3500
+          version: 1
+          score: 9.4
+          distM: 30.6
+          areaM2: 80.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.1987655
+          - 31.7247069
+        - gers: 9e1dfbe7-2df7-475c-9a15-3779e7801083
+          version: 2
+          score: 5.3
+          distM: 34.7
+          areaM2: 66.1
+          height: 3.18595814704895
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.1981035
+          - 31.72446
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Stepped parapet/medallions are present but small at the render edge, and the rebuilt six-window
+          hooded side rhythm and blind-arch cornice still do not read — side elevation remains sparse/clipped.
+        judgeRounds: 2
+  a257fc95-c05c-447d-b06d-39b412d374be:
+    gersId: a257fc95-c05c-447d-b06d-39b412d374be
+    nrhpRefs:
+    - '80000965'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000965'
+    county: Appling
+    countySlug: appling
+    alsoInCounties: []
+    overture:
+    - gersId: a257fc95-c05c-447d-b06d-39b412d374be
+      version: 2
+    footprintProblem: none
+    modelFile: 80000965/candidate.gltf
+    modelPath: models/georgia/appling/80000965/candidate.gltf
+    bytes: 277991
+    sha256: 10af4aa98a80e0602136254e3df7def262bd2c9e2cd52af56ecb88980d20ff2a
+    web:
+    - ref: '80000965'
+      name: Appling County Courthouse
+      city: Baxley
+      county: Appling
+      address: Courthouse Sq.
+      lon: -82.349217
+      lat: 31.7780795
+      gers: a257fc95-c05c-447d-b06d-39b412d374be
+      eave: 9.0
+      total: 16.5
+    anchor:
+      lon: -82.349217
+      lat: 31.7780795
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ef9fb82d5b9654c08fdbd4e539c73f40b33cb4345c9654c0b57867a329c73f40977accf6579654c0b784d78926c73f40d4ddd0ef569654c091e744cc36c73f40ef9fb82d5b9654c08fdbd4e539c73f40
+      bbox:
+      - -82.3493778
+      - 31.7779318
+      - -82.3490562
+      - 31.7782272
+    metadata:
+      nrhp:
+        ref: '80000965'
+        name: Appling County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Baxley
+        county: Appling
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.34922558099998
+        - 31.778063062000058
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000965.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000965.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000965
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a257fc95-c05c-447d-b06d-39b412d374be
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 702.9
+          height: 11.126648902893066
+          name: Appling County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Appling County Courthouse'
+          - house-number in building name
+          centroid: &id009
+          - -82.349217
+          - 31.7780795
+        topCandidates:
+        - gers: a257fc95-c05c-447d-b06d-39b412d374be
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 702.9
+          height: 11.126648902893066
+          name: Appling County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 89c73706-a561-467d-aa67-8aa93b4890af
+          version: 2
+          score: 0.8
+          distM: 39.2
+          areaM2: 1242.3
+          height: 5.253681182861328
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.349624
+          - 31.7776705
+        - gers: 681d3542-d01c-454f-b2dd-e5fb044b9e4e
+          version: 2
+          score: 0.0
+          distM: 46.3
+          areaM2: 380.7
+          height: 7.184188365936279
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.3492464
+          - 31.7775617
+        - gers: 59d113ae-5cdb-456e-96f5-f65cd85b8119
+          version: 1
+          score: 0.0
+          distM: 70.1
+          areaM2: 2178.1
+          height: null
+          name: First Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.3491118
+          - 31.7788631
+        - gers: 38beb65d-1d71-477f-ae29-2e1a1dfd20ee
+          version: 1
+          score: 0.0
+          distM: 56.7
+          areaM2: 363.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.3486046
+          - 31.7777041
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Octagonal domed clock tower and pavilions now exist, but the lowered hip still swallows the portico
+          pediment/pavilions and windows remain sparse triangular/clipped marks.
+        judgeRounds: 2
+  861ade2e-8a47-4b41-a4c8-3ba889a1b3f2:
+    gersId: 861ade2e-8a47-4b41-a4c8-3ba889a1b3f2
+    nrhpRefs:
+    - '82002381'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002381'
+    county: Appling
+    countySlug: appling
+    alsoInCounties: []
+    overture:
+    - gersId: 861ade2e-8a47-4b41-a4c8-3ba889a1b3f2
+      version: 2
+    footprintProblem: none
+    modelFile: 82002381/candidate.gltf
+    modelPath: models/georgia/appling/82002381/candidate.gltf
+    bytes: 279767
+    sha256: fa5905e9a20b479da08e64a8fadaa9f67cb5c10629921ed00287c041e387d4fd
+    web:
+    - ref: '82002381'
+      name: Deen, C. W., House
+      city: Baxley
+      county: Appling
+      address: 413 N. Main St.
+      lon: -82.34846355
+      lat: 31.78075236
+      gers: 861ade2e-8a47-4b41-a4c8-3ba889a1b3f2
+      eave: 7.4
+      total: 11.0
+    anchor:
+      lon: -82.34846355
+      lat: 31.78075236
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000007f15e0bb4d9654c0c48a64d9ddc73f40ae0caa0d4e9654c067c2e567d9c73f402704615d4b9654c0bce01d2ad7c73f40984c158c4a9654c057389380e2c73f4020555e3c4d9654c0021a5bbee4c73f40208370604d9654c0801365cae2c73f4055aa9f924e9654c0681316cbe3c73f40b43c0fee4e9654c0820b68d8dec73f407f15e0bb4d9654c0c48a64d9ddc73f40
+      bbox:
+      - -82.3485675
+      - 31.7806269
+      - -82.3483
+      - 31.7808341
+    metadata:
+      nrhp:
+        ref: '82002381'
+        name: Deen, C. W., House
+        resourceType: building
+        address: 413 N. Main St.
+        city: Baxley
+        county: Appling
+        state: GEORGIA
+        certDate: 1982-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.34820762299995
+        - 31.780690035000077
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002381.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002381.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002381
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 861ade2e-8a47-4b41-a4c8-3ba889a1b3f2
+          version: 2
+          score: 46.5
+          distM: 11.4
+          areaM2: 376.0
+          height: 4.115627288818359
+          name: C. W. Deen House
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 11.4m
+          - name-sim 0.71 'C. W. Deen House'
+          centroid: &id012
+          - -82.3484254
+          - 31.7807376
+        topCandidates:
+        - gers: 861ade2e-8a47-4b41-a4c8-3ba889a1b3f2
+          version: 2
+          score: 46.5
+          distM: 11.4
+          areaM2: 376.0
+          height: 4.115627288818359
+          name: C. W. Deen House
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 50e2f8b9-1b53-4df2-af1a-caef2aa9f47e
+          version: 2
+          score: 20.8
+          distM: 19.2
+          areaM2: 263.6
+          height: 4.519268989562988
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.2m
+          centroid:
+          - -82.348391
+          - 31.7804902
+        - gers: 54a6de29-eafa-48c1-8a04-ad3cdbdf3541
+          version: 2
+          score: 17.1
+          distM: 22.9
+          areaM2: 323.0
+          height: 3.975031852722168
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.9m
+          centroid:
+          - -82.3483326
+          - 31.7810215
+        - gers: 55ed53af-e978-40dd-8da4-a876a01b4cae
+          version: 1
+          score: 0.0
+          distM: 62.2
+          areaM2: 384.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.3478165
+          - 31.7800825
+        - gers: 56c69929-721c-4339-9828-24b9389d16af
+          version: 1
+          score: 0.0
+          distM: 53.4
+          areaM2: 204.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.3488324
+          - 31.7805434
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Five projecting gables and balcony now exist, but bay windows flanking the entrance, French door/balcony
+          and paired bracketed porch columns/turned railing still do not read under the dominant hip and porch roofs.
+        judgeRounds: 2
+  c15a6801-0880-47c3-89c4-6c96e6826b0c:
+    gersId: c15a6801-0880-47c3-89c4-6c96e6826b0c
+    nrhpRefs:
+    - '85000932'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85000932'
+    county: Appling
+    countySlug: appling
+    alsoInCounties: []
+    overture:
+    - gersId: c15a6801-0880-47c3-89c4-6c96e6826b0c
+      version: 1
+    footprintProblem: none
+    modelFile: 85000932/candidate.gltf
+    modelPath: models/georgia/appling/85000932/candidate.gltf
+    bytes: 246903
+    sha256: 4471b3170c4753261c4d2f3a0e01332dbcb269f6974174a9ee45a690f6b16f7e
+    web:
+    - ref: '85000932'
+      name: Citizens Banking Company
+      city: Baxley
+      county: Appling
+      address: 112-116 N. Main St.
+      lon: -82.34871648
+      lat: 31.77741178
+      gers: c15a6801-0880-47c3-89c4-6c96e6826b0c
+      eave: 8.4
+      total: 9.55
+    anchor:
+      lon: -82.34871648
+      lat: 31.77741178
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000600000019051c9d4e9654c025896f7209c73f40e8717385529654c053019c830cc73f40a07a5a34539654c0f9c08eff02c73f4076b691fc529654c08ece54e300c73f404ed026874f9654c03106d671fcc63f4019051c9d4e9654c025896f7209c73f40
+      bbox:
+      - -82.3488284
+      - 31.7772895
+      - -82.3485482
+      - 31.7775347
+    metadata:
+      nrhp:
+        ref: '85000932'
+        name: Citizens Banking Company
+        resourceType: building
+        address: 112-116 N. Main St.
+        city: Baxley
+        county: Appling
+        state: GEORGIA
+        certDate: 1985-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.34858158499998
+        - 31.77734821200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000932.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85000932.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85000932
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c15a6801-0880-47c3-89c4-6c96e6826b0c
+          version: 1
+          score: 39.5
+          distM: 0.5
+          areaM2: 484.2
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - dist 0.5m
+          centroid: &id015
+          - -82.3486899
+          - 31.7774185
+        topCandidates:
+        - gers: c15a6801-0880-47c3-89c4-6c96e6826b0c
+          version: 1
+          score: 39.5
+          distM: 0.5
+          areaM2: 484.2
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: b45cd263-fb05-4627-adbd-6202a286c788
+          version: 2
+          score: 37.1
+          distM: 2.9
+          areaM2: 779.5
+          height: 6.242843151092529
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.9m
+          centroid:
+          - -82.3484229
+          - 31.7774523
+        - gers: 11cc0b36-0fb4-45f9-83b1-8262d5bacaae
+          version: 2
+          score: 27.8
+          distM: 12.2
+          areaM2: 1705.8
+          height: 5.054244041442871
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.2m
+          centroid:
+          - -82.3487039
+          - 31.7770799
+        - gers: 1eed666f-19ad-47d6-a24c-96f36fc41cf7
+          version: 1
+          score: 24.2
+          distM: 15.8
+          areaM2: 372.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -82.3486397
+          - 31.7775748
+        - gers: 38beb65d-1d71-477f-ae29-2e1a1dfd20ee
+          version: 1
+          score: 9.4
+          distM: 30.6
+          areaM2: 363.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.3486046
+          - 31.7777041
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 3.0
+        - 4.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Light flat cap still reads as a pale pyramid, the clipped-corner pedimented tablet/oblique entrance
+          is mangled at the render edge with floating strips, and the long facade is effectively blank.
+        judgeRounds: 2

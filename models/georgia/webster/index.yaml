@@ -1,0 +1,441 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Webster
+countySlug: webster
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -84.556704
+- 31.961891
+- -84.522771
+- 32.076698
+counts:
+  entries: 3
+  finished: 2
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 2
+models:
+  3cf94b8c-833f-4d9c-b530-3e8d5b05e001:
+    gersId: 3cf94b8c-833f-4d9c-b530-3e8d5b05e001
+    nrhpRefs:
+    - '00000152'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Webster
+    countySlug: webster
+    alsoInCounties: []
+    overture:
+    - gersId: 3cf94b8c-833f-4d9c-b530-3e8d5b05e001
+      version: 4
+    footprintProblem: none
+    modelFile: 00000152/candidate.gltf
+    modelPath: models/georgia/webster/00000152/candidate.gltf
+    bytes: 71472
+    sha256: 5da3cbaf8d57012ef44eb780cc8551f5ec51c7d807cd8e3a2a3b55046a1a0017
+    web:
+    - ref: '00000152'
+      name: Webster County Jails
+      city: Preston
+      county: Webster
+      address: Unnamed city street at the jct. of Cass St. and Old Post Office Rd.
+      lon: -84.53578405
+      lat: 32.0667221
+      gers: 3cf94b8c-833f-4d9c-b530-3e8d5b05e001
+      eave: 3.2
+      total: 5.1
+    anchor:
+      lon: -84.53578405
+      lat: 32.0667221
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b61d09ea4a2255c06633e25d89084040576023a4492255c0a2ef6e6589084040401e55a8492255c03c3833558b0840409edb3aee4a2255c0007ca64d8b084040b61d09ea4a2255c06633e25d89084040
+      bbox:
+      - -84.5358234
+      - 32.0666921
+      - -84.5357447
+      - 32.0667521
+    metadata:
+      nrhp:
+        ref: '00000152'
+        name: Webster County Jails
+        resourceType: building
+        address: Unnamed city street at the jct. of Cass St. and Old Post Office Rd.
+        city: Preston
+        county: Webster
+        state: GEORGIA
+        certDate: 2000-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -84.53577111399994
+        - 32.06669839800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000152.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000152.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000152
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 3cf94b8c-833f-4d9c-b530-3e8d5b05e001
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 47.9
+          height: 1.7254642248153687
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -84.535784
+          - 32.0667221
+        topCandidates:
+        - gers: 3cf94b8c-833f-4d9c-b530-3e8d5b05e001
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 47.9
+          height: 1.7254642248153687
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b59a4cac-1bff-44ab-9bcf-0c1f4c388faa
+          version: 4
+          score: 34.5
+          distM: 5.5
+          areaM2: 91.0
+          height: 3.346555233001709
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.5m
+          centroid:
+          - -84.5358145
+          - 32.0666027
+        - gers: 516517d7-bd8e-4c32-8024-74236d67664d
+          version: 2
+          score: 19.0
+          distM: 206.6
+          areaM2: 327.3
+          height: 3.301802635192871
+          name: Webster County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.76 'Webster County Library'
+          centroid:
+          - -84.5334859
+          - 32.0662434
+        - gers: 7bfac1ab-79fb-4961-83d5-86c60b48c493
+          version: 2
+          score: 17.8
+          distM: 112.6
+          areaM2: 472.0
+          height: 5.731212615966797
+          name: Webster County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.71 'Webster County Courthouse'
+          centroid:
+          - -84.537076
+          - 32.0663901
+        - gers: eb1c6c1b-586f-403c-b144-35af79c7ae7c
+          version: 4
+          score: 12.3
+          distM: 27.7
+          areaM2: 85.8
+          height: 1.8302446603775024
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.5358133
+          - 32.0664136
+      review:
+        sculptorAgent: 7cfaefce-f3b8-4ee6-87e4-691d437e7d5b
+        judgeAgent: ce66972c-40a4-407c-b29d-eec628c88f29
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: barred window/door detail and brick pier foundation are not legible (solid dark plinth instead
+          of piers), and the New Jail half of the listing is absent
+        judgeRounds: 1
+  unmatched-09000752:
+    gersId: null
+    nrhpRefs:
+    - 09000752
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Webster
+    countySlug: webster
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000752
+      name: Boyd Mill Place
+      city: Weston
+      county: Webster
+      address: 580 Mill Pond Rd.
+      lon: -84.54370416566664
+      lat: 31.97189069566671
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000752
+        name: Boyd Mill Place
+        resourceType: district
+        address: 580 Mill Pond Rd.
+        city: Weston
+        county: Webster
+        state: GEORGIA
+        certDate: 2009-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -84.54370416566664
+        - 31.97189069566671
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000752.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000752.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000752
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 85e4aefb-f002-4885-9a6c-d15703802df0
+          version: 4
+          score: 30.0
+          distM: 253.0
+          areaM2: 204.2
+          height: 6.039588451385498
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.5433761
+          - 31.9695271
+        - gers: 60645861-0b64-4269-a08b-0071f51b194c
+          version: 4
+          score: 30.0
+          distM: 273.8
+          areaM2: 92.8
+          height: 2.4138166904449463
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -84.5430507
+          - 31.9694148
+      review: null
+  7bfac1ab-79fb-4961-83d5-86c60b48c493:
+    gersId: 7bfac1ab-79fb-4961-83d5-86c60b48c493
+    nrhpRefs:
+    - '80001262'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Webster
+    countySlug: webster
+    alsoInCounties: []
+    overture:
+    - gersId: 7bfac1ab-79fb-4961-83d5-86c60b48c493
+      version: 2
+    footprintProblem: none
+    modelFile: 80001262/candidate.gltf
+    modelPath: models/georgia/webster/80001262/candidate.gltf
+    bytes: 248841
+    sha256: 68ba3d74bb0ad7f169aa398548a79e95da7d6ba7bf5e87942a96e9cd69f50ce7
+    web:
+    - ref: '80001262'
+      name: Webster County Courthouse
+      city: Preston
+      county: Webster
+      address: Courthouse Sq.
+      lon: -84.53707604
+      lat: 32.06635371
+      gers: 7bfac1ab-79fb-4961-83d5-86c60b48c493
+      eave: 8.5
+      total: 13.6
+    anchor:
+      lon: -84.53707604
+      lat: 32.06635371
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000003c061a225d2255c00bd3f71a82084040b65a71bb612255c0accabe2b8208404092f7bbc1612255c037363b527d0840404c93ad89602255c04f78094e7d084040abb2ef8a602255c0a334e5547c084040e8a562635e2255c0d2b8814c7c084040888620625e2255c09c71755b7d0840404d43f9275d2255c01ff46c567d0840403c061a225d2255c00bd3f71a82084040
+      bbox:
+      - -84.5372166
+      - 32.0662933
+      - -84.5369344
+      - 32.0664725
+    metadata:
+      nrhp:
+        ref: '80001262'
+        name: Webster County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Preston
+        county: Webster
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -84.53705096599998
+        - 32.066362550000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001262.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001262.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001262
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7bfac1ab-79fb-4961-83d5-86c60b48c493
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 472.0
+          height: 5.731212615966797
+          name: Webster County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Webster County Courthouse'
+          - house-number in building name
+          centroid: &id006
+          - -84.537076
+          - 32.0663901
+        topCandidates:
+        - gers: 7bfac1ab-79fb-4961-83d5-86c60b48c493
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 472.0
+          height: 5.731212615966797
+          name: Webster County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 419c58ba-8029-4825-8cca-44d97180500c
+          version: 4
+          score: 18.3
+          distM: 21.7
+          areaM2: 518.1
+          height: 3.738002061843872
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.7m
+          centroid:
+          - -84.5371284
+          - 32.0666182
+        - gers: 56ee7e8a-4cfb-437b-bdfc-5544e982b5f8
+          version: 4
+          score: 0.0
+          distM: 68.8
+          areaM2: 281.7
+          height: 3.2489850521087646
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.5369276
+          - 32.0670627
+        - gers: c7861f08-143e-4c26-b183-6672076a0c7d
+          version: 4
+          score: 0.0
+          distM: 70.6
+          areaM2: 33.4
+          height: 2.139047622680664
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.5371117
+          - 32.0657004
+        - gers: 7e8d8e8f-f936-4e2a-89cb-8d62bc2eeceb
+          version: 4
+          score: 0.0
+          distM: 73.7
+          areaM2: 218.3
+          height: 3.3337223529815674
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -84.5371767
+          - 32.0670832
+      review:
+        sculptorAgent: 7cfaefce-f3b8-4ee6-87e4-691d437e7d5b
+        judgeAgent: ce66972c-40a4-407c-b29d-eec628c88f29
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 5.0
+        mean: 4.0
+        verdict: PASS
+        largestDiscrepancy: belvedere on the hipped roof is undersized/low and bay rhythm is inferred (text-only evidence),
+          so entrance/belvedere proportions cannot be photo-verified
+        judgeRounds: 1

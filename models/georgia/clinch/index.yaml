@@ -1,0 +1,313 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Clinch
+countySlug: clinch
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.761744
+- 31.026831
+- -82.735632
+- 31.047191
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-80000993:
+    gersId: null
+    nrhpRefs:
+    - '80000993'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: merged 1424m2 courthouse+jail+annex footprint
+    heldRefs: []
+    county: Clinch
+    countySlug: clinch
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80000993'
+      name: Clinch County Courthouse
+      city: Homerville
+      county: Clinch
+      address: U.S. 84
+      lon: -82.74863228199996
+      lat: 31.036831371000062
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80000993'
+        name: Clinch County Courthouse
+        resourceType: building
+        address: U.S. 84
+        city: Homerville
+        county: Clinch
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.74863228199996
+        - 31.036831371000062
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000993.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000993.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000993
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 9ed5d655-774f-4e56-a034-d8181730faa8
+          version: 2
+          score: 38.7
+          distM: 1.3
+          areaM2: 1423.9
+          height: 4.796596050262451
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 1.3m
+          centroid:
+          - -82.7486847
+          - 31.0368537
+        - gers: 95773eb6-0fd9-470c-b4df-d87f293b84af
+          version: 1
+          score: 1.9
+          distM: 38.1
+          areaM2: 135.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.7487566
+          - 31.0372169
+        - gers: c72ebed3-31a2-4c33-91da-955cda3a2949
+          version: 2
+          score: 0.0
+          distM: 47.4
+          areaM2: 225.9
+          height: 4.266852378845215
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.7484657
+          - 31.0373377
+        - gers: 48758492-5abf-49cf-b918-fea558e8f45a
+          version: 1
+          score: 0.0
+          distM: 48.7
+          areaM2: 69.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.7484419
+          - 31.0363883
+        - gers: 500838c6-a8f5-45d5-8448-e15bf28fc7d9
+          version: 1
+          score: 0.0
+          distM: 57.6
+          areaM2: 219.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.7479629
+          - 31.0369874
+      review: null
+  95773eb6-0fd9-470c-b4df-d87f293b84af:
+    gersId: 95773eb6-0fd9-470c-b4df-d87f293b84af
+    nrhpRefs:
+    - '80000994'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80000994'
+    county: Clinch
+    countySlug: clinch
+    alsoInCounties: []
+    overture:
+    - gersId: 95773eb6-0fd9-470c-b4df-d87f293b84af
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 80000994/candidate.gltf
+    modelPath: models/georgia/clinch/80000994/candidate.gltf
+    bytes: 146529
+    sha256: 147e253fe5fd0c604680071bb1285124c7a563405e22b07d929e5a31fb4d7f2c
+    web:
+    - ref: '80000994'
+      name: Clinch County Jail
+      city: Homerville
+      county: Clinch
+      address: Court Sq.
+      lon: -82.74875601
+      lat: 31.03721183
+      gers: 95773eb6-0fd9-470c-b4df-d87f293b84af
+      eave: 7.0
+      total: 12.6
+    anchor:
+      lon: -82.74875601
+      lat: 31.03721183
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000014000000fe5767c6ecaf54c026ace86a86093f40cf499462ecaf54c08dc5803683093f4058a3682fecaf54c08d21a57e83093f4052706715ecaf54c0340aeeac82093f40287e8cb9ebaf54c0e7c8ca2f83093f403ad274d1ebaf54c0c86768f283093f4046521c51ebaf54c0878c47a984093f406a9ec838ebaf54c051ef4ee383093f405e526b50eaaf54c08c497f2f85093f40944e2498eaaf54c08524b37a87093f40be9fbf75eaaf54c0670b08ad87093f40b8c8e2a3eaaf54c0314e322889093f40db70b3d3eaaf54c01e0b1baf8a093f401da55c2bebaf54c0e9c946318a093f403a313553ebaf54c0d0251c7a8b093f40b794980cecaf54c04229b5728a093f40bd827ef0ebaf54c0f51bdc8c89093f405dd3cd0fedaf54c03de87ef387093f401ccd36dcecaf54c00f3c084b86093f40fe5767c6ecaf54c026ace86a86093f40
+      bbox:
+      - -82.7488441
+      - 31.0371502
+      - -82.7486764
+      - 31.0372845
+    metadata:
+      nrhp:
+        ref: '80000994'
+        name: Clinch County Jail
+        resourceType: building
+        address: Court Sq.
+        city: Homerville
+        county: Clinch
+        state: GEORGIA
+        certDate: 1980-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.74874362099996
+        - 31.03719071300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80000994.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80000994.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80000994
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 95773eb6-0fd9-470c-b4df-d87f293b84af
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 135.6
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -82.7487566
+          - 31.0372169
+        topCandidates:
+        - gers: 95773eb6-0fd9-470c-b4df-d87f293b84af
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 135.6
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 9ed5d655-774f-4e56-a034-d8181730faa8
+          version: 2
+          score: 20.7
+          distM: 19.3
+          areaM2: 1423.9
+          height: 4.796596050262451
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.3m
+          centroid:
+          - -82.7486847
+          - 31.0368537
+        - gers: c72ebed3-31a2-4c33-91da-955cda3a2949
+          version: 2
+          score: 19.7
+          distM: 20.3
+          areaM2: 225.9
+          height: 4.266852378845215
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.3m
+          centroid:
+          - -82.7484657
+          - 31.0373377
+        - gers: c93c8b1e-2129-419c-8fe5-3c0a2d557664
+          version: 4
+          score: 4.2
+          distM: 35.8
+          areaM2: 263.7
+          height: 5.9869489669799805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.7491142
+          - 31.0375199
+        - gers: c6f886a7-e7df-44bc-8801-ab538a382ba9
+          version: 4
+          score: 2.3
+          distM: 37.7
+          areaM2: 193.3
+          height: 3.541386365890503
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.7486393
+          - 31.037629
+      review:
+        sculptorAgent: ee1e1ab6-433a-4b17-be90-514a73be551a
+        judgeAgent: bc2448d5-6475-4305-80ff-5a687b6cd1ac
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: tower/front compass side still contradicts photo captions (NE front vs footprint NNW projection)
+          and tower sits off-centre, unresolved by the stage-5 window fix
+        judgeRounds: 2

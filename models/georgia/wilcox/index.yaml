@@ -1,0 +1,318 @@
+schema: nrhp-county-index/v1
+state: georgia
+county: Wilcox
+countySlug: wilcox
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=GEORGIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.464234
+- 31.934952
+- -83.293489
+- 32.002664
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  unmatched-07001398:
+    gersId: null
+    nrhpRefs:
+    - 07001398
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Wilcox
+    countySlug: wilcox
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 07001398
+      name: Rochelle Historic District
+      city: Rochelle
+      county: Wilcox
+      address: Centered on 1st Ave and Ashley St.
+      lon: -83.45123390348374
+      lat: 31.94495175673378
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 07001398
+        name: Rochelle Historic District
+        resourceType: district
+        address: Centered on 1st Ave and Ashley St.
+        city: Rochelle
+        county: Wilcox
+        state: GEORGIA
+        certDate: 2008-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 180
+        point:
+        - -83.45123390348374
+        - 31.94495175673378
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001398.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001398.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001398
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 62b519f2-240a-4ec0-b444-8abec1e225ea
+          version: 4
+          score: 60.2
+          distM: 9.8
+          areaM2: 85.1
+          height: 5.120689868927002
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.4512512
+          - 31.9448353
+        - gers: 618f4050-bae2-4e3e-b334-8cefcc722564
+          version: 4
+          score: 35.8
+          distM: 34.2
+          areaM2: 119.4
+          height: 0.21916358172893524
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.4511217
+          - 31.9452913
+        - gers: 51acca80-aa50-4054-b9ee-50d6a7c04a38
+          version: 4
+          score: 30.0
+          distM: 54.7
+          areaM2: 118.4
+          height: 1.8042070865631104
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.4510906
+          - 31.9454681
+        - gers: 81989c52-dd44-465d-be1e-384fda76c164
+          version: 4
+          score: 30.0
+          distM: 60.4
+          areaM2: 65.8
+          height: 1.0135527849197388
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.4507072
+          - 31.9453539
+        - gers: ed17009e-c5d7-4a70-8474-029140a02f87
+          version: 4
+          score: 30.0
+          distM: 81.2
+          areaM2: 88.2
+          height: 3.822638750076294
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -83.4512421
+          - 31.94573
+      review: null
+  797d9889-2485-4666-bf76-6fdddbe70db3:
+    gersId: 797d9889-2485-4666-bf76-6fdddbe70db3
+    nrhpRefs:
+    - '80001265'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wilcox
+    countySlug: wilcox
+    alsoInCounties: []
+    overture:
+    - gersId: 797d9889-2485-4666-bf76-6fdddbe70db3
+      version: 2
+    footprintProblem: none
+    modelFile: 80001265/candidate.gltf
+    modelPath: models/georgia/wilcox/80001265/candidate.gltf
+    bytes: 351935
+    sha256: edf84608a5709e8b840f178e1cb590adf52634b34a4761022a832d377a4f3558
+    web:
+    - ref: '80001265'
+      name: Wilcox County Courthouse
+      city: Abbeville
+      county: Wilcox
+      address: U.S. 280 and U.S. 129
+      lon: -83.30648793
+      lat: 31.99257156
+      gers: 797d9889-2485-4666-bf76-6fdddbe70db3
+      eave: 7.6
+      total: 15.8
+    anchor:
+      lon: -83.30648793
+      lat: 31.99257156
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000150000001051966b9bd354c043f68b2320fe3f40e6d1e8699bd354c0a60bb1fa23fe3f4002695abd9ed354c04703780b24fe3f402ce807bf9ed354c019d3026a20fe3f406dd795e09ed354c019d3026a20fe3f40383701e19ed354c0e4350aa41ffe3f40c6c03a8e9fd354c0373465a71ffe3f4079ded7929fd354c08fb234a616fe3f408b355ce49ed354c03cb4d9a216fe3f405595c7e49ed354c00717e1dc15fe3f40bb74dda59ed354c0dd9733db15fe3f40e4f38aa79ed354c0b5c8d17712fe3f40089ff7109ed354c08b49247612fe3f409d5ece119ed354c0da626d4210fe3f40692332079cd354c0b6e8ae3610fe3f40d4635b069cd354c0bbcdc06d12fe3f40e0ccf9739bd354c068cf656a12fe3f40b64d4c729bd354c00717e1dc15fe3f405700f84c9bd354c00717e1dc15fe3f40a5e25a489bd354c01977de2120fe3f401051966b9bd354c043f68b2320fe3f40
+      bbox:
+      - -83.3066146
+      - 31.9924349
+      - -83.3063527
+      - 31.9927375
+    metadata:
+      nrhp:
+        ref: '80001265'
+        name: Wilcox County Courthouse
+        resourceType: building
+        address: U.S. 280 and U.S. 129
+        city: Abbeville
+        county: Wilcox
+        state: GEORGIA
+        certDate: 1980-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.30648909699994
+        - 31.992663897000057
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80001265.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80001265.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80001265
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 797d9889-2485-4666-bf76-6fdddbe70db3
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 694.2
+          height: 10.348846435546875
+          name: Wilcox County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Wilcox County Courthouse'
+          centroid: &id003
+          - -83.3064735
+          - 31.9925939
+        topCandidates:
+        - gers: 797d9889-2485-4666-bf76-6fdddbe70db3
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 694.2
+          height: 10.348846435546875
+          name: Wilcox County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 74553817-cd52-483b-b323-b07c3acf48ea
+          version: 2
+          score: 13.4
+          distM: 74.6
+          areaM2: 583.6
+          height: 5.445507526397705
+          name: WIlcox County Library;Wilcox County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.54 'WIlcox County Library;Wilcox County Library'
+          centroid:
+          - -83.3074832
+          - 31.9926296
+        - gers: 57544996-8b91-4f59-becd-6c0a83b591f4
+          version: 1
+          score: 11.8
+          distM: 28.2
+          areaM2: 365.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.3064659
+          - 31.9930335
+        - gers: 24d178da-164c-4f56-9070-9ec25a791f99
+          version: 2
+          score: 6.6
+          distM: 33.4
+          areaM2: 304.6
+          height: 3.264878273010254
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3062075
+          - 31.993003
+        - gers: dae9b4e3-b6b6-429f-8196-f6e61fde7af2
+          version: 2
+          score: 2.3
+          distM: 37.7
+          areaM2: 244.3
+          height: 3.2896668910980225
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.3066726
+          - 31.9930675
+      review:
+        sculptorAgent: fe2303c2-e522-4ce7-9a6d-01b1a276a40a
+        judgeAgent: f566b2a0-7fb2-4759-91ef-fd833796fd4a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 4.0
+        - 4.0
+        - 4.0
+        - 4.0
+        mean: 3.8
+        verdict: PASS
+        largestDiscrepancy: main facade taken as south is a text-only inference and the hip roof remains oversize against
+          the porticoes
+        judgeRounds: 2
