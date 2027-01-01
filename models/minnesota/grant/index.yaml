@@ -13,43 +13,56 @@ boundsEnvelopePlus1km:
 counts:
   entries: 3
   finished: 0
-  held: 0
-  queued: 3
+  held: 3
+  queued: 0
   unmatched: 0
   publishableRefs: 0
 models:
-  8ea9b24d-dfdb-4ffa-8d3f-cce3595e5e76:
-    gersId: 8ea9b24d-dfdb-4ffa-8d3f-cce3595e5e76
+  e814b342-33aa-49ae-8042-f5d9406744b3:
+    gersId: e814b342-33aa-49ae-8042-f5d9406744b3
     nrhpRefs:
     - '15000212'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 23.8 dist 16.2m area 365.2m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: 'below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      merged footprint original+1977 addition, score 7.3'
+    heldRefs:
+    - '15000212'
     county: Grant
     countySlug: grant
     alsoInCounties: []
     overture:
-    - gersId: 8ea9b24d-dfdb-4ffa-8d3f-cce3595e5e76
+    - gersId: e814b342-33aa-49ae-8042-f5d9406744b3
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 15000212/candidate.gltf
+    modelPath: models/minnesota/grant/15000212/candidate.gltf
+    bytes: 153490
+    sha256: 778ca1cbb6953e2b302c2273832163268469a4bcfd95958ec06cd423f3c29f2b
     web:
     - ref: '15000212'
       name: Scofield, Anna J. Memorial Auditorium and Harold E. Thorson Memorial Library
       city: Elbow Lake
       county: Grant
       address: 117 Central Ave., N.
-      lon: -95.97673899999995
-      lat: 45.99368300000003
-      gers: 8ea9b24d-dfdb-4ffa-8d3f-cce3595e5e76
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.97624127
+      lat: 45.99382742
+      gers: e814b342-33aa-49ae-8042-f5d9406744b3
+      eave: 8.2
+      total: 8.6
+    anchor:
+      lon: -95.97624127
+      lat: 45.99382742
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001b000000216239f878fe57c01743de173cff4640e58b07a579fe57c058045a153cff4640398a62a879fe57c075a103dc3dff46408b96f2107cfe57c01066c9d23dff46403898970d7cfe57c08888f60c3cff4640fc7c4a847cfe57c05e09490b3cff4640a87eef807cfe57c053a97e4a3aff4640aff9a70a7cfe57c07d282c4c3aff4640a9ddaf027cfe57c00e7ff21c36ff46406dc262797cfe57c0e4ff441b36ff4640e42373767cfe57c080f854a934ff4640ea9e2b007cfe57c0aa7702ab34ff46402644aff57bfe57c0d065c5cb2eff4640f64ce5a37bfe57c065259ccc2eff4640380e61a17bfe57c0a71a62612dff46409da5bff27bfe57c0125b8b602dff4640b5e78dee7bfe57c085926ef02aff464069cc7fa378fe57c0a90c2dfc2aff464016e52db278fe57c0fe4d83fd32ff46404594409479fe57c03f0ffffa32ff464098929b9779fe57c07af365b334ff4640d468cdea78fe57c03832eab534ff46405d07bded78fe57c04364a25236ff46407baa9e2779fe57c0afa4cb5136ff4640b6662b2f79fe57c09b9dfb613aff4640ce63def478fe57c0305dd2623aff4640216239f878fe57c01743de173cff4640
+      bbox:
+      - -95.9763499
+      - 45.9934979
+      - -95.9761132
+      - 45.9940753
     metadata:
       nrhp:
         ref: '15000212'
@@ -73,22 +86,22 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000212
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: 'see README match decision; identity_held: merged footprint original+1977 addition, score 7.3'
         chosen:
-          gers: 8ea9b24d-dfdb-4ffa-8d3f-cce3595e5e76
+          gers: e814b342-33aa-49ae-8042-f5d9406744b3
           version: 2
-          score: 23.8
-          distM: 16.2
-          areaM2: 365.2
-          height: null
-          name: Hans House
+          score: 7.3
+          distM: 32.7
+          areaM2: 925.4
+          height: 4.784221172332764
+          name: Elbow Lake Library
           sources: &id001
           - OpenStreetMap
-          evidence: &id002
-          - dist 16.2m
+          - Microsoft ML Buildings
+          evidence: &id002 []
           centroid: &id003
-          - -95.9771579
-          - 45.9937755
+          - -95.9762277
+          - 45.9937797
         topCandidates:
         - gers: 8ea9b24d-dfdb-4ffa-8d3f-cce3595e5e76
           version: 2
@@ -97,9 +110,13 @@ models:
           areaM2: 365.2
           height: null
           name: Hans House
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.2m
+          centroid:
+          - -95.9771579
+          - 45.9937755
         - gers: 5a390b3a-f4b3-40c6-b8c5-80f1bbc89284
           version: 2
           score: 22.6
@@ -135,13 +152,9 @@ models:
           areaM2: 925.4
           height: 4.784221172332764
           name: Elbow Lake Library
-          sources:
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence: []
-          centroid:
-          - -95.9762277
-          - 45.9937797
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
         - gers: 30af1567-1a4b-4986-876f-25176f6300f9
           version: 2
           score: 4.0
@@ -156,39 +169,66 @@ models:
           centroid:
           - -95.9762663
           - 45.9932182
-      review: null
+      review:
+        sculptorAgent: mn1 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: merged footprint includes 1977 south addition; arched entry bays/ribbon window weak
+        judgeRounds: 1
   c2371004-8959-4648-8b7e-2f117d3cc957:
     gersId: c2371004-8959-4648-8b7e-2f117d3cc957
     nrhpRefs:
     - '85001819'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 870.3m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001819'
     county: Grant
     countySlug: grant
     alsoInCounties: []
     overture:
     - gersId: c2371004-8959-4648-8b7e-2f117d3cc957
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 85001819/candidate.gltf
+    modelPath: models/minnesota/grant/85001819/candidate.gltf
+    bytes: 135953
+    sha256: b44407799c69743543da448d41b797d32064c76217b4978dc8adfd8902c5340f
     web:
     - ref: '85001819'
       name: Roosevelt Hall
       city: Barrett
       county: Grant
       address: Hawkins Ave.
-      lon: -95.88850305399995
-      lat: 45.910978654000075
+      lon: -95.88840563
+      lat: 45.9108129
       gers: c2371004-8959-4648-8b7e-2f117d3cc957
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.6
+      total: 9.3
+    anchor:
+      lon: -95.88840563
+      lat: 45.9108129
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000314dc752daf857c04d5b6d0f8cf446406e9ffaacd7f857c076d4e29d8df4464042ddf6f3dcf857c014eb54f99ef446403a2b5899dff857c0eb71df6a9df44640314dc752daf857c04d5b6d0f8cf44640
+      bbox:
+      - -95.8886474
+      - 45.9105243
+      - -95.8881638
+      - 45.9111015
     metadata:
       nrhp:
         ref: '85001819'
@@ -212,7 +252,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001819
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: c2371004-8959-4648-8b7e-2f117d3cc957
           version: 2
@@ -296,39 +336,67 @@ models:
           centroid:
           - -95.8892559
           - 45.9096934
-      review: null
+      review:
+        sculptorAgent: mn1 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 1.5
+        - 2.5
+        - 2.5
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: signature arched false-front and arched entry porch not readable in render; footprint merges hall+1978
+          plant
+        judgeRounds: 1
   e145d986-fb75-4e40-a65d-83a0a85666a9:
     gersId: e145d986-fb75-4e40-a65d-83a0a85666a9
     nrhpRefs:
     - '85001945'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 115.0 dist 0.0m area 685.5m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001945'
     county: Grant
     countySlug: grant
     alsoInCounties: []
     overture:
     - gersId: e145d986-fb75-4e40-a65d-83a0a85666a9
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 85001945/candidate.gltf
+    modelPath: models/minnesota/grant/85001945/candidate.gltf
+    bytes: 325779
+    sha256: c5d10720a2545eeb4ed008c7d680919176f6c9809358f405149f229ac25eb29e
     web:
     - ref: '85001945'
       name: Grant County Courthouse
       city: Elbow Lake
       county: Grant
       address: 10 2nd St. NE
-      lon: -95.97681092399995
-      lat: 45.99493893700003
+      lon: -95.97677061
+      lat: 45.99488981
       gers: e145d986-fb75-4e40-a65d-83a0a85666a9
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.0
+      total: 31.1
+    anchor:
+      lon: -95.97677061
+      lat: 45.99488981
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001100000050148d5a86fe57c073fd71b158ff46408b2c3eaa86fe57c0df3d9bb058ff4640d90ea1a586fe57c027f6d03e56ff464068565b5686fe57c0bcb5a73f56ff46404af8945286fe57c02e77c13b54ff4640ee4c576680fe57c0b72cba5054ff46400cab1d6a80fe57c0456ba05456ff464035e5af3580fe57c0da2a775556ff46401ea3e13980fe57c0917241c758ff4640f4684f6e80fe57c0fcb26ac658ff4640dc26817280fe57c0d718cffb5aff4640992e1fa482fe57c09c5c42f45aff46408e0d38a682fe57c089bd06335cff464069a44a3984fe57c07880272d5cff464075c5313784fe57c08a1f63ee5aff464038d2be5e86fe57c04f63d6e65aff464050148d5a86fe57c073fd71b158ff4640
+      bbox:
+      - -95.9769693
+      - 45.9947581
+      - -95.9765753
+      - 45.9950012
     metadata:
       nrhp:
         ref: '85001945'
@@ -352,7 +420,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001945
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: e145d986-fb75-4e40-a65d-83a0a85666a9
           version: 2
@@ -437,4 +505,19 @@ models:
           centroid:
           - -95.9778006
           - 45.993696
-      review: null
+      review:
+        sculptorAgent: mn1 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.5
+        - 2.5
+        - 3.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: cupola/clock tower squat and openings far sparser than 3-story courthouse facades
+        judgeRounds: 1

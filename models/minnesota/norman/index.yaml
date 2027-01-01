@@ -12,44 +12,56 @@ boundsEnvelopePlus1km:
 - 47.46553
 counts:
   entries: 4
-  finished: 0
-  held: 0
-  queued: 3
+  finished: 1
+  held: 2
+  queued: 0
   unmatched: 1
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb:
     gersId: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
     nrhpRefs:
     - '83000923'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 46.4 dist 18.6m area 687.9m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '83000923'
     county: Norman
     countySlug: norman
     alsoInCounties: []
     overture:
     - gersId: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 83000923/candidate.gltf
+    modelPath: models/minnesota/norman/83000923/candidate.gltf
+    bytes: 222980
+    sha256: dbe5926fdcc226dd1bfad5c70e97c1ccdbccaa8fea3e3f8a35c5a98c8dc72282
     web:
     - ref: '83000923'
       name: Norman County Courthouse
       city: Ada
       county: Norman
       address: 16 E.3rd Ave.
-      lon: -96.51308767599994
-      lat: 47.29866533200004
+      lon: -96.5133885
+      lat: 47.2983762
       gers: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.5
+      total: 19.0
+    anchor:
+      lon: -96.5133885
+      lat: 47.2983762
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000001f589fbcd92058c06149038937a6474052256f25e02058c09d0bc80336a64740f93bca77df2058c0e72b92c030a64740d685c4e2dc2058c09f1d705d31a64740bfa2b668dc2058c0d1f533ab2da647407295dd82db2058c09b9abae12da64740dd4bd015db2058c0a1cdbbfb2da64740ef2c8bd3da2058c0dc4191932ea64740d701c6e9da2058c00cac883f2fa64740844b2256da2058c0e25aed612fa64740d860866bda2058c0bec6890a30a647405b2b35d6d92058c02935c52d30a64740d2d16009da2058c0936fb6b931a64740cd73e904d92058c099d0c9f731a647401f589fbcd92058c06149038937a64740
+      bbox:
+      - -96.5136808
+      - 47.2982687
+      - -96.5132458
+      - 47.2985698
     metadata:
       nrhp:
         ref: '83000923'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000923
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 39d91321-b0eb-4a61-9a0a-5b2fb41cb9eb
           version: 2
@@ -154,39 +166,66 @@ models:
           centroid:
           - -96.5129902
           - 47.2973879
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.5
+        - 2.0
+        - 3.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: central clock tower height/form missing; corner turrets crude pyramids
+        judgeRounds: 1
   ae38614a-c8d4-40c0-a24b-423938c85e26:
     gersId: ae38614a-c8d4-40c0-a24b-423938c85e26
     nrhpRefs:
     - '84000236'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 34.2 dist 5.8m area 218.7m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84000236'
     county: Norman
     countySlug: norman
     alsoInCounties: []
     overture:
     - gersId: ae38614a-c8d4-40c0-a24b-423938c85e26
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 84000236/candidate.gltf
+    modelPath: models/minnesota/norman/84000236/candidate.gltf
+    bytes: 152810
+    sha256: 3805e7d86f67adb790a3aba96ac7754aba21d00887775a0dd7b16a2ce0865d5e
     web:
     - ref: '84000236'
       name: Congregational Church of Ada
       city: Ada
       county: Norman
       address: E. 2nd Ave. and 1st St.
-      lon: -96.51218373499995
-      lat: 47.29819573300006
+      lon: -96.5124331
+      lat: 47.2982612
       gers: ae38614a-c8d4-40c0-a24b-423938c85e26
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.2
+      total: 13.0
+    anchor:
+      lon: -96.5124331
+      lat: 47.2982612
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004a1cc3adcc2058c0e97fb9162da6474032ace28dcc2058c05b5540eb2ba64740f9742b3ac82058c084e85ac52ca6474040aec387c82058c041bf4a992fa647409757aeb7cd2058c0dc4191932ea6474032ee618acd2058c0ad951aeb2ca647404a1cc3adcc2058c0e97fb9162da64740
+      bbox:
+      - -96.512556
+      - 47.2982153
+      - -96.5122209
+      - 47.2983276
     metadata:
       nrhp:
         ref: '84000236'
@@ -210,7 +249,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000236
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: ae38614a-c8d4-40c0-a24b-423938c85e26
           version: 4
@@ -290,15 +329,30 @@ models:
           centroid:
           - -96.5126251
           - 47.2966103
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 2.0
+        - 3.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: crenellated tower and Gothic arched windows weak
+        judgeRounds: 1
   4edde44d-102e-40c2-8d19-1b42beaa0855:
     gersId: 4edde44d-102e-40c2-8d19-1b42beaa0855
     nrhpRefs:
     - '98000154'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched candidate score 20.7 dist 19.3m area 247.2m2; sculpt in progress this run
+    heldReason: null
     heldRefs: []
     county: Norman
     countySlug: norman
@@ -306,23 +360,34 @@ models:
     overture:
     - gersId: 4edde44d-102e-40c2-8d19-1b42beaa0855
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 98000154/candidate.gltf
+    modelPath: models/minnesota/norman/98000154/candidate.gltf
+    bytes: 248716
+    sha256: 42eecfd3b9e326274e75c2a69a03d207979da340f3c06d64add8d078303b45d0
     web:
     - ref: '98000154'
       name: Ada Village Hall
       city: Ada
       county: Norman
       address: 404 W. Main St.
-      lon: -96.51686946299998
-      lat: 47.29982733700007
+      lon: -96.5165699
+      lat: 47.2999703
       gers: 4edde44d-102e-40c2-8d19-1b42beaa0855
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 10.2
+    anchor:
+      lon: -96.5165699
+      lat: 47.2999703
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b15fc1470e2158c0df0495a762a64740f867ab370f2158c0f9d115116aa6474009409248112158c083cfc59569a647408c971359102158c06902452c62a64740b15fc1470e2158c0df0495a762a64740
+      bbox:
+      - -96.5166799
+      - 47.299871
+      - -96.5164966
+      - 47.3001119
     metadata:
       nrhp:
         ref: '98000154'
@@ -346,7 +411,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000154
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 4edde44d-102e-40c2-8d19-1b42beaa0855
           version: 4
@@ -425,7 +490,22 @@ models:
           centroid:
           - -96.5152437
           - 47.29838
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: side bay rhythm slightly sparse; otherwise identifiable
+        judgeRounds: 1
   unmatched-99001269:
     gersId: null
     nrhpRefs:

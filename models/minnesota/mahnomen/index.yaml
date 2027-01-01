@@ -13,8 +13,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 3
   finished: 0
-  held: 0
-  queued: 2
+  held: 2
+  queued: 0
   unmatched: 1
   publishableRefs: 0
 models:
@@ -22,34 +22,46 @@ models:
     gersId: f8de17b2-f915-4946-8a35-fbb19fc50f02
     nrhpRefs:
     - '84001488'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 35.8 dist 4.2m area 1064.5m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 1.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84001488'
     county: Mahnomen
     countySlug: mahnomen
     alsoInCounties: []
     overture:
     - gersId: f8de17b2-f915-4946-8a35-fbb19fc50f02
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 84001488/candidate.gltf
+    modelPath: models/minnesota/mahnomen/84001488/candidate.gltf
+    bytes: 228692
+    sha256: a5ea8d3d0c85d194fe91d23fc811f12e4bf0c04dcf1cf5c845e5fda4b97e8da4
     web:
     - ref: '84001488'
       name: Mahnomen County Courthouse
       city: Mahnomen
       county: Mahnomen
       address: 311 N. Main St.
-      lon: -95.96929037999996
-      lat: 47.31769110100004
+      lon: -95.96950534
+      lat: 47.31781049
       gers: f8de17b2-f915-4946-8a35-fbb19fc50f02
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.4
+      total: 10.6
+    anchor:
+      lon: -95.96950534
+      lat: 47.31781049
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000012000000eec8fdb30bfe57c0226fb9fab1a84740e0675c3810fe57c099e7d209b2a84740bc04a73e10fe57c0362ed27aaea84740039a63d410fe57c05fad7f7caea8474021f829d810fe57c07e141a2daca84740b0fac85210fe57c055956c2baca84740c237a85810fe57c0a46c36fba8a847402a5778970bfe57c0983446eba8a84740181a99910bfe57c0ae98b624aca847404eee77280afe57c0311bae1faca84740ad0dba290afe57c0d2fe0758aba84740cd32d5dd06fe57c04344204daba84740d337c4d306fe57c0e7429bd2b0a847402513a6de09fe57c0e13dacdcb0a847408432e8df09fe57c02f51bd35b0a8474030455e7b0bfe57c0accec53ab0a84740dc4603780bfe57c08dafe2f9b1a84740eec8fdb30bfe57c0226fb9fab1a84740
+      bbox:
+      - -95.9697781
+      - 47.317655
+      - -95.9691667
+      - 47.3179333
     metadata:
       nrhp:
         ref: '84001488'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001488
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: f8de17b2-f915-4946-8a35-fbb19fc50f02
           version: 2
@@ -153,39 +165,66 @@ models:
           centroid:
           - -95.9707586
           - 47.3161461
-      review: null
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 1.5
+        - 2.0
+        - 2.0
+        mean: 1.9
+        verdict: HELD
+        largestDiscrepancy: historic 2-story block flattened into slabs; merged original+1977 addition footprint
+        judgeRounds: 1
   69fd8e84-317a-4c70-9bca-91c51b5a68e4:
     gersId: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
     nrhpRefs:
     - '88003011'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 36.1 dist 3.9m area 297.9m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88003011'
     county: Mahnomen
     countySlug: mahnomen
     alsoInCounties: []
     overture:
     - gersId: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: one-of-several
+    modelFile: 88003011/candidate.gltf
+    modelPath: models/minnesota/mahnomen/88003011/candidate.gltf
+    bytes: 109157
+    sha256: 76b8ec135c6102f51f558be1de2856b1132c6ef41833e1cf274e032ac77b1abb
     web:
     - ref: '88003011'
       name: Mahnomen City Hall
       city: Mahnomen
       county: Mahnomen
       address: 104 W. Madison Ave.
-      lon: -95.96929218499997
-      lat: 47.314181329000064
+      lon: -95.96918128
+      lat: 47.31406603
       gers: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.2
+    anchor:
+      lon: -95.96918128
+      lat: 47.31406603
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000571fb4c304fe57c0e4d132f735a847408a09c5b109fe57c0d39453f135a84740962aacaf09fe57c0b1cae08332a84740a9a10dc006fe57c004c93b8732a84740df41a2bf06fe57c0a550717731a84740ce80c4c004fe57c0648ff57931a84740571fb4c304fe57c0e4d132f735a84740
+      bbox:
+      - -95.9693417
+      - 47.3140096
+      - -95.9690401
+      - 47.3141469
     metadata:
       nrhp:
         ref: '88003011'
@@ -209,7 +248,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003011
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 69fd8e84-317a-4c70-9bca-91c51b5a68e4
           version: 1
@@ -295,7 +334,22 @@ models:
           centroid:
           - -95.9681336
           - 47.3150106
-      review: null
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.5
+        - 2.5
+        mean: 2.3
+        verdict: HELD
+        largestDiscrepancy: garage apparatus doors and stone tower detail weak; building split across two footprints
+        judgeRounds: 1
   unmatched-89000077:
     gersId: null
     nrhpRefs:

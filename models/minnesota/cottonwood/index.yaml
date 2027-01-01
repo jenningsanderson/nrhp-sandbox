@@ -13,8 +13,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 3
+  held: 3
+  queued: 0
   unmatched: 1
   publishableRefs: 0
 models:
@@ -79,34 +79,46 @@ models:
     gersId: 53a6892b-356e-4344-8521-aade1c6e68cc
     nrhpRefs:
     - '77000728'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 630.5m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '77000728'
     county: Cottonwood
     countySlug: cottonwood
     alsoInCounties: []
     overture:
     - gersId: 53a6892b-356e-4344-8521-aade1c6e68cc
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 77000728/candidate.gltf
+    modelPath: models/minnesota/cottonwood/77000728/candidate.gltf
+    bytes: 377239
+    sha256: b363a84828e0a5d956fd980b0e78f68799d058a9bd497d77fe430955d11efcb4
     web:
     - ref: '77000728'
       name: Cottonwood County Courthouse
       city: Windom
       county: Cottonwood
       address: 900 3rd Ave.
-      lon: -95.11706576199998
-      lat: 43.86603088100003
+      lon: -95.11708621
+      lat: 43.86598464
       gers: 53a6892b-356e-4344-8521-aade1c6e68cc
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 25.5
+    anchor:
+      lon: -95.11708621
+      lat: 43.86598464
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000013000000c76c24647bc757c02a841fe6dcee45400692c19b7fc757c065129ac9dcee4540e833fb977fc757c00d9fbeafdbee4540b8c3cb7880c757c0fb61dfa9dbee454006a62e7480c757c0de205a2bdaee45402f50526081c757c03724a424daee45403555415681c757c0a4703d0ad7ee45409b4efc6280c757c04b6df310d7ee4540b290ca5e80c757c04bcf4fccd5ee454048814fbd7fc757c0338d81d0d5ee45409563b2b87fc757c076824765d4ee4540ea6ae1687dc757c0edfa6074d4ee454007c9a76c7dc757c04ba13da8d5ee45404315a3537cc757c0875dcaafd5ee45402cd3d4577cc757c02df823fbd6ee4540ea7019dc7bc757c080f67efed6ee4540792b01e77bc757c08479347adaee4540c1502c5c7bc757c06c37667edaee4540c76c24647bc757c02a841fe6dcee4540
+      bbox:
+      - -95.1172715
+      - 43.8658568
+      - -95.1169043
+      - 43.8661163
     metadata:
       nrhp:
         ref: '77000728'
@@ -130,7 +142,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/77000728
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 53a6892b-356e-4344-8521-aade1c6e68cc
           version: 2
@@ -212,39 +224,66 @@ models:
           centroid:
           - -95.1154842
           - 43.8645437
-      review: null
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.5
+        - 2.5
+        - 3.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: arched bay rhythm sparse and stone/brick beige; east portico symmetric inference
+        judgeRounds: 1
   24d21fb5-8b55-4e57-9619-f0118593682a:
     gersId: 24d21fb5-8b55-4e57-9619-f0118593682a
     nrhpRefs:
     - '86001285'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 39.2 dist 0.8m area 154.2m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '86001285'
     county: Cottonwood
     countySlug: cottonwood
     alsoInCounties: []
     overture:
     - gersId: 24d21fb5-8b55-4e57-9619-f0118593682a
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 86001285/candidate.gltf
+    modelPath: models/minnesota/cottonwood/86001285/candidate.gltf
+    bytes: 102127
+    sha256: 631ae1e1bc119aced6ee0da95a14b4d7002db2a39ede9181a2455bdb201d04e3
     web:
     - ref: '86001285'
       name: Bargen, Isaac, House
       city: Mountain Lake
       county: Cottonwood
       address: 1215 Mountain Lake Rd.
-      lon: -94.92465345499994
-      lat: 43.934997820000035
+      lon: -94.92477096
+      lat: 43.93502747
       gers: 24d21fb5-8b55-4e57-9619-f0118593682a
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.3
+      total: 10.8
+    anchor:
+      lon: -94.92477096
+      lat: 43.93502747
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000003ba0b65730bb57c03c951d2cadf7454072d6f1a92dbb57c0d787f546adf7454072edfabb2dbb57c00beb6b02b1f7454047205ed72fbb57c0823573edb0f7454035e37ed12fbb57c01757a6a9aff745405e1a756330bb57c0051ac7a3aff745403ba0b65730bb57c03c951d2cadf74540
+      bbox:
+      - -94.9248284
+      - 43.9349723
+      - -94.9246621
+      - 43.9350894
     metadata:
       nrhp:
         ref: '86001285'
@@ -268,7 +307,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001285
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 24d21fb5-8b55-4e57-9619-f0118593682a
           version: 4
@@ -347,39 +386,67 @@ models:
           centroid:
           - -94.9237081
           - 43.9340075
-      review: null
-  cee3c1a7-4009-4989-a250-3ed39db25fae:
-    gersId: cee3c1a7-4009-4989-a250-3ed39db25fae
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        mean: 2.3
+        verdict: HELD
+        largestDiscrepancy: conical tower and Queen Anne gable/porch arrangement messy; green roof unsupported
+        judgeRounds: 1
+  97ff5fbc-4360-40ae-bc73-24b8f352dd0a:
+    gersId: 97ff5fbc-4360-40ae-bc73-24b8f352dd0a
     nrhpRefs:
     - '86001286'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 1249.0m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: 'below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      chosen score 33.4 after rejecting merged strip'
+    heldRefs:
+    - '86001286'
     county: Cottonwood
     countySlug: cottonwood
     alsoInCounties: []
     overture:
-    - gersId: cee3c1a7-4009-4989-a250-3ed39db25fae
-      version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    - gersId: 97ff5fbc-4360-40ae-bc73-24b8f352dd0a
+      version: 2
+    footprintProblem: too-big
+    modelFile: 86001286/candidate.gltf
+    modelPath: models/minnesota/cottonwood/86001286/candidate.gltf
+    bytes: 113024
+    sha256: c29715cf513198a3c67af54e1117dbed99e680143be58442d98717f48e0625cc
     web:
     - ref: '86001286'
       name: Chicago, St. Paul, Minneapolis, and Omaha Depot
       city: Westbrook
       county: Cottonwood
       address: Fourth St. at First Ave.
-      lon: -95.43539405599995
-      lat: 44.03984825300006
-      gers: cee3c1a7-4009-4989-a250-3ed39db25fae
-      eave: null
-      total: null
-    anchor: null
+      lon: -95.43530918
+      lat: 44.03975558
+      gers: 97ff5fbc-4360-40ae-bc73-24b8f352dd0a
+      eave: 3.6
+      total: 5.6
+    anchor:
+      lon: -95.43530918
+      lat: 44.03975558
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006d510bcad9db57c0d61643de17054640e110058edfdb57c012a5bdc11705464082dab97adfdb57c02578431a150546404f2157ead9db57c0908a5af5140546406d510bcad9db57c0d61643de17054640
+      bbox:
+      - -95.4355197
+      - 44.0397021
+      - -95.4351678
+      - 44.0397909
     metadata:
       nrhp:
         ref: '86001286'
@@ -403,23 +470,23 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001286
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: 'see README match decision; identity_held: chosen score 33.4 after rejecting merged strip'
         chosen:
-          gers: cee3c1a7-4009-4989-a250-3ed39db25fae
-          version: 1
-          score: 90.0
-          distM: 0.0
-          areaM2: 1249.0
-          height: null
+          gers: 97ff5fbc-4360-40ae-bc73-24b8f352dd0a
+          version: 2
+          score: 33.4
+          distM: 6.6
+          areaM2: 261.5
+          height: 4.519804000854492
           name: null
           sources: &id007
           - OpenStreetMap
+          - Microsoft ML Buildings
           evidence: &id008
-          - point-in-footprint
-          - dist 0.0m
+          - dist 6.6m
           centroid: &id009
-          - -95.435309
-          - 44.0398921
+          - -95.4353419
+          - 44.039747
         topCandidates:
         - gers: cee3c1a7-4009-4989-a250-3ed39db25fae
           version: 1
@@ -428,9 +495,14 @@ models:
           areaM2: 1249.0
           height: null
           name: null
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -95.435309
+          - 44.0398921
         - gers: 97ff5fbc-4360-40ae-bc73-24b8f352dd0a
           version: 2
           score: 33.4
@@ -438,14 +510,9 @@ models:
           areaM2: 261.5
           height: 4.519804000854492
           name: null
-          sources:
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence:
-          - dist 6.6m
-          centroid:
-          - -95.4353419
-          - 44.039747
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
         - gers: 5fb479ee-5333-4cab-b0fd-db25d037d02f
           version: 1
           score: 9.6
@@ -485,4 +552,19 @@ models:
           centroid:
           - -95.4363793
           - 44.0383454
-      review: null
+      review:
+        sculptorAgent: mn3 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 2.5
+        - 2.5
+        - 2.5
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: chosen footprint includes dock/platform; openings sparse
+        judgeRounds: 1

@@ -1,0 +1,1494 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Dodge
+countySlug: dodge
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -92.914035
+- 43.944305
+- -92.684834
+- 44.158394
+counts:
+  entries: 11
+  finished: 2
+  held: 4
+  queued: 0
+  unmatched: 5
+  publishableRefs: 2
+models:
+  unmatched-07001242:
+    gersId: null
+    nrhpRefs:
+    - '07001242'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'fragmented footprint: point-in fragment 112.8m2 vs documented ~1550m2 three blocks; needs fragment-merge
+      decision'
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '07001242'
+      name: Kasson Public School
+      city: Kasson
+      county: Dodge
+      address: 101 3rd Av NW
+      lon: -92.75253652599997
+      lat: 44.03262476800006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '07001242'
+        name: Kasson Public School
+        resourceType: building
+        address: 101 3rd Av NW
+        city: Kasson
+        county: Dodge
+        state: MINNESOTA
+        certDate: 2007-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.75253652599997
+        - 44.03262476800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001242.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/07001242.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/07001242
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: b4913269-a682-44cf-a042-cb623da5d4b9
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 112.8
+          height: 4.496096611022949
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -92.7525724
+          - 44.032608
+        - gers: 469aea3d-f01b-4fe4-a455-e26e7f0bc084
+          version: 2
+          score: 32.3
+          distM: 7.7
+          areaM2: 190.4
+          height: 5.861912250518799
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 7.7m
+          centroid:
+          - -92.7523735
+          - 44.0325166
+        - gers: 5d319da1-f6e7-4bc7-a7be-56ddafc7400f
+          version: 1
+          score: 21.8
+          distM: 18.2
+          areaM2: 162.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.2m
+          centroid:
+          - -92.7527642
+          - 44.0324414
+        - gers: 29e22678-170a-40b5-9974-d82371d80c5d
+          version: 2
+          score: 11.3
+          distM: 28.7
+          areaM2: 534.1
+          height: 4.635998249053955
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7527057
+          - 44.0329506
+        - gers: 59306d24-c882-46d1-956d-93ca4a49788f
+          version: 2
+          score: 5.8
+          distM: 34.2
+          areaM2: 198.7
+          height: 5.155246734619141
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7530085
+          - 44.0324485
+      review: null
+  cefa9ce6-c0bf-4238-9c22-f7654a7b5bde:
+    gersId: cefa9ce6-c0bf-4238-9c22-f7654a7b5bde
+    nrhpRefs:
+    - '100006007'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100006007'
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture:
+    - gersId: cefa9ce6-c0bf-4238-9c22-f7654a7b5bde
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 100006007/candidate.gltf
+    modelPath: models/minnesota/dodge/100006007/candidate.gltf
+    bytes: 338891
+    sha256: 33decc7c1dddf3c55701a2309cb2de152aaf4e95c04934f3b104c3dc7c80ee4a
+    web:
+    - ref: '100006007'
+      name: West Concord High School
+      city: West Concord
+      county: Dodge
+      address: 600 1st St. West
+      lon: -92.90108489
+      lat: 44.14859626
+      gers: cefa9ce6-c0bf-4238-9c22-f7654a7b5bde
+      eave: 11.0
+      total: 14.0
+    anchor:
+      lon: -92.90108489
+      lat: 44.14859626
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f00000074194861a83957c0bcb612150513464092770e65a83957c0becbfbee0c134640e4800294ab3957c06bcda0eb0c13464019219793ab3957c0410c74ed0b13464077908df6ae3957c0ee0d19ea0b134640249232f3ae3957c0505c44ca051346401938a0a5ab3957c0a45a9fcd05134640ba185ea4ab3957c07b29e1ae031346401244824ead3957c051aa33ad031346400107a348ad3957c0fd88ba6af91246402df41ceca83957c07a06c36ff91246403e31fcf1a83957c03435649703134640c020e9d3aa3957c00ab6b6950313464055e0bfd4aa3957c069b8b7110513464074194861a83957c0bcb6121505134640
+      bbox:
+      - -92.9013039
+      - 44.1482366
+      - -92.9009021
+      - 44.1488322
+    metadata:
+      nrhp:
+        ref: '100006007'
+        name: West Concord High School
+        resourceType: building
+        address: 600 1st St. West
+        city: West Concord
+        county: Dodge
+        state: MINNESOTA
+        certDate: 2021-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.90103499999998
+        - 44.14839400000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006007.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006007.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006007
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: cefa9ce6-c0bf-4238-9c22-f7654a7b5bde
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1513.4
+          height: 4.513437747955322
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -92.9010801
+          - 44.1485538
+        topCandidates:
+        - gers: cefa9ce6-c0bf-4238-9c22-f7654a7b5bde
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 1513.4
+          height: 4.513437747955322
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 22bb57da-90b2-41aa-b313-405380509f45
+          version: 2
+          score: 17.3
+          distM: 110.0
+          areaM2: 369.7
+          height: 4.613114833831787
+          name: West Concord Catholic Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.69 'West Concord Catholic Church'
+          centroid:
+          - -92.9011632
+          - 44.1473111
+        - gers: 355c9daf-71f8-49ab-ab7b-224976931048
+          version: 4
+          score: 4.3
+          distM: 35.7
+          areaM2: 119.9
+          height: 3.0489859580993652
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.900499
+          - 44.1484115
+        - gers: 611c2a3f-a811-4052-9593-7efffc3856f1
+          version: 4
+          score: 2.7
+          distM: 37.3
+          areaM2: 154.2
+          height: 3.789489507675171
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.9005259
+          - 44.1482308
+        - gers: e9e2c1b3-07d1-4b70-b974-2cbdb305999f
+          version: 4
+          score: 0.0
+          distM: 197.4
+          areaM2: 120.1
+          height: 12.942161560058594
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.902618
+          - 44.1469395
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: merged school+gym footprint modelled as squat school block with flattened cupola and undocumented
+          flat gym block; NPS nomination not digitized, substitute photo only
+        judgeRounds: 1
+  unmatched-74001017:
+    gersId: null
+    nrhpRefs:
+    - '74001017'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74001017'
+      name: Mantorville Historic District
+      city: Mantorville
+      county: Dodge
+      address: Both sides of MN 57 and 5th St.
+      lon: -92.7556507851641
+      lat: 44.066358543648036
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74001017'
+        name: Mantorville Historic District
+        resourceType: district
+        address: Both sides of MN 57 and 5th St.
+        city: Mantorville
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1974-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 24
+        point:
+        - -92.7556507851641
+        - 44.066358543648036
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001017.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001017.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001017
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-75000977:
+    gersId: null
+    nrhpRefs:
+    - '75000977'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75000977'
+      name: Wasioja Historic District
+      city: Mantorville
+      county: Dodge
+      address: Co. Hwy. 16
+      lon: -92.83084236380257
+      lat: 44.0787397353912
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75000977'
+        name: Wasioja Historic District
+        resourceType: district
+        address: Co. Hwy. 16
+        city: Mantorville
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1975-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -92.83084236380257
+        - 44.0787397353912
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75000977.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75000977.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75000977
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-76001051:
+    gersId: null
+    nrhpRefs:
+    - '76001051'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76001051'
+      name: Kasson Water Tower
+      city: Kasson
+      county: Dodge
+      address: 4th Ave., NW
+      lon: -92.75310458699994
+      lat: 44.031059381000034
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76001051'
+        name: Kasson Water Tower
+        resourceType: structure
+        address: 4th Ave., NW
+        city: Kasson
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1976-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -92.75310458699994
+        - 44.031059381000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001051.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001051.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001051
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: ae6dc9d2-33cb-4e5a-8cf1-f0fce6d2eae0
+          version: 1
+          score: 12.9
+          distM: 161.4
+          areaM2: 372.1
+          height: null
+          name: State Theatre
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.52 'State Theatre'
+          centroid:
+          - -92.7518267
+          - 44.0297593
+        - gers: 882624ac-d125-4ddf-84ad-ada7a7890afa
+          version: 1
+          score: 11.7
+          distM: 28.3
+          areaM2: 1652.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -92.7524889
+          - 44.0308994
+        - gers: 2a6274b6-b80b-41e2-afdc-59dd71991c88
+          version: 2
+          score: 11.1
+          distM: 28.9
+          areaM2: 140.9
+          height: 4.6052093505859375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7535408
+          - 44.0309909
+        - gers: ea45a7a1-1b63-4958-b303-15bdebbdf186
+          version: 2
+          score: 9.0
+          distM: 31.0
+          areaM2: 107.0
+          height: 3.6186046600341797
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7535706
+          - 44.0311295
+        - gers: b353a55f-9fc9-4cae-99c7-3542be6498fd
+          version: 2
+          score: 0.0
+          distM: 157.7
+          areaM2: 225.2
+          height: 4.330769062042236
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7522271
+          - 44.029688
+      review: null
+  6d02ba47-5cf3-4fba-88cb-02b64d4414b3:
+    gersId: 6d02ba47-5cf3-4fba-88cb-02b64d4414b3
+    nrhpRefs:
+    - '82002939'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002939'
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture:
+    - gersId: 6d02ba47-5cf3-4fba-88cb-02b64d4414b3
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 82002939/candidate.gltf
+    modelPath: models/minnesota/dodge/82002939/candidate.gltf
+    bytes: 184878
+    sha256: 0b55f4316fd5d6f3835caa75b4c225a63c27ec805cf5719f346bf813147c2d47
+    web:
+    - ref: '82002939'
+      name: Nelson, Perry, House
+      city: West Concord
+      county: Dodge
+      address: Co. Hwy. 22
+      lon: -92.80508433
+      lat: 44.138637
+      gers: 6d02ba47-5cf3-4fba-88cb-02b64d4414b3
+      eave: 6.8
+      total: 8.3
+    anchor:
+      lon: -92.80508433
+      lat: 44.138637
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000002079e750863357c03718eab0c21146402079e750863357c0daab8f87be114640f0a65b76883357c0daab8f87be114640f0a65b76883357c0e8c1dd59bb11464027840eba843357c0e8c1dd59bb11464027840eba843357c03718eab0c21146402079e750863357c03718eab0c2114640
+      bbox:
+      - -92.805204
+      - 44.13853
+      - -92.804976
+      - 44.138754
+    metadata:
+      nrhp:
+        ref: '82002939'
+        name: Nelson, Perry, House
+        resourceType: building
+        address: Co. Hwy. 22
+        city: West Concord
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.80516793299995
+        - 44.138751597000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002939.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002939.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002939
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 6d02ba47-5cf3-4fba-88cb-02b64d4414b3
+          version: 4
+          score: 32.4
+          distM: 7.6
+          areaM2: 305.9
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 7.6m
+          centroid: &id006
+          - -92.8050666
+          - 44.1386186
+        topCandidates:
+        - gers: 6d02ba47-5cf3-4fba-88cb-02b64d4414b3
+          version: 4
+          score: 32.4
+          distM: 7.6
+          areaM2: 305.9
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 74449013-37aa-4a22-8b81-4e6e7eac2e59
+          version: 4
+          score: 0.0
+          distM: 77.0
+          areaM2: 588.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.8039951
+          - 44.1385944
+        - gers: 51466bfc-b3b6-4897-a8a6-cb5a21b6cd55
+          version: 4
+          score: 0.0
+          distM: 58.2
+          areaM2: 97.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.804365
+          - 44.1387765
+        - gers: e4e4803b-9221-405e-a1fe-a7380c6a2159
+          version: 4
+          score: 0.0
+          distM: 61.2
+          areaM2: 175.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.8043226
+          - 44.1390147
+        - gers: e487e8b1-6b04-4711-8fb3-54c4740483b9
+          version: 4
+          score: 0.0
+          distM: 155.1
+          areaM2: 339.7
+          height: 4.7732014656066895
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.806021
+          - 44.137388
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: long rectangle with short south wing and long north wing is flattened into one large rectangular
+          block
+        judgeRounds: 1
+  eb299fec-2b7a-468a-b300-0b24e7250bd9:
+    gersId: eb299fec-2b7a-468a-b300-0b24e7250bd9
+    nrhpRefs:
+    - '82002941'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture:
+    - gersId: eb299fec-2b7a-468a-b300-0b24e7250bd9
+      version: 2
+    footprintProblem: too-big
+    modelFile: 82002941/candidate.gltf
+    modelPath: models/minnesota/dodge/82002941/candidate.gltf
+    bytes: 203215
+    sha256: f204f14a8aa7c33d0f15c1241bfcf04e68762ca16b5eba88c1530330c9339853
+    web:
+    - ref: '82002941'
+      name: Eureka Hotel
+      city: Kasson
+      county: Dodge
+      address: 101 3rd Ave. SW
+      lon: -92.75221243
+      lat: 44.0283513
+      gers: eb299fec-2b7a-468a-b300-0b24e7250bd9
+      eave: 6.4
+      total: 9.2
+    anchor:
+      lon: -92.75221243
+      lat: 44.0283513
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000e873a4e9223057c047d80121a303464058207a52263057c05915e126a3034640e0be6955263057c061ca1bbb9f034640c4c83780233057c0e44c13b69f034640fa68cc7f233057c031d0b52fa0034640a7b228ec223057c09c10df2ea0034640e873a4e9223057c047d80121a3034640
+      bbox:
+      - -92.7523397
+      - 44.0283115
+      - -92.7521309
+      - 44.0284165
+    metadata:
+      nrhp:
+        ref: '82002941'
+        name: Eureka Hotel
+        resourceType: building
+        address: 101 3rd Ave. SW
+        city: Kasson
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.75236738499996
+        - 44.02826668100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002941.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002941.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002941
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: eb299fec-2b7a-468a-b300-0b24e7250bd9
+          version: 2
+          score: 34.5
+          distM: 5.5
+          areaM2: 188.9
+          height: 5.3996710777282715
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 5.5m
+          centroid: &id009
+          - -92.7522374
+          - 44.028365
+        topCandidates:
+        - gers: eb299fec-2b7a-468a-b300-0b24e7250bd9
+          version: 2
+          score: 34.5
+          distM: 5.5
+          areaM2: 188.9
+          height: 5.3996710777282715
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 13a01204-91e5-4ee2-90c1-7c31999590e8
+          version: 2
+          score: 27.1
+          distM: 12.9
+          areaM2: 110.4
+          height: 13.088947296142578
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 12.9m
+          centroid:
+          - -92.7525058
+          - 44.0284155
+        - gers: 8d361683-7c68-4a3c-97f5-ad6af9d8a066
+          version: 1
+          score: 20.2
+          distM: 19.8
+          areaM2: 104.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.8m
+          centroid:
+          - -92.7525878
+          - 44.0280793
+        - gers: ebff6d36-2148-4141-8310-e46148c778b9
+          version: 2
+          score: 19.6
+          distM: 20.4
+          areaM2: 129.1
+          height: 4.073554515838623
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.4m
+          centroid:
+          - -92.7523059
+          - 44.0280317
+        - gers: a8368de8-7c67-44fe-8f7e-15e4ce528742
+          version: 2
+          score: 7.4
+          distM: 32.6
+          areaM2: 144.4
+          height: 3.99548602104187
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.752417
+          - 44.0279101
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: model footprint/block (~16.7x11.6m, 188.9m2) is larger than documented approx 45x35ft hotel
+        judgeRounds: 1
+  f4a0b1d6-ec4d-4ea5-a8d6-92abfb2d54b1:
+    gersId: f4a0b1d6-ec4d-4ea5-a8d6-92abfb2d54b1
+    nrhpRefs:
+    - '82002942'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002942'
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture:
+    - gersId: f4a0b1d6-ec4d-4ea5-a8d6-92abfb2d54b1
+      version: 2
+    footprintProblem: too-big
+    modelFile: 82002942/candidate.gltf
+    modelPath: models/minnesota/dodge/82002942/candidate.gltf
+    bytes: 157007
+    sha256: d4a03530381129eb87c53e59d01690de8f7b02853e6b0ffe2f201f3f9eb7d228
+    web:
+    - ref: '82002942'
+      name: Kasson Municipal Building
+      city: Kasson
+      county: Dodge
+      address: 12 W. Main
+      lon: -92.75045085
+      lat: 44.02933058
+      gers: f4a0b1d6-ec4d-4ea5-a8d6-92abfb2d54b1
+      eave: 6.2
+      total: 11.3
+    anchor:
+      lon: -92.75045085
+      lat: 44.02933058
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000045df3884053057c0e4d1d73dc3034640317c444c093057c0efdbb529c30346406c21c841093057c0c2f3f7f7be0346408084bc79053057c0212a430bbf03464045df3884053057c0e4d1d73dc3034640
+      bbox:
+      - -92.7505675
+      - 44.0292654
+      - -92.7503342
+      - 44.0293958
+    metadata:
+      nrhp:
+        ref: '82002942'
+        name: Kasson Municipal Building
+        resourceType: building
+        address: 12 W. Main
+        city: Kasson
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.75049142499995
+        - 44.029252986000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002942.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002942.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002942
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f4a0b1d6-ec4d-4ea5-a8d6-92abfb2d54b1
+          version: 2
+          score: 38.5
+          distM: 1.5
+          areaM2: 263.1
+          height: 5.763566017150879
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 1.5m
+          centroid: &id012
+          - -92.7504508
+          - 44.0293306
+        topCandidates:
+        - gers: f4a0b1d6-ec4d-4ea5-a8d6-92abfb2d54b1
+          version: 2
+          score: 38.5
+          distM: 1.5
+          areaM2: 263.1
+          height: 5.763566017150879
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 6d7648a0-9750-4299-978a-2e181e40f1dd
+          version: 2
+          score: 9.9
+          distM: 30.1
+          areaM2: 512.6
+          height: 4.5703325271606445
+          name: Anytime Fitness
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7498563
+          - 44.0292177
+        - gers: b97add15-ecfb-424e-9838-d5fdc4cbd122
+          version: 2
+          score: 6.8
+          distM: 33.2
+          areaM2: 213.2
+          height: 3.9450111389160156
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7510103
+          - 44.0293368
+        - gers: da0d2884-c297-48d0-9820-1ca631c3684d
+          version: 1
+          score: 1.6
+          distM: 38.4
+          areaM2: 339.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -92.7505266
+          - 44.0297088
+        - gers: cba4d32d-badd-4cce-aee8-eeebdfc183c4
+          version: 4
+          score: 0.0
+          distM: 149.7
+          areaM2: 124.7
+          height: 5.408065319061279
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.750545
+          - 44.0278535
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: long low dormer row is sunken into roof slope and end gables do not rise above roofline with terra-cotta
+          coping as documented
+        judgeRounds: 1
+  aa819f40-c281-4b32-9150-1e997b8746ee:
+    gersId: aa819f40-c281-4b32-9150-1e997b8746ee
+    nrhpRefs:
+    - '82002943'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82002943'
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture:
+    - gersId: aa819f40-c281-4b32-9150-1e997b8746ee
+      version: 1
+    footprintProblem: none
+    modelFile: 82002943/candidate.gltf
+    modelPath: models/minnesota/dodge/82002943/candidate.gltf
+    bytes: 173580
+    sha256: 0b352e22c18ecfb7168a835ab69d3da8bb941f7009480424adc0452c532fb045
+    web:
+    - ref: '82002943'
+      name: Leuthold, Jacob, Jr., House
+      city: Kasson
+      county: Dodge
+      address: 108 2nd Ave., NW
+      lon: -92.75035865
+      lat: 44.03103606
+      gers: aa819f40-c281-4b32-9150-1e997b8746ee
+      eave: 8.4
+      total: 11.4
+    anchor:
+      lon: -92.75035865
+      lat: 44.03103606
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b081be3e043057c05610035dfb0346403ed4111b073057c0d9c00c7cfb034640738baf2c073057c00af5f411f8034640683f5244063057c010fae307f80346401541f740063057c051a1bab9f8034640629923d0053057c0d423b2b4f803464015b7c0d4053057c05d972bcdf703464045589e51043057c0bd9f64bcf7034640b081be3e043057c05610035dfb034640
+      bbox:
+      - -92.7504379
+      - 44.0309978
+      - -92.7502591
+      - 44.0311122
+    metadata:
+      nrhp:
+        ref: '82002943'
+        name: Leuthold, Jacob, Jr., House
+        resourceType: building
+        address: 108 2nd Ave., NW
+        city: Kasson
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.75048390699999
+        - 44.03105368000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002943.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002943.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002943
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: aa819f40-c281-4b32-9150-1e997b8746ee
+          version: 1
+          score: 36.2
+          distM: 3.8
+          areaM2: 162.3
+          height: null
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          evidence: &id014
+          - dist 3.8m
+          centroid: &id015
+          - -92.7503466
+          - 44.0310577
+        topCandidates:
+        - gers: aa819f40-c281-4b32-9150-1e997b8746ee
+          version: 1
+          score: 36.2
+          distM: 3.8
+          areaM2: 162.3
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 39c47311-1359-4b38-a190-0cc194a6c734
+          version: 1
+          score: 15.4
+          distM: 24.6
+          areaM2: 119.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.6m
+          centroid:
+          - -92.75019
+          - 44.0308538
+        - gers: 4d92b8f6-d98d-4531-bddf-9ea5cdbed5e7
+          version: 2
+          score: 7.4
+          distM: 32.6
+          areaM2: 156.1
+          height: 5.242061614990234
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7500081
+          - 44.0310806
+        - gers: d19feca3-1fc2-4210-8f55-92cc11431f24
+          version: 2
+          score: 4.0
+          distM: 36.0
+          areaM2: 185.9
+          height: 5.145646095275879
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7503737
+          - 44.0306755
+        - gers: df249697-04c9-4aba-b509-5c5ac6d90c8f
+          version: 2
+          score: 0.8
+          distM: 39.2
+          areaM2: 134.5
+          height: 4.834972858428955
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7510539
+          - 44.0311427
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 4.0
+        - 3.0
+        - 4.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: front gabled dormer with balustraded balcony and wraparound stone porch read weakly; roof/porch
+          proportions are heavy and simplified
+        judgeRounds: 1
+  8bd21f7d-b7fe-4f1a-87e5-ea08b303bef5:
+    gersId: 8bd21f7d-b7fe-4f1a-87e5-ea08b303bef5
+    nrhpRefs:
+    - '82002944'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture:
+    - gersId: 8bd21f7d-b7fe-4f1a-87e5-ea08b303bef5
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: 82002944/candidate.gltf
+    modelPath: models/minnesota/dodge/82002944/candidate.gltf
+    bytes: 206251
+    sha256: 24736b5adb8c815376b4849616029b72c60d176a38c51d5cc165c091d23c7454
+    web:
+    - ref: '82002944'
+      name: Carlson, Ole, House
+      city: Kasson
+      county: Dodge
+      address: Hwy. 15
+      lon: -92.697849
+      lat: 43.9542225
+      gers: 8bd21f7d-b7fe-4f1a-87e5-ea08b303bef5
+      eave: 7.0
+      total: 9.3
+    anchor:
+      lon: -92.697849
+      lat: 43.9542225
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000438cd7bcaa2c57c0ed832c0b26fa4540438cd7bcaa2c57c08f17d2e121fa4540aab9dc60a82c57c08f17d2e121fa4540aab9dc60a82c57c0ed832c0b26fa4540438cd7bcaa2c57c0ed832c0b26fa4540
+      bbox:
+      - -92.697921
+      - 43.954159
+      - -92.697777
+      - 43.954286
+    metadata:
+      nrhp:
+        ref: '82002944'
+        name: Carlson, Ole, House
+        resourceType: building
+        address: Hwy. 15
+        city: Kasson
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1982-04-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -92.69783411499998
+        - 43.95430546800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82002944.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82002944.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82002944
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8bd21f7d-b7fe-4f1a-87e5-ea08b303bef5
+          version: 4
+          score: 37.8
+          distM: 2.2
+          areaM2: 163.0
+          height: null
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 2.2m
+          centroid: &id018
+          - -92.697849
+          - 43.9542225
+        topCandidates:
+        - gers: 8bd21f7d-b7fe-4f1a-87e5-ea08b303bef5
+          version: 4
+          score: 37.8
+          distM: 2.2
+          areaM2: 163.0
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 166692ea-b7aa-472e-afa9-0acf00b4d4be
+          version: 4
+          score: 0.0
+          distM: 59.4
+          areaM2: 152.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.6970067
+          - 43.9542423
+        - gers: 15c13d38-dc1c-401f-b140-a14de7266fa5
+          version: 4
+          score: 0.0
+          distM: 40.8
+          areaM2: 43.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.6973035
+          - 43.9544195
+        - gers: a2c4544d-f6bc-4708-9674-e6d4f3de9f3b
+          version: 4
+          score: 0.0
+          distM: 51.7
+          areaM2: 329.0
+          height: 6.462869167327881
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.6970779
+          - 43.9544474
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: small one-story summer-kitchen addition is omitted and central gabled pavilion is under-scaled
+        judgeRounds: 1
+  unmatched-91001062:
+    gersId: null
+    nrhpRefs:
+    - '91001062'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Dodge
+    countySlug: dodge
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '91001062'
+      name: Mantorville and Red Wing Stage Road--Mantorville Section
+      city: Mantorville
+      county: Dodge
+      address: N side of 5th St., E of jct. with MN 57
+      lon: -92.75195672399997
+      lat: 44.067070983000065
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '91001062'
+        name: Mantorville and Red Wing Stage Road--Mantorville Section
+        resourceType: structure
+        address: N side of 5th St., E of jct. with MN 57
+        city: Mantorville
+        county: Dodge
+        state: MINNESOTA
+        certDate: 1991-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -92.75195672399997
+        - 44.067070983000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001062.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001062.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001062
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 774e0ca1-308b-49fe-bdf9-cd9b3f7f5551
+          version: 4
+          score: 0.2
+          distM: 39.8
+          areaM2: 389.9
+          height: 6.941641330718994
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.751863
+          - 44.0666215
+        - gers: 645e35b8-2966-40fe-918a-a720158dedcc
+          version: 4
+          score: 0.0
+          distM: 144.0
+          areaM2: 89.3
+          height: 6.3066325187683105
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7534605
+          - 44.066258
+        - gers: 9824f038-1e1c-4026-8807-8041f0c45885
+          version: 4
+          score: 0.0
+          distM: 65.0
+          areaM2: 116.7
+          height: 4.748323440551758
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7514085
+          - 44.0665515
+        - gers: e4c15c5f-d3c1-43b7-93d5-e4c4b2e7afea
+          version: 4
+          score: 0.0
+          distM: 130.3
+          areaM2: 116.2
+          height: 5.654667854309082
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -92.7535048
+          - 44.066576
+        - gers: 16a0f428-230b-40d2-98f9-be37166b3d91
+          version: 2
+          score: 0.0
+          distM: 122.5
+          areaM2: 80.4
+          height: null
+          name: Mantorville Brewery and Pop Factory
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -92.7535225
+          - 44.0668097
+      review: null

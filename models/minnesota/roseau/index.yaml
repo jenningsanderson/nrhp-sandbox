@@ -13,8 +13,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 4
+  held: 4
+  queued: 0
   unmatched: 0
   publishableRefs: 0
 models:
@@ -22,34 +22,46 @@ models:
     gersId: b1a1374a-9e60-49ad-a8ae-9af56a59c58d
     nrhpRefs:
     - 02000936
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 125.1m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 02000936
     county: Roseau
     countySlug: roseau
     alsoInCounties: []
     overture:
     - gersId: b1a1374a-9e60-49ad-a8ae-9af56a59c58d
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 02000936/candidate.gltf
+    modelPath: models/minnesota/roseau/02000936/candidate.gltf
+    bytes: 59828
+    sha256: af057efa261d94c6f0a6562c6c035c8b356e53af6e0475393b02de8468e27443
     web:
     - ref: 02000936
       name: Lodge Boleslav Jablonsky No. 219
       city: Poplar Grove
       county: Roseau
       address: 30033 110th St.
-      lon: -95.94949528699999
-      lat: 48.555690139000035
+      lon: -95.9494797
+      lat: 48.555642
       gers: b1a1374a-9e60-49ad-a8ae-9af56a59c58d
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.6
+      total: 6.8
+    anchor:
+      lon: -95.9494797
+      lat: 48.555642
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c0ca468cc3fc57c0483dfa15214748408364a659c5fc57c09c3b551921474840a1c26c5dc5fc57c063bf828f1c474840dd280d90c3fc57c0a480fe8c1c474840c0ca468cc3fc57c0483dfa1521474840
+      bbox:
+      - -95.9495462
+      - 48.5555588
+      - -95.9494353
+      - 48.5556976
     metadata:
       nrhp:
         ref: 02000936
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000936
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: b1a1374a-9e60-49ad-a8ae-9af56a59c58d
           version: 4
@@ -101,39 +113,66 @@ models:
           sources: *id001
           evidence: *id002
           centroid: *id003
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: signage and false-front trim thin; near pass
+        judgeRounds: 1
   72ddd75b-7d79-48e2-beda-8de05a06535e:
     gersId: 72ddd75b-7d79-48e2-beda-8de05a06535e
     nrhpRefs:
     - '100011014'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 110.0 dist 0.0m area 3233.6m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100011014'
     county: Roseau
     countySlug: roseau
     alsoInCounties: []
     overture:
     - gersId: 72ddd75b-7d79-48e2-beda-8de05a06535e
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: wrong-shape
+    modelFile: 100011014/candidate.gltf
+    modelPath: models/minnesota/roseau/100011014/candidate.gltf
+    bytes: 194649
+    sha256: 63ec6aea728f68eabe949c1ff928f3495a27b98ae0f8b1f038a3773505821a55
     web:
     - ref: '100011014'
       name: Roseau Memorial Arena
       city: Roseau
       county: Roseau
       address: 321 2nd Avenue NW
-      lon: -95.76455544999999
-      lat: 48.84900370500003
+      lon: -95.7641862
+      lat: 48.8491194
       gers: 72ddd75b-7d79-48e2-beda-8de05a06535e
-      eave: null
-      total: null
-    anchor: null
+      eave: 1.5
+      total: 10.7
+    anchor:
+      lon: -95.7641862
+      lat: 48.8491194
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000279ded76e2f057c0e770adf6b06c4840093f2773e2f057c0f711ae36b56c4840d8dc2cb9e5f057c0748fb63bb56c4840617b1cbce5f057c0514f7a3ab26c4840940c4ae2f6f057c057827b54b26c48405867c6ecf6f057c0febd6fd7a66c4840136ba79ce5f057c0ce0bc1bba66c4840ae2f6d93e5f057c064eeb5fbb06c4840279ded76e2f057c0e770adf6b06c4840
+      bbox:
+      - -95.7650711
+      - 48.8488383
+      - -95.7638214
+      - 48.8492808
     metadata:
       nrhp:
         ref: '100011014'
@@ -157,7 +196,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011014
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 72ddd75b-7d79-48e2-beda-8de05a06535e
           version: 1
@@ -240,39 +279,66 @@ models:
           centroid:
           - -95.7637768
           - 48.8475134
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 2.5
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: warming-house tab absorbs lobby/connectors; entrance/glass-block detail thin
+        judgeRounds: 1
   2b96050c-ed4d-418a-883c-2bdfd30242ac:
     gersId: 2b96050c-ed4d-418a-883c-2bdfd30242ac
     nrhpRefs:
     - '82003034'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 31.5 dist 8.5m area 487.4m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82003034'
     county: Roseau
     countySlug: roseau
     alsoInCounties: []
     overture:
     - gersId: 2b96050c-ed4d-418a-883c-2bdfd30242ac
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 82003034/candidate.gltf
+    modelPath: models/minnesota/roseau/82003034/candidate.gltf
+    bytes: 126460
+    sha256: 1fc17955a89746430132ec855cc91bfb39eeda41b6dec9576ee7cf9f4cf36bec
     web:
     - ref: '82003034'
       name: Canadian National Depot
       city: Warroad
       county: Roseau
       address: 121 Main Ave. N.E.
-      lon: -95.31849528899994
-      lat: 48.90636515500006
+      lon: -95.3182919
+      lat: 48.9064117
       gers: 2b96050c-ed4d-418a-883c-2bdfd30242ac
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.7
+      total: 9.0
+    anchor:
+      lon: -95.3182919
+      lat: 48.9064117
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000cf04d4e55ed457c0efe53e390a74484004f8b88061d457c00deb7c2e0974484011c64fe35ed457c07ecbf7e7fd734840ddd26a485cd457c0f58590f3fe734840cf04d4e55ed457c0efe53e390a744840
+      bbox:
+      - -95.3184511
+      - 48.9061861
+      - -95.3181325
+      - 48.906562
     metadata:
       nrhp:
         ref: '82003034'
@@ -296,7 +362,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003034
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 2b96050c-ed4d-418a-883c-2bdfd30242ac
           version: 1
@@ -377,39 +443,66 @@ models:
           centroid:
           - -95.3171115
           - 48.9058287
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        mean: 2.3
+        verdict: HELD
+        largestDiscrepancy: sprawling hip roof planes confused; platform canopy/brackets weak
+        judgeRounds: 1
   db48ac7e-b2bf-4857-9645-399b27e726a8:
     gersId: db48ac7e-b2bf-4857-9645-399b27e726a8
     nrhpRefs:
     - '85001763'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 451.8m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.5, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001763'
     county: Roseau
     countySlug: roseau
     alsoInCounties: []
     overture:
     - gersId: db48ac7e-b2bf-4857-9645-399b27e726a8
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 85001763/candidate.gltf
+    modelPath: models/minnesota/roseau/85001763/candidate.gltf
+    bytes: 145523
+    sha256: 134958f590ced6d7df173eba75f2f4f6a738dd1604fcf2ebcef50be3654339bb
     web:
     - ref: '85001763'
       name: Roseau County Courthouse
       city: Roseau
       county: Roseau
       address: 216 Center St., W.
-      lon: -95.76556526799999
-      lat: 48.84593468400004
+      lon: -95.7655709
+      lat: 48.8459552
       gers: db48ac7e-b2bf-4857-9645-399b27e726a8
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 9.8
+    anchor:
+      lon: -95.7655709
+      lat: 48.8459552
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000bef3305901f157c087e123624a6c48409474835701f157c0c5c9fd0e456c484079fdeec2fbf057c018c85812456c48406ddc07c5fbf057c0dadf7e654a6c4840bef3305901f157c087e123624a6c4840
+      bbox:
+      - -95.7657073
+      - 48.8458575
+      - -95.7653663
+      - 48.8460204
     metadata:
       nrhp:
         ref: '85001763'
@@ -433,7 +526,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001763
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: db48ac7e-b2bf-4857-9645-399b27e726a8
           version: 2
@@ -514,4 +607,19 @@ models:
           centroid:
           - -95.7666343
           - 48.8445268
-      review: null
+      review:
+        sculptorAgent: mn5 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.0
+        - 1.5
+        - 3.5
+        mean: 2.5
+        verdict: HELD
+        largestDiscrepancy: dark brick rendered beige; entrance/signage weak
+        judgeRounds: 1

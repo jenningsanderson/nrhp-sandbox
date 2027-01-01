@@ -13,43 +13,55 @@ boundsEnvelopePlus1km:
 counts:
   entries: 3
   finished: 0
-  held: 0
-  queued: 2
+  held: 2
+  queued: 0
   unmatched: 1
   publishableRefs: 0
 models:
-  82278e58-b615-434b-be69-d5ef1b03fd80:
-    gersId: 82278e58-b615-434b-be69-d5ef1b03fd80
+  260777f8-e84a-4945-a1c4-d5e29566e647:
+    gersId: 260777f8-e84a-4945-a1c4-d5e29566e647
     nrhpRefs:
     - 02000938
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 39.1 dist 0.9m area 252.5m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 02000938
     county: Marshall
     countySlug: marshall
     alsoInCounties: []
     overture:
-    - gersId: 82278e58-b615-434b-be69-d5ef1b03fd80
-      version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    - gersId: 260777f8-e84a-4945-a1c4-d5e29566e647
+      version: 3
+    footprintProblem: none
+    modelFile: 02000938/candidate.gltf
+    modelPath: models/minnesota/marshall/02000938/candidate.gltf
+    bytes: 192186
+    sha256: bda7eb54997da88a98e8e85ff7899838acb910e9693d974791cc00a24e5ab815
     web:
     - ref: 02000938
       name: Taralseth, K.J., Company
       city: Warren
       county: Marshall
       address: 427 N. Main St.
-      lon: -96.77318434199998
-      lat: 48.19633828800005
-      gers: 82278e58-b615-434b-be69-d5ef1b03fd80
-      eave: null
-      total: null
-    anchor: null
+      lon: -96.77343795
+      lat: 48.1963862
+      gers: 260777f8-e84a-4945-a1c4-d5e29566e647
+      eave: 8.4
+      total: 9.8
+    anchor:
+      lon: -96.77343795
+      lat: 48.1963862
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000002d38cd4c7a3158c0475f9c532419484037ddb2437c3158c079d047742a194840bc8800f1843158c0288870822519484082035aba823158c097fa1e9a1e1948405f1ca6c7803158c0aeac7eb61f194840595cd207813158c00dc9247e201948402d38cd4c7a3158c0475f9c5324194840
+      bbox:
+      - -96.7737391
+      - 48.1962464
+      - -96.7730896
+      - 48.1966081
     metadata:
       nrhp:
         ref: 02000938
@@ -73,22 +85,23 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000938
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
-          gers: 82278e58-b615-434b-be69-d5ef1b03fd80
-          version: 2
-          score: 39.1
-          distM: 0.9
-          areaM2: 252.5
-          height: null
-          name: null
+          gers: 260777f8-e84a-4945-a1c4-d5e29566e647
+          version: 3
+          score: 34.3
+          distM: 5.7
+          areaM2: 996.9
+          height: 6.585410118103027
+          name: Rokke, Aandal, & Associates, PLLC
           sources: &id001
           - OpenStreetMap
+          - Microsoft ML Buildings
           evidence: &id002
-          - dist 0.9m
+          - dist 5.7m
           centroid: &id003
-          - -96.7732337
-          - 48.1962751
+          - -96.7734182
+          - 48.1964346
         topCandidates:
         - gers: 82278e58-b615-434b-be69-d5ef1b03fd80
           version: 2
@@ -97,9 +110,13 @@ models:
           areaM2: 252.5
           height: null
           name: null
-          sources: *id001
-          evidence: *id002
-          centroid: *id003
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 0.9m
+          centroid:
+          - -96.7732337
+          - 48.1962751
         - gers: 260777f8-e84a-4945-a1c4-d5e29566e647
           version: 3
           score: 34.3
@@ -107,14 +124,9 @@ models:
           areaM2: 996.9
           height: 6.585410118103027
           name: Rokke, Aandal, & Associates, PLLC
-          sources:
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence:
-          - dist 5.7m
-          centroid:
-          - -96.7734182
-          - 48.1964346
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
         - gers: 65cff19e-6ed9-4e00-bbf8-a8404e1e2620
           version: 1
           score: 5.2
@@ -155,39 +167,67 @@ models:
           centroid:
           - -96.7749333
           - 48.1945724
-      review: null
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 1.5
+        - 1.5
+        - 2.0
+        - 3.5
+        mean: 2.2
+        verdict: HELD
+        largestDiscrepancy: storefront glazing and 2nd-floor bay rhythm almost absent on 140ft facade
+        judgeRounds: 1
   5e090fb2-026f-45a2-8e19-190105452f10:
     gersId: 5e090fb2-026f-45a2-8e19-190105452f10
     nrhpRefs:
     - '73000983'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 20.5 dist 19.5m area 143.1m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest score 20.5'
+    heldRefs:
+    - '73000983'
     county: Marshall
     countySlug: marshall
     alsoInCounties: []
     overture:
     - gersId: 5e090fb2-026f-45a2-8e19-190105452f10
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 73000983/candidate.gltf
+    modelPath: models/minnesota/marshall/73000983/candidate.gltf
+    bytes: 55205
+    sha256: bbf51f8483935c0409c9904682e5b9e829171f5a8b87620c2dcb512cf643fb0a
     web:
     - ref: '73000983'
       name: Larson Mill
       city: Argyle
       county: Marshall
       address: CR 39 in Old Mill State Park
-      lon: -96.57107629699999
-      lat: 48.36180415500007
+      lon: -96.57140447
+      lat: 48.36192757
       gers: 5e090fb2-026f-45a2-8e19-190105452f10
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.6
+      total: 7.4
+    anchor:
+      lon: -96.57140447
+      lat: 48.36192757
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000e62730f88f2458c03b110e07532e484020dbe852922458c02dfbbf34562e4840defc2bd0932458c040b4a041542e4840d9e90775912458c0e289c514512e4840e62730f88f2458c03b110e07532e4840
+      bbox:
+      - -96.5715218
+      - 48.3618494
+      - -96.5712872
+      - 48.3620058
     metadata:
       nrhp:
         ref: '73000983'
@@ -211,7 +251,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/73000983
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: 'see README match decision; identity_held: assumptive nearest score 20.5'
         chosen:
           gers: 5e090fb2-026f-45a2-8e19-190105452f10
           version: 2
@@ -265,7 +305,22 @@ models:
           centroid:
           - -96.5708935
           - 48.362634
-      review: null
+      review:
+        sculptorAgent: mn2 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 2.5
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: footprint wider than documented mill rooms; assumptive match
+        judgeRounds: 1
   unmatched-89001667:
     gersId: null
     nrhpRefs:

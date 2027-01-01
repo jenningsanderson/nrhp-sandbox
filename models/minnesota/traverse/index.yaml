@@ -1,0 +1,590 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Traverse
+countySlug: traverse
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.841963
+- 45.582498
+- -96.480155
+- 46.010355
+counts:
+  entries: 5
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 3
+  publishableRefs: 0
+models:
+  e34730b1-e788-4b93-995a-522bb1ce9b86:
+    gersId: e34730b1-e788-4b93-995a-522bb1ce9b86
+    nrhpRefs:
+    - '11000470'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 21m score19, ML footprint undersize vs documented plan'
+    heldRefs:
+    - '11000470'
+    county: Traverse
+    countySlug: traverse
+    alsoInCounties: []
+    overture:
+    - gersId: e34730b1-e788-4b93-995a-522bb1ce9b86
+      version: 4
+    footprintProblem: too-small
+    modelFile: 11000470/candidate.gltf
+    modelPath: models/minnesota/traverse/11000470/candidate.gltf
+    bytes: 66924
+    sha256: e14d6487c86c77ac9491a2a3e572b255c4b22d3b887a4661fb8289b14d1f6fc2
+    web:
+    - ref: '11000470'
+      name: District No. 44 School
+      city: Campbell
+      county: Traverse
+      address: US 75 (Taylor Township)
+      lon: -96.493144425
+      lat: 46.00059055
+      gers: e34730b1-e788-4b93-995a-522bb1ce9b86
+      eave: 3.3
+      total: 5.1
+    anchor:
+      lon: -96.493144425
+      lat: 46.00059055
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000da345b1e901f58c084526ae514004740b0ccb62e901f58c03e986fd81100474040451f3d8f1f58c0449d5ece110047409f4d582c8f1f58c08a5759db14004740da345b1e901f58c084526ae514004740
+      bbox:
+      - -96.4931752
+      - 46.0005434
+      - -96.4931136
+      - 46.0006377
+    metadata:
+      nrhp:
+        ref: '11000470'
+        name: District No. 44 School
+        resourceType: building
+        address: US 75 (Taylor Township)
+        city: Campbell
+        county: Traverse
+        state: MINNESOTA
+        certDate: 2011-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.49315472599994
+        - 46.00035547600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000470.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000470.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000470
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 21m score19, ML footprint undersize vs documented
+          plan'
+        chosen:
+          gers: e34730b1-e788-4b93-995a-522bb1ce9b86
+          version: 4
+          score: 19.0
+          distM: 21.0
+          areaM2: 46.3
+          height: 3.6959030628204346
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 21.0m
+          centroid: &id003
+          - -96.4931444
+          - 46.0005906
+        topCandidates:
+        - gers: e34730b1-e788-4b93-995a-522bb1ce9b86
+          version: 4
+          score: 19.0
+          distM: 21.0
+          areaM2: 46.3
+          height: 3.6959030628204346
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: e904ddf4-8a58-4839-a254-6fdb8e36f0b8
+          version: 4
+          score: 0.0
+          distM: 162.4
+          areaM2: 36.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.492043
+          - 45.9990775
+      review:
+        sculptorAgent: 42d69ae4-152a-4e58-8afd-6b0e4bb81f3a
+        judgeAgent: 2ddef9a0-1e29-43ad-919e-21cee6742eeb
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Footprint/identity — the assumptive nearest ML footprint (score 19.0, 21.0 m from the NRHP point)
+          is 10.3x4.46 m / 46.3 m2 against the documented three-part plan of about 40x18 ft (12.2x5.5 m, roughly 59 m2), so
+          the whole model is scaled about 20% undersize in plan and the match itself remains unverified.
+        judgeRounds: 1
+  unmatched-85001762:
+    gersId: null
+    nrhpRefs:
+    - '85001762'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building unmatched: nearest candidate 67.2m score0, no defensible footprint'
+    heldRefs: []
+    county: Traverse
+    countySlug: traverse
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85001762'
+      name: Browns Valley Carnegie Public Library
+      city: Browns Valley
+      county: Traverse
+      address: Broadway Ave. and 2nd St.
+      lon: -96.82896347799999
+      lat: 45.64890981500008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85001762'
+        name: Browns Valley Carnegie Public Library
+        resourceType: building
+        address: Broadway Ave. and 2nd St.
+        city: Browns Valley
+        county: Traverse
+        state: MINNESOTA
+        certDate: 1985-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.82896347799999
+        - 45.64890981500008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001762.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001762.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001762
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 811ab8bf-759e-4216-8c17-4f8bcbf257a8
+          version: 4
+          score: 0.0
+          distM: 193.7
+          areaM2: 195.9
+          height: 3.531029224395752
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.8305702
+          - 45.6474769
+        - gers: 9ab27c3a-5c76-4690-b9f6-76c9398f222d
+          version: 4
+          score: 0.0
+          distM: 154.1
+          areaM2: 171.0
+          height: 5.475266456604004
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.8302471
+          - 45.6477662
+        - gers: abab5a8b-9250-4887-9342-cec4a8b37ac9
+          version: 4
+          score: 0.0
+          distM: 122.1
+          areaM2: 453.6
+          height: 3.7271647453308105
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.8298596
+          - 45.6477989
+        - gers: 3834a018-2c8c-45a1-b6f3-a2cf1b942c2a
+          version: 4
+          score: 0.0
+          distM: 93.0
+          areaM2: 58.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.8293881
+          - 45.6480715
+        - gers: a95f2b56-3d8d-4790-a265-dc53355345ad
+          version: 4
+          score: 0.0
+          distM: 67.2
+          areaM2: 78.6
+          height: 2.5055384635925293
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.8291899
+          - 45.6482727
+      review: null
+  unmatched-85001774:
+    gersId: null
+    nrhpRefs:
+    - '85001774'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Traverse
+    countySlug: traverse
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '85001774'
+      name: Larson's Hunters Resort
+      city: Wheaton
+      county: Traverse
+      address: Co. Hwy. 76
+      lon: -96.57185775599999
+      lat: 45.82483133800008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '85001774'
+        name: Larson's Hunters Resort
+        resourceType: district
+        address: Co. Hwy. 76
+        city: Wheaton
+        county: Traverse
+        state: MINNESOTA
+        certDate: 1985-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -96.57185775599999
+        - 45.82483133800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001774.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001774.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001774
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 7cfab88f-8aad-4996-a0f7-27b5f021ff3a
+          version: 4
+          score: 0.0
+          distM: 124.0
+          areaM2: 107.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5732615
+          - 45.8241795
+        - gers: 16777560-ed33-4eaf-b04f-9e29ff77833a
+          version: 4
+          score: 0.0
+          distM: 46.1
+          areaM2: 43.4
+          height: 3.1847643852233887
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5723539
+          - 45.8245344
+        - gers: 7009850a-79c9-4382-88b0-d28195e73387
+          version: 4
+          score: 0.0
+          distM: 40.6
+          areaM2: 185.6
+          height: 5.4823408126831055
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.5724603
+          - 45.8248272
+      review: null
+  10d944f8-62c4-4457-bb6d-27e5456c2601:
+    gersId: 10d944f8-62c4-4457-bb6d-27e5456c2601
+    nrhpRefs:
+    - '85001818'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001818'
+    county: Traverse
+    countySlug: traverse
+    alsoInCounties: []
+    overture:
+    - gersId: 10d944f8-62c4-4457-bb6d-27e5456c2601
+      version: 1
+    footprintProblem: none
+    modelFile: 85001818/candidate.gltf
+    modelPath: models/minnesota/traverse/85001818/candidate.gltf
+    bytes: 236598
+    sha256: 3730d46e488fba7ecdec8df313b2717f07e8b22fd14a9bcbd01d0eac2b5c9f01
+    web:
+    - ref: '85001818'
+      name: Chicago, Milwaukee, and St. Paul Depot
+      city: Wheaton
+      county: Traverse
+      address: Broadway Ave. and Front St.
+      lon: -96.500197275
+      lat: 45.804683125
+      gers: 10d944f8-62c4-4457-bb6d-27e5456c2601
+      eave: 3.6
+      total: 7.4
+    anchor:
+      lon: -96.500197275
+      lat: 45.804683125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000fa28232e002058c04fc35cf7fbe64640cedf8442042058c01b49827005e7464050fd8348062058c01c21a8bf03e7464046a68d34022058c0bbdbab45fae64640fa28232e002058c04fc35cf7fbe64640
+      bbox:
+      - -96.5003835
+      - 45.8045127
+      - -96.500011
+      - 45.8048535
+    metadata:
+      nrhp:
+        ref: '85001818'
+        name: Chicago, Milwaukee, and St. Paul Depot
+        resourceType: building
+        address: Broadway Ave. and Front St.
+        city: Wheaton
+        county: Traverse
+        state: MINNESOTA
+        certDate: 1985-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.50014627699994
+        - 45.80474221900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85001818.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/85001818.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001818
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 10d944f8-62c4-4457-bb6d-27e5456c2601
+          version: 1
+          score: 38.8
+          distM: 1.2
+          areaM2: 420.2
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - dist 1.2m
+          centroid: &id006
+          - -96.5001973
+          - 45.8046831
+        topCandidates:
+        - gers: 10d944f8-62c4-4457-bb6d-27e5456c2601
+          version: 1
+          score: 38.8
+          distM: 1.2
+          areaM2: 420.2
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 263e2e1a-29a3-4079-bec8-3d559d0907af
+          version: 4
+          score: 23.9
+          distM: 16.1
+          areaM2: 760.4
+          height: 3.4538192749023438
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.1m
+          centroid:
+          - -96.5005449
+          - 45.8050521
+        - gers: 98ad129d-4976-462e-bdf6-8fcc7ac2ad66
+          version: 4
+          score: 17.2
+          distM: 22.8
+          areaM2: 95.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.8m
+          centroid:
+          - -96.5002193
+          - 45.8050023
+        - gers: 7227c3c1-ea7e-4c0b-9fb9-8f456e6e065d
+          version: 1
+          score: 0.0
+          distM: 183.9
+          areaM2: 175.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.5012315
+          - 45.8031758
+        - gers: 18f2af4d-8242-46e3-886a-687828ab0623
+          version: 1
+          score: 0.0
+          distM: 174.9
+          areaM2: 91.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.5009042
+          - 45.8031941
+      review:
+        sculptorAgent: 42d69ae4-152a-4e58-8afd-6b0e4bb81f3a
+        judgeAgent: 2ddef9a0-1e29-43ad-919e-21cee6742eeb
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 2.5
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: The photos' solid dark wainscot, rising about a third of the wall height on every elevation, is
+          missing — the model has only two thin dark pinstripe bands (0–0.32 m and 1.12–1.24 m) with cream wall between, so
+          the depot's strongest colour division does not read at all.
+        judgeRounds: 1
+  unmatched-86001672:
+    gersId: null
+    nrhpRefs:
+    - '86001672'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'building unmatched: zero candidates; log building moved, nomination cached'
+    heldRefs: []
+    county: Traverse
+    countySlug: traverse
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001672'
+      name: Fort Wadsworth Agency and Scout Headquarters Building
+      city: Browns Valley
+      county: Traverse
+      address: Broadway and Dakota Aves.
+      lon: -96.68805812899996
+      lat: 45.592497638000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001672'
+        name: Fort Wadsworth Agency and Scout Headquarters Building
+        resourceType: building
+        address: Broadway and Dakota Aves.
+        city: Browns Valley
+        county: Traverse
+        state: MINNESOTA
+        certDate: 1986-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.68805812899996
+        - 45.592497638000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001672.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001672.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001672
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

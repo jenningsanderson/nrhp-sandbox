@@ -13,8 +13,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 4
+  held: 4
+  queued: 0
   unmatched: 0
   publishableRefs: 0
 models:
@@ -22,34 +22,46 @@ models:
     gersId: 41011045-376f-400a-af42-263c284fa60d
     nrhpRefs:
     - '100000565'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 424.4m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100000565'
     county: Hubbard
     countySlug: hubbard
     alsoInCounties: []
     overture:
     - gersId: 41011045-376f-400a-af42-263c284fa60d
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 100000565/candidate.gltf
+    modelPath: models/minnesota/hubbard/100000565/candidate.gltf
+    bytes: 155087
+    sha256: bfa91adac9f8b81de8c968dafc7d3c912b3c6d809ba6cdeab173ff04c90c2ca5
     web:
     - ref: '100000565'
       name: Consolidated School District No. 22
       city: Helga Township
       county: Hubbard
       address: 25895 Cty. Rd. 9
-      lon: -94.82263332099996
-      lat: 47.36644702900003
+      lon: -94.82258329999999
+      lat: 47.36642235
       gers: 41011045-376f-400a-af42-263c284fa60d
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.2
+    anchor:
+      lon: -94.82258329999999
+      lat: 47.36642235
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000fade9513a3b457c0446b459be3ae474029047289a3b457c0f9a067b3eaae474033ff4355a7b457c0be5aa43feaae474004da67dfa6b457c009258227e3ae4740fade9513a3b457c0446b459be3ae4740
+      bbox:
+      - -94.8227132
+      - 47.3663072
+      - -94.8224534
+      - 47.3665375
     metadata:
       nrhp:
         ref: '100000565'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100000565
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 41011045-376f-400a-af42-263c284fa60d
           version: 2
@@ -155,39 +167,67 @@ models:
           centroid:
           - -94.8218713
           - 47.3660554
-      review: null
+      review:
+        sculptorAgent: mn4 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.0
+        - 3.0
+        - 2.5
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: text-only evidence; entrance vestibule/sign and window banks weak, footprint larger than 70x50ft
+        judgeRounds: 1
   9b6f2422-3bd3-4888-aba8-db2b845a8697:
     gersId: 9b6f2422-3bd3-4888-aba8-db2b845a8697
     nrhpRefs:
     - '79001250'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 36.9 dist 3.1m area 100.8m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: 'below judge pass bar (mean 2.1, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive match among similar cabins'
+    heldRefs:
+    - '79001250'
     county: Hubbard
     countySlug: hubbard
     alsoInCounties: []
     overture:
     - gersId: 9b6f2422-3bd3-4888-aba8-db2b845a8697
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 79001250/candidate.gltf
+    modelPath: models/minnesota/hubbard/79001250/candidate.gltf
+    bytes: 90225
+    sha256: 246fd58402592a018074badf7c7315a29a9c3c20511d083e9957d6f998381303
     web:
     - ref: '79001250'
       name: Moser, Louis J., House
       city: Nevis
       county: Hubbard
       address: Off CR 90
-      lon: -94.90099863399996
-      lat: 47.06854111000007
+      lon: -94.90099649999999
+      lat: 47.0686075
       gers: 9b6f2422-3bd3-4888-aba8-db2b845a8697
-      eave: null
-      total: null
-    anchor: null
+      eave: 2.7
+      total: 4.3
+    anchor:
+      lon: -94.90099649999999
+      lat: 47.0686075
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a8514832abb957c07c4276dec688474015562aa8a8b957c07c4276dec688474015562aa8a8b957c028806264c9884740a8514832abb957c028806264c9884740a8514832abb957c07c4276dec6884740
+      bbox:
+      - -94.901074
+      - 47.068569
+      - -94.900919
+      - 47.068646
     metadata:
       nrhp:
         ref: '79001250'
@@ -211,7 +251,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001250
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: 'see README match decision; identity_held: assumptive match among similar cabins'
         chosen:
           gers: 9b6f2422-3bd3-4888-aba8-db2b845a8697
           version: 4
@@ -292,39 +332,66 @@ models:
           centroid:
           - -94.9019127
           - 47.0682266
-      review: null
+      review:
+        sculptorAgent: mn4 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.0
+        - 2.0
+        mean: 2.1
+        verdict: HELD
+        largestDiscrepancy: floating window artifact and dark log walls rendered beige; assumptive match among cabins
+        judgeRounds: 1
   24624ea7-d0e7-4a5f-8e7f-de3a8ab12b4d:
     gersId: 24624ea7-d0e7-4a5f-8e7f-de3a8ab12b4d
     nrhpRefs:
     - '84001475'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 106.7 dist 0.0m area 436.5m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84001475'
     county: Hubbard
     countySlug: hubbard
     alsoInCounties: []
     overture:
     - gersId: 24624ea7-d0e7-4a5f-8e7f-de3a8ab12b4d
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 84001475/candidate.gltf
+    modelPath: models/minnesota/hubbard/84001475/candidate.gltf
+    bytes: 282737
+    sha256: 2cf7a465abfb9f1f2def2d63d39ff87bf090b7606162d04ae1f64486a2489d1d
     web:
     - ref: '84001475'
       name: Hubbard County Courthouse
       city: Park Rapids
       county: Hubbard
       address: 3rd and Court Sts.
-      lon: -95.06385876699994
-      lat: 46.91993571300003
+      lon: -95.063800075
+      lat: 46.9199961
       gers: 24624ea7-d0e7-4a5f-8e7f-de3a8ab12b4d
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.3
+      total: 10.4
+    anchor:
+      lon: -95.063800075
+      lat: 46.9199961
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000001a18795913c457c07bff7ae0be754740cc35165e13c457c000b10001c6754740bf05234017c457c018f3cefcc5754740d647f13b17c457c0924149dcbe7547401a18795913c457c07bff7ae0be754740
+      bbox:
+      - -95.0639191
+      - 46.9198871
+      - -95.063681
+      - 46.9201051
     metadata:
       nrhp:
         ref: '84001475'
@@ -348,7 +415,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84001475
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 24624ea7-d0e7-4a5f-8e7f-de3a8ab12b4d
           version: 2
@@ -434,39 +501,67 @@ models:
           centroid:
           - -95.0648867
           - 46.9184558
-      review: null
+      review:
+        sculptorAgent: mn4 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 2.5
+        - 2.0
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: brick/stone base rendered beige; pediment/entry weak
+        judgeRounds: 1
   8c696b2f-6e4a-4f43-9d36-1b0a1861f314:
     gersId: 8c696b2f-6e4a-4f43-9d36-1b0a1861f314
     nrhpRefs:
     - '88002053'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 38.7 dist 1.3m area 231.1m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: 'below judge pass bar (mean 2.0, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      merged-row footprint'
+    heldRefs:
+    - '88002053'
     county: Hubbard
     countySlug: hubbard
     alsoInCounties: []
     overture:
     - gersId: 8c696b2f-6e4a-4f43-9d36-1b0a1861f314
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 88002053/candidate.gltf
+    modelPath: models/minnesota/hubbard/88002053/candidate.gltf
+    bytes: 74095
+    sha256: eb457af0c41dd55c5e8927d491fd80b2436fd58a18bcf14b234d14bc3fe28889
     web:
     - ref: '88002053'
       name: Park Rapids Jail
       city: Park Rapids
       county: Hubbard
       address: 205 W. Second St.
-      lon: -95.06035973699994
-      lat: 46.92116864400003
+      lon: -95.0604397
+      lat: 46.921216825
       gers: 8c696b2f-6e4a-4f43-9d36-1b0a1861f314
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.3
+      total: 6.9
+    anchor:
+      lon: -95.0604397
+      lat: 46.921216825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000131a7739dbc357c0835c983be97547403c99243bdbc357c0e7a507aaeb75474093567c43e1c357c0162aa4a1eb75474069d7ce41e1c357c047a00b34e9754740131a7739dbc357c0835c983be9754740
+      bbox:
+      - -95.060624
+      - 46.9211793
+      - -95.0602554
+      - 46.9212544
     metadata:
       nrhp:
         ref: '88002053'
@@ -490,7 +585,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002053
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: 'see README match decision; identity_held: merged-row footprint'
         chosen:
           gers: 8c696b2f-6e4a-4f43-9d36-1b0a1861f314
           version: 1
@@ -573,4 +668,19 @@ models:
           centroid:
           - -95.0612704
           - 46.9218517
-      review: null
+      review:
+        sculptorAgent: mn4 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 1.5
+        - 2.0
+        - 2.0
+        mean: 2.0
+        verdict: HELD
+        largestDiscrepancy: merged commercial-row footprint; jail gable/sign and barred openings weak
+        judgeRounds: 1

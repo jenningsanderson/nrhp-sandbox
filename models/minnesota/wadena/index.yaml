@@ -13,8 +13,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 4
   finished: 0
-  held: 0
-  queued: 3
+  held: 3
+  queued: 0
   unmatched: 1
   publishableRefs: 0
 models:
@@ -22,34 +22,46 @@ models:
     gersId: 614aafbe-a1b4-4867-99f4-13622c9b00fc
     nrhpRefs:
     - '88003010'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 562.0m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88003010'
     county: Wadena
     countySlug: wadena
     alsoInCounties: []
     overture:
     - gersId: 614aafbe-a1b4-4867-99f4-13622c9b00fc
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 88003010/candidate.gltf
+    modelPath: models/minnesota/wadena/88003010/candidate.gltf
+    bytes: 255841
+    sha256: 7baffad29d66ec9d8393e8818fe826ec3a328f206e24034f90985d1235d5538b
     web:
     - ref: '88003010'
       name: Commercial Hotel
       city: Wadena
       county: Wadena
       address: Jefferson St. South
-      lon: -95.13781258799997
-      lat: 46.43943806000004
+      lon: -95.13786342
+      lat: 46.43938338
       gers: 614aafbe-a1b4-4867-99f4-13622c9b00fc
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 12.6
+    anchor:
+      lon: -95.13786342
+      lat: 46.43938338
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000004208c897d0c857c0d5c3e1163d3847407dd8c177d1c857c0ecbdf8a23d3847406cb587bdd0c857c05ce333d93f384740b7e402e1d4c857c01459106f42384740aa5e23eed6c857c070743a353c38474059ff42ead1c857c00c457012393847404208c897d0c857c0d5c3e1163d384740
+      bbox:
+      - -95.1381183
+      - 46.4392417
+      - -95.1377315
+      - 46.4395274
     metadata:
       nrhp:
         ref: '88003010'
@@ -73,7 +85,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003010
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 614aafbe-a1b4-4867-99f4-13622c9b00fc
           version: 4
@@ -156,39 +168,66 @@ models:
           centroid:
           - -95.1382186
           - 46.4400309
-      review: null
+      review:
+        sculptorAgent: mn6 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 2.0
+        - 2.0
+        - 3.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: HOTEL signage, balcony/fire escape and brick corbelled parapet absent
+        judgeRounds: 1
   0f77cbaf-a160-4f0b-a213-0ddb36047630:
     gersId: 0f77cbaf-a160-4f0b-a213-0ddb36047630
     nrhpRefs:
     - '88003012'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 34.9 dist 5.1m area 390.0m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88003012'
     county: Wadena
     countySlug: wadena
     alsoInCounties: []
     overture:
     - gersId: 0f77cbaf-a160-4f0b-a213-0ddb36047630
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 88003012/candidate.gltf
+    modelPath: models/minnesota/wadena/88003012/candidate.gltf
+    bytes: 110820
+    sha256: c89077df6d819ac23cba70293f9d276425ac3626876f4ea93b6ca534d7eddfc2
     web:
     - ref: '88003012'
       name: Northern Pacific Passenger Depot
       city: Wadena
       county: Wadena
       address: Off 1st St. Southwest
-      lon: -95.13818183699999
-      lat: 46.44222113500007
+      lon: -95.13804204
+      lat: 46.44207482
       gers: 0f77cbaf-a160-4f0b-a213-0ddb36047630
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.8
+      total: 7.4
+    anchor:
+      lon: -95.13804204
+      lat: 46.44207482
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000af2fc84cd8c857c00b838d4699384740f637b23cd9c857c0d18ab9b596384740b57c6eb2d7c857c0489341a495384740925ed4eed7c857c0c02500ff94384740b7121505d5c857c008686cf992384740b7b6f0bcd4c857c0a9458ebe93384740b88e160cd3c857c0855b3e92923847409a05da1dd2c857c043d6091e953847406a7b05b3d3c857c09b49e53796384740a0d67e7cd3c857c0187f36cd96384740862c1c52d6c857c0ed8387c498384740152c1f93d6c857c0419c871398384740af2fc84cd8c857c00b838d4699384740
+      bbox:
+      - -95.1382591
+      - 46.441973
+      - -95.1378245
+      - 46.4421776
     metadata:
       nrhp:
         ref: '88003012'
@@ -212,7 +251,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003012
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 0f77cbaf-a160-4f0b-a213-0ddb36047630
           version: 1
@@ -293,7 +332,22 @@ models:
           centroid:
           - -95.1369593
           - 46.4405432
-      review: null
+      review:
+        sculptorAgent: mn6 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 2.5
+        - 3.0
+        - 2.5
+        - 3.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: openings sparse and brick beige; otherwise strong roof
+        judgeRounds: 1
   unmatched-88003227:
     gersId: null
     nrhpRefs:
@@ -423,34 +477,46 @@ models:
     gersId: d9763b11-7429-4c4e-b001-d5e1dc757318
     nrhpRefs:
     - '88003228'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched candidate score 90.0 dist 0.0m area 1096.3m2; sculpt in progress this run
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '88003228'
     county: Wadena
     countySlug: wadena
     alsoInCounties: []
     overture:
     - gersId: d9763b11-7429-4c4e-b001-d5e1dc757318
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 88003228/candidate.gltf
+    modelPath: models/minnesota/wadena/88003228/candidate.gltf
+    bytes: 166821
+    sha256: c1132d35efac6f430d1a9c5e3d3493be99d06f3785a7985103b5f9d1f4f29424
     web:
     - ref: '88003228'
       name: Wadena Fire and City Hall
       city: Wadena
       county: Wadena
       address: 10 SE Bryant Ave.
-      lon: -95.13653279199997
-      lat: 46.44000198100008
+      lon: -95.13652688
+      lat: 46.44019098
       gers: d9763b11-7429-4c4e-b001-d5e1dc757318
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 14.2
+    anchor:
+      lon: -95.13652688
+      lat: 46.44019098
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000014d2753cc1c857c0c4f4184053384740eda98bcabcc857c0a1e2ee62503847403c11c479b8c857c0004a8d1a5d3847402e9919ecbcc857c0b71b8ef85f38474014d2753cc1c857c0c4f4184053384740
+      bbox:
+      - -95.1367942
+      - 46.4399532
+      - -95.1362595
+      - 46.4404288
     metadata:
       nrhp:
         ref: '88003228'
@@ -474,7 +540,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003228
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d9763b11-7429-4c4e-b001-d5e1dc757318
           version: 2
@@ -558,4 +624,19 @@ models:
           centroid:
           - -95.1382385
           - 46.4387742
-      review: null
+      review:
+        sculptorAgent: mn6 sculptor tranche (2026-12-31 earlier run; agent id not recorded)
+        judgeAgent: 2e002fcd-8d9c-4aed-bac0-857bf55df454 (coordinator, did not sculpt; spawn unavailable)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.0
+        - 2.0
+        - 2.0
+        - 3.0
+        mean: 2.3
+        verdict: HELD
+        largestDiscrepancy: arched apparatus door and corner tower scale weak; rear mass generic
+        judgeRounds: 1

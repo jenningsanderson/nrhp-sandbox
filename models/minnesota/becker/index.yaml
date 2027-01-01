@@ -1,0 +1,949 @@
+schema: nrhp-county-index/v1
+state: minnesota
+county: Becker
+countySlug: becker
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=MINNESOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -95.86057
+- 46.794272
+- -95.819538
+- 46.829815
+counts:
+  entries: 7
+  finished: 1
+  held: 4
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  bad8e896-1d66-4980-a912-3f1765e28c35:
+    gersId: bad8e896-1d66-4980-a912-3f1765e28c35
+    nrhpRefs:
+    - 01000748
+    - '99000774'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      duplicate merged Block 6 GERS shared with Graystone'
+    heldRefs:
+    - 01000748
+    - '99000774'
+    county: Becker
+    countySlug: becker
+    alsoInCounties: []
+    overture:
+    - gersId: bad8e896-1d66-4980-a912-3f1765e28c35
+      version: 3
+    footprintProblem: one-of-several
+    modelFile: 01000748/candidate.gltf
+    modelPath: models/minnesota/becker/01000748/candidate.gltf
+    bytes: 139557
+    sha256: 39941a0fd213817445d819780b7c3ebebe26df78efc74d040d6827177e9363a8
+    web:
+    - ref: 01000748
+      name: Holmes Block
+      city: Detroit Lakes
+      county: Becker
+      address: 710-718 Washington Ave.
+      lon: -95.84593242
+      lat: 46.81904193
+      gers: bad8e896-1d66-4980-a912-3f1765e28c35
+      eave: 8.0
+      total: 8.7
+    - ref: '99000774'
+      name: Graystone Hotel
+      city: Detroit Lakes
+      county: Becker
+      address: 119 Pioneer St.
+      lon: -95.84634832399996
+      lat: 46.81926933400007
+      gers: bad8e896-1d66-4980-a912-3f1765e28c35
+      eave: null
+      total: null
+    anchor:
+      lon: -95.84593242
+      lat: 46.81904193
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000130000006a32e36d25f657c0f9b1930bdf684740adeea2f92df657c094a46b26df684740bf428b112ef657c0d272a087da684740e5a0df5229f657c0d8497d59da684740329a4b6029f657c026d98fb9d768474087bb1f5c26f657c0cda7339cd76847402ea1cc5026f657c09cd5a7c1d968474005847b0a25f657c0e49b12b5d9684740c3d9081f25f657c0399270c6d5684740c6c03a8e1ff657c0da2d138fd56847404f8d3cb51ff657c0fc1c1f2dce6847404d648b4924f657c061866b5ace6847402f1dce5724f657c0f1d6f9b7cb684740467efd101bf657c027d64e39cb68474075d487e41af657c0344b02d4d4684740746cf3b51df657c01a2bd615d868474044e5ba841ef657c08066101fd8684740cd83aa871ef657c0a3c629dfd86847406a32e36d25f657c0f9b1930bdf684740
+      bbox:
+      - -95.8465618
+      - 46.8187019
+      - -95.8453914
+      - 46.81931
+    metadata:
+      nrhp:
+        ref: 01000748
+        name: Holmes Block
+        resourceType: building
+        address: 710-718 Washington Ave.
+        city: Detroit Lakes
+        county: Becker
+        state: MINNESOTA
+        certDate: 2001-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.84554375699997
+        - 46.81892936100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000748.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000748.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000748
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: duplicate merged Block 6 GERS shared with Graystone'
+        chosen:
+          gers: bad8e896-1d66-4980-a912-3f1765e28c35
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 2463.6
+          height: 2.8744823932647705
+          name: Graystone Hotel
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -95.8458777
+          - 46.8190417
+        topCandidates:
+        - gers: bad8e896-1d66-4980-a912-3f1765e28c35
+          version: 3
+          score: 90.0
+          distM: 0.0
+          areaM2: 2463.6
+          height: 2.8744823932647705
+          name: Graystone Hotel
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8d1ff858-853c-4345-9a08-1816dda8cd3e
+          version: 2
+          score: 0.0
+          distM: 163.3
+          areaM2: 495.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8449407
+          - 46.8174177
+        - gers: 7ce7d474-13e9-44fe-8e4f-0267c093a9cb
+          version: 2
+          score: 0.0
+          distM: 173.1
+          areaM2: 637.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8443584
+          - 46.8174132
+        - gers: 6f7739e2-d3fd-46ca-aabe-bc6ae30ddeca
+          version: 1
+          score: 0.0
+          distM: 171.0
+          areaM2: 234.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8465964
+          - 46.8174626
+        - gers: 377aed61-6dd3-4b68-b62b-87c9cf2ef7b4
+          version: 1
+          score: 0.0
+          distM: 154.7
+          areaM2: 235.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.844989
+          - 46.8175216
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: north-front windows are placed on the inferred internal subdivision line shared with the Graystone,
+          while the actual diagonal highway front is largely blank except the tablet arch
+        judgeRounds: 1
+  unmatched-08000466:
+    gersId: null
+    nrhpRefs:
+    - 08000466
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Becker
+    countySlug: becker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08000466
+      name: Detroit Lakes City Park
+      city: Detroit Lakes
+      county: Becker
+      address: Washington Ave. & North Shore Dr.
+      lon: -95.84311891135198
+      lat: 46.80663919392316
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08000466
+        name: Detroit Lakes City Park
+        resourceType: site
+        address: Washington Ave. & North Shore Dr.
+        city: Detroit Lakes
+        county: Becker
+        state: MINNESOTA
+        certDate: 2008-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -95.84311891135198
+        - 46.80663919392316
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08000466.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08000466.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08000466
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 8d5e8afd-f54d-41a0-b8d8-549268a75495
+          version: 2
+          score: 30.0
+          distM: 163.0
+          areaM2: 1420.7
+          height: 10.394425392150879
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -95.842809
+          - 46.8049066
+        - gers: 3aad158c-5600-4ff3-8eb7-7a3d47268b7f
+          version: 1
+          score: 30.0
+          distM: 155.5
+          areaM2: 257.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -95.8422889
+          - 46.8052121
+        - gers: 30a3c4ac-7aee-4810-a5cf-dd3ef4b6cfa4
+          version: 2
+          score: 30.0
+          distM: 123.5
+          areaM2: 353.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -95.8427492
+          - 46.8053845
+        - gers: 25b77484-d263-4739-87c7-639e93fa20c6
+          version: 4
+          score: 30.0
+          distM: 127.8
+          areaM2: 38.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -95.8427327
+          - 46.8054943
+        - gers: 727be5f0-fddd-4bef-9b45-e9bebba2f0a1
+          version: 2
+          score: 30.0
+          distM: 109.2
+          areaM2: 395.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -95.842585
+          - 46.8055146
+      review: null
+  unmatched-76001045:
+    gersId: null
+    nrhpRefs:
+    - '76001045'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'unmatched wrong-point: NRHP point ~1km east of extant library at 1000 Washington Ave; needs rematch at corrected
+      point, no candidate covers real building'
+    heldRefs: []
+    county: Becker
+    countySlug: becker
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '76001045'
+      name: Detroit Lakes Carnegie Library
+      city: Detroit Lakes
+      county: Becker
+      address: 1000 Washington Ave.
+      lon: -95.83253767799994
+      lat: 46.81592226500004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '76001045'
+        name: Detroit Lakes Carnegie Library
+        resourceType: building
+        address: 1000 Washington Ave.
+        city: Detroit Lakes
+        county: Becker
+        state: MINNESOTA
+        certDate: 1976-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.83253767799994
+        - 46.81592226500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001045.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001045.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001045
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 4d898852-f1f6-4a94-a68a-2045e028f338
+          version: 1
+          score: 25.3
+          distM: 14.7
+          areaM2: 12747.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 14.7m
+          centroid:
+          - -95.8338791
+          - 46.8161428
+        - gers: 96e28947-59fd-45ba-bb7c-8dcd245e8330
+          version: 2
+          score: 0.0
+          distM: 186.0
+          areaM2: 838.2
+          height: 5.469115257263184
+          name: Leighton Media
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.831247
+          - 46.8142888
+        - gers: 6003e66b-b5e8-4586-8270-dc58118759e9
+          version: 1
+          score: 0.0
+          distM: 106.3
+          areaM2: 3580.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8346721
+          - 46.8160102
+        - gers: 2563dcab-8159-4c5c-ad0f-fbe2371f1eee
+          version: 2
+          score: 0.0
+          distM: 47.5
+          areaM2: 664.2
+          height: 4.774865627288818
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.8330152
+          - 46.8163876
+        - gers: 7bf1eea0-11e2-4b41-ad23-4ed182eb2ef7
+          version: 4
+          score: 0.0
+          distM: 138.5
+          areaM2: 17.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.8321255
+          - 46.8171575
+      review: null
+  30d090b8-8ae8-41a7-8957-c846f0a4d65e:
+    gersId: 30d090b8-8ae8-41a7-8957-c846f0a4d65e
+    nrhpRefs:
+    - '88002833'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Becker
+    countySlug: becker
+    alsoInCounties: []
+    overture:
+    - gersId: 30d090b8-8ae8-41a7-8957-c846f0a4d65e
+      version: 1
+    footprintProblem: none
+    modelFile: 88002833/candidate.gltf
+    modelPath: models/minnesota/becker/88002833/candidate.gltf
+    bytes: 129546
+    sha256: 5dac898a30bd907ac5aae0cf9591364b314fe1111324074638c33b4e63f66388
+    web:
+    - ref: '88002833'
+      name: Northern Pacific Passenger Depot
+      city: Detroit Lakes
+      county: Becker
+      address: Off US 10
+      lon: -95.84600617
+      lat: 46.81981237
+      gers: 30d090b8-8ae8-41a7-8957-c846f0a4d65e
+      eave: 5.6
+      total: 8.4
+    anchor:
+      lon: -95.84600617
+      lat: 46.81981237
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000e162450d26f657c09c7f057af2684740bcc8a94228f657c0533d997ff46847400344c18c29f657c0ba0e7adbf1684740515d0a5927f657c02cd093d7ef6847408d47a98427f657c08b7ca87eef68474035dda11724f657c0bd0cb55cec6847401d56b8e523f657c0ab590cc3ec6847400734c7a821f657c04c9fc2b6ea684740de16766220f657c0aa115553ed68474024bd039722f657c038503b57ef684740e2b66c6322f657c0799bedc0ef684740e11d2ad725f657c0ef0797e9f2684740e162450d26f657c09c7f057af2684740
+      bbox:
+      - -95.846286
+      - 46.8196629
+      - -95.8457266
+      - 46.8199615
+    metadata:
+      nrhp:
+        ref: '88002833'
+        name: Northern Pacific Passenger Depot
+        resourceType: building
+        address: Off US 10
+        city: Detroit Lakes
+        county: Becker
+        state: MINNESOTA
+        certDate: 1988-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -95.84611492699997
+        - 46.81981513000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88002833.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88002833.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88002833
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 30d090b8-8ae8-41a7-8957-c846f0a4d65e
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 534.9
+          height: null
+          name: Detroit Lakes
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -95.8460062
+          - 46.8198126
+        topCandidates:
+        - gers: 30d090b8-8ae8-41a7-8957-c846f0a4d65e
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 534.9
+          height: null
+          name: Detroit Lakes
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 5bb79916-6c8c-48f7-8bcd-218b3dbff884
+          version: 2
+          score: 0.0
+          distM: 143.5
+          areaM2: 11620.0
+          height: null
+          name: Washington Square Mall
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8460967
+          - 46.8179726
+        - gers: 18b3bb1a-2b81-4ba2-b94e-ea477605826f
+          version: 1
+          score: 0.0
+          distM: 183.0
+          areaM2: 863.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.844904
+          - 46.8181988
+        - gers: fa8d6f24-1a83-4de6-a7d9-a5db5a2f1928
+          version: 1
+          score: 0.0
+          distM: 176.8
+          areaM2: 130.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8450026
+          - 46.8183438
+        - gers: 463dc3a5-eb53-461b-8fb4-9fd1079f61ff
+          version: 4
+          score: 0.0
+          distM: 163.4
+          areaM2: 548.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8448846
+          - 46.8184408
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: south bow window missing and curvilinear gable projections/dormers simplified to generic dormers;
+          modelled length ~38.5 m vs documented 110 ft (33.5 m)
+        judgeRounds: 1
+  1ee46c7f-ac59-4a0a-afca-5c328cd70189:
+    gersId: 1ee46c7f-ac59-4a0a-afca-5c328cd70189
+    nrhpRefs:
+    - '88003005'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      assumptive nearest 23.2m'
+    heldRefs:
+    - '88003005'
+    county: Becker
+    countySlug: becker
+    alsoInCounties: []
+    overture:
+    - gersId: 1ee46c7f-ac59-4a0a-afca-5c328cd70189
+      version: 1
+    footprintProblem: unsure-match
+    modelFile: 88003005/candidate.gltf
+    modelPath: models/minnesota/becker/88003005/candidate.gltf
+    bytes: 141619
+    sha256: 2d4afbaf9f43ac0c721260c312065ecbc478ba6dfc1d1621062d9365d6db04ba
+    web:
+    - ref: '88003005'
+      name: Sargent, Homer E., House
+      city: Detroit Lakes
+      county: Becker
+      address: 1036 Lake Ave.
+      lon: -95.84726675
+      lat: 46.8148859
+      gers: 1ee46c7f-ac59-4a0a-afca-5c328cd70189
+      eave: 7.4
+      total: 10.6
+    anchor:
+      lon: -95.84726675
+      lat: 46.8148859
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004edb752538f657c054e9825550684740112a82493bf657c02a0eb10b506847402f432d173bf657c0628f3f074c6847406cf420f337f657c08c6a11514c6847404edb752538f657c054e9825550684740
+      bbox:
+      - -95.8473686
+      - 46.8148202
+      - -95.8471649
+      - 46.8149516
+    metadata:
+      nrhp:
+        ref: '88003005'
+        name: Sargent, Homer E., House
+        resourceType: building
+        address: 1036 Lake Ave.
+        city: Detroit Lakes
+        county: Becker
+        state: MINNESOTA
+        certDate: 1988-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -95.84757022299999
+        - 46.81509901100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88003005.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88003005.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88003005
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: assumptive nearest 23.2m'
+        chosen:
+          gers: 1ee46c7f-ac59-4a0a-afca-5c328cd70189
+          version: 1
+          score: 16.8
+          distM: 23.2
+          areaM2: 200.4
+          height: null
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          evidence: &id008
+          - dist 23.2m
+          centroid: &id009
+          - -95.8472667
+          - 46.8148859
+        topCandidates:
+        - gers: 1ee46c7f-ac59-4a0a-afca-5c328cd70189
+          version: 1
+          score: 16.8
+          distM: 23.2
+          areaM2: 200.4
+          height: null
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 5b8b6e06-bcd4-4f6e-915d-c5a9108ccf24
+          version: 2
+          score: 12.4
+          distM: 27.6
+          areaM2: 118.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8480166
+          - 46.8150357
+        - gers: 3735f6a4-f37a-47ba-94ad-8b7816f05423
+          version: 1
+          score: 5.4
+          distM: 34.6
+          areaM2: 221.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8474489
+          - 46.8147197
+        - gers: c49f7489-81cd-4352-8c6e-d3258bc24267
+          version: 3
+          score: 0.0
+          distM: 168.2
+          areaM2: 189.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.8483583
+          - 46.8135799
+        - gers: b8cc1aae-0534-4630-97f7-f141a901199a
+          version: 3
+          score: 0.0
+          distM: 187.8
+          areaM2: 153.6
+          height: 3.6733293533325195
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.8489723
+          - 46.8136201
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: assumptive 23.2 m match to a plain rectangular footprint for a modified-plan house; identity/footprint
+          not verified and barn/ice house omitted
+        judgeRounds: 1
+  67eb95c8-2fb6-4e77-8eae-18d74df80580:
+    gersId: 67eb95c8-2fb6-4e77-8eae-18d74df80580
+    nrhpRefs:
+    - '89000138'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; identity_held:
+      cottage footprint assignment inferred'
+    heldRefs:
+    - '89000138'
+    county: Becker
+    countySlug: becker
+    alsoInCounties: []
+    overture:
+    - gersId: 67eb95c8-2fb6-4e77-8eae-18d74df80580
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 89000138/candidate.gltf
+    modelPath: models/minnesota/becker/89000138/candidate.gltf
+    bytes: 163009
+    sha256: 729f0d84cef549d899c10132b5247a4234619f327970425c1448192a2e24c538
+    web:
+    - ref: '89000138'
+      name: Edgewater Beach Cottages
+      city: Detroit Lakes
+      county: Becker
+      address: 321 Park Lake Blvd.
+      lon: -95.841315
+      lat: 46.80414659
+      gers: 67eb95c8-2fb6-4e77-8eae-18d74df80580
+      eave: 3.4
+      total: 5.6
+    anchor:
+      lon: -95.841315
+      lat: 46.80414659
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000d86322a5d9f557c0eb28bd25ef6647408a085adcdaf557c01c9f24b8ec66474084060720daf557c00477fb07ec664740aee1d869daf557c01c018173eb664740859675ffd8f557c0a6eac31fea664740aa166c7ed7f557c0336b2920ed664740d86322a5d9f557c0eb28bd25ef664740
+      bbox:
+      - -95.8414832
+      - 46.8040199
+      - -95.8411348
+      - 46.8042764
+    metadata:
+      nrhp:
+        ref: '89000138'
+        name: Edgewater Beach Cottages
+        resourceType: building
+        address: 321 Park Lake Blvd.
+        city: Detroit Lakes
+        county: Becker
+        state: MINNESOTA
+        certDate: 1989-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -95.84142828299997
+        - 46.804271992000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000138.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000138.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000138
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity_held: cottage footprint assignment inferred'
+        chosen:
+          gers: 67eb95c8-2fb6-4e77-8eae-18d74df80580
+          version: 2
+          score: 28.9
+          distM: 11.1
+          areaM2: 140.3
+          height: 4.969845294952393
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 11.1m
+          centroid: &id012
+          - -95.8413836
+          - 46.8040977
+        topCandidates:
+        - gers: 67eb95c8-2fb6-4e77-8eae-18d74df80580
+          version: 2
+          score: 28.9
+          distM: 11.1
+          areaM2: 140.3
+          height: 4.969845294952393
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 91a056e2-22f3-4dd7-a72a-0f021853b680
+          version: 1
+          score: 28.1
+          distM: 11.9
+          areaM2: 95.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.9m
+          centroid:
+          - -95.8412283
+          - 46.8042153
+        - gers: fef874a5-0ab7-438e-af1c-313e3c8f0a32
+          version: 2
+          score: 26.6
+          distM: 13.4
+          areaM2: 1452.4
+          height: 5.095155715942383
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.4m
+          centroid:
+          - -95.8420868
+          - 46.8044176
+        - gers: dbcaaa67-4eaf-492e-90df-8cc2fafca1c3
+          version: 1
+          score: 16.9
+          distM: 23.1
+          areaM2: 101.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 23.1m
+          centroid:
+          - -95.8412543
+          - 46.8045002
+        - gers: 2d5221de-53f5-4f6f-b763-adecb68b63ae
+          version: 1
+          score: 9.1
+          distM: 30.9
+          areaM2: 148.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -95.8413911
+          - 46.8046268
+      review:
+        sculptorAgent: f4d63f2a-eea4-493c-8fe5-2e360e4a614f
+        judgeAgent: 7690414c-0d8b-467c-9ab7-2d4ad208e22a
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: which footprint is Cottage 1A-1B vs Cottage 3 is inferred by size/form, and screened porches are
+          open slabs rather than screened enclosures
+        judgeRounds: 1
