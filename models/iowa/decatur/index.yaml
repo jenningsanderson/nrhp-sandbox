@@ -11,44 +11,56 @@ boundsEnvelopePlus1km:
 - 40.908066
 counts:
   entries: 7
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 3
+  held: 1
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 3
 models:
-  09a530a7-2d31-4c55-ae90-274eb666ebc1:
-    gersId: 09a530a7-2d31-4c55-ae90-274eb666ebc1
+  1518a327-5b05-43ea-88c5-8020e70b487d:
+    gersId: 1518a327-5b05-43ea-88c5-8020e70b487d
     nrhpRefs:
     - '76000759'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 09a530a7-2d31-4c55-ae90-274eb666ebc1 score 29.0 dist 11.0m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Decatur
     countySlug: decatur
     alsoInCounties: []
     overture:
-    - gersId: 09a530a7-2d31-4c55-ae90-274eb666ebc1
-      version: 5
+    - gersId: 1518a327-5b05-43ea-88c5-8020e70b487d
+      version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 99810
+    sha256: 57d7be5a9b7889a80849a76b844fd6f9c5ac08c1101be9c2294e3b64c9b7afe4
     web:
     - ref: '76000759'
       name: Union Church
       city: Davis City
       county: Decatur
       address: Clark at Sycamore St.
-      lon: -93.80674016499995
-      lat: 40.63913446600003
-      gers: 09a530a7-2d31-4c55-ae90-274eb666ebc1
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.80611652
+      lat: 40.63838438
+      gers: 1518a327-5b05-43ea-88c5-8020e70b487d
+      eave: 7.0
+      total: 15.5
+    anchor:
+      lon: -93.80611652
+      lat: 40.63838438
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000e14b97b4987357c01e6b4606b951444070d86c9b987357c0eb692c06b4514440f535261f967357c0b0dbb122b45144409b49e537967357c04e1df521b9514440e14b97b4987357c01e6b4606b9514440
+      bbox:
+      - -93.8061954
+      - 40.6383064
+      - -93.8060377
+      - 40.6384623
     metadata:
       nrhp:
         ref: '76000759'
@@ -104,37 +116,70 @@ models:
           areaM2: 94.8
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.0
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   7ba408e3-4253-4633-901b-9380f342210c:
     gersId: 7ba408e3-4253-4633-901b-9380f342210c
     nrhpRefs:
     - '78001214'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 7ba408e3-4253-4633-901b-9380f342210c score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge bar on independent re-judge (mean 3.10 < 3.5) and footprint fit 2.5 < 3: stage-5 stone bay first
+      storey/bell roof, brick chimneys, strapwork/diamond lights and shingle bands added, but main block still boxy/deep-hipped,
+      north bay/porch identity weak from render angle, and merged wrong-shape footprint 20.1x20.6 m far larger than 44x54
+      ft house; carriage house separate not modelled.'
+    heldRefs:
+    - '78001214'
     county: Decatur
     countySlug: decatur
     alsoInCounties: []
     overture:
     - gersId: 7ba408e3-4253-4633-901b-9380f342210c
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 374663
+    sha256: 57b5da459abda19ba8d7b0ddee0d7f7592376c9029809b61443028736709f78e
     web:
     - ref: '78001214'
       name: Stearns, C. S., House
       city: Garden Grove
       county: Decatur
       address: Main St.
-      lon: -93.60289339899998
-      lat: 40.826679349000074
+      lon: -93.60296193
+      lat: 40.82659461
       gers: 7ba408e3-4253-4633-901b-9380f342210c
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.4
+      total: 12.2
+    anchor:
+      lon: -93.60296193
+      lat: 40.82659461
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b0000000745f300966657c0cb924ac2cf694440dd9acf14956657c00d54c6bfcf694440b41b2213956657c0182a5a14d1694440d06adcf6986657c03ca41820d1694440e1a7bbfc986657c05c2b908fcc6944405fe34405986657c09dec0b8dcc69444053c25d07986657c01b704c05cb6944407d5e4c8e966657c033b21a01cb694440bf1fc88b966657c0c7c7ddd6cc694440ef022505966657c09d4830d5cc6944400745f300966657c0cb924ac2cf694440
+      bbox:
+      - -93.6030876
+      - 40.8265077
+      - -93.6028488
+      - 40.8266945
     metadata:
       nrhp:
         ref: '78001214'
@@ -168,13 +213,6 @@ models:
           areaM2: 114.1
           name: null
           evidence: []
-        - gers: 1c3453b6-3341-43c1-921e-ebdecb5d905c
-          version: 4
-          score: 0.0
-          distM: 256.2
-          areaM2: 169.0
-          name: null
-          evidence: []
         - gers: 0f1eb7ac-c275-4a53-94f9-f0bf41280e8c
           version: 4
           score: 0.0
@@ -182,21 +220,47 @@ models:
           areaM2: 76.8
           name: null
           evidence: []
-        - gers: 404d15aa-9f3e-496c-83f8-55fea74242be
+        - gers: 8cee4f91-4a6f-4632-aa49-007c36a8b1d3
           version: 4
           score: 0.0
-          distM: 237.8
-          areaM2: 173.7
+          distM: 267.9
+          areaM2: 148.4
           name: null
           evidence: []
+        - gers: 1c3453b6-3341-43c1-921e-ebdecb5d905c
+          version: 4
+          score: 0.0
+          distM: 256.2
+          areaM2: 169.0
+          name: null
+          evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: 'Below judge bar on independent re-judge (mean 3.10 < 3.5) and footprint fit 2.5 < 3: stage-5 stone bay
+          first storey/bell roof, brick chimneys, strapwork/diamond lights and shingle bands added, but main block still boxy/deep-hipped,
+          north bay/porch identity weak from render angle, and merged wrong-shape footprint 20.1x20.6 m far larger than 44x54
+          ft house; carriage house separate not modelled.'
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   f40fdcd4-eeb0-4d76-bc4b-c413d87eac93:
     gersId: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
     nrhpRefs:
     - '81000233'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS f40fdcd4-eeb0-4d76-bc4b-c413d87eac93 score 115.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Decatur
     countySlug: decatur
@@ -204,22 +268,35 @@ models:
     overture:
     - gersId: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 348786
+    sha256: c27d313ca9229c7a95639e3b80ccb5d88ea25beafcb4ee29d885172a63f78cff
     web:
     - ref: '81000233'
       name: Decatur County Courthouse
       city: Leon
       county: Decatur
       address: 9th St.
-      lon: -93.74637552799999
-      lat: 40.74061852600005
+      lon: -93.74639733
+      lat: 40.74069015
       gers: f40fdcd4-eeb0-4d76-bc4b-c413d87eac93
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.2
+      total: 25.0
+    anchor:
+      lon: -93.74639733
+      lat: 40.74069015
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000011000000a69311bcc66f57c02ca7f397cc5e444005b353bdc66f57c0e6b8aef3ca5e44403c702942c56f57c0277a2af1ca5e444037d03241c36f57c03fbcf8ecca5e4440a2105c40c36f57c0a99ac530cc5e4440f00c6487c26f57c0801b182fcc5e444031cedf84c26f57c007697c15cf5e4440084f3283c26f57c000169e3cd15e4440c645ff15c36f57c095d5743dd15e44409cc65114c36f57c0d6becaebd25e444030213020c56f57c0be7cfcefd25e4440069c4aabc66f57c0117b57f3d25e444065bb8cacc66f57c095038761d15e4440d0e11060c76f57c0bf823463d15e4440f960be61c76f57c03d7c3e6fcf5e4440ed3fd763c76f57c0c166ca98cc5e4440a69311bcc66f57c02ca7f397cc5e4440
+      bbox:
+      - -93.7465448
+      - 40.7405678
+      - -93.7462471
+      - 40.7408127
     metadata:
       nrhp:
         ref: '81000233'
@@ -279,6 +356,22 @@ models:
           name: Decatur County Sheriffs Office
           evidence:
           - name-sim 0.62 'Decatur County Sheriffs Office'
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-83000350:
     gersId: null
     nrhpRefs:
@@ -365,10 +458,10 @@ models:
     gersId: f9618986-e977-4203-b280-5a5a629f99ed
     nrhpRefs:
     - '90001856'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS f9618986-e977-4203-b280-5a5a629f99ed score 39.4 dist 0.6m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Decatur
     countySlug: decatur
@@ -376,22 +469,35 @@ models:
     overture:
     - gersId: f9618986-e977-4203-b280-5a5a629f99ed
       version: 5
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 221273
+    sha256: ef3f520521f189991cdb8ab653733ed55bb53ba3f45a7fa4f73c3c1e0ae32413
     web:
     - ref: '90001856'
       name: McClung, J. J., House
       city: Garden Grove
       county: Decatur
       address: Jct. of Main and Vine Sts.
-      lon: -93.61020426799996
-      lat: 40.82728942400007
+      lon: -93.61030005
+      lat: 40.82726933
       gers: f9618986-e977-4203-b280-5a5a629f99ed
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 10.6
+    anchor:
+      lon: -93.61030005
+      lat: 40.82726933
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 5
+      footprint_wkb_hex: 010300000001000000090000008828cbb50d6757c0fb986ac1e6694440694b6771106757c013db38bde6694440aa0ce36e106757c0af21382ee369444039f878d70f6757c044e10e2fe36944406f980dd70f6757c0d4b59b85e269444010f230a30e6757c0fd344987e2694440a5b107a40e6757c050471163e36944409449b2b30d6757c07ac6be64e36944408828cbb50d6757c0fb986ac1e6694440
+      bbox:
+      - -93.6103786
+      - 40.8272254
+      - -93.6102113
+      - 40.8273546
     metadata:
       nrhp:
         ref: '90001856'
@@ -445,6 +551,23 @@ models:
           areaM2: 54.8
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-4 stage-5 PASS mean 3.50 (prior stage-3 3.00);
+          see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-91001827:
     gersId: null
     nrhpRefs:

@@ -11,44 +11,59 @@ boundsEnvelopePlus1km:
 - 42.901022
 counts:
   entries: 7
-  finished: 0
-  held: 0
-  queued: 4
+  finished: 2
+  held: 2
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 2
 models:
   895277c5-70c9-4550-b7b2-1b81e2d7b2a9:
     gersId: 895277c5-70c9-4550-b7b2-1b81e2d7b2a9
     nrhpRefs:
     - '07000347'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 895277c5-70c9-4550-b7b2-1b81e2d7b2a9 score 24.5 dist 15.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge bar (mean 3.00) and footprint fit 2.0 at stage-5 re-judge: stained-glass transoms/tall front
+      door not readable, porch ornament simplified, paint assumed (photos not digitized); footprint wrong-shape E-W strip
+      vs documented house + N/S porches.'
+    heldRefs:
+    - '07000347'
     county: Butler
     countySlug: butler
     alsoInCounties: []
     overture:
     - gersId: 895277c5-70c9-4550-b7b2-1b81e2d7b2a9
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 278424
+    sha256: b07c1b87a05e4e3454307cb6666a0e12cd55d918f52e7e98b50eefad88dfe66d
     web:
     - ref: '07000347'
       name: Netcott--Pfeiffer House
       city: Parkersburg
       county: Butler
       address: 206 Buswell St.
-      lon: -92.79142394499996
-      lat: 42.57870130800006
+      lon: -92.79136363
+      lat: 42.57852795
       gers: 895277c5-70c9-4550-b7b2-1b81e2d7b2a9
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.8
+    anchor:
+      lon: -92.79136363
+      lat: 42.57852795
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12 extract
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000d6eb713aa43257c0b8b29f200c4a45408e250747a43257c0880e266a0e4a45404b13002da73257c0b15fc1470e4a4540c879ff1fa73257c0e2033bfe0b4a4540d6eb713aa43257c0b8b29f200c4a4540
+      bbox:
+      - -92.7914536
+      - 42.578491
+      - -92.7912737
+      - 42.5785649
     metadata:
       nrhp:
         ref: '07000347'
@@ -103,37 +118,70 @@ models:
           areaM2: 79.3
           name: null
           evidence: []
-  fbafc8b4-6eb6-4fbd-8d07-56aa68605886:
-    gersId: fbafc8b4-6eb6-4fbd-8d07-56aa68605886
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3
+          materials_color: 3
+          footprint_fit: 2
+        footprint_problem: wrong-shape
+        held_reason: 'Below judge bar (mean 3.00) and footprint fit 2.0 at stage-5 re-judge: stained-glass transoms/tall front
+          door not readable, porch ornament simplified, paint assumed (photos not digitized); footprint wrong-shape E-W strip
+          vs documented house + N/S porches.'
+        review_status: independent re-judge 2026-12-31 (did not sculpt) stage-5 HELD mean 3.00 (prior stage-3 HELD 2.70)
+        note: ship everything, quality noted; iterate up to 10 while improving
+  086f542e-d452-42ed-bf7d-8c7da7f9138e:
+    gersId: 086f542e-d452-42ed-bf7d-8c7da7f9138e
     nrhpRefs:
     - '10001205'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS fbafc8b4-6eb6-4fbd-8d07-56aa68605886 score 35.1 dist 4.9m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge bar on independent re-judge (mean 3.40 < 3.5): stage-5 segmented porch arches on square columns,
+      brick chimney, grey-brown rusticated foundation and 3/1 vertical-light sash now read, but roof mass still dominates
+      low walls and porch identity is cramped in render; footprint too-big (11.9x8.9 m merges house+porch, width oversize
+      vs 24 ft house), matching garage separate resource not modelled.'
+    heldRefs:
+    - '10001205'
     county: Butler
     countySlug: butler
     alsoInCounties: []
     overture:
-    - gersId: fbafc8b4-6eb6-4fbd-8d07-56aa68605886
-      version: 4
+    - gersId: 086f542e-d452-42ed-bf7d-8c7da7f9138e
+      version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 205235
+    sha256: 99e5efb306ea5ba413208e1060be4225dd7b2aae482e02bb1a3bec70c95a22d2
     web:
     - ref: '10001205'
       name: McBride, Charles H. & Theresa H., Bungalow
       city: Shell Rock
       county: Butler
       address: 127 E. Adair St.
-      lon: -92.57901093299995
-      lat: 42.71265468400003
-      gers: fbafc8b4-6eb6-4fbd-8d07-56aa68605886
-      eave: null
-      total: null
-    anchor: null
+      lon: -92.5788094
+      lat: 42.71270795
+      gers: 086f542e-d452-42ed-bf7d-8c7da7f9138e
+      eave: 3.6
+      total: 6.0
+    anchor:
+      lon: -92.5788094
+      lat: 42.71270795
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000c59107220b2557c0b235b6323c5b4540b24ef0a80c2557c0364e5480395b4540423d224b0b2557c0b4a382d4375b4540548039c4092557c02f8be4863a5b4540c59107220b2557c0b235b6323c5b4540
+      bbox:
+      - -92.5788977
+      - 42.7126413
+      - -92.5787211
+      - 42.7127746
     metadata:
       nrhp:
         ref: '10001205'
@@ -191,6 +239,25 @@ models:
           name: null
           evidence:
           - dist 23.9m
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: 'Below judge bar on independent re-judge (mean 3.40 < 3.5): stage-5 segmented porch arches on square
+          columns, brick chimney, grey-brown rusticated foundation and 3/1 vertical-light sash now read, but roof mass still
+          dominates low walls and porch identity is cramped in render; footprint too-big (11.9x8.9 m merges house+porch, width
+          oversize vs 24 ft house), matching garage separate resource not modelled.'
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-13001075:
     gersId: null
     nrhpRefs:
@@ -277,11 +344,10 @@ models:
     gersId: 53309c19-9c88-4163-badb-8bff0d868a13
     nrhpRefs:
     - '79000883'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 53309c19-9c88-4163-badb-8bff0d868a13 score 27.6 dist 12.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Butler
     countySlug: butler
@@ -289,22 +355,35 @@ models:
     overture:
     - gersId: 53309c19-9c88-4163-badb-8bff0d868a13
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 118011
+    sha256: 39c16a3c69af07734d058496dcd1e21af2e4681bfa52f564951e21ecddcb6080
     web:
     - ref: '79000883'
       name: Coldwater Church of the Brethren
       city: Greene
       county: Butler
       address: 100 Block N. High St.
-      lon: -92.80914185499995
-      lat: 42.89202232500003
+      lon: -92.8089603
+      lat: 42.89217465
       gers: 53309c19-9c88-4163-badb-8bff0d868a13
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 10.4
+    anchor:
+      lon: -92.8089603
+      lat: 42.89217465
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000500000043644799c33357c098405b183372454054e00962c53357c0c1b398333672454052bd9069c83357c063d17476327245404141cea0c63357c03b5e375b2f72454043644799c33357c098405b1833724540
+      bbox:
+      - -92.8091072
+      - 42.8920702
+      - -92.8088134
+      - 42.8922791
     metadata:
       nrhp:
         ref: '79000883'
@@ -360,14 +439,30 @@ models:
           areaM2: 241.4
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   0bdab687-7433-4734-8504-128d7f094618:
     gersId: 0bdab687-7433-4734-8504-128d7f094618
     nrhpRefs:
     - '79000884'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 0bdab687-7433-4734-8504-128d7f094618 score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Butler
     countySlug: butler
@@ -375,22 +470,35 @@ models:
     overture:
     - gersId: 0bdab687-7433-4734-8504-128d7f094618
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 191486
+    sha256: 6cee7171b73fec5646cb00373492457bba9759f640ef7a35d6f5090d3710a3bd
     web:
     - ref: '79000884'
       name: Wolf, Charles, House
       city: Parkersburg
       county: Butler
       address: 401 5th St.
-      lon: -92.78818087399998
-      lat: 42.57562442700004
+      lon: -92.78824463
+      lat: 42.57561202
       gers: 0bdab687-7433-4734-8504-128d7f094618
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.0
+      total: 14.8
+    anchor:
+      lon: -92.78824463
+      lat: 42.57561202
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000065355d4f743257c072dc291dac49454067e5a8ed703257c0c0a78306ac4945406dea97e3703257c089128832af494540369ab745743257c0a6875748af49454065355d4f743257c072dc291dac494540
+      bbox:
+      - -92.788349
+      - 42.5755623
+      - -92.7881402
+      - 42.5756617
     metadata:
       nrhp:
         ref: '79000884'
@@ -447,6 +555,22 @@ models:
           areaM2: 34.6
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: PASS
+        score: 3.6
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 4.0
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: wrong-shape
+        held_reason: null
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-3 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000753:
     gersId: null
     nrhpRefs:
@@ -500,32 +624,32 @@ models:
           areaM2: 148.1
           name: null
           evidence: []
-        - gers: 6c9dd310-a9b5-4970-a1d5-42d835a22ca2
+        - gers: 7bcaa4e6-5668-4646-9869-09cd5ca5d075
           version: 4
           score: 0.0
-          distM: 210.7
-          areaM2: 268.3
+          distM: 292.6
+          areaM2: 343.9
           name: null
           evidence: []
-        - gers: 1612ccc0-db38-4f62-a58f-53527eb42273
+        - gers: 1afdf967-2b35-4343-9e9c-c0811ac2f6ea
           version: 4
           score: 0.0
-          distM: 228.2
-          areaM2: 296.1
+          distM: 298.7
+          areaM2: 60.6
           name: null
           evidence: []
-        - gers: 5ae1510a-de8d-4fa2-b67f-a80e87f46758
+        - gers: 153b114c-9963-4496-9629-7598ff1712e1
           version: 4
           score: 0.0
-          distM: 179.3
-          areaM2: 463.2
+          distM: 280.0
+          areaM2: 391.4
           name: null
           evidence: []
-        - gers: 739055de-af18-44b5-915f-bcbbb470187d
+        - gers: 62ac5f27-cf3f-4154-a9fc-e9b0073eedf4
           version: 4
           score: 0.0
-          distM: 266.6
-          areaM2: 58.9
+          distM: 279.9
+          areaM2: 102.7
           name: null
           evidence: []
   unmatched-99000307:
@@ -590,24 +714,24 @@ models:
           name: Shell Rock Historical Museum
           evidence:
           - name-sim 0.62 'Shell Rock Historical Museum'
-        - gers: 99e19b72-0b61-4362-8faf-1240b9f7d69b
+        - gers: 286bb699-62bb-4150-b2d7-dd49eeaa7bf8
           version: 4
           score: 0.0
-          distM: 224.6
-          areaM2: 135.5
+          distM: 294.9
+          areaM2: 179.6
           name: null
           evidence: []
-        - gers: 94861019-b3cf-42cd-b05d-8ca631d3614e
+        - gers: bab2593b-647a-4882-bcc5-cbc91b73594b
           version: 4
           score: 0.0
-          distM: 78.1
-          areaM2: 128.6
+          distM: 287.3
+          areaM2: 143.8
           name: null
           evidence: []
-        - gers: 4c47a641-76c4-4826-8429-12364c2f5555
+        - gers: d5446fbf-6a46-413d-8bca-f7a8da825796
           version: 4
           score: 0.0
-          distM: 160.0
-          areaM2: 243.1
+          distM: 286.7
+          areaM2: 83.1
           name: null
           evidence: []

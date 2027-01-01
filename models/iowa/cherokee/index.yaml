@@ -11,11 +11,11 @@ boundsEnvelopePlus1km:
 - 42.786249
 counts:
   entries: 8
-  finished: 0
-  held: 0
-  queued: 5
+  finished: 1
+  held: 4
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-05000903:
     gersId: null
@@ -110,33 +110,47 @@ models:
     gersId: 382e4026-f44d-48d2-a55d-8bde5eea313f
     nrhpRefs:
     - '100004427'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 382e4026-f44d-48d2-a55d-8bde5eea313f score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 3.20 below pass bar; footprint_problem: too-big (fit 2.0); see JUDGE.md'
+    heldRefs:
+    - '100004427'
     county: Cherokee
     countySlug: cherokee
     alsoInCounties: []
     overture:
     - gersId: 382e4026-f44d-48d2-a55d-8bde5eea313f
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 383040
+    sha256: b480535d5fc8782242e6becfa304651bece195697868b0c4505acc9e61b77578
     web:
     - ref: '100004427'
       name: Gillette, Guy M. and Rose (Freeman), House
       city: Cherokee
       county: Cherokee
       address: 111 N. 11th St.
-      lon: -95.56486799999999
-      lat: 42.75048400000003
+      lon: -95.5648325
+      lat: 42.7504885
       gers: 382e4026-f44d-48d2-a55d-8bde5eea313f
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -95.5648325
+      lat: 42.7504885
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000006ad95a5f24e457c03e3c4b90116045407ac2120f28e457c03e3c4b90116045407ac2120f28e457c0ed4960730e6045406ad95a5f24e457c0ed4960730e6045406ad95a5f24e457c03e3c4b9011604540
+      bbox:
+      - -95.564945
+      - 42.750441
+      - -95.56472
+      - 42.750536
     metadata:
       nrhp:
         ref: '100004427'
@@ -171,20 +185,6 @@ models:
           name: null
           evidence:
           - dist 22.6m
-        - gers: a0620f79-3098-49cf-a49e-ff88a525d0c6
-          version: 4
-          score: 0.0
-          distM: 295.8
-          areaM2: 139.8
-          name: null
-          evidence: []
-        - gers: d96fdf60-9ec5-4f40-afbe-01cbb21c7151
-          version: 4
-          score: 0.0
-          distM: 295.0
-          areaM2: 110.8
-          name: null
-          evidence: []
         - gers: 5be004b4-e4df-4c68-8289-e2169cb3589a
           version: 4
           score: 0.0
@@ -192,37 +192,81 @@ models:
           areaM2: 133.7
           name: null
           evidence: []
+        - gers: ccd6faad-5af0-47fc-9645-da51e9a8266f
+          version: 4
+          score: 0.0
+          distM: 274.4
+          areaM2: 165.7
+          name: null
+          evidence: []
+        - gers: 733dc8c6-0570-4927-a954-27bd3204893d
+          version: 4
+          score: 0.0
+          distM: 254.1
+          areaM2: 149.8
+          name: null
+          evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 4.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'independent re-judge stage-5 mean 3.20 below pass bar; footprint_problem: too-big (fit 2.0); see JUDGE.md'
+        review_status: independent re-judge (did not sculpt), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   74d58aa4-1a88-44a2-87e2-40af70b65bc0:
     gersId: 74d58aa4-1a88-44a2-87e2-40af70b65bc0
     nrhpRefs:
     - '100004428'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 74d58aa4-1a88-44a2-87e2-40af70b65bc0 score 40.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 2.90 below pass bar; footprint_problem: too-small (fit 2.0); see JUDGE.md'
+    heldRefs:
+    - '100004428'
     county: Cherokee
     countySlug: cherokee
     alsoInCounties: []
     overture:
     - gersId: 74d58aa4-1a88-44a2-87e2-40af70b65bc0
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 402879
+    sha256: 26ae8661261ddadd3335b9427ee19e81e2d2d036f973642d607a4b27083f3fd7
     web:
     - ref: '100004428'
       name: Boughton, Lemuel C. and Mary (Vaughn), House
       city: Cherokee
       county: Cherokee
       address: 736 W. Cedar St.
-      lon: -95.56011199999995
-      lat: 42.752039000000025
+      lon: -95.5600465
+      lat: 42.752028
       gers: 74d58aa4-1a88-44a2-87e2-40af70b65bc0
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.6
+      total: 10.2
+    anchor:
+      lon: -95.5600465
+      lat: 42.752028
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000068588cbad6e357c007d3307c44604540388600e0d8e357c007d3307c44604540388600e0d8e357c01bda006c4060454068588cbad6e357c01bda006c4060454068588cbad6e357c007d3307c44604540
+      bbox:
+      - -95.560112
+      - 42.751966
+      - -95.559981
+      - 42.75209
     metadata:
       nrhp:
         ref: '100004428'
@@ -277,38 +321,67 @@ models:
           areaM2: 129.3
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-small
+        held_reason: 'independent re-judge stage-5 mean 2.90 below pass bar; footprint_problem: too-small (fit 2.0); see JUDGE.md'
+        review_status: independent re-judge (did not sculpt), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   9f6c9c63-13eb-412b-96ee-e2b712a5b4d6:
     gersId: 9f6c9c63-13eb-412b-96ee-e2b712a5b4d6
     nrhpRefs:
     - '100004429'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 9f6c9c63-13eb-412b-96ee-e2b712a5b4d6 score 25.0 dist 15.0m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'independent re-judge stage-5 mean 2.90 below pass bar; footprint_problem: too-big (fit 2.0); see JUDGE.md'
+    heldRefs:
+    - '100004429'
     county: Cherokee
     countySlug: cherokee
     alsoInCounties: []
     overture:
     - gersId: 9f6c9c63-13eb-412b-96ee-e2b712a5b4d6
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 477476
+    sha256: 8584c042260653093b655a0408cbb1cc7a98744bf2c179a2dcf29705e935f7bb
     web:
     - ref: '100004429'
       name: Seaman, Roy C. and Lena (Johnson), House
       city: Cherokee
       county: Cherokee
       address: 400 Magnetic Ave.
-      lon: -95.54440099999994
-      lat: 42.75323600000007
+      lon: -95.54411967
+      lat: 42.75325567
       gers: 9f6c9c63-13eb-412b-96ee-e2b712a5b4d6
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.8
+      total: 7.6
+    anchor:
+      lon: -95.54411967
+      lat: 42.75325567
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000007000000a7406667d1e257c0481971016860454036cd3b4ed1e257c06a87bf266b604540be4eeacbd2e257c0dbfae93f6b604540051555bfd2e257c0ab4203b16c604540cf85915ed4e257c01cb62dca6c604540f8325184d4e257c02a00c63368604540a7406667d1e257c04819710168604540
+      bbox:
+      - -95.544221
+      - 42.753174
+      - -95.544025
+      - 42.75332
     metadata:
       nrhp:
         ref: '100004429'
@@ -362,37 +435,62 @@ models:
           areaM2: 118.3
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 2.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: 'independent re-judge stage-5 mean 2.90 below pass bar; footprint_problem: too-big (fit 2.0); see JUDGE.md'
+        review_status: independent re-judge (did not sculpt), 2026-12-31 stage-5; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   58530b0f-0fb8-4da7-8a7e-0cb660a62468:
     gersId: 58530b0f-0fb8-4da7-8a7e-0cb660a62468
     nrhpRefs:
     - '85000773'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 58530b0f-0fb8-4da7-8a7e-0cb660a62468 score 34.6 dist 5.4m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.20 below pass bar / footprint fit 2.5 below gate; see JUDGE.md Re-Judge
+    heldRefs:
+    - '85000773'
     county: Cherokee
     countySlug: cherokee
     alsoInCounties: []
     overture:
     - gersId: 58530b0f-0fb8-4da7-8a7e-0cb660a62468
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 573651
+    sha256: f6b64070a6055ff5f9adf33c12dad3586f8e9fac146d2c646026efaa94e64bc9
     web:
     - ref: '85000773'
       name: Cherokee Public Library
       city: Cherokee
       county: Cherokee
       address: 215 S. 2nd St.
-      lon: -95.55146977499999
-      lat: 42.74858604900004
+      lon: -95.5520793125
+      lat: 42.748594375
       gers: 58530b0f-0fb8-4da7-8a7e-0cb660a62468
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.6
+      total: 6.4
+    anchor:
+      lon: -95.5520793125
+      lat: 42.748594375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000011000000a110018750e357c049a0c1a6ce5f4540e59b6d6e4ce357c067b96c74ce5f45408c6a11514ce357c0946de00ed45f4540c51a2e724fe357c0d55c6e30d45f4540dd5cfc6d4fe357c063b5f97fd55f4540fb5b02f04fe357c033315d88d55f45402ae09ee74fe357c092054ce0d65f45401c9947fe60e357c07aa9d898d75f4540a54e401361e357c0b8770dfad25f454048e2e5e95ce357c0a60c1cd0d25f4540e8d9acfa5ce357c0a2b77878cf5f45408a05bea25be357c001c0b167cf5f454072c3efa65be357c0e4da5031ce5f454052f17f4754e357c09180d1e5cd5f454082751c3f54e357c0c58d5bcccf5f4540b952cf8250e357c0b4226aa2cf5f4540a110018750e357c049a0c1a6ce5f4540
     metadata:
       nrhp:
         ref: '85000773'
@@ -449,6 +547,22 @@ models:
           name: Cherokee General Store
           evidence:
           - name-sim 0.53 'Cherokee General Store'
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: independent re-judge stage-5 mean 3.20 below pass bar / footprint fit 2.5 below gate; see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-6 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-90001308:
     gersId: null
     nrhpRefs:
@@ -540,10 +654,10 @@ models:
     gersId: 1a6166a4-7d77-4d60-b952-76118b473c06
     nrhpRefs:
     - '97000963'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 1a6166a4-7d77-4d60-b952-76118b473c06 score 115.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Cherokee
     countySlug: cherokee
@@ -551,22 +665,30 @@ models:
     overture:
     - gersId: 1a6166a4-7d77-4d60-b952-76118b473c06
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1099691
+    sha256: e63de11be486a6d72789080e0e78ab4dc834a366bc9c0f9096c90a48e8aebad3
     web:
     - ref: '97000963'
       name: Lewis Hotel
       city: Cherokee
       county: Cherokee
       address: 231 W. Main St.
-      lon: -95.55272740599997
-      lat: 42.74945850900008
+      lon: -95.5529322
+      lat: 42.74945953
       gers: 1a6166a4-7d77-4d60-b952-76118b473c06
-      eave: null
-      total: null
-    anchor: null
+      eave: 12.2
+      total: 12.9
+    anchor:
+      lon: -95.5529322
+      lat: 42.74945953
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 1
+      footprint_wkb_hex: 0103000000010000000b00000049980e4265e357c09fc5f76aec5f4540140f835465e357c0bea25bafe95f4540ac144c465fe357c01d4f7056e95f454011f461075fe357c0722e6a9cf25f4540d36de41563e357c0b950f9d7f25f454032a42f2963e357c03836960bf05f45400234000a64e357c0f06f2b18f05f454032cfa51364e357c0805e5dbaee5f45402033068c64e357c0275b13c1ee5f4540f6ca619c64e357c03a8abd61ec5f454049980e4265e357c09fc5f76aec5f4540
     metadata:
       nrhp:
         ref: '97000963'
@@ -623,6 +745,22 @@ models:
           areaM2: 350.1
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.6
+        mean: 3.6
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-6 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000811:
     gersId: null
     nrhpRefs:

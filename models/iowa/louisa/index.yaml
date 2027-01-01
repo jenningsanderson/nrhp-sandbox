@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 8
   finished: 0
-  held: 0
-  queued: 6
+  held: 6
+  queued: 0
   unmatched: 2
   publishableRefs: 0
 models:
@@ -21,33 +21,48 @@ models:
     gersId: 4cbc4528-dfb3-42d0-a272-a23973107f26
     nrhpRefs:
     - 01000912
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 4cbc4528-dfb3-42d0-a272-a23973107f26 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage 5 below bar: 2-storey porch and asphalt roof added, but joined school/hotel still
+      one hip block (1853 gable-front school and L-junction lost), sash shards'
+    heldRefs:
+    - 01000912
     county: Louisa
     countySlug: louisa
     alsoInCounties: []
     overture:
     - gersId: 4cbc4528-dfb3-42d0-a272-a23973107f26
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 285809
+    sha256: 4945528e394beb82bf378853b9e8a3ff3c51f42b98c4a6a869e11c231d7d5821
     web:
     - ref: 01000912
       name: Commercial Hotel
       city: Wapello
       county: Louisa
       address: 227 N. Main St.
-      lon: -91.18686342499996
-      lat: 41.180915121000055
+      lon: -91.186908
+      lat: 41.181001
       gers: 4cbc4528-dfb3-42d0-a272-a23973107f26
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 9.3
+    anchor:
+      lon: -91.186908
+      lat: 41.181001
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000007cb60e0ef6cb56c0c45be7df2e974440bc57ad4cf8cb56c0f513ce6e2d974440b1f7e28bf6cb56c0512ff834279744407156444df4cb56c0217711a6289744407cb60e0ef6cb56c0c45be7df2e974440
+      bbox:
+      - -91.18703
+      - 41.180884
+      - -91.186786
+      - 41.181118
     metadata:
       nrhp:
         ref: 01000912
@@ -104,38 +119,68 @@ models:
           areaM2: 164.4
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean_score: 2.8
+        scores:
+          massing_roof: 3
+          openings_bays: 2
+          features: 3
+          materials_color: 3
+          footprint_fit: 3
+        footprint_problem: none
+        held_reason: 'Independent re-judge stage 5 below bar: 2-storey porch and asphalt roof added, but joined school/hotel
+          still one hip block (1853 gable-front school and L-junction lost), sash shards'
+        review_status: independent re-judge stage 5 2026-12-31 (Iowa W2-9, not sculptor); see JUDGE.md
+        evidence_gap: 'Photo-reviewed: NPS Text+Photos digitized/viewed (front elevations). Rear undocumented.'
+        note: ship everything, quality noted; iterate up to 10 while improving
   2458138d-c2af-4a21-91ee-0b7c4b23a4d9:
     gersId: 2458138d-c2af-4a21-91ee-0b7c4b23a4d9
     nrhpRefs:
     - '100009486'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 2458138d-c2af-4a21-91ee-0b7c4b23a4d9 score 29.1 dist 10.9m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage 5 below bar, substitute-source/text-only: NPS nomination not digitized, no photo
+      viewed; tower/belfry/window form inferred, sash shards, cemetery not modelled'
+    heldRefs:
+    - '100009486'
     county: Louisa
     countySlug: louisa
     alsoInCounties: []
     overture:
     - gersId: 2458138d-c2af-4a21-91ee-0b7c4b23a4d9
       version: 4
+    footprintProblem: one-of-several
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 98154
+    sha256: aa57e157307b6ce858dcf766b5950f611c7528844b69f65613a89d21e0eab644
     web:
     - ref: '100009486'
       name: Fairview Church and Cemetery
       city: Wapello
       county: Louisa
       address: 11501 Co Rd H22
-      lon: -91.15034999999995
-      lat: 41.087275000000034
+      lon: -91.15015298
+      lat: 41.0873867
       gers: 2458138d-c2af-4a21-91ee-0b7c4b23a4d9
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 10.8
+    anchor:
+      lon: -91.15015298
+      lat: 41.0873867
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000070000003a18fbdc9ac956c0f9821612308b44404b9759df9bc956c0353fa319308b444057b840dd9bc956c0402fdcb9308b4440f7c0d88c9dc956c08e2848c7308b4440867bc0979dc956c03c365daa2d8b44400a945ee59ac956c0b38064952d8b44403a18fbdc9ac956c0f9821612308b4440
+      bbox:
+      - -91.1502437
+      - 41.0873286
+      - -91.1500771
+      - 41.0874261
     metadata:
       nrhp:
         ref: '100009486'
@@ -175,37 +220,70 @@ models:
           areaM2: 85.2
           name: null
           evidence: []
+      footprintNote: one-of-several
+      quality:
+        verdict: HELD
+        mean_score: 2.6
+        scores:
+          massing_roof: 3
+          openings_bays: 2
+          features: 2
+          materials_color: 3
+          footprint_fit: 3
+        footprint_problem: one-of-several
+        held_reason: 'Independent re-judge stage 5 below bar, substitute-source/text-only: NPS nomination not digitized, no
+          photo viewed; tower/belfry/window form inferred, sash shards, cemetery not modelled'
+        review_status: independent re-judge stage 5 2026-12-31 (Iowa W2-9, not sculptor); see JUDGE.md
+        evidence_gap: 'TEXT-ONLY / substitute source: NPS Text and Photos PDFs are not-digitized placeholders (paced fetch
+          by judge). Judged against sculptor-cited local church history (1905 frame, H. O. Pease plans, bell in belfry) +
+          footprint only. NOT photo-reviewed; unseen elevations undocumented.'
+        note: ship everything, quality noted; iterate up to 10 while improving
   ad9a30c5-841a-498e-bfc6-991349a63c63:
     gersId: ad9a30c5-841a-498e-bfc6-991349a63c63
     nrhpRefs:
     - '100010863'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS ad9a30c5-841a-498e-bfc6-991349a63c63 score 34.7 dist 5.3m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.10; nomination Text/Photos not digitized (NPS stub), main-roof/side-rear fenestration
+      inferred from secondary sources; see JUDGE.md Re-Judge
+    heldRefs:
+    - '100010863'
     county: Louisa
     countySlug: louisa
     alsoInCounties: []
     overture:
     - gersId: ad9a30c5-841a-498e-bfc6-991349a63c63
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 217968
+    sha256: 9865cbdc7410bf63ef4cabaca0c08e54af06b42d088e9dc19e1492197e0b09a0
     web:
     - ref: '100010863'
       name: Mellinger Memorial Library
       city: Morning Sun
       county: Louisa
       address: 11 East Division Street
-      lon: -91.25518999999997
-      lat: 41.09570000000008
+      lon: -91.25509674
+      lat: 41.09563729
       gers: ad9a30c5-841a-498e-bfc6-991349a63c63
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.4
+      total: 14.4
+    anchor:
+      lon: -91.25509674
+      lat: 41.09563729
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000090000001766a19d53d056c0b6ecb5453e8c4440ec39443756d056c0ce5c96653e8c4440f871344756d056c035d252793b8c444071b7da7951d056c0eeafc33d3b8c44400660a86851d056c0101e12633e8c4440703e75ac52d056c01c5602733e8c4440e89f85a952d056c0da4ccf053f8c44402fa86f9953d056c0fdc68d113f8c44401766a19d53d056c0b6ecb5453e8c4440
+      bbox:
+      - -91.25527954101562
+      - 41.09555435180664
+      - -91.25496673583984
+      - 41.09567642211914
     metadata:
       nrhp:
         ref: '100010863'
@@ -259,38 +337,69 @@ models:
           areaM2: 214.5
           name: null
           evidence: []
-  2e8fa944-47b4-4a90-a1bd-54b0b217ebc3:
-    gersId: 2e8fa944-47b4-4a90-a1bd-54b0b217ebc3
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.1
+        mean: 3.1
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: independent re-judge mean 3.10; nomination Text/Photos not digitized (NPS stub), main-roof/side-rear
+          fenestration inferred from secondary sources; see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-10 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
+  9056178e-d617-4ef7-828b-f3865fe72fd2:
+    gersId: 9056178e-d617-4ef7-828b-f3865fe72fd2
     nrhpRefs:
     - '73000735'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 2e8fa944-47b4-4a90-a1bd-54b0b217ebc3 score 27.8 dist 12.2m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.20; belfry/wing improved but roof/wing proportions and sash vs 1972 photo, reassigned
+      GERS 9056178e needs coordinator index update; see JUDGE.md Re-Judge
+    heldRefs:
+    - '73000735'
     county: Louisa
     countySlug: louisa
     alsoInCounties: []
     overture:
-    - gersId: 2e8fa944-47b4-4a90-a1bd-54b0b217ebc3
+    - gersId: 9056178e-d617-4ef7-828b-f3865fe72fd2
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 238696
+    sha256: c8f386f65b2dd6e04563dbc994f41e49f9d2f421fb8ca5b111b57153b5b94191
     web:
     - ref: '73000735'
       name: Columbus Junction School 1882-1920
       city: Columbus Junction
       county: Louisa
       address: 122 E. Maple St.
-      lon: -91.36044476399996
-      lat: 41.27674065400004
-      gers: 2e8fa944-47b4-4a90-a1bd-54b0b217ebc3
-      eave: null
-      total: null
-    anchor: null
+      lon: -91.36024449
+      lat: 41.27639794
+      gers: 9056178e-d617-4ef7-828b-f3865fe72fd2
+      eave: 8.3
+      total: 15.4
+    anchor:
+      lon: -91.36024449
+      lat: 41.27639794
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000009000000e7a095c50ed756c0fd4b529962a344401c9ab2d30fd756c06e916a8e62a34440450257c30fd756c08250830e5fa344400bd9d4d40dd756c07646a5225fa344402f3c8ace0dd756c083b2dfc95da3444083401d450cd756c08eeacfd95da34440e89260600cd756c09db3aaca63a344402e7e09cb0ed756c02c4080b163a34440e7a095c50ed756c0fd4b529962a34440
+      bbox:
+      - -91.36034393310547
+      - 41.27629852294922
+      - -91.36012268066406
+      - 41.2764892578125
     metadata:
       nrhp:
         ref: '73000735'
@@ -344,37 +453,69 @@ models:
           areaM2: 161.4
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: none
+        held_reason: independent re-judge mean 3.20; belfry/wing improved but roof/wing proportions and sash vs 1972 photo,
+          reassigned GERS 9056178e needs coordinator index update; see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-10 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   f8898182-88d5-48ec-9ee5-7378990eedd3:
     gersId: f8898182-88d5-48ec-9ee5-7378990eedd3
     nrhpRefs:
     - '79003698'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS f8898182-88d5-48ec-9ee5-7378990eedd3 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.00; historic 7.0x11.7 m modelled but Overture outline 8.5x19.7 m excess length
+      unresolved (wrong-shape); see JUDGE.md Re-Judge
+    heldRefs:
+    - '79003698'
     county: Louisa
     countySlug: louisa
     alsoInCounties: []
     overture:
     - gersId: f8898182-88d5-48ec-9ee5-7378990eedd3
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 64832
+    sha256: 754a75c86128cf18caef859c4a6324c51fac0182b41239b868deb7795cf964d1
     web:
     - ref: '79003698'
       name: Bethel Church
       city: Morning Star
       county: Louisa
       address: NE of Morning Star, off US 61
-      lon: -91.18774446999998
-      lat: 41.10999633100005
+      lon: -91.18770446
+      lat: 41.10993308
       gers: f8898182-88d5-48ec-9ee5-7378990eedd3
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.3
+      total: 6.4
+    anchor:
+      lon: -91.18770446
+      lat: 41.10993308
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000527fbdc202cc56c0d8f4a0a0148e4440da17755204cc56c08afb3493148e444028e3ce3b04cc56c07b606cc60e8e44409f4a17ac02cc56c05e19afd40e8e4440527fbdc202cc56c0d8f4a0a0148e4440
+      bbox:
+      - -91.1877670288086
+      - 41.109825134277344
+      - -91.18766021728516
+      - 41.110008239746094
     metadata:
       nrhp:
         ref: '79003698'
@@ -422,37 +563,69 @@ models:
           areaM2: 188.6
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 3.0
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: independent re-judge mean 3.00; historic 7.0x11.7 m modelled but Overture outline 8.5x19.7 m excess length
+          unresolved (wrong-shape); see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-10 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   1a9c9b29-6462-464f-8995-39ac4def314b:
     gersId: 1a9c9b29-6462-464f-8995-39ac4def314b
     nrhpRefs:
     - '81000253'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 1a9c9b29-6462-464f-8995-39ac4def314b score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.40; flat parapet roof now legible but eagle panels token and side/rear fenestration
+      regularised, not evidenced; see JUDGE.md Re-Judge
+    heldRefs:
+    - '81000253'
     county: Louisa
     countySlug: louisa
     alsoInCounties: []
     overture:
     - gersId: 1a9c9b29-6462-464f-8995-39ac4def314b
       version: 1
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 381438
+    sha256: 8dcc486ea3fd7a66564803d973ff40e20b88e7b7fe6f939898ae50a8eadf7875
     web:
     - ref: '81000253'
       name: Louisa County Courthouse
       city: Wapello
       county: Louisa
       address: Main St.
-      lon: -91.18609134999997
-      lat: 41.178651151000054
+      lon: -91.18611602
+      lat: 41.17871924
       gers: 1a9c9b29-6462-464f-8995-39ac4def314b
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 13.2
+    anchor:
+      lon: -91.18611602
+      lat: 41.17871924
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000050000008f0a52dfe8cb56c05546c8e5e4964440b707c666eccb56c0864666e4e2964440ed992501eacb56c09d4b7155d9964440fb3c4679e6cb56c06c4bd356db9644408f0a52dfe8cb56c05546c8e5e4964440
+      bbox:
+      - -91.18631744384766
+      - 41.17850112915039
+      - -91.18592834472656
+      - 41.178863525390625
     metadata:
       nrhp:
         ref: '81000253'
@@ -507,6 +680,23 @@ models:
           areaM2: 208.5
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: independent re-judge mean 3.40; flat parapet roof now legible but eagle panels token and side/rear fenestration
+          regularised, not evidenced; see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-10 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000512:
     gersId: null
     nrhpRefs:

@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 8
   finished: 0
-  held: 0
-  queued: 5
+  held: 5
+  queued: 0
   unmatched: 3
   publishableRefs: 0
 models:
@@ -21,33 +21,48 @@ models:
     gersId: 5005ef32-9b83-4cf1-af08-23877b9277d9
     nrhpRefs:
     - '77000517'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 5005ef32-9b83-4cf1-af08-23877b9277d9 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Footprint 13.9x15.1 m vs documented 52x27 ft incl. porches; stage-5 mansard/dormers/cresting improved but
+      block still near-square, dormer count/eave trim short of photo.
+    heldRefs:
+    - '77000517'
     county: Howard
     countySlug: howard
     alsoInCounties: []
     overture:
     - gersId: 5005ef32-9b83-4cf1-af08-23877b9277d9
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 407179
+    sha256: 24705b85bebf0da0b9bf960f310388e28d23c9ed88feb61ae586d5d8cfcba38c
     web:
     - ref: '77000517'
       name: Kellow House
       city: Cresco
       county: Howard
       address: 324 4th Ave., W.
-      lon: -92.12128866199998
-      lat: 43.37569850700004
+      lon: -92.1213728
+      lat: 43.37569713
       gers: 5005ef32-9b83-4cf1-af08-23877b9277d9
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.5
+      total: 9.8
+    anchor:
+      lon: -92.1213728
+      lat: 43.37569713
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b000000bf99982ec40757c0f59782da14b0454030f6b935c40757c00745f30016b045406d42b51cc30757c0e9fd350f16b045406138d730c30757c029e1534a19b04540005878f2c40757c0e1ecd63219b045404e3adbedc40757c07ccb417518b045402a029cdec50757c0c491ac6818b04540bfaa69cdc50757c07e33d6a315b045405411b8bfc40757c060ec18b215b045400c3444bac40757c04f9bccd314b04540bf99982ec40757c0f59782da14b04540
+      bbox:
+      - -92.121452
+      - 43.3756356
+      - -92.1212837
+      - 43.3757718
     metadata:
       nrhp:
         ref: '77000517'
@@ -106,6 +121,22 @@ models:
           name: null
           evidence:
           - dist 23.7m
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.2
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: Footprint width far exceeds documented 52x27 ft incl. porches; mansard too shallow/hip-like, dormers
+          undersized vs tall gabled dormers in photo.
+        review_status: independent re-judge 2026-12-31 (W2-8 stage-5, did not sculpt); cached NPS Text+Photos viewed, render.png
+          compared; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-77000518:
     gersId: null
     nrhpRefs:
@@ -270,37 +301,52 @@ models:
           areaM2: 139.4
           name: null
           evidence: []
-  679d6736-f0a3-480a-8d96-0bd2674d3f9b:
-    gersId: 679d6736-f0a3-480a-8d96-0bd2674d3f9b
+  ee3e1eb4-ad62-4993-84f3-67119882fc81:
+    gersId: ee3e1eb4-ad62-4993-84f3-67119882fc81
     nrhpRefs:
     - '81000246'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 679d6736-f0a3-480a-8d96-0bd2674d3f9b score 38.6 dist 1.4m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage 5 below bar: tiered cupola added but clock/pavilions barely read, hip roof and
+      blank 1964 additions dominate, sash panes render as bowtie shards; reassigned named footprint fits'
+    heldRefs:
+    - '81000246'
     county: Howard
     countySlug: howard
     alsoInCounties: []
     overture:
-    - gersId: 679d6736-f0a3-480a-8d96-0bd2674d3f9b
-      version: 4
+    - gersId: ee3e1eb4-ad62-4993-84f3-67119882fc81
+      version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 307251
+    sha256: ea7248e5a47871f8baf64ee89172ef5b7a2f24cb820a6d454c4a18396050c859
     web:
     - ref: '81000246'
       name: Howard County Courthouse
       city: Cresco
       county: Howard
       address: Elm St.
-      lon: -92.11761199599994
-      lat: 43.373869316000025
-      gers: 679d6736-f0a3-480a-8d96-0bd2674d3f9b
-      eave: null
-      total: null
-    anchor: null
+      lon: -92.11569575
+      lat: 43.37349173
+      gers: ee3e1eb4-ad62-4993-84f3-67119882fc81
+      eave: 9.5
+      total: 16.5
+    anchor:
+      lon: -92.11569575
+      lat: 43.37349173
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: true
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000130000009604a8a9650757c0b1ab240dc9af4540267d10b8640757c054d27943d0af454002d2a34e650757c0663d6b6dd0af454008a98020650757c0958dbdcdd1af454037f9d280660757c0065d0c2fd2af4540fb0e3455660757c06a36ea7cd3af4540c53a55be670757c02e0494e1d3af454018acdd1b680757c000e88b18d1af45409ba10271680757c048dc0830d1af4540308feb95680757c019e8da17d0af4540d6e7c5e4680757c0365daa2dd0af4540a6d65647690757c0b514353dcdaf4540300219f0680757c0d960e124cdaf4540a7913b11690757c0445f8b27ccaf45402aa105b2680757c03e2c8a0dccaf454035351a0a690757c0cf7c186bc9af454095cdc1d8670757c016e75e16c9af4540cb564dc6670757c0c3a04ca3c9af45409604a8a9650757c0b1ab240dc9af4540
+      bbox:
+      - -92.1158007
+      - 43.3733231
+      - -92.1155224
+      - 43.3736536
     metadata:
       nrhp:
         ref: '81000246'
@@ -357,38 +403,69 @@ models:
           areaM2: 333.0
           name: null
           evidence: []
-  153cfafb-ccb8-4bfa-875c-462cecfce328:
-    gersId: 153cfafb-ccb8-4bfa-875c-462cecfce328
+      footprintNote: none
+      quality:
+        verdict: HELD
+        mean_score: 3.0
+        scores:
+          massing_roof: 3
+          openings_bays: 2
+          features: 3
+          materials_color: 3
+          footprint_fit: 4
+        footprint_problem: none
+        held_reason: 'Independent re-judge stage 5 below bar: tiered cupola added but clock/pavilions barely read, hip roof
+          and blank 1964 additions dominate, sash panes render as bowtie shards; reassigned named footprint fits'
+        review_status: independent re-judge stage 5 2026-12-31 (Iowa W2-9, not sculptor); see JUDGE.md
+        evidence_gap: 'Photo-reviewed: NPS Text+Photos digitized and viewed by judge (front elevation); rear/side additions
+          undocumented in viewed photo.'
+        note: ship everything, quality noted; iterate up to 10 while improving
+  370b73e9-a212-412a-b2f5-da5eacc79007:
+    gersId: 370b73e9-a212-412a-b2f5-da5eacc79007
     nrhpRefs:
     - '82000408'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 153cfafb-ccb8-4bfa-875c-462cecfce328 score 31.3 dist 8.7m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'DEMOLISHED mid-1980s, removed from NRHP 2019; successor footprint; independent re-judge stage 5 below bar:
+      bell tower added but pyramid cap vs gabled clapboard tower, entrance arch not reading, sash shards'
+    heldRefs:
+    - '82000408'
     county: Howard
     countySlug: howard
     alsoInCounties: []
     overture:
-    - gersId: 153cfafb-ccb8-4bfa-875c-462cecfce328
+    - gersId: 370b73e9-a212-412a-b2f5-da5eacc79007
       version: 4
+    footprintProblem: demolished
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 362491
+    sha256: 2496e38a01d8c49b6f2d9c811ba730791e6afff2d33ad8b053039f3a9414ccd6
     web:
     - ref: '82000408'
       name: South Ward School
       city: Cresco
       county: Howard
       address: 500 S. Elm St.
-      lon: -92.11745927799996
-      lat: 43.367384971000035
-      gers: 153cfafb-ccb8-4bfa-875c-462cecfce328
-      eave: null
-      total: null
-    anchor: null
+      lon: -92.1173038
+      lat: 43.36723172
+      gers: 370b73e9-a212-412a-b2f5-da5eacc79007
+      eave: 9.0
+      total: 14.2
+    anchor:
+      lon: -92.1173038
+      lat: 43.36723172
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000005000000718797f1800757c0dd8b7967feae4540a61023df800757c05dc87e7104af4540b7d100de820757c0aac1ea7e04af4540814875f0820757c096c50e74feae4540718797f1800757c0dd8b7967feae4540
+      bbox:
+      - -92.1173669
+      - 43.3671388
+      - -92.1172407
+      - 43.3673247
     metadata:
       nrhp:
         ref: '82000408'
@@ -437,13 +514,30 @@ models:
           areaM2: 128.0
           name: null
           evidence: []
-        - gers: 54f4e0d2-4df4-45c0-af14-2f1aed169772
+        - gers: 23da4963-f89e-421b-a405-d90a68062972
           version: 4
           score: 0.0
-          distM: 273.3
-          areaM2: 100.6
+          distM: 287.5
+          areaM2: 138.5
           name: null
           evidence: []
+      footprintNote: demolished
+      quality:
+        verdict: HELD
+        mean_score: 2.4
+        scores:
+          massing_roof: 3
+          openings_bays: 2
+          features: 3
+          materials_color: 3
+          footprint_fit: 1
+        footprint_problem: demolished
+        held_reason: 'DEMOLISHED mid-1980s, removed from NRHP 2019; successor footprint; independent re-judge stage 5 below
+          bar: bell tower added but pyramid cap vs gabled clapboard tower, entrance arch not reading, sash shards'
+        review_status: independent re-judge stage 5 2026-12-31 (Iowa W2-9, not sculptor); see JUDGE.md
+        evidence_gap: "Photo-reviewed via photo embedded in NPS Text PDF (judge fetched paced); separate Photos PDF is not-digitized\
+          \ placeholder. Demolished \u2014 no current building to verify."
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-82002621:
     gersId: null
     nrhpRefs:
@@ -499,22 +593,6 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 5ef731c9-0823-48a3-956b-5819a81417b9
-          version: 4
-          score: 30.0
-          distM: 455.1
-          areaM2: 60.6
-          name: null
-          evidence:
-          - polygon-overlap 1.00
-        - gers: addd85c8-38bc-497a-b678-e9d082a18435
-          version: 4
-          score: 30.0
-          distM: 452.9
-          areaM2: 72.3
-          name: null
-          evidence:
-          - polygon-overlap 1.00
         - gers: 8b15dd13-6f43-49a3-b993-13b024641184
           version: 4
           score: 30.0
@@ -523,11 +601,27 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-        - gers: 77f743fc-23c7-4dd6-a29e-b67ea495ec68
+        - gers: 8f49ac4a-ed39-4518-910a-c327f9e1b282
           version: 4
           score: 30.0
-          distM: 393.1
-          areaM2: 267.0
+          distM: 347.8
+          areaM2: 217.7
+          name: null
+          evidence:
+          - polygon-overlap 1.00
+        - gers: a50f9872-faca-4ae2-8242-f12b9ced9c3c
+          version: 4
+          score: 30.0
+          distM: 334.3
+          areaM2: 206.1
+          name: null
+          evidence:
+          - polygon-overlap 1.00
+        - gers: acd15176-3585-4132-a82f-bbfb2c8d421b
+          version: 4
+          score: 30.0
+          distM: 338.1
+          areaM2: 59.2
           name: null
           evidence:
           - polygon-overlap 1.00
@@ -535,33 +629,48 @@ models:
     gersId: 306d6b1a-e951-4b11-a00a-97b1d0d21484
     nrhpRefs:
     - '86001437'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 306d6b1a-e951-4b11-a00a-97b1d0d21484 score 36.3 dist 3.7m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage 5 below bar: roof flattened but still reads conical not low 16-section gambrel,
+      door shards, silo cap ring, wall colour unverified; ML outline rectangle vs documented 16-gon 70 ft dia.'
+    heldRefs:
+    - '86001437'
     county: Howard
     countySlug: howard
     alsoInCounties: []
     overture:
     - gersId: 306d6b1a-e951-4b11-a00a-97b1d0d21484
       version: 4
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 116318
+    sha256: 8e5645edc08c3b6f9ec3e6dad56d988bc4cfd3a225c364f9693f9a2162f1bb1b
     web:
     - ref: '86001437'
       name: Polygonal Barn, New Oregon Township
       city: Cresco
       county: Howard
       address: Off IA 39
-      lon: -92.12751495299995
-      lat: 43.22555120800007
+      lon: -92.12751325
+      lat: 43.22566825
       gers: 306d6b1a-e951-4b11-a00a-97b1d0d21484
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 11.0
+    anchor:
+      lon: -92.12751325
+      lat: 43.22566825
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000008c2d0439280857c00bd5cdc5df9c454057ec2fbb270857c085268925e59c4540c13a8e1f2a0857c0eaebf99ae59c4540de3994a12a0857c04016a243e09c45408c2d0439280857c00bd5cdc5df9c4540
+      bbox:
+      - -92.127602
+      - 43.225579
+      - -92.127425
+      - 43.225757
     metadata:
       nrhp:
         ref: '86001437'
@@ -615,38 +724,69 @@ models:
           areaM2: 143.5
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean_score: 2.4
+        scores:
+          massing_roof: 3
+          openings_bays: 2
+          features: 3
+          materials_color: 2
+          footprint_fit: 2
+        footprint_problem: wrong-shape
+        held_reason: 'Independent re-judge stage 5 below bar: roof flattened but still reads conical not low 16-section gambrel,
+          door shards, silo cap ring, wall colour unverified; ML outline rectangle vs documented 16-gon 70 ft dia.'
+        review_status: independent re-judge stage 5 2026-12-31 (Iowa W2-9, not sculptor); see JUDGE.md
+        evidence_gap: "Photo-reviewed: NPS Text+Photos digitized/viewed (one distant elevation); wall colour not verifiable\
+          \ from B/W photo \u2014 red remains an assumption, labelled."
+        note: ship everything, quality noted; iterate up to 10 while improving
   c2e327bc-8cdc-4418-a412-f9053a3e54b1:
     gersId: c2e327bc-8cdc-4418-a412-f9053a3e54b1
     nrhpRefs:
     - '88002806'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS c2e327bc-8cdc-4418-a412-f9053a3e54b1 score 22.6 dist 17.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Independent re-judge stage 5 below bar: outline merges east later bank/addition (too-big); side sash present
+      but sharded/slit-like, porch columns/balustrade and sign barely read'
+    heldRefs:
+    - '88002806'
     county: Howard
     countySlug: howard
     alsoInCounties: []
     overture:
     - gersId: c2e327bc-8cdc-4418-a412-f9053a3e54b1
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 210890
+    sha256: d93fdf6e025076df84b4a6141f07238ea88569f93ec3ce6ce08f7328a990f089
     web:
     - ref: '88002806'
       name: Bohemian Savings Bank
       city: Protivin
       county: Howard
       address: Main St.
-      lon: -92.09080837799996
-      lat: 43.21806163600007
+      lon: -92.09045762
+      lat: 43.21810645
       gers: c2e327bc-8cdc-4418-a412-f9053a3e54b1
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 7.4
+    anchor:
+      lon: -92.09045762
+      lat: 43.21810645
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b0000003a8f2f46c90557c0106734a8ec9b45404ccc0e4cc90557c0aaf7af07ee9b45406e23545fcc0557c07a4501eced9b4540926f0047cc0557c012d5004ae89b4540ce48ced3ca0557c0cb0e9656e89b4540c227e7d5ca0557c0d6d0bcd2e89b45406f46cd57c90557c024ca28e0e89b45407562c55fc90557c0c91ccbbbea9b4540c935aa78c80557c09a982ec4ea9b454099b10d81c80557c04b23c1afec9b45403a8f2f46c90557c0106734a8ec9b4540
+      bbox:
+      - -92.0905989
+      - 43.2180264
+      - -92.0903608
+      - 43.2182016
     metadata:
       nrhp:
         ref: '88002806'
@@ -702,3 +842,20 @@ models:
           areaM2: 746.8
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean_score: 2.8
+        scores:
+          massing_roof: 4
+          openings_bays: 2
+          features: 3
+          materials_color: 3
+          footprint_fit: 2
+        footprint_problem: too-big
+        held_reason: 'Independent re-judge stage 5 below bar: outline merges east later bank/addition (too-big); side sash
+          present but sharded/slit-like, porch columns/balustrade and sign barely read'
+        review_status: independent re-judge stage 5 2026-12-31 (Iowa W2-9, not sculptor); see JUDGE.md
+        evidence_gap: 'Photo-reviewed: NPS Text+Photos digitized/viewed (front/side elevation, sign front). Rear porch undocumented
+          in viewed photos.'
+        note: ship everything, quality noted; iterate up to 10 while improving

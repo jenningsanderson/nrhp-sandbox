@@ -11,11 +11,11 @@ boundsEnvelopePlus1km:
 - 41.048075
 counts:
   entries: 8
-  finished: 0
-  held: 0
-  queued: 5
+  finished: 4
+  held: 1
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   unmatched-00001074:
     gersId: null
@@ -104,38 +104,45 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-  e89cbf58-4812-4724-8ff6-7a3530a0ebc8:
-    gersId: e89cbf58-4812-4724-8ff6-7a3530a0ebc8
+  ebc65fff-130b-4f44-a96f-97c63ccd63cc:
+    gersId: ebc65fff-130b-4f44-a96f-97c63ccd63cc
     nrhpRefs:
     - '06001161'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS e89cbf58-4812-4724-8ff6-7a3530a0ebc8 score 33.3 dist 6.7m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Clarke
     countySlug: clarke
     alsoInCounties: []
     overture:
-    - gersId: e89cbf58-4812-4724-8ff6-7a3530a0ebc8
-      version: 4
+    - gersId: ebc65fff-130b-4f44-a96f-97c63ccd63cc
+      version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 998283
+    sha256: 791903abad9a59712c44ef7c0146195e5bc4ca4abdd14d2c1e6b4ead79ad6815
     web:
     - ref: '06001161'
       name: Cowles, George H and Alice Spaulding, House
       city: Osceola
       county: Clarke
       address: 229 W. Cass St.
-      lon: -93.76935415699995
-      lat: 41.03412842600005
-      gers: e89cbf58-4812-4724-8ff6-7a3530a0ebc8
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.7691191125
+      lat: 41.0323754
+      gers: ebc65fff-130b-4f44-a96f-97c63ccd63cc
+      eave: 7.6
+      total: 11.4
+    anchor:
+      lon: -93.7691191125
+      lat: 41.0323754
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000090000001219b1aa397157c047a753c323844440897ac1a7397157c08fa1084e228444406d6aea86377157c0f4dc4257228444406765fb90377157c04bb43fab278444405f121db8397157c0e67805a2278444400c14c2b4397157c0d5e539c7258444408904f8133a7157c0ab668cc525844440a146c60f3a7157c01d28a6c1238444401219b1aa397157c047a753c323844440
     metadata:
       nrhp:
         ref: '06001161'
@@ -192,38 +199,61 @@ models:
           areaM2: 156.6
           name: null
           evidence: []
-  72aa2b94-73e6-4a26-836a-513659613834:
-    gersId: 72aa2b94-73e6-4a26-836a-513659613834
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-6 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
+  639cd0fe-ba30-4325-ba5f-7ad881892342:
+    gersId: 639cd0fe-ba30-4325-ba5f-7ad881892342
     nrhpRefs:
     - 08001283
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 72aa2b94-73e6-4a26-836a-513659613834 score 32.7 dist 7.3m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Clarke
     countySlug: clarke
     alsoInCounties: []
     overture:
-    - gersId: 72aa2b94-73e6-4a26-836a-513659613834
+    - gersId: 639cd0fe-ba30-4325-ba5f-7ad881892342
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 629572
+    sha256: 60b3316095a7f22a5dd9e3c3ca75816205a4f073737def0015a203a7a179881b
     web:
     - ref: 08001283
       name: Chicago, Burlington and Quincy Depot
       city: Osceola
       county: Clarke
       address: 215 N. Main St.
-      lon: -93.76514063499997
-      lat: 41.03907494600003
-      gers: 72aa2b94-73e6-4a26-836a-513659613834
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.7650275
+      lat: 41.03716665
+      gers: 639cd0fe-ba30-4325-ba5f-7ad881892342
+      eave: 4.6
+      total: 6.5
+    anchor:
+      lon: -93.7650275
+      lat: 41.03716665
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000ad9fa3faf37057c05f155e38c6844440b0027cb7f97057c0eb3e5b62c084444087e52a71f87057c01c2b8c88bd844440848252b4f27057c090018f5ec3844440ad9fa3faf37057c05f155e38c6844440
     metadata:
       nrhp:
         ref: 08001283
@@ -281,6 +311,22 @@ models:
           name: null
           evidence:
           - dist 18.0m
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.7
+        mean: 3.7
+        scores:
+          massing_roof: 4.0
+          openings_bays: 4.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.5
+        footprint_fit: 3.5
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-6 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-100001971:
     gersId: null
     nrhpRefs:
@@ -369,38 +415,46 @@ models:
           name: null
           evidence:
           - polygon-overlap 1.00
-  5eed6931-07b6-45ce-9d2f-219429252bc9:
-    gersId: 5eed6931-07b6-45ce-9d2f-219429252bc9
+  e203f85a-e348-449a-a519-22dd01b21d8b:
+    gersId: e203f85a-e348-449a-a519-22dd01b21d8b
     nrhpRefs:
     - '10000421'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 5eed6931-07b6-45ce-9d2f-219429252bc9 score 28.6 dist 11.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge stage-5 mean 3.40 below pass bar; see JUDGE.md Re-Judge
+    heldRefs:
+    - '10000421'
     county: Clarke
     countySlug: clarke
     alsoInCounties: []
     overture:
-    - gersId: 5eed6931-07b6-45ce-9d2f-219429252bc9
-      version: 2
+    - gersId: e203f85a-e348-449a-a519-22dd01b21d8b
+      version: 1
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1054597
+    sha256: 6e0d086591bf5e9b51b7844f62ed4189061d226e9b7a6395ea0aed5b7bd6c312
     web:
     - ref: '10000421'
       name: Osceola Masonic Block
       city: Osceola
       county: Clarke
       address: 101-103 S Main St
-      lon: -93.76555188999998
-      lat: 41.036576971000045
-      gers: 5eed6931-07b6-45ce-9d2f-219429252bc9
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.76539434
+      lat: 41.03473386
+      gers: e203f85a-e348-449a-a519-22dd01b21d8b
+      eave: 11.6
+      total: 12.6
+    anchor:
+      lon: -93.76539434
+      lat: 41.03473386
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000006000000d73ed301ff7057c0890b40a374844440e97bb207ff7057c0ded38b907084444080c05ebcfa7057c091da1f8370844440df27582dfa7057c0d29b9b8070844440cdea7827fa7057c01293269474844440d73ed301ff7057c0890b40a374844440
     metadata:
       nrhp:
         ref: '10000421'
@@ -456,38 +510,61 @@ models:
           areaM2: 124.7
           name: null
           evidence: []
-  88764520-262c-44e7-aca0-0dbcca7b1d9e:
-    gersId: 88764520-262c-44e7-aca0-0dbcca7b1d9e
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.4
+        mean: 3.4
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: independent re-judge stage-5 mean 3.40 below pass bar; see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-6 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
+  16aeb303-7ff2-43c0-b312-e531c5c548f2:
+    gersId: 16aeb303-7ff2-43c0-b312-e531c5c548f2
     nrhpRefs:
     - '77000501'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 88764520-262c-44e7-aca0-0dbcca7b1d9e score 26.2 dist 13.8m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Clarke
     countySlug: clarke
     alsoInCounties: []
     overture:
-    - gersId: 88764520-262c-44e7-aca0-0dbcca7b1d9e
+    - gersId: 16aeb303-7ff2-43c0-b312-e531c5c548f2
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 293834
+    sha256: 55b6c5f15e2366a0a9dd021ca91c9a36954235482ccc7bb449aad37dca43df8a
     web:
     - ref: '77000501'
       name: Webster, Dickinson, House
       city: Osceola
       county: Clarke
       address: 609 W. Jefferson St.
-      lon: -93.76755165699996
-      lat: 41.03667174000003
-      gers: 88764520-262c-44e7-aca0-0dbcca7b1d9e
-      eave: null
-      total: null
-    anchor: null
+      lon: -93.77408551666667
+      lat: 41.0338494
+      gers: 16aeb303-7ff2-43c0-b312-e531c5c548f2
+      eave: 3.5
+      total: 6.4
+    anchor:
+      lon: -93.77408551666667
+      lat: 41.0338494
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (hidden_files/iowa-2026-12-31)
+      footprint_version: 4
+      footprint_wkb_hex: 01030000000100000007000000726836348a7157c051ffb4ac568444407d6cdcac8b7157c033b8f7ba568444402a858abb8b7157c058b4ef4053844440428875f4897157c023fd512f538444407e2df9e9897157c03348669a558444402486d3388a7157c08746c19d55844440726836348a7157c051ffb4ac56844440
     metadata:
       nrhp:
         ref: '77000501'
@@ -545,6 +622,22 @@ models:
           name: null
           evidence:
           - dist 19.9m
+      footprintNote: too-big
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 3.0
+        footprint_fit: 3.0
+        footprint_problem: too-big
+        held_reason: null
+        review_status: independent judge (did not sculpt), 2026-12-31 Iowa W2-6 stage-3; see JUDGE.md
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-83000348:
     gersId: null
     nrhpRefs:
@@ -610,10 +703,10 @@ models:
     gersId: 22fd558d-23b3-4a54-9523-4ba251c95005
     nrhpRefs:
     - '96000361'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 22fd558d-23b3-4a54-9523-4ba251c95005 score 39.8 dist 0.2m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Clarke
     countySlug: clarke
@@ -621,22 +714,35 @@ models:
     overture:
     - gersId: 22fd558d-23b3-4a54-9523-4ba251c95005
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 648329
+    sha256: cee2c8672f231c5884aa90249fa6bcde62208aa09212d60caec3703cba53a343
     web:
     - ref: '96000361'
       name: Temple, Marcellus Luther and Julia Protzman, House
       city: Osceola
       county: Clarke
       address: 502 S. Main St.
-      lon: -93.76603956499997
-      lat: 41.02938527100008
+      lon: -93.76605687
+      lat: 41.02933327
       gers: 22fd558d-23b3-4a54-9523-4ba251c95005
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 10.6
+    anchor:
+      lon: -93.76605687
+      lat: 41.02933327
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (geometry supplied for wave)
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000007000000a4e4d539067157c062d119bdbf8344405602733e067157c044280010c18344402dcb7cac057157c0c1a50815c18344400968c7b2057157c031410ddfc28344406c38d153097157c0d80fb1c1c2834440dd7de948097157c0861dc6a4bf834440a4e4d539067157c062d119bdbf834440
+      bbox:
+      - -93.76619720458984
+      - 41.0292854309082
+      - -93.7659683227539
+      - 41.02938461303711
     metadata:
       nrhp:
         ref: '96000361'
@@ -691,3 +797,19 @@ models:
           areaM2: 161.6
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-7 stage-5 PASS; see JUDGE.md Re-Judge
+        footprint_problem: none
+        held_reason: null
+        note: ship everything, quality noted; iterate up to 10 while improving

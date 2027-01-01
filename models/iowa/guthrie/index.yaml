@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 8
   finished: 0
-  held: 0
-  queued: 6
+  held: 6
+  queued: 0
   unmatched: 2
   publishableRefs: 0
 models:
@@ -21,33 +21,47 @@ models:
     gersId: 3693c913-a352-40db-a6da-67080d02aa51
     nrhpRefs:
     - 00001478
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 3693c913-a352-40db-a6da-67080d02aa51 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.30 below bar / footprint none; see JUDGE.md Re-Judge
+    heldRefs:
+    - 00001478
     county: Guthrie
     countySlug: guthrie
     alsoInCounties: []
     overture:
     - gersId: 3693c913-a352-40db-a6da-67080d02aa51
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 1534156
+    sha256: dbf10ee5b10095d1ecdce78c9e2e255b5ec50a65850cefc9809cd552ff39dd1c
     web:
     - ref: 00001478
       name: All Saints Catholic Church
       city: Stuart
       county: Guthrie
       address: 420 N. Fremont
-      lon: -94.31756669199996
-      lat: 41.50702183200008
+      lon: -94.3173906
+      lat: 41.5070536
       gers: 3693c913-a352-40db-a6da-67080d02aa51
-      eave: null
-      total: null
-    anchor: null
+      eave: 12.8
+      total: 19.5
+    anchor:
+      lon: -94.3173906
+      lat: 41.5070536
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (geometry supplied for wave)
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000b00000083c30b22529457c0d5b0df13ebc044403ac95697539457c005357c0bebc044409ad18f86539457c0aa6400a8e2c04440efe192e34e9457c04b5cc7b8e2c04440d89fc4e74e9457c03e7ac37de4c044406d37c1374d9457c00ef62686e4c0444056f5f23b4d9457c0124bcadde7c044404feacbd24e9457c042cf66d5e7c044404feacbd24e9457c06571ff91e9c0444083c30b22529457c094f59b89e9c0444083c30b22529457c0d5b0df13ebc04440
+      bbox:
+      - -94.3176040649414
+      - 41.50691604614258
+      - -94.31719970703125
+      - 41.50717544555664
     metadata:
       nrhp:
         ref: 00001478
@@ -103,6 +117,22 @@ models:
           areaM2: 61.5
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: HELD
+        score: 3.3
+        mean: 3.3
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-7 stage-5 HELD; see JUDGE.md Re-Judge
+        footprint_problem: none
+        held_reason: independent re-judge mean 3.30 below bar / footprint none; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-09000610:
     gersId: null
     nrhpRefs:
@@ -193,33 +223,47 @@ models:
     gersId: a922ef7c-70d0-4b89-ad03-7fec0f5da046
     nrhpRefs:
     - '100003261'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS a922ef7c-70d0-4b89-ad03-7fec0f5da046 score 140.4 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.30 below bar / footprint too-small; see JUDGE.md Re-Judge
+    heldRefs:
+    - '100003261'
     county: Guthrie
     countySlug: guthrie
     alsoInCounties: []
     overture:
     - gersId: a922ef7c-70d0-4b89-ad03-7fec0f5da046
       version: 2
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 502560
+    sha256: 89bf86a6362fa4759a5478c21800ef3c7120145839aa5cceb455d782ea646844
     web:
     - ref: '100003261'
       name: Yale High School Gymnasium
       city: Yale
       county: Guthrie
       address: 414 Lincoln St.
-      lon: -94.35713561643834
-      lat: 41.774327488584554
+      lon: -94.35712082
+      lat: 41.77439428
       gers: a922ef7c-70d0-4b89-ad03-7fec0f5da046
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.9
+      total: 9.1
+    anchor:
+      lon: -94.35712082
+      lat: 41.77439428
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (geometry supplied for wave)
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000140000006b73ad07dd9657c037be9b1320e3444077ab9d17dd9657c0f6baa0191fe34440185e49f2dc9657c03235ae241ee34440d729a09adc9657c05ca0ee4d1de34440ad09b31adc9657c0fdb15aaa1ce34440727ed470db9657c063635e471ce34440137937bbda9657c027a7d13f1ce344404f4f690eda9657c074fc61951ce34440e456f77ed99657c027e9503c1de344403ee7131ed99657c074f629221ee34440b51a12f7d89657c02c723e2b1fe34440fc0e8f0ed99657c0ccab843820e344408b259b61d99657c03c331c2a21e34440a208a9dbd99657c0951cc1d721e34440a8dce973da9657c000e7204322e344402529441bdb9657c083972a6222e34440ad9685c0db9657c03670ac3022e34440a12de752dc9657c02aae85b421e344401e3526c4dc9657c0198b4bfa20e344406b73ad07dd9657c037be9b1320e34440
+      bbox:
+      - -94.35724639892578
+      - 41.774295806884766
+      - -94.35697937011719
+      - 41.77449035644531
     metadata:
       nrhp:
         ref: '100003261'
@@ -278,38 +322,69 @@ models:
           areaM2: 245.3
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 3.3
+        mean: 3.3
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-7 stage-5 HELD; see JUDGE.md Re-Judge
+        footprint_problem: too-small
+        held_reason: independent re-judge mean 3.30 below bar / footprint too-small; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   e845638d-d5b8-47bc-b116-a67b52ac60f5:
     gersId: e845638d-d5b8-47bc-b116-a67b52ac60f5
     nrhpRefs:
     - '13000924'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS e845638d-d5b8-47bc-b116-a67b52ac60f5 score 27.5 dist 12.5m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 2.90 below bar / footprint too-small; see JUDGE.md Re-Judge
+    heldRefs:
+    - '13000924'
     county: Guthrie
     countySlug: guthrie
     alsoInCounties: []
     overture:
     - gersId: e845638d-d5b8-47bc-b116-a67b52ac60f5
       version: 1
+    - gersId: 2bee35c8-ab65-4ea7-b8d9-1a74f63e9647
+      version: 2
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 674056
+    sha256: 4efa6285ceb1673b5c4f72c803aafa72ce2204b5f4fc56f293af34cc278486a6
     web:
     - ref: '13000924'
       name: Sexton Hotel
       city: Stuart
       county: Guthrie
       address: 203 E. Front St.
-      lon: -94.31703234199995
-      lat: 41.50571137400004
+      lon: -94.31725
+      lat: 41.505717
       gers: e845638d-d5b8-47bc-b116-a67b52ac60f5
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.9
+      total: 8.6
+    anchor:
+      lon: -94.31725
+      lat: 41.505717
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (geometry supplied for wave)
+      footprint_version: 1
+      footprint_wkb_hex: 010300000001000000050000005038bbb54c9457c00b7e1b62bcc04440a81b28f04e9457c00b7e1b62bcc04440a81b28f04e9457c0f4893c49bac044405038bbb54c9457c0f4893c49bac044405038bbb54c9457c00b7e1b62bcc04440
+      bbox:
+      - -94.31732177734375
+      - 41.50568389892578
+      - -94.31716918945312
+      - 41.50575256347656
     metadata:
       nrhp:
         ref: '13000924'
@@ -365,37 +440,67 @@ models:
           areaM2: 72.1
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-7 stage-5 HELD; see JUDGE.md Re-Judge
+        footprint_problem: too-small
+        held_reason: independent re-judge mean 2.90 below bar / footprint too-small; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   655f211a-7ade-4bad-8de8-95584519e0b5:
     gersId: 655f211a-7ade-4bad-8de8-95584519e0b5
     nrhpRefs:
     - '86001433'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 655f211a-7ade-4bad-8de8-95584519e0b5 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.20 below bar / footprint wrong-shape; see JUDGE.md Re-Judge
+    heldRefs:
+    - '86001433'
     county: Guthrie
     countySlug: guthrie
     alsoInCounties: []
     overture:
     - gersId: 655f211a-7ade-4bad-8de8-95584519e0b5
       version: 1
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 415893
+    sha256: cdd67d55db5ab39fc16be4733be9aac1d7e5c188ce6d04a7ab67faff4f74a8a4
     web:
     - ref: '86001433'
       name: Octagon Barn, Richland Township
       city: Jamaica
       county: Guthrie
       address: Off IA 141
-      lon: -94.33643372099999
-      lat: 41.82321884600003
+      lon: -94.336382
+      lat: 41.8231895
       gers: 655f211a-7ade-4bad-8de8-95584519e0b5
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.85
+    anchor:
+      lon: -94.336382
+      lat: 41.8231895
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (geometry supplied for wave)
+      footprint_version: 1
+      footprint_wkb_hex: 01030000000100000005000000ccb6d3d6889557c0603e59315ce9444062821abe859557c08fc2f5285ce944407ac4e8b9859557c0bdaab35a60e94440e4f8a1d2889557c08d26176360e94440ccb6d3d6889557c0603e59315ce94440
+      bbox:
+      - -94.33647918701172
+      - 41.823123931884766
+      - -94.33627319335938
+      - 41.82325744628906
     metadata:
       nrhp:
         ref: '86001433'
@@ -450,6 +555,22 @@ models:
           areaM2: 67.9
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-7 stage-5 HELD; see JUDGE.md Re-Judge
+        footprint_problem: wrong-shape
+        held_reason: independent re-judge mean 3.20 below bar / footprint wrong-shape; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-90001671:
     gersId: null
     nrhpRefs:
@@ -540,33 +661,47 @@ models:
     gersId: 0996536d-9cdb-426d-befa-0aaf75cfe0c2
     nrhpRefs:
     - '96000400'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 0996536d-9cdb-426d-befa-0aaf75cfe0c2 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 3.20 below bar / footprint too-big; see JUDGE.md Re-Judge
+    heldRefs:
+    - '96000400'
     county: Guthrie
     countySlug: guthrie
     alsoInCounties: []
     overture:
     - gersId: 0996536d-9cdb-426d-befa-0aaf75cfe0c2
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 964080
+    sha256: a8f46b0d352439b65020c053389d25933fa22c507ddf2467fb18d527938b59e1
     web:
     - ref: '96000400'
       name: Masonic Temple Building
       city: Stuart
       county: Guthrie
       address: 1311 N. 2nd St.
-      lon: -94.31884606199998
-      lat: 41.505115646000036
+      lon: -94.31875813
+      lat: 41.50517819
       gers: 0996536d-9cdb-426d-befa-0aaf75cfe0c2
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.6
+      total: 21.5
+    anchor:
+      lon: -94.31875813
+      lat: 41.50517819
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12.json (geometry supplied for wave)
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000001100000029cc7b9c699457c0f6d4eaababc04440dbfae93f6b9457c0f6d4eaababc04440c3b81b446b9457c0dcf3fc69a3c04440b0ae0ad4629457c03bfc3559a3c04440c7f0d8cf629457c062f3716da8c044403e079623649457c062f3716da8c044405649641f649457c0732a1900aac044400fb743c3629457c002b7eee6a9c044400fb743c3629457c0fcc56cc9aac0444037fc6eba659457c0cc41d0d1aac0444037fc6eba659457c04963b48eaac044400c01c0b1679457c04963b48eaac044400c01c0b1679457c0bb0a293fa9c04440cbf78c44689457c0bb0a293fa9c04440e2395b40689457c048fb1f60adc0444029cc7b9c699457c018778368adc0444029cc7b9c699457c0f6d4eaababc04440
+      bbox:
+      - -94.31906127929688
+      - 41.50497817993164
+      - -94.31852722167969
+      - 41.50529861450195
     metadata:
       nrhp:
         ref: '96000400'
@@ -614,44 +749,75 @@ models:
           areaM2: 349.3
           name: null
           evidence: []
-        - gers: 3cc85c73-94fb-49cd-a293-fda79f28b59b
+        - gers: 6d47669a-c492-4f60-8f4b-3cf1203c1a60
           version: 4
           score: 0.0
-          distM: 294.2
-          areaM2: 142.4
+          distM: 295.3
+          areaM2: 255.4
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 3.2
+        mean: 3.2
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_fit: 2.0
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-7 stage-5 HELD; see JUDGE.md Re-Judge
+        footprint_problem: too-big
+        held_reason: independent re-judge mean 3.20 below bar / footprint too-big; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   0b864e90-37fa-4d77-affc-a8407901ddb8:
     gersId: 0b864e90-37fa-4d77-affc-a8407901ddb8
     nrhpRefs:
     - '98001206'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 0b864e90-37fa-4d77-affc-a8407901ddb8 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Footprint ~2.7x documented cabin+lean-to area (149.5 m2 vs ~55 m2); stage-5 white weatherboard/saltbox/entry
+      hood now read correctly but footprint fit fails gate.
+    heldRefs:
+    - '98001206'
     county: Guthrie
     countySlug: guthrie
     alsoInCounties: []
     overture:
     - gersId: 0b864e90-37fa-4d77-affc-a8407901ddb8
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 69561
+    sha256: fd8e484d2fa726b5d1feb619b697141269beb50e769315e0257911e23469a786
     web:
     - ref: '98001206'
       name: Cretsinger, John, House
       city: Coon Rapids
       county: Guthrie
       address: 1363 Burl Ln.
-      lon: -94.71460691499999
-      lat: 41.81279280800004
+      lon: -94.714535
+      lat: 41.812755
       gers: 0b864e90-37fa-4d77-affc-a8407901ddb8
-      eave: null
-      total: null
-    anchor: null
+      eave: 2.9
+      total: 4.7
+    anchor:
+      lon: -94.714535
+      lat: 41.812755
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 0103000000010000000500000036936fb6b9ad57c07e7214200ae8444040d9942bbcad57c07e7214200ae8444040d9942bbcad57c097361c9606e8444036936fb6b9ad57c097361c9606e8444036936fb6b9ad57c07e7214200ae84440
+      bbox:
+      - -94.71461
+      - 41.812701
+      - -94.71446
+      - 41.812809
     metadata:
       nrhp:
         ref: '98001206'
@@ -699,10 +865,26 @@ models:
           areaM2: 256.9
           name: null
           evidence: []
-        - gers: e99d3580-a9f3-41cd-9840-2673ca92304a
-          version: 2
+        - gers: e1698bb8-67e1-4f9c-91f8-fe9d73581c71
+          version: 1
           score: 0.0
-          distM: 98.1
-          areaM2: 244.4
+          distM: 56.4
+          areaM2: 126.0
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.0
+        footprint_problem: too-big
+        held_reason: Footprint ~2.7x documented cabin+lean-to area; model brown exposed-log with oversized pale chimney vs
+          white weatherboard photos, entry hood/dormers wrong.
+        review_status: independent re-judge 2026-12-31 (W2-8 stage-5, did not sculpt); cached NPS Text+Photos viewed, render.png
+          compared; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving

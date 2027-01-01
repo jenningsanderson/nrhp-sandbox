@@ -12,8 +12,8 @@ boundsEnvelopePlus1km:
 counts:
   entries: 8
   finished: 0
-  held: 0
-  queued: 4
+  held: 4
+  queued: 0
   unmatched: 4
   publishableRefs: 0
 models:
@@ -21,34 +21,48 @@ models:
     gersId: 19604a2b-32c2-421c-b4b0-338186578151
     nrhpRefs:
     - '82002619'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 19604a2b-32c2-421c-b4b0-338186578151 score 32.0 dist 8.0m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Rectangular footprint lacks documented diagonal NE entrance cut; stage-5 mansard over-steepened vs low lucarne
+      mansard in photos, rear canopy overscaled.
+    heldRefs:
+    - '82002619'
     county: Hamilton
     countySlug: hamilton
     alsoInCounties: []
     overture:
     - gersId: 19604a2b-32c2-421c-b4b0-338186578151
       version: 2
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 258293
+    sha256: 760c507f10309c31ded35a5f1042a5da11393fed7e04e126ffc390e32c639047
     web:
     - ref: '82002619'
       name: Webster City Post Office
       city: Webster City
       county: Hamilton
       address: 801 Willson Ave.
-      lon: -93.81946449599997
-      lat: 42.46841768300004
+      lon: -93.81960445
+      lat: 42.4682615
       gers: 19604a2b-32c2-421c-b4b0-338186578151
-      eave: null
-      total: null
-    anchor: null
+      eave: 5.2
+      total: 9.0
+    anchor:
+      lon: -93.81960445
+      lat: 42.4682615
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000003a96d28e767457c0b31df8bdf23b45407036678e767457c08d9c853ded3b4540c09d9f3d727457c0215c5c3eed3b45408afd0a3e727457c048ddcebef23b45403a96d28e767457c0b31df8bdf23b4540
+      bbox:
+      - -93.8197362
+      - 42.4681775
+      - -93.8194727
+      - 42.4683455
     metadata:
       nrhp:
         ref: '82002619'
@@ -104,6 +118,22 @@ models:
           areaM2: 198.2
           name: null
           evidence: []
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 2.9
+        scores:
+          massing_roof: 2.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: Rectangular footprint lacks documented diagonal NE entrance cut; mansard too shallow/flat, lucarnes token,
+          diagonal entrance/eagle plaque and rear loading canopy missing.
+        review_status: independent re-judge 2026-12-31 (W2-8 stage-5, did not sculpt); cached NPS Text+Photos viewed, render.png
+          compared; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-83000361:
     gersId: null
     nrhpRefs:
@@ -151,73 +181,87 @@ models:
         nrhp_asset: https://npgallery.nps.gov/AssetDetail/NRIS/83000361
       match:
         candidates:
-        - gers: 7dd21e01-4445-4de1-b61e-e7a0fb6f212c
+        - gers: c4ee4321-4777-44a5-879a-f7f306da1551
           version: 4
           score: 0.0
-          distM: 298.3
-          areaM2: 343.1
+          distM: 298.7
+          areaM2: 580.9
           name: null
           evidence: []
-        - gers: 357267db-414b-43b2-aff0-7dfa199056d7
+        - gers: bc9ef690-5209-419f-86e1-215f188e2809
           version: 4
           score: 0.0
-          distM: 285.6
-          areaM2: 466.9
+          distM: 261.9
+          areaM2: 1852.7
           name: null
           evidence: []
-        - gers: dd2a98ca-e4da-4407-b00b-c6c9f1e48cab
+        - gers: 788944d8-0764-4e75-959f-046ed4ebeb68
           version: 4
           score: 0.0
-          distM: 258.6
-          areaM2: 471.2
+          distM: 254.2
+          areaM2: 48.8
           name: null
           evidence: []
-        - gers: 7200eec6-9237-43d0-ac39-c6000860e3f8
+        - gers: b5d5e8a6-55e2-45a5-8242-0d69051dd5d7
           version: 4
           score: 0.0
-          distM: 244.3
-          areaM2: 348.8
+          distM: 260.0
+          areaM2: 63.4
           name: null
           evidence: []
-        - gers: 2ff593da-a97b-4a4a-b2a7-e7d30cc39963
+        - gers: b7841bc5-0c99-4193-b4a4-017fdef42189
           version: 4
           score: 0.0
-          distM: 189.8
-          areaM2: 506.4
+          distM: 243.4
+          areaM2: 60.3
           name: null
           evidence: []
   1dc07e00-6ff2-4653-b527-6597fe26f500:
     gersId: 1dc07e00-6ff2-4653-b527-6597fe26f500
     nrhpRefs:
     - '83000362'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 1dc07e00-6ff2-4653-b527-6597fe26f500 score 21.8 dist 18.2m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Footprint 11.0x12.2 m covers only east part of elongated bank block; stage-5 24 m model extends beyond footprint,
+      south bay rhythm/portico pediment still approximate.
+    heldRefs:
+    - '83000362'
     county: Hamilton
     countySlug: hamilton
     alsoInCounties: []
     overture:
     - gersId: 1dc07e00-6ff2-4653-b527-6597fe26f500
       version: 3
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 279878
+    sha256: e67581d88c363c3d37a4de5ec1ccdcef67fc3c48684eaa28368bafd44568ae5c
     web:
     - ref: '83000362'
       name: State Bank of Stratford
       city: Stratford
       county: Hamilton
       address: 801 Shakespeare St.
-      lon: -93.91730603799994
-      lat: 42.27062607600004
+      lon: -93.91759235
+      lat: 42.2706012
       gers: 1dc07e00-6ff2-4653-b527-6597fe26f500
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 8.5
+    anchor:
+      lon: -93.91759235
+      lat: 42.2706012
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 3
+      footprint_wkb_hex: 01030000000100000005000000e21bafe5ba7a57c0b9c72d41a1224540e96e8dbeb87a57c08a439149a1224540c50bd8c4b87a57c06a7a9adda4224540beb8f9ebba7a57c09afe36d5a4224540e21bafe5ba7a57c0b9c72d41a1224540
+      bbox:
+      - -93.9176588
+      - 42.2705461
+      - -93.9175259
+      - 42.2706563
     metadata:
       nrhp:
         ref: '83000362'
@@ -271,6 +315,22 @@ models:
           areaM2: 80.7
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: Footprint 11.0x12.2 m covers only part of long two-storey bank block in photos (narrow east front, long
+          south elevation); model square vs elongated block.
+        review_status: independent re-judge 2026-12-31 (W2-8 stage-5, did not sculpt); cached NPS Text+Photos viewed, render.png
+          compared; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-86001434:
     gersId: null
     nrhpRefs:
@@ -322,34 +382,48 @@ models:
     gersId: 9105948a-9737-4f69-bb42-d7768274b576
     nrhpRefs:
     - '96000057'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 9105948a-9737-4f69-bb42-d7768274b576 score 30.3 dist 9.7m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Assumptive match unverified; stage-5 turret/gazebo/gables improved but rear wing oversized, turret undersized
+      vs photos, bay windows/brackets token.
+    heldRefs:
+    - '96000057'
     county: Hamilton
     countySlug: hamilton
     alsoInCounties: []
     overture:
     - gersId: 9105948a-9737-4f69-bb42-d7768274b576
       version: 4
+    footprintProblem: unsure-match
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 341811
+    sha256: 550f310a7a0f6421e47521e68b2ff014fdf97b3b1bb9e6799aba6485e7a4098c
     web:
     - ref: '96000057'
       name: Zitterell, William J. and Hattie J., House
       city: Webster City
       county: Hamilton
       address: 821 Division St.
-      lon: -93.82468528299995
-      lat: 42.46765967400006
+      lon: -93.82466747
+      lat: 42.46784039
       gers: 9105948a-9737-4f69-bb42-d7768274b576
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.9
+      total: 11.6
+    anchor:
+      lon: -93.82466747
+      lat: 42.46784039
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b000000f3f972b0c87457c0573ecbf3e03b4540a5bbeb6cc87457c099ff46f1e03b454076374f75c87457c029644227df3b45409542c5ddc57457c02331410ddf3b4540dc0830d1c57457c0b05582c5e13b45405f5a796ec67457c0575238cce13b45409afffc63c67457c00234000ae43b4540bebb3a6cc77457c0fc2e1114e43b45400b9e9d67c77457c0a972350de53b4540c963bc9cc87457c061acca19e53b4540f3f972b0c87457c0573ecbf3e03b4540
+      bbox:
+      - -93.8247491
+      - 42.4677445
+      - -93.8245738
+      - 42.4679291
     metadata:
       nrhp:
         ref: '96000057'
@@ -405,38 +479,68 @@ models:
           areaM2: 208.6
           name: null
           evidence: []
+      footprintNote: unsure-match
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.5
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_problem: unsure-match
+        held_reason: Assumptive match; turret modelled full-height/oversized vs documented 5 ft second-floor turret behind
+          gazebo porch, four roof gables/cresting missing, rear wing plain oversized.
+        review_status: independent re-judge 2026-12-31 (W2-8 stage-5, did not sculpt); cached NPS Text+Photos viewed, render.png
+          compared; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   baadd165-9e8b-41ed-bb29-7aa74eff2456:
     gersId: baadd165-9e8b-41ed-bb29-7aa74eff2456
     nrhpRefs:
     - '96000518'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS baadd165-9e8b-41ed-bb29-7aa74eff2456 score 28.1 dist 11.9m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Footprint short of documented 25x80 ft and chamfer orientation unverified (text: west front, SW entrance);
+      south elevation over-windowed vs largely blank photo side.'
+    heldRefs:
+    - '96000518'
     county: Hamilton
     countySlug: hamilton
     alsoInCounties: []
     overture:
     - gersId: baadd165-9e8b-41ed-bb29-7aa74eff2456
       version: 2
+    footprintProblem: wrong-shape
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 170562
+    sha256: b07322795b10eabfa35e0229bc207b2a69e3d16ef65c825f758a641fa1357faf
     web:
     - ref: '96000518'
       name: Schultz Brothers Drug Store
       city: Williams
       county: Hamilton
       address: 116 Main St.
-      lon: -93.54411542799994
-      lat: 42.48861214800007
+      lon: -93.54437485
+      lat: 42.48867643
       gers: baadd165-9e8b-41ed-bb29-7aa74eff2456
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 8.3
+    anchor:
+      lon: -93.54437485
+      lat: 42.48867643
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 010300000001000000050000005512d907d96257c058e949f48d3e454020724408d96257c089e9e7f28b3e454093af5f0bd56257c05f6a3af18b3e4540c94ff40ad56257c0c32973f38d3e45405512d907d96257c058e949f48d3e4540
+      bbox:
+      - -93.5444966
+      - 42.4886457
+      - -93.5442531
+      - 42.4887071
     metadata:
       nrhp:
         ref: '96000518'
@@ -494,6 +598,22 @@ models:
           name: null
           evidence:
           - dist 23.5m
+      footprintNote: wrong-shape
+      quality:
+        verdict: HELD
+        mean: 3.1
+        scores:
+          massing_roof: 3.5
+          openings_bays: 2.5
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: wrong-shape
+        held_reason: Footprint 20.1x6.8 m vs documented 25x80 ft (7.6x24.4 m) corner drug store; chamfered corner entrance,
+          storefront and awnings missing.
+        review_status: independent re-judge 2026-12-31 (W2-8 stage-5, did not sculpt); cached NPS Text+Photos viewed, render.png
+          compared; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-98000519:
     gersId: null
     nrhpRefs:

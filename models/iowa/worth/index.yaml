@@ -11,20 +11,20 @@ boundsEnvelopePlus1km:
 - 43.455
 counts:
   entries: 6
-  finished: 0
-  held: 0
-  queued: 3
+  finished: 1
+  held: 2
+  queued: 0
   unmatched: 3
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   99a3bf46-94b4-4793-a373-afb2e0a3c89a:
     gersId: 99a3bf46-94b4-4793-a373-afb2e0a3c89a
     nrhpRefs:
     - 00000985
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 99a3bf46-94b4-4793-a373-afb2e0a3c89a score 38.7 dist 1.3m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Worth
     countySlug: worth
@@ -32,22 +32,35 @@ models:
     overture:
     - gersId: 99a3bf46-94b4-4793-a373-afb2e0a3c89a
       version: 4
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 119769
+    sha256: 96ac3e233909fcede15299bf332f49ef73f64666e149c910088199c44a11cd85
     web:
     - ref: 00000985
       name: First Methodist Episcopal Church
       city: Kensett
       county: Worth
       address: 401 2nd. St.
-      lon: -93.21143442699997
-      lat: 43.35176725800005
+      lon: -93.21142893
+      lat: 43.35186062
       gers: 99a3bf46-94b4-4793-a373-afb2e0a3c89a
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 11.5
+    anchor:
+      lon: -93.21142893
+      lat: 43.35186062
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12 extract
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b00000038e62b37874d57c0592030c50bad45405aca43f0894d57c04d1652d90bad4540bf057ef9894d57c0d25c024b09ad454031653b3a894d57c055dff94509ad45406c21c841894d57c01a715c2107ad45406798da52874d57c038b8191307ad4540617ce24a874d57c01f566e5809ad4540d3db9f8b864d57c00d198f5209ad45402cdfe984864d57c0cbdb114e0bad45406265d938874d57c048591a530bad454038e62b37874d57c0592030c50bad4540
+      bbox:
+      - -93.2115463
+      - 43.3517784
+      - -93.2113354
+      - 43.3519241
     metadata:
       nrhp:
         ref: 00000985
@@ -102,6 +115,20 @@ models:
           areaM2: 1511.1
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        mean: 3.9
+        scores:
+          massing_roof: 4
+          openings_bays: 3.5
+          features: 4
+          materials_color: 4
+          footprint_fit: 4
+        footprint_problem: none
+        held_reason: null
+        review_status: independent judge 2026-12-31 (did not sculpt); PASS mean 3.90
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-06000857:
     gersId: null
     nrhpRefs:
@@ -327,6 +354,13 @@ models:
           areaM2: 171.7
           name: null
           evidence: []
+        - gers: 00b48127-a153-49bf-b214-510e4b998136
+          version: 4
+          score: 0.0
+          distM: 171.2
+          areaM2: 122.4
+          name: null
+          evidence: []
         - gers: 929bd840-934f-4172-adec-13bcc0304730
           version: 4
           score: 0.0
@@ -334,11 +368,11 @@ models:
           areaM2: 252.3
           name: null
           evidence: []
-        - gers: 00b48127-a153-49bf-b214-510e4b998136
+        - gers: 0fe83b18-b72d-4b56-a092-b2f6b356f916
           version: 4
           score: 0.0
-          distM: 171.2
-          areaM2: 122.4
+          distM: 269.6
+          areaM2: 172.4
           name: null
           evidence: []
         - gers: 1dcb9185-35d6-485c-8418-af9b815cdaa8
@@ -348,44 +382,53 @@ models:
           areaM2: 289.7
           name: null
           evidence: []
-        - gers: a42b9072-727a-483a-a7c7-0e19e05cdabc
-          version: 4
-          score: 0.0
-          distM: 219.6
-          areaM2: 32.1
-          name: null
-          evidence: []
   f79df8c0-0b4d-4335-9ffa-01c6c53aa80a:
     gersId: f79df8c0-0b4d-4335-9ffa-01c6c53aa80a
     nrhpRefs:
     - '81000276'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS f79df8c0-0b4d-4335-9ffa-01c6c53aa80a score 36.1 dist 3.9m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge bar (mean 3.00) and footprint fit 2.5 at stage-5 re-judge: gabled front vestibule not readable
+      in render, one chimney clear vs two in photo, bays compressed; footprint main block only (too-small, vestibules absent
+      from outline).'
+    heldRefs:
+    - '81000276'
     county: Worth
     countySlug: worth
     alsoInCounties: []
     overture:
     - gersId: f79df8c0-0b4d-4335-9ffa-01c6c53aa80a
       version: 4
+    footprintProblem: too-small
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 280761
+    sha256: 0eadbc99bb8e7052955cb14a3c9522159d3705b7295583f8ca3644bb5413d813
     web:
     - ref: '81000276'
       name: Old Worth County Courthouse
       city: Northwood
       county: Worth
       address: 921 Central Ave.
-      lon: -93.21868721799996
-      lat: 43.44386968300006
+      lon: -93.21870363
+      lat: 43.44376705
       gers: f79df8c0-0b4d-4335-9ffa-01c6c53aa80a
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.8
+      total: 9.6
+    anchor:
+      lon: -93.21870363
+      lat: 43.44376705
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12 extract
+      footprint_version: 4
+      footprint_wkb_hex: 010300000001000000050000002bb693d2fd4d57c0a8ea7992cfb84540712b73a9004e57c0132ba391cfb84540dc6b9ca8004e57c033e02c25cbb84540cc9651d1fd4d57c0c89f0326cbb845402bb693d2fd4d57c0a8ea7992cfb84540
+      bbox:
+      - -93.2187904
+      - 43.4436995
+      - -93.2186168
+      - 43.4438346
     metadata:
       nrhp:
         ref: '81000276'
@@ -442,37 +485,68 @@ models:
           areaM2: 123.8
           name: null
           evidence: []
+      footprintNote: too-small
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3
+          features: 2.5
+          materials_color: 3.5
+          footprint_fit: 2.5
+        footprint_problem: too-small
+        held_reason: 'Below judge bar (mean 3.00) and footprint fit 2.5 at stage-5 re-judge: gabled front vestibule not readable
+          in render, one chimney clear vs two in photo, bays compressed; footprint main block only (too-small, vestibules
+          absent from outline).'
+        review_status: independent re-judge 2026-12-31 (did not sculpt) stage-5 HELD mean 3.00 (prior stage-3 HELD 2.90)
+        note: ship everything, quality noted; iterate up to 10 while improving
   91815702-14f3-4271-8682-220e164d7c8e:
     gersId: 91815702-14f3-4271-8682-220e164d7c8e
     nrhpRefs:
     - '81000705'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 91815702-14f3-4271-8682-220e164d7c8e score 115.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: 'Below judge bar (mean 3.00) and footprint fit 2.0 at stage-5 re-judge: annex mass still dominates/obscures
+      1893 core, tower cap tray-like, subdivision estimated; footprint too-big (51x38 m merged core + annexes).'
+    heldRefs:
+    - '81000705'
     county: Worth
     countySlug: worth
     alsoInCounties: []
     overture:
     - gersId: 91815702-14f3-4271-8682-220e164d7c8e
       version: 2
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 403143
+    sha256: 0156d2d752c46a1dc9d7282d4ff6ac33104456112c91d7c61a103d01123ae51c
     web:
     - ref: '81000705'
       name: Worth County Courthouse
       city: Northwood
       county: Worth
       address: Central Ave. between 10th and 11th Sts.
-      lon: -93.21770083299998
-      lat: 43.44450190600003
+      lon: -93.21791491
+      lat: 43.44458412
       gers: 91815702-14f3-4271-8682-220e164d7c8e
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.2
+      total: 15.0
+    anchor:
+      lon: -93.21791491
+      lat: 43.44458412
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture-iowa-w12 extract
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000015000000018d2d5ff24d57c04ef3e90ce7b8454019d29794f14d57c025743c0be7b8454061af0b9af14d57c04b485ae0e1b845407a7077d6ee4d57c0390b7bdae1b8454050f1c9d4ee4d57c074c1cf6ee3b845402145532ced4d57c08c039e6ae3b84540b0e83125ed4d57c0ff1b203deab8454020afacd9ef4d57c01159ff42eab84540b56e83daef4d57c0e8c5e468e9b84540e4761ecbf14d57c06543ed6de9b845401917b3caf14d57c011cfc8d6e9b84540548b8862f24d57c03b4e76d8e9b84540018d2d5ff24d57c0220038f6ecb845402385b2f0f54d57c0f27b9bfeecb8454082a4f4f1f54d57c0c3fd367aebb84540f8ffcc7bf74d57c016fc917debb845404cfe277ff74d57c02a45e169e8b84540f3bbfac2f54d57c04287af65e8b845401d3ba8c4f54d57c0baa9dc9fe6b84540cbec985ff24d57c07eed4f98e6b84540018d2d5ff24d57c04ef3e90ce7b84540
+      bbox:
+      - -93.218231
+      - 43.4443925
+      - -93.2175992
+      - 43.4447325
     metadata:
       nrhp:
         ref: '81000705'
@@ -500,31 +574,46 @@ models:
           - point-in-footprint
           - dist 0.0m
           - name-sim 1.00 'Worth County Courthouse'
-        - gers: 2a30cfb7-0698-4db4-a6dc-860b434d2418
+        - gers: c3649a26-f65c-4cff-bd48-de7edd1e0bb3
           version: 4
           score: 0.0
-          distM: 231.5
-          areaM2: 130.6
+          distM: 296.8
+          areaM2: 55.1
           name: null
           evidence: []
-        - gers: fdd56cfc-cdcc-469c-a7b9-81f9aa2a4d66
+        - gers: 5402c4f9-5940-445e-85b8-10fbfdfef7f8
           version: 4
           score: 0.0
-          distM: 250.2
-          areaM2: 130.1
+          distM: 290.5
+          areaM2: 150.7
           name: null
           evidence: []
-        - gers: 4a142bfb-0f27-401b-ab21-3e605e3055d8
+        - gers: 5b545d76-0fd3-4d62-bd74-f5a7e89c336e
           version: 4
           score: 0.0
-          distM: 240.1
-          areaM2: 241.5
+          distM: 287.1
+          areaM2: 51.7
           name: null
           evidence: []
-        - gers: 371b9d26-13e0-4da4-8545-936695781f49
+        - gers: 5a45367f-494d-4340-8936-ab3af99c898f
           version: 4
           score: 0.0
-          distM: 257.2
-          areaM2: 131.2
+          distM: 283.4
+          areaM2: 219.5
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        mean: 3.0
+        scores:
+          massing_roof: 3
+          openings_bays: 3
+          features: 3.5
+          materials_color: 3.5
+          footprint_fit: 2
+        footprint_problem: too-big
+        held_reason: 'Below judge bar (mean 3.00) and footprint fit 2.0 at stage-5 re-judge: annex mass still dominates/obscures
+          1893 core, tower cap tray-like, subdivision estimated; footprint too-big (51x38 m merged core + annexes).'
+        review_status: independent re-judge 2026-12-31 (did not sculpt) stage-5 HELD mean 3.00 (prior stage-3 HELD 2.70)
+        note: ship everything, quality noted; iterate up to 10 while improving

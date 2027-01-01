@@ -11,11 +11,11 @@ boundsEnvelopePlus1km:
 - 43.442552
 counts:
   entries: 8
-  finished: 0
-  held: 0
-  queued: 3
+  finished: 1
+  held: 2
+  queued: 0
   unmatched: 5
-  publishableRefs: 0
+  publishableRefs: 1
 models:
   unmatched-74000797:
     gersId: null
@@ -161,20 +161,6 @@ models:
           areaM2: 172.2
           name: null
           evidence: []
-        - gers: f2f3f632-c0c6-47c6-b771-15d69cd7eb65
-          version: 1
-          score: 0.0
-          distM: 280.5
-          areaM2: 572.7
-          name: null
-          evidence: []
-        - gers: d3fd6359-b6f8-47a8-8f65-89f6c0b15b23
-          version: 4
-          score: 0.0
-          distM: 298.3
-          areaM2: 63.9
-          name: null
-          evidence: []
         - gers: 30373e37-286d-4c12-b191-e0b527d2c96b
           version: 4
           score: 0.0
@@ -182,37 +168,66 @@ models:
           areaM2: 733.8
           name: null
           evidence: []
+        - gers: f5c5dcd6-ba62-48e3-8230-87f6e4d296b6
+          version: 5
+          score: 0.0
+          distM: 280.1
+          areaM2: 203.2
+          name: null
+          evidence: []
+        - gers: 570425a2-731a-470c-97b6-284c23727a77
+          version: 1
+          score: 0.0
+          distM: 292.2
+          areaM2: 212.8
+          name: null
+          evidence: []
   2e52de3c-35b2-4ec9-9734-f2614c39f1e7:
     gersId: 2e52de3c-35b2-4ec9-9734-f2614c39f1e7
     nrhpRefs:
     - '78001244'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS 2e52de3c-35b2-4ec9-9734-f2614c39f1e7 score 90.0 dist 0.0m; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: independent re-judge mean 2.90; merged historic+1966 wing outline (too-big), addition/red-granite trim and
+      tower detail simplified; see JUDGE.md Re-Judge
+    heldRefs:
+    - '78001244'
     county: Lyon
     countySlug: lyon
     alsoInCounties: []
     overture:
     - gersId: 2e52de3c-35b2-4ec9-9734-f2614c39f1e7
       version: 4
+    footprintProblem: too-big
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 386276
+    sha256: a6b7ab316ed626923737723d9d4c08080c9ecea5397dc603367fb43042174377
     web:
     - ref: '78001244'
       name: First Methodist Church
       city: Rock Rapids
       county: Lyon
       address: 302 S. Carroll St.
-      lon: -96.17213249099996
-      lat: 43.429274201000055
+      lon: -96.17223855
+      lat: 43.42937173
       gers: 2e52de3c-35b2-4ec9-9734-f2614c39f1e7
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 25.8
+    anchor:
+      lon: -96.17223855
+      lat: 43.42937173
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000b0000001a1538d9060b58c02a90d959f4b64540d34ecde5060b58c0a94d9cdcefb64540c24b70ea030b58c00856d5cbefb645403a9677d5030b58c00586ac6ef5b645403f390a10050b58c0d6011077f5b64540577bd80b050b58c052efa99cf6b6454068cc24ea050b58c0236b0da5f6b64540df162cd5050b58c014ed2aa4fcb64540d234289a070b58c0e4688eacfcb645402c6684b7070b58c02a90d959f4b645401a1538d9060b58c02a90d959f4b64540
+      bbox:
+      - -96.17234802246094
+      - 43.42919158935547
+      - -96.1720962524414
+      - 43.42959213256836
     metadata:
       nrhp:
         ref: '78001244'
@@ -267,14 +282,31 @@ models:
           areaM2: 140.5
           name: null
           evidence: []
+      footprintNote: too-big
+      quality:
+        verdict: HELD
+        score: 2.9
+        mean: 2.9
+        scores:
+          massing_roof: 3.0
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.0
+          footprint_fit: 2.5
+        footprint_fit: 2.5
+        footprint_problem: too-big
+        held_reason: independent re-judge mean 2.90; merged historic+1966 wing outline (too-big), addition/red-granite trim
+          and tower detail simplified; see JUDGE.md Re-Judge
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-10 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   6c12e239-81a2-4d44-b7e4-7c5989198bec:
     gersId: 6c12e239-81a2-4d44-b7e4-7c5989198bec
     nrhpRefs:
     - '79000913'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched GERS 6c12e239-81a2-4d44-b7e4-7c5989198bec score 90.0 dist 0.0m; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Lyon
     countySlug: lyon
@@ -282,22 +314,35 @@ models:
     overture:
     - gersId: 6c12e239-81a2-4d44-b7e4-7c5989198bec
       version: 2
+    footprintProblem: none
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 612589
+    sha256: e2977fd7da2817c81f8c4e63d8abef13bb1536a18e3e461107f51eb1930b6e3d
     web:
     - ref: '79000913'
       name: Lyon County Courthouse
       city: Rock Rapids
       county: Lyon
       address: 3rd and Story Sts.
-      lon: -96.16765235399998
-      lat: 43.429973492000045
+      lon: -96.16745534
+      lat: 43.4300347
       gers: 6c12e239-81a2-4d44-b7e4-7c5989198bec
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.6
+      total: 14.8
+    anchor:
+      lon: -96.16745534
+      lat: 43.4300347
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 2
+      footprint_wkb_hex: 01030000000100000005000000cd4de5feb40a58c0c91759d70db74540ca91297abb0a58c0c91759d70db74540ca91297abb0a58c0c62a4aae07b74540cd4de5feb40a58c0c62a4aae07b74540cd4de5feb40a58c0c91759d70db74540
+      bbox:
+      - -96.16769409179688
+      - 43.4299201965332
+      - -96.16728210449219
+      - 43.430110931396484
     metadata:
       nrhp:
         ref: '79000913'
@@ -332,27 +377,43 @@ models:
           name: Lyon County Sheriff's Office
           evidence:
           - name-sim 0.56 'Lyon County Sheriff's Office'
-        - gers: d731c099-73f9-49ee-9adf-0c50fd9a9fa3
+        - gers: 9edc7104-2a25-493a-8d3b-8033f9edd4b9
           version: 4
           score: 0.0
-          distM: 287.9
-          areaM2: 130.6
+          distM: 287.0
+          areaM2: 152.0
           name: null
           evidence: []
-        - gers: ed82edc3-e2b8-4871-94b9-005f33ca2e83
+        - gers: 5486eede-691e-409a-9a45-29d131d2b5a4
           version: 4
           score: 0.0
-          distM: 276.8
-          areaM2: 41.4
+          distM: 289.1
+          areaM2: 53.3
           name: null
           evidence: []
-        - gers: 25c35f31-8c5b-412e-8a17-696cf2108d45
+        - gers: 27c39112-b0a3-4b81-b0e1-8c618fa927f8
           version: 4
           score: 0.0
-          distM: 257.8
-          areaM2: 139.1
+          distM: 284.8
+          areaM2: 110.3
           name: null
           evidence: []
+      footprintNote: none
+      quality:
+        verdict: PASS
+        score: 3.5
+        mean: 3.5
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 4.0
+        footprint_fit: 4.0
+        footprint_problem: none
+        held_reason: null
+        review_status: independent re-judge (did not sculpt), 2026-12-31 Iowa W2-10 stage-5; see JUDGE.md Re-Judge
+        note: ship everything, quality noted; iterate up to 10 while improving
   unmatched-94001137:
     gersId: null
     nrhpRefs:
@@ -599,34 +660,48 @@ models:
     gersId: e371871d-dd95-4685-b21f-d5de946def5a
     nrhpRefs:
     - '99000737'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched GERS e371871d-dd95-4685-b21f-d5de946def5a score 20.6 dist 19.4m; assumptive nearest<=25m, verify identity
-      at sculpt; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: Barn razed September 2009 (web check); no round footprint in Overture, assigned rectangle is a neighbouring
+      shed. Historic model only, leave off map.
+    heldRefs:
+    - '99000737'
     county: Lyon
     countySlug: lyon
     alsoInCounties: []
     overture:
     - gersId: e371871d-dd95-4685-b21f-d5de946def5a
       version: 4
+    footprintProblem: demolished
     modelFile: null
     modelPath: null
-    bytes: null
-    sha256: null
+    bytes: 166147
+    sha256: 51a4333f36c688f7291a51c61504ccf4e7ab65ccac2456601f3dec97c0f21d40
     web:
     - ref: '99000737'
       name: Reynolds, Charles B., Round Barn
       city: Doon
       county: Lyon
       address: 2382 Harrison Ave.
-      lon: -96.15612257799995
-      lat: 43.30278111100006
+      lon: -96.15623025
+      lat: 43.302999
       gers: e371871d-dd95-4685-b21f-d5de946def5a
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.1
+      total: 13.4
+    anchor:
+      lon: -96.15623025
+      lat: 43.302999
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprint_source: overture 2026-12-16.0
+      footprint_version: 4
+      footprint_wkb_hex: 0103000000010000000500000099b85510030a58c06f2c280ccaa64540c93cf207030a58c0ff209221c7a64540209be447fc0958c0118c834bc7a64540d8d47954fc0958c081971936caa6454099b85510030a58c06f2c280ccaa64540
+      bbox:
+      - -96.15644073486328
+      - 43.30295181274414
+      - -96.15602111816406
+      - 43.30304718017578
     metadata:
       nrhp:
         ref: '99000737'
@@ -667,17 +742,35 @@ models:
           areaM2: 106.8
           name: null
           evidence: []
-        - gers: 995763ba-0216-42ee-a173-dcccb3009232
+        - gers: 3ad8cce5-312d-4bac-bd57-ae9061663ab1
           version: 4
           score: 0.0
-          distM: 290.6
-          areaM2: 320.9
+          distM: 48.4
+          areaM2: 108.7
           name: null
           evidence: []
-        - gers: b4fa1063-4cf6-4583-9fab-5bf1146bae1e
+        - gers: c7a7dba4-0d7e-4234-b79b-11773c1395db
           version: 4
           score: 0.0
-          distM: 224.1
-          areaM2: 142.6
+          distM: 101.3
+          areaM2: 130.6
           name: null
           evidence: []
+      footprintNote: demolished
+      quality:
+        verdict: HELD
+        score: 2.8
+        mean: 2.8
+        scores:
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials_color: 3.5
+          footprint_fit: 1.0
+        footprint_fit: 1.0
+        footprint_problem: demolished
+        held_reason: Barn razed September 2009 (web check); no round footprint in Overture, assigned rectangle is a neighbouring
+          shed. Historic model only, leave off map.
+        review_status: sculptor self-check only (same-agent, not independent), 2026-12-31 Iowa W3-1 stage-3; awaiting independent
+          judge
+        note: ship everything, quality noted; iterate up to 10 while improving
