@@ -1,0 +1,735 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Okfuskee
+countySlug: okfuskee
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.496468
+- 35.325815
+- -96.123447
+- 35.502975
+counts:
+  entries: 5
+  finished: 1
+  held: 3
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  13bcf2f7-c0e8-4aad-a4fc-21ff03f26d19:
+    gersId: 13bcf2f7-c0e8-4aad-a4fc-21ff03f26d19
+    nrhpRefs:
+    - '100009607'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100009607'
+    county: Okfuskee
+    countySlug: okfuskee
+    alsoInCounties: []
+    overture:
+    - gersId: 13bcf2f7-c0e8-4aad-a4fc-21ff03f26d19
+      version: 4
+    footprintProblem: none
+    modelFile: 100009607/candidate.gltf
+    modelPath: models/oklahoma/okfuskee/100009607/candidate.gltf
+    bytes: 109656
+    sha256: ecb2cbb588cd9994e75ebf9364782f18ec45d64bd9c15bdf04a299b2eeda450f
+    web:
+    - ref: '100009607'
+      name: Abe Lincoln Trading Company
+      city: Clearview
+      county: Okfuskee
+      address: North side of Main Street, 175 feet west of Clearview Road
+      lon: -96.1871358
+      lat: 35.3971582
+      gers: 13bcf2f7-c0e8-4aad-a4fc-21ff03f26d19
+      eave: 4.2
+      total: 4.7
+    anchor:
+      lon: -96.1871358
+      lat: 35.3971582
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000800bb265f90b58c021787c7bd7b241407a008bfcfa0b58c021787c7bd7b241407a008bfcfa0b58c00bb8e7f9d3b24140800bb265f90b58c00bb8e7f9d3b24140800bb265f90b58c021787c7bd7b24140
+      bbox:
+      - -96.187194
+      - 35.397094
+      - -96.187097
+      - 35.397201
+    metadata:
+      nrhp:
+        ref: '100009607'
+        name: Abe Lincoln Trading Company
+        resourceType: building
+        address: North side of Main Street, 175 feet west of Clearview Road
+        city: Clearview
+        county: Okfuskee
+        state: OKLAHOMA
+        certDate: 2023-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -96.18703033333331
+        - 35.39719000000006
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009607.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009607.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009607
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 13bcf2f7-c0e8-4aad-a4fc-21ff03f26d19
+          version: 4
+          score: 54.6
+          distM: 6.0
+          areaM2: 104.1
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 6.0m
+          - polygon-overlap 0.69 of footprint
+          centroid: &id003
+          - -96.1871455
+          - 35.3971475
+        topCandidates:
+        - gers: 13bcf2f7-c0e8-4aad-a4fc-21ff03f26d19
+          version: 4
+          score: 54.6
+          distM: 6.0
+          areaM2: 104.1
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b93d2a1f-f1bb-435e-8963-ad1929316e3a
+          version: 4
+          score: 0.0
+          distM: 205.2
+          areaM2: 46.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1878984
+          - 35.3954433
+        - gers: e9206381-6a95-4eb8-8f3e-2ad389ef7959
+          version: 4
+          score: 0.0
+          distM: 202.5
+          areaM2: 120.2
+          height: 4.353965759277344
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1886717
+          - 35.3958442
+        - gers: d29f4f04-5d9f-4c3a-8635-7037c37c68f3
+          version: 4
+          score: 0.0
+          distM: 218.6
+          areaM2: 15.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1850468
+          - 35.3960264
+        - gers: ac3daddf-0dcc-46ac-9db1-ea03b54cc2a6
+          version: 4
+          score: 0.0
+          distM: 166.9
+          areaM2: 230.4
+          height: 3.839921474456787
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1885401
+          - 35.3961784
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: nomination not digitized, bay count inferred unchanged; storefront/canopy/coursing now present.
+        judgeRounds: 2
+  unmatched-75001568:
+    gersId: null
+    nrhpRefs:
+    - '75001568'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Okfuskee
+    countySlug: okfuskee
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001568'
+      name: Boley Historic District
+      city: Boley
+      county: Okfuskee
+      address: Roughly bounded by Seward Ave., Walnut and Cedar Sts. and the southern city limits
+      lon: -96.48346833485166
+      lat: 35.492975131773996
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001568'
+        name: Boley Historic District
+        resourceType: district
+        address: Roughly bounded by Seward Ave., Walnut and Cedar Sts. and the southern city limits
+        city: Boley
+        county: Okfuskee
+        state: OKLAHOMA
+        certDate: 1975-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 12
+        point:
+        - -96.48346833485166
+        - 35.492975131773996
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001568.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001568.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001568
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  d30844c4-3d22-4183-a1a5-bc9be02fdd8d:
+    gersId: d30844c4-3d22-4183-a1a5-bc9be02fdd8d
+    nrhpRefs:
+    - '84003377'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Okfuskee
+    countySlug: okfuskee
+    alsoInCounties: []
+    overture:
+    - gersId: d30844c4-3d22-4183-a1a5-bc9be02fdd8d
+      version: 4
+    footprintProblem: none
+    modelFile: 84003377/candidate.gltf
+    modelPath: models/oklahoma/okfuskee/84003377/candidate.gltf
+    bytes: 437592
+    sha256: 6716db98d3046b795a7b04d784ce5d028dcae2ef1dd36abd08c9b98206d38edc
+    web:
+    - ref: '84003377'
+      name: Okfuskee County Courthouse
+      city: Okemah
+      county: Okfuskee
+      address: 209 North 3rd St.
+      lon: -96.3039351
+      lat: 35.43314822
+      gers: d30844c4-3d22-4183-a1a5-bc9be02fdd8d
+      eave: 8.2
+      total: 13.4
+    anchor:
+      lon: -96.3039351
+      lat: 35.43314822
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000f9c0e9b8751358c0fdf26ed16eb74140ba70d696701358c07a7077d66eb74140af4fef98701358c0533afd4575b74140b8ff6dbb751358c06b7ccb4175b74140f9c0e9b8751358c0fdf26ed16eb74140
+      bbox:
+      - -96.3040608
+      - 35.4330694
+      - -96.3037469
+      - 35.4332664
+    metadata:
+      nrhp:
+        ref: '84003377'
+        name: Okfuskee County Courthouse
+        resourceType: building
+        address: 209 North 3rd St.
+        city: Okemah
+        county: Okfuskee
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.30413375099994
+        - 35.43331874800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003377
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: d30844c4-3d22-4183-a1a5-bc9be02fdd8d
+          version: 4
+          score: 56.2
+          distM: 8.8
+          areaM2: 617.2
+          height: 8.799579620361328
+          name: Okfuskee County Courthouse
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 8.8m
+          - name-sim 1.00 'Okfuskee County Courthouse'
+          centroid: &id006
+          - -96.3039038
+          - 35.4331679
+        topCandidates:
+        - gers: d30844c4-3d22-4183-a1a5-bc9be02fdd8d
+          version: 4
+          score: 56.2
+          distM: 8.8
+          areaM2: 617.2
+          height: 8.799579620361328
+          name: Okfuskee County Courthouse
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 115a252b-68c2-41d7-bcce-07b19b1dd4b0
+          version: 4
+          score: 34.3
+          distM: 5.7
+          areaM2: 52.8
+          height: 2.7327394485473633
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.7m
+          centroid:
+          - -96.3042434
+          - 35.4333464
+        - gers: 77c2d789-1d45-4fc5-807a-3c72e2bf5edb
+          version: 4
+          score: 32.0
+          distM: 8.0
+          areaM2: 58.8
+          height: 0.9980000257492065
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.0m
+          centroid:
+          - -96.3040233
+          - 35.4334026
+        - gers: 5d60bc5e-1878-49f9-bfaf-a6bc390a4d0a
+          version: 4
+          score: 20.2
+          distM: 19.8
+          areaM2: 211.6
+          height: 3.8983569145202637
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.8m
+          centroid:
+          - -96.3044545
+          - 35.4332939
+        - gers: ffbd792f-0f83-48c2-a461-998fce29215d
+          version: 4
+          score: 19.4
+          distM: 20.6
+          areaM2: 58.2
+          height: 1.9767441749572754
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -96.3040581
+          - 35.4335436
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Doric pilasters/garlands/clerestory now read; pale slab toned.
+        judgeRounds: 2
+  b865a6a4-1a39-4b65-9b2f-ea6078a1156c:
+    gersId: b865a6a4-1a39-4b65-9b2f-ea6078a1156c
+    nrhpRefs:
+    - '93000156'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.1, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '93000156'
+    county: Okfuskee
+    countySlug: okfuskee
+    alsoInCounties: []
+    overture:
+    - gersId: b865a6a4-1a39-4b65-9b2f-ea6078a1156c
+      version: 4
+    footprintProblem: complex
+    modelFile: 93000156/candidate.gltf
+    modelPath: models/oklahoma/okfuskee/93000156/candidate.gltf
+    bytes: 112026
+    sha256: 061bdec5c1676f82433e05e762eb61ad6ee8b7ab7b52ae0ac50cc4ca1439ba06
+    web:
+    - ref: '93000156'
+      name: Weleetka Town Hall and Jail
+      city: Weleetka
+      county: Okfuskee
+      address: Jct. of OK 75 and Seminole
+      lon: -96.13651416
+      lat: 35.33591736
+      gers: b865a6a4-1a39-4b65-9b2f-ea6078a1156c
+      eave: 4.6
+      total: 7.6
+    anchor:
+      lon: -96.13651416
+      lat: 35.33591736
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000081c2ead9bd0858c081f7448df8aa4140b80f2f3ebb0858c08d2f359df8aa414029835957bb0858c0ab7f6b8203ab4140113eef21bc0858c02e02637d03ab4140f9fb2026bc0858c0fdd3b25a05ab4140a553b2f7bd0858c0da59f44e05ab414081c2ead9bd0858c081f7448df8aa4140
+      bbox:
+      - -96.1365947
+      - 35.3357102
+      - -96.1364284
+      - 35.3361009
+    metadata:
+      nrhp:
+        ref: '93000156'
+        name: Weleetka Town Hall and Jail
+        resourceType: building
+        address: Jct. of OK 75 and Seminole
+        city: Weleetka
+        county: Okfuskee
+        state: OKLAHOMA
+        certDate: 1993-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.13644683399997
+        - 35.33581477300004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000156.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000156.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000156
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b865a6a4-1a39-4b65-9b2f-ea6078a1156c
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 594.9
+          height: 5.870113372802734
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -96.136514
+          - 35.3358981
+        topCandidates:
+        - gers: b865a6a4-1a39-4b65-9b2f-ea6078a1156c
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 594.9
+          height: 5.870113372802734
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: b1831ad2-972a-40f6-895d-a7484aadefb0
+          version: 4
+          score: 0.1
+          distM: 39.9
+          areaM2: 192.4
+          height: 5.44005823135376
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1364731
+          - 35.336224
+        - gers: 9b03a270-9963-4226-b382-794ca531a14f
+          version: 4
+          score: 0.0
+          distM: 251.5
+          areaM2: 56.5
+          height: 5.335281848907471
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1356077
+          - 35.3336038
+        - gers: 8fe21f8f-0991-4f56-a77a-4dcbd7a62abb
+          version: 4
+          score: 0.0
+          distM: 239.1
+          areaM2: 189.7
+          height: 4.900330543518066
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1370224
+          - 35.333647
+        - gers: 4cc7084a-77c6-4eda-b0e2-1eaa41e6be1b
+          version: 4
+          score: 0.0
+          distM: 312.6
+          areaM2: 87.7
+          height: 5.001044750213623
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1388003
+          - 35.3336669
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.1
+        verdict: HELD
+        largestDiscrepancy: north-addition footprint over-long unchanged; floating fragment removed, arched entries/sashes
+          improved.
+        judgeRounds: 2
+  c2a3f6da-f031-4920-a337-4e10b5f8fc72:
+    gersId: c2a3f6da-f031-4920-a337-4e10b5f8fc72
+    nrhpRefs:
+    - '98000734'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '98000734'
+    county: Okfuskee
+    countySlug: okfuskee
+    alsoInCounties: []
+    overture:
+    - gersId: c2a3f6da-f031-4920-a337-4e10b5f8fc72
+      version: 4
+    footprintProblem: too-big
+    modelFile: 98000734/candidate.gltf
+    modelPath: models/oklahoma/okfuskee/98000734/candidate.gltf
+    bytes: 152178
+    sha256: be4ca30d648790ccbf39bf28d8aab2c4732ecaf0231642b30d1645cdba3dddef
+    web:
+    - ref: '98000734'
+      name: Okemah Armory
+      city: Okemah
+      county: Okfuskee
+      address: 405 North 6th St.
+      lon: -96.30770376
+      lat: 35.43583412
+      gers: c2a3f6da-f031-4920-a337-4e10b5f8fc72
+      eave: 6.0
+      total: 8.8
+    anchor:
+      lon: -96.30770376
+      lat: 35.43583412
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000007026a60bb11358c07f5d972bcdb74140a5c63a0bb11358c0cc22b9a1ceb741406d2b07c4b51358c08a613da4ceb74140620a20c6b51358c00147a753c3b741400beb6b02b11358c043082351c3b741400beb6b02b11358c04edeb6a5c4b741408386fe09ae1358c0b91ee0a4c4b741405a075108ae1358c056dee929cdb741407026a60bb11358c07f5d972bcdb74140
+      bbox:
+      - -96.3079696
+      - 35.4356481
+      - -96.3074971
+      - 35.4359937
+    metadata:
+      nrhp:
+        ref: '98000734'
+        name: Okemah Armory
+        resourceType: building
+        address: 405 North 6th St.
+        city: Okemah
+        county: Okfuskee
+        state: OKLAHOMA
+        certDate: 1998-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.30757428399994
+        - 35.43582906800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98000734.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98000734.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98000734
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c2a3f6da-f031-4920-a337-4e10b5f8fc72
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1478.1
+          height: 4.324573516845703
+          name: null
+          sources: &id010
+          - Microsoft ML Buildings
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -96.3077486
+          - 35.4358201
+        topCandidates:
+        - gers: c2a3f6da-f031-4920-a337-4e10b5f8fc72
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1478.1
+          height: 4.324573516845703
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: d0141d7b-b4d4-4f12-ab0f-c567e1a577ef
+          version: 4
+          score: 0.0
+          distM: 346.0
+          areaM2: 248.2
+          height: 3.9033024311065674
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3050985
+          - 35.4333113
+        - gers: 18db0c72-86be-4c3b-8aec-7c1bb2c68ac6
+          version: 4
+          score: 0.0
+          distM: 300.9
+          areaM2: 177.4
+          height: 3.734971761703491
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3057989
+          - 35.433431
+        - gers: 195544b9-4778-4852-bf41-49102a6360d9
+          version: 4
+          score: 0.0
+          distM: 281.2
+          areaM2: 96.9
+          height: 2.9030303955078125
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3063315
+          - 35.433438
+        - gers: b51be6fd-983f-45a6-8850-55f39ced6b41
+          version: 4
+          score: 0.0
+          distM: 334.3
+          areaM2: 198.1
+          height: 4.869256019592285
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3050472
+          - 35.433506
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: too-big footprint unchanged; segmented barrel roof/gun-slits/entry pilasters now present.
+        judgeRounds: 2

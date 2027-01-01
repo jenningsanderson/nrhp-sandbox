@@ -1,0 +1,244 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Cimarron
+countySlug: cimarron
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -102.939751
+- 36.719723
+- -102.500013
+- 36.76451
+counts:
+  entries: 2
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  unmatched-66000628:
+    gersId: null
+    nrhpRefs:
+    - '66000628'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Cimarron
+    countySlug: cimarron
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '66000628'
+      name: Camp Nichols
+      city: Wheeless
+      county: Cimarron
+      address: 3 mi. NE of Wheeless on Ranch Rd.
+      lon: -102.92675062599994
+      lat: 36.75451019600007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '66000628'
+        name: Camp Nichols
+        resourceType: site
+        address: 3 mi. NE of Wheeless on Ranch Rd.
+        city: Wheeless
+        county: Cimarron
+        state: OKLAHOMA
+        certDate: 1966-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -102.92675062599994
+        - 36.75451019600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000628.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/66000628.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/66000628
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  8691ed8a-b8fc-492e-bcd3-abce296c490c:
+    gersId: 8691ed8a-b8fc-492e-bcd3-abce296c490c
+    nrhpRefs:
+    - '84002988'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84002988'
+    county: Cimarron
+    countySlug: cimarron
+    alsoInCounties: []
+    overture:
+    - gersId: 8691ed8a-b8fc-492e-bcd3-abce296c490c
+      version: 2
+    footprintProblem: none
+    modelFile: 84002988/candidate.gltf
+    modelPath: models/oklahoma/cimarron/84002988/candidate.gltf
+    bytes: 345855
+    sha256: 599a0b8ae1d4d2c2e1b852a6817ffb8cb064cec70de72532aaf50088f2adca8f
+    web:
+    - ref: '84002988'
+      name: Cimarron County Courthouse
+      city: Boise City
+      county: Cimarron
+      address: Cimarron Ave.
+      lon: -102.51315497
+      lat: 36.72968468
+      gers: 8691ed8a-b8fc-492e-bcd3-abce296c490c
+      eave: 10.8
+      total: 11.7
+    anchor:
+      lon: -102.51315497
+      lat: 36.72968468
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000046feaa6dd4a059c0a76329ed685d4240a82105aadaa059c05f6facd5685d42406c6578a2daa059c003c1d2af635d424040e2b265d4a059c0df7426c8635d424046feaa6dd4a059c0a76329ed685d4240
+      bbox:
+      - -102.5133462
+      - 36.7296047
+      - -102.5129637
+      - 36.7297646
+    metadata:
+      nrhp:
+        ref: '84002988'
+        name: Cimarron County Courthouse
+        resourceType: building
+        address: Cimarron Ave.
+        city: Boise City
+        county: Cimarron
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -102.51301302399997
+        - 36.72972301000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002988.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002988.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002988
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8691ed8a-b8fc-492e-bcd3-abce296c490c
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 589.6
+          height: 6.490228176116943
+          name: Cimarron County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Cimarron County Courthouse'
+          - house-number in building name
+          centroid: &id003
+          - -102.513155
+          - 36.7296847
+        topCandidates:
+        - gers: 8691ed8a-b8fc-492e-bcd3-abce296c490c
+          version: 2
+          score: 130.0
+          distM: 0.0
+          areaM2: 589.6
+          height: 6.490228176116943
+          name: Cimarron County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: ea9df214-5018-4eed-a5a1-8cbf1d7916f3
+          version: 4
+          score: 0.0
+          distM: 245.8
+          areaM2: 62.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.5122772
+          - 36.727542
+        - gers: 1f658bf6-c6e9-42b5-a0ee-56af573e1549
+          version: 4
+          score: 0.0
+          distM: 237.3
+          areaM2: 56.4
+          height: 3.1005444526672363
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.5128318
+          - 36.7275518
+        - gers: bb47f345-44c9-498a-b80f-59764cfc27d6
+          version: 4
+          score: 0.0
+          distM: 222.1
+          areaM2: 737.8
+          height: 4.866989612579346
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.5135386
+          - 36.7275757
+        - gers: 5807807e-0c60-430a-bd38-982001368816
+          version: 4
+          score: 0.0
+          distM: 311.8
+          areaM2: 42.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -102.5153671
+          - 36.7275822
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: portico/balconies now legible but sit on the long facade of a 34.0x17.4 m slab, while photo/text
+          front is the approx.-square west front; roof remains a plain dark slab
+        judgeRounds: 2

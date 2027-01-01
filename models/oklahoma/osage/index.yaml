@@ -1,0 +1,3279 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Osage
+countySlug: osage
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -96.739636
+- 36.159289
+- -95.988979
+- 36.856511
+counts:
+  entries: 23
+  finished: 8
+  held: 10
+  queued: 0
+  unmatched: 5
+  publishableRefs: 8
+models:
+  unmatched-01000208:
+    gersId: null
+    nrhpRefs:
+    - 01000208
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000208
+      name: Chapman--Barnard Ranch Headquarters
+      city: Pawhuska
+      county: Osage
+      address: 1511 Cty Rte. 4201
+      lon: -96.4230411921641
+      lat: 36.84651130719382
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01000208
+        name: Chapman--Barnard Ranch Headquarters
+        resourceType: district
+        address: 1511 Cty Rte. 4201
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 2001-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 10
+        point:
+        - -96.4230411921641
+        - 36.84651130719382
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000208.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000208.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000208
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  72e3cff5-d5d9-4075-83d6-6bab30df7f10:
+    gersId: 72e3cff5-d5d9-4075-83d6-6bab30df7f10
+    nrhpRefs:
+    - 02000970
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held size-convergence reassignment
+    heldRefs:
+    - 02000970
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 72e3cff5-d5d9-4075-83d6-6bab30df7f10
+      version: 4
+    footprintProblem: none
+    modelFile: 02000970/candidate.gltf
+    modelPath: models/oklahoma/osage/02000970/candidate.gltf
+    bytes: 54248
+    sha256: c179fc0c45d2e2f9460f49e23cde0039939066fdb5f8721b5e7153c80b95b85c
+    web:
+    - ref: 02000970
+      name: Marland Filling Station
+      city: Hominy
+      county: Osage
+      address: 102 South Wood
+      lon: -96.39215542
+      lat: 36.4153608
+      gers: 72e3cff5-d5d9-4075-83d6-6bab30df7f10
+      eave: 3.6
+      total: 4.6
+    anchor:
+      lon: -96.39215542
+      lat: 36.4153608
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000005dac298191958c079b6a2282b3542408e78b29b191958c0dff714a529354240d6a0794a181958c038fb5e9e293542404d028a47181958c0d2b9ec212b35424005dac298191958c079b6a2282b354240
+      bbox:
+      - -96.392188
+      - 36.4153326
+      - -96.3921069
+      - 36.4153796
+    metadata:
+      nrhp:
+        ref: 02000970
+        name: Marland Filling Station
+        resourceType: building
+        address: 102 South Wood
+        city: Hominy
+        county: Osage
+        state: OKLAHOMA
+        certDate: 2002-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -96.39234328699996
+        - 36.415262969000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000970.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000970.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000970
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held size-convergence reassignment
+        chosen:
+          gers: 72e3cff5-d5d9-4075-83d6-6bab30df7f10
+          version: 4
+          score: 24.1
+          distM: 15.9
+          areaM2: 36.8
+          height: 4.734166622161865
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 15.9m
+          centroid: &id003
+          - -96.3921474
+          - 36.4153561
+        topCandidates:
+        - gers: 93a32cda-0546-4807-bb65-ecb088bbface
+          version: 4
+          score: 35.8
+          distM: 4.2
+          areaM2: 339.2
+          height: 5.983329772949219
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 4.2m
+          centroid:
+          - -96.3924482
+          - 36.4151387
+        - gers: 7f2953e2-cf28-4c1f-b8c2-1a39e686bd32
+          version: 4
+          score: 34.6
+          distM: 5.4
+          areaM2: 255.7
+          height: 5.777034282684326
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.4m
+          centroid:
+          - -96.3922525
+          - 36.4152781
+        - gers: 0af52b59-8e3b-4f04-ab28-d1431ac9d6c6
+          version: 4
+          score: 26.7
+          distM: 13.3
+          areaM2: 1877.7
+          height: 5.828285217285156
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.3m
+          centroid:
+          - -96.3918343
+          - 36.4152045
+        - gers: 72e3cff5-d5d9-4075-83d6-6bab30df7f10
+          version: 4
+          score: 24.1
+          distM: 15.9
+          areaM2: 36.8
+          height: 4.734166622161865
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: b3b82d3a-ce02-42e9-8c6c-34aadc6962ea
+          version: 4
+          score: 0.0
+          distM: 261.4
+          areaM2: 387.7
+          height: 3.595269203186035
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3937558
+          - 36.4130273
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: size-convergence reassignment'
+        judgeRounds: 2
+  9d30a631-7224-4907-b18e-858b5f4ea02c:
+    gersId: 9d30a631-7224-4907-b18e-858b5f4ea02c
+    nrhpRefs:
+    - 03001238
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 9d30a631-7224-4907-b18e-858b5f4ea02c
+      version: 4
+    footprintProblem: none
+    modelFile: 03001238/candidate.gltf
+    modelPath: models/oklahoma/osage/03001238/candidate.gltf
+    bytes: 68168
+    sha256: 46282587cea1daa3d53b17c7549d274b2a8432e2969c6d063a42e02c8288bed4
+    web:
+    - ref: 03001238
+      name: Lincoln Colored School
+      city: Fairfax
+      county: Osage
+      address: 171 NE Walnut
+      lon: -96.7023064
+      lat: 36.5760336
+      gers: 9d30a631-7224-4907-b18e-858b5f4ea02c
+      eave: 3.4
+      total: 5.6
+    anchor:
+      lon: -96.7023064
+      lat: 36.5760336
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ada23f34f32c58c0187ac4e8b94942406de7fba9f12c58c0187ac4e8b94942406de7fba9f12c58c0f20703cfbd494240ada23f34f32c58c0f20703cfbd494240ada23f34f32c58c0187ac4e8b9494240
+      bbox:
+      - -96.702344
+      - 36.575986
+      - -96.70225
+      - 36.576105
+    metadata:
+      nrhp:
+        ref: 03001238
+        name: Lincoln Colored School
+        resourceType: building
+        address: 171 NE Walnut
+        city: Fairfax
+        county: Osage
+        state: OKLAHOMA
+        certDate: 2003-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.70228605699998
+        - 36.576009673000044
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001238.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03001238.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03001238
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 9d30a631-7224-4907-b18e-858b5f4ea02c
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 110.5
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -96.702297
+          - 36.5760455
+        topCandidates:
+        - gers: 9d30a631-7224-4907-b18e-858b5f4ea02c
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 110.5
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 573f1930-3551-4a4b-a464-304798854b61
+          version: 4
+          score: 10.9
+          distM: 29.1
+          areaM2: 135.0
+          height: 12.545531272888184
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7018904
+          - 36.5760006
+        - gers: 2830883f-8a2d-4956-9170-6632b3a891f2
+          version: 4
+          score: 0.0
+          distM: 259.2
+          areaM2: 516.7
+          height: 4.172410011291504
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.703451
+          - 36.5736953
+        - gers: 870b620c-c8ad-4619-a5f3-3670d80fce0d
+          version: 2
+          score: 0.0
+          distM: 280.7
+          areaM2: 730.4
+          height: 3.960916757583618
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7039607
+          - 36.5736875
+        - gers: b0051c55-ac6c-4772-853d-78893860233b
+          version: 4
+          score: 0.0
+          distM: 235.7
+          areaM2: 166.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.703094
+          - 36.5738895
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  unmatched-08001151:
+    gersId: null
+    nrhpRefs:
+    - 08001151
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08001151
+      name: Woolaroc Ranch Historic District
+      city: Barnsdall
+      county: Osage
+      address: Eight mi. E. of the jct. of St. Hwys. 11 and 123
+      lon: -96.1067737672698
+      lat: 36.6608399710551
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08001151
+        name: Woolaroc Ranch Historic District
+        resourceType: district
+        address: Eight mi. E. of the jct. of St. Hwys. 11 and 123
+        city: Barnsdall
+        county: Osage
+        state: OKLAHOMA
+        certDate: 2008-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 18
+        point:
+        - -96.1067737672698
+        - 36.6608399710551
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001151.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001151.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001151
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  0d6fb0b0-cb01-477e-99a1-cb77f19716ea:
+    gersId: 0d6fb0b0-cb01-477e-99a1-cb77f19716ea
+    nrhpRefs:
+    - '74001666'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held complex - superintendent house only
+    heldRefs:
+    - '74001666'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 0d6fb0b0-cb01-477e-99a1-cb77f19716ea
+      version: 2
+    footprintProblem: complex
+    modelFile: 74001666/candidate.gltf
+    modelPath: models/oklahoma/osage/74001666/candidate.gltf
+    bytes: 175145
+    sha256: ca67d5f4b3fd6917d421eff4301b99a81c3df87608dfbdf265576746031151fa
+    web:
+    - ref: '74001666'
+      name: Osage Agency
+      city: Pawhuska
+      county: Osage
+      address: Agency Hill
+      lon: -96.34058045
+      lat: 36.66584005
+      gers: 0d6fb0b0-cb01-477e-99a1-cb77f19716ea
+      eave: 6.8
+      total: 9.4
+    anchor:
+      lon: -96.34058045
+      lat: 36.66584005
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000000fa8ed15cc1558c029e219d93a5542407f880d16ce1558c0299a62693b5542409626005ace1558c0184f4efe38554240202ae851cc1558c0ef17586c38554240cd429660cc1558c0c0db72e437554240aab706b6ca1558c09cd77d6c375542409ef5df39ca1558c064e025dd3b5542409e375f36cb1558c0cf7c73243c5542401bcc704dcb1558c035a440553b5542407ad10d03cc1558c0ac4a6c883b5542400fa8ed15cc1558c029e219d93a554240
+      bbox:
+      - -96.3407197
+      - 36.6657539
+      - -96.3404679
+      - 36.6658979
+    metadata:
+      nrhp:
+        ref: '74001666'
+        name: Osage Agency
+        resourceType: building
+        address: Agency Hill
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1974-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -96.34029245999994
+        - 36.665891755000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74001666.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74001666.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74001666
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held complex - superintendent house only
+        chosen:
+          gers: 0d6fb0b0-cb01-477e-99a1-cb77f19716ea
+          version: 2
+          score: 24.3
+          distM: 15.7
+          areaM2: 223.3
+          height: 4.606014251708984
+          name: Osage Nation Superintendent's Home
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 15.7m
+          centroid: &id009
+          - -96.3405812
+          - 36.6658266
+        topCandidates:
+        - gers: 0d6fb0b0-cb01-477e-99a1-cb77f19716ea
+          version: 2
+          score: 24.3
+          distM: 15.7
+          areaM2: 223.3
+          height: 4.606014251708984
+          name: Osage Nation Superintendent's Home
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: ad19df5a-1e19-4a27-8e83-403a87a87477
+          version: 4
+          score: 19.4
+          distM: 20.6
+          areaM2: 378.6
+          height: 5.251043319702148
+          name: Osage Nation Principal Chief’s Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -96.3405608
+          - 36.6661253
+        - gers: 8ae6e565-3d23-4aeb-9173-468e6550facb
+          version: 3
+          score: 15.0
+          distM: 145.8
+          areaM2: 1123.4
+          height: 5.446136951446533
+          name: Bureau of Indian Affairs Osage Agency
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -96.3396985
+          - 36.667285
+        - gers: 29d4b67a-b3be-4db3-89e4-79f61d01d059
+          version: 2
+          score: 13.6
+          distM: 326.5
+          areaM2: 1099.6
+          height: 5.02272367477417
+          name: Osage Nation Language
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.55 'Osage Nation Language'
+          centroid:
+          - -96.3427704
+          - 36.6634444
+        - gers: bccaaeba-b678-4c55-a911-b61048710669
+          version: 2
+          score: 12.9
+          distM: 199.9
+          areaM2: 528.5
+          height: 6.292879104614258
+          name: Osage Nation Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.52 'Osage Nation Museum'
+          centroid:
+          - -96.3399733
+          - 36.6677908
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: complex - superintendent house only'
+        judgeRounds: 2
+  11ed9456-df9e-4de6-9fc2-ccdf1ca47fc7:
+    gersId: 11ed9456-df9e-4de6-9fc2-ccdf1ca47fc7
+    nrhpRefs:
+    - '76001574'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 11ed9456-df9e-4de6-9fc2-ccdf1ca47fc7
+      version: 2
+    footprintProblem: none
+    modelFile: 76001574/candidate.gltf
+    modelPath: models/oklahoma/osage/76001574/candidate.gltf
+    bytes: 140016
+    sha256: eccb44e8e0357b4308248d1f8440f36d34bcccbb082c3ddb982f48fd03a52d9c
+    web:
+    - ref: '76001574'
+      name: City Hall
+      city: Pawhuska
+      county: Osage
+      address: Main and Grandview Ave.
+      lon: -96.34100526
+      lat: 36.66331514
+      gers: 11ed9456-df9e-4de6-9fc2-ccdf1ca47fc7
+      eave: 7.6
+      total: 10.6
+    anchor:
+      lon: -96.34100526
+      lat: 36.66331514
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000c1de0eed11558c006df8f36e95442401c68f459d41558c02fe873a4e9544240ab7e00add41558c0ccbee1f4e45442409a33ec41d21558c0a3b5fd86e45442400c1de0eed11558c006df8f36e9544240
+      bbox:
+      - -96.3411057
+      - 36.6632241
+      - -96.3409383
+      - 36.6633802
+    metadata:
+      nrhp:
+        ref: '76001574'
+        name: City Hall
+        resourceType: building
+        address: Main and Grandview Ave.
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1976-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.34112645499994
+        - 36.66311659100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001574.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001574.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001574
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 11ed9456-df9e-4de6-9fc2-ccdf1ca47fc7
+          version: 2
+          score: 43.2
+          distM: 13.5
+          areaM2: 210.9
+          height: 6.092300891876221
+          name: Pawhuska City Hall
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 13.5m
+          - name-sim 0.67 'Pawhuska City Hall'
+          centroid: &id012
+          - -96.341022
+          - 36.6633021
+        topCandidates:
+        - gers: 11ed9456-df9e-4de6-9fc2-ccdf1ca47fc7
+          version: 2
+          score: 43.2
+          distM: 13.5
+          areaM2: 210.9
+          height: 6.092300891876221
+          name: Pawhuska City Hall
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 3edd58a9-e894-46e4-a86f-987c34365ca8
+          version: 4
+          score: 30.5
+          distM: 9.5
+          areaM2: 37.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.5m
+          centroid:
+          - -96.3412532
+          - 36.6631778
+        - gers: 28788891-0b37-4234-ad9e-210f2ad7b292
+          version: 4
+          score: 30.2
+          distM: 9.8
+          areaM2: 97.5
+          height: 4.3807806968688965
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.8m
+          centroid:
+          - -96.3409747
+          - 36.6631072
+        - gers: 6e4101a1-3982-49d4-b77f-3f6c8a49cd4a
+          version: 2
+          score: 22.1
+          distM: 17.9
+          areaM2: 421.1
+          height: 3.446579694747925
+          name: Pawhuska Police Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.9m
+          centroid:
+          - -96.3414057
+          - 36.663263
+        - gers: 45e1141f-35b9-44ef-9357-af5ef2ca99dd
+          version: 1
+          score: 14.2
+          distM: 25.8
+          areaM2: 621.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.3407201
+          - 36.6632029
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  unmatched-79002012:
+    gersId: null
+    nrhpRefs:
+    - '79002012'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79002012'
+      name: Chief Ne-Kah-Wah-She-Tun-Kah Grave and Statue
+      city: Fairfax
+      county: Osage
+      address: Off OK 18
+      lon: -96.71045719499995
+      lat: 36.56458525200003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79002012'
+        name: Chief Ne-Kah-Wah-She-Tun-Kah Grave and Statue
+        resourceType: site
+        address: Off OK 18
+        city: Fairfax
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -96.71045719499995
+        - 36.56458525200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002012.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002012.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002012
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  a7230d43-dee9-4c29-883d-6185e79fac86:
+    gersId: a7230d43-dee9-4c29-883d-6185e79fac86
+    nrhpRefs:
+    - '79002013'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held merged-top rejected
+    heldRefs:
+    - '79002013'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: a7230d43-dee9-4c29-883d-6185e79fac86
+      version: 4
+    footprintProblem: merged
+    modelFile: 79002013/candidate.gltf
+    modelPath: models/oklahoma/osage/79002013/candidate.gltf
+    bytes: 58733
+    sha256: ca446af7116ca4320977e61e72409a191345047aa184fd5336e3035680223045
+    web:
+    - ref: '79002013'
+      name: Hominy Osage Round House
+      city: Hominy
+      county: Osage
+      address: Round House Sq. in Indian Village
+      lon: -96.38563948
+      lat: 36.41132582
+      gers: a7230d43-dee9-4c29-883d-6185e79fac86
+      eave: 3.2
+      total: 7.6
+    anchor:
+      lon: -96.38563948
+      lat: 36.41132582
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004d56fb2aaf1858c0acb1df6ea43442402a583e26ad1858c053808351a4344240fba58f0aad1858c09e955929a93442401ea44c0faf1858c0f7c6b546a93442404d56fb2aaf1858c0acb1df6ea4344240
+      bbox:
+      - -96.3856914
+      - 36.4112646
+      - -96.3855616
+      - 36.4114159
+    metadata:
+      nrhp:
+        ref: '79002013'
+        name: Hominy Osage Round House
+        resourceType: building
+        address: Round House Sq. in Indian Village
+        city: Hominy
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.38555850699998
+        - 36.41141980900005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002013.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002013.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002013
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held merged-top rejected
+        chosen:
+          gers: a7230d43-dee9-4c29-883d-6185e79fac86
+          version: 4
+          score: 39.1
+          distM: 0.9
+          areaM2: 180.6
+          height: null
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 0.9m
+          centroid: &id015
+          - -96.3856265
+          - 36.4113403
+        topCandidates:
+        - gers: f5e0ef81-58af-41e9-b0b3-336f181ee57e
+          version: 4
+          score: 40.0
+          distM: 0.0
+          areaM2: 342.6
+          height: 3.969860315322876
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.0m
+          centroid:
+          - -96.3854788
+          - 36.4115475
+        - gers: a7230d43-dee9-4c29-883d-6185e79fac86
+          version: 4
+          score: 39.1
+          distM: 0.9
+          areaM2: 180.6
+          height: null
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 30420779-39f3-4ee6-b7ea-1213f5134704
+          version: 4
+          score: 22.1
+          distM: 17.9
+          areaM2: 410.1
+          height: 3.2864186763763428
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.9m
+          centroid:
+          - -96.3854823
+          - 36.4111292
+        - gers: 93028ea8-4daa-4110-841b-b18b15f1af18
+          version: 4
+          score: 16.7
+          distM: 23.3
+          areaM2: 1042.6
+          height: 3.6328837871551514
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.3m
+          centroid:
+          - -96.3860272
+          - 36.4115445
+        - gers: c5502c54-db6f-41e2-8045-1e136b475135
+          version: 4
+          score: 16.4
+          distM: 23.6
+          areaM2: 2635.5
+          height: 4.966792583465576
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.6m
+          centroid:
+          - -96.3860424
+          - 36.4110546
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: merged-top rejected'
+        judgeRounds: 2
+  e9856cdc-a21b-4154-b03c-4d9514deac5d:
+    gersId: e9856cdc-a21b-4154-b03c-4d9514deac5d
+    nrhpRefs:
+    - '79002014'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: e9856cdc-a21b-4154-b03c-4d9514deac5d
+      version: 4
+    footprintProblem: none
+    modelFile: 79002014/candidate.gltf
+    modelPath: models/oklahoma/osage/79002014/candidate.gltf
+    bytes: 84131
+    sha256: 055c0162ffab0be81c5812fef08a782e5c1d70df573fde014ccb06802ce8c0e6
+    web:
+    - ref: '79002014'
+      name: Blacksmith's House
+      city: Pawhuska
+      county: Osage
+      address: 210 W. Main St.
+      lon: -96.34231844
+      lat: 36.66326366
+      gers: e9856cdc-a21b-4154-b03c-4d9514deac5d
+      eave: 5.2
+      total: 7.4
+    anchor:
+      lon: -96.34231844
+      lat: 36.66326366
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000717bdd7de91558c02c0fd253e45442402aec585be71558c05c374a03e4544240ad293520e71558c01eb1cc11e8544240f4b8b942e91558c059c97d61e8544240717bdd7de91558c02c0fd253e4544240
+      bbox:
+      - -96.3423762
+      - 36.6632084
+      - -96.3422318
+      - 36.6633417
+    metadata:
+      nrhp:
+        ref: '79002014'
+        name: Blacksmith's House
+        resourceType: building
+        address: 210 W. Main St.
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.34237128699999
+        - 36.66335158000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002014.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002014.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002014
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: e9856cdc-a21b-4154-b03c-4d9514deac5d
+          version: 4
+          score: 38.6
+          distM: 1.4
+          areaM2: 160.5
+          height: 2.5797202587127686
+          name: null
+          sources: &id016
+          - Microsoft ML Buildings
+          evidence: &id017
+          - dist 1.4m
+          centroid: &id018
+          - -96.342304
+          - 36.6632751
+        topCandidates:
+        - gers: e9856cdc-a21b-4154-b03c-4d9514deac5d
+          version: 4
+          score: 38.6
+          distM: 1.4
+          areaM2: 160.5
+          height: 2.5797202587127686
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 801123ca-ff31-4984-bd1f-3e7966991522
+          version: 4
+          score: 28.1
+          distM: 11.9
+          areaM2: 91.6
+          height: 2.8510165214538574
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.9m
+          centroid:
+          - -96.3422031
+          - 36.6634568
+        - gers: 29d4b67a-b3be-4db3-89e4-79f61d01d059
+          version: 2
+          score: 18.9
+          distM: 21.1
+          areaM2: 1099.6
+          height: 5.02272367477417
+          name: Osage Nation Language
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.1m
+          centroid:
+          - -96.3427704
+          - 36.6634444
+        - gers: a0b29c22-0e29-4082-a437-c3f03e83dff3
+          version: 2
+          score: 8.7
+          distM: 31.3
+          areaM2: 203.1
+          height: 3.459737539291382
+          name: Pawhuska Bill Pay Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3419018
+          - 36.6633942
+        - gers: 03d10680-db1d-49c2-b870-1ed3db448c6f
+          version: 4
+          score: 0.0
+          distM: 294.9
+          areaM2: 168.3
+          height: 4.319854259490967
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3404264
+          - 36.6610927
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  2581289e-2d98-4f2c-a8a2-3d10608dbe26:
+    gersId: 2581289e-2d98-4f2c-a8a2-3d10608dbe26
+    nrhpRefs:
+    - '79002015'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held size-convergence reassignment
+    heldRefs:
+    - '79002015'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 2581289e-2d98-4f2c-a8a2-3d10608dbe26
+      version: 2
+    footprintProblem: none
+    modelFile: 79002015/candidate.gltf
+    modelPath: models/oklahoma/osage/79002015/candidate.gltf
+    bytes: 73405
+    sha256: 16ed37a58da4550ef0a0c52aa0adb93f22c85d5f6388f2769e04c9f8142005df
+    web:
+    - ref: '79002015'
+      name: Immaculate Conception Church
+      city: Pawhuska
+      county: Osage
+      address: 1314 Lynn Ave.
+      lon: -96.00241038
+      lat: 36.1695252
+      gers: 2581289e-2d98-4f2c-a8a2-3d10608dbe26
+      eave: 9.0
+      total: 14.5
+    anchor:
+      lon: -96.00241038
+      lat: 36.1695252
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000877c2a6290058c021ab0084b4154240f134f4aa290058c017c737cab0154240e7285140240058c0a04e1ebbb0154240caca8a3c240058c0aa32e774b41542400877c2a6290058c021ab0084b4154240
+      bbox:
+      - -96.0025432
+      - 36.1694559
+      - -96.0022117
+      - 36.1695714
+    metadata:
+      nrhp:
+        ref: '79002015'
+        name: Immaculate Conception Church
+        resourceType: building
+        address: 1314 Lynn Ave.
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.00197931199995
+        - 36.169289185000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002015.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002015.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002015
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held size-convergence reassignment
+        chosen:
+          gers: 2581289e-2d98-4f2c-a8a2-3d10608dbe26
+          version: 2
+          score: 12.1
+          distM: 27.9
+          areaM2: 373.4
+          height: 5.539993762969971
+          name: null
+          sources: &id019
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id020 []
+          centroid: &id021
+          - -96.0023774
+          - 36.1695136
+        topCandidates:
+        - gers: 30aba572-1bc1-49a0-8bae-92df5d654a92
+          version: 2
+          score: 21.9
+          distM: 18.1
+          areaM2: 174.9
+          height: 5.01614236831665
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.1m
+          centroid:
+          - -96.0017723
+          - 36.1694719
+        - gers: 2581289e-2d98-4f2c-a8a2-3d10608dbe26
+          version: 2
+          score: 12.1
+          distM: 27.9
+          areaM2: 373.4
+          height: 5.539993762969971
+          name: null
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 12a6a1a5-afbc-444f-a06a-279456d0592b
+          version: 2
+          score: 3.7
+          distM: 36.3
+          areaM2: 174.9
+          height: 5.124909400939941
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.0017743
+          - 36.1696529
+        - gers: f6187003-84da-49de-b8b4-2cf4dc2da94b
+          version: 2
+          score: 0.0
+          distM: 330.8
+          areaM2: 36.0
+          height: 2.523958683013916
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.9999024
+          - 36.1667725
+        - gers: aba258ad-ef58-4bba-bf4a-7dea79fe0e9c
+          version: 3
+          score: 0.0
+          distM: 333.3
+          areaM2: 173.3
+          height: 4.8244309425354
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -95.9996482
+          - 36.166836
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: size-convergence reassignment'
+        judgeRounds: 2
+  a13a97e2-b812-45f4-8efa-a34c26f4392c:
+    gersId: a13a97e2-b812-45f4-8efa-a34c26f4392c
+    nrhpRefs:
+    - '81000466'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: a13a97e2-b812-45f4-8efa-a34c26f4392c
+      version: 2
+    footprintProblem: none
+    modelFile: 81000466/candidate.gltf
+    modelPath: models/oklahoma/osage/81000466/candidate.gltf
+    bytes: 196912
+    sha256: eb5c0c773aa2fe0f11d6d6e3fa99947fb1f23a1e2004c4f6c7cc33c0ad67013e
+    web:
+    - ref: '81000466'
+      name: Drummond, Fred, House
+      city: Hominy
+      county: Osage
+      address: 305 N. Price Ave.
+      lon: -96.39436431
+      lat: 36.41807103
+      gers: a13a97e2-b812-45f4-8efa-a34c26f4392c
+      eave: 8.6
+      total: 12.4
+    anchor:
+      lon: -96.39436431
+      lat: 36.41807103
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000455fe6e03e1958c05febf769813542406a8654513c1958c08e41823d8135424076a73b4f3c1958c05e190a8e81354240ffe9060a3c1958c0641ef983813542408871edfa3b1958c06f4a79ad8435424082b1193b3c1958c0c248d4b0843542401771f03b3c1958c0ec51b81e85354240bdc392173e1958c03f7e254685354240b1a2ab193e1958c04527f0f3843542409e6230da3e1958c0bc9f090385354240455fe6e03e1958c05febf76981354240
+      bbox:
+      - -96.3944628
+      - 36.4180066
+      - -96.3942859
+      - 36.4181297
+    metadata:
+      nrhp:
+        ref: '81000466'
+        name: Drummond, Fred, House
+        resourceType: building
+        address: 305 N. Price Ave.
+        city: Hominy
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1981-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 3
+        point:
+        - -96.39438882799999
+        - 36.41804163100005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/81000466.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/81000466.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/81000466
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: a13a97e2-b812-45f4-8efa-a34c26f4392c
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 197.6
+          height: 4.5606865882873535
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id023
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id024
+          - -96.3943749
+          - 36.4180673
+        topCandidates:
+        - gers: a13a97e2-b812-45f4-8efa-a34c26f4392c
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 197.6
+          height: 4.5606865882873535
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 7156d4ff-84c8-412e-ab0c-fc832a6d97c0
+          version: 4
+          score: 0.0
+          distM: 278.7
+          areaM2: 534.1
+          height: 4.790632247924805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3962029
+          - 36.4157958
+        - gers: 7e2d3572-d06e-41bc-990e-e450fb850829
+          version: 4
+          score: 0.0
+          distM: 279.1
+          areaM2: 2226.4
+          height: 4.966751575469971
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3921626
+          - 36.415851
+        - gers: 60632618-119f-4af0-a536-4a8086ebfba8
+          version: 4
+          score: 0.0
+          distM: 277.0
+          areaM2: 45.2
+          height: 4.337214946746826
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3925292
+          - 36.4159515
+        - gers: c4c6bc9d-80bb-48a1-bd8c-a45ac41006ef
+          version: 4
+          score: 0.0
+          distM: 210.3
+          areaM2: 214.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3932815
+          - 36.4162216
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  21e14632-c9e5-4d45-b1da-ccf014b8c6ed:
+    gersId: 21e14632-c9e5-4d45-b1da-ccf014b8c6ed
+    nrhpRefs:
+    - '84000311'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held size-convergence reassignment
+    heldRefs:
+    - '84000311'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 21e14632-c9e5-4d45-b1da-ccf014b8c6ed
+      version: 4
+    footprintProblem: none
+    modelFile: 84000311/candidate.gltf
+    modelPath: models/oklahoma/osage/84000311/candidate.gltf
+    bytes: 163441
+    sha256: 7fb0fda44059a24f784e8f61d690407c06fb61922b311258c2c99020b18927a2
+    web:
+    - ref: '84000311'
+      name: Bank of Bigheart
+      city: Barnsdall
+      county: Osage
+      address: 308 W. Main St.
+      lon: -96.16147132
+      lat: 36.56203158
+      gers: 21e14632-c9e5-4d45-b1da-ccf014b8c6ed
+      eave: 7.4
+      total: 8.3
+    anchor:
+      lon: -96.16147132
+      lat: 36.56203158
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000006f1e98ed540a58c03025372ff3474240ce4eab8d560a58c04e6cf420f34742400ff91d79560a58c05d8eb2d9ec474240b1c80ad9540a58c03f47f5e7ec4742406f1e98ed540a58c03025372ff3474240
+      bbox:
+      - -96.1615328
+      - 36.5619156
+      - -96.1614287
+      - 36.5621089
+    metadata:
+      nrhp:
+        ref: '84000311'
+        name: Bank of Bigheart
+        resourceType: building
+        address: 308 W. Main St.
+        city: Barnsdall
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.16173895199995
+        - 36.56204671200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000311.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000311.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000311
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held size-convergence reassignment
+        chosen:
+          gers: 21e14632-c9e5-4d45-b1da-ccf014b8c6ed
+          version: 4
+          score: 21.4
+          distM: 18.6
+          areaM2: 187.9
+          height: 2.6258156299591064
+          name: null
+          sources: &id025
+          - Microsoft ML Buildings
+          evidence: &id026
+          - dist 18.6m
+          centroid: &id027
+          - -96.1614808
+          - 36.5620123
+        topCandidates:
+        - gers: 73189640-3200-46fa-a0c0-dfbde3103807
+          version: 4
+          score: 39.5
+          distM: 0.5
+          areaM2: 601.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.5m
+          centroid:
+          - -96.1616486
+          - 36.5620976
+        - gers: 21e14632-c9e5-4d45-b1da-ccf014b8c6ed
+          version: 4
+          score: 21.4
+          distM: 18.6
+          areaM2: 187.9
+          height: 2.6258156299591064
+          name: null
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 53358f9c-a160-42dd-bfcc-f2eba6f4fe4c
+          version: 4
+          score: 19.8
+          distM: 20.2
+          areaM2: 816.9
+          height: 3.334251642227173
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.2m
+          centroid:
+          - -96.1620972
+          - 36.5621089
+        - gers: 8648b7f8-ef13-4beb-b5e4-f5bf227c369b
+          version: 4
+          score: 18.0
+          distM: 22.0
+          areaM2: 47.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.0m
+          centroid:
+          - -96.1615065
+          - 36.5622054
+        - gers: 0817b6db-293a-459d-b1be-f801609c8ffe
+          version: 4
+          score: 12.0
+          distM: 28.0
+          areaM2: 512.9
+          height: 2.9781291484832764
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.1612146
+          - 36.5619981
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: size-convergence reassignment'
+        judgeRounds: 2
+  1d778822-47ed-445b-a71c-0e65c1b2fbd3:
+    gersId: 1d778822-47ed-445b-a71c-0e65c1b2fbd3
+    nrhpRefs:
+    - '84000314'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 1d778822-47ed-445b-a71c-0e65c1b2fbd3
+      version: 1
+    footprintProblem: none
+    modelFile: 84000314/candidate.gltf
+    modelPath: models/oklahoma/osage/84000314/candidate.gltf
+    bytes: 72985
+    sha256: 8df7ac76f3128373f98c4630728f6272dd75e5fb3f4507d539388574ed0061c8
+    web:
+    - ref: '84000314'
+      name: Bank of Burbank
+      city: Burbank
+      county: Osage
+      address: McCorkle and 1st Sts.
+      lon: -96.72671576
+      lat: 36.69808103
+      gers: 1d778822-47ed-445b-a71c-0e65c1b2fbd3
+      eave: 4.6
+      total: 5.5
+    anchor:
+      lon: -96.72671576
+      lat: 36.69808103
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000e139a5cd822e58c024b0de4d5c594240a504b3f8832e58c0423f53af5b594240cf86fc33832e58c07a1c06f357594240e2e3b8f8802e58c0c6850321595942408e6f9461812e58c08448861c5b594240ede75e71822e58c01950148d5a594240e139a5cd822e58c024b0de4d5c594240
+      bbox:
+      - -96.7268049
+      - 36.6979965
+      - -96.7266218
+      - 36.6981294
+    metadata:
+      nrhp:
+        ref: '84000314'
+        name: Bank of Burbank
+        resourceType: building
+        address: McCorkle and 1st Sts.
+        city: Burbank
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.72663628199996
+        - 36.69805696000003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000314.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000314.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000314
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1d778822-47ed-445b-a71c-0e65c1b2fbd3
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 131.9
+          height: null
+          name: null
+          sources: &id028
+          - OpenStreetMap
+          evidence: &id029
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id030
+          - -96.7267201
+          - 36.6980601
+        topCandidates:
+        - gers: 1d778822-47ed-445b-a71c-0e65c1b2fbd3
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 131.9
+          height: null
+          name: null
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: c04f52d1-4ee7-41c6-b6c4-e33795c7e920
+          version: 1
+          score: 10.8
+          distM: 29.2
+          areaM2: 121.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.7268738
+          - 36.6983271
+        - gers: 4b76b6db-b319-48e9-9332-9716b7ce464e
+          version: 4
+          score: 0.0
+          distM: 188.6
+          areaM2: 98.4
+          height: 2.7699875831604004
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7272745
+          - 36.6963651
+        - gers: 5ee4ce23-4dfe-4e42-b5f3-2a641ea8efed
+          version: 4
+          score: 0.0
+          distM: 246.9
+          areaM2: 108.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.728629
+          - 36.69641
+        - gers: 1c0bc594-11de-4a79-a7c3-3936cefd4cb0
+          version: 4
+          score: 0.0
+          distM: 273.2
+          areaM2: 108.3
+          height: 5.22821569442749
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7241317
+          - 36.6965188
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  55fbb2e7-2c7d-4872-885b-2bd5946f3ade:
+    gersId: 55fbb2e7-2c7d-4872-885b-2bd5946f3ade
+    nrhpRefs:
+    - '84000315'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.5, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held merged footprint
+    heldRefs:
+    - '84000315'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 55fbb2e7-2c7d-4872-885b-2bd5946f3ade
+      version: 2
+    footprintProblem: merged
+    modelFile: 84000315/candidate.gltf
+    modelPath: models/oklahoma/osage/84000315/candidate.gltf
+    bytes: 134643
+    sha256: d3c9732705deae6f517f8c217031d80080b9117764e1475e3bc583b7a840378f
+    web:
+    - ref: '84000315'
+      name: Osage Bank of Fairfax
+      city: Fairfax
+      county: Osage
+      address: 250 N. Main St.
+      lon: -96.70383428
+      lat: 36.5704883
+      gers: 55fbb2e7-2c7d-4872-885b-2bd5946f3ade
+      eave: 7.4
+      total: 8.3
+    anchor:
+      lon: -96.70383428
+      lat: 36.5704883
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000d87b968c082d58c061c1fd80074942405de5643d102d58c014c8917307494240d446753a102d58c0226e4e25034942404fdda689082d58c06f67ba3203494240d87b968c082d58c061c1fd8007494240
+      bbox:
+      - -96.7041162
+      - 36.5704085
+      - -96.7036461
+      - 36.5705415
+    metadata:
+      nrhp:
+        ref: '84000315'
+        name: Osage Bank of Fairfax
+        resourceType: building
+        address: 250 N. Main St.
+        city: Fairfax
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.70379180299994
+        - 36.57045074100006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000315.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000315.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000315
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held merged footprint
+        chosen:
+          gers: 55fbb2e7-2c7d-4872-885b-2bd5946f3ade
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 609.6
+          height: 3.5865020751953125
+          name: null
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id033
+          - -96.7038812
+          - 36.570475
+        topCandidates:
+        - gers: 55fbb2e7-2c7d-4872-885b-2bd5946f3ade
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 609.6
+          height: 3.5865020751953125
+          name: null
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: f717c1e4-2368-4f51-a5ae-fb16758853a5
+          version: 4
+          score: 6.1
+          distM: 33.9
+          areaM2: 107.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7040155
+          - 36.57013
+        - gers: 5c7d7e26-3e49-4fd9-a7a3-1cc36aab97c6
+          version: 4
+          score: 2.0
+          distM: 38.0
+          areaM2: 184.6
+          height: 5.164000034332275
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7032645
+          - 36.5705548
+        - gers: 9446ba17-66f4-4b11-8035-93d49d74ad3a
+          version: 4
+          score: 0.0
+          distM: 241.6
+          areaM2: 134.7
+          height: 3.5862793922424316
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7034655
+          - 36.5682355
+        - gers: 08664135-f16e-455d-a7c4-4f346fdb215c
+          version: 4
+          score: 0.0
+          distM: 249.9
+          areaM2: 132.6
+          height: 3.5963542461395264
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.702913
+          - 36.568244
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.5
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: merged footprint'
+        judgeRounds: 2
+  4e6945b5-5dac-4caa-881c-95fea405af2a:
+    gersId: 4e6945b5-5dac-4caa-881c-95fea405af2a
+    nrhpRefs:
+    - '84000316'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held merged footprint
+    heldRefs:
+    - '84000316'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 4e6945b5-5dac-4caa-881c-95fea405af2a
+      version: 1
+    footprintProblem: merged
+    modelFile: 84000316/candidate.gltf
+    modelPath: models/oklahoma/osage/84000316/candidate.gltf
+    bytes: 157646
+    sha256: b47239a8de3afe5936f5b69060fa0503d7ce7547d6fd635b24e3e19182a83e0c
+    web:
+    - ref: '84000316'
+      name: Bank of Hominy
+      city: Hominy
+      county: Osage
+      address: 102 W. Main St.
+      lon: -96.39436277
+      lat: 36.41523843
+      gers: 4e6945b5-5dac-4caa-881c-95fea405af2a
+      eave: 7.4
+      total: 8.0
+    anchor:
+      lon: -96.39436277
+      lat: 36.41523843
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000600000017ea55093b1958c037db81df2b35424027a25f5b3f1958c01f99b3e32b354240687ae46a3f1958c06b0da5f622354240c899266c3f1958c0ccd9965c2035424059d9e32a3b1958c0b469b63c2035424017ea55093b1958c037db81df2b354240
+      bbox:
+      - -96.394496
+      - 36.4150463
+      - -96.3942283
+      - 36.4154019
+    metadata:
+      nrhp:
+        ref: '84000316'
+        name: Bank of Hominy
+        resourceType: building
+        address: 102 W. Main St.
+        city: Hominy
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1984-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.39418338599995
+        - 36.41525799200008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84000316.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84000316.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84000316
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held merged footprint
+        chosen:
+          gers: 4e6945b5-5dac-4caa-881c-95fea405af2a
+          version: 1
+          score: 35.7
+          distM: 4.3
+          areaM2: 917.1
+          height: null
+          name: null
+          sources: &id034
+          - OpenStreetMap
+          evidence: &id035
+          - dist 4.3m
+          centroid: &id036
+          - -96.3943631
+          - 36.4152253
+        topCandidates:
+        - gers: 4e6945b5-5dac-4caa-881c-95fea405af2a
+          version: 1
+          score: 35.7
+          distM: 4.3
+          areaM2: 917.1
+          height: null
+          name: null
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: da46b9f0-888f-40ab-9aa2-13e2f3689344
+          version: 2
+          score: 13.9
+          distM: 26.1
+          areaM2: 3122.4
+          height: 5.743467330932617
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3934629
+          - 36.4152379
+        - gers: 29a86543-51bd-4752-b721-1c7714c2df80
+          version: 1
+          score: 12.2
+          distM: 27.8
+          areaM2: 252.4
+          height: null
+          name: Cha Tullis Gallery
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.3945406
+          - 36.4152661
+        - gers: 379fad8d-fead-4966-9ae8-8773ad45a105
+          version: 4
+          score: 4.8
+          distM: 35.2
+          areaM2: 1089.7
+          height: 4.301612377166748
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3943979
+          - 36.4147428
+        - gers: 29603094-995c-4875-b58e-e8052fdda5ab
+          version: 2
+          score: 3.8
+          distM: 36.2
+          areaM2: 2104.3
+          height: 6.072115898132324
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3949104
+          - 36.4152491
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: merged footprint'
+        judgeRounds: 2
+  eb28f076-af48-4b01-9e9c-f0acfc9503ff:
+    gersId: eb28f076-af48-4b01-9e9c-f0acfc9503ff
+    nrhpRefs:
+    - '84003393'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held split footprint
+    heldRefs:
+    - '84003393'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: eb28f076-af48-4b01-9e9c-f0acfc9503ff
+      version: 4
+    footprintProblem: too-small
+    modelFile: 84003393/candidate.gltf
+    modelPath: models/oklahoma/osage/84003393/candidate.gltf
+    bytes: 166174
+    sha256: eb9360d73bf290c52e9a29a5851f928ca77f9eae24eb62ea2ee30c1cb9c36583
+    web:
+    - ref: '84003393'
+      name: First National Bank and Masonic Lodge
+      city: Fairfax
+      county: Osage
+      address: 301 N. Main St.
+      lon: -96.70486329
+      lat: 36.57120971
+      gers: eb28f076-af48-4b01-9e9c-f0acfc9503ff
+      eave: 7.6
+      total: 8.6
+    anchor:
+      lon: -96.70486329
+      lat: 36.57120971
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000009e7b0f971c2d58c04aed45b41d49424034130ce71a2d58c04aed45b41d4942401cd13deb1a2d58c078094e7d204942402cd49ae61d2d58c078094e7d20494240441669e21d2d58c040db6ad619494240b6bddd921c2d58c01157cede194942409e7b0f971c2d58c04aed45b41d494240
+      bbox:
+      - -96.70495
+      - 36.571101
+      - -96.704767
+      - 36.571304
+    metadata:
+      nrhp:
+        ref: '84003393'
+        name: First National Bank and Masonic Lodge
+        resourceType: building
+        address: 301 N. Main St.
+        city: Fairfax
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1984-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.70467053399994
+        - 36.57096333700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003393.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003393.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003393
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held split footprint
+        chosen:
+          gers: eb28f076-af48-4b01-9e9c-f0acfc9503ff
+          version: 4
+          score: 16.6
+          distM: 23.4
+          areaM2: 245.8
+          height: null
+          name: null
+          sources: &id037
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 23.4m
+          centroid: &id039
+          - -96.7048778
+          - 36.5712233
+        topCandidates:
+        - gers: eb28f076-af48-4b01-9e9c-f0acfc9503ff
+          version: 4
+          score: 16.6
+          distM: 23.4
+          areaM2: 245.8
+          height: null
+          name: null
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: 982d3b8e-0b02-4dd8-983f-79ff5da226dc
+          version: 4
+          score: 0.0
+          distM: 295.2
+          areaM2: 173.5
+          height: 4.800131320953369
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7059435
+          - 36.568424
+        - gers: 9d8cd226-9493-42e7-9722-9f0e3ee66f66
+          version: 4
+          score: 0.0
+          distM: 275.1
+          areaM2: 146.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.704683
+          - 36.5684305
+        - gers: a363d586-d12c-418f-93ea-72d4e34eb240
+          version: 4
+          score: 0.0
+          distM: 325.5
+          areaM2: 254.0
+          height: 5.215474605560303
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.707309
+          - 36.568769
+        - gers: 32511976-d78b-442d-a236-5b8004ebee4f
+          version: 4
+          score: 0.0
+          distM: 241.9
+          areaM2: 384.9
+          height: 5.432568550109863
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.7038462
+          - 36.5687765
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 2.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: split footprint'
+        judgeRounds: 2
+  1445c393-7f0c-43f4-9339-614d0f380df3:
+    gersId: 1445c393-7f0c-43f4-9339-614d0f380df3
+    nrhpRefs:
+    - '84003395'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 1445c393-7f0c-43f4-9339-614d0f380df3
+      version: 2
+    footprintProblem: none
+    modelFile: 84003395/candidate.gltf
+    modelPath: models/oklahoma/osage/84003395/candidate.gltf
+    bytes: 260599
+    sha256: 3e1149fc86d196929d4566647b2b279e579ade86b7425dc8526171eaf3683474
+    web:
+    - ref: '84003395'
+      name: Osage County Courthouse
+      city: Pawhuska
+      county: Osage
+      address: 6th and Grandview Sts.
+      lon: -96.34107846
+      lat: 36.66479218
+      gers: 1445c393-7f0c-43f4-9339-614d0f380df3
+      eave: 12.0
+      total: 13.2
+    anchor:
+      lon: -96.34107846
+      lat: 36.66479218
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005fed28ced11558c01129bcba19554240d4c6c7ddd61558c08d2ac3b81b5542402607a2ddd71558c0196e652e15554240b22d03ced21558c09d6c5e30135542405fed28ced11558c01129bcba19554240
+      bbox:
+      - -96.3413004
+      - 36.6646481
+      - -96.3409305
+      - 36.6649085
+    metadata:
+      nrhp:
+        ref: '84003395'
+        name: Osage County Courthouse
+        resourceType: building
+        address: 6th and Grandview Sts.
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.34143358299997
+        - 36.66459239500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003395.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003395.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003395
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1445c393-7f0c-43f4-9339-614d0f380df3
+          version: 2
+          score: 47.5
+          distM: 17.5
+          areaM2: 645.2
+          height: 6.236876010894775
+          name: Osage County Courthouse
+          sources: &id040
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id041
+          - dist 17.5m
+          - name-sim 1.00 'Osage County Courthouse'
+          centroid: &id042
+          - -96.3411154
+          - 36.6647783
+        topCandidates:
+        - gers: 1445c393-7f0c-43f4-9339-614d0f380df3
+          version: 2
+          score: 47.5
+          distM: 17.5
+          areaM2: 645.2
+          height: 6.236876010894775
+          name: Osage County Courthouse
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: a935b810-2c7f-44ef-90f4-8a68afaacb13
+          version: 1
+          score: 14.8
+          distM: 168.9
+          areaM2: 390.0
+          height: null
+          name: Osage Nation Congress
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.59 'Osage Nation Congress'
+          centroid:
+          - -96.340354
+          - 36.6631508
+        - gers: 4992ce13-fe05-4124-9e0b-2ea745a14b39
+          version: 2
+          score: 14.4
+          distM: 101.9
+          areaM2: 199.0
+          height: 3.445039749145508
+          name: Osage County Assessors Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.58 'Osage County Assessors Office'
+          centroid:
+          - -96.3407783
+          - 36.6654551
+        - gers: 894e4a94-b302-46c6-9337-8fb53f42b50e
+          version: 2
+          score: 12.8
+          distM: 71.2
+          areaM2: 386.1
+          height: 2.8914575576782227
+          name: Green Country Dental
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.51 'Green Country Dental'
+          centroid:
+          - -96.3418243
+          - 36.6638994
+        - gers: 5914af40-9037-44fb-8124-48840d4ce725
+          version: 4
+          score: 0.0
+          distM: 291.7
+          areaM2: 151.6
+          height: 3.871579170227051
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3402458
+          - 36.6620626
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  unmatched-86002355:
+    gersId: null
+    nrhpRefs:
+    - '86002355'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86002355'
+      name: Pawhuska Downtown Historic District
+      city: Pawhuska
+      county: Osage
+      address: Roughly bounded by Grand View Ave., E. Eighth St., Leahy Ave., and E. Fifth St.
+      lon: -96.34064171766664
+      lat: 36.664304341666714
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86002355'
+        name: Pawhuska Downtown Historic District
+        resourceType: district
+        address: Roughly bounded by Grand View Ave., E. Eighth St., Leahy Ave., and E. Fifth St.
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1986-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 82
+        point:
+        - -96.34064171766664
+        - 36.664304341666714
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86002355.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86002355.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86002355
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  48018370-8689-4d07-9c0d-e08bb1b8d857:
+    gersId: 48018370-8689-4d07-9c0d-e08bb1b8d857
+    nrhpRefs:
+    - '88001183'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 48018370-8689-4d07-9c0d-e08bb1b8d857
+      version: 2
+    footprintProblem: none
+    modelFile: 88001183/candidate.gltf
+    modelPath: models/oklahoma/osage/88001183/candidate.gltf
+    bytes: 79534
+    sha256: 048ea50d9661ae518fba655469fd083f2886cfe027f9489f0e849a911556dfa3
+    web:
+    - ref: '88001183'
+      name: Hominy School
+      city: Hominy
+      county: Osage
+      address: 200 blk., S. Pettit St.
+      lon: -96.3907773
+      lat: 36.41394246
+      gers: 48018370-8689-4d07-9c0d-e08bb1b8d857
+      eave: 5.4
+      total: 8.6
+    anchor:
+      lon: -96.3907773
+      lat: 36.41394246
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000edbce886011958c0668929ecfd344240818af4ec031958c0a245b6f3fd344240c86768f2031958c027da5548f9344240fff9c78c011958c0ec1dc940f9344240edbce886011958c0668929ecfd344240
+      bbox:
+      - -96.3908659
+      - 36.4138566
+      - -96.3907182
+      - 36.414
+    metadata:
+      nrhp:
+        ref: '88001183'
+        name: Hominy School
+        resourceType: building
+        address: 200 blk., S. Pettit St.
+        city: Hominy
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1988-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.39082547399994
+        - 36.41396813600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88001183.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88001183.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88001183
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 48018370-8689-4d07-9c0d-e08bb1b8d857
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 206.5
+          height: 3.5650417804718018
+          name: null
+          sources: &id043
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id044
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id045
+          - -96.3907921
+          - 36.4139283
+        topCandidates:
+        - gers: 48018370-8689-4d07-9c0d-e08bb1b8d857
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 206.5
+          height: 3.5650417804718018
+          name: null
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: 84d301a3-1f1c-4640-8df1-a5b41d67a5ad
+          version: 2
+          score: 19.4
+          distM: 20.6
+          areaM2: 3131.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.6m
+          centroid:
+          - -96.3906026
+          - 36.4137534
+        - gers: 84533586-0866-4794-a09b-912d80ac7715
+          version: 4
+          score: 0.0
+          distM: 252.0
+          areaM2: 144.4
+          height: 3.58837628364563
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.389859
+          - 36.4117602
+        - gers: af08ef50-f3a8-4e39-8be4-046c81c74bc6
+          version: 4
+          score: 0.0
+          distM: 273.7
+          areaM2: 190.2
+          height: 4.120235919952393
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3891859
+          - 36.4117831
+        - gers: 9ae62ef1-5ee5-45c2-889b-08ffb0ced6a6
+          version: 4
+          score: 0.0
+          distM: 319.9
+          areaM2: 112.3
+          height: 3.293637752532959
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3933377
+          - 36.4118034
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 4.0
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  99fbe882-3ac6-44d8-af14-aae624644aa2:
+    gersId: 99fbe882-3ac6-44d8-af14-aae624644aa2
+    nrhpRefs:
+    - '94000482'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: 99fbe882-3ac6-44d8-af14-aae624644aa2
+      version: 4
+    footprintProblem: none
+    modelFile: 94000482/candidate.gltf
+    modelPath: models/oklahoma/osage/94000482/candidate.gltf
+    bytes: 113098
+    sha256: 69ff463f08f5dd1d163da9c48307375875bd10069bbc5ba5f71dac6834adf62a
+    web:
+    - ref: '94000482'
+      name: Hominy Armory
+      city: Hominy
+      county: Osage
+      address: 201 N. Regan St.
+      lon: -96.39577206
+      lat: 36.41700761
+      gers: 99fbe882-3ac6-44d8-af14-aae624644aa2
+      eave: 6.2
+      total: 9.0
+    anchor:
+      lon: -96.39577206
+      lat: 36.41700761
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000fc8458a2581958c00eb10b5064354240bbdae5b6581958c0147f6f2e593542403cd22a44511958c014515d0a59354240d17af832511958c0b0f6c14362354240833c71ef501958c08677144262354240303e16ec501958c079c3222b64354240fc8458a2581958c00eb10b5064354240
+      bbox:
+      - -96.3960397
+      - 36.4167798
+      - -96.3955641
+      - 36.4171238
+    metadata:
+      nrhp:
+        ref: '94000482'
+        name: Hominy Armory
+        resourceType: building
+        address: 201 N. Regan St.
+        city: Hominy
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1994-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.39563202399995
+        - 36.41695683800003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000482.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000482.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000482
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 99fbe882-3ac6-44d8-af14-aae624644aa2
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1538.9
+          height: 5.293242454528809
+          name: null
+          sources: &id046
+          - Microsoft ML Buildings
+          evidence: &id047
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id048
+          - -96.3958085
+          - 36.4169527
+        topCandidates:
+        - gers: 99fbe882-3ac6-44d8-af14-aae624644aa2
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1538.9
+          height: 5.293242454528809
+          name: null
+          sources: *id046
+          evidence: *id047
+          centroid: *id048
+        - gers: ee057492-9b9f-485e-8f88-d709ece9c9a1
+          version: 4
+          score: 0.0
+          distM: 300.0
+          areaM2: 264.0
+          height: 4.028287887573242
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3936842
+          - 36.4146111
+        - gers: 6c39ad99-b09e-414d-b1db-33f9b048be91
+          version: 4
+          score: 0.0
+          distM: 296.0
+          areaM2: 347.9
+          height: 5.380551338195801
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3977896
+          - 36.4147545
+        - gers: 379fad8d-fead-4966-9ae8-8773ad45a105
+          version: 4
+          score: 0.0
+          distM: 245.0
+          areaM2: 1089.7
+          height: 4.301612377166748
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3943979
+          - 36.4147428
+        - gers: 0eb838ef-1a33-4bff-81fd-7cf42f95ca91
+          version: 4
+          score: 0.0
+          distM: 278.5
+          areaM2: 485.2
+          height: 3.733858823776245
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3937747
+          - 36.4147648
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: openings regularised and secondary documented detail simplified vs nomination/photo
+        judgeRounds: 1
+  a7fbda9f-6218-418c-ae8f-bb99e6281b95:
+    gersId: a7fbda9f-6218-418c-ae8f-bb99e6281b95
+    nrhpRefs:
+    - '94000485'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; awaiting independent
+      judge; identity_held assumptive nearest
+    heldRefs:
+    - '94000485'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: a7fbda9f-6218-418c-ae8f-bb99e6281b95
+      version: 4
+    footprintProblem: none
+    modelFile: 94000485/candidate.gltf
+    modelPath: models/oklahoma/osage/94000485/candidate.gltf
+    bytes: 122036
+    sha256: eab93a934c78509c520f69c759b19e33afdc400642c2dec49f3e801a2a5121b9
+    web:
+    - ref: '94000485'
+      name: Pawhuska Armory
+      city: Pawhuska
+      county: Osage
+      address: 823 E. 8th St.
+      lon: -96.32841499
+      lat: 36.66577761
+      gers: a7fbda9f-6218-418c-ae8f-bb99e6281b95
+      eave: 6.2
+      total: 9.2
+    anchor:
+      lon: -96.32841499
+      lat: 36.66577761
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000120c31a8001558c0894caf83395542408fa042bf001558c050a50b564155424049c44abb071558c0af7f322141554240978fa4a4071558c01ede736039554240440aaf6e061558c08319ae6939554240748e4b66061558c0ba38e0a936554240f13c02c9051558c037b6e8ae36554240fd5de9c6051558c06d5919e83555424003322a5f061558c0859be7e335554240e5d3635b061558c02dfaf9a53455424086167e15051558c0923534af3455424045550218051558c0b5c35f9335554240c2908b20041558c05cc0159a3555424022b0cd21041558c05b4a4c0636554240d47146de031558c01a89d00836554240ce6c57e8031558c018d9846a39554240120c31a8001558c0894caf8339554240
+      bbox:
+      - -96.3285969
+      - 36.6656692
+      - -96.3281651
+      - 36.6660564
+    metadata:
+      nrhp:
+        ref: '94000485'
+        name: Pawhuska Armory
+        resourceType: building
+        address: 823 E. 8th St.
+        city: Pawhuska
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1994-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.32819318799994
+        - 36.66573879400005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000485.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000485.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000485
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; awaiting independent judge; identity_held assumptive nearest
+        chosen:
+          gers: a7fbda9f-6218-418c-ae8f-bb99e6281b95
+          version: 4
+          score: 31.3
+          distM: 8.7
+          areaM2: 1189.9
+          height: 6.217559337615967
+          name: null
+          sources: &id049
+          - Microsoft ML Buildings
+          evidence: &id050
+          - dist 8.7m
+          centroid: &id051
+          - -96.3283902
+          - 36.6659052
+        topCandidates:
+        - gers: a7fbda9f-6218-418c-ae8f-bb99e6281b95
+          version: 4
+          score: 31.3
+          distM: 8.7
+          areaM2: 1189.9
+          height: 6.217559337615967
+          name: null
+          sources: *id049
+          evidence: *id050
+          centroid: *id051
+        - gers: 7cde151c-d7b0-4abd-bfcc-6627cbb336cf
+          version: 4
+          score: 0.6
+          distM: 39.4
+          areaM2: 370.3
+          height: 4.583436012268066
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3276934
+          - 36.6659116
+        - gers: 7c88b963-9d19-46f3-b552-d071d73d161f
+          version: 4
+          score: 0.0
+          distM: 247.6
+          areaM2: 154.9
+          height: 4.703548431396484
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3297654
+          - 36.6637892
+        - gers: 842cfbd9-3f73-4bca-97d0-adcb723cc316
+          version: 4
+          score: 0.0
+          distM: 227.5
+          areaM2: 192.1
+          height: 2.633108377456665
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3294003
+          - 36.6638254
+        - gers: 0937080e-bc4e-4985-a049-d8e5e0e8ccae
+          version: 4
+          score: 0.0
+          distM: 222.2
+          areaM2: 45.1
+          height: 2.763357400894165
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.3297986
+          - 36.6641461
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 4.0
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: 'identity/footprint held: assumptive nearest'
+        judgeRounds: 2
+  c4aa0ede-bc57-44ca-a41d-b40770608128:
+    gersId: c4aa0ede-bc57-44ca-a41d-b40770608128
+    nrhpRefs:
+    - '97001152'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '97001152'
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture:
+    - gersId: c4aa0ede-bc57-44ca-a41d-b40770608128
+      version: 1
+    footprintProblem: none
+    modelFile: 97001152/candidate.gltf
+    modelPath: models/oklahoma/osage/97001152/candidate.gltf
+    bytes: 76680
+    sha256: f60666f74cfec10e120dcf5d4ac577fa8a4ad406b58588232247892dc633b9dc
+    web:
+    - ref: '97001152'
+      name: Wolverine Oil Company Drayage Barn
+      city: Avant
+      county: Osage
+      address: OK 11, 3.5 mi. N of Avant
+      lon: -96.07207102
+      lat: 36.543445
+      gers: c4aa0ede-bc57-44ca-a41d-b40770608128
+      eave: 4.3
+      total: 12.2
+    anchor:
+      lon: -96.07207102
+      lat: 36.543445
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000fef9111a9c0458c0443e9e4c9245424091966f229f0458c0528836b68d454240503750e09d0458c0835ac2908b454240bd9af2d79a0458c075102a2790454240fef9111a9c0458c0443e9e4c92454240
+      bbox:
+      - -96.0722128
+      - 36.5433217
+      - -96.0719509
+      - 36.5435272
+    metadata:
+      nrhp:
+        ref: '97001152'
+        name: Wolverine Oil Company Drayage Barn
+        resourceType: building
+        address: OK 11, 3.5 mi. N of Avant
+        city: Avant
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1998-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -96.07195533899994
+        - 36.543388109000034
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001152.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001152.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001152
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c4aa0ede-bc57-44ca-a41d-b40770608128
+          version: 1
+          score: 34.3
+          distM: 5.7
+          areaM2: 226.2
+          height: null
+          name: null
+          sources: &id052
+          - OpenStreetMap
+          evidence: &id053
+          - dist 5.7m
+          centroid: &id054
+          - -96.0720819
+          - 36.5434245
+        topCandidates:
+        - gers: c4aa0ede-bc57-44ca-a41d-b40770608128
+          version: 1
+          score: 34.3
+          distM: 5.7
+          areaM2: 226.2
+          height: null
+          name: null
+          sources: *id052
+          evidence: *id053
+          centroid: *id054
+        - gers: 6a9bc349-712f-4f3e-896a-117615e438aa
+          version: 4
+          score: 0.0
+          distM: 225.5
+          areaM2: 171.1
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.0701409
+          - 36.5418088
+        - gers: 0851b053-3b40-464a-bde0-688946c45473
+          version: 4
+          score: 0.0
+          distM: 68.3
+          areaM2: 46.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.0718014
+          - 36.5440333
+        - gers: 28dd1e1d-2120-4704-82fe-4d7411bee849
+          version: 1
+          score: 0.0
+          distM: 75.1
+          areaM2: 175.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -96.0718701
+          - 36.5441492
+        - gers: e787c67c-a511-4489-8f68-87a85ee502a1
+          version: 4
+          score: 0.0
+          distM: 113.4
+          areaM2: 271.7
+          height: 3.7857232093811035
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -96.0721104
+          - 36.5445026
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: gambrel roof rendered as near-flat slab; hayloft doors and entry cover weak
+        judgeRounds: 2
+  unmatched-97001153:
+    gersId: null
+    nrhpRefs:
+    - '97001153'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Osage
+    countySlug: osage
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97001153'
+      name: Barnsdall Main Street Well Site
+      city: Barnsdall
+      county: Osage
+      address: W of jct of OK 11 and Main St.
+      lon: -96.16599365499997
+      lat: 36.561787252000045
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97001153'
+        name: Barnsdall Main Street Well Site
+        resourceType: site
+        address: W of jct of OK 11 and Main St.
+        city: Barnsdall
+        county: Osage
+        state: OKLAHOMA
+        certDate: 1997-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -96.16599365499997
+        - 36.561787252000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001153.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001153.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001153
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null

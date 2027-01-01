@@ -1,0 +1,577 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Washita
+countySlug: washita
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.293595
+- 35.280906
+- -98.976688
+- 35.431688
+counts:
+  entries: 4
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  4533f487-9366-4163-9cec-6714165e463c:
+    gersId: 4533f487-9366-4163-9cec-6714165e463c
+    nrhpRefs:
+    - '84003452'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '84003452'
+    county: Washita
+    countySlug: washita
+    alsoInCounties: []
+    overture:
+    - gersId: 4533f487-9366-4163-9cec-6714165e463c
+      version: 4
+    footprintProblem: merged
+    modelFile: 84003452/candidate.gltf
+    modelPath: models/oklahoma/washita/84003452/candidate.gltf
+    bytes: 542520
+    sha256: 0e055e56a803296bf6a143cb71b3c15b44618b5d7bd1e4ace22a78db9b7f6fd9
+    web:
+    - ref: '84003452'
+      name: Washita County Courthouse
+      city: Cordell
+      county: Washita
+      address: Courthouse Sq.
+      lon: -98.9897021
+      lat: 35.29067944
+      gers: 4533f487-9366-4163-9cec-6714165e463c
+      eave: 13.0
+      total: 24.5
+    anchor:
+      lon: -98.9897021
+      lat: 35.29067944
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000930b845355bf58c06f3777aa32a541405e9f39eb53bf58c0da77a0a932a5414034208ce953bf58c000917efb3aa54140b2c34e675dbf58c011ce5d013ba54140a7a267695dbf58c0ecb47faf32a54140b0d9db7756bf58c004f74dab32a54140b0d9db7756bf58c021808a9933a54140c8ab185355bf58c021808a9933a54140930b845355bf58c06f3777aa32a54140
+      bbox:
+      - -98.9900764
+      - 35.2906086
+      - -98.9894966
+      - 35.2908632
+    metadata:
+      nrhp:
+        ref: '84003452'
+        name: Washita County Courthouse
+        resourceType: building
+        address: Courthouse Sq.
+        city: Cordell
+        county: Washita
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.98990784699998
+        - 35.29090584100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003452.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003452.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003452
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4533f487-9366-4163-9cec-6714165e463c
+          version: 4
+          score: 35.3
+          distM: 4.7
+          areaM2: 1457.5
+          height: 8.762292861938477
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 4.7m
+          centroid: &id003
+          - -98.9897888
+          - 35.2907374
+        topCandidates:
+        - gers: 4533f487-9366-4163-9cec-6714165e463c
+          version: 4
+          score: 35.3
+          distM: 4.7
+          areaM2: 1457.5
+          height: 8.762292861938477
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 237c8ba9-9778-402c-98b6-05a2d6bf85a6
+          version: 2
+          score: 19.6
+          distM: 180.3
+          areaM2: 217.7
+          height: 6.270740509033203
+          name: Washita County Museum
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.78 'Washita County Museum'
+          centroid:
+          - -98.9897197
+          - 35.2925913
+        - gers: a24f2296-0525-4146-9dbe-4c25415bc7a7
+          version: 1
+          score: 13.8
+          distM: 105.1
+          areaM2: 408.4
+          height: null
+          name: Washita Theatre
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.55 'Washita Theatre'
+          centroid:
+          - -98.9885952
+          - 35.2907789
+        - gers: 54ee822e-e7da-42d3-9c49-6d9b072ce301
+          version: 2
+          score: 9.0
+          distM: 31.0
+          areaM2: 650.9
+          height: 8.837392807006836
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9895995
+          - 35.291274
+        - gers: 294e9e49-c31e-4192-9216-fea089612d5b
+          version: 4
+          score: 4.9
+          distM: 35.1
+          areaM2: 11.1
+          height: 8.265851974487305
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9900607
+          - 35.290596
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: '52.7 m possibly-merged slab underscales monumental identity: domed clock tower and E/W Ionic
+          porticoes with broad stairs still small against copper roof plane'
+        judgeRounds: 2
+  237c8ba9-9778-402c-98b6-05a2d6bf85a6:
+    gersId: 237c8ba9-9778-402c-98b6-05a2d6bf85a6
+    nrhpRefs:
+    - '89001966'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '89001966'
+    county: Washita
+    countySlug: washita
+    alsoInCounties: []
+    overture:
+    - gersId: 237c8ba9-9778-402c-98b6-05a2d6bf85a6
+      version: 2
+    footprintProblem: none
+    modelFile: 89001966/candidate.gltf
+    modelPath: models/oklahoma/washita/89001966/candidate.gltf
+    bytes: 195488
+    sha256: c1b4baad10bbcc72905347c41be5a17cc25c10608f5c7a138c3ea7354bd19293
+    web:
+    - ref: '89001966'
+      name: Cordell Carnegie Public Library
+      city: Cordell
+      county: Washita
+      address: 105 E. First St.
+      lon: -98.9897197
+      lat: 35.2925913
+      gers: 237c8ba9-9778-402c-98b6-05a2d6bf85a6
+      eave: 5.4
+      total: 8.6
+    anchor:
+      lon: -98.9897197
+      lat: 35.2925913
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000051195af855bf58c0f45fd67a75a5414085db903559bf58c0596dfe5f75a541402cc13d2a59bf58c025389ac871a54140f8fe06ed55bf58c0c02a72e371a5414051195af855bf58c0f45fd67a75a54140
+      bbox:
+      - -98.9898199
+      - 35.2925349
+      - -98.9896195
+      - 35.2926477
+    metadata:
+      nrhp:
+        ref: '89001966'
+        name: Cordell Carnegie Public Library
+        resourceType: building
+        address: 105 E. First St.
+        city: Cordell
+        county: Washita
+        state: OKLAHOMA
+        certDate: 1989-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.98968772599994
+        - 35.292619081000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001966.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001966.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001966
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 237c8ba9-9778-402c-98b6-05a2d6bf85a6
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 217.7
+          height: 6.270740509033203
+          name: Washita County Museum
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -98.9897197
+          - 35.2925913
+        topCandidates:
+        - gers: 237c8ba9-9778-402c-98b6-05a2d6bf85a6
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 217.7
+          height: 6.270740509033203
+          name: Washita County Museum
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 4d52ff69-6f17-4943-8941-3669040f5c3e
+          version: 4
+          score: 22.8
+          distM: 17.2
+          areaM2: 1372.5
+          height: 4.537137985229492
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -98.9898768
+          - 35.2929277
+        - gers: 594bdfff-f60a-4877-a48f-e1675408f40e
+          version: 4
+          score: 18.6
+          distM: 21.4
+          areaM2: 620.5
+          height: 6.807793140411377
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -98.9892977
+          - 35.292625
+        - gers: 5839129b-8cc0-4217-a024-447ff8490d1a
+          version: 4
+          score: 1.1
+          distM: 38.9
+          areaM2: 1627.6
+          height: 7.032673358917236
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9892684
+          - 35.2931048
+        - gers: d21e88a0-3b8b-4337-b172-356233046f13
+          version: 4
+          score: 0.0
+          distM: 249.2
+          areaM2: 353.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9905479
+          - 35.290377
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Mission parapets now read as stepped slabs rather than curvilinear parapets with scrolls; roof
+          overhang still a heavy dark slab
+        judgeRounds: 2
+  f7445301-3da8-49ae-ae6b-d9f40193a227:
+    gersId: f7445301-3da8-49ae-ae6b-d9f40193a227
+    nrhpRefs:
+    - '94001611'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '94001611'
+    county: Washita
+    countySlug: washita
+    alsoInCounties: []
+    overture:
+    - gersId: f7445301-3da8-49ae-ae6b-d9f40193a227
+      version: 4
+    footprintProblem: complex
+    modelFile: 94001611/candidate.gltf
+    modelPath: models/oklahoma/washita/94001611/candidate.gltf
+    bytes: 141342
+    sha256: c188dc4665114439d696ddb02d9fa255a473133374a1d390193751edebf283f5
+    web:
+    - ref: '94001611'
+      name: Canute Service Station
+      city: Canute
+      county: Washita
+      address: Jct. of Main St. and US 66, SW corner
+      lon: -99.2807154
+      lat: 35.42168615
+      gers: f7445301-3da8-49ae-ae6b-d9f40193a227
+      eave: 4.3
+      total: 5.6
+    anchor:
+      lon: -99.2807154
+      lat: 35.42168615
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b2e0d979f6d158c0a4cd27e1f8b54140be07f9eaf4d158c0398dfee1f8b54140be07f9eaf4d158c06da8bd2dfdb5414015cb8866f9d158c06da8bd2dfdb5414015cb8866f9d158c0b84489f1f5b5414045c88a2bf8d158c0b84489f1f5b5414045c88a2bf8d158c0d35ff93dfbb54140b2e0d979f6d158c0681fd03efbb54140b2e0d979f6d158c0a4cd27e1f8b54140
+      bbox:
+      - -99.2808472
+      - 35.4215681
+      - -99.2805736
+      - 35.4217889
+    metadata:
+      nrhp:
+        ref: '94001611'
+        name: Canute Service Station
+        resourceType: building
+        address: Jct. of Main St. and US 66, SW corner
+        city: Canute
+        county: Washita
+        state: OKLAHOMA
+        certDate: 1995-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -99.28059461599997
+        - 35.421688009000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001611.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001611.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001611
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: f7445301-3da8-49ae-ae6b-d9f40193a227
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 352.6
+          height: 2.587984561920166
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -99.2807273
+          - 35.4217084
+        topCandidates:
+        - gers: f7445301-3da8-49ae-ae6b-d9f40193a227
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 352.6
+          height: 2.587984561920166
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 3395c434-5f08-4e38-b775-c88df288aae9
+          version: 4
+          score: 28.4
+          distM: 11.6
+          areaM2: 25.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 11.6m
+          centroid:
+          - -99.2806205
+          - 35.4218091
+        - gers: 99320c50-657a-4693-bbe0-862355408eb9
+          version: 4
+          score: 4.2
+          distM: 35.8
+          areaM2: 292.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.2807579
+          - 35.4213212
+        - gers: 8caf3532-8960-4da6-bfd5-70b766938180
+          version: 4
+          score: 0.0
+          distM: 316.4
+          areaM2: 283.2
+          height: 4.00866174697876
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.2829017
+          - 35.4194184
+        - gers: 15bedddf-b4f1-41c4-b3d1-11a447182080
+          version: 4
+          score: 0.0
+          distM: 245.7
+          areaM2: 142.6
+          height: 4.121984481811523
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -99.2800169
+          - 35.419444
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: 'Pueblo Deco false-front/canopy elevations still sparse: triangular parapets/castellations present
+          but tiled diamonds, display/garage openings weak on complex L footprint'
+        judgeRounds: 2
+  unmatched-98001592:
+    gersId: null
+    nrhpRefs:
+    - '98001592'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Washita
+    countySlug: washita
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001592'
+      name: New Cordell Courthouse Square Historic District
+      city: New Cordell
+      county: Washita
+      address: Roughly bounded by Temple, E. Second, Glenn English, and E. Clay Sts.
+      lon: -98.98968782099996
+      lat: 35.291627196000036
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001592'
+        name: New Cordell Courthouse Square Historic District
+        resourceType: district
+        address: Roughly bounded by Temple, E. Second, Glenn English, and E. Clay Sts.
+        city: New Cordell
+        county: Washita
+        state: OKLAHOMA
+        certDate: 1999-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 53
+        point:
+        - -98.98968782099996
+        - 35.291627196000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001592.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001592.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001592
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null

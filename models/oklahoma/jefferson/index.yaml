@@ -1,0 +1,628 @@
+schema: nrhp-county-index/v1
+state: oklahoma
+county: Jefferson
+countySlug: jefferson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=OKLAHOMA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -98.066127
+- 34.033341
+- -97.986395
+- 34.175706
+counts:
+  entries: 4
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  ec4c1a05-2575-4aae-bc98-3d0ac96a47ec:
+    gersId: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
+    nrhpRefs:
+    - '02000173'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
+      version: 2
+    footprintProblem: none
+    modelFile: 02000173/candidate.gltf
+    modelPath: models/oklahoma/jefferson/02000173/candidate.gltf
+    bytes: 99286
+    sha256: 82b9119a583f21aa6ac3c4b48fb8c6ee29e9489ec00533f1fd055bd49993f808
+    web:
+    - ref: '02000173'
+      name: Rock Island Passenger Station
+      city: Waurika
+      county: Jefferson
+      address: 105 S. Meridian
+      lon: -97.99931183
+      lat: 34.16281463
+      gers: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
+      eave: 5.4
+      total: 7.4
+    anchor:
+      lon: -97.99931183
+      lat: 34.16281463
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000000f7860cf57f58c0715ef7b1dd144140a5773b0cf77f58c03632d989dc144140fa0b3d62f47f58c024aa0194d0144140ef66576bf27f58c0302471a0d114414000f7860cf57f58c0715ef7b1dd144140
+      bbox:
+      - -97.9994536
+      - 34.1626153
+      - -97.9991711
+      - 34.1630156
+    metadata:
+      nrhp:
+        ref: '02000173'
+        name: Rock Island Passenger Station
+        resourceType: building
+        address: 105 S. Meridian
+        city: Waurika
+        county: Jefferson
+        state: OKLAHOMA
+        certDate: 2002-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -97.99939455799995
+        - 34.16275981200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000173.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000173.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000173
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
+          version: 2
+          score: 50.8
+          distM: 3.4
+          areaM2: 506.9
+          height: 4.368135452270508
+          name: Rock Island Depot Museum
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.4m
+          - name-sim 0.57 'Rock Island Depot Museum'
+          centroid: &id003
+          - -97.9993121
+          - 34.1628154
+        topCandidates:
+        - gers: ec4c1a05-2575-4aae-bc98-3d0ac96a47ec
+          version: 2
+          score: 50.8
+          distM: 3.4
+          areaM2: 506.9
+          height: 4.368135452270508
+          name: Rock Island Depot Museum
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 7aaf3ec5-9e59-42ca-8d36-c43563255b7c
+          version: 4
+          score: 2.8
+          distM: 37.2
+          areaM2: 307.2
+          height: 3.4878687858581543
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -97.9998504
+          - 34.1625659
+        - gers: 03112161-4c02-4d12-8fc9-2267cba64a27
+          version: 4
+          score: 0.0
+          distM: 311.9
+          areaM2: 142.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0018188
+          - 34.1606857
+        - gers: 2f6dd753-e978-457a-96c7-79ab1005f181
+          version: 4
+          score: 0.0
+          distM: 252.5
+          areaM2: 822.6
+          height: 3.1994030475616455
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0018262
+          - 34.1613728
+        - gers: 0321445c-b320-43cd-85cb-79af10e243a3
+          version: 4
+          score: 0.0
+          distM: 213.5
+          areaM2: 1557.5
+          height: 5.5582380294799805
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.00188
+          - 34.1621994
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: smallest north restroom/lounge section is not modelled as a distinct third section, and stepped
+          parapet slabs at the central bay remain crude; name plate unlettered
+        judgeRounds: 2
+  cb25c05e-7067-47d9-9a0f-f44b12b39e88:
+    gersId: cb25c05e-7067-47d9-9a0f-f44b12b39e88
+    nrhpRefs:
+    - '02000175'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; identity_held: merged/oversize footprint,
+      text-only (photos not digitized); awaiting judge'
+    heldRefs:
+    - '02000175'
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: cb25c05e-7067-47d9-9a0f-f44b12b39e88
+      version: 4
+    footprintProblem: merged
+    modelFile: 02000175/candidate.gltf
+    modelPath: models/oklahoma/jefferson/02000175/candidate.gltf
+    bytes: 106912
+    sha256: 605053c20b6517cdbaea4794df0343a2e4f3de618dd36d54e6ba006944a8ede7
+    web:
+    - ref: '02000175'
+      name: First Presbyterian Church
+      city: Waurika
+      county: Jefferson
+      address: 124 West Broadway
+      lon: -98.00256533
+      lat: 34.16530655
+      gers: cb25c05e-7067-47d9-9a0f-f44b12b39e88
+      eave: 6.2
+      total: 10.0
+    anchor:
+      lon: -98.00256533
+      lat: 34.16530655
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000ea9cfa9b2b8058c02c7bb71e2a1541404344204d2b8058c097bbe01d2a154140f661bd512b8058c0cbed03352115414039019711288058c0e32fd2302115414086e3f90c288058c0affdae192a1541404a97fe25298058c0d97c5c1b2a15414021185124298058c06cbaf9a12d154140c01d4d9a2b8058c0bfb854a52d154140ea9cfa9b2b8058c02c7bb71e2a154140
+      bbox:
+      - -98.0026617
+      - 34.1650754
+      - -98.0024445
+      - 34.1654555
+    metadata:
+      nrhp:
+        ref: '02000175'
+        name: First Presbyterian Church
+        resourceType: building
+        address: 124 West Broadway
+        city: Waurika
+        county: Jefferson
+        state: OKLAHOMA
+        certDate: 2002-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.00229692799996
+        - 34.165037994000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000175.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000175.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000175
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: merged/oversize footprint, text-only (photos not digitized); awaiting judge'
+        chosen:
+          gers: cb25c05e-7067-47d9-9a0f-f44b12b39e88
+          version: 4
+          score: 25.7
+          distM: 14.3
+          areaM2: 713.9
+          height: 3.4522101879119873
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 14.3m
+          centroid: &id006
+          - -98.002554
+          - 34.1652554
+        topCandidates:
+        - gers: cb25c05e-7067-47d9-9a0f-f44b12b39e88
+          version: 4
+          score: 25.7
+          distM: 14.3
+          areaM2: 713.9
+          height: 3.4522101879119873
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: e594edc6-181d-471a-bc78-7c520df4da41
+          version: 4
+          score: 19.3
+          distM: 20.7
+          areaM2: 316.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.7m
+          centroid:
+          - -98.0024427
+          - 34.1648197
+        - gers: dc413438-e0b8-46f0-9064-54f27dc16296
+          version: 4
+          score: 7.9
+          distM: 32.1
+          areaM2: 838.0
+          height: 3.494276285171509
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0018646
+          - 34.1646645
+        - gers: 21e466bf-0adc-4f30-beef-2ea0d7673dcc
+          version: 4
+          score: 5.9
+          distM: 34.1
+          areaM2: 691.0
+          height: 2.9281203746795654
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0024436
+          - 34.1646629
+        - gers: f0ca60eb-4530-4889-a531-2c152157c4da
+          version: 4
+          score: 0.0
+          distM: 269.6
+          areaM2: 193.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0018521
+          - 34.1625809
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: merged 713.9m2 footprint with church block placed in south portion; identity/footprint fit unresolved
+          and evidence is text-only (photos not digitized)
+        judgeRounds: 2
+  unmatched-09000977:
+    gersId: null
+    nrhpRefs:
+    - 09000977
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 259.6m score 0.0'
+    heldRefs: []
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000977
+      name: Irving Baptist Church
+      city: Ryan
+      county: Jefferson
+      address: OK Rt. 1 Box 32
+      lon: -98.05312682199997
+      lat: 34.043341405000035
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000977
+        name: Irving Baptist Church
+        resourceType: building
+        address: OK Rt. 1 Box 32
+        city: Ryan
+        county: Jefferson
+        state: OKLAHOMA
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.05312682199997
+        - 34.043341405000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000977.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000977.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000977
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 0e8c5655-e444-43a3-9afd-a7db9aae499d
+          version: 4
+          score: 0.0
+          distM: 259.6
+          areaM2: 251.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0520277
+          - 34.0410895
+        - gers: d9750783-c559-4773-8c91-8c51b8947f6f
+          version: 4
+          score: 0.0
+          distM: 192.4
+          areaM2: 387.8
+          height: 3.37717866897583
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0527539
+          - 34.0415424
+        - gers: 66f86d9d-b955-49ea-9177-da49f79e03eb
+          version: 4
+          score: 0.0
+          distM: 201.1
+          areaM2: 77.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.052472
+          - 34.0415549
+        - gers: 6a703d91-c34f-460f-967e-ec3996e50df8
+          version: 4
+          score: 0.0
+          distM: 137.7
+          areaM2: 261.5
+          height: 3.054733991622925
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0526362
+          - 34.0420773
+      review: null
+  c391056c-2972-4630-8a46-5491a31fde48:
+    gersId: c391056c-2972-4630-8a46-5491a31fde48
+    nrhpRefs:
+    - '84003065'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues; below judge
+      pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; identity_held: merged footprint, main
+      square block modelled; awaiting judge'
+    heldRefs:
+    - '84003065'
+    county: Jefferson
+    countySlug: jefferson
+    alsoInCounties: []
+    overture:
+    - gersId: c391056c-2972-4630-8a46-5491a31fde48
+      version: 4
+    footprintProblem: merged
+    modelFile: 84003065/candidate.gltf
+    modelPath: models/oklahoma/jefferson/84003065/candidate.gltf
+    bytes: 351536
+    sha256: ecf1e6b310fe25fda65e5943c887f08fe9fa80586033fe109fd407cfade928d2
+    web:
+    - ref: '84003065'
+      name: Jefferson County Courthouse
+      city: Waurika
+      county: Jefferson
+      address: N. Main St.
+      lon: -98.00112439
+      lat: 34.16555187
+      gers: c391056c-2972-4630-8a46-5491a31fde48
+      eave: 15.0
+      total: 16.4
+    anchor:
+      lon: -98.00112439
+      lat: 34.16555187
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000a9177c9a138058c0a6cfb3fe3b154140ad1397e3158058c0764b17073c1541403ce58700168058c0828bba7b251541404a181758118058c07653ca6b25154140c2792755118058c04b862d8727154140b0879bf80f8058c0ce082582271541408d0dddec0f8058c094ff24993015414074c872b7108058c0e7fd7f9c30154140638b93b1108058c07aabae43351541409d2743fa128058c04a27124c3515414008686cf9128058c0fc1301f335154140af3374a2138058c0bb5285f535154140a9177c9a138058c0a6cfb3fe3b154140
+      bbox:
+      - -98.0013429
+      - 34.1652045
+      - -98.000972
+      - 34.1658944
+    metadata:
+      nrhp:
+        ref: '84003065'
+        name: Jefferson County Courthouse
+        resourceType: building
+        address: N. Main St.
+        city: Waurika
+        county: Jefferson
+        state: OKLAHOMA
+        certDate: 1984-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.00131262499997
+        - 34.16570635200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003065.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003065.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003065
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration
+          continues; identity_held: merged footprint, main square block modelled; awaiting judge'
+        chosen:
+          gers: c391056c-2972-4630-8a46-5491a31fde48
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1984.0
+          height: 4.423547267913818
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -98.0011825
+          - 34.1654983
+        topCandidates:
+        - gers: c391056c-2972-4630-8a46-5491a31fde48
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 1984.0
+          height: 4.423547267913818
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: be858342-a01c-4ed5-b794-b6dcc305c4a4
+          version: 4
+          score: 1.6
+          distM: 38.4
+          areaM2: 101.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0010193
+          - 34.1660378
+        - gers: f2cee78a-59d9-4ad6-9aa1-f53a4602e1c0
+          version: 4
+          score: 0.0
+          distM: 269.3
+          areaM2: 103.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0020534
+          - 34.1632999
+        - gers: de71ae99-db52-48f1-a77e-fd20afd1c2b5
+          version: 4
+          score: 0.0
+          distM: 261.6
+          areaM2: 578.6
+          height: 4.6870832443237305
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0012246
+          - 34.1632356
+        - gers: 6a8da4a0-cd67-410c-bf1f-0b37e905f47e
+          version: 4
+          score: 0.0
+          distM: 246.7
+          areaM2: 218.9
+          height: 3.8801753520965576
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.0012103
+          - 34.1634395
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 2.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: '1984m2 merged footprint: south extension now modelled as a low annex inside the merged outline,
+          but its identity/form is undocumented in the nomination (approximately square courthouse) and footprint fit remains
+          unresolved'
+        judgeRounds: 2
