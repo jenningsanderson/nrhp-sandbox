@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 37.442716
 counts:
   entries: 18
-  finished: 0
-  held: 0
-  queued: 10
+  finished: 6
+  held: 4
+  queued: 0
   unmatched: 8
-  publishableRefs: 0
+  publishableRefs: 6
 models:
   2af3bf49-3a91-4be8-9c62-60e646454fd9:
     gersId: 2af3bf49-3a91-4be8-9c62-60e646454fd9
     nrhpRefs:
     - 05000399
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: McDowell
     countySlug: mcdowell
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: 2af3bf49-3a91-4be8-9c62-60e646454fd9
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 05000399/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/05000399/candidate.gltf
+    bytes: 289052
+    sha256: c0f36871f889da326d7338b35589c175b8fb782e4ceb9f5b81384e982943e86f
     web:
     - ref: 05000399
       name: Ashland Company Store
       city: Ashland
       county: McDowell
       address: WV 17
-      lon: -81.35373592799994
-      lat: 37.40924003500004
+      lon: -81.35369906666666
+      lat: 37.40912263333333
       gers: 2af3bf49-3a91-4be8-9c62-60e646454fd9
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 9.0
+    anchor:
+      lon: -81.35369906666666
+      lat: 37.40912263333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000e8cfc831a35654c0859feef263b44240e7c6f484a55654c0a2197a7a5bb44240005a4e9da25654c0a99a6a7759b4424042356fe6a15654c048ce78115cb442403bce2335a35654c0531ad6f95cb44240fbfbd698a15654c0986c3cd862b44240e8cfc831a35654c0859feef263b44240
+      bbox:
+      - -81.3538525
+      - 37.4089803
+      - -81.3536131
+      - 37.4093002
     metadata:
       nrhp:
         ref: 05000399
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000399
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 2af3bf49-3a91-4be8-9c62-60e646454fd9
           version: 1
@@ -155,39 +166,66 @@ models:
           centroid:
           - -81.3531906
           - 37.4089145
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Rectangular volumes only approximate the L footprint; trim contrast remains weak.
+        judgeRounds: 2
   74af202f-21f5-44ab-a5f6-ee372ceff359:
     gersId: 74af202f-21f5-44ab-a5f6-ee372ceff359
     nrhpRefs:
     - '100012518'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.7, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100012518'
     county: McDowell
     countySlug: mcdowell
     alsoInCounties: []
     overture:
     - gersId: 74af202f-21f5-44ab-a5f6-ee372ceff359
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 100012518/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/100012518/candidate.gltf
+    bytes: 105307
+    sha256: 6a5898748d523a27dacec96787f30507e98fcb51a418dab5e37bdd210041e4c7
     web:
     - ref: '100012518'
       name: Henrietta Dismukes Hospital Nurses Home
       city: Kimball
       county: McDowell
       address: 21 Lavania Street
-      lon: -81.50580635899996
-      lat: 37.427993134000076
+      lon: -81.505771275
+      lat: 37.42796275
       gers: 74af202f-21f5-44ab-a5f6-ee372ceff359
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.4
+      total: 9.2
+    anchor:
+      lon: -81.505771275
+      lat: 37.42796275
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000041a9ac5c5e6054c0475dc6a8c6b642400635d7c45d6054c0766b990cc7b6424065822bea5d6054c0e1630b9cc7b64240b8c83d5d5d6054c0d5b551f8c7b64240c4735bc75d6054c0636a0190c9b6424063ec8497606054c01116bab7c7b642402ec2b92b606054c071242b1ac6b64240767753805e6054c0a0185932c7b6424041a9ac5c5e6054c0475dc6a8c6b64240
+      bbox:
+      - -81.5058955
+      - 37.4279206
+      - -81.5056985
+      - 37.4280262
     metadata:
       nrhp:
         ref: '100012518'
@@ -211,7 +249,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012518
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 74af202f-21f5-44ab-a5f6-ee372ceff359
           version: 1
@@ -294,39 +332,67 @@ models:
           centroid:
           - -81.5057166
           - 37.4276602
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 2.0
+        - 2.5
+        - 4.0
+        mean: 2.7
+        verdict: HELD
+        largestDiscrepancy: Entire form — gable roof, porch, chimney, siding and sash rhythm — is inference from a not-digitized
+          nomination, so there is no documented building to pass against.
+        judgeRounds: 1
   730c2401-55a1-4083-bc01-b7f04559c844:
     gersId: 730c2401-55a1-4083-bc01-b7f04559c844
     nrhpRefs:
     - '79003256'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79003256'
     county: McDowell
     countySlug: mcdowell
     alsoInCounties: []
     overture:
     - gersId: 730c2401-55a1-4083-bc01-b7f04559c844
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 79003256/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/79003256/candidate.gltf
+    bytes: 1027411
+    sha256: eb055cff95cd6c8e74f9763cf8c0d494877597d30df16fb94dfe73e794e17385
     web:
     - ref: '79003256'
       name: McDowell County Courthouse
       city: Welch
       county: McDowell
       address: Wyoming St.
-      lon: -81.58396840599994
-      lat: 37.43271621500003
+      lon: -81.584134603125
+      lat: 37.432611471875
       gers: 730c2401-55a1-4083-bc01-b7f04559c844
-      eave: null
-      total: null
-    anchor: null
+      eave: 10.0
+      total: 18.8
+    anchor:
+      lon: -81.584134603125
+      lat: 37.432611471875
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000002100000004882760606554c09509641b5db74240b189cc5c606554c0e70187ab5eb74240106157ee606554c05342b0aa5eb742403ae004f0606554c0f34de4935fb74240ce9fdbf0606554c046d6750360b7424045741948616554c01c57c80160b742402d324b4c616554c0aa679ce161b742402d324b4c616554c0099ee7f461b74240b629c35d626554c08c20dfef61b74240aa08dc5f626554c0986c3cd862b7424045a22b6c616554c0802a6edc62b74240b0f95d7d616554c0ab1a29006bb742407b59c97d616554c0dbfae93f6bb742401ad2f24d646554c0f941a7316bb74240af7ac03c646554c09e712bce62b74240a4175a42636554c01bef33d362b742400f588341636554c098e2056c62b74240af384140636554c00fa3d6ea61b74240c1b79f42646554c09225cee561b74240d9f96d3e646554c0a5deaef25fb7424050b7a283646554c07c5f01f15fb742403259dc7f646554c0f4812e2b5eb74240b5dbd37a646554c072c3efa65bb74240626a4b1d646554c09c429da85bb74240af4cae18646554c020e5716259b742401a8dd717646554c097d3540559b742405c4e5315646554c0d9243fe257b74240e63dce34616554c0509d58f157b742408d3a843b616554c066d3b6065bb74240ec59c63c616554c013bbb6b75bb7424034c40ce8606554c03c3a64b95bb74240bd62fcea606554c0004a8d1a5db7424004882760606554c09509641b5db74240
+      bbox:
+      - -81.5842599
+      - 37.4323695
+      - -81.5840065
+      - 37.4329605
     metadata:
       nrhp:
         ref: '79003256'
@@ -350,7 +416,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003256
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 730c2401-55a1-4083-bc01-b7f04559c844
           version: 2
@@ -438,7 +504,22 @@ models:
           centroid:
           - -81.5827519
           - 37.431802
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Merged oversize footprint and tower still not dominant as the 3-storey NE-corner landmark.
+        judgeRounds: 2
   unmatched-92000305:
     gersId: null
     nrhpRefs:
@@ -756,10 +837,10 @@ models:
     gersId: 67e1af0c-0ae9-4743-87c3-837c0387206c
     nrhpRefs:
     - '92000322'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: McDowell
     countySlug: mcdowell
@@ -767,23 +848,34 @@ models:
     overture:
     - gersId: 67e1af0c-0ae9-4743-87c3-837c0387206c
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 92000322/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000322/candidate.gltf
+    bytes: 257103
+    sha256: a13323c4cb349b822897358f9e69bc336ec27dee39d2c9210fb8d99f22cf6fcb
     web:
     - ref: '92000322'
       name: Peerless Coal Company Store
       city: Vivian
       county: McDowell
       address: S of US 52
-      lon: -81.49050537699998
-      lat: 37.41763816200006
+      lon: -81.49064702
+      lat: 37.417761410000004
       gers: 67e1af0c-0ae9-4743-87c3-837c0387206c
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 9.4
+    anchor:
+      lon: -81.49064702
+      lat: 37.417761410000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000d8971183655f54c0aedc66857db54240d083166d695f54c044183f8d7bb542405981c6f1685f54c05d4cd82379b542409ba49eaa675f54c051fa42c879b54240d704076a675f54c0515c9f8378b5424000f7e1c5675f54c057337c5578b542401f865627675f54c09a00683975b54240b57faf32645f54c08ec23fb676b54240675595c7645f54c0fdcdd5a079b542406d5a84bd645f54c00f0bb5a679b54240d8971183655f54c0aedc66857db54240
+      bbox:
+      - -81.4908097
+      - 37.4176399
+      - -81.4904906
+      - 37.4178931
     metadata:
       nrhp:
         ref: '92000322'
@@ -807,7 +899,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000322
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 67e1af0c-0ae9-4743-87c3-837c0387206c
           version: 2
@@ -888,39 +980,66 @@ models:
           centroid:
           - -81.4933748
           - 37.416466
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Irregular plan remains rectangularised and inscription lettering is absent.
+        judgeRounds: 2
   91b6bd74-bbdb-489a-8d6b-8d600af36e1f:
     gersId: 91b6bd74-bbdb-489a-8d6b-8d600af36e1f
     nrhpRefs:
     - '92000323'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000323'
     county: McDowell
     countySlug: mcdowell
     alsoInCounties: []
     overture:
     - gersId: 91b6bd74-bbdb-489a-8d6b-8d600af36e1f
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 92000323/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000323/candidate.gltf
+    bytes: 354870
+    sha256: aada727bc29fcf8deade650a4906f9ced0071de25d0effecb53553ca679653aa
     web:
     - ref: '92000323'
       name: Algoma Coal and Coke Company Store
       city: Algoma
       county: McDowell
       address: Co. Rt. 17
-      lon: -81.42632678199999
-      lat: 37.41951009700006
+      lon: -81.42639700000001
+      lat: 37.41945403333333
       gers: 91b6bd74-bbdb-489a-8d6b-8d600af36e1f
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.8
+      total: 9.7
+    anchor:
+      lon: -81.42639700000001
+      lat: 37.41945403333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000009305a799495b54c05a80b6d5acb54240b3b794f3455b54c0aa66310cb3b54240f3f972b0485b54c06de0b31ab7b54240262c3b0e4d5b54c041d653abafb542401596d3f94b5b54c089a2f611aeb54240c2b11d424b5b54c065c6db4aafb542409305a799495b54c05a80b6d5acb54240
+      bbox:
+      - -81.4265781
+      - 37.419337
+      - -81.4261445
+      - 37.4196504
     metadata:
       nrhp:
         ref: '92000323'
@@ -944,7 +1063,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000323
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 91b6bd74-bbdb-489a-8d6b-8d600af36e1f
           version: 2
@@ -1028,7 +1147,22 @@ models:
           centroid:
           - -81.4274149
           - 37.4156065
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Oversize merged footprint remains unresolved despite corrected palette and massing.
+        judgeRounds: 2
   unmatched-92000324:
     gersId: null
     nrhpRefs:
@@ -1155,10 +1289,10 @@ models:
     gersId: fd53caae-8363-43a5-a070-97da1dd0681d
     nrhpRefs:
     - '92000325'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: McDowell
     countySlug: mcdowell
@@ -1166,23 +1300,34 @@ models:
     overture:
     - gersId: fd53caae-8363-43a5-a070-97da1dd0681d
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 92000325/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000325/candidate.gltf
+    bytes: 266922
+    sha256: 06ce3144a97a2c9cf1c740684d6a6070c3a06ecffb070e11dc623f653b23871d
     web:
     - ref: '92000325'
       name: Page Coal and Coke Company Store
       city: Pageton
       county: McDowell
       address: WV 161
-      lon: -81.46454359199998
-      lat: 37.349237526000024
+      lon: -81.46459519999999
+      lat: 37.349394249999996
       gers: fd53caae-8363-43a5-a070-97da1dd0681d
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.0
+      total: 10.0
+    anchor:
+      lon: -81.46459519999999
+      lat: 37.349394249999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f0000009932cbf9bd5d54c08e345df4baac424015095c0dbf5d54c07db5fef1b9ac424076487bcdbc5d54c0c2bc6ce0b3ac42405f82aed8ba5d54c0c11259b5b5ac42408e79782abb5d54c0a9e4f791b6ac4240122d1e83ba5d54c061d6d52eb7ac42405f82aed8ba5d54c043a38515b8ac424065147074ba5d54c060747973b8ac42405f402fdcb95d54c0ea0198d7b6ac424095568d6fb95d54c0d84eef3db7ac4240413855adbb5d54c0810aa249bdac42402e8210dabc5d54c0bd569d30bcac4240fe59982abd5d54c0522ae109bdac4240eca35357be5d54c0f9b605f0bbac42409932cbf9bd5d54c08e345df4baac4240
+      bbox:
+      - -81.4647859
+      - 37.3492394
+      - -81.4644431
+      - 37.3495266
     metadata:
       nrhp:
         ref: '92000325'
@@ -1206,7 +1351,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000325
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: fd53caae-8363-43a5-a070-97da1dd0681d
           version: 4
@@ -1286,15 +1431,30 @@ models:
           centroid:
           - -81.4671798
           - 37.3488915
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Footprint/platform relationship approximate and parapet inscription not modelled.
+        judgeRounds: 2
   63b6765c-9ec2-4321-9526-c13d6ddb663b:
     gersId: 63b6765c-9ec2-4321-9526-c13d6ddb663b
     nrhpRefs:
     - '92000326'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: McDowell
     countySlug: mcdowell
@@ -1302,23 +1462,34 @@ models:
     overture:
     - gersId: 63b6765c-9ec2-4321-9526-c13d6ddb663b
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 92000326/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000326/candidate.gltf
+    bytes: 245636
+    sha256: 19412cc5d6199a511805c9a8fc8c7680325a5f64f0e2e1c715aec0e84a2acba3
     web:
     - ref: '92000326'
       name: Pocahontas Fuel Company Store and Office Buildings
       city: Jenkinjones
       county: McDowell
       address: Co. Rt. 8
-      lon: -81.42402396799997
-      lat: 37.29142988700005
+      lon: -81.423919375
+      lat: 37.2914247
       gers: 63b6765c-9ec2-4321-9526-c13d6ddb663b
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.0
+      total: 10.1
+    anchor:
+      lon: -81.423919375
+      lat: 37.2914247
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000004e3f4dd2215b54c09506239b50a54240474b2f7b235b54c00e43f5204ea542409c525e2b215b54c08db800344aa54240d8e610821f5b54c0147c2eae4ca542404e3f4dd2215b54c09506239b50a54240
+      bbox:
+      - -81.4240406
+      - 37.291327
+      - -81.4237981
+      - 37.2915224
     metadata:
       nrhp:
         ref: '92000326'
@@ -1342,7 +1513,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000326
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 63b6765c-9ec2-4321-9526-c13d6ddb663b
           version: 4
@@ -1421,7 +1592,23 @@ models:
           centroid:
           - -81.4212261
           - 37.2894014
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: East delivery entrance is missing and the inscribed parapet panel is blank, though the store's
+          massing, bays and platform meet the bar.
+        judgeRounds: 1
   unmatched-92000327:
     gersId: null
     nrhpRefs:
@@ -1672,10 +1859,10 @@ models:
     gersId: 99f7cb7a-d399-4ae1-ba26-153e4800f509
     nrhpRefs:
     - '92000329'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: McDowell
     countySlug: mcdowell
@@ -1683,23 +1870,34 @@ models:
     overture:
     - gersId: 99f7cb7a-d399-4ae1-ba26-153e4800f509
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 92000329/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000329/candidate.gltf
+    bytes: 323649
+    sha256: 2108492fbf4234f75c5bb2f77b0186d41f32e065e97122196b28b16d27ad2667
     web:
     - ref: '92000329'
       name: Carter Coal Company Store
       city: Caretta
       county: McDowell
       address: Jct. of WV 16 and Co. Rt. 12/8
-      lon: -81.67441121299998
-      lat: 37.333802922000075
+      lon: -81.674414825
+      lat: 37.333888525
       gers: 99f7cb7a-d399-4ae1-ba26-153e4800f509
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 8.2
+    anchor:
+      lon: -81.674414825
+      lat: 37.333888525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000642a583e266b54c0808ea042bfaa42409082a7902b6b54c0de0033dfc1aa4240f5ff60962c6b54c09461269bbcaa4240ae9b525e2b6b54c0c42d7a02bcaa42401f2686892b6b54c01d1d5723bbaa4240bc3bd79c286b54c07754ebb3b9aa42408cfff114286b54c0c3b7b06ebcaa42400af65fe7266b54c0db4136dabbaa4240642a583e266b54c0808ea042bfaa4240
+      bbox:
+      - -81.6745964
+      - 37.3337922
+      - -81.6742092
+      - 37.3340415
     metadata:
       nrhp:
         ref: '92000329'
@@ -1723,7 +1921,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000329
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 99f7cb7a-d399-4ae1-ba26-153e4800f509
           version: 2
@@ -1805,7 +2003,22 @@ models:
           centroid:
           - -81.6712003
           - 37.3324696
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Merged footprint including platform remains approximate; wing junctions are coarse.
+        judgeRounds: 2
   unmatched-92000330:
     gersId: null
     nrhpRefs:
@@ -1933,34 +2146,46 @@ models:
     gersId: 669f4274-9488-48ca-b005-45d625fd80c0
     nrhpRefs:
     - '92000331'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '92000331'
     county: McDowell
     countySlug: mcdowell
     alsoInCounties: []
     overture:
     - gersId: 669f4274-9488-48ca-b005-45d625fd80c0
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 92000331/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000331/candidate.gltf
+    bytes: 317026
+    sha256: e00b14a788233422d182afb0a4b527ee116069e55ab39b1c6b506606640c1c2d
     web:
     - ref: '92000331'
       name: Houston Coal Company Store
       city: Kimball
       county: McDowell
       address: US 52
-      lon: -81.50878343799997
-      lat: 37.42999982600003
+      lon: -81.50877515
+      lat: 37.42997555
       gers: 669f4274-9488-48ca-b005-45d625fd80c0
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.9
+      total: 7.6
+    anchor:
+      lon: -81.50877515
+      lat: 37.42997555
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000048fdf50a8b6054c0559d7a4908b74240dc12b9e08c6054c08e8f16670cb742404575841d906054c079a16fc108b7424026c9ce36926054c058480a760db74240b4f0ab28946054c0fa5fae450bb7424075273339906054c076864e7402b7424048fdf50a8b6054c0559d7a4908b74240
+      bbox:
+      - -81.5090429
+      - 37.4297624
+      - -81.5084865
+      - 37.4300983
     metadata:
       nrhp:
         ref: '92000331'
@@ -1984,7 +2209,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000331
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 669f4274-9488-48ca-b005-45d625fd80c0
           version: 2
@@ -2065,15 +2290,30 @@ models:
           centroid:
           - -81.5101602
           - 37.426293
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Oversize merged footprint and pediment still weakly legible against dominant roof.
+        judgeRounds: 2
   db839708-01f8-48e1-b4d7-d67096085e4e:
     gersId: db839708-01f8-48e1-b4d7-d67096085e4e
     nrhpRefs:
     - '92000900'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: McDowell
     countySlug: mcdowell
@@ -2081,23 +2321,34 @@ models:
     overture:
     - gersId: db839708-01f8-48e1-b4d7-d67096085e4e
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 92000900/candidate.gltf
+    modelPath: models/west-virginia/mcdowell/92000900/candidate.gltf
+    bytes: 479292
+    sha256: 434370ae946b1a946e995be8c8757e91916dd33362b6b1b25498db6b0b872f73
     web:
     - ref: '92000900'
       name: Lincoln, John J., House
       city: Elkhorn
       county: McDowell
       address: N of US 52
-      lon: -81.41246489099996
-      lat: 37.38530657200005
+      lon: -81.4123948375
+      lat: 37.3853462
       gers: db839708-01f8-48e1-b4d7-d67096085e4e
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.8
+    anchor:
+      lon: -81.4123948375
+      lat: 37.3853462
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000098442a9625a54c045f5d6c056b14240e9167085665a54c0ce6850d955b1424049f19650665a54c0c9833ea253b14240c0554387655a54c0ed2b0fd253b14240fcccb458655a54c06b2519de51b14240afeded96645a54c0654e3c0c52b14240d9278062645a54c08ae8d7d64fb14240986fd811625a54c00c23186250b14240098442a9625a54c045f5d6c056b14240
+      bbox:
+      - -81.4125074
+      - 37.385249
+      - -81.4122357
+      - 37.38546
     metadata:
       nrhp:
         ref: '92000900'
@@ -2121,7 +2372,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000900
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: db839708-01f8-48e1-b4d7-d67096085e4e
           version: 1
@@ -2200,7 +2451,22 @@ models:
           centroid:
           - -81.4138148
           - 37.3850742
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Oversize footprint and half-timber detail remains coarse at render scale.
+        judgeRounds: 2
   unmatched-93000227:
     gersId: null
     nrhpRefs:

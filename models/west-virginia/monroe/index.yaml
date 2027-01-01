@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 37.722402
 counts:
   entries: 25
-  finished: 0
-  held: 0
-  queued: 9
+  finished: 5
+  held: 2
+  queued: 2
   unmatched: 16
-  publishableRefs: 0
+  publishableRefs: 5
 models:
   unmatched-00000777:
     gersId: null
@@ -136,34 +136,46 @@ models:
     gersId: 40379af1-0eac-485a-acfe-d727c9017712
     nrhpRefs:
     - '100007164'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100007164'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 40379af1-0eac-485a-acfe-d727c9017712
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 100007164/candidate.gltf
+    modelPath: models/west-virginia/monroe/100007164/candidate.gltf
+    bytes: 167190
+    sha256: 5db5c9e3e920bb25cbb771aec276870de5c09755174cd3d7bd50967c5d89dde5
     web:
     - ref: '100007164'
       name: Dry Pond School
       city: Lindside
       county: Monroe
       address: 4680 Pine Grove Rd.
-      lon: -80.72903399999996
-      lat: 37.48673400000007
+      lon: -80.7290343090909
+      lat: 37.48671217272727
       gers: 40379af1-0eac-485a-acfe-d727c9017712
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.2
+      total: 6.4
+    anchor:
+      lon: -80.7290343090909
+      lat: 37.48671217272727
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000005762f94ea72e54c0339b11ef4abe424063c8fb82a72e54c06e991df34bbe4240993d1a98a62e54c0681e65694cbe42405d95fa68a72e54c03cd5c67d50be42409d7bb4dda92e54c078f3af404fbe424026be7f98a92e54c0c62066e54dbe4240736f3436aa2e54c08b08b5954dbe4240506b3fbea92e54c0daf3eb3d4bbe4240f17cab1aa92e54c0d34a21904bbe424086e05dd3a82e54c0bc3c9d2b4abe42405762f94ea72e54c0339b11ef4abe4240
+      bbox:
+      - -80.7291389
+      - 37.4866385
+      - -80.7289181
+      - 37.4868314
     metadata:
       nrhp:
         ref: '100007164'
@@ -187,7 +199,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100007164
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 40379af1-0eac-485a-acfe-d727c9017712
           version: 4
@@ -267,39 +279,68 @@ models:
           centroid:
           - -80.726629
           - 37.4851002
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Recessed portico geometry now present in sculpt.py but not readable in stage-5 render angle; roof
+          shows pale gap/triangulation artifacts and warped sash; substitute evidence only, irregular footprint with possible
+          additions.
+        judgeRounds: 2
   60b85da7-4d43-48cc-9526-271590db32e0:
     gersId: 60b85da7-4d43-48cc-9526-271590db32e0
     nrhpRefs:
     - '100009143'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100009143'
     county: Monroe
     countySlug: monroe
     alsoInCounties: []
     overture:
     - gersId: 60b85da7-4d43-48cc-9526-271590db32e0
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: too-big
+    modelFile: 100009143/candidate.gltf
+    modelPath: models/west-virginia/monroe/100009143/candidate.gltf
+    bytes: 212812
+    sha256: 7ac7841d6a58e232fe1592125f336130a0c66220403670841d6b025a065ff7ab
     web:
     - ref: '100009143'
       name: Waiteville School
       city: Waiteville
       county: Monroe
       address: 1735 Rays Siding Rd.
-      lon: -80.41992432799998
-      lat: 37.47140415300004
+      lon: -80.41991158
+      lat: 37.47140418
       gers: 60b85da7-4d43-48cc-9526-271590db32e0
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 10.9
+    anchor:
+      lon: -80.41991158
+      lat: 37.47140418
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000008356bb81dd1a54c099558e7f55bc4240ca198a3bde1a54c0e322ade75abc42401b907351e31a54c0147f6f2e59bc4240d4cca497e21a54c05e7127c753bc42408356bb81dd1a54c099558e7f55bc4240
+      bbox:
+      - -80.4201244
+      - 37.4713067
+      - -80.4197697
+      - 37.4715242
     metadata:
       nrhp:
         ref: '100009143'
@@ -323,7 +364,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009143
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 60b85da7-4d43-48cc-9526-271590db32e0
           version: 4
@@ -403,7 +444,23 @@ models:
           centroid:
           - -80.4171719
           - 37.4684004
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Stepped front-gable section, cupola/bell and block coursing now read, but 522 m2 footprint remains
+          too large versus substitute one-story school description; long roof planes dominate.
+        judgeRounds: 2
   unmatched-70000659:
     gersId: null
     nrhpRefs:
@@ -531,10 +588,10 @@ models:
     gersId: 4708fa77-3889-4ef9-867d-4a1a8892e348
     nrhpRefs:
     - '74002016'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monroe
     countySlug: monroe
@@ -542,23 +599,34 @@ models:
     overture:
     - gersId: 4708fa77-3889-4ef9-867d-4a1a8892e348
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 74002016/candidate.gltf
+    modelPath: models/west-virginia/monroe/74002016/candidate.gltf
+    bytes: 90825
+    sha256: 1dfb0c6d16b712119134e78b13ba6b6a5f63d66deb9f05fabbcd9bfb19170f9a
     web:
     - ref: '74002016'
       name: Rehoboth Church
       city: Union
       county: Monroe
       address: 2 mi. E of Union off WV 3
-      lon: -80.50639464399995
-      lat: 37.59024973900006
+      lon: -80.50656784444443
+      lat: 37.59014564444445
       gers: 4708fa77-3889-4ef9-867d-4a1a8892e348
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.8
+      total: 6.8
+    anchor:
+      lon: -80.50656784444443
+      lat: 37.59014564444445
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b02d4d5b6d2054c096cbeb2d8acb4240278f5d586d2054c01acae42f88cb4240d5c7e8256b2054c0ea45483888cb424034e72a276b2054c061d2ce1f89cb4240a1a3552d692054c09c8e5b2789cb424089618731692054c024aeade98bcb42401c8bb7df6b2054c02ab39cdf8bcb42405e4c33dd6b2054c0a708cb338acb4240b02d4d5b6d2054c096cbeb2d8acb4240
+      bbox:
+      - -80.5066746
+      - 37.5900936
+      - -80.5064195
+      - 37.5902073
     metadata:
       nrhp:
         ref: '74002016'
@@ -582,7 +650,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74002016
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 4708fa77-3889-4ef9-867d-4a1a8892e348
           version: 4
@@ -661,7 +729,23 @@ models:
           centroid:
           - -80.5097431
           - 37.5877485
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: protective shed carried on corner posts only and log-wall texture generic; single door/small windows
+          only partly legible
+        judgeRounds: 1
   unmatched-74002017:
     gersId: null
     nrhpRefs:
@@ -914,10 +998,10 @@ models:
     gersId: 794d9137-6c7c-4222-b75c-4a4f06cf3d8e
     nrhpRefs:
     - '76001942'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monroe
     countySlug: monroe
@@ -925,23 +1009,34 @@ models:
     overture:
     - gersId: 794d9137-6c7c-4222-b75c-4a4f06cf3d8e
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 76001942/candidate.gltf
+    modelPath: models/west-virginia/monroe/76001942/candidate.gltf
+    bytes: 306280
+    sha256: e267da27e36f94c3c2a69afde15caa5bdd2af0098b575a5d881268e8e2cd93ae
     web:
     - ref: '76001942'
       name: Elmwood
       city: Union
       county: Monroe
       address: N of Union off U.S. 219
-      lon: -80.53949327999999
-      lat: 37.595746192000036
+      lon: -80.53959261818181
+      lat: 37.595721700000006
       gers: 794d9137-6c7c-4222-b75c-4a4f06cf3d8e
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.6
+      total: 11.4
+    anchor:
+      lon: -80.53959261818181
+      lat: 37.595721700000006
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b0000003c3bcf8e8a2254c04503c2983ecc42407e479e35892254c0b029464c3fcc424049c1ae81882254c05edb36e73bcc424026361fd7862254c0db6cacc43ccc424044a852b3872254c07a9a82eb40cc4240fd9f68c3862254c0855ca96741cc42400e959059872254c0d7f26f3c44cc42409142fe3e882254c0b4ee7ac443cc4240d2318c60882254c0549e8a6544cc4240adab5d6e8b2254c05ba9b1ce42cc42403c3bcf8e8a2254c04503c2983ecc4240
+      bbox:
+      - -80.5397602
+      - 37.5955781
+      - -80.5394753
+      - 37.5958373
     metadata:
       nrhp:
         ref: '76001942'
@@ -965,7 +1060,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001942
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 794d9137-6c7c-4222-b75c-4a4f06cf3d8e
           version: 4
@@ -1045,7 +1140,23 @@ models:
           centroid:
           - -80.5421699
           - 37.5917057
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: two-story veranda/balcony with four huge plastered columns and Chinese Chippendale railings reduced
+          to thin-post flat canopy; captain's walk minimal
+        judgeRounds: 1
   9c280f85-c879-4407-bbfc-f534e61dd0c2:
     gersId: 9c280f85-c879-4407-bbfc-f534e61dd0c2
     nrhpRefs:
@@ -1309,10 +1420,10 @@ models:
     gersId: 80f25093-016e-46ca-a371-f841570a7a47
     nrhpRefs:
     - '84003634'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monroe
     countySlug: monroe
@@ -1320,23 +1431,34 @@ models:
     overture:
     - gersId: 80f25093-016e-46ca-a371-f841570a7a47
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 84003634/candidate.gltf
+    modelPath: models/west-virginia/monroe/84003634/candidate.gltf
+    bytes: 239286
+    sha256: 5d277ff3595e7aa96e3a3796b42f4d34abaeb33ab48fd71e1726f31e7c7600f7
     web:
     - ref: '84003634'
       name: Estill, Wallace, Sr., House
       city: Union
       county: Monroe
       address: WV 122
-      lon: -80.62847815899994
-      lat: 37.52624827100004
+      lon: -80.62838047142857
+      lat: 37.52627594285714
       gers: 80f25093-016e-46ca-a371-f841570a7a47
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.2
+      total: 9.6
+    anchor:
+      lon: -80.62838047142857
+      lat: 37.52627594285714
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000001a16a3ae352854c024b0de4d5cc34240c670d0b9362854c0fe3d1d3460c342409c470f8d382854c0f99a8af95ec342408436efee372854c04281d2ab5cc34240ef8a85c6382854c0ad09b31a5cc342405a417859382854c08a952c825ac342401a16a3ae352854c024b0de4d5cc34240
+      bbox:
+      - -80.6284653
+      - 37.5261996
+      - -80.6282765
+      - 37.5263734
     metadata:
       nrhp:
         ref: '84003634'
@@ -1360,7 +1482,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003634
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 80f25093-016e-46ca-a371-f841570a7a47
           version: 4
@@ -1439,15 +1561,31 @@ models:
           centroid:
           - -80.6270391
           - 37.5244384
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Stone/frame two-material split, ground-up exterior stone chimneys, classical porch and rear ell
+          now read; stone-vs-clapboard contrast still subtle in render.
+        judgeRounds: 2
   94fabeb8-b87d-4dd7-99c8-8fbf2881ca3d:
     gersId: 94fabeb8-b87d-4dd7-99c8-8fbf2881ca3d
     nrhpRefs:
     - '85001415'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monroe
     countySlug: monroe
@@ -1455,23 +1593,34 @@ models:
     overture:
     - gersId: 94fabeb8-b87d-4dd7-99c8-8fbf2881ca3d
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 85001415/candidate.gltf
+    modelPath: models/west-virginia/monroe/85001415/candidate.gltf
+    bytes: 259930
+    sha256: d371f99365c3c0e0e5e42cdec017afe32afe7d5b70470cfca0f5de80ad29b2d1
     web:
     - ref: '85001415'
       name: Echols, Brig. Gen. John, House
       city: Union
       county: Monroe
       address: Elmwood & 2nd St. N.
-      lon: -80.54194767599995
-      lat: 37.59264604400005
+      lon: -80.54196002307692
+      lat: 37.59263437692307
       gers: 94fabeb8-b87d-4dd7-99c8-8fbf2881ca3d
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.6
+      total: 10.2
+    anchor:
+      lon: -80.54196002307692
+      lat: 37.59263437692307
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000005932c7f2ae2254c002fd74f2d8cb42409bf97a63ad2254c038b41204d9cb42406054f76dad2254c0e99ac937dbcb42408f2e803aaf2254c060e5d022dbcb424089299144af2254c05f97e13fddcb4240a7cf0eb8ae2254c006949746ddcb4240182c30bfae2254c0bec7f4dfdecb42402f0ca2ffaf2254c0db0eb2d1decb4240f34f15f8af2254c05964e025ddcb42405723bbd2b22254c0ad342905ddcb4240040e57bdb22254c020bafb77d8cb42402fb319f1ae2254c0f06371a4d8cb42405932c7f2ae2254c002fd74f2d8cb4240
+      bbox:
+      - -80.5421645
+      - 37.5925436
+      - -80.5418328
+      - 37.5927391
     metadata:
       nrhp:
         ref: '85001415'
@@ -1495,7 +1644,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001415
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 94fabeb8-b87d-4dd7-99c8-8fbf2881ca3d
           version: 4
@@ -1576,7 +1725,23 @@ models:
           centroid:
           - -80.5414605
           - 37.5886781
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: one-story entrance portico stretched into long flat shed canopy; scroll brackets/deep eaves and
+          trabeated doorway detail weak
+        judgeRounds: 1
   unmatched-85003412:
     gersId: null
     nrhpRefs:
@@ -2516,10 +2681,10 @@ models:
     gersId: f8988fd0-346a-4468-bd40-ec068b0b2c3e
     nrhpRefs:
     - '93001358'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Monroe
     countySlug: monroe
@@ -2527,23 +2692,34 @@ models:
     overture:
     - gersId: f8988fd0-346a-4468-bd40-ec068b0b2c3e
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 93001358/candidate.gltf
+    modelPath: models/west-virginia/monroe/93001358/candidate.gltf
+    bytes: 402800
+    sha256: 48c038e827d0276562697bf6144370be79e1043643e04b625ff4e6adee8f68b8
     web:
     - ref: '93001358'
       name: Byrnside--Beirne--Johnson House
       city: Union
       county: Monroe
       address: Co. Rd. 13 S of Union
-      lon: -80.53843061299995
-      lat: 37.57505595400005
+      lon: -80.53839832222222
+      lat: 37.575128388888885
       gers: f8988fd0-346a-4468-bd40-ec068b0b2c3e
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 11.2
+    anchor:
+      lon: -80.53839832222222
+      lat: 37.575128388888885
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000000bb6114f762254c00d28e5ff9fc94240292e7d9e752254c014a9d5fc9dc94240118dee20762254c02c616d8c9dc942407198c349752254c04b9af5189bc94240006d50a0742254c0e01115aa9bc9424077b7578b742254c00430af6d9bc942407e946cd0722254c0f7f186ea9cc94240be66b96c742254c0d798219fa1c942400bb6114f762254c00d28e5ff9fc94240
+      bbox:
+      - -80.538471
+      - 37.5750457
+      - -80.5382577
+      - 37.5752448
     metadata:
       nrhp:
         ref: '93001358'
@@ -2567,7 +2743,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001358
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: f8988fd0-346a-4468-bd40-ec068b0b2c3e
           version: 4
@@ -2646,7 +2822,23 @@ models:
           centroid:
           - -80.5349272
           - 37.5759552
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Oversized dark-green shutters obscure the 2/2 sash and flat materials (no standing seams or limestone
+          texture); T-plan footprint still approximated/partial.
+        judgeRounds: 3
   unmatched-95000872:
     gersId: null
     nrhpRefs:

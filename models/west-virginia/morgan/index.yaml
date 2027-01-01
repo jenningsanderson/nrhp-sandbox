@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 39.641313
 counts:
   entries: 18
-  finished: 0
-  held: 0
-  queued: 10
-  unmatched: 8
-  publishableRefs: 0
+  finished: 5
+  held: 3
+  queued: 1
+  unmatched: 9
+  publishableRefs: 5
 models:
   15eaeeaa-270d-44fc-a518-0d482b51223b:
     gersId: 15eaeeaa-270d-44fc-a518-0d482b51223b
     nrhpRefs:
     - '00001313'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Morgan
     countySlug: morgan
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: 15eaeeaa-270d-44fc-a518-0d482b51223b
       version: 3
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 00001313/candidate.gltf
+    modelPath: models/west-virginia/morgan/00001313/candidate.gltf
+    bytes: 146517
+    sha256: 5367e67b68955b9164f6c004e0087cb9a247d1ce634f6e8e1947c45084f4155d
     web:
     - ref: '00001313'
       name: Berkeley Springs Train Depot
       city: Berkeley Springs
       county: Morgan
       address: 504 N. Washington St.
-      lon: -78.22422004299995
-      lat: 39.63131333700005
+      lon: -78.22441326666667
+      lat: 39.631286216666666
       gers: 15eaeeaa-270d-44fc-a518-0d482b51223b
-      eave: null
-      total: null
-    anchor: null
+      eave: 3.4
+      total: 5.4
+    anchor:
+      lon: -78.22441326666667
+      lat: 39.631286216666666
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000005ac9d81a5b8e53c08fea2a93d0d043400c8519645c8e53c0f467e498d1d043408311a04b5d8e53c0788082e6ced043405f1e7c725e8e53c02d376277cbd04340e202d0285d8e53c0c8b9a871cad04340a12de7525c8e53c0383b08f0ccd043405ac9d81a5b8e53c08fea2a93d0d04340
+      bbox:
+      - -78.2245146
+      - 39.6311781
+      - -78.2243106
+      - 39.6313964
     metadata:
       nrhp:
         ref: '00001313'
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001313
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 15eaeeaa-270d-44fc-a518-0d482b51223b
           version: 3
@@ -160,15 +171,31 @@ models:
           centroid:
           - -78.2277861
           - 39.6272673
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: Yellow 2/4 sash, brown-brick surrounds and BERKELEY SPRINGS lettering are not readable—openings
+          are dark slots and end signs are blank trim slabs, though massing/roof are right.
+        judgeRounds: 1
   6fcb31c0-8bba-4164-8517-0477ddabca57:
     gersId: 6fcb31c0-8bba-4164-8517-0477ddabca57
     nrhpRefs:
     - '03000350'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Morgan
     countySlug: morgan
@@ -176,23 +203,34 @@ models:
     overture:
     - gersId: 6fcb31c0-8bba-4164-8517-0477ddabca57
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 03000350/candidate.gltf
+    modelPath: models/west-virginia/morgan/03000350/candidate.gltf
+    bytes: 302349
+    sha256: 1013044542246419bbe6096b20fa859de3096503065c5e4963cc6648583e172e
     web:
     - ref: '03000350'
       name: Hovermale, Clarence, House
       city: Berkeley Springs
       county: Morgan
       address: 167 Wilkes St.
-      lon: -78.22787797599995
-      lat: 39.628400929000065
+      lon: -78.2281226125
+      lat: 39.628496575
       gers: 6fcb31c0-8bba-4164-8517-0477ddabca57
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.8
+      total: 9.6
+    anchor:
+      lon: -78.2281226125
+      lat: 39.628496575
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000c9e9ebf99a8e53c0ef7ac44373d04340f209d9799b8e53c067f915c671d04340940d1071988e53c00811ba956fd04340d68c0c72978e53c02b51f69672d0434029571dde988e53c0664f029b73d04340e7c3b304998e53c0bfc8152873d04340460e6cf0998e53c065ab26e373d043404c9d91529a8e53c07e7d63be72d04340c9e9ebf99a8e53c0ef7ac44373d04340
+      bbox:
+      - -78.2282395
+      - 39.6284053
+      - -78.2279935
+      - 39.6285366
     metadata:
       nrhp:
         ref: '03000350'
@@ -216,7 +254,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000350
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 6fcb31c0-8bba-4164-8517-0477ddabca57
           version: 2
@@ -304,22 +342,37 @@ models:
           centroid:
           - -78.2280107
           - 39.6286389
-      review: null
-  06b3c00a-6d1a-4170-a267-620bb411fcd3:
-    gersId: 06b3c00a-6d1a-4170-a267-620bb411fcd3
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Veranda fascia/returns, 16 gingerbread brackets, six stout posts, 30-baluster rail and bay corner
+          trim/floor-cap bands now in sculpt (front largely edge-on in render, verified in code); 12 bay sash and offset veranda
+          retained. Name-led match over nearer unnamed candidate remains documented uncertainty, footprintProblem none.
+        judgeRounds: 2
+  unmatched-05001004:
+    gersId: null
     nrhpRefs:
     - '05001004'
-    status: queued
+    status: unmatched
     publishable: false
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: demolished after 2006 fire, present courthouse 2008-2010; top candidate is not historic building, identity-wrong
     heldRefs: []
     county: Morgan
     countySlug: morgan
     alsoInCounties: []
-    overture:
-    - gersId: 06b3c00a-6d1a-4170-a267-620bb411fcd3
-      version: 2
+    overture: null
     footprintProblem: null
     modelFile: null
     modelPath: null
@@ -333,7 +386,7 @@ models:
       address: 202 Fairfax St.
       lon: -78.22712389899993
       lat: 39.62890541200005
-      gers: 06b3c00a-6d1a-4170-a267-620bb411fcd3
+      gers: null
       eave: null
       total: null
     anchor: null
@@ -360,23 +413,8 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001004
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
-        chosen:
-          gers: 06b3c00a-6d1a-4170-a267-620bb411fcd3
-          version: 2
-          score: 39.7
-          distM: 0.3
-          areaM2: 128.9
-          height: 5.992959976196289
-          name: null
-          sources: &id007
-          - OpenStreetMap
-          - Microsoft ML Buildings
-          evidence: &id008
-          - dist 0.3m
-          centroid: &id009
-          - -78.2270378
-          - 39.6289247
+        identity: unmatched tier B
+        chosen: null
         topCandidates:
         - gers: 06b3c00a-6d1a-4170-a267-620bb411fcd3
           version: 2
@@ -385,9 +423,14 @@ models:
           areaM2: 128.9
           height: 5.992959976196289
           name: null
-          sources: *id007
-          evidence: *id008
-          centroid: *id009
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 0.3m
+          centroid:
+          - -78.2270378
+          - 39.6289247
         - gers: 703029a8-e0fd-4ff9-b969-a032ef6ccaef
           version: 2
           score: 29.9
@@ -645,33 +688,34 @@ models:
     nrhpRefs:
     - '100009542'
     - '100010184'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100009542'
     county: Morgan
     countySlug: morgan
     alsoInCounties: []
     overture:
     - gersId: 4486f11e-37b8-47c9-9a40-99a3cd320ad3
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 100009542/candidate.gltf
+    modelPath: models/west-virginia/morgan/100009542/candidate.gltf
+    bytes: 84305
+    sha256: 79e3f6db6793ce99f14b4abe421cc4e637510a013f0f2c13afb3998f2700d88e
     web:
     - ref: '100009542'
       name: Paw Paw Old Mayor's Office and Jail
       city: Paw Paw
       county: Morgan
       address: 93 Lee Street
-      lon: -78.45900999999998
-      lat: 39.53367000000003
+      lon: -78.45899105
+      lat: 39.5336707
       gers: 4486f11e-37b8-47c9-9a40-99a3cd320ad3
-      eave: null
-      total: null
+      eave: 3.4
+      total: 5.6
     - ref: '100010184'
       name: Saint Charles Catholic Mission Church
       city: Paw Paw
@@ -682,7 +726,18 @@ models:
       gers: 4486f11e-37b8-47c9-9a40-99a3cd320ad3
       eave: null
       total: null
-    anchor: null
+    anchor:
+      lon: -78.45899105
+      lat: 39.5336707
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000101c3cb8609d53c0f09f13e74dc443408d6eced25f9d53c0d2fc31ad4dc44340ff57c27f5f9d53c06cb587bd50c4434081053065609d53c0895869f750c44340101c3cb8609d53c0f09f13e74dc44340
+      bbox:
+      - -78.4590283
+      - 39.5336205
+      - -78.4589538
+      - 39.5337209
     metadata:
       nrhp:
         ref: '100009542'
@@ -706,7 +761,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009542
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 4486f11e-37b8-47c9-9a40-99a3cd320ad3
           version: 1
@@ -715,12 +770,12 @@ models:
           areaM2: 49.8
           height: null
           name: null
-          sources: &id010
+          sources: &id007
           - OpenStreetMap
-          evidence: &id011
+          evidence: &id008
           - point-in-footprint
           - dist 0.0m
-          centroid: &id012
+          centroid: &id009
           - -78.4589911
           - 39.5336707
         topCandidates:
@@ -731,9 +786,9 @@ models:
           areaM2: 49.8
           height: null
           name: null
-          sources: *id010
-          evidence: *id011
-          centroid: *id012
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
         - gers: 251859b7-f22f-473d-bcb5-157fa274d95e
           version: 4
           score: 29.4
@@ -791,39 +846,67 @@ models:
           centroid:
           - -78.459175
           - 39.5334625
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.5
+        - 2.5
+        - 3.0
+        - 4.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: Two-section axis now aligns 49.8 m2 trace, porch inside trace, chimney removed, sash regularised;
+          but porch/roof/sash/heights remain wholly INFERRED with no nomination/photo evidence, capping openings/features.
+        judgeRounds: 2
   0ed1c7d5-d531-4530-9ab9-13a794f45a45:
     gersId: 0ed1c7d5-d531-4530-9ab9-13a794f45a45
     nrhpRefs:
     - '100010588'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100010588'
     county: Morgan
     countySlug: morgan
     alsoInCounties: []
     overture:
     - gersId: 0ed1c7d5-d531-4530-9ab9-13a794f45a45
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: assumptive
+    modelFile: 100010588/candidate.gltf
+    modelPath: models/west-virginia/morgan/100010588/candidate.gltf
+    bytes: 96643
+    sha256: 533eec4e17a2f39523dfc735e9c0ead2cc484e27d9261df5e9faa0da88a517b5
     web:
     - ref: '100010588'
       name: Paw Paw Black School
       city: Paw Paw
       county: Morgan
       address: 149 North Amelia Street
-      lon: -78.45959199999999
-      lat: 39.53140300000007
+      lon: -78.45959235
+      lat: 39.53140445
       gers: 0ed1c7d5-d531-4530-9ab9-13a794f45a45
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.6
+      total: 6.2
+    anchor:
+      lon: -78.45959235
+      lat: 39.53140445
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000028c643296b9d53c0de10f46107c44340ffa8f2e2699d53c08234081802c44340ca98ccc2689d53c00ba249bd02c44340f3b51d096a9d53c0677e350708c4434028c643296b9d53c0de10f46107c44340
+      bbox:
+      - -78.4596656
+      - 39.5313139
+      - -78.4595191
+      - 39.531495
     metadata:
       nrhp:
         ref: '100010588'
@@ -847,7 +930,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010588
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 0ed1c7d5-d531-4530-9ab9-13a794f45a45
           version: 1
@@ -856,12 +939,12 @@ models:
           areaM2: 119.8
           height: null
           name: null
-          sources: &id013
+          sources: &id010
           - OpenStreetMap
-          evidence: &id014
+          evidence: &id011
           - point-in-footprint
           - dist 0.0m
-          centroid: &id015
+          centroid: &id012
           - -78.4595923
           - 39.5314045
         topCandidates:
@@ -872,9 +955,9 @@ models:
           areaM2: 119.8
           height: null
           name: null
-          sources: *id013
-          evidence: *id014
-          centroid: *id015
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
         - gers: a0e00a99-f2f4-4c49-98b4-6f9df58cdce0
           version: 2
           score: 16.2
@@ -932,39 +1015,68 @@ models:
           centroid:
           - -78.4597456
           - 39.5317144
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: Invented tower/pyramid/hip/chimney removed, flush arched entrance within footprint, depth trimmed
+          to trace, tall sash regularised; but gable cap, arch and sash remain INFERRED Collegiate Gothic type with no photo/nomination
+          evidence.
+        judgeRounds: 2
   be959f2d-a92e-4ffd-b422-18a8bcecb464:
     gersId: be959f2d-a92e-4ffd-b422-18a8bcecb464
     nrhpRefs:
     - '100011008'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100011008'
     county: Morgan
     countySlug: morgan
     alsoInCounties: []
     overture:
     - gersId: be959f2d-a92e-4ffd-b422-18a8bcecb464
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 100011008/candidate.gltf
+    modelPath: models/west-virginia/morgan/100011008/candidate.gltf
+    bytes: 333123
+    sha256: 18f1112cfb17f2025e0fd2b8c0db48cbc9be71b936d4fdcb2e44bb872095ddee
     web:
     - ref: '100011008'
       name: Nixon, Senator P. E., House
       city: Paw Paw
       county: Morgan
       address: 40 Winchester Street
-      lon: -78.45763299999999
-      lat: 39.53408900000005
+      lon: -78.45768050000001
+      lat: 39.53410905
       gers: be959f2d-a92e-4ffd-b422-18a8bcecb464
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.6
+    anchor:
+      lon: -78.45768050000001
+      lat: 39.53410905
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005c4299a14c9d53c017a0c8ee5dc44340f7370df64b9d53c07267cb5e5bc44340cf7fb4a4489d53c04d9f1d705dc44340348a4050499d53c0f3d71a0060c443405c4299a14c9d53c017a0c8ee5dc44340
+      bbox:
+      - -78.4578022
+      - 39.5340384
+      - -78.4575588
+      - 39.5341797
     metadata:
       nrhp:
         ref: '100011008'
@@ -988,7 +1100,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/100011008
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: be959f2d-a92e-4ffd-b422-18a8bcecb464
           version: 2
@@ -997,13 +1109,13 @@ models:
           areaM2: 174.8
           height: 4.84072208404541
           name: null
-          sources: &id016
+          sources: &id013
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id017
+          evidence: &id014
           - point-in-footprint
           - dist 0.0m
-          centroid: &id018
+          centroid: &id015
           - -78.4576805
           - 39.534109
         topCandidates:
@@ -1014,9 +1126,9 @@ models:
           areaM2: 174.8
           height: 4.84072208404541
           name: null
-          sources: *id016
-          evidence: *id017
-          centroid: *id018
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
         - gers: 0b25a8b2-f511-44e0-9864-0f458a800145
           version: 2
           score: 12.0
@@ -1072,7 +1184,23 @@ models:
           centroid:
           - -78.4594799
           - 39.5301125
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Porch/bay trim is real but main wall and north porch still project beyond the porch-trace footprint
+          (v 5.2/6.15 m vs trace edge 4.69 m), and the hip roof remains inferred/unverified against a photo.
+        judgeRounds: 3
   unmatched-100012204:
     gersId: null
     nrhpRefs:
@@ -1452,10 +1580,10 @@ models:
     gersId: 930fc820-04cc-4372-bbef-83c58afc9417
     nrhpRefs:
     - '80004035'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Morgan
     countySlug: morgan
@@ -1463,23 +1591,34 @@ models:
     overture:
     - gersId: 930fc820-04cc-4372-bbef-83c58afc9417
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 80004035/candidate.gltf
+    modelPath: models/west-virginia/morgan/80004035/candidate.gltf
+    bytes: 256647
+    sha256: ee0463bb769ee0a1c06843ead129f968a086f6a898981fd556140973f76b7a1b
     web:
     - ref: '80004035'
       name: Suit, Samuel Taylor, Cottage
       city: Berkeley Springs
       county: Morgan
       address: WV 9
-      lon: -78.23008835299999
-      lat: 39.62730960700003
+      lon: -78.23001176086957
+      lat: 39.6273425
       gers: 930fc820-04cc-4372-bbef-83c58afc9417
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 13.2
+    anchor:
+      lon: -78.23001176086957
+      lat: 39.6273425
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000180000008935a671b98e53c025c742194fd0434059219b9aba8e53c068661cd94bd04340efa18ed8b88e53c0e0e46d5b4ad0434042cefbffb88e53c00a3609394ad043408f0c8343b98e53c0f26904d149d043401ec76a4eb98e53c0ab19637149d0434036f22f38b98e53c0f25597f848d043408aab6f05b98e53c0b138f7b248d04340e9407b9ab88e53c07c8159a148d0434054258051b88e53c0e7ef94c448d04340ba1b9f24b88e53c0c904fc1a49d04340ba1b9f24b88e53c016889e9449d04340a2f0d93ab88e53c09361cbe149d04340fb4f487cb88e53c02db0c7444ad04340a8e15b58b78e53c0d8d30e7f4dd043402b0593d1b78e53c031618fe44dd043407f1d9320b78e53c072a609db4fd04340e49de85fb78e53c013cce20f50d04340a3f611aeb68e53c0be51860552d04340968ad706b88e53c011c0722953d043405b892fc9b78e53c0d5e940d653d04340965929a9b88e53c03a0bd69354d043406b025658ba8e53c09c25b7dc4fd043408935a671b98e53c025c742194fd04340
+      bbox:
+      - -78.2301394
+      - 39.6272165
+      - -78.2298999
+      - 39.6275811
     metadata:
       nrhp:
         ref: '80004035'
@@ -1503,7 +1642,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004035
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 930fc820-04cc-4372-bbef-83c58afc9417
           version: 2
@@ -1512,14 +1651,14 @@ models:
           areaM2: 414.3
           height: 5.820506572723389
           name: Samuel Taylor Suit Cottage
-          sources: &id019
+          sources: &id016
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id020
+          evidence: &id017
           - point-in-footprint
           - dist 0.0m
           - name-sim 0.81 'Samuel Taylor Suit Cottage'
-          centroid: &id021
+          centroid: &id018
           - -78.2300214
           - 39.6274069
         topCandidates:
@@ -1530,9 +1669,9 @@ models:
           areaM2: 414.3
           height: 5.820506572723389
           name: Samuel Taylor Suit Cottage
-          sources: *id019
-          evidence: *id020
-          centroid: *id021
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
         - gers: dcb380f2-8ec6-4c3a-8fe6-4a48adfd09f0
           version: 2
           score: 25.0
@@ -1589,15 +1728,31 @@ models:
           centroid:
           - -78.2261015
           - 39.6233291
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Entrance porch and three relief crosses are not readable in render and facade openings are sparse
+          dark slots, though tower/turret/crenellation/stone massing identify the castle.
+        judgeRounds: 1
   4016739d-e1d3-4995-b793-8b2cbc17f165:
     gersId: 4016739d-e1d3-4995-b793-8b2cbc17f165
     nrhpRefs:
     - '83003247'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Morgan
     countySlug: morgan
@@ -1605,23 +1760,34 @@ models:
     overture:
     - gersId: 4016739d-e1d3-4995-b793-8b2cbc17f165
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 83003247/candidate.gltf
+    modelPath: models/west-virginia/morgan/83003247/candidate.gltf
+    bytes: 552875
+    sha256: 6bc678880f9571ef80b7ba9cf21da1f4fd380ab8c3f2350c86cdf0e13768f9d2
     web:
     - ref: '83003247'
       name: Dawson, T. H. B., House
       city: Berkeley Springs
       county: Morgan
       address: 300 S. Green St.
-      lon: -78.22717733699994
-      lat: 39.62435748100006
+      lon: -78.22723151666666
+      lat: 39.62427923333333
       gers: 4016739d-e1d3-4995-b793-8b2cbc17f165
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 11.2
+    anchor:
+      lon: -78.22723151666666
+      lat: 39.62427923333333
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000f4fbfecd8b8e53c0c3cf2456ebcf434017fd570c8d8e53c0a105b2e8e7cf434059ad026b8b8e53c0ccb8a981e6cf4340c51edac78a8e53c000982144e8cf4340ef2df6a8898e53c01393814de7cf43402b1b310e898e53c0007e7cf8e8cf4340f4fbfecd8b8e53c0c3cf2456ebcf4340
+      bbox:
+      - -78.2273589
+      - 39.624222
+      - -78.2271152
+      - 39.6243694
     metadata:
       nrhp:
         ref: '83003247'
@@ -1645,7 +1811,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003247
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 4016739d-e1d3-4995-b793-8b2cbc17f165
           version: 2
@@ -1654,13 +1820,13 @@ models:
           areaM2: 172.7
           height: 5.741388320922852
           name: T.H.B. Dawson House
-          sources: &id022
+          sources: &id019
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id023
+          evidence: &id020
           - dist 3.4m
           - name-sim 0.67 'T.H.B. Dawson House'
-          centroid: &id024
+          centroid: &id021
           - -78.2272453
           - 39.6242934
         topCandidates:
@@ -1671,9 +1837,9 @@ models:
           areaM2: 172.7
           height: 5.741388320922852
           name: T.H.B. Dawson House
-          sources: *id022
-          evidence: *id023
-          centroid: *id024
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
         - gers: 71f25615-a37a-419c-bd85-d8b43f527ca2
           version: 4
           score: 27.8
@@ -1731,7 +1897,23 @@ models:
           centroid:
           - -78.2264876
           - 39.6282951
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Open-work screens/spandrel and trims now read as documented, but the ornate side porch is not
+          distinctly modelled and foundation/porch still project beyond the L-shaped footprint notch.
+        judgeRounds: 3
   unmatched-84003639:
     gersId: null
     nrhpRefs:
@@ -1860,10 +2042,10 @@ models:
     gersId: 06f82ef9-9e68-4ea8-9a04-203e1a68eded
     nrhpRefs:
     - '84003643'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Morgan
     countySlug: morgan
@@ -1871,23 +2053,34 @@ models:
     overture:
     - gersId: 06f82ef9-9e68-4ea8-9a04-203e1a68eded
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 84003643/candidate.gltf
+    modelPath: models/west-virginia/morgan/84003643/candidate.gltf
+    bytes: 392451
+    sha256: 8519d3b613e9ab5e666a499794310b5d4e2c9f4c617bd5ce728f49f7cc9595d4
     web:
     - ref: '84003643'
       name: Sloat-Horn-Rossell House
       city: Berkeley Springs
       county: Morgan
       address: 415 Fairfax St.
-      lon: -78.22589851199996
-      lat: 39.62720960900003
+      lon: -78.225860775
+      lat: 39.62730515
       gers: 06f82ef9-9e68-4ea8-9a04-203e1a68eded
-      eave: null
-      total: null
-    anchor: null
+      eave: 4.4
+      total: 10.0
+    anchor:
+      lon: -78.225860775
+      lat: 39.62730515
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000b2fd1aff748e53c0d22a44d14dd04340edfb2603768e53c0e09cb6eb4ad04340b3bb9b02748e53c0f2b1bb4049d04340ad5d24fe728e53c0e53f49264cd04340b2fd1aff748e53c0d22a44d14dd04340
+      bbox:
+      - -78.2259529
+      - 39.6272355
+      - -78.2257686
+      - 39.6273748
     metadata:
       nrhp:
         ref: '84003643'
@@ -1911,7 +2104,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003643
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 06f82ef9-9e68-4ea8-9a04-203e1a68eded
           version: 2
@@ -1920,12 +2113,12 @@ models:
           areaM2: 132.4
           height: 6.288217544555664
           name: null
-          sources: &id025
+          sources: &id022
           - OpenStreetMap
           - Microsoft ML Buildings
-          evidence: &id026
+          evidence: &id023
           - dist 5.5m
-          centroid: &id027
+          centroid: &id024
           - -78.2258608
           - 39.6273052
         topCandidates:
@@ -1936,9 +2129,9 @@ models:
           areaM2: 132.4
           height: 6.288217544555664
           name: null
-          sources: *id025
-          evidence: *id026
-          centroid: *id027
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
         - gers: edd7fdb8-9f7b-48a0-9811-850b1ee7fa89
           version: 2
           score: 30.2
@@ -1999,7 +2192,23 @@ models:
           centroid:
           - -78.2258785
           - 39.6269915
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.5
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Barrel dormer heads and extra shingle courses now read as documented, but extension/porch still
+          project beyond the main-block-only footprint and the centred door contradicts the documented SW-corner entrance.
+        judgeRounds: 3
   unmatched-86000896:
     gersId: null
     nrhpRefs:

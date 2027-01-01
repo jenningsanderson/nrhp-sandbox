@@ -12,11 +12,11 @@ boundsEnvelopePlus1km:
 - 39.556126
 counts:
   entries: 23
-  finished: 0
-  held: 0
-  queued: 8
+  finished: 3
+  held: 4
+  queued: 1
   unmatched: 15
-  publishableRefs: 0
+  publishableRefs: 3
 models:
   unmatched-01001330:
     gersId: null
@@ -152,10 +152,10 @@ models:
     gersId: 546a8f1a-3f34-4a2d-9efe-78d4633ae8b0
     nrhpRefs:
     - '01001331'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Marion
     countySlug: marion
@@ -163,23 +163,34 @@ models:
     overture:
     - gersId: 546a8f1a-3f34-4a2d-9efe-78d4633ae8b0
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 01001331/candidate.gltf
+    modelPath: models/west-virginia/marion/01001331/candidate.gltf
+    bytes: 496073
+    sha256: a096818e4c9d4de291b2a61cc7b3ab9332b7c4afd313f5cf03c474a59a646539
     web:
     - ref: '01001331'
       name: Wilson School
       city: Mannington
       county: Marion
       address: 917 E. Main St.
-      lon: -80.33460739999998
-      lat: 39.52561362100005
+      lon: -80.3345322
+      lat: 39.52562126666666
       gers: 546a8f1a-3f34-4a2d-9efe-78d4633ae8b0
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.6
+      total: 9.4
+    anchor:
+      lon: -80.3345322
+      lat: 39.52562126666666
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000bf380202671554c03aa6385849c34340469737876b1554c08d76813749c34340d53a16806b1554c053acbfca46c34340291197d2691554c077267ed646c34340ff91e9d0691554c0faf02c4146c343402a73f38d681554c05f2c674a46c343401e520c90681554c0a6d82cf246c343404edce0fa661554c0ca52ebfd46c34340bf380202671554c03aa6385849c34340
+      bbox:
+      - -80.334688
+      - 39.5255815
+      - -80.3344104
+      - 39.5256758
     metadata:
       nrhp:
         ref: '01001331'
@@ -203,7 +214,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/01001331
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 546a8f1a-3f34-4a2d-9efe-78d4633ae8b0
           version: 1
@@ -284,7 +295,22 @@ models:
           centroid:
           - -80.3350374
           - 39.525662
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: side-elevation windows are oversized dark panels versus the documented sash rhythm.
+        judgeRounds: 3
   unmatched-02000254:
     gersId: null
     nrhpRefs:
@@ -1112,10 +1138,10 @@ models:
     gersId: 7509758c-c9af-49b5-915c-0840205a6290
     nrhpRefs:
     - '15000188'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Marion
     countySlug: marion
@@ -1123,23 +1149,34 @@ models:
     overture:
     - gersId: 7509758c-c9af-49b5-915c-0840205a6290
       version: 5
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 15000188/candidate.gltf
+    modelPath: models/west-virginia/marion/15000188/candidate.gltf
+    bytes: 718150
+    sha256: 17984c676bf0dc00a124ae67f70952cab9b9e292acfd7b1996f7afb9c2bbdd7f
     web:
     - ref: '15000188'
       name: Dunbar School
       city: Fairmont
       county: Marion
       address: 103 High St.
-      lon: -80.14668331799999
-      lat: 39.48680717900004
+      lon: -80.14664551999999
+      lat: 39.48679468
       gers: 7509758c-c9af-49b5-915c-0840205a6290
-      eave: null
-      total: null
-    anchor: null
+      eave: 9.0
+      total: 9.7
+    anchor:
+      lon: -80.14664551999999
+      lat: 39.48679468
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000005e32e94a5f0954c0f7c4df9b4bbe43406844c428630954c04ac67b1f58be43403c855ca9670954c0ec6d8ece54be4340327381cb630954c09a6cf24a48be43405e32e94a5f0954c0f7c4df9b4bbe4340
+      bbox:
+      - -80.146952
+      - 39.4865812
+      - -80.1464412
+      - 39.4870643
     metadata:
       nrhp:
         ref: '15000188'
@@ -1163,7 +1200,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000188
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 7509758c-c9af-49b5-915c-0840205a6290
           version: 5
@@ -1245,7 +1282,23 @@ models:
           centroid:
           - -80.147731
           - 39.4828244
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: vestibule projection/balustrade still shallow and classroom/gymnasium glazing renders as flat
+          dark panels.
+        judgeRounds: 3
   unmatched-73001921:
     gersId: null
     nrhpRefs:
@@ -1618,34 +1671,46 @@ models:
     gersId: 02c6d325-e3eb-4c83-a14b-a24706260eba
     nrhpRefs:
     - '79003149'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '79003149'
     county: Marion
     countySlug: marion
     alsoInCounties: []
     overture:
     - gersId: 02c6d325-e3eb-4c83-a14b-a24706260eba
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 79003149/candidate.gltf
+    modelPath: models/west-virginia/marion/79003149/candidate.gltf
+    bytes: 921389
+    sha256: e4b7a5a9c31e53c4d84b2cb3b7b6c9369bbe4c9ded550b97603fa24c2e28b287
     web:
     - ref: '79003149'
       name: Marion County Courthouse and Sheriff's House
       city: Fairmont
       county: Marion
       address: Adams and Jefferson Sts.
-      lon: -80.14329220899998
-      lat: 39.48507654900004
+      lon: -80.143293415
+      lat: 39.485011535
       gers: 02c6d325-e3eb-4c83-a14b-a24706260eba
-      eave: null
-      total: null
-    anchor: null
+      eave: 11.0
+      total: 20.0
+    anchor:
+      lon: -80.143293415
+      lat: 39.485011535
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000028000000d0d8f2252f0954c0118b187618be4340acba58622f0954c041e1a24918be4340e2d0b6f52e0954c0a75027ea16be4340fab3c46f2f0954c0713d659016be4340f4aed5792f0954c089ad45b016be4340b806b64a300954c0b979991716be4340e71725e82f0954c00dda50d614be434029c297d32f0954c0ef9293e414be434017fb81612f0954c0794ec46c13be4340a051baf42f0954c0a3433b0213be4340249232f32e0954c0f2ecf2ad0fbe43407ddd335c2e0954c08736001b10be434054d44fee2d0954c05eeb9cb00ebe43408fa7e5072e0954c09374289e0ebe43401ed896a62d0954c011548d5e0dbe4340e31ea6d82c0954c08e89def30dbe43409c583be52c0954c00b35f91c0ebe43404f65074b2b0954c004a09b470fbe434097e656082b0954c0db0c816d0ebe43403f79b361280954c04bd6975b10be4340f70e6db6280954c0bc8b417111be4340b0202812270954c0857247a412be434039a80e03270954c0a38bf27112be434010711871260954c0a31529de12be43400ac84dc3260954c05b913de713be4340b7f704e4260954c07fdde9ce13be4340b6af4d74270954c0d736209d15be43409f8724c4260954c01eb5d32016be4340d43b269c270954c09a9c35d318be4340b0a7c244280954c0655b615518be4340fd416ed0280954c0b17ca7131abe43405012b7af280954c08d30fb2b1abe434056a1dc11290954c0289364671bbe43405cff53162a0954c0dbb39da51abe434044a67c082a0954c09fc9fe791abe43406d9857642a0954c0872b0c361abe4340b5ff01d62a0954c09934a1a41bbe4340ee9579ab2e0954c0db5db1d018be434095d74ae82e0954c076f464a318be4340d0d8f2252f0954c0118b187618be4340
+      bbox:
+      - -80.1435725
+      - 39.484783
+      - -80.1429713
+      - 39.4852186
     metadata:
       nrhp:
         ref: '79003149'
@@ -1669,7 +1734,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003149
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 02c6d325-e3eb-4c83-a14b-a24706260eba
           version: 2
@@ -1754,39 +1819,67 @@ models:
           centroid:
           - -80.1437374
           - 39.4849479
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.5
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: front pediment/entablature and separately legible Sheriff's House (hipped roof, Palladian dormer,
+          full-width porch) within merged footprint.
+        judgeRounds: 3
   766c6afb-02cb-4721-bbb0-422363e0652c:
     gersId: 766c6afb-02cb-4721-bbb0-422363e0652c
     nrhpRefs:
     - '82004326'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82004326'
     county: Marion
     countySlug: marion
     alsoInCounties: []
     overture:
     - gersId: 766c6afb-02cb-4721-bbb0-422363e0652c
       version: 1
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 82004326/candidate.gltf
+    modelPath: models/west-virginia/marion/82004326/candidate.gltf
+    bytes: 1005090
+    sha256: 1cd0aa859c332f624d1b94589193a7cc2806404b456d684b018ba5a9e0c920e2
     web:
     - ref: '82004326'
       name: High Gate
       city: Fairmont
       county: Marion
       address: 801 Fairmont Ave.
-      lon: -80.15248635399996
-      lat: 39.474872133000076
+      lon: -80.15258701590909
+      lat: 39.474935068181814
       gers: 766c6afb-02cb-4721-bbb0-422363e0652c
-      eave: null
-      total: null
-    anchor: null
+      eave: 8.0
+      total: 17.0
+    anchor:
+      lon: -80.15258701590909
+      lat: 39.474935068181814
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000002c000000c2c2499abf0954c0f631d582cdbc434056f54df5bf0954c07910f1c5cdbc4340b6e9190cbf0954c0f45377c0d0bc4340c83d0224bf0954c0954b3ed1d0bc43401b9b1da9be0954c03b42bc64d2bc4340df347d76c00954c0c99a47b4d3bc43408bd761f1c00954c0b863a021d2bc4340c71d2565c10954c071f95976d2bc43406d455156c20954c05ac3fb60cfbc4340904946cec20954c0d19739b8cfbc4340136d7d47c30954c0d29d712bcebc434078edd286c30954c0ccc69459cebc4340e3ce3b04c40954c02b5904b5cebc434042d774f3c30954c08abd61eccebc4340a7e1009fc40954c02b3f5f69cfbc43405f01f15fc50954c062bab5f1ccbc4340fbf664b4c40954c0c138b874ccbc434072135a7bc40954c0671bc92fcdbc4340012d0208c40954c0af850fdbccbc4340a2b19bbec30954c00e6036a6ccbc43405a5e5e25c40954c05688fd54cbbc4340754bbc4dc90954c05ef58079c8bc43400add802ac90954c02381abe1c7bc43409f0f8585c90954c0acda7faec7bc43408183ac5dc90954c07c708802c7bc4340b620a523ca0954c0a7b3ee7ac4bc4340c3ff0c25c90954c02b508bc1c3bc43409f268e97c90954c0de8a694bc2bc4340acac6d8ac70954c0c149e4ccc0bc43401dad6a49c70954c0d89f1fa1c1bc4340dc33a6bbc60954c05693f139c1bc4340dc1f39e3c50954c09cf1c7fec3bc434029893611c70954c0ef0390dac4bc4340eecca909c70954c06c8198dfc4bc43403b394371c70954c0b8a2de9dc6bc4340a857ca32c40954c052bd9069c8bc43408b47f311c20954c053c3c8dcc6bc43402c877192c10954c0db72897ec8bc4340cdf40137c10954c0ed53443cc8bc4340a3bd0ba5c00954c051e56a1acabc4340c7dba568c00954c0813bf5edc9bc434068322dfbbf0954c0c2c82654cbbc434044149337c00954c092729c80cbbc4340c2c2499abf0954c0f631d582cdbc4340
+      bbox:
+      - -80.1529626
+      - 39.4746338
+      - -80.152262
+      - 39.4752107
     metadata:
       nrhp:
         ref: '82004326'
@@ -1810,7 +1903,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004326
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 766c6afb-02cb-4721-bbb0-422363e0652c
           version: 1
@@ -1891,7 +1984,23 @@ models:
           centroid:
           - -80.1562691
           - 39.4709602
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: merged/oversize estate footprint is only partially traced; window openings are small/irregular
+          within the timber framing.
+        judgeRounds: 3
   unmatched-85001548:
     gersId: null
     nrhpRefs:
@@ -2265,34 +2374,46 @@ models:
     gersId: cb66aa5e-5cbb-4c06-82ce-e5111e825f4a
     nrhpRefs:
     - '93000218'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '93000218'
     county: Marion
     countySlug: marion
     alsoInCounties: []
     overture:
     - gersId: cb66aa5e-5cbb-4c06-82ce-e5111e825f4a
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 93000218/candidate.gltf
+    modelPath: models/west-virginia/marion/93000218/candidate.gltf
+    bytes: 1000132
+    sha256: d91f926f7ac76a3faa75d3c437e011c0ad738080992d26d2d5497f9893de8fc8
     web:
     - ref: '93000218'
       name: Masonic Temple
       city: Fairmont
       county: Marion
       address: 320 Jefferson St.
-      lon: -80.14258792399994
-      lat: 39.485611979000055
+      lon: -80.14281958000001
+      lat: 39.48551894
       gers: cb66aa5e-5cbb-4c06-82ce-e5111e825f4a
-      eave: null
-      total: null
-    anchor: null
+      eave: 18.0
+      total: 19.2
+    anchor:
+      lon: -80.14281958000001
+      lat: 39.48551894
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000010e445cb260954c0164b917c25be434052f01472250954c0d1f2f22a21be4340bacd65b41f0954c052071e8425be4340ef22a70a210954c062a81ec429be434010e445cb260954c0164b917c25be4340
+      bbox:
+      - -80.1429928
+      - 39.4853872
+      - -80.1425601
+      - 39.4856496
     metadata:
       nrhp:
         ref: '93000218'
@@ -2316,7 +2437,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000218
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: cb66aa5e-5cbb-4c06-82ce-e5111e825f4a
           version: 4
@@ -2399,39 +2520,67 @@ models:
           centroid:
           - -80.1466484
           - 39.4814956
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: footprint fit is only adequate (538.0 m2, 2.8 m) and openings render as irregular flat panels;
+          partial sixth reads as an inset slab.
+        judgeRounds: 3
   ef0c6d53-a7ff-4b3a-81bd-a7eba37699cf:
     gersId: ef0c6d53-a7ff-4b3a-81bd-a7eba37699cf
     nrhpRefs:
     - '94000216'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '94000216'
     county: Marion
     countySlug: marion
     alsoInCounties: []
     overture:
     - gersId: ef0c6d53-a7ff-4b3a-81bd-a7eba37699cf
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 94000216/candidate.gltf
+    modelPath: models/west-virginia/marion/94000216/candidate.gltf
+    bytes: 1333133
+    sha256: efaad6c597fca818e531119dc87b6179ccaf6f460e78c4a7e0546ad55fbafc5e
     web:
     - ref: '94000216'
       name: Fairmont Normal School Administration Building
       city: Fairmont
       county: Marion
       address: Jct. of Locust Ave. and Bryant St.
-      lon: -80.16017779399994
-      lat: 39.48303713200005
+      lon: -80.16020552222223
+      lat: 39.48283498888889
       gers: ef0c6d53-a7ff-4b3a-81bd-a7eba37699cf
-      eave: null
-      total: null
-    anchor: null
+      eave: 13.5
+      total: 15.0
+    anchor:
+      lon: -80.16020552222223
+      lat: 39.48283498888889
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000090b3fa34380a54c000581d39d2bd43403325485b4b0a54c023707f89d3bd43402d4e6b894b0a54c0af0f4647cdbd43405a304c01440a54c0d3d1bbc2ccbd4340ae5cb928440a54c064b8f072c7bd4340b0ca85ca3f0a54c0e8dec325c7bd43409e5f94a03f0a54c0af850fdbccbd4340013e2e60380a54c050c58d5bccbd434090b3fa34380a54c000581d39d2bd4340
+      bbox:
+      - -80.1608604
+      - 39.48264
+      - -80.1596806
+      - 39.4830181
     metadata:
       nrhp:
         ref: '94000216'
@@ -2455,7 +2604,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000216
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: ef0c6d53-a7ff-4b3a-81bd-a7eba37699cf
           version: 2
@@ -2535,15 +2684,31 @@ models:
           centroid:
           - -80.1622817
           - 39.479052
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: merged campus/additions footprint (2485.2 m2) is only partially traced by the Administration Building
+          model.
+        judgeRounds: 3
   821a9d92-a0e2-41de-8f63-5d8ba4289f70:
     gersId: 821a9d92-a0e2-41de-8f63-5d8ba4289f70
     nrhpRefs:
     - '95000874'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Marion
     countySlug: marion
@@ -2551,23 +2716,34 @@ models:
     overture:
     - gersId: 821a9d92-a0e2-41de-8f63-5d8ba4289f70
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 95000874/candidate.gltf
+    modelPath: models/west-virginia/marion/95000874/candidate.gltf
+    bytes: 1339086
+    sha256: 6e0316d1dd8f1b0ca82f14374571de9f3928ac06ae37588ba2659741faa746a6
     web:
     - ref: '95000874'
       name: Jacobs--Hutchinson Block
       city: Fairmont
       county: Marion
       address: 201--209 Adams St.
-      lon: -80.14399426899996
-      lat: 39.48472130300007
+      lon: -80.143951425
+      lat: 39.4848222125
       gers: 821a9d92-a0e2-41de-8f63-5d8ba4289f70
-      eave: null
-      total: null
-    anchor: null
+      eave: 25.6
+      total: 26.4
+    anchor:
+      lon: -80.143951425
+      lat: 39.4848222125
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000100000001ec76a4e390954c074df7bc910be43402a2d6d82390954c021b30ea210be4340ae2b6684370954c0ef13515d0abe434091a22996360954c0eef9ab110bbe434061c26856360954c012a27c410bbe4340bb809719360954c00ccb9f6f0bbe4340e5d76a6a340954c00b6943b40cbe4340f7b82528340954c0ed4f98e60cbe43408617e9ea330954c0e778bb140dbe4340b6847cd0330954c0db6edd280dbe4340d9fb9ea2340954c0bc6367c00fbe4340a39d899f350954c0dfd1b5e512be43407f51ddb7350954c0c7eb0b3213be43405a6f8a7d380954c045b7031a11be434084054191380954c04a18175811be43401ec76a4e390954c074df7bc910be4340
+      bbox:
+      - -80.1441351
+      - 39.4846913
+      - -80.1437875
+      - 39.4849608
     metadata:
       nrhp:
         ref: '95000874'
@@ -2591,7 +2767,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000874
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 821a9d92-a0e2-41de-8f63-5d8ba4289f70
           version: 2
@@ -2675,7 +2851,23 @@ models:
           centroid:
           - -80.1437374
           - 39.4849479
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: fourth-floor Roman arches and rusticated-vs-smooth bay distinction remain weak; glazing is oversized
+          flat blue panels.
+        judgeRounds: 3
   unmatched-95001008:
     gersId: null
     nrhpRefs:

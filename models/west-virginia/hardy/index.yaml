@@ -12,20 +12,20 @@ boundsEnvelopePlus1km:
 - 39.147214
 counts:
   entries: 25
-  finished: 0
-  held: 0
-  queued: 7
+  finished: 4
+  held: 3
+  queued: 0
   unmatched: 18
-  publishableRefs: 0
+  publishableRefs: 4
 models:
   ba48b8ec-1a57-4a43-8420-967ac2694a54:
     gersId: ba48b8ec-1a57-4a43-8420-967ac2694a54
     nrhpRefs:
     - '01000264'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Hardy
     countySlug: hardy
@@ -33,23 +33,34 @@ models:
     overture:
     - gersId: ba48b8ec-1a57-4a43-8420-967ac2694a54
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 01000264/candidate.gltf
+    modelPath: models/west-virginia/hardy/01000264/candidate.gltf
+    bytes: 329638
+    sha256: bf5476a5b295aaaef05609965469bacd02c9db30e59f3ca87c5fec2bd19ef463
     web:
     - ref: '01000264'
       name: VanMeter, Garrett, House
       city: Old Fields
       county: Hardy
       address: Off Reynolds Gap Rd.
-      lon: -78.93681772199994
-      lat: 39.13721415200007
+      lon: -78.93684408
+      lat: 39.13731866
       gers: ba48b8ec-1a57-4a43-8420-967ac2694a54
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 9.6
+    anchor:
+      lon: -78.93684408
+      lat: 39.13731866
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000faac7ce0f4bb53c065d4c62297914340d6a24ff5f5bb53c005f467e4989143403460353bf7bb53c024e53801979143408e4f125cf6bb53c09059ac97959143404641f0f8f6bb53c0840d4faf9491434059b21996f5bb53c01aed026f92914340ed9c6681f6bb53c03f9b0b129191434017ac8262f5bb53c093437a408f9143404dabd7e3f4bb53c0cee561fc8f914340dcdb8882f4bb53c08134ad5e8f9143400cc28135f3bb53c05c3eed4b91914340b96466b0f3bb53c0bb5a93139291434042791f47f3bb53c0df8c9aaf92914340cae02879f5bb53c06cc5484096914340faac7ce0f4bb53c065d4c62297914340
+      bbox:
+      - -78.9369648
+      - 39.1371842
+      - -78.9367193
+      - 39.1374784
     metadata:
       nrhp:
         ref: '01000264'
@@ -73,7 +84,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000264
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: ba48b8ec-1a57-4a43-8420-967ac2694a54
           version: 2
@@ -156,7 +167,23 @@ models:
           centroid:
           - -78.9389146
           - 39.1375145
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 3.0
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Brick main block, lower rear ell, summer kitchen and enlarged centred portico geometry satisfy
+          evidence; render is rear/top-down so portico/five-bay front not directly readable and roof pitch still steep.
+        judgeRounds: 2
   unmatched-01001326:
     gersId: null
     nrhpRefs:
@@ -1238,34 +1265,46 @@ models:
     gersId: 41d711a5-7213-4c9d-966d-663fea6fc508
     nrhpRefs:
     - '74002002'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.2, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '74002002'
     county: Hardy
     countySlug: hardy
     alsoInCounties: []
     overture:
     - gersId: 41d711a5-7213-4c9d-966d-663fea6fc508
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 74002002/candidate.gltf
+    modelPath: models/west-virginia/hardy/74002002/candidate.gltf
+    bytes: 273746
+    sha256: 2f40ddfd37edeb22a1a02d858c900322a34602cf5e0740f17f023ee795042c2b
     web:
     - ref: '74002002'
       name: Old Hardy County Courthouse
       city: Moorefield
       county: Hardy
       address: Winchester Ave. and Elm St.
-      lon: -78.96778781999996
-      lat: 39.06198438800004
+      lon: -78.96786557142858
+      lat: 39.061862000000005
       gers: 41d711a5-7213-4c9d-966d-663fea6fc508
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 12.0
+    anchor:
+      lon: -78.96786557142858
+      lat: 39.061862000000005
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000038d7d589f0bd53c021b88086ed87434018cc5f21f3bd53c0f205d26aed874340ef35a90df3bd53c0537cd7fbe887434073a7cf69f1bd53c08933750de98743406786e86bf1bd53c01173a48ee9874340cc7fa378f0bd53c00b6eb598e987434038d7d589f0bd53c021b88086ed874340
+      bbox:
+      - -78.9679645
+      - 39.0617976
+      - -78.9678022
+      - 39.0619362
     metadata:
       nrhp:
         ref: '74002002'
@@ -1289,7 +1328,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/74002002
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 41d711a5-7213-4c9d-966d-663fea6fc508
           version: 2
@@ -1377,15 +1416,31 @@ models:
           centroid:
           - -78.9701112
           - 39.062374
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.2
+        verdict: HELD
+        largestDiscrepancy: 6 ft gap, arched passageway, porch and enlarged belfry now present, but merged L footprint remains
+          and several sash render as warped bowtie triangulation.
+        judgeRounds: 2
   d09c9957-2983-4de2-8f69-fed98d264882:
     gersId: d09c9957-2983-4de2-8f69-fed98d264882
     nrhpRefs:
     - '78002796'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Hardy
     countySlug: hardy
@@ -1393,23 +1448,34 @@ models:
     overture:
     - gersId: d09c9957-2983-4de2-8f69-fed98d264882
       version: 2
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: merged
+    modelFile: 78002796/candidate.gltf
+    modelPath: models/west-virginia/hardy/78002796/candidate.gltf
+    bytes: 242065
+    sha256: cf5a27bf1423b7e95457fdea8fecd76acef66f61d2d9863ba6636de2bd2e28bd
     web:
     - ref: '78002796'
       name: Mathias, John, House
       city: Mathias
       county: Hardy
       address: WV 259
-      lon: -78.86711893599994
-      lat: 38.877551700000026
+      lon: -78.86702926000001
+      lat: 38.87744384
       gers: d09c9957-2983-4de2-8f69-fed98d264882
-      eave: null
-      total: null
-    anchor: null
+      eave: 6.0
+      total: 8.6
+    anchor:
+      lon: -78.86702926000001
+      lat: 38.87744384
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000de1e84807cb753c0654e3c0c5270434019d5d8147eb753c07110638852704340d1ddbfc37eb753c0264344204d7043406187d62f7db753c0af40f4a44c704340de1e84807cb753c0654e3c0c52704340
+      bbox:
+      - -78.8671121
+      - 38.877339
+      - -78.866974
+      - 38.8775187
     metadata:
       nrhp:
         ref: '78002796'
@@ -1433,7 +1499,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002796
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: d09c9957-2983-4de2-8f69-fed98d264882
           version: 2
@@ -1516,7 +1582,23 @@ models:
           centroid:
           - -78.8645299
           - 38.874931
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: fenestration clustered/overlapping on older unit and dog-trot connector/double-vs-single porch
+          distinction weak
+        judgeRounds: 1
   unmatched-79002578:
     gersId: null
     nrhpRefs:
@@ -1780,10 +1862,10 @@ models:
     gersId: 971030e2-4b17-4326-a780-17d0f1c9d88f
     nrhpRefs:
     - '83003237'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Hardy
     countySlug: hardy
@@ -1791,23 +1873,34 @@ models:
     overture:
     - gersId: 971030e2-4b17-4326-a780-17d0f1c9d88f
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 83003237/candidate.gltf
+    modelPath: models/west-virginia/hardy/83003237/candidate.gltf
+    bytes: 190213
+    sha256: c2ea07e498426e28147b5d09766c4ef16a879976a14acb1d049384c089292e50
     web:
     - ref: '83003237'
       name: Allen, Judge J. W. F., House
       city: Moorefield
       county: Hardy
       address: South Fork Rd.
-      lon: -78.96134602499995
-      lat: 39.05691639400004
+      lon: -78.96140464
+      lat: 39.05693842
       gers: 971030e2-4b17-4326-a780-17d0f1c9d88f
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.2
+      total: 9.4
+    anchor:
+      lon: -78.96140464
+      lat: 39.05693842
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000009ca5643989bd53c0b693d27d4a87434019822dc088bd53c023e06b63478743401b1b704c85bd53c0b73de6a848874340d3de3bc585bd53c0b63176c24b8743409ca5643989bd53c0b693d27d4a874340
+      bbox:
+      - -78.9615005
+      - 39.0568661
+      - -78.9612609
+      - 39.0569995
     metadata:
       nrhp:
         ref: '83003237'
@@ -1831,7 +1924,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003237
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: 971030e2-4b17-4326-a780-17d0f1c9d88f
           version: 4
@@ -1914,7 +2007,23 @@ models:
           centroid:
           - -78.9611022
           - 39.0556238
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 4.0
+        - 3.5
+        - 4.0
+        mean: 3.9
+        verdict: PASS
+        largestDiscrepancy: story count inferred (text truncated) and 1960s rear addition not differentiated; dentils/shutters
+          simplified to green window panels
+        judgeRounds: 1
   unmatched-85001594:
     gersId: null
     nrhpRefs:
@@ -2140,34 +2249,46 @@ models:
     gersId: e53fea8e-f139-4983-957f-6600d73268ca
     nrhpRefs:
     - '85001597'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001597'
     county: Hardy
     countySlug: hardy
     alsoInCounties: []
     overture:
     - gersId: e53fea8e-f139-4983-957f-6600d73268ca
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: assumptive
+    modelFile: 85001597/candidate.gltf
+    modelPath: models/west-virginia/hardy/85001597/candidate.gltf
+    bytes: 226235
+    sha256: d6dc082c60d9489e208c98e7ab106392e30b1fc45920ecec0562767f3a969109
     web:
     - ref: '85001597'
       name: Inskeep, P. W., House
       city: Moorefield
       county: Hardy
       address: W.VA 55
-      lon: -78.95656460799995
-      lat: 39.07043782900007
+      lon: -78.95651772222222
+      lat: 39.0704026
       gers: e53fea8e-f139-4983-957f-6600d73268ca
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.9
+    anchor:
+      lon: -78.95651772222222
+      lat: 39.0704026
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000090000004e65ac9138bd53c0b8bd930502894340a74e513f39bd53c09aa4e8370289434036374b6e39bd53c06b2684b300894340a9fe9cdd35bd53c01eeb98a9ff8843405015f82f35bd53c0b6df3543058943403d8dc58036bd53c0bc6e5ba5058943404ff8b6aa36bd53c00a9c114a0489434096cff23c38bd53c06f6182bf048943404e65ac9138bd53c0b8bd930502894340
+      bbox:
+      - -78.9566303
+      - 39.0703022
+      - -78.9563713
+      - 39.0704848
     metadata:
       nrhp:
         ref: '85001597'
@@ -2191,7 +2312,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001597
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: e53fea8e-f139-4983-957f-6600d73268ca
           version: 4
@@ -2274,7 +2395,23 @@ models:
           centroid:
           - -78.9572266
           - 39.0665269
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Steep Gothic front-gable wing, side-block porch, label mouldings and trabeated entrance now read;
+          bay/plan still inferred from illegible sketch and red roof-intersection triangles poke through.
+        judgeRounds: 2
   unmatched-85001598:
     gersId: null
     nrhpRefs:
@@ -2404,34 +2541,46 @@ models:
     gersId: bc49c80a-b824-4c32-a047-3deff27c69aa
     nrhpRefs:
     - '85001599'
-    status: queued
+    status: held
     publishable: false
-    held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
-    heldRefs: []
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '85001599'
     county: Hardy
     countySlug: hardy
     alsoInCounties: []
     overture:
     - gersId: bc49c80a-b824-4c32-a047-3deff27c69aa
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: partial
+    modelFile: 85001599/candidate.gltf
+    modelPath: models/west-virginia/hardy/85001599/candidate.gltf
+    bytes: 240891
+    sha256: 0336d3465aa92278321a086eb6430bb4621bc77baae053d2e51764011db1d36d
     web:
     - ref: '85001599'
       name: Westfall Place
       city: Moorefield
       county: Hardy
       address: US 220
-      lon: -79.00060404299995
-      lat: 39.017140864000055
+      lon: -79.00069593333333
+      lat: 39.017180266666664
       gers: bc49c80a-b824-4c32-a047-3deff27c69aa
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.0
+      total: 10.0
+    anchor:
+      lon: -79.00069593333333
+      lat: 39.017180266666664
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000e9c946310ac053c0abc5f18d328243406661f48109c053c04c05700e328243403d13f5dd08c053c03375b22f34824340181a99910bc053c0087a032736824340c45dbd8a0cc053c0f21593ed32824340e1b54b1b0ec053c045847f11348243403455e69c0ec053c0049b296332824340f4fe9a070bc053c03be86dc72f824340e9c946310ac053c0abc5f18d32824340
+      bbox:
+      - -79.0008919
+      - 39.0170831
+      - -79.0005412
+      - 39.0172776
     metadata:
       nrhp:
         ref: '85001599'
@@ -2455,7 +2604,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/85001599
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: bc49c80a-b824-4c32-a047-3deff27c69aa
           version: 4
@@ -2534,7 +2683,23 @@ models:
           centroid:
           - -79.0030142
           - 39.01342
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        - 2.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Three stepped rooflines and enlarged temple-form porch now differentiated; bays inferred, footprint
+          partial/irregular, and main roof mass dominates side elevation.
+        judgeRounds: 2
   unmatched-85001600:
     gersId: null
     nrhpRefs:
@@ -2801,10 +2966,10 @@ models:
     gersId: e31fce56-779e-4e82-a788-bb22c82535c9
     nrhpRefs:
     - '86000777'
-    status: queued
-    publishable: false
+    status: finished
+    publishable: true
     held: false
-    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldReason: null
     heldRefs: []
     county: Hardy
     countySlug: hardy
@@ -2812,23 +2977,34 @@ models:
     overture:
     - gersId: e31fce56-779e-4e82-a788-bb22c82535c9
       version: 4
-    footprintProblem: null
-    modelFile: null
-    modelPath: null
-    bytes: null
-    sha256: null
+    footprintProblem: none
+    modelFile: 86000777/candidate.gltf
+    modelPath: models/west-virginia/hardy/86000777/candidate.gltf
+    bytes: 221304
+    sha256: ba565b7737613c4d023e748e27dc250b60f576c320f3183c153cde8a6b517b84
     web:
     - ref: '86000777'
       name: Meadows, The
       city: Moorefield
       county: Hardy
       address: US 220
-      lon: -78.95519311699996
-      lat: 39.08591099300003
+      lon: -78.95531302857144
+      lat: 39.08581194285715
       gers: e31fce56-779e-4e82-a788-bb22c82535c9
-      eave: null
-      total: null
-    anchor: null
+      eave: 7.4
+      total: 10.0
+    anchor:
+      lon: -78.95531302857144
+      lat: 39.08581194285715
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000007000000ee16372424bd53c0563e1581fb8a434095eeaeb321bd53c0b0bd6081f98a4340cc4cc4b620bd53c0ccca9b68fc8a43406ad6be2525bd53c08fbae70a008b434016a4198b26bd53c07f47f9eefb8a43409aa2128d24bd53c0f797384dfa8a4340ee16372424bd53c0563e1581fb8a4340
+      bbox:
+      - -78.9554775
+      - 39.0857393
+      - -78.9551217
+      - 39.0859388
     metadata:
       nrhp:
         ref: '86000777'
@@ -2852,7 +3028,7 @@ models:
         asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000777
       match:
         overtureRelease: 2026-12-16.0
-        identity: 'queued: matched, no sculpt yet'
+        identity: see README match decision
         chosen:
           gers: e31fce56-779e-4e82-a788-bb22c82535c9
           version: 4
@@ -2933,7 +3109,23 @@ models:
           centroid:
           - -78.9574278
           - 39.0836872
-      review: null
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.0
+        - 4.0
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: captain's walk reduced to flat roof patch and attenuated frieze vent windows not readable; porch
+          is generic shed
+        judgeRounds: 1
   unmatched-98001471:
     gersId: null
     nrhpRefs:
