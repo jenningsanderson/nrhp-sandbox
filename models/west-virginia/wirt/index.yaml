@@ -1,0 +1,773 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Wirt
+countySlug: wirt
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.433859
+- 38.955932
+- -81.294954
+- 39.074347
+counts:
+  entries: 6
+  finished: 1
+  held: 2
+  queued: 0
+  unmatched: 3
+  publishableRefs: 1
+models:
+  79e0327a-17b7-4c16-a627-16f7762ff19c:
+    gersId: 79e0327a-17b7-4c16-a627-16f7762ff19c
+    nrhpRefs:
+    - 04000918
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - 04000918
+    county: Wirt
+    countySlug: wirt
+    alsoInCounties: []
+    overture:
+    - gersId: 79e0327a-17b7-4c16-a627-16f7762ff19c
+      version: 2
+    footprintProblem: none
+    modelFile: 04000918/candidate.gltf
+    modelPath: models/west-virginia/wirt/04000918/candidate.gltf
+    bytes: 521262
+    sha256: 4e289d13b2ccb133e97bd70f42353817c9ab80c8626fde3ffb18fb6d594e98e0
+    web:
+    - ref: 04000918
+      name: Wirt County Courthouse
+      city: Elizabeth
+      county: Wirt
+      address: Washington St.
+      lon: -81.39414825
+      lat: 39.0635364625
+      gers: 79e0327a-17b7-4c16-a627-16f7762ff19c
+      eave: 8.2
+      total: 15.5
+    anchor:
+      lon: -81.39414825
+      lat: 39.0635364625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000001100000018601f9d3a5954c0857588241f8843400c59ddea395954c0f74a0ff91d884340b32a1d07395954c02068603f1f884340bfa7284d395954c019eda7b51f8843407ed5dbb0375954c0fb850d05228843402ba96e89375954c00c67c8c2218843408bb443b2365954c000cd7bf722884340a86b92c4375954c0c466dbc424884340d188e30a395954c0fed478e926884340f4160fef395954c0d5b727a3258843400c2bcbc6395954c0bd19355f25884340b80f2f3e3b5954c07da6a844238843407679292b3c5954c00690ebf0218843407c0bebc63b5954c02b244f4821884340175ae7293c5954c0e9aa8aba208843403b3602f13a5954c0617193ac1e88434018601f9d3a5954c0857588241f884340
+      bbox:
+      - -81.3942974
+      - 39.0634147
+      - -81.3939634
+      - 39.0636875
+    metadata:
+      nrhp:
+        ref: 04000918
+        name: Wirt County Courthouse
+        resourceType: building
+        address: Washington St.
+        city: Elizabeth
+        county: Wirt
+        state: WEST VIRGINIA
+        certDate: 2004-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -81.39415857699998
+        - 39.06349703700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000918.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000918.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000918
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 79e0327a-17b7-4c16-a627-16f7762ff19c
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 426.6
+          height: 8.79513931274414
+          name: Wirt County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Wirt County Courthouse'
+          centroid: &id003
+          - -81.3941399
+          - 39.0635485
+        topCandidates:
+        - gers: 79e0327a-17b7-4c16-a627-16f7762ff19c
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 426.6
+          height: 8.79513931274414
+          name: Wirt County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: efc16edc-9492-4dee-baaa-94d385881c40
+          version: 2
+          score: 25.0
+          distM: 468.5
+          areaM2: 207.6
+          height: 3.423381805419922
+          name: Elizabeth Church of Christ
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3959612
+          - 39.0595389
+        - gers: a225737d-920a-4a72-b3a2-6cc7f172f743
+          version: 3
+          score: 25.0
+          distM: 248.7
+          areaM2: 478.7
+          height: 4.964910507202148
+          name: Elizabeth Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3939393
+          - 39.0611421
+        - gers: f0416bc0-ae32-41b8-a17c-f1cc94cbf205
+          version: 2
+          score: 25.0
+          distM: 188.4
+          areaM2: 402.0
+          height: 3.7546887397766113
+          name: Elizabeth Baptist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3925881
+          - 39.0625207
+        - gers: 5abc601b-9f28-44cb-a632-48df0199b3bc
+          version: 2
+          score: 25.0
+          distM: 130.3
+          areaM2: 266.7
+          height: 4.423293590545654
+          name: Hope Shop Thrift Store
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3954288
+          - 39.0632533
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: Cupola clock reads as an oversized white spoked wheel and windows as white X panels, undermining
+          the otherwise corrected dormers/quoins/pilasters.
+        judgeRounds: 2
+  unmatched-71000884:
+    gersId: null
+    nrhpRefs:
+    - '71000884'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Wirt
+    countySlug: wirt
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '71000884'
+      name: Burning Springs Complex
+      city: Burning Springs
+      county: Wirt
+      address: Along the N bank of the Kanawha River from the confluence of Burning Springs Run
+      lon: -81.31936068737241
+      lat: 38.98798349612601
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '71000884'
+        name: Burning Springs Complex
+        resourceType: district
+        address: Along the N bank of the Kanawha River from the confluence of Burning Springs Run
+        city: Burning Springs
+        county: Wirt
+        state: WEST VIRGINIA
+        certDate: 1971-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.31936068737241
+        - 38.98798349612601
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/71000884.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/71000884.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/71000884
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  25f68d13-0e4f-4816-b8b2-d422882655a4:
+    gersId: 25f68d13-0e4f-4816-b8b2-d422882655a4
+    nrhpRefs:
+    - '74002021'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '74002021'
+    county: Wirt
+    countySlug: wirt
+    alsoInCounties: []
+    overture:
+    - gersId: 25f68d13-0e4f-4816-b8b2-d422882655a4
+      version: 2
+    footprintProblem: irregular
+    modelFile: 74002021/candidate.gltf
+    modelPath: models/west-virginia/wirt/74002021/candidate.gltf
+    bytes: 194595
+    sha256: e3bf236ca488da16ae76c80985dbe2cd191294b58cb15506a88888dae92b4bcf
+    web:
+    - ref: '74002021'
+      name: Beauchamp-Newman House
+      city: Elizabeth
+      county: Wirt
+      address: Court St.
+      lon: -81.3935787875
+      lat: 39.0644680625
+      gers: 25f68d13-0e4f-4816-b8b2-d422882655a4
+      eave: 5.8
+      total: 8.4
+    anchor:
+      lon: -81.3935787875
+      lat: 39.0644680625
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000b19f6a99315954c068a55a5540884340d5754ded315954c0216f5e413f884340ed4a2602305954c075cf15003e88434041a841872f5954c0f23279b93e884340712f7ab82e5954c02c3fba2242884340594634cb2f5954c0b4acfbc742884340e185634c305954c0df03cf184188434016687748315954c01445a39641884340b19f6a99315954c068a55a5540884340
+      bbox:
+      - -81.3936723
+      - 39.0643921
+      - -81.3934766
+      - 39.064538
+    metadata:
+      nrhp:
+        ref: '74002021'
+        name: Beauchamp-Newman House
+        resourceType: building
+        address: Court St.
+        city: Elizabeth
+        county: Wirt
+        state: WEST VIRGINIA
+        certDate: 1974-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.39352686099994
+        - 39.064220067000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74002021.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74002021.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74002021
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 25f68d13-0e4f-4816-b8b2-d422882655a4
+          version: 2
+          score: 45.7
+          distM: 19.3
+          areaM2: 146.8
+          height: 4.6273884773254395
+          name: Beauchamp-Newman House
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 19.3m
+          - name-sim 1.00 'Beauchamp-Newman House'
+          centroid: &id006
+          - -81.3935693
+          - 39.0644617
+        topCandidates:
+        - gers: 25f68d13-0e4f-4816-b8b2-d422882655a4
+          version: 2
+          score: 45.7
+          distM: 19.3
+          areaM2: 146.8
+          height: 4.6273884773254395
+          name: Beauchamp-Newman House
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: a04be647-ddd1-458e-9580-9e3da89a901f
+          version: 2
+          score: 26.9
+          distM: 13.1
+          areaM2: 105.9
+          height: 2.4737086296081543
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.1m
+          centroid:
+          - -81.3936198
+          - 39.0640655
+        - gers: a225737d-920a-4a72-b3a2-6cc7f172f743
+          version: 3
+          score: 25.0
+          distM: 327.1
+          areaM2: 478.7
+          height: 4.964910507202148
+          name: Elizabeth Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3939393
+          - 39.0611421
+        - gers: f0416bc0-ae32-41b8-a17c-f1cc94cbf205
+          version: 2
+          score: 25.0
+          distM: 206.0
+          areaM2: 402.0
+          height: 3.7546887397766113
+          name: Elizabeth Baptist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3925881
+          - 39.0625207
+        - gers: 5abc601b-9f28-44cb-a632-48df0199b3bc
+          version: 2
+          score: 25.0
+          distM: 225.1
+          areaM2: 266.7
+          height: 4.423293590545654
+          name: Hope Shop Thrift Store
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.3954288
+          - 39.0632533
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Stepped southern gable caps read as crenellation and NW wood section/roof junction remains oversized
+          versus the brick house.
+        judgeRounds: 2
+  unmatched-82004332:
+    gersId: null
+    nrhpRefs:
+    - '82004332'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 13.7m score 26.3'
+    heldRefs: []
+    county: Wirt
+    countySlug: wirt
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82004332'
+      name: Ruble Church
+      city: Burning Springs
+      county: Wirt
+      address: Jct. of CR 34/1 and 34/2
+      lon: -81.30795366499996
+      lat: 39.00211974500007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82004332'
+        name: Ruble Church
+        resourceType: building
+        address: Jct. of CR 34/1 and 34/2
+        city: Burning Springs
+        county: Wirt
+        state: WEST VIRGINIA
+        certDate: 1982-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.30795366499996
+        - 39.00211974500007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004332
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 421670f4-006d-4b9c-994b-dca73165b738
+          version: 4
+          score: 26.3
+          distM: 13.7
+          areaM2: 57.2
+          height: 2.668849468231201
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.7m
+          centroid:
+          - -81.307911
+          - 39.0019509
+        - gers: e510b16d-4008-4e2a-b3e2-4857a03aaaf6
+          version: 4
+          score: 0.0
+          distM: 416.8
+          areaM2: 168.1
+          height: 3.40541410446167
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.3085767
+          - 39.0059215
+        - gers: 6833916c-ac35-4bf6-91a1-c7b7b6af3ddd
+          version: 4
+          score: 0.0
+          distM: 48.4
+          areaM2: 108.0
+          height: 3.428077220916748
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.308217
+          - 39.0025445
+        - gers: 03ed42eb-7290-45f5-b5ac-3e7f6e82e1fb
+          version: 4
+          score: 0.0
+          distM: 78.4
+          areaM2: 125.1
+          height: 3.026900053024292
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.3084516
+          - 39.0027082
+        - gers: 83943d3c-08d7-4607-adde-f0f7e72b0626
+          version: 4
+          score: 0.0
+          distM: 428.4
+          areaM2: 217.2
+          height: 4.29721736907959
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.3092128
+          - 39.0058737
+      review: null
+  8b4b1ba7-916b-4c69-84d2-0c7f99bd3286:
+    gersId: 8b4b1ba7-916b-4c69-84d2-0c7f99bd3286
+    nrhpRefs:
+    - '86003232'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Wirt
+    countySlug: wirt
+    alsoInCounties: []
+    overture:
+    - gersId: 8b4b1ba7-916b-4c69-84d2-0c7f99bd3286
+      version: 2
+    footprintProblem: none
+    modelFile: 86003232/candidate.gltf
+    modelPath: models/west-virginia/wirt/86003232/candidate.gltf
+    bytes: 290201
+    sha256: f0c1fc385948c3344d7136bd78cb9885f220be89634f9358de6af51e8000e652
+    web:
+    - ref: '86003232'
+      name: Kanawha Hotel
+      city: Elizabeth
+      county: Wirt
+      address: 111 Court St.
+      lon: -81.3931835875
+      lat: 39.064319437500004
+      gers: 8b4b1ba7-916b-4c69-84d2-0c7f99bd3286
+      eave: 6.0
+      total: 9.2
+    anchor:
+      lon: -81.3931835875
+      lat: 39.064319437500004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000489ffb172d5954c0a054fb743c884340cd8987412a5954c01e7c17a53a8843401a55e12a2a5954c0d611d1f93a8843404a80f513295954c000ab23473a884340fd416ed0285954c0296c50453b8843409ef7b5e4275954c083b751ae3a884340aabc789a275954c01deca8c53b8843401f51fc732c5954c0b09f0fe03e884340489ffb172d5954c0a054fb743c884340
+      bbox:
+      - -81.3933773
+      - 39.0642785
+      - -81.3930422
+      - 39.0644188
+    metadata:
+      nrhp:
+        ref: '86003232'
+        name: Kanawha Hotel
+        resourceType: building
+        address: 111 Court St.
+        city: Elizabeth
+        county: Wirt
+        state: WEST VIRGINIA
+        certDate: 1986-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.39319236099999
+        - 39.06434735300007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003232.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003232.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003232
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 8b4b1ba7-916b-4c69-84d2-0c7f99bd3286
+          version: 2
+          score: 109.7
+          distM: 0.0
+          areaM2: 210.9
+          height: 6.063747882843018
+          name: Little Kanawha Hotel
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.79 'Little Kanawha Hotel'
+          centroid: &id009
+          - -81.3932246
+          - 39.064343
+        topCandidates:
+        - gers: 8b4b1ba7-916b-4c69-84d2-0c7f99bd3286
+          version: 2
+          score: 109.7
+          distM: 0.0
+          areaM2: 210.9
+          height: 6.063747882843018
+          name: Little Kanawha Hotel
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: d3cbf88f-d2c4-4351-9f35-c1ad76b7391f
+          version: 1
+          score: 8.1
+          distM: 31.9
+          areaM2: 22.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.3930873
+          - 39.0646498
+        - gers: 53a656e6-3f3b-47bc-871b-24281c2304d2
+          version: 2
+          score: 4.9
+          distM: 35.1
+          areaM2: 39.8
+          height: 2.8315789699554443
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.3934052
+          - 39.0640689
+        - gers: 25f68d13-0e4f-4816-b8b2-d422882655a4
+          version: 2
+          score: 3.5
+          distM: 36.5
+          areaM2: 146.8
+          height: 4.6273884773254395
+          name: Beauchamp-Newman House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.3935693
+          - 39.0644617
+        - gers: ce79a1cf-2159-4d4f-b434-53287a1384a2
+          version: 2
+          score: 0.0
+          distM: 508.5
+          areaM2: 363.0
+          height: 3.0821008682250977
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.3908966
+          - 39.0602447
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: Side-porch return reads as a blank triangular wall and turned posts/balustrade are simplified;
+          additions remain a stepped chain, though porch is now across the west gable front per photos.
+        judgeRounds: 2
+  unmatched-89001781:
+    gersId: null
+    nrhpRefs:
+    - '89001781'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Wirt
+    countySlug: wirt
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89001781'
+      name: Buffalo Church
+      city: Palestine
+      county: Wirt
+      address: Jct. Co. Rts. 28 and 14
+      lon: -81.42085856166662
+      lat: 38.96593224633339
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89001781'
+        name: Buffalo Church
+        resourceType: building
+        address: Jct. Co. Rts. 28 and 14
+        city: Palestine
+        county: Wirt
+        state: WEST VIRGINIA
+        certDate: 1990-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -81.42085856166662
+        - 38.96593224633339
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001781.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001781.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001781
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

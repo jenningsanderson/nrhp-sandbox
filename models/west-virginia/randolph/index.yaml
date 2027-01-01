@@ -1,0 +1,4531 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Randolph
+countySlug: randolph
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -80.21675
+- 38.5875
+- -79.508664
+- 38.951014
+counts:
+  entries: 37
+  finished: 0
+  held: 0
+  queued: 17
+  unmatched: 20
+  publishableRefs: 0
+models:
+  unmatched-04000304:
+    gersId: null
+    nrhpRefs:
+    - '04000304'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '04000304'
+      name: Tygart Valley Homesteads Historic District
+      city: Dailey
+      county: Randolph
+      address: Roughly bounded by US 250/219, Cty Rd. 38 and Cty Rd. 21
+      lon: -79.90663689705295
+      lat: 38.780168448652546
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '04000304'
+        name: Tygart Valley Homesteads Historic District
+        resourceType: district
+        address: Roughly bounded by US 250/219, Cty Rd. 38 and Cty Rd. 21
+        city: Dailey
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2004-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 337
+        point:
+        - -79.90663689705295
+        - 38.780168448652546
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000304.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000304.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000304
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  ffbe4979-9a3a-4105-99ef-d019c2b6ac18:
+    gersId: ffbe4979-9a3a-4105-99ef-d019c2b6ac18
+    nrhpRefs:
+    - 04000319
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: ffbe4979-9a3a-4105-99ef-d019c2b6ac18
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04000319
+      name: Kump, Gov. H. Guy, House
+      city: Elkins
+      county: Randolph
+      address: US 33 and 250
+      lon: -79.84217502299998
+      lat: 38.91778052700005
+      gers: ffbe4979-9a3a-4105-99ef-d019c2b6ac18
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 04000319
+        name: Kump, Gov. H. Guy, House
+        resourceType: building
+        address: US 33 and 250
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.84217502299998
+        - 38.91778052700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000319.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000319.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000319
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: ffbe4979-9a3a-4105-99ef-d019c2b6ac18
+          version: 2
+          score: 108.8
+          distM: 0.0
+          areaM2: 261.4
+          height: 6.535765647888184
+          name: Gov. H. Guy Kump House
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.75 'Gov. H. Guy Kump House'
+          centroid: &id003
+          - -79.8422498
+          - 38.9178026
+        topCandidates:
+        - gers: ffbe4979-9a3a-4105-99ef-d019c2b6ac18
+          version: 2
+          score: 108.8
+          distM: 0.0
+          areaM2: 261.4
+          height: 6.535765647888184
+          name: Gov. H. Guy Kump House
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0e29e75f-91e7-43f4-9860-226a0dbca39f
+          version: 1
+          score: 0.0
+          distM: 304.1
+          areaM2: 115.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8448315
+          - 38.9167158
+        - gers: 16a7cf4b-0b57-4669-9f0e-176ba66c10ac
+          version: 2
+          score: 0.0
+          distM: 143.4
+          areaM2: 678.1
+          height: 4.350740909576416
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8432826
+          - 38.9168111
+        - gers: 21dd83ff-0cdb-4575-a78d-de281bbd9207
+          version: 4
+          score: 0.0
+          distM: 178.6
+          areaM2: 142.1
+          height: 4.872123718261719
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8436107
+          - 38.9168558
+        - gers: 4d56ea52-2f99-4f5d-8c0b-fb7a30ae1dae
+          version: 1
+          score: 0.0
+          distM: 115.4
+          areaM2: 77.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.84277
+          - 38.9168623
+      review: null
+  d6c9cf8d-7852-4acb-afe2-e091969f9d5b:
+    gersId: d6c9cf8d-7852-4acb-afe2-e091969f9d5b
+    nrhpRefs:
+    - 04001595
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: d6c9cf8d-7852-4acb-afe2-e091969f9d5b
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 04001595
+      name: Elkins Milling Company
+      city: Elkins
+      county: Randolph
+      address: 2 1/2 Railroad Ave.
+      lon: -79.85107234399999
+      lat: 38.92326592300003
+      gers: d6c9cf8d-7852-4acb-afe2-e091969f9d5b
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 04001595
+        name: Elkins Milling Company
+        resourceType: building
+        address: 2 1/2 Railroad Ave.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2005-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.85107234399999
+        - 38.92326592300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04001595.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04001595.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04001595
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: d6c9cf8d-7852-4acb-afe2-e091969f9d5b
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 411.6
+          height: null
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -79.8511281
+          - 38.9233519
+        topCandidates:
+        - gers: d6c9cf8d-7852-4acb-afe2-e091969f9d5b
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 411.6
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: f8080951-968c-4882-8848-88010bde2aa3
+          version: 2
+          score: 21.1
+          distM: 18.9
+          areaM2: 231.8
+          height: 3.141662359237671
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.9m
+          centroid:
+          - -79.8508188
+          - 38.923293
+        - gers: 58a7b5cf-1e47-4943-81a2-a39e88613cab
+          version: 2
+          score: 12.4
+          distM: 27.6
+          areaM2: 329.4
+          height: 4.66741943359375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8512395
+          - 38.9229418
+        - gers: 7a661b80-cf80-44e6-b4a2-b4516abdb665
+          version: 2
+          score: 12.4
+          distM: 27.6
+          areaM2: 117.6
+          height: 3.4214019775390625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8508432
+          - 38.9235017
+        - gers: 334c4763-d0a6-4c8b-9e62-87cd47be1741
+          version: 1
+          score: 9.5
+          distM: 30.5
+          areaM2: 67.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8508835
+          - 38.92299
+      review: null
+  unmatched-05001347:
+    gersId: null
+    nrhpRefs:
+    - '05001347'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 238.3m score 25.0'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '05001347'
+      name: Glady Presbyterian Church and Manse
+      city: Glady
+      county: Randolph
+      address: Jct. of Randolph Ave. and 1st St.
+      lon: -79.71927688099998
+      lat: 38.797858664000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '05001347'
+        name: Glady Presbyterian Church and Manse
+        resourceType: building
+        address: Jct. of Randolph Ave. and 1st St.
+        city: Glady
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2005-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -79.71927688099998
+        - 38.797858664000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05001347.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05001347.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05001347
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 492ddd90-ed24-4921-bf0d-6962ab0b7d0b
+          version: 2
+          score: 25.0
+          distM: 238.3
+          areaM2: 141.4
+          height: 5.323791980743408
+          name: Glady Presbyterian Church and Manse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Glady Presbyterian Church and Manse'
+          centroid:
+          - -79.719438
+          - 38.7956485
+        - gers: 1cd8cabf-f735-4fcc-8f5f-838be4980f63
+          version: 2
+          score: 2.4
+          distM: 37.6
+          areaM2: 128.3
+          height: 3.73091983795166
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.7192755
+          - 38.7982474
+        - gers: d398bba0-d7ea-4621-b265-3f2860009ea8
+          version: 4
+          score: 0.0
+          distM: 492.4
+          areaM2: 56.4
+          height: 2.1127028465270996
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.71678
+          - 38.7940999
+        - gers: 2d1427ca-d781-48b4-a2aa-fd62a3133432
+          version: 1
+          score: 0.0
+          distM: 393.7
+          areaM2: 114.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.7202085
+          - 38.7943207
+        - gers: 574f69e2-a60a-4a7f-be6c-ac0d3e3a58d5
+          version: 4
+          score: 0.0
+          distM: 471.0
+          areaM2: 47.9
+          height: 2.0304055213928223
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.7166989
+          - 38.7944064
+      review: null
+  unmatched-06000164:
+    gersId: null
+    nrhpRefs:
+    - '06000164'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '06000164'
+      name: Wees Historic District
+      city: Elkins
+      county: Randolph
+      address: Generally bounded by Randolph and S. Randolph Aves., Sycamore St., Diamond St. and Boundary and Terrace Aves.
+      lon: -79.84657330099998
+      lat: 38.92635667400003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '06000164'
+        name: Wees Historic District
+        resourceType: district
+        address: Generally bounded by Randolph and S. Randolph Aves., Sycamore St., Diamond St. and Boundary and Terrace Aves.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2006-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 282
+        point:
+        - -79.84657330099998
+        - 38.92635667400003
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000164.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000164.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000164
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 523618c9-8501-4bf1-94c5-72a9d024f9ae
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 346.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          centroid:
+          - -79.8465133
+          - 38.9263451
+        - gers: 69bc9cf7-6e99-4279-a96f-5a1d7e645b2b
+          version: 2
+          score: 34.8
+          distM: 5.2
+          areaM2: 1439.3
+          height: 5.653271675109863
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 5.2m
+          centroid:
+          - -79.8466614
+          - 38.9265699
+        - gers: b3a0d451-54d1-4277-be45-a3c57476a16a
+          version: 2
+          score: 30.0
+          distM: 487.7
+          areaM2: 194.7
+          height: 3.671077013015747
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8424852
+          - 38.9244246
+        - gers: c97c0201-af22-405a-bc34-5fa52ef33509
+          version: 4
+          score: 30.0
+          distM: 475.2
+          areaM2: 50.3
+          height: 2.129925489425659
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8425882
+          - 38.924604
+        - gers: b27cc2c8-5715-4d2d-a0a9-88ef9a75a02f
+          version: 2
+          score: 30.0
+          distM: 441.4
+          areaM2: 175.5
+          height: 3.278050184249878
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8428258
+          - 38.9246844
+      review: null
+  unmatched-08001240:
+    gersId: null
+    nrhpRefs:
+    - 08001240
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 08001240
+      name: Scott Hill
+      city: Elkins
+      county: Randolph
+      address: 2000 Livingston Ave.
+      lon: -79.86110714308585
+      lat: 38.91443792932474
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 08001240
+        name: Scott Hill
+        resourceType: district
+        address: 2000 Livingston Ave.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2008-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -79.86110714308585
+        - 38.91443792932474
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/08001240.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/08001240.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/08001240
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 02e64cf1-04f1-49a5-b10a-21f1284e1b18
+          version: 2
+          score: 0.0
+          distM: 519.4
+          areaM2: 7430.5
+          height: 6.786508083343506
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8574215
+          - 38.9179859
+        - gers: 2c149bbd-b22f-499c-8328-c53a10cc0c5f
+          version: 2
+          score: 0.0
+          distM: 534.4
+          areaM2: 253.6
+          height: 2.7197020053863525
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8582683
+          - 38.9184118
+      review: null
+  ffc7cdad-d27b-433b-b096-4ae83d7c35a1:
+    gersId: ffc7cdad-d27b-433b-b096-4ae83d7c35a1
+    nrhpRefs:
+    - 09001193
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: ffc7cdad-d27b-433b-b096-4ae83d7c35a1
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09001193
+      name: First Ward School
+      city: Elkins
+      county: Randolph
+      address: S. Davis Ave. and 13th St.
+      lon: -79.85123367599994
+      lat: 38.918978233000075
+      gers: ffc7cdad-d27b-433b-b096-4ae83d7c35a1
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09001193
+        name: First Ward School
+        resourceType: building
+        address: S. Davis Ave. and 13th St.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.85123367599994
+        - 38.918978233000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001193.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001193.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001193
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: ffc7cdad-d27b-433b-b096-4ae83d7c35a1
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 250.0
+          height: 4.137434482574463
+          name: null
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id009
+          - -79.8512909
+          - 38.919021
+        topCandidates:
+        - gers: ffc7cdad-d27b-433b-b096-4ae83d7c35a1
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 250.0
+          height: 4.137434482574463
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 05c3f75a-13ad-46c2-a79d-277e64581111
+          version: 1
+          score: 28.8
+          distM: 11.2
+          areaM2: 97.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.2m
+          centroid:
+          - -79.8511286
+          - 38.919095
+        - gers: 3c8f7cea-9509-4f3b-936f-be95f335b7cc
+          version: 2
+          score: 18.9
+          distM: 199.4
+          areaM2: 964.5
+          height: 4.726784706115723
+          name: First Ward School (historical)
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.76 'First Ward School (historical)'
+          centroid:
+          - -79.8513506
+          - 38.9169983
+        - gers: 540a1754-ae1d-4355-ac70-d98330fcec7a
+          version: 1
+          score: 16.7
+          distM: 521.0
+          areaM2: 200.2
+          height: null
+          name: Riverside School
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.67 'Riverside School'
+          centroid:
+          - -79.8478841
+          - 38.9224457
+        - gers: ff1fd87f-3ff6-4b5b-9797-932b2fdb4ccf
+          version: 2
+          score: 16.0
+          distM: 24.0
+          areaM2: 162.2
+          height: 4.288581848144531
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 24.0m
+          centroid:
+          - -79.8510991
+          - 38.919215
+      review: null
+  debb65cb-0b1a-41f8-98f0-c12066612211:
+    gersId: debb65cb-0b1a-41f8-98f0-c12066612211
+    nrhpRefs:
+    - 09001194
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: debb65cb-0b1a-41f8-98f0-c12066612211
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09001194
+      name: Riverside School
+      city: Elkins
+      county: Randolph
+      address: Block No. 1, River St.
+      lon: -79.84769676099995
+      lat: 38.924422168000035
+      gers: debb65cb-0b1a-41f8-98f0-c12066612211
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09001194
+        name: Riverside School
+        resourceType: building
+        address: Block No. 1, River St.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2009-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.84769676099995
+        - 38.924422168000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09001194.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09001194.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09001194
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: debb65cb-0b1a-41f8-98f0-c12066612211
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 198.6
+          height: null
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          evidence: &id011
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id012
+          - -79.8476479
+          - 38.9243601
+        topCandidates:
+        - gers: debb65cb-0b1a-41f8-98f0-c12066612211
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 198.6
+          height: null
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: 7936856c-ff9a-4780-96f9-4161808c0752
+          version: 1
+          score: 34.0
+          distM: 6.0
+          areaM2: 524.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.0m
+          centroid:
+          - -79.8478841
+          - 38.9243459
+        - gers: 540a1754-ae1d-4355-ac70-d98330fcec7a
+          version: 1
+          score: 25.0
+          distM: 213.4
+          areaM2: 200.2
+          height: null
+          name: Riverside School
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 1.00 'Riverside School'
+          centroid:
+          - -79.8478841
+          - 38.9224457
+        - gers: ea8541e9-5b6c-4c4b-9d6e-4db01864627d
+          version: 1
+          score: 19.1
+          distM: 20.9
+          areaM2: 134.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -79.8476496
+          - 38.9241699
+        - gers: de83767b-7d20-4660-ba30-e2dd80116fb2
+          version: 2
+          score: 18.8
+          distM: 21.2
+          areaM2: 218.6
+          height: 4.203864097595215
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.2m
+          centroid:
+          - -79.8473562
+          - 38.9244896
+      review: null
+  unmatched-100002855:
+    gersId: null
+    nrhpRefs:
+    - '100002855'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100002855'
+      name: New Deal Resources in Kumbrabow State Forest Historic District
+      city: Huttonsville
+      county: Randolph
+      address: 219/16, Kumbrabow Rd.
+      lon: -80.09343447398844
+      lat: 38.64217701811742
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100002855'
+        name: New Deal Resources in Kumbrabow State Forest Historic District
+        resourceType: district
+        address: 219/16, Kumbrabow Rd.
+        city: Huttonsville
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2019-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 8
+        point:
+        - -80.09343447398844
+        - 38.64217701811742
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002855.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002855.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002855
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-100006396:
+    gersId: null
+    nrhpRefs:
+    - '100006396'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100006396'
+      name: Graham-Davis Historic District (Additional Documentation)
+      city: Elkins
+      county: Randolph
+      address: Generally bounded by Randolph and South Randolph Aves., 11th St., Granny's Ln., and the Tygart Valley R.
+      lon: -79.84356149477236
+      lat: 38.920295320612176
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100006396'
+        name: Graham-Davis Historic District (Additional Documentation)
+        resourceType: district
+        address: Generally bounded by Randolph and South Randolph Aves., 11th St., Granny's Ln., and the Tygart Valley R.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2021-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 231
+        point:
+        - -79.84356149477236
+        - 38.920295320612176
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100006396.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100006396.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100006396
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 4e63bbd5-48c8-48b5-bea7-707ddb62911f
+          version: 1
+          score: 63.7
+          distM: 6.3
+          areaM2: 169.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 6.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8434455
+          - 38.9202087
+        - gers: e25a15a9-6022-402f-884e-bee315cbc2eb
+          version: 1
+          score: 61.5
+          distM: 8.5
+          areaM2: 129.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8435563
+          - 38.9201419
+        - gers: 57fcd569-3595-45c7-b356-05c57b79f9bc
+          version: 1
+          score: 54.3
+          distM: 15.7
+          areaM2: 174.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.7m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8437177
+          - 38.9204337
+        - gers: f9fbf77c-6969-487f-ab1f-4994c26c4849
+          version: 1
+          score: 50.5
+          distM: 19.5
+          areaM2: 164.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8436433
+          - 38.9200651
+        - gers: 1a944c3c-efb7-4577-9c4b-0fe23f710897
+          version: 1
+          score: 38.2
+          distM: 31.8
+          areaM2: 191.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8438277
+          - 38.9205372
+      review: null
+  unmatched-100009540:
+    gersId: null
+    nrhpRefs:
+    - '100009540'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100009540'
+      name: Davis & Elkins College Historic District
+      city: Elkins
+      county: Randolph
+      address: Portions of Campus Drive, Harpertown Road, Graceland Drive, Allen Street & Residential Drive, and College Drive
+      lon: -79.84643788166662
+      lat: 38.93002649000004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100009540'
+        name: Davis & Elkins College Historic District
+        resourceType: district
+        address: Portions of Campus Drive, Harpertown Road, Graceland Drive, Allen Street & Residential Drive, and College
+          Drive
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2023-11-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 19
+        point:
+        - -79.84643788166662
+        - 38.93002649000004
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009540.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009540.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009540
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: b2c46798-cd93-4987-b763-6a9d4e358304
+          version: 2
+          score: 30.0
+          distM: 159.9
+          areaM2: 2150.1
+          height: 6.101913928985596
+          name: Memorial Gymnasium/Martin Field House/Seybolt Golf Academy
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.844764
+          - 38.9295943
+        - gers: 4756e94d-7697-4ece-acb4-f07a2b27ad01
+          version: 2
+          score: 30.0
+          distM: 195.4
+          areaM2: 125.4
+          height: 5.605593204498291
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8474959
+          - 38.9285257
+        - gers: 0bb7b5da-b978-4a9c-9821-434625d1b6ac
+          version: 2
+          score: 30.0
+          distM: 184.7
+          areaM2: 360.1
+          height: 4.086584568023682
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8476299
+          - 38.9286926
+        - gers: 9f208377-4bb3-4151-9c55-a5ea26b8b0f3
+          version: 2
+          score: 30.0
+          distM: 157.2
+          areaM2: 342.2
+          height: 4.789544105529785
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8476511
+          - 38.9290909
+        - gers: e43913cf-61ae-443c-b733-f8c5c8e12f8a
+          version: 1
+          score: 30.0
+          distM: 109.8
+          areaM2: 69.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8471051
+          - 38.9292108
+      review: null
+  unmatched-100010186:
+    gersId: null
+    nrhpRefs:
+    - '100010186'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100010186'
+      name: Maplewood Cemetery
+      city: Elkins
+      county: Randolph
+      address: 301 Mapleview Drive
+      lon: -79.84991121127871
+      lat: 38.941014208720155
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100010186'
+        name: Maplewood Cemetery
+        resourceType: site
+        address: 301 Mapleview Drive
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2024-04-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 5
+        point:
+        - -79.84991121127871
+        - 38.941014208720155
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010186.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010186.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010186
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  8221bdf7-36de-4e90-967a-9b4a54d04280:
+    gersId: 8221bdf7-36de-4e90-967a-9b4a54d04280
+    nrhpRefs:
+    - '100012515'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 8221bdf7-36de-4e90-967a-9b4a54d04280
+      version: 4
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100012515'
+      name: See Mail Pouch Barn
+      city: Mingo
+      county: Randolph
+      address: 21129 Seneca Trail
+      lon: -80.01666699999998
+      lat: 38.597500000000025
+      gers: 8221bdf7-36de-4e90-967a-9b4a54d04280
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100012515'
+        name: See Mail Pouch Barn
+        resourceType: building
+        address: 21129 Seneca Trail
+        city: Mingo
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2026-01-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -80.01666699999998
+        - 38.597500000000025
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100012515.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100012515.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100012515
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 8221bdf7-36de-4e90-967a-9b4a54d04280
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 134.6
+          height: 4.585375785827637
+          name: null
+          sources: &id013
+          - Microsoft ML Buildings
+          evidence: &id014
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id015
+          - -80.0165966
+          - 38.5975185
+        topCandidates:
+        - gers: 8221bdf7-36de-4e90-967a-9b4a54d04280
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 134.6
+          height: 4.585375785827637
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: cb59d017-8255-4622-99fc-9e30744e8251
+          version: 4
+          score: 0.0
+          distM: 520.9
+          areaM2: 97.7
+          height: 2.2169342041015625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0194307
+          - 38.5935982
+        - gers: 4f47be72-4d4d-4d81-abad-ffd823da9c37
+          version: 4
+          score: 0.0
+          distM: 435.2
+          areaM2: 158.9
+          height: 3.680966854095459
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0177182
+          - 38.5936422
+        - gers: ba4dce41-32c5-4ec4-931d-0cb3bc3ebba7
+          version: 4
+          score: 0.0
+          distM: 493.1
+          areaM2: 233.6
+          height: 4.68087100982666
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0191738
+          - 38.5936758
+        - gers: 8c049dcb-fa1b-46e9-a7bf-8eaa9550a7fb
+          version: 4
+          score: 0.0
+          distM: 434.3
+          areaM2: 131.4
+          height: 5.084738731384277
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0181534
+          - 38.5937988
+      review: null
+  696b8fa0-4a4d-46db-8d73-c0cbd7afba88:
+    gersId: 696b8fa0-4a4d-46db-8d73-c0cbd7afba88
+    nrhpRefs:
+    - '14001062'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 696b8fa0-4a4d-46db-8d73-c0cbd7afba88
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14001062'
+      name: 'Randolf County Jail #2'
+      city: Beverly
+      county: Randolph
+      address: Roughly bounded by Dodson Run, Files Cr., Tygart Valley R. & Lewis St.
+      lon: -79.87486404499998
+      lat: 38.84015973100003
+      gers: 696b8fa0-4a4d-46db-8d73-c0cbd7afba88
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14001062'
+        name: 'Randolf County Jail #2'
+        resourceType: building
+        address: Roughly bounded by Dodson Run, Files Cr., Tygart Valley R. & Lewis St.
+        city: Beverly
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 2014-12-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 101
+        point:
+        - -79.87486404499998
+        - 38.84015973100003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14001062.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14001062.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14001062
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 696b8fa0-4a4d-46db-8d73-c0cbd7afba88
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 140.6
+          height: null
+          name: null
+          sources: &id016
+          - OpenStreetMap
+          evidence: &id017
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id018
+          - -79.8748159
+          - 38.8401235
+        topCandidates:
+        - gers: 696b8fa0-4a4d-46db-8d73-c0cbd7afba88
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 140.6
+          height: null
+          name: null
+          sources: *id016
+          evidence: *id017
+          centroid: *id018
+        - gers: 493c0e46-d135-4b68-9628-a7532b281ec5
+          version: 1
+          score: 24.2
+          distM: 15.8
+          areaM2: 154.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 15.8m
+          centroid:
+          - -79.8746968
+          - 38.8403085
+        - gers: 8c15c82b-72d6-411f-8652-838489fe5e97
+          version: 1
+          score: 13.5
+          distM: 26.5
+          areaM2: 70.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8751433
+          - 38.8400279
+        - gers: 0a33de5d-74f0-4536-a75f-ecb7e6267b42
+          version: 2
+          score: 9.0
+          distM: 31.0
+          areaM2: 242.9
+          height: 5.872490406036377
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8750509
+          - 38.8404732
+        - gers: 73ab0c69-3706-4511-a22e-06d11ab1d88a
+          version: 2
+          score: 0.0
+          distM: 518.9
+          areaM2: 76.7
+          height: 2.1839652061462402
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8722822
+          - 38.8361667
+      review: null
+  acb5a057-513c-49da-8150-21a8f7d25eae:
+    gersId: acb5a057-513c-49da-8150-21a8f7d25eae
+    nrhpRefs:
+    - '70000666'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: acb5a057-513c-49da-8150-21a8f7d25eae
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '70000666'
+      name: Graceland
+      city: Elkins
+      county: Randolph
+      address: Davis and Elkins College campus
+      lon: -79.84881824189559
+      lat: 38.93059378734915
+      gers: acb5a057-513c-49da-8150-21a8f7d25eae
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '70000666'
+        name: Graceland
+        resourceType: building
+        address: Davis and Elkins College campus
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1970-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -79.84881824189559
+        - 38.93059378734915
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/70000666.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/70000666.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/70000666
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: acb5a057-513c-49da-8150-21a8f7d25eae
+          version: 1
+          score: 140.2
+          distM: 0.0
+          areaM2: 808.8
+          height: null
+          name: Graceland Inn
+          sources: &id019
+          - OpenStreetMap
+          evidence: &id020
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 0.99 of footprint
+          - name-sim 0.82 'Graceland Inn'
+          centroid: &id021
+          - -79.8487896
+          - 38.9306373
+        topCandidates:
+        - gers: acb5a057-513c-49da-8150-21a8f7d25eae
+          version: 1
+          score: 140.2
+          distM: 0.0
+          areaM2: 808.8
+          height: null
+          name: Graceland Inn
+          sources: *id019
+          evidence: *id020
+          centroid: *id021
+        - gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+          version: 2
+          score: 15.0
+          distM: 342.6
+          areaM2: 919.6
+          height: 4.929224967956543
+          name: Davis Memorial Presbyterian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -79.8476009
+          - 38.9275555
+        - gers: 39e199b7-ca85-4129-adec-e228e438dcfc
+          version: 4
+          score: 5.5
+          distM: 34.5
+          areaM2: 12.9
+          height: 2.092827081680298
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8486211
+          - 38.930863
+        - gers: d21527e9-27ac-4d73-9641-0ae0e01b14d9
+          version: 2
+          score: 0.0
+          distM: 449.5
+          areaM2: 143.9
+          height: 5.021310329437256
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8478847
+          - 38.9265735
+        - gers: 69bc9cf7-6e99-4279-a96f-5a1d7e645b2b
+          version: 2
+          score: 0.0
+          distM: 484.8
+          areaM2: 1439.2
+          height: 5.653271675109863
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8466614
+          - 38.9265699
+      review: null
+  ab47ae7c-6fe8-4e7c-9f14-d5429b8ee30e:
+    gersId: ab47ae7c-6fe8-4e7c-9f14-d5429b8ee30e
+    nrhpRefs:
+    - '75001897'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: ab47ae7c-6fe8-4e7c-9f14-d5429b8ee30e
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001897'
+      name: Blackman-Bosworth Store
+      city: Beverly
+      county: Randolph
+      address: Main and Court Sts.
+      lon: -79.87533491099998
+      lat: 38.84105875500006
+      gers: ab47ae7c-6fe8-4e7c-9f14-d5429b8ee30e
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001897'
+        name: Blackman-Bosworth Store
+        resourceType: building
+        address: Main and Court Sts.
+        city: Beverly
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1975-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.87533491099998
+        - 38.84105875500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001897.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001897.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001897
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: ab47ae7c-6fe8-4e7c-9f14-d5429b8ee30e
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 258.9
+          height: null
+          name: null
+          sources: &id022
+          - OpenStreetMap
+          evidence: &id023
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id024
+          - -79.8754447
+          - 38.8411254
+        topCandidates:
+        - gers: ab47ae7c-6fe8-4e7c-9f14-d5429b8ee30e
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 258.9
+          height: null
+          name: null
+          sources: *id022
+          evidence: *id023
+          centroid: *id024
+        - gers: 8a08d8cf-afcd-4bc6-94e6-a831102fc6c1
+          version: 2
+          score: 55.0
+          distM: 10.0
+          areaM2: 238.1
+          height: 5.361264228820801
+          name: Blackman-Bosworth Store
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.0m
+          - name-sim 1.00 'Blackman-Bosworth Store'
+          centroid:
+          - -79.8755017
+          - 38.840949
+        - gers: 682fb627-7807-403c-a661-d57be3e4c878
+          version: 1
+          score: 31.4
+          distM: 8.6
+          areaM2: 276.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 8.6m
+          centroid:
+          - -79.8754082
+          - 38.8412187
+        - gers: 4d51183b-9bf5-4c11-af4c-35a05f71aee5
+          version: 1
+          score: 11.9
+          distM: 28.1
+          areaM2: 161.2
+          height: 4.625
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8749834
+          - 38.8409906
+        - gers: 530c56eb-3f32-41ed-a00e-21d3d0822afc
+          version: 1
+          score: 10.8
+          distM: 29.2
+          areaM2: 181.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8748842
+          - 38.8410499
+      review: null
+  unmatched-75001898:
+    gersId: null
+    nrhpRefs:
+    - '75001898'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 11.7m score 28.3'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '75001898'
+      name: Hutton, E. E., House
+      city: Huttonsville
+      county: Randolph
+      address: Jct. of U.S. 219 and 250 and, Union St.
+      lon: -79.97898029099997
+      lat: 38.71566986100004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '75001898'
+        name: Hutton, E. E., House
+        resourceType: building
+        address: Jct. of U.S. 219 and 250 and, Union St.
+        city: Huttonsville
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1975-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -79.97898029099997
+        - 38.71566986100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001898.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001898.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001898
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 90588695-0715-40fd-94ec-ea9e4a48e219
+          version: 1
+          score: 28.3
+          distM: 11.7
+          areaM2: 118.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 11.7m
+          centroid:
+          - -79.9788586
+          - 38.715589
+        - gers: 70fd6530-82c2-4a98-bee6-30a5ae55ae7c
+          version: 2
+          score: 18.8
+          distM: 40.6
+          areaM2: 281.2
+          height: 8.034527778625488
+          name: E. E. Hutton House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.75 'E. E. Hutton House'
+          centroid:
+          - -79.9792083
+          - 38.7152939
+        - gers: d8a2de50-d768-4031-ab44-39e1041ab96d
+          version: 4
+          score: 0.0
+          distM: 464.3
+          areaM2: 129.8
+          height: 2.1925156116485596
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9773518
+          - 38.7116773
+        - gers: 3d67cfec-ff54-4f4d-b885-db30791f415c
+          version: 2
+          score: 0.0
+          distM: 444.9
+          areaM2: 195.1
+          height: 4.321926116943359
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9778738
+          - 38.7117133
+        - gers: 85975361-6832-42f7-8702-a9a7b6861b0b
+          version: 4
+          score: 0.0
+          distM: 472.4
+          areaM2: 73.0
+          height: 1.6902655363082886
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9770005
+          - 38.7117801
+      review: null
+  unmatched-78002810:
+    gersId: null
+    nrhpRefs:
+    - '78002810'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '78002810'
+      name: Helvetia
+      city: Helvetia
+      county: Randolph
+      address: SR 45 and SR 46
+      lon: -80.20375029356634
+      lat: 38.707248556981995
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '78002810'
+        name: Helvetia
+        resourceType: district
+        address: SR 45 and SR 46
+        city: Helvetia
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1978-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 26
+        point:
+        - -80.20375029356634
+        - 38.707248556981995
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/78002810.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/78002810.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/78002810
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  1b1fde5c-b01a-439c-8698-349b670e9b71:
+    gersId: 1b1fde5c-b01a-439c-8698-349b670e9b71
+    nrhpRefs:
+    - '79002599'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 1b1fde5c-b01a-439c-8698-349b670e9b71
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79002599'
+      name: Albert and Liberal Arts Halls
+      city: Elkins
+      county: Randolph
+      address: Davis and Elkins College campus
+      lon: -79.84532564299997
+      lat: 38.92979640800007
+      gers: 1b1fde5c-b01a-439c-8698-349b670e9b71
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79002599'
+        name: Albert and Liberal Arts Halls
+        resourceType: building
+        address: Davis and Elkins College campus
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1979-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -79.84532564299997
+        - 38.92979640800007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002599.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002599.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002599
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 1b1fde5c-b01a-439c-8698-349b670e9b71
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 903.5
+          height: null
+          name: Charles E. Albert Hall
+          sources: &id025
+          - OpenStreetMap
+          evidence: &id026
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id027
+          - -79.8454525
+          - 38.9299052
+        topCandidates:
+        - gers: 1b1fde5c-b01a-439c-8698-349b670e9b71
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 903.5
+          height: null
+          name: Charles E. Albert Hall
+          sources: *id025
+          evidence: *id026
+          centroid: *id027
+        - gers: 2e926a13-a69c-432d-b756-9843bf0ea2cf
+          version: 1
+          score: 18.5
+          distM: 73.5
+          areaM2: 767.4
+          height: null
+          name: Liberal Arts Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.74 'Liberal Arts Hall'
+          centroid:
+          - -79.8459115
+          - 38.9304337
+        - gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+          version: 2
+          score: 15.0
+          distM: 334.5
+          areaM2: 919.6
+          height: 4.929224967956543
+          name: Davis Memorial Presbyterian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -79.8476009
+          - 38.9275555
+        - gers: bfedbece-249c-4904-96aa-107a90a04667
+          version: 2
+          score: 7.2
+          distM: 32.8
+          areaM2: 581.0
+          height: 4.471972942352295
+          name: Boiler House Theatre
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8449521
+          - 38.9300624
+        - gers: b2c46798-cd93-4987-b763-6a9d4e358304
+          version: 2
+          score: 4.6
+          distM: 35.4
+          areaM2: 2150.1
+          height: 6.101913928985596
+          name: Memorial Gymnasium/Martin Field House/Seybolt Golf Academy
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.844764
+          - 38.9295943
+      review: null
+  f77e243a-06c6-4358-a6ef-ca4848930ce0:
+    gersId: f77e243a-06c6-4358-a6ef-ca4848930ce0
+    nrhpRefs:
+    - '79002600'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: f77e243a-06c6-4358-a6ef-ca4848930ce0
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79002600'
+      name: Pinecrest
+      city: Elkins
+      county: Randolph
+      address: Kerens Hill
+      lon: -79.85291409899997
+      lat: 38.931402981000076
+      gers: f77e243a-06c6-4358-a6ef-ca4848930ce0
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79002600'
+        name: Pinecrest
+        resourceType: building
+        address: Kerens Hill
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1979-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.85291409899997
+        - 38.931402981000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002600.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002600.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002600
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: f77e243a-06c6-4358-a6ef-ca4848930ce0
+          version: 2
+          score: 58.9
+          distM: 6.1
+          areaM2: 904.4
+          height: 7.239415168762207
+          name: Pinecrest
+          sources: &id028
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id029
+          - dist 6.1m
+          - name-sim 1.00 'Pinecrest'
+          centroid: &id030
+          - -79.8531323
+          - 38.9315516
+        topCandidates:
+        - gers: f77e243a-06c6-4358-a6ef-ca4848930ce0
+          version: 2
+          score: 58.9
+          distM: 6.1
+          areaM2: 904.4
+          height: 7.239415168762207
+          name: Pinecrest
+          sources: *id028
+          evidence: *id029
+          centroid: *id030
+        - gers: 19d8db10-941c-475f-af6b-4192c5767046
+          version: 2
+          score: 0.0
+          distM: 487.9
+          areaM2: 1502.9
+          height: 4.9096832275390625
+          name: TygartValley Medical Specialties
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8552271
+          - 38.9272716
+        - gers: 6fe4d1f6-f8fe-4ab2-974b-a00782792dd7
+          version: 4
+          score: 0.0
+          distM: 591.9
+          areaM2: 25.4
+          height: 3.8863158226013184
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8565516
+          - 38.9274217
+        - gers: 884744a0-73e8-49b5-b149-229809cf8424
+          version: 4
+          score: 0.0
+          distM: 595.5
+          areaM2: 23.5
+          height: 3.093181848526001
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8566225
+          - 38.9274424
+        - gers: 640c3e3a-424b-4b70-8410-f5de9d8bcd11
+          version: 1
+          score: 0.0
+          distM: 567.9
+          areaM2: 52.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.856299
+          - 38.9274761
+      review: null
+  unmatched-80004040:
+    gersId: null
+    nrhpRefs:
+    - '80004040'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004040'
+      name: Beverly Historic District
+      city: Beverly
+      county: Randolph
+      address: WV 92 and U.S. 219 and 250
+      lon: -79.87504033099998
+      lat: 38.840518158000066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80004040'
+        name: Beverly Historic District
+        resourceType: district
+        address: WV 92 and U.S. 219 and 250
+        city: Beverly
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1980-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 51
+        point:
+        - -79.87504033099998
+        - 38.840518158000066
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004040.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004040.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004040
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 0a33de5d-74f0-4536-a75f-ecb7e6267b42
+          version: 2
+          score: 120.0
+          distM: 0.0
+          areaM2: 242.9
+          height: 5.872490406036377
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8750509
+          - 38.8404732
+        - gers: 07fc4fe5-1b6b-470a-8164-470126c7bbaf
+          version: 2
+          score: 63.1
+          distM: 6.9
+          areaM2: 379.8
+          height: 6.740508079528809
+          name: Beverly Heritage Library Branch
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8752339
+          - 38.8405207
+        - gers: 630cc22c-67b9-4ffd-987e-c662427a2aee
+          version: 1
+          score: 52.8
+          distM: 17.2
+          areaM2: 160.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8749082
+          - 38.840699
+        - gers: c38567bf-42f9-4b85-a9ab-9e21d5f801b7
+          version: 1
+          score: 48.5
+          distM: 21.5
+          areaM2: 158.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.5m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8747801
+          - 38.8406491
+        - gers: 42faeb52-d616-443d-a01f-4cc61fa22ed0
+          version: 2
+          score: 44.4
+          distM: 283.5
+          areaM2: 384.6
+          height: 4.182892799377441
+          name: Beverly Presbyterian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.58 'Beverly Presbyterian Church'
+          centroid:
+          - -79.8742117
+          - 38.8430945
+      review: null
+  fece3220-ea8c-4817-86da-02bf61f82ae2:
+    gersId: fece3220-ea8c-4817-86da-02bf61f82ae2
+    nrhpRefs:
+    - '80004041'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: fece3220-ea8c-4817-86da-02bf61f82ae2
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004041'
+      name: Randolph County Courthouse and Jail
+      city: Elkins
+      county: Randolph
+      address: Randolph Ave. and High St.
+      lon: -79.84278370299995
+      lat: 38.92292286600008
+      gers: fece3220-ea8c-4817-86da-02bf61f82ae2
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80004041'
+        name: Randolph County Courthouse and Jail
+        resourceType: building
+        address: Randolph Ave. and High St.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1980-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -79.84278370299995
+        - 38.92292286600008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004041.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004041.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004041
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: fece3220-ea8c-4817-86da-02bf61f82ae2
+          version: 2
+          score: 126.3
+          distM: 0.0
+          areaM2: 683.9
+          height: 7.8897929191589355
+          name: Randolph County Courthouse
+          sources: &id031
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id032
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 0.85 'Randolph County Courthouse'
+          - house-number in building name
+          centroid: &id033
+          - -79.8429122
+          - 38.9230127
+        topCandidates:
+        - gers: fece3220-ea8c-4817-86da-02bf61f82ae2
+          version: 2
+          score: 126.3
+          distM: 0.0
+          areaM2: 683.9
+          height: 7.8897929191589355
+          name: Randolph County Courthouse
+          sources: *id031
+          evidence: *id032
+          centroid: *id033
+        - gers: 931ec4b7-d855-4392-ab12-d74c871ecbfc
+          version: 2
+          score: 5.5
+          distM: 34.5
+          areaM2: 319.6
+          height: 5.606480121612549
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8425208
+          - 38.923219
+        - gers: 7adf0384-c6c6-4916-879a-805b1b96d9cc
+          version: 2
+          score: 1.2
+          distM: 38.8
+          areaM2: 220.4
+          height: 5.527835369110107
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8423116
+          - 38.9228633
+        - gers: 72a90633-c083-408d-a6f1-bf412144fc33
+          version: 2
+          score: 0.0
+          distM: 450.9
+          areaM2: 3417.7
+          height: 5.358689308166504
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8437733
+          - 38.9186767
+        - gers: 433ee426-581b-4899-9896-858a91a19219
+          version: 1
+          score: 0.0
+          distM: 567.0
+          areaM2: 175.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8461283
+          - 38.9189187
+      review: null
+  d4b2a70d-7c40-4a57-9319-8b8476ac3e3c:
+    gersId: d4b2a70d-7c40-4a57-9319-8b8476ac3e3c
+    nrhpRefs:
+    - '82004329'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: d4b2a70d-7c40-4a57-9319-8b8476ac3e3c
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '82004329'
+      name: Elkins, Senator Stephen Benton, House
+      city: Elkins
+      county: Randolph
+      address: Davis and Elkins College Campus
+      lon: -79.84718889199851
+      lat: 38.93100932946641
+      gers: d4b2a70d-7c40-4a57-9319-8b8476ac3e3c
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '82004329'
+        name: Elkins, Senator Stephen Benton, House
+        resourceType: building
+        address: Davis and Elkins College Campus
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1982-09-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 1
+        point:
+        - -79.84718889199851
+        - 38.93100932946641
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82004329.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82004329.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82004329
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: d4b2a70d-7c40-4a57-9319-8b8476ac3e3c
+          version: 2
+          score: 138.9
+          distM: 0.0
+          areaM2: 1052.2
+          height: 5.566382884979248
+          name: Senator Stephen Benton Elkins House
+          sources: &id034
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id035
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 0.96 of footprint
+          - name-sim 0.80 'Senator Stephen Benton Elkins House'
+          centroid: &id036
+          - -79.8471707
+          - 38.9309616
+        topCandidates:
+        - gers: d4b2a70d-7c40-4a57-9319-8b8476ac3e3c
+          version: 2
+          score: 138.9
+          distM: 0.0
+          areaM2: 1052.2
+          height: 5.566382884979248
+          name: Senator Stephen Benton Elkins House
+          sources: *id034
+          evidence: *id035
+          centroid: *id036
+        - gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+          version: 2
+          score: 15.0
+          distM: 361.7
+          areaM2: 919.6
+          height: 4.929224967956543
+          name: Davis Memorial Presbyterian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -79.8476009
+          - 38.9275555
+        - gers: def2b454-77fb-44a8-b3aa-5f174fe25707
+          version: 2
+          score: 0.0
+          distM: 623.0
+          areaM2: 1626.2
+          height: 2.161764621734619
+          name: Holiday Inn Express Inn and Suites
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8514498
+          - 38.926881
+        - gers: 7edfe08e-a540-407d-b595-6a6151a2f4dc
+          version: 3
+          score: 0.0
+          distM: 485.3
+          areaM2: 325.1
+          height: 4.0943169593811035
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8491455
+          - 38.9269551
+        - gers: 230674cf-2b08-4924-83c1-7c5937276dda
+          version: 4
+          score: 0.0
+          distM: 616.5
+          areaM2: 105.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8511776
+          - 38.9270034
+      review: null
+  unmatched-83003252:
+    gersId: null
+    nrhpRefs:
+    - '83003252'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 460.7m score 0.0'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83003252'
+      name: Taylor--Condry House
+      city: Elkins
+      county: Randolph
+      address: 1700 Taylor Av.
+      lon: -79.85132307799995
+      lat: 38.908409101000075
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83003252'
+        name: Taylor--Condry House
+        resourceType: building
+        address: 1700 Taylor Av.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1983-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.85132307799995
+        - 38.908409101000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83003252.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83003252.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83003252
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: fc09b733-2e3f-455a-9c90-faa1c3f62066
+          version: 2
+          score: 0.0
+          distM: 460.7
+          areaM2: 246.9
+          height: 5.148642539978027
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.849613
+          - 38.9044762
+        - gers: 8cb0bf6a-d4fc-4424-8d21-904b5fbefe6f
+          version: 4
+          score: 0.0
+          distM: 131.1
+          areaM2: 104.1
+          height: 3.527806282043457
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.851892
+          - 38.9073033
+        - gers: f8b2072f-5bf7-4853-a8e1-e317627afbcb
+          version: 4
+          score: 0.0
+          distM: 432.1
+          areaM2: 100.7
+          height: 3.448110580444336
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8473973
+          - 38.9076694
+        - gers: 59fe7d50-6e2f-49b3-a910-d6b9dbcdf02b
+          version: 4
+          score: 0.0
+          distM: 397.5
+          areaM2: 80.0
+          height: 2.4979891777038574
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8477079
+          - 38.9077201
+        - gers: b0a05c7a-ec39-46a1-8f2e-686aa9108f80
+          version: 4
+          score: 0.0
+          distM: 419.8
+          areaM2: 176.2
+          height: 4.639100074768066
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8474322
+          - 38.9080115
+      review: null
+  89fe8aa5-ca8a-44a9-a504-67a00731e54c:
+    gersId: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+    nrhpRefs:
+    - '84003664'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84003664'
+      name: Davis Memorial Presbyterian Church
+      city: Elkins
+      county: Randolph
+      address: 450 Randolph Ave.
+      lon: -79.84732444899998
+      lat: 38.92747325200003
+      gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84003664'
+        name: Davis Memorial Presbyterian Church
+        resourceType: building
+        address: 450 Randolph Ave.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1984-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.84732444899998
+        - 38.92747325200003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84003664.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84003664.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84003664
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+          version: 2
+          score: 56.2
+          distM: 8.8
+          areaM2: 919.6
+          height: 4.929224967956543
+          name: Davis Memorial Presbyterian Church
+          sources: &id037
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id038
+          - dist 8.8m
+          - name-sim 1.00 'Davis Memorial Presbyterian Church'
+          centroid: &id039
+          - -79.8476009
+          - 38.9275555
+        topCandidates:
+        - gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+          version: 2
+          score: 56.2
+          distM: 8.8
+          areaM2: 919.6
+          height: 4.929224967956543
+          name: Davis Memorial Presbyterian Church
+          sources: *id037
+          evidence: *id038
+          centroid: *id039
+        - gers: 6af593cd-041d-42e6-b718-65777a7dba80
+          version: 4
+          score: 38.0
+          distM: 2.0
+          areaM2: 35.0
+          height: 1.1697248220443726
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 2.0m
+          centroid:
+          - -79.8473167
+          - 38.9274234
+        - gers: 61f833a6-d2ba-4089-8f55-6d9971727aa0
+          version: 1
+          score: 27.9
+          distM: 12.1
+          areaM2: 216.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.1m
+          centroid:
+          - -79.8474776
+          - 38.9273315
+        - gers: 3dfa4f44-4273-4546-80bd-b39c322ea6ff
+          version: 1
+          score: 17.5
+          distM: 22.5
+          areaM2: 169.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 22.5m
+          centroid:
+          - -79.8474356
+          - 38.9272061
+        - gers: 8fbeb529-e949-43a0-95e9-3f7006e71ae3
+          version: 2
+          score: 0.0
+          distM: 627.3
+          areaM2: 1324.1
+          height: 4.224066734313965
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8432064
+          - 38.9232615
+      review: null
+  unmatched-86000797:
+    gersId: null
+    nrhpRefs:
+    - '86000797'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 48.9m score 24.4'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86000797'
+      name: Tygarts Valley Church
+      city: Huttonsville
+      county: Randolph
+      address: US 219
+      lon: -79.97791958599998
+      lat: 38.71746289200007
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86000797'
+        name: Tygarts Valley Church
+        resourceType: building
+        address: US 219
+        city: Huttonsville
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1986-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.97791958599998
+        - 38.71746289200007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000797.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000797.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000797
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: f6c8aea1-6c06-4f17-8c0c-88c603b2f532
+          version: 1
+          score: 24.4
+          distM: 48.9
+          areaM2: 298.9
+          height: null
+          name: Tygart Valley Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.98 'Tygart Valley Church'
+          centroid:
+          - -79.9774011
+          - 38.7176955
+        - gers: 87124a5f-ea6f-4a18-b66f-180c21c5e5ba
+          version: 2
+          score: 0.0
+          distM: 439.6
+          areaM2: 243.5
+          height: 2.921731472015381
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9782743
+          - 38.713408
+        - gers: 703253da-ad31-4538-a5ee-5ce219b1bd8f
+          version: 1
+          score: 0.0
+          distM: 441.5
+          areaM2: 80.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.9777766
+          - 38.7134079
+        - gers: c1cc19d8-ec43-457b-8c33-ec60d2f3c3a7
+          version: 4
+          score: 0.0
+          distM: 439.0
+          areaM2: 31.9
+          height: 1.2999999523162842
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9775695
+          - 38.71347
+        - gers: 148e2727-47cc-4315-a168-72512b94dfca
+          version: 1
+          score: 0.0
+          distM: 438.4
+          areaM2: 39.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.977447
+          - 38.7134825
+      review: null
+  unmatched-87001173:
+    gersId: null
+    nrhpRefs:
+    - '87001173'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 423.4m score 0.0'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87001173'
+      name: Day--Vandevander Mill
+      city: Harmon
+      county: Randolph
+      address: WV 32
+      lon: -79.52166446599995
+      lat: 38.93263793600005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87001173'
+        name: Day--Vandevander Mill
+        resourceType: building
+        address: WV 32
+        city: Harmon
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.52166446599995
+        - 38.93263793600005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001173.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001173.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001173
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: eb1ff300-781a-4f3c-a7ce-08313219a1e1
+          version: 4
+          score: 0.0
+          distM: 423.4
+          areaM2: 102.9
+          height: 5.677235126495361
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.5241118
+          - 38.9295963
+        - gers: f312fd10-2abc-4343-8c0b-f19c1bed3fe1
+          version: 4
+          score: 0.0
+          distM: 258.9
+          areaM2: 514.9
+          height: 4.04453706741333
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.5233194
+          - 38.9306727
+        - gers: 5e455423-7ded-4bd6-bcc4-a8ab3753098a
+          version: 2
+          score: 0.0
+          distM: 71.6
+          areaM2: 125.0
+          height: 2.9876182079315186
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.5219757
+          - 38.9320059
+        - gers: 133c2444-9975-45f9-924d-c17ed552d6f5
+          version: 2
+          score: 0.0
+          distM: 63.8
+          areaM2: 259.3
+          height: 3.5723063945770264
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.522122
+          - 38.9321773
+        - gers: 73ab4ce1-de83-48ba-b826-9f50f47897d6
+          version: 2
+          score: 0.0
+          distM: 63.0
+          areaM2: 137.2
+          height: 5.147934913635254
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.5210885
+          - 38.932963
+      review: null
+  5bb36b65-5852-4e84-b648-6baddfd6aae0:
+    gersId: 5bb36b65-5852-4e84-b648-6baddfd6aae0
+    nrhpRefs:
+    - '88000671'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 5bb36b65-5852-4e84-b648-6baddfd6aae0
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '88000671'
+      name: See--Ward House
+      city: Mill Creek
+      county: Randolph
+      address: US 219/250
+      lon: -79.97251568599995
+      lat: 38.72534564400007
+      gers: 5bb36b65-5852-4e84-b648-6baddfd6aae0
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '88000671'
+        name: See--Ward House
+        resourceType: building
+        address: US 219/250
+        city: Mill Creek
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1988-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -79.97251568599995
+        - 38.72534564400007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/88000671.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/88000671.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/88000671
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 5bb36b65-5852-4e84-b648-6baddfd6aae0
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 502.8
+          height: 5.196196556091309
+          name: See-Ward House
+          sources: &id040
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id041
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'See-Ward House'
+          centroid: &id042
+          - -79.9725658
+          - 38.7253686
+        topCandidates:
+        - gers: 5bb36b65-5852-4e84-b648-6baddfd6aae0
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 502.8
+          height: 5.196196556091309
+          name: See-Ward House
+          sources: *id040
+          evidence: *id041
+          centroid: *id042
+        - gers: 143f143d-637a-47c6-b06e-71143fa62c49
+          version: 4
+          score: 4.8
+          distM: 35.2
+          areaM2: 376.3
+          height: 3.0771875381469727
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9721309
+          - 38.7256208
+        - gers: cf5a93e7-f512-4438-8ac6-82b5cfcbe3ad
+          version: 4
+          score: 0.0
+          distM: 371.8
+          areaM2: 172.8
+          height: 3.7347893714904785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9726895
+          - 38.7288008
+        - gers: 379887bc-0637-4481-b1b6-86d491426af9
+          version: 4
+          score: 0.0
+          distM: 389.0
+          areaM2: 166.5
+          height: 2.8174757957458496
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9723425
+          - 38.7289168
+        - gers: 3ace67b5-319d-4ae8-aa16-242785e74f90
+          version: 4
+          score: 0.0
+          distM: 411.7
+          areaM2: 85.7
+          height: 2.8955318927764893
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.9732145
+          - 38.729058
+      review: null
+  unmatched-89001784:
+    gersId: null
+    nrhpRefs:
+    - '89001784'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89001784'
+      name: Butcher Hill Historic District
+      city: Beverly
+      county: Randolph
+      address: E of Beverly
+      lon: -79.85030611699995
+      lat: 38.84261772200006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89001784'
+        name: Butcher Hill Historic District
+        resourceType: district
+        address: E of Beverly
+        city: Beverly
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1989-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.85030611699995
+        - 38.84261772200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89001784.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89001784.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89001784
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 23188946-1257-45d7-af39-fdad0bb960f2
+          version: 2
+          score: 0.0
+          distM: 397.8
+          areaM2: 256.2
+          height: 4.075649261474609
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8481236
+          - 38.8456242
+        - gers: fbd75c46-ed54-4740-9318-74a89bbf976d
+          version: 2
+          score: 0.0
+          distM: 374.4
+          areaM2: 342.1
+          height: 4.235526084899902
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8487493
+          - 38.8457371
+        - gers: e10c5c1e-9fa5-4438-931f-1bb75a76a05d
+          version: 1
+          score: 0.0
+          distM: 433.7
+          areaM2: 209.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.847947
+          - 38.8458886
+        - gers: a2337ebb-8ac7-457b-9ba0-95614bcc30ba
+          version: 1
+          score: 0.0
+          distM: 469.0
+          areaM2: 149.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8478842
+          - 38.8462126
+        - gers: bf218398-d2a2-446c-b7dd-c6cddc92253e
+          version: 1
+          score: 0.0
+          distM: 439.1
+          areaM2: 248.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -79.8486104
+          - 38.8463212
+      review: null
+  unmatched-90001447:
+    gersId: null
+    nrhpRefs:
+    - '90001447'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 18.7m score 21.3'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '90001447'
+      name: Middle Mountain Cabins
+      city: Wymer
+      county: Randolph
+      address: E side of Middle Mountain Rd. at Camp Five Run, Monongahela National Forest
+      lon: -79.73388730099998
+      lat: 38.688404923000064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '90001447'
+        name: Middle Mountain Cabins
+        resourceType: building
+        address: E side of Middle Mountain Rd. at Camp Five Run, Monongahela National Forest
+        city: Wymer
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1990-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -79.73388730099998
+        - 38.688404923000064
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/90001447.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/90001447.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/90001447
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 27a583eb-38dc-4141-8e5e-6f0f25222a39
+          version: 4
+          score: 21.3
+          distM: 18.7
+          areaM2: 81.5
+          height: 6.432826042175293
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.7m
+          centroid:
+          - -79.7338543
+          - 38.6886295
+      review: null
+  unmatched-92000899:
+    gersId: null
+    nrhpRefs:
+    - '92000899'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000899'
+      name: Rich Mountain Battlefield
+      city: Beverly
+      county: Randolph
+      address: 6 mi. W of Beverly on Rich Mountain Rd., Co. Rt. 37/8
+      lon: -79.94646102199012
+      lat: 38.869015416027736
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000899'
+        name: Rich Mountain Battlefield
+        resourceType: district
+        address: 6 mi. W of Beverly on Rich Mountain Rd., Co. Rt. 37/8
+        city: Beverly
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1992-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -79.94646102199012
+        - 38.869015416027736
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000899.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000899.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000899
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-94001287:
+    gersId: null
+    nrhpRefs:
+    - '94001287'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94001287'
+      name: West Virginia Children's Home
+      city: Elkins
+      county: Randolph
+      address: 230 Heavener Ave.
+      lon: -79.85798701465482
+      lat: 38.93419252293576
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94001287'
+        name: West Virginia Children's Home
+        resourceType: district
+        address: 230 Heavener Ave.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1994-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -79.85798701465482
+        - 38.93419252293576
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94001287.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94001287.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94001287
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 696ccf2c-465f-4e69-a52f-5a010677fe16
+          version: 2
+          score: 84.7
+          distM: 9.9
+          areaM2: 940.0
+          height: 6.615174293518066
+          name: West Virginia Childrens Home
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 9.9m
+          - polygon-overlap 1.00 of footprint
+          - name-sim 0.98 'West Virginia Childrens Home'
+          centroid:
+          - -79.8578812
+          - 38.9344695
+        - gers: c9b9930e-be7f-442e-8a30-c817ad1c2718
+          version: 2
+          score: 30.0
+          distM: 342.3
+          areaM2: 324.7
+          height: 4.255650520324707
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8576496
+          - 38.9309855
+        - gers: 6acefadf-af95-486e-b29d-f12cb62a4e80
+          version: 2
+          score: 30.0
+          distM: 145.7
+          areaM2: 116.3
+          height: 4.197244644165039
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8578925
+          - 38.9328178
+        - gers: cd4526c0-311f-4608-90e4-ed643ebdd050
+          version: 4
+          score: 30.0
+          distM: 117.3
+          areaM2: 76.1
+          height: 4.406073570251465
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8578889
+          - 38.9330912
+        - gers: 4dd9851e-1567-4f73-8110-1f63fbda0670
+          version: 4
+          score: 30.0
+          distM: 114.3
+          areaM2: 19.8
+          height: 2.2533693313598633
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.857887
+          - 38.9331475
+      review: null
+  unmatched-95001324:
+    gersId: null
+    nrhpRefs:
+    - '95001324'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '95001324'
+      name: Downtown Elkins Historic District
+      city: Elkins
+      county: Randolph
+      address: Roughly bounded by Railroad Ave., Fifth St., Randolph Ave., Henry Ave. and First St.
+      lon: -79.84912604973643
+      lat: 38.92504427371182
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95001324'
+        name: Downtown Elkins Historic District
+        resourceType: district
+        address: Roughly bounded by Railroad Ave., Fifth St., Randolph Ave., Henry Ave. and First St.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1995-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 65
+        point:
+        - -79.84912604973643
+        - 38.92504427371182
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95001324.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95001324.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95001324
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: ba1a6d63-2bab-4fc6-ad9d-bac24ffce6a7
+          version: 1
+          score: 120.0
+          distM: 0.0
+          areaM2: 131.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - point-in-footprint
+          - dist 0.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8491372
+          - 38.9249622
+        - gers: e9c9dfd8-c758-422a-baa1-944040434a4e
+          version: 1
+          score: 67.8
+          distM: 2.2
+          areaM2: 105.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 2.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8490876
+          - 38.9249608
+        - gers: d0eb6ab5-d5b4-4c29-8d5f-e39b2b12a729
+          version: 1
+          score: 66.1
+          distM: 3.9
+          areaM2: 177.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 3.9m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.849202
+          - 38.9249641
+        - gers: 0c12b681-aca4-4ce9-aa9f-81ac38115770
+          version: 1
+          score: 62.9
+          distM: 7.1
+          areaM2: 377.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 7.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8489868
+          - 38.9249583
+        - gers: a67096d0-7216-4036-b559-3675ea06a488
+          version: 1
+          score: 57.9
+          distM: 12.1
+          areaM2: 440.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 12.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8493317
+          - 38.924968
+      review: null
+  unmatched-96001129:
+    gersId: null
+    nrhpRefs:
+    - '96001129'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96001129'
+      name: Davis and Elkins Historic District
+      city: Elkins
+      county: Randolph
+      address: Davis and Elkins College Campus
+      lon: -79.84748890150709
+      lat: 38.93059255172195
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96001129'
+        name: Davis and Elkins Historic District
+        resourceType: district
+        address: Davis and Elkins College Campus
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1996-06-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 4
+        point:
+        - -79.84748890150709
+        - 38.93059255172195
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001129.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001129.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001129
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: d4b2a70d-7c40-4a57-9319-8b8476ac3e3c
+          version: 2
+          score: 40.9
+          distM: 29.1
+          areaM2: 1052.2
+          height: 5.566382884979248
+          name: Senator Stephen Benton Elkins House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.8471707
+          - 38.9309616
+        - gers: 353ffe85-5e3b-485c-baa6-fedeb2dad5ad
+          version: 4
+          score: 30.0
+          distM: 96.3
+          areaM2: 34.2
+          height: 7.339592933654785
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -79.846794
+          - 38.9311885
+        - gers: acb5a057-513c-49da-8150-21a8f7d25eae
+          version: 1
+          score: 29.7
+          distM: 113.3
+          areaM2: 808.8
+          height: null
+          name: Graceland Inn
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.99 of footprint
+          centroid:
+          - -79.8487896
+          - 38.9306373
+        - gers: d0d570b6-1ff7-461c-b0bc-b524ed62471c
+          version: 1
+          score: 29.2
+          distM: 322.0
+          areaM2: 88.0
+          height: null
+          name: The Gatehouse
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 0.97 of footprint
+          centroid:
+          - -79.8451204
+          - 38.9287889
+        - gers: 89fe8aa5-ca8a-44a9-a504-67a00731e54c
+          version: 2
+          score: 15.0
+          distM: 313.4
+          areaM2: 919.6
+          height: 4.929224967956543
+          name: Davis Memorial Presbyterian Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -79.8476009
+          - 38.9275555
+      review: null
+  6bff5a6a-2ee3-442c-a587-1262d5e9d03e:
+    gersId: 6bff5a6a-2ee3-442c-a587-1262d5e9d03e
+    nrhpRefs:
+    - '97001412'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 6bff5a6a-2ee3-442c-a587-1262d5e9d03e
+      version: 2
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '97001412'
+      name: Warfield--Dye Residence
+      city: Elkins
+      county: Randolph
+      address: 318 Bufalo St.
+      lon: -79.84488759299995
+      lat: 38.92835031000004
+      gers: 6bff5a6a-2ee3-442c-a587-1262d5e9d03e
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '97001412'
+        name: Warfield--Dye Residence
+        resourceType: building
+        address: 318 Bufalo St.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1997-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.84488759299995
+        - 38.92835031000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/97001412.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/97001412.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/97001412
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 6bff5a6a-2ee3-442c-a587-1262d5e9d03e
+          version: 2
+          score: 42.3
+          distM: 22.7
+          areaM2: 433.9
+          height: 5.291131496429443
+          name: Warfield-Dye Residence
+          sources: &id043
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id044
+          - dist 22.7m
+          - name-sim 1.00 'Warfield-Dye Residence'
+          centroid: &id045
+          - -79.8446936
+          - 38.9280881
+        topCandidates:
+        - gers: 6bff5a6a-2ee3-442c-a587-1262d5e9d03e
+          version: 2
+          score: 42.3
+          distM: 22.7
+          areaM2: 433.9
+          height: 5.291131496429443
+          name: Warfield-Dye Residence
+          sources: *id043
+          evidence: *id044
+          centroid: *id045
+        - gers: 808595c4-e01f-4da3-836f-1e35eb708e86
+          version: 4
+          score: 33.1
+          distM: 6.9
+          areaM2: 242.7
+          height: 5.3705830574035645
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 6.9m
+          centroid:
+          - -79.8448109
+          - 38.9284677
+        - gers: 885774cd-703e-4e9a-8229-5b837c8ebcbd
+          version: 1
+          score: 15.9
+          distM: 414.9
+          areaM2: 481.2
+          height: null
+          name: Gribble Residence Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.64 'Gribble Residence Hall'
+          centroid:
+          - -79.8460951
+          - 38.9320149
+        - gers: 669caf45-944b-487e-9137-4c405ca8d781
+          version: 1
+          score: 15.5
+          distM: 498.5
+          areaM2: 602.0
+          height: null
+          name: Darby Residence Hall
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.62 'Darby Residence Hall'
+          centroid:
+          - -79.8485463
+          - 38.9313428
+        - gers: 07a259f7-b537-4f7b-a937-c9a53cfcd8d2
+          version: 2
+          score: 13.2
+          distM: 26.8
+          areaM2: 74.8
+          height: 2.830888032913208
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8445906
+          - 38.9282982
+      review: null
+  af90809e-4093-4797-961c-5e1cffe440ea:
+    gersId: af90809e-4093-4797-961c-5e1cffe440ea
+    nrhpRefs:
+    - '98001478'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: af90809e-4093-4797-961c-5e1cffe440ea
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001478'
+      name: Baldwin--Chandlee Supply Company--Valley Supply Company
+      city: Elkins
+      county: Randolph
+      address: Jct. of 11th and Railroad Sts.
+      lon: -79.85370348199996
+      lat: 38.921768873000076
+      gers: af90809e-4093-4797-961c-5e1cffe440ea
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001478'
+        name: Baldwin--Chandlee Supply Company--Valley Supply Company
+        resourceType: building
+        address: Jct. of 11th and Railroad Sts.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.85370348199996
+        - 38.921768873000076
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001478.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001478.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001478
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: af90809e-4093-4797-961c-5e1cffe440ea
+          version: 1
+          score: 37.9
+          distM: 2.1
+          areaM2: 1424.2
+          height: null
+          name: null
+          sources: &id046
+          - OpenStreetMap
+          evidence: &id047
+          - dist 2.1m
+          centroid: &id048
+          - -79.853998
+          - 38.9219352
+        topCandidates:
+        - gers: af90809e-4093-4797-961c-5e1cffe440ea
+          version: 1
+          score: 37.9
+          distM: 2.1
+          areaM2: 1424.2
+          height: null
+          name: null
+          sources: *id046
+          evidence: *id047
+          centroid: *id048
+        - gers: 2334effa-b244-449f-928e-9185ecaaf48c
+          version: 2
+          score: 29.6
+          distM: 10.4
+          areaM2: 82.6
+          height: 3.3961539268493652
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.4m
+          centroid:
+          - -79.8538468
+          - 38.9216872
+        - gers: 3c2321e4-f60a-4f38-95ed-3b80462c494f
+          version: 2
+          score: 25.0
+          distM: 195.4
+          areaM2: 2565.3
+          height: 7.700769424438477
+          name: Baldwin-Chandlee Supply Company-Valley Supply Company
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Baldwin-Chandlee Supply Company-Valley Supply Company'
+          centroid:
+          - -79.8521787
+          - 38.9203418
+        - gers: 1e53f876-23d6-4612-9823-4fc617af4052
+          version: 2
+          score: 17.9
+          distM: 22.1
+          areaM2: 142.8
+          height: 2.3430206775665283
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.1m
+          centroid:
+          - -79.8539111
+          - 38.9215833
+        - gers: eaf0c97d-818c-4e68-9a6e-29d07ecc0d84
+          version: 2
+          score: 5.6
+          distM: 34.4
+          areaM2: 117.6
+          height: 2.043498992919922
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -79.8539478
+          - 38.9214838
+      review: null
+  8660a010-3be4-468d-a862-26941bd8e253:
+    gersId: 8660a010-3be4-468d-a862-26941bd8e253
+    nrhpRefs:
+    - '98001479'
+    status: queued
+    publishable: false
+    held: false
+    heldReason: matched score>=34 in wave1 Overture part51; sculpt queued
+    heldRefs: []
+    county: Randolph
+    countySlug: randolph
+    alsoInCounties: []
+    overture:
+    - gersId: 8660a010-3be4-468d-a862-26941bd8e253
+      version: 1
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001479'
+      name: Irons, Dr. John C., House
+      city: Elkins
+      county: Randolph
+      address: 116 Second St.
+      lon: -79.84910561699996
+      lat: 38.923616036000055
+      gers: 8660a010-3be4-468d-a862-26941bd8e253
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001479'
+        name: Irons, Dr. John C., House
+        resourceType: building
+        address: 116 Second St.
+        city: Elkins
+        county: Randolph
+        state: WEST VIRGINIA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -79.84910561699996
+        - 38.923616036000055
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001479.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001479.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001479
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'queued: matched, no sculpt yet'
+        chosen:
+          gers: 8660a010-3be4-468d-a862-26941bd8e253
+          version: 1
+          score: 37.9
+          distM: 2.1
+          areaM2: 449.0
+          height: null
+          name: null
+          sources: &id049
+          - OpenStreetMap
+          evidence: &id050
+          - dist 2.1m
+          centroid: &id051
+          - -79.8491621
+          - 38.9237808
+        topCandidates:
+        - gers: 8660a010-3be4-468d-a862-26941bd8e253
+          version: 1
+          score: 37.9
+          distM: 2.1
+          areaM2: 449.0
+          height: null
+          name: null
+          sources: *id049
+          evidence: *id050
+          centroid: *id051
+        - gers: 6c5515ce-00ba-496d-b509-f42b2cedd658
+          version: 1
+          score: 32.4
+          distM: 25.5
+          areaM2: 214.8
+          height: null
+          name: Dr. John C. Irons House
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.71 'Dr. John C. Irons House'
+          centroid:
+          - -79.8488547
+          - 38.9238407
+        - gers: efcbfd98-5d97-49d0-805f-0be41b2692f5
+          version: 1
+          score: 26.6
+          distM: 13.4
+          areaM2: 184.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.4m
+          centroid:
+          - -79.8490026
+          - 38.9238226
+        - gers: 5bac603a-4087-44b6-bc88-8bea08ad636a
+          version: 1
+          score: 24.0
+          distM: 16.0
+          areaM2: 881.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 16.0m
+          centroid:
+          - -79.8493941
+          - 38.9237524
+        - gers: 0930d9af-4d5f-4059-8939-1d73bb6bb446
+          version: 1
+          score: 21.6
+          distM: 18.4
+          areaM2: 78.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 18.4m
+          centroid:
+          - -79.8489535
+          - 38.9234442
+      review: null

@@ -1,0 +1,355 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Pleasants
+countySlug: pleasants
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.222548
+- 39.378742
+- -81.191438
+- 39.399094
+counts:
+  entries: 2
+  finished: 1
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  c12f7000-62d1-412b-b6ca-3991369df6cf:
+    gersId: c12f7000-62d1-412b-b6ca-3991369df6cf
+    nrhpRefs:
+    - 04000917
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Pleasants
+    countySlug: pleasants
+    alsoInCounties: []
+    overture:
+    - gersId: c12f7000-62d1-412b-b6ca-3991369df6cf
+      version: 2
+    footprintProblem: none
+    modelFile: 04000917/candidate.gltf
+    modelPath: models/west-virginia/pleasants/04000917/candidate.gltf
+    bytes: 279939
+    sha256: d48cde31541c159734ab481b4009c91045c126d52e76388ffb39593177737472
+    web:
+    - ref: 04000917
+      name: Pleasants County Courthouse
+      city: St. Marys
+      county: Pleasants
+      address: 301 Court Ln.
+      lon: -81.20444284999999
+      lat: 39.3887752
+      gers: c12f7000-62d1-412b-b6ca-3991369df6cf
+      eave: 8.6
+      total: 10.6
+    anchor:
+      lon: -81.20444284999999
+      lat: 39.3887752
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000dc0ab8a154d54c046b3b27dc8b14340c4d6c79e184d54c06d03d259c1b14340489341a4154d54c0abcbce47beb14340917c2590124d54c0837baf6bc5b143400dc0ab8a154d54c046b3b27dc8b14340
+      bbox:
+      - -81.2046277
+      - 39.3886194
+      - -81.204258
+      - 39.388931
+    metadata:
+      nrhp:
+        ref: 04000917
+        name: Pleasants County Courthouse
+        resourceType: building
+        address: 301 Court Ln.
+        city: St. Marys
+        county: Pleasants
+        state: WEST VIRGINIA
+        certDate: 2004-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.20443765899995
+        - 39.38874246900008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/04000917.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/04000917.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/04000917
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: c12f7000-62d1-412b-b6ca-3991369df6cf
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 544.2
+          height: 6.559964179992676
+          name: Pleasants County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          - name-sim 1.00 'Pleasants County Courthouse'
+          centroid: &id003
+          - -81.2044428
+          - 39.3887752
+        topCandidates:
+        - gers: c12f7000-62d1-412b-b6ca-3991369df6cf
+          version: 2
+          score: 115.0
+          distM: 0.0
+          areaM2: 544.2
+          height: 6.559964179992676
+          name: Pleasants County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 804367a3-0d5f-468a-b39e-396b41846b90
+          version: 3
+          score: 17.3
+          distM: 292.5
+          areaM2: 278.0
+          height: 4.880219459533691
+          name: Pleasants County 9-1-1
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.69 'Pleasants County 9-1-1'
+          centroid:
+          - -81.2041871
+          - 39.3914972
+        - gers: ad187da8-1aff-4a06-b619-8077848d9183
+          version: 2
+          score: 16.4
+          distM: 422.6
+          areaM2: 892.8
+          height: 5.132850170135498
+          name: Pleasants County Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.66 'Pleasants County Public Library'
+          centroid:
+          - -81.2082486
+          - 39.3900761
+        - gers: 05c1d610-0a12-4818-8025-d180688b9c12
+          version: 4
+          score: 0.4
+          distM: 39.6
+          areaM2: 82.0
+          height: 2.890322685241699
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.2040403
+          - 39.388907
+        - gers: 1ecdb76e-66da-4f1b-9bf0-873a1a1c0d41
+          version: 2
+          score: 0.0
+          distM: 449.3
+          areaM2: 652.0
+          height: 4.238073348999023
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.2075979
+          - 39.3859252
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: The flanking basement-level entrances beside the portico are missing, so the raised-basement front
+          elevation is incomplete despite the correct main bay rhythm.
+        judgeRounds: 1
+  ff6a698a-0397-47de-8fe9-6d89d50b8960:
+    gersId: ff6a698a-0397-47de-8fe9-6d89d50b8960
+    nrhpRefs:
+    - '80004037'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '80004037'
+    county: Pleasants
+    countySlug: pleasants
+    alsoInCounties: []
+    overture:
+    - gersId: ff6a698a-0397-47de-8fe9-6d89d50b8960
+      version: 4
+    footprintProblem: documented
+    modelFile: 80004037/candidate.gltf
+    modelPath: models/west-virginia/pleasants/80004037/candidate.gltf
+    bytes: 358203
+    sha256: 35a8caf06572e1b50c0cbde5de5656cd9e3aefaaee40bd4cb5a37888991a0987
+    web:
+    - ref: '80004037'
+      name: Cain House
+      city: St. Marys
+      county: Pleasants
+      address: Creel St. and Riverside Dr.
+      lon: -81.20952919999999
+      lat: 39.38903042
+      gers: ff6a698a-0397-47de-8fe9-6d89d50b8960
+      eave: 6.4
+      total: 9.6
+    anchor:
+      lon: -81.20952919999999
+      lat: 39.38903042
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000350708e6684d54c099d9e731cab14340aecd10d8664d54c0cf543ebac7b14340d236fe44654d54c09ec431dccab143405f419ab1684d54c043f7f6f8ceb1434083458f29694d54c0256eba0aceb14340118aada0694d54c090662c9aceb143401da8f8646a4d54c038691a14cdb143408e63daed694d54c0cd70a884ccb143409ac640e86a4d54c0e0298991cab1434094f59b89694d54c0047c6decc8b14340350708e6684d54c099d9e731cab14340
+      bbox:
+      - -81.2096501
+      - 39.3889077
+      - -81.209306
+      - 39.3891288
+    metadata:
+      nrhp:
+        ref: '80004037'
+        name: Cain House
+        resourceType: building
+        address: Creel St. and Riverside Dr.
+        city: St. Marys
+        county: Pleasants
+        state: WEST VIRGINIA
+        certDate: 1980-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.20954804899998
+        - 39.38909374900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004037.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004037.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004037
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: ff6a698a-0397-47de-8fe9-6d89d50b8960
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 374.4
+          height: 3.8345091342926025
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id006
+          - -81.2094824
+          - 39.389018
+        topCandidates:
+        - gers: ff6a698a-0397-47de-8fe9-6d89d50b8960
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 374.4
+          height: 3.8345091342926025
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: b43474ca-b005-4cee-9cee-75dd3bb0862c
+          version: 4
+          score: 1.9
+          distM: 38.1
+          areaM2: 513.3
+          height: 4.103597640991211
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.2093133
+          - 39.3887482
+        - gers: 36844cfd-1a23-4fe9-81d5-47b34bf28d3a
+          version: 4
+          score: 0.0
+          distM: 560.8
+          areaM2: 51.3
+          height: 2.084623336791992
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.2128014
+          - 39.3851406
+        - gers: 7963633b-b37a-4548-8f39-c89eb4cfb917
+          version: 4
+          score: 0.0
+          distM: 508.1
+          areaM2: 115.3
+          height: 2.0536696910858154
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.2122186
+          - 39.3852599
+        - gers: e4807668-4d4c-48c8-a0dd-0859e3a329d5
+          version: 4
+          score: 0.0
+          distM: 520.3
+          areaM2: 104.7
+          height: 0.1791120022535324
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.2124993
+          - 39.3852906
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.0
+        - 3.5
+        - 3.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: The cross-gabled dark roof and cream-enclosed read of the rear two-tier porch dominate the SE/rear
+          render against Photo 1's shallow gable, and the documented SE service entrance is missing (commented out), despite
+          the corrected eight-bay front and paired river doors.
+        judgeRounds: 2

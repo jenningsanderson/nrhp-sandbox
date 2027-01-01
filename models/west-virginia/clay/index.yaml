@@ -1,0 +1,185 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Clay
+countySlug: clay
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.096271
+- 38.450177
+- -81.070271
+- 38.470177
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  1225856e-7372-4e12-8d1f-e605550716c4:
+    gersId: 1225856e-7372-4e12-8d1f-e605550716c4
+    nrhpRefs:
+    - '79002573'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Clay
+    countySlug: clay
+    alsoInCounties: []
+    overture:
+    - gersId: 1225856e-7372-4e12-8d1f-e605550716c4
+      version: 1
+    footprintProblem: none
+    modelFile: 79002573/candidate.gltf
+    modelPath: models/west-virginia/clay/79002573/candidate.gltf
+    bytes: 669283
+    sha256: dd68578e6e55cae7e965918f15d666131d0e392a3416413f7846347efa3d38c5
+    web:
+    - ref: '79002573'
+      name: Old Clay County Courthouse
+      city: Clay
+      county: Clay
+      address: Main St.
+      lon: -81.08339565
+      lat: 38.46028955
+      gers: 1225856e-7372-4e12-8d1f-e605550716c4
+      eave: 8.2
+      total: 14.2
+    anchor:
+      lon: -81.08339565
+      lat: 38.46028955
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000a6f27684534554c05ea85725ec3a43408cb8a57a574554c08cf27112ef3a4340d2bdf330594554c06b48dc63e93a4340ecf7c43a554554c03dfec176e63a4340a6f27684534554c05ea85725ec3a4340
+      bbox:
+      - -81.0835688
+      - 38.4601582
+      - -81.0832225
+      - 38.4604209
+    metadata:
+      nrhp:
+        ref: '79002573'
+        name: Old Clay County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Clay
+        county: Clay
+        state: WEST VIRGINIA
+        certDate: 1979-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.08327080799995
+        - 38.46017746000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79002573.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79002573.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79002573
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 1225856e-7372-4e12-8d1f-e605550716c4
+          version: 1
+          score: 35.8
+          distM: 4.2
+          areaM2: 493.9
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 4.2m
+          centroid: &id003
+          - -81.0833956
+          - 38.4602895
+        topCandidates:
+        - gers: 1225856e-7372-4e12-8d1f-e605550716c4
+          version: 1
+          score: 35.8
+          distM: 4.2
+          areaM2: 493.9
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 0bf3b746-0c5a-4dcf-b4fb-fb5a40df5e2e
+          version: 1
+          score: 25.0
+          distM: 315.8
+          areaM2: 217.8
+          height: null
+          name: Clay County Public Services Distrist
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -81.0804783
+          - 38.459221
+        - gers: aae1b854-25b4-4566-bff1-781704d8f5d0
+          version: 1
+          score: 15.5
+          distM: 24.5
+          areaM2: 172.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 24.5m
+          centroid:
+          - -81.0830679
+          - 38.4599874
+        - gers: 664ecfe4-d6a2-494d-9a45-6f60be091f10
+          version: 1
+          score: 4.7
+          distM: 35.3
+          areaM2: 129.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.0829665
+          - 38.4599726
+        - gers: 92632517-0b0a-422a-8eb8-204e8b4553f3
+          version: 3
+          score: 2.0
+          distM: 38.0
+          areaM2: 293.3
+          height: 3.467604637145996
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.0836025
+          - 38.4605206
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Cupola dome/lantern and portico remain coarse at render scale (lattice-like dome, small portico),
+          though their documented forms and proportions are now present.
+        judgeRounds: 2

@@ -1,0 +1,295 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Lincoln
+countySlug: lincoln
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -82.119282
+- 38.238256
+- -81.79253
+- 38.286384
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  611f26c8-c3ad-4ed4-b062-89b43f4972e1:
+    gersId: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
+    nrhpRefs:
+    - '15000842'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture:
+    - gersId: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
+      version: 2
+    footprintProblem: none
+    modelFile: 15000842/candidate.gltf
+    modelPath: models/west-virginia/lincoln/15000842/candidate.gltf
+    bytes: 213477
+    sha256: 456d782f1dad15d4e78b80e4e3a2fead5a81699c0967870f8e115fce8329b6d6
+    web:
+    - ref: '15000842'
+      name: Lincoln National Bank
+      city: Hamlin
+      county: Lincoln
+      address: 219 Main St.
+      lon: -82.10626886
+      lat: 38.27641664
+      gers: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
+      eave: 8.6
+      total: 11.4
+    anchor:
+      lon: -82.10626886
+      lat: 38.27641664
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000ea526d81ce8654c0cd7ffe31632343401f662fdbce8654c0d51a947a60234340f1f09e03cb8654c0f9f6ae415f234340bcdddca9ca8654c0861bf0f961234340ea526d81ce8654c0cd7ffe3163234340
+      bbox:
+      - -82.1063755
+      - 38.2763445
+      - -82.1061196
+      - 38.2764647
+    metadata:
+      nrhp:
+        ref: '15000842'
+        name: Lincoln National Bank
+        resourceType: building
+        address: 219 Main St.
+        city: Hamlin
+        county: Lincoln
+        state: WEST VIRGINIA
+        certDate: 2015-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -82.10628151199995
+        - 38.27638389600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000842.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000842.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000842
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 195.6
+          height: 6.131328105926514
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -82.1062475
+          - 38.2764046
+        topCandidates:
+        - gers: 611f26c8-c3ad-4ed4-b062-89b43f4972e1
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 195.6
+          height: 6.131328105926514
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8a6908ed-e232-4b32-ad12-7fc5dcb3e453
+          version: 2
+          score: 20.1
+          distM: 19.9
+          areaM2: 672.1
+          height: 4.145551681518555
+          name: LC Public Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.9m
+          centroid:
+          - -82.1063624
+          - 38.2766982
+        - gers: 39c58c07-010f-410b-9c11-c2935fe65bc8
+          version: 1
+          score: 4.5
+          distM: 35.5
+          areaM2: 179.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -82.1064027
+          - 38.2760323
+        - gers: 3750431c-808c-425d-9829-ae2d6feeb63f
+          version: 4
+          score: 0.0
+          distM: 456.6
+          areaM2: 216.2
+          height: 3.069894313812256
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.1036862
+          - 38.2730622
+        - gers: 78543480-730c-4ff8-9cda-efacc7e348e6
+          version: 4
+          score: 0.0
+          distM: 438.4
+          areaM2: 163.4
+          height: 2.578742265701294
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -82.1037237
+          - 38.2732434
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 4.0
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: East/north opening trim is missing the documented heavy jack arches, keystones and lintels, and
+          the north side door collides with the first north bay window.
+        judgeRounds: 1
+  unmatched-80004029:
+    gersId: null
+    nrhpRefs:
+    - '80004029'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 105.2m score 0.0'
+    heldRefs: []
+    county: Lincoln
+    countySlug: lincoln
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '80004029'
+      name: Holley Hills Estate
+      city: Alum Creek
+      county: Lincoln
+      address: S of Alum Creek on Coal River Rd.
+      lon: -81.80553002799996
+      lat: 38.24825615100008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '80004029'
+        name: Holley Hills Estate
+        resourceType: building
+        address: S of Alum Creek on Coal River Rd.
+        city: Alum Creek
+        county: Lincoln
+        state: WEST VIRGINIA
+        certDate: 1980-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 7
+        point:
+        - -81.80553002799996
+        - 38.24825615100008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/80004029.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/80004029.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/80004029
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 4eaff947-f1cf-478d-8015-aa35e9f238bd
+          version: 4
+          score: 0.0
+          distM: 105.2
+          areaM2: 126.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8049427
+          - 38.249117
+        - gers: a5175805-7977-4324-a871-b59a03489806
+          version: 4
+          score: 0.0
+          distM: 241.5
+          areaM2: 36.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8059492
+          - 38.2504402
+        - gers: f813e142-910b-411d-acd7-241b47e6684b
+          version: 4
+          score: 0.0
+          distM: 435.3
+          areaM2: 74.8
+          height: 8.858489990234375
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8042862
+          - 38.2520446
+        - gers: d987655b-ac4e-4957-a07c-e4ba24bbd436
+          version: 4
+          score: 0.0
+          distM: 431.2
+          areaM2: 208.1
+          height: 4.057079315185547
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.8048096
+          - 38.2521861
+      review: null

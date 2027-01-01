@@ -1,0 +1,1546 @@
+schema: nrhp-county-index/v1
+state: west-virginia
+county: Nicholas
+countySlug: nicholas
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2026-12-31 (State=WEST VIRGINIA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.040468
+- 38.196712
+- -80.523522
+- 38.344743
+counts:
+  entries: 13
+  finished: 3
+  held: 1
+  queued: 0
+  unmatched: 9
+  publishableRefs: 3
+models:
+  4f512671-5486-4ebc-8e0f-e18083c3f9af:
+    gersId: 4f512671-5486-4ebc-8e0f-e18083c3f9af
+    nrhpRefs:
+    - '00001314'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '00001314'
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture:
+    - gersId: 4f512671-5486-4ebc-8e0f-e18083c3f9af
+      version: 4
+    footprintProblem: partial
+    modelFile: 00001314/candidate.gltf
+    modelPath: models/west-virginia/nicholas/00001314/candidate.gltf
+    bytes: 413292
+    sha256: e0e97ff52919e5a791d2585bcd41f1b995c3c617c7b7fed574a92f407f924adf
+    web:
+    - ref: '00001314'
+      name: Nicholas County Bank
+      city: Summerville
+      county: Nicholas
+      address: 800 Main St.
+      lon: -80.850656275
+      lat: 38.280966649999996
+      gers: 4f512671-5486-4ebc-8e0f-e18083c3f9af
+      eave: 8.2
+      total: 9.2
+    anchor:
+      lon: -80.850656275
+      lat: 38.280966649999996
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000031ccae20723654c0242fc61bf4234340a9d7d248703654c0dc3a4904f42343407925242d703654c021d56652f9234340cc796b05723654c069c9e369f923434031ccae20723654c0242fc61bf4234340
+      bbox:
+      - -80.8507158
+      - 38.2808843
+      - -80.8505967
+      - 38.281049
+    metadata:
+      nrhp:
+        ref: '00001314'
+        name: Nicholas County Bank
+        resourceType: building
+        address: 800 Main St.
+        city: Summerville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 2000-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.85063842899996
+        - 38.28091564600004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001314.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001314.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001314
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4f512671-5486-4ebc-8e0f-e18083c3f9af
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 176.2
+          height: 6.277881145477295
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -80.8506563
+          - 38.2809667
+        topCandidates:
+        - gers: 4f512671-5486-4ebc-8e0f-e18083c3f9af
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 176.2
+          height: 6.277881145477295
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 92fc24b5-3485-4769-ac0e-6c0ea36b1ff3
+          version: 2
+          score: 55.0
+          distM: 10.0
+          areaM2: 221.5
+          height: 8.185066223144531
+          name: Nicholas County Bank
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 10.0m
+          - name-sim 1.00 'Nicholas County Bank'
+          centroid:
+          - -80.850798
+          - 38.2809409
+        - gers: 9fd36baa-9761-470a-90ae-6ddf58bcf2c7
+          version: 1
+          score: 22.8
+          distM: 17.2
+          areaM2: 170.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.2m
+          centroid:
+          - -80.8508061
+          - 38.2807318
+        - gers: 8d858734-247a-4448-aae6-2d1d674eae03
+          version: 2
+          score: 17.4
+          distM: 51.6
+          areaM2: 1020.4
+          height: 8.107717514038086
+          name: Nicholas County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.70 'Nicholas County Courthouse'
+          centroid:
+          - -80.8512203
+          - 38.2806315
+        - gers: d2cd6c10-82e6-4072-94d4-5ab7cde5aeb2
+          version: 2
+          score: 14.9
+          distM: 439.4
+          areaM2: 582.2
+          height: 5.359936714172363
+          name: Nicholas Pharmacy
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.59 'Nicholas Pharmacy'
+          centroid:
+          - -80.8546448
+          - 38.2815773
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 2.5
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Documented-width plan exceeds the partial footprint trace, which remains about 20% too narrow.
+        judgeRounds: 2
+  unmatched-01000773:
+    gersId: null
+    nrhpRefs:
+    - '01000773'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 487.1m score 0.0'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01000773'
+      name: Carden, James B., House
+      city: Summersville
+      county: Nicholas
+      address: 1082 Country Rd.
+      lon: -80.85952314999997
+      lat: 38.286478084000066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '01000773'
+        name: Carden, James B., House
+        resourceType: building
+        address: 1082 Country Rd.
+        city: Summersville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 2001-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -80.85952314999997
+        - 38.286478084000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000773.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000773.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000773
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 9e7e1765-bffb-48f9-8fc5-4a45f749b9ae
+          version: 2
+          score: 0.0
+          distM: 487.1
+          areaM2: 151.8
+          height: 3.489647150039673
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8614186
+          - 38.282407
+        - gers: 285b3fb8-9066-4368-b81b-9b73511bb40c
+          version: 2
+          score: 0.0
+          distM: 515.6
+          areaM2: 233.0
+          height: 3.3316690921783447
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8627022
+          - 38.28297
+        - gers: 7319af91-5931-40a9-af23-66b41e1ede77
+          version: 1
+          score: 0.0
+          distM: 468.9
+          areaM2: 261.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.8621423
+          - 38.2830408
+        - gers: 797c9f42-b951-4c76-b191-1bf4db5698d6
+          version: 1
+          score: 0.0
+          distM: 485.4
+          areaM2: 78.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.857627
+          - 38.282424
+        - gers: e497e5a6-c2d4-439f-9ec4-2d8477affa67
+          version: 2
+          score: 0.0
+          distM: 450.6
+          areaM2: 319.1
+          height: 4.021416664123535
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8609033
+          - 38.2824934
+      review: null
+  unmatched-01000776:
+    gersId: null
+    nrhpRefs:
+    - '01000776'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 15.1m score 24.9'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '01000776'
+      name: Beaver Mill
+      city: Craigsville
+      county: Nicholas
+      address: West Webster Rd.
+      lon: -80.66506672299994
+      lat: 38.32899446400006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '01000776'
+        name: Beaver Mill
+        resourceType: building
+        address: West Webster Rd.
+        city: Craigsville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 2001-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.66506672299994
+        - 38.32899446400006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000776.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000776.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000776
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 33b56208-884c-4874-a012-00db77ddcbf6
+          version: 4
+          score: 24.9
+          distM: 15.1
+          areaM2: 95.2
+          height: 2.497142791748047
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 15.1m
+          centroid:
+          - -80.664841
+          - 38.3290012
+        - gers: b8546e73-95bc-4387-9c80-840191e37d46
+          version: 4
+          score: 8.5
+          distM: 31.5
+          areaM2: 156.3
+          height: 4.588563442230225
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.6648104
+          - 38.3292344
+        - gers: 6365b8c9-7965-4c4f-a66b-1d8231022c27
+          version: 4
+          score: 5.3
+          distM: 34.7
+          areaM2: 52.9
+          height: 3.5789473056793213
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.6649382
+          - 38.3293221
+        - gers: 1d92cf09-6635-4c5e-aa98-de285fbb029f
+          version: 4
+          score: 0.0
+          distM: 470.2
+          areaM2: 124.5
+          height: 2.8107752799987793
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.6630736
+          - 38.3251659
+        - gers: ba6862bc-3836-4123-86e5-e194452b3e3e
+          version: 4
+          score: 0.0
+          distM: 362.1
+          areaM2: 39.2
+          height: 0.9736477136611938
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.6657605
+          - 38.3257572
+      review: null
+  unmatched-01000778:
+    gersId: null
+    nrhpRefs:
+    - 01000778
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 01000778
+      name: Downtown Richwood Historic District
+      city: Richwood
+      county: Nicholas
+      address: Roughly including portions of Main St. Oakford Ave. and Commercial St.
+      lon: -80.53652168365264
+      lat: 38.225212264527066
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 01000778
+        name: Downtown Richwood Historic District
+        resourceType: district
+        address: Roughly including portions of Main St. Oakford Ave. and Commercial St.
+        city: Richwood
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 2001-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 51
+        point:
+        - -80.53652168365264
+        - 38.225212264527066
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/01000778.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/01000778.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/01000778
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  325842ea-bcf1-4aa2-9be5-12b12699edd4:
+    gersId: 325842ea-bcf1-4aa2-9be5-12b12699edd4
+    nrhpRefs:
+    - '02001053'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture:
+    - gersId: 325842ea-bcf1-4aa2-9be5-12b12699edd4
+      version: 2
+    footprintProblem: none
+    modelFile: 02001053/candidate.gltf
+    modelPath: models/west-virginia/nicholas/02001053/candidate.gltf
+    bytes: 168666
+    sha256: 33b8fd717478d499db96430854ea45c31d9361cf638f118b59c9bed9c9c9d37e
+    web:
+    - ref: '02001053'
+      name: Brown, Dr. Flavius, House
+      city: Summersville
+      county: Nicholas
+      address: Old Wilderness Rd.
+      lon: -80.8499047125
+      lat: 38.277193600000004
+      gers: 325842ea-bcf1-4aa2-9be5-12b12699edd4
+      eave: 6.4
+      total: 8.6
+    anchor:
+      lon: -80.8499047125
+      lat: 38.277193600000004
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000900000014b35e0c653654c0aab5d5517a23434085ca64dd643654c06984c83379234340682dbb16633654c0bc687eeb79234340b5de6fb4633654c043ca4faa7d23434096ed9e97653654c0cc6bdbe67c234340140f8354653654c07f78a74c7b234340676902a0653654c0fdc79d2d7b234340f6dece74653654c0038b0d277a23434014b35e0c653654c0aab5d5517a234340
+      bbox:
+      - -80.8499527
+      - 38.2771363
+      - -80.8497979
+      - 38.2772725
+    metadata:
+      nrhp:
+        ref: '02001053'
+        name: Brown, Dr. Flavius, House
+        resourceType: building
+        address: Old Wilderness Rd.
+        city: Summersville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 2003-01-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.84991439199996
+        - 38.277138550000075
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02001053.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02001053.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02001053
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 325842ea-bcf1-4aa2-9be5-12b12699edd4
+          version: 2
+          score: 39.2
+          distM: 0.8
+          areaM2: 139.1
+          height: 8.627556800842285
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 0.8m
+          centroid: &id006
+          - -80.8498763
+          - 38.2772037
+        topCandidates:
+        - gers: 325842ea-bcf1-4aa2-9be5-12b12699edd4
+          version: 2
+          score: 39.2
+          distM: 0.8
+          areaM2: 139.1
+          height: 8.627556800842285
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: d8751798-3884-40dd-ac3e-893a5b27cc96
+          version: 1
+          score: 13.6
+          distM: 26.4
+          areaM2: 157.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.8496226
+          - 38.2771333
+        - gers: e2e1a2a3-e21c-45c6-811d-269ba003e751
+          version: 2
+          score: 0.0
+          distM: 448.7
+          areaM2: 451.1
+          height: 2.4425480365753174
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8486189
+          - 38.2731721
+        - gers: 508ce6ae-d11a-4800-89e5-cf4f9e55041a
+          version: 2
+          score: 0.0
+          distM: 462.9
+          areaM2: 243.9
+          height: 3.2098183631896973
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8479059
+          - 38.2733407
+        - gers: 54a5b5e5-532a-4271-9ec3-1c7ccc827ebb
+          version: 1
+          score: 0.0
+          distM: 472.3
+          areaM2: 12.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.8478163
+          - 38.2733852
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.6
+        verdict: PASS
+        largestDiscrepancy: Centre second-floor window behind the portico breaks the documented six-window west facade.
+        judgeRounds: 1
+  unmatched-74002018:
+    gersId: null
+    nrhpRefs:
+    - '74002018'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '74002018'
+      name: Carnifex Ferry State Park
+      city: Kesslers Cross Lanes
+      county: Nicholas
+      address: S of Kesslers Cross Lanes off WV 129
+      lon: -80.93697344650408
+      lat: 38.20671199113142
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '74002018'
+        name: Carnifex Ferry State Park
+        resourceType: site
+        address: S of Kesslers Cross Lanes off WV 129
+        city: Kesslers Cross Lanes
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1974-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.93697344650408
+        - 38.20671199113142
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/74002018.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/74002018.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/74002018
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates: []
+      review: null
+  bef1986e-87c1-4c61-806e-6ea6275f5c51:
+    gersId: bef1986e-87c1-4c61-806e-6ea6275f5c51
+    nrhpRefs:
+    - '89000185'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture:
+    - gersId: bef1986e-87c1-4c61-806e-6ea6275f5c51
+      version: 2
+    footprintProblem: assumptive
+    modelFile: 89000185/candidate.gltf
+    modelPath: models/west-virginia/nicholas/89000185/candidate.gltf
+    bytes: 685525
+    sha256: f5bfab88cc8fc70319d7a47c525ce1133fe2c8a32f6eb7bcea5b35425ab85072
+    web:
+    - ref: '89000185'
+      name: Nicholas County High School
+      city: Summerville
+      county: Nicholas
+      address: Main St.
+      lon: -80.857671425
+      lat: 38.2808673375
+      gers: bef1986e-87c1-4c61-806e-6ea6275f5c51
+      eave: 10.4
+      total: 11.6
+    anchor:
+      lon: -80.857671425
+      lat: 38.2808673375
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000009000000cd34ab88e43654c0b23f9afbf5234340604436ebe73654c0dd54ee4ff32343401fa0fb72e63654c0c11fd9b7ee2343408cd58b46e33654c0859f9339f1234340ebc9575de23654c04b4b9b60ee234340c9fc48b6df3654c038c0cc77f0234340df77c201e33654c0f11c80c3fa2343400200b672e53654c0aad216d7f8234340cd34ab88e43654c0b23f9afbf5234340
+      bbox:
+      - -80.8579052
+      - 38.2807122
+      - -80.8574043
+      - 38.2810902
+    metadata:
+      nrhp:
+        ref: '89000185'
+        name: Nicholas County High School
+        resourceType: building
+        address: Main St.
+        city: Summerville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1989-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.85736130599997
+        - 38.28095994300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000185.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000185.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000185
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: bef1986e-87c1-4c61-806e-6ea6275f5c51
+          version: 2
+          score: 39.8
+          distM: 15.0
+          areaM2: 930.2
+          height: 8.237046241760254
+          name: Nicholas County Board of Education
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 15.0m
+          - name-sim 0.59 'Nicholas County Board of Education'
+          centroid: &id009
+          - -80.8576464
+          - 38.2808752
+        topCandidates:
+        - gers: bef1986e-87c1-4c61-806e-6ea6275f5c51
+          version: 2
+          score: 39.8
+          distM: 15.0
+          areaM2: 930.2
+          height: 8.237046241760254
+          name: Nicholas County Board of Education
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: 7a4d81a6-73ec-4687-b27f-f8b8a07cdd5b
+          version: 2
+          score: 25.0
+          distM: 310.3
+          areaM2: 891.9
+          height: 4.712344169616699
+          name: Summersville Baptist Church
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -80.8544151
+          - 38.280854
+        - gers: 8c53701a-90e9-4419-bf45-7884b5963e6b
+          version: 2
+          score: 25.0
+          distM: 416.8
+          areaM2: 610.7
+          height: 7.629604339599609
+          name: Last Shepherd Thrift Store
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -80.8533833
+          - 38.281473
+        - gers: 1da7f3f6-ac2e-445e-87d0-49f097d388dd
+          version: 2
+          score: 15.0
+          distM: 67.1
+          areaM2: 1233.1
+          height: 5.222074508666992
+          name: Old Main Gym
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - house-number in building name
+          centroid:
+          - -80.8569218
+          - 38.2803343
+        - gers: fd4cd9cc-fe87-439b-ad5a-4153995c37c8
+          version: 2
+          score: 14.8
+          distM: 173.4
+          areaM2: 1069.2
+          height: 3.6816115379333496
+          name: Nicholas County Board of Education
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.59 'Nicholas County Board of Education'
+          centroid:
+          - -80.8591241
+          - 38.2814471
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.5
+        verdict: PASS
+        largestDiscrepancy: From above, the inset flat decks with grey triangular patches and battlement-like parapet rim
+          still read heavier than the plain deep cornice/parapet in the photo.
+        judgeRounds: 4
+  unmatched-91001014:
+    gersId: null
+    nrhpRefs:
+    - '91001014'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 440.8m score 0.0'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '91001014'
+      name: Nicholas County Courthouse
+      city: Summersville
+      county: Nicholas
+      address: 700 Main St.
+      lon: -80.85122419999999
+      lat: 38.262657284000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '91001014'
+        name: Nicholas County Courthouse
+        resourceType: building
+        address: 700 Main St.
+        city: Summersville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1991-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -80.85122419999999
+        - 38.262657284000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001014.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/91001014.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/91001014
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 43cfe296-c31b-4be9-83ab-efaafcaecda7
+          version: 2
+          score: 0.0
+          distM: 440.8
+          areaM2: 193.0
+          height: 3.5201988220214844
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.855264
+          - 38.2619593
+        - gers: b1c6a0de-9870-403d-87a6-99a6ec39f28f
+          version: 1
+          score: 0.0
+          distM: 425.1
+          areaM2: 6991.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.8466282
+          - 38.2637338
+        - gers: 13cd5caa-420c-4b1d-9e19-cabd8bbe8f88
+          version: 2
+          score: 0.0
+          distM: 402.7
+          areaM2: 6410.1
+          height: 6.366396903991699
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8478722
+          - 38.264869
+        - gers: ee5198e3-1052-4164-9d25-3c04310377fc
+          version: 2
+          score: 0.0
+          distM: 514.9
+          areaM2: 153.5
+          height: 3.6994476318359375
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8473748
+          - 38.2654083
+        - gers: f2b881a9-5246-412f-b9c5-3e8cad2f2c15
+          version: 1
+          score: 0.0
+          distM: 536.5
+          areaM2: 50.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.8472036
+          - 38.2654481
+      review: null
+  unmatched-93000615:
+    gersId: null
+    nrhpRefs:
+    - '93000615'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 13.1m score 26.9'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93000615'
+      name: Brock Hotel
+      city: Summersville
+      county: Nicholas
+      address: 1400 Webster Rd.
+      lon: -80.84477902799995
+      lat: 38.283467657000074
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93000615'
+        name: Brock Hotel
+        resourceType: building
+        address: 1400 Webster Rd.
+        city: Summersville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1993-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.84477902799995
+        - 38.283467657000074
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93000615.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93000615.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93000615
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: f3d604ea-8b4b-463c-b312-535976e58130
+          version: 2
+          score: 26.9
+          distM: 13.1
+          areaM2: 223.1
+          height: 5.748397350311279
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.1m
+          centroid:
+          - -80.8446103
+          - 38.2833241
+        - gers: 72153246-1329-4dc9-944e-ed68a11f29c4
+          version: 2
+          score: 12.4
+          distM: 27.6
+          areaM2: 47.3
+          height: 3.6183464527130127
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8445899
+          - 38.2832404
+        - gers: 23c85d5a-6f67-42d1-8d5b-cb90f650767e
+          version: 2
+          score: 0.4
+          distM: 39.6
+          areaM2: 478.9
+          height: 5.499034881591797
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8451011
+          - 38.2838801
+        - gers: cf2afdc7-a8b1-4db3-b3b0-3042b67a670d
+          version: 2
+          score: 0.0
+          distM: 463.3
+          areaM2: 156.0
+          height: 2.689335823059082
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8462061
+          - 38.2794255
+        - gers: 2c692df7-f348-4656-b4d4-545ea5f65687
+          version: 2
+          score: 0.0
+          distM: 532.3
+          areaM2: 300.5
+          height: 3.8129634857177734
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8477676
+          - 38.2795265
+      review: null
+  unmatched-98001468:
+    gersId: null
+    nrhpRefs:
+    - '98001468'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001468'
+      name: Lockwood Historic District
+      city: Lockwood
+      county: Nicholas
+      address: Roughly along WV 39
+      lon: -81.02746815156948
+      lat: 38.25778572822839
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001468'
+        name: Lockwood Historic District
+        resourceType: district
+        address: Roughly along WV 39
+        city: Lockwood
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 26
+        point:
+        - -81.02746815156948
+        - 38.25778572822839
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001468.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001468.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001468
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-98001474:
+    gersId: null
+    nrhpRefs:
+    - '98001474'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 366.9m score 0.0'
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001474'
+      name: Mason--Drennen House
+      city: Drennen
+      county: Nicholas
+      address: Jct. of WV 39 and WV 129
+      lon: -80.99205062799996
+      lat: 38.26734514800006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001474'
+        name: Mason--Drennen House
+        resourceType: building
+        address: Jct. of WV 39 and WV 129
+        city: Drennen
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 3
+        point:
+        - -80.99205062799996
+        - 38.26734514800006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001474.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001474.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001474
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 2e141b01-0535-495f-8aef-233fb5d48299
+          version: 4
+          score: 0.0
+          distM: 366.9
+          areaM2: 154.0
+          height: 4.12669038772583
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.9952866
+          - 38.2683925
+        - gers: 106072f0-a923-4a41-a134-cf3e6a20da67
+          version: 4
+          score: 0.0
+          distM: 378.3
+          areaM2: 97.9
+          height: 0.8264508843421936
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.9952837
+          - 38.268623
+        - gers: 718b9bba-7100-4b85-8748-a2368dd437c9
+          version: 4
+          score: 0.0
+          distM: 449.0
+          areaM2: 94.6
+          height: 1.9335644245147705
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.9957903
+          - 38.2692001
+        - gers: 815188fc-6015-4e28-a929-8e8d4731b2b0
+          version: 4
+          score: 0.0
+          distM: 177.2
+          areaM2: 80.8
+          height: 1.6950641870498657
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.9925967
+          - 38.2689102
+        - gers: 8f10a247-a54c-4112-b78f-3eaf5c020ddc
+          version: 4
+          score: 0.0
+          distM: 172.7
+          areaM2: 88.9
+          height: 1.768707513809204
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.9924317
+          - 38.2689195
+      review: null
+  unmatched-98001475:
+    gersId: null
+    nrhpRefs:
+    - '98001475'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '98001475'
+      name: Halstead, Capt. John, Farm
+      city: Kesslers Cross Lanes
+      county: Nicholas
+      address: Whitewater Rd., Cty Rd. 9
+      lon: -80.93895324499994
+      lat: 38.33474293300003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '98001475'
+        name: Halstead, Capt. John, Farm
+        resourceType: building
+        address: Whitewater Rd., Cty Rd. 9
+        city: Kesslers Cross Lanes
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1998-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -80.93895324499994
+        - 38.33474293300003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/98001475.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/98001475.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/98001475
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null
+  b0435059-ecd0-42d3-8eb0-38b65c3663f9:
+    gersId: b0435059-ecd0-42d3-8eb0-38b65c3663f9
+    nrhpRefs:
+    - '99001403'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Nicholas
+    countySlug: nicholas
+    alsoInCounties: []
+    overture:
+    - gersId: b0435059-ecd0-42d3-8eb0-38b65c3663f9
+      version: 2
+    footprintProblem: none
+    modelFile: 99001403/candidate.gltf
+    modelPath: models/west-virginia/nicholas/99001403/candidate.gltf
+    bytes: 125191
+    sha256: 975ffb89b61db03e2345bef786698abd2c3e486cb169939219d0c2b21d2271c4
+    web:
+    - ref: '99001403'
+      name: Hamilton, Martin, House
+      city: Summersville
+      county: Nicholas
+      address: WV 39
+      lon: -80.86001258
+      lat: 38.2873648
+      gers: b0435059-ecd0-42d3-8eb0-38b65c3663f9
+      eave: 3.3
+      total: 5.6
+    anchor:
+      lon: -80.86001258
+      lat: 38.2873648
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000193a7650093754c06a7528f9c7244340d25f9e84083754c0b79ca62ac8244340c683d2bc083754c07bc03c64ca244340b9cc446c0b3754c0341477bcc924434018d57d5b0b3754c016e75e16c924434071d52b1b0c3754c087fe64e7c82443401288d7f50b3754c0bebb3a6cc7244340b92b05ee0a3754c0825bd2acc7244340837467dc0a3754c017354ef9c6244340d861f140093754c0db02f85dc7244340193a7650093754c06a7528f9c7244340
+      bbox:
+      - -80.8601139
+      - 38.2873222
+      - -80.8598949
+      - 38.2874265
+    metadata:
+      nrhp:
+        ref: '99001403'
+        name: Hamilton, Martin, House
+        resourceType: building
+        address: WV 39
+        city: Summersville
+        county: Nicholas
+        state: WEST VIRGINIA
+        certDate: 1999-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.86009310599997
+        - 38.287407029000065
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001403.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001403.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001403
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: b0435059-ecd0-42d3-8eb0-38b65c3663f9
+          version: 2
+          score: 37.7
+          distM: 2.3
+          areaM2: 147.9
+          height: 3.9935824871063232
+          name: null
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - dist 2.3m
+          centroid: &id012
+          - -80.8599984
+          - 38.2873743
+        topCandidates:
+        - gers: b0435059-ecd0-42d3-8eb0-38b65c3663f9
+          version: 2
+          score: 37.7
+          distM: 2.3
+          areaM2: 147.9
+          height: 3.9935824871063232
+          name: null
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: a63cccb7-28a7-4149-9ae0-05729b1cc1ee
+          version: 1
+          score: 23.0
+          distM: 17.0
+          areaM2: 36.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 17.0m
+          centroid:
+          - -80.8599467
+          - 38.2875429
+        - gers: c5fb09c8-8e66-44f7-8d88-60afa55ae086
+          version: 1
+          score: 10.4
+          distM: 29.6
+          areaM2: 33.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -80.8598481
+          - 38.2875872
+        - gers: a77391aa-602f-468c-a169-db8940205950
+          version: 2
+          score: 0.0
+          distM: 521.0
+          areaM2: 254.7
+          height: 2.7983574867248535
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8627575
+          - 38.2833529
+        - gers: ea7172cb-c558-4e0a-8242-33d0525a3150
+          version: 2
+          score: 0.0
+          distM: 496.6
+          areaM2: 165.6
+          height: 2.769774913787842
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.8623185
+          - 38.2833947
+      review:
+        sculptorAgent: null
+        judgeAgent: null
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 4.0
+        - 3.5
+        - 4.0
+        - 3.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: 'Rear elevation: documented rear off-centre gable and recessed porch are absent, leaving a plain
+          back wall.'
+        judgeRounds: 1
