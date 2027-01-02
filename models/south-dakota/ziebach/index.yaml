@@ -1,0 +1,176 @@
+schema: nrhp-county-index/v1
+state: south-dakota
+county: Ziebach
+countySlug: ziebach
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.61198585599995
+- 45.03709729300004
+- -101.59198585599994
+- 45.057097293000034
+counts:
+  entries: 1
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 0
+  publishableRefs: 1
+models:
+  7e3dd3ba-6bea-415d-a18b-ca2366355e66:
+    gersId: 7e3dd3ba-6bea-415d-a18b-ca2366355e66
+    nrhpRefs:
+    - '92001864'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Ziebach
+    countySlug: ziebach
+    alsoInCounties: []
+    overture:
+    - gersId: 7e3dd3ba-6bea-415d-a18b-ca2366355e66
+      version: 1
+    modelFile: 92001864/candidate.gltf
+    modelPath: 92001864/sculpt.py
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92001864'
+      name: Ziebach County Courthouse
+      city: Dupree
+      county: Ziebach
+      address: Main St. between Second and Third Sts.
+      lon: -101.60236735000001
+      lat: 45.04709815
+      gers: 7e3dd3ba-6bea-415d-a18b-ca2366355e66
+      eave: 11.4
+      total: 12.7
+    anchor:
+      lon: -101.60236735000001
+      lat: 45.04709815
+      method: footprint-ring-vertex-mean
+      verified: false
+    metadata:
+      nrhp:
+        ref: '92001864'
+        name: Ziebach County Courthouse
+        resourceType: building
+        address: Main St. between Second and Third Sts.
+        city: Dupree
+        county: Ziebach
+        state: SOUTH DAKOTA
+        certDate: 1993-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.60198585599994
+        - 45.047097293000036
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92001864.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92001864.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92001864
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 7e3dd3ba-6bea-415d-a18b-ca2366355e66
+          version: 1
+        chosen:
+          gers: 7e3dd3ba-6bea-415d-a18b-ca2366355e66
+          version: 1
+          score: 45.7
+          distM: 19.3
+          areaM2: 562.7
+          height: null
+          name: Ziebach County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 19.3m
+          - name-sim 1.00 'Ziebach County Courthouse'
+          centroid: &id003
+          - -101.6023674
+          - 45.0470981
+        topCandidates:
+        - gers: 7e3dd3ba-6bea-415d-a18b-ca2366355e66
+          version: 1
+          score: 45.7
+          distM: 19.3
+          areaM2: 562.7
+          height: null
+          name: Ziebach County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 3d063c20-c0b0-4a25-afee-bb9314b2ba6e
+          version: 4
+          score: 0.0
+          distM: 267.1
+          areaM2: 53.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6018608
+          - 45.0446626
+        - gers: add0979b-a421-4d5a-9b2d-b4935e4dd9f3
+          version: 4
+          score: 0.0
+          distM: 248.2
+          areaM2: 232.3
+          height: 5.4898834228515625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6025738
+          - 45.0448347
+        - gers: 1d01f00d-fca3-4aad-bf3f-85eb941d2582
+          version: 4
+          score: 0.0
+          distM: 265.7
+          areaM2: 105.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6049855
+          - 45.045905
+        - gers: 1e638de2-b8f0-4d3e-acbf-c2b49907d92e
+          version: 4
+          score: 0.0
+          distM: 171.3
+          areaM2: 212.0
+          height: 5.320296287536621
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.6035885
+          - 45.0459191
+      review:
+        quality:
+          verdict: PASS
+          score: 3.9
+          footprint_fit: 4.5
+          massing_roof: 4.0
+          openings_bays: 3.5
+          features: 3.5
+          materials: 4.0
+          held_reason: null
+          note: ship everything, quality noted; iterate up to 10 while improving
+          review_status: independent judge fdd7e071-00f7-48af-84b5-2bcd44a896ca 2026-12-31 (stage 3, see
+            JUDGE.md)
+        status: finished
+        buildingReadme: 92001864/README.md

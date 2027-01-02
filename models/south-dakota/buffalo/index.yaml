@@ -1,0 +1,293 @@
+schema: nrhp-county-index/v1
+state: south-dakota
+county: Buffalo
+countySlug: buffalo
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -99.07955982699998
+- 44.022975685000056
+- -98.97677195399994
+- 44.190608050000044
+counts:
+  entries: 3
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-100002808:
+    gersId: null
+    nrhpRefs:
+    - '100002808'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no Overture candidate within search radius
+    heldRefs: []
+    county: Buffalo
+    countySlug: buffalo
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100002808'
+      name: Long View Stock Farm
+      city: Gann Valley
+      county: Buffalo
+      address: 22182 361st Ave.
+      lon: null
+      lat: null
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100002808'
+        name: Long View Stock Farm
+        resourceType: building
+        address: 22182 361st Ave.
+        city: Gann Valley
+        county: Buffalo
+        state: SOUTH DAKOTA
+        certDate: 2018-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 5
+        point: null
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100002808.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100002808.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100002808
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'unmatched: below match bar'
+        footprints: []
+        chosen: null
+        topCandidates: []
+  b9e3f106-80c8-4fc7-b6db-0527747e0d9d:
+    gersId: b9e3f106-80c8-4fc7-b6db-0527747e0d9d
+    nrhpRefs:
+    - '99000206'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'held: bank/neighbour split in merged footprint inferred (footprint 2.5)'
+    heldRefs:
+    - '99000206'
+    county: Buffalo
+    countySlug: buffalo
+    alsoInCounties: []
+    overture:
+    - gersId: b9e3f106-80c8-4fc7-b6db-0527747e0d9d
+      version: 1
+    modelFile: 99000206/candidate.gltf
+    modelPath: 99000206/sculpt.py
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99000206'
+      name: Bank of Buffalo County
+      city: Gann Valley
+      county: Buffalo
+      address: Main St.
+      lon: -98.986770475
+      lat: 44.032960675
+      gers: b9e3f106-80c8-4fc7-b6db-0527747e0d9d
+      eave: 4.2
+      total: 5.1
+    anchor:
+      lon: -98.986770475
+      lat: 44.032960675
+      method: footprint-ring-vertex-mean
+      verified: false
+    metadata:
+      nrhp:
+        ref: '99000206'
+        name: Bank of Buffalo County
+        resourceType: building
+        address: Main St.
+        city: Gann Valley
+        county: Buffalo
+        state: SOUTH DAKOTA
+        certDate: 1999-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.98677195399995
+        - 44.03297568500005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000206.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000206.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000206
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: b9e3f106-80c8-4fc7-b6db-0527747e0d9d
+          version: 1
+        chosen:
+          gers: b9e3f106-80c8-4fc7-b6db-0527747e0d9d
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 193.6
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -98.9867705
+          - 44.0329607
+        topCandidates:
+        - gers: b9e3f106-80c8-4fc7-b6db-0527747e0d9d
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 193.6
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: e3dd4a3a-ed9b-4557-b421-d4c800953d90
+          version: 2
+          score: 32.0
+          distM: 8.0
+          areaM2: 211.6
+          height: 3.4279308319091797
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.0m
+          centroid:
+          - -98.9868118
+          - 44.0330993
+        - gers: 91ab0263-a0a9-4d40-b4fc-a901764eb49a
+          version: 2
+          score: 20.3
+          distM: 19.7
+          areaM2: 58.9
+          height: 3.612999439239502
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.7m
+          centroid:
+          - -98.9870653
+          - 44.0329466
+        - gers: c24b9c56-1da4-49eb-a1c0-b4877efb8c75
+          version: 2
+          score: 14.6
+          distM: 40.3
+          areaM2: 392.3
+          height: 4.46296501159668
+          name: Buffalo County Court House
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.58 'Buffalo County Court House'
+          centroid:
+          - -98.9869619
+          - 44.0325134
+        - gers: 1278410c-2ba4-4465-bee7-ec0033d21307
+          version: 1
+          score: 9.8
+          distM: 30.2
+          areaM2: 30.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -98.9867668
+          - 44.0332688
+      review:
+        quality:
+          verdict: HELD
+          score: 3.2
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials: 3.5
+          held_reason: 'held: bank/neighbour split in merged footprint inferred (footprint 2.5)'
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 99000206/README.md
+  unmatched-99000207:
+    gersId: null
+    nrhpRefs:
+    - '99000207'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no Overture candidate within search radius
+    heldRefs: []
+    county: Buffalo
+    countySlug: buffalo
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99000207'
+      name: Duncan Church
+      city: Gann Valley
+      county: Buffalo
+      address: SW of Crow Creek, 2 mi. S of Cty line
+      lon: -99.06955982699998
+      lat: 44.180608050000046
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99000207'
+        name: Duncan Church
+        resourceType: building
+        address: SW of Crow Creek, 2 mi. S of Cty line
+        city: Gann Valley
+        county: Buffalo
+        state: SOUTH DAKOTA
+        certDate: 1999-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -99.06955982699998
+        - 44.180608050000046
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000207.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000207.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000207
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'unmatched: below match bar'
+        footprints: []
+        chosen: null
+        topCandidates: []

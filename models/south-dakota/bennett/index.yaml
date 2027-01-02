@@ -1,0 +1,181 @@
+schema: nrhp-county-index/v1
+state: south-dakota
+county: Bennett
+countySlug: bennett
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.74644371199999
+- 43.16730296600007
+- -101.72644371199998
+- 43.18730296600007
+counts:
+  entries: 1
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 0
+  publishableRefs: 0
+models:
+  530ee137-3054-4c4d-849d-ef46e5a6289f:
+    gersId: 530ee137-3054-4c4d-849d-ef46e5a6289f
+    nrhpRefs:
+    - '13000570'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'held: centred placement in too-big footprint inferred/unverified (footprint 2.5); roof
+      colour regression'
+    heldRefs:
+    - '13000570'
+    county: Bennett
+    countySlug: bennett
+    alsoInCounties: []
+    overture:
+    - gersId: 530ee137-3054-4c4d-849d-ef46e5a6289f
+      version: 1
+    modelFile: 13000570/candidate.gltf
+    modelPath: 13000570/sculpt.py
+    bytes: null
+    sha256: null
+    web:
+    - ref: '13000570'
+      name: Inland Theater
+      city: Martin
+      county: Bennett
+      address: 306 Main
+      lon: -101.73590215
+      lat: 43.175374575
+      gers: 530ee137-3054-4c4d-849d-ef46e5a6289f
+      eave: 7.0
+      total: 9.8
+    anchor:
+      lon: -101.73590215
+      lat: 43.175374575
+      method: footprint-ring-vertex-mean
+      verified: false
+    metadata:
+      nrhp:
+        ref: '13000570'
+        name: Inland Theater
+        resourceType: building
+        address: 306 Main
+        city: Martin
+        county: Bennett
+        state: SOUTH DAKOTA
+        certDate: 2013-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.73644371199998
+        - 43.17730296600007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/13000570.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/13000570.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/13000570
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: reassigned by sculptor on size/address/name convergence; see building README
+        footprints:
+        - gersId: 530ee137-3054-4c4d-849d-ef46e5a6289f
+          version: 1
+        chosen:
+          gers: 530ee137-3054-4c4d-849d-ef46e5a6289f
+          version: 1
+          score: 25.0
+          distM: 206.1
+          areaM2: 284.8
+          height: null
+          name: Inland Theater
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - name-sim 1.00 'Inland Theater'
+          centroid: &id003
+          - -101.7359022
+          - 43.1753746
+        topCandidates:
+        - gers: 65619fa7-1915-424e-89a4-b5fb3d1d1d32
+          version: 4
+          score: 26.6
+          distM: 13.4
+          areaM2: 77.0
+          height: 5.718916416168213
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 13.4m
+          centroid:
+          - -101.7363084
+          - 43.1771554
+        - gers: b992e5c2-797b-4825-9293-560ef8ce4f3d
+          version: 4
+          score: 25.7
+          distM: 14.3
+          areaM2: 53.7
+          height: 5.117445945739746
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 14.3m
+          centroid:
+          - -101.736558
+          - 43.1771388
+        - gers: 530ee137-3054-4c4d-849d-ef46e5a6289f
+          version: 1
+          score: 25.0
+          distM: 206.1
+          areaM2: 284.8
+          height: null
+          name: Inland Theater
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: d8674b94-7449-44a2-b43f-c587649b0fde
+          version: 4
+          score: 7.1
+          distM: 32.9
+          areaM2: 141.8
+          height: 5.909136772155762
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.7362547
+          - 43.1776367
+        - gers: 489e6e85-88f9-4a24-a231-654d393cb8cf
+          version: 2
+          score: 0.8
+          distM: 39.2
+          areaM2: 196.4
+          height: 4.9289231300354
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.7359521
+          - 43.1775706
+      review:
+        quality:
+          verdict: HELD
+          score: 3.1
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.5
+          materials: 3.0
+          held_reason: 'held: centred placement in too-big footprint inferred/unverified (footprint 2.5);
+            roof colour regression'
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 13000570/README.md

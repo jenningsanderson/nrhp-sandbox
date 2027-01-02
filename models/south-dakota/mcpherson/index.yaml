@@ -1,0 +1,233 @@
+schema: nrhp-county-index/v1
+state: south-dakota
+county: McPherson
+countySlug: mcpherson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -98.95885147199995
+- 45.71337522500004
+- -98.92985989199995
+- 45.73751996700003
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  unmatched-86001476:
+    gersId: null
+    nrhpRefs:
+    - '86001476'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no Overture candidate within search radius
+    heldRefs: []
+    county: McPherson
+    countySlug: mcpherson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86001476'
+      name: Hoffman, Amos, House
+      city: Leola
+      county: McPherson
+      address: SD 10
+      lon: -98.94885147199994
+      lat: 45.727519967000035
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86001476'
+        name: Hoffman, Amos, House
+        resourceType: building
+        address: SD 10
+        city: Leola
+        county: McPherson
+        state: SOUTH DAKOTA
+        certDate: 1986-08-
+        status: Removed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.94885147199994
+        - 45.727519967000035
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86001476.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86001476.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86001476
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'unmatched: below match bar'
+        footprints: []
+        chosen: null
+        topCandidates: []
+  202e6752-186a-4fb1-96c1-b87e013265ca:
+    gersId: 202e6752-186a-4fb1-96c1-b87e013265ca
+    nrhpRefs:
+    - '86003020'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: McPherson
+    countySlug: mcpherson
+    alsoInCounties: []
+    overture:
+    - gersId: 202e6752-186a-4fb1-96c1-b87e013265ca
+      version: 2
+    modelFile: 86003020/candidate.gltf
+    modelPath: 86003020/sculpt.py
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86003020'
+      name: McPherson County Courthouse
+      city: Leola
+      county: McPherson
+      address: SD 10
+      lon: -98.93998232
+      lat: 45.723300315
+      gers: 202e6752-186a-4fb1-96c1-b87e013265ca
+      eave: 11.0
+      total: 12.0
+    anchor:
+      lon: -98.93998232
+      lat: 45.723300315
+      method: footprint-ring-vertex-mean
+      verified: false
+    metadata:
+      nrhp:
+        ref: '86003020'
+        name: McPherson County Courthouse
+        resourceType: building
+        address: SD 10
+        city: Leola
+        county: McPherson
+        state: SOUTH DAKOTA
+        certDate: 1986-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -98.93985989199996
+        - 45.72337522500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003020.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86003020.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86003020
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: 202e6752-186a-4fb1-96c1-b87e013265ca
+          version: 2
+        chosen:
+          gers: 202e6752-186a-4fb1-96c1-b87e013265ca
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 678.5
+          height: 5.345062732696533
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -98.9399814
+          - 45.7233022
+        topCandidates:
+        - gers: 202e6752-186a-4fb1-96c1-b87e013265ca
+          version: 2
+          score: 90.0
+          distM: 0.0
+          areaM2: 678.5
+          height: 5.345062732696533
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: a7fef75c-c4fd-4b98-bea6-110d0e36c3bc
+          version: 4
+          score: 0.0
+          distM: 290.6
+          areaM2: 213.9
+          height: 4.696963787078857
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9388575
+          - 45.7207835
+        - gers: 2e516af4-20fe-49d0-9845-e3d5ebf257c9
+          version: 4
+          score: 0.0
+          distM: 283.1
+          areaM2: 192.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9405088
+          - 45.7208008
+        - gers: ec17c91e-4cdc-4c96-b324-d4aaa1abfd6e
+          version: 4
+          score: 0.0
+          distM: 279.3
+          areaM2: 193.3
+          height: 4.393097400665283
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.940206
+          - 45.720823
+        - gers: 0e8f708b-4044-4601-8327-a9919dbcaa48
+          version: 4
+          score: 0.0
+          distM: 277.2
+          areaM2: 197.5
+          height: 4.214646816253662
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -98.9396443
+          - 45.7208395
+      review:
+        quality:
+          verdict: PASS
+          score: 3.6
+          footprint_fit: 4.5
+          massing_roof: 3.5
+          openings_bays: 3.5
+          features: 3.0
+          materials: 3.5
+          held_reason: null
+          review_status: independent re-judge 81a3f36f-e636-4b00-9e32-1efbeb6546a0 2026-12-31 (stage 5,
+            see JUDGE.md)
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: finished
+        buildingReadme: 86003020/README.md

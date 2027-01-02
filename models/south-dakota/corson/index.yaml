@@ -1,0 +1,323 @@
+schema: nrhp-county-index/v1
+state: south-dakota
+county: Corson
+countySlug: corson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS cultural_resources/nrhp_locations query 2026-12-31 (State=SOUTH DAKOTA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -101.30270020599995
+- 45.50888188700008
+- -100.47558546899994
+- 45.88039122900006
+counts:
+  entries: 4
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 3
+  publishableRefs: 0
+models:
+  unmatched-06001008:
+    gersId: null
+    nrhpRefs:
+    - 06001008
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'object: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Corson
+    countySlug: corson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 06001008
+      name: Sitting Bull Monument
+      city: Mobridge
+      county: Corson
+      address: SE 1/4 of SE 1/4 of Sec 13 T18 R29
+      lon: -100.48558546899994
+      lat: 45.51888188700008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 06001008
+        name: Sitting Bull Monument
+        resourceType: object
+        address: SE 1/4 of SE 1/4 of Sec 13 T18 R29
+        city: Mobridge
+        county: Corson
+        state: SOUTH DAKOTA
+        certDate: 2006-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -100.48558546899994
+        - 45.51888188700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06001008.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06001008.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06001008
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier object
+        footprints: []
+        chosen: null
+        topCandidates: []
+  f7390e64-ec3c-4305-a8e7-458056f562fa:
+    gersId: f7390e64-ec3c-4305-a8e7-458056f562fa
+    nrhpRefs:
+    - '89000832'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'held: centred placement in oversize footprint inferred (footprint 2.5); oversize south
+      windows/sign placement'
+    heldRefs:
+    - '89000832'
+    county: Corson
+    countySlug: corson
+    alsoInCounties: []
+    overture:
+    - gersId: f7390e64-ec3c-4305-a8e7-458056f562fa
+      version: 4
+    modelFile: 89000832/candidate.gltf
+    modelPath: 89000832/sculpt.py
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89000832'
+      name: Harding Schoolhouse
+      city: Trail City
+      county: Corson
+      address: 5.5 mi. NW of Trail City
+      lon: -100.833256
+      lat: 45.5526805
+      gers: f7390e64-ec3c-4305-a8e7-458056f562fa
+      eave: 3.2
+      total: 5.4
+    anchor:
+      lon: -100.833256
+      lat: 45.5526805
+      method: footprint-ring-vertex-mean
+      verified: false
+    metadata:
+      nrhp:
+        ref: '89000832'
+        name: Harding Schoolhouse
+        resourceType: building
+        address: 5.5 mi. NW of Trail City
+        city: Trail City
+        county: Corson
+        state: SOUTH DAKOTA
+        certDate: 1989-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -100.83320366599997
+        - 45.55262675500006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000832.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000832.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000832
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: chosen candidate accepted
+        footprints:
+        - gersId: f7390e64-ec3c-4305-a8e7-458056f562fa
+          version: 4
+        chosen:
+          gers: f7390e64-ec3c-4305-a8e7-458056f562fa
+          version: 4
+          score: 36.9
+          distM: 3.1
+          areaM2: 69.9
+          height: null
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.1m
+          centroid: &id003
+          - -100.833256
+          - 45.5526805
+        topCandidates:
+        - gers: f7390e64-ec3c-4305-a8e7-458056f562fa
+          version: 4
+          score: 36.9
+          distM: 3.1
+          areaM2: 69.9
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        quality:
+          verdict: HELD
+          score: 3.0
+          footprint_fit: 2.5
+          massing_roof: 3.5
+          openings_bays: 3.0
+          features: 3.0
+          materials: 3.0
+          held_reason: 'held: centred placement in oversize footprint inferred (footprint 2.5); oversize
+            south windows/sign placement'
+          review_status: independent re-judge 63b41638-e068-42b4-99e4-042eba3ff1fd 2026-12-31 (stage 5,
+            see JUDGE.md); stage-3 judge d96617d4-34b4-41bb-b7eb-0d843f071b02
+          note: ship everything, quality noted; iterate up to 10 while improving
+        status: held
+        buildingReadme: 89000832/README.md
+  unmatched-93001279:
+    gersId: null
+    nrhpRefs:
+    - '93001279'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: census entry only, no single defensible building footprint forced; contributing
+      buildings not individually matched this run'
+    heldRefs: []
+    county: Corson
+    countySlug: corson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '93001279'
+      name: South Dakota Dept. of Transportation Bridge No. 16-570-054
+      city: McLaughlin
+      county: Corson
+      address: Local rd. over Oak Cr.
+      lon: -100.83163167799995
+      lat: 45.87039122900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '93001279'
+        name: South Dakota Dept. of Transportation Bridge No. 16-570-054
+        resourceType: structure
+        address: Local rd. over Oak Cr.
+        city: McLaughlin
+        county: Corson
+        state: SOUTH DAKOTA
+        certDate: 1993-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -100.83163167799995
+        - 45.87039122900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/93001279.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/93001279.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/93001279
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier structure
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: c0556924-9c8f-4eee-a9cb-de5522d9d7b7
+          version: 4
+          score: 0.0
+          distM: 244.5
+          areaM2: 116.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -100.8303618
+          - 45.8724722
+  unmatched-95000817:
+    gersId: null
+    nrhpRefs:
+    - '95000817'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: top candidate score 0.0 at 139 m below match bar (score>=34 or <=25 m with road/name convergence);
+      no defensible footprint
+    heldRefs: []
+    county: Corson
+    countySlug: corson
+    alsoInCounties: []
+    overture: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '95000817'
+      name: Holy Spirit Chapel
+      city: Firesteel
+      county: Corson
+      address: SE of SD 65 crossing of Grand R., N of Firesteel
+      lon: -101.29270020599995
+      lat: 45.62695518900006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '95000817'
+        name: Holy Spirit Chapel
+        resourceType: building
+        address: SE of SD 65 crossing of Grand R., N of Firesteel
+        city: Firesteel
+        county: Corson
+        state: SOUTH DAKOTA
+        certDate: 1995-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -101.29270020599995
+        - 45.62695518900006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/95000817.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/95000817.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/95000817
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'unmatched: below match bar'
+        footprints: []
+        chosen: null
+        topCandidates:
+        - gers: ccd9a78c-bcc3-4a2b-a551-3c123cf55cea
+          version: 4
+          score: 0.0
+          distM: 139.2
+          areaM2: 80.8
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -101.2935315
+          - 45.6257955
