@@ -1,0 +1,188 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Pamlico
+countySlug: pamlico
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -76.765803
+- 35.026762
+- -76.726657
+- 35.090438
+counts:
+  entries: 2
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 1
+  publishableRefs: 1
+models:
+  7ea80d70-8dea-4a47-ac56-6acf853b6e0a:
+    gersId: 7ea80d70-8dea-4a47-ac56-6acf853b6e0a
+    nrhpRefs:
+    - '100009232'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Pamlico
+    countySlug: pamlico
+    alsoInCounties: []
+    overture:
+    - gersId: 7ea80d70-8dea-4a47-ac56-6acf853b6e0a
+      version: 1
+    footprintProblem: none
+    modelFile: 100009232/candidate.gltf
+    modelPath: models/north-carolina/pamlico/100009232/candidate.gltf
+    bytes: 132949
+    sha256: 2b5c13727360f96dba2381a567a77c36af0e5cbcd069fac081e859ff508f7a3f
+    web:
+    - ref: '100009232'
+      name: Holt’s Chapel School
+      city: Oriental
+      county: Pamlico
+      address: 136 Janiero Rd.
+      lon: -76.75276107500001
+      lat: 35.03676046666667
+      gers: 7ea80d70-8dea-4a47-ac56-6acf853b6e0a
+      eave: 3.7
+      total: 6.4
+    anchor:
+      lon: -76.75276107500001
+      lat: 35.03676046666667
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d0000006054f76d2d3053c03d8a2947b784414030d05a762d3053c04832ab77b8844140715d8cdc2e3053c0d7be805eb884414012f92ea52e3053c08e870849b08441404e8de1fb2c3053c07c783b67b084414013e85d062d3053c058f844e8b184414084d151b32c3053c0693524eeb1844140e90c8cbc2c3053c045871b4bb3844140e3ab787e2c3053c0c2042450b384414042e2c3912c3053c0ea1b3d23b684414013d154f42c3053c0441f871cb6844140e34cb8fc2c3053c07946b64eb78441406054f76d2d3053c03d8a2947b7844140
+      bbox:
+      - -76.7528602
+      - 35.0366298
+      - -76.7527157
+      - 35.0368795
+    metadata:
+      nrhp:
+        ref: '100009232'
+        name: Holt’s Chapel School
+        resourceType: building
+        address: 136 Janiero Rd.
+        city: Oriental
+        county: Pamlico
+        state: NORTH CAROLINA
+        certDate: 2023-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -76.75280299999997
+        - 35.03676200000007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100009232.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100009232.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100009232
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 7ea80d70-8dea-4a47-ac56-6acf853b6e0a
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 291.4
+          height: null
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -76.752794
+          - 35.0367532
+        topCandidates:
+        - gers: 7ea80d70-8dea-4a47-ac56-6acf853b6e0a
+          version: 1
+          score: 90.0
+          distM: 0.0
+          areaM2: 291.4
+          height: null
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+      review:
+        sculptorAgent: 77ab2823-cb50-4bfe-b96d-a422043dae6e ncA
+        judgeAgent: dd416701-3708-4e80-8337-67aa9f04ec3c J1 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 4.0
+        - 3.5
+        - 3.5
+        - 4.5
+        mean: 3.9
+        verdict: PASS
+        largestDiscrepancy: inset porches lack posts/railings and cloakroom/industrial partition and shed roofs are approximated
+          from footprint steps
+        judgeRounds: 1
+  unmatched-73001364:
+    gersId: null
+    nrhpRefs:
+    - '73001364'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidate footprint within 300m of NRHP point
+    heldRefs: []
+    county: Pamlico
+    countySlug: pamlico
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '73001364'
+      name: China Grove
+      city: Oriental
+      county: Pamlico
+      address: 3 mi. SW of Oriental on SR 1302
+      lon: -76.73965711699998
+      lat: 35.080438214000026
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '73001364'
+        name: China Grove
+        resourceType: building
+        address: 3 mi. SW of Oriental on SR 1302
+        city: Oriental
+        county: Pamlico
+        state: NORTH CAROLINA
+        certDate: 1973-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -76.73965711699998
+        - 35.080438214000026
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/73001364.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/73001364.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/73001364
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates: []
+      review: null

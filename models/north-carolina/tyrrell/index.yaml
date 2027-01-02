@@ -1,0 +1,450 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Tyrrell
+countySlug: tyrrell
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -76.267943
+- 35.907431
+- -76.238841
+- 35.928259
+counts:
+  entries: 3
+  finished: 1
+  held: 0
+  queued: 0
+  unmatched: 2
+  publishableRefs: 1
+models:
+  df1e8969-9415-4424-a6c1-c1f5ab6ac0ed:
+    gersId: df1e8969-9415-4424-a6c1-c1f5ab6ac0ed
+    nrhpRefs:
+    - '79001756'
+    status: finished
+    publishable: true
+    held: false
+    heldReason: null
+    heldRefs: []
+    county: Tyrrell
+    countySlug: tyrrell
+    alsoInCounties: []
+    overture:
+    - gersId: df1e8969-9415-4424-a6c1-c1f5ab6ac0ed
+      version: 1
+    footprintProblem: none
+    modelFile: 79001756/candidate.gltf
+    modelPath: models/north-carolina/tyrrell/79001756/candidate.gltf
+    bytes: 306728
+    sha256: 222c5a40b02a719dbeadfb156821ff0b7059bfcd817727e44053ccff93aa9da4
+    web:
+    - ref: '79001756'
+      name: Tyrrell County Courthouse
+      city: Columbia
+      county: Tyrrell
+      address: Main and Broad Sts.
+      lon: -76.25194315
+      lat: 35.917562525
+      gers: df1e8969-9415-4424-a6c1-c1f5ab6ac0ed
+      eave: 7.8
+      total: 10.6
+    anchor:
+      lon: -76.25194315
+      lat: 35.917562525
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000005000000c5ff1d51211053c0eefec23c75f541408aa251cb201053c03895568d6ff54140fcd9345b1e1053c0de49552470f54140383701e11e1053c0fff3ead275f54140c5ff1d51211053c0eefec23c75f54140
+      bbox:
+      - -76.2520335
+      - 35.9174668
+      - -76.2518528
+      - 35.9176582
+    metadata:
+      nrhp:
+        ref: '79001756'
+        name: Tyrrell County Courthouse
+        resourceType: building
+        address: Main and Broad Sts.
+        city: Columbia
+        county: Tyrrell
+        state: NORTH CAROLINA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -76.25217598599994
+        - 35.91764070800008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001756.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001756.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001756
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: df1e8969-9415-4424-a6c1-c1f5ab6ac0ed
+          version: 1
+          score: 52.1
+          distM: 12.9
+          areaM2: 265.2
+          height: null
+          name: Tyrrell County Courthouse
+          sources: &id001
+          - OpenStreetMap
+          evidence: &id002
+          - dist 12.9m
+          - name-sim 1.00 'Tyrrell County Courthouse'
+          centroid: &id003
+          - -76.2519432
+          - 35.9175625
+        topCandidates:
+        - gers: df1e8969-9415-4424-a6c1-c1f5ab6ac0ed
+          version: 1
+          score: 52.1
+          distM: 12.9
+          areaM2: 265.2
+          height: null
+          name: Tyrrell County Courthouse
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8c6d4319-463c-49d4-a587-306ce84ac973
+          version: 2
+          score: 19.8
+          distM: 20.2
+          areaM2: 119.2
+          height: 3.0229239463806152
+          name: Wheless & Whelees PLLC
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.2m
+          centroid:
+          - -76.2522387
+          - 35.9178878
+        - gers: 08f98652-e4cb-4cf8-9f85-e22dc259f29b
+          version: 2
+          score: 17.0
+          distM: 84.3
+          areaM2: 927.0
+          height: 3.3222544193267822
+          name: Tyrrell County Library
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.68 'Tyrrell County Library'
+          centroid:
+          - -76.2511816
+          - 35.9181544
+        - gers: d59f770f-29b5-43c3-9a9c-82f8b0d0c7f9
+          version: 2
+          score: 15.8
+          distM: 110.1
+          areaM2: 422.1
+          height: 3.2416880130767822
+          name: Tyrrell County Health Department
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.63 'Tyrrell County Health Department'
+          centroid:
+          - -76.2519377
+          - 35.9187685
+        - gers: 1b13f051-62d5-4d3e-9a7b-aa1010efe570
+          version: 1
+          score: 15.2
+          distM: 44.1
+          areaM2: 76.7
+          height: null
+          name: Tyrrell County Sheriff's Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.61 'Tyrrell County Sheriff's Office'
+          centroid:
+          - -76.2516562
+          - 35.917479
+      review:
+        sculptorAgent: 77ab2823-cb50-4bfe-b96d-a422043dae6e ncA
+        judgeAgent: dd416701-3708-4e80-8337-67aa9f04ec3c J1 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 4.0
+        - 3.0
+        - 3.5
+        - 3.5
+        - 4.5
+        mean: 3.7
+        verdict: PASS
+        largestDiscrepancy: front orientation (north short elevation) and five-bay sides are inferred, and the centre front
+          arch/door are duplicated/overlapping in openings()
+        judgeRounds: 1
+  unmatched-92000078:
+    gersId: null
+    nrhpRefs:
+    - '92000078'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'structure: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Tyrrell
+    countySlug: tyrrell
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000078'
+      name: Scuppernong River Bridge
+      city: Columbia
+      county: Tyrrell
+      address: US 64 Bus. across the Scuppernong R.
+      lon: -76.25494344799995
+      lat: 35.91743149200005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000078'
+        name: Scuppernong River Bridge
+        resourceType: structure
+        address: US 64 Bus. across the Scuppernong R.
+        city: Columbia
+        county: Tyrrell
+        state: NORTH CAROLINA
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -76.25494344799995
+        - 35.91743149200005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000078.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000078.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000078
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: a2405c38-f295-42ff-ad45-6def98340c45
+          version: 2
+          score: 0.0
+          distM: 175.8
+          areaM2: 554.2
+          height: 4.570711612701416
+          name: Tyrrell County Visitor's Center
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.2538021
+          - 35.9159427
+        - gers: 038668c5-e805-49de-b41f-e18a1c1927b4
+          version: 1
+          score: 0.0
+          distM: 158.7
+          areaM2: 23.5
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.2534943
+          - 35.9165722
+        - gers: dac67784-58bc-4bf0-abeb-20f7ade8a5ad
+          version: 2
+          score: 0.0
+          distM: 152.4
+          areaM2: 588.1
+          height: 5.089742183685303
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.2533018
+          - 35.9167004
+        - gers: a4e0395a-9a1d-4933-98cb-52ef57bcddd5
+          version: 1
+          score: 0.0
+          distM: 74.4
+          areaM2: 722.7
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.2541237
+          - 35.9169277
+        - gers: d3363d4e-8ba3-4e57-8913-39878c60e3a3
+          version: 1
+          score: 0.0
+          distM: 72.0
+          areaM2: 14.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.2541804
+          - 35.9171747
+      review: null
+  unmatched-94000219:
+    gersId: null
+    nrhpRefs:
+    - '94000219'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Tyrrell
+    countySlug: tyrrell
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '94000219'
+      name: Columbia Historic District
+      city: Columbia
+      county: Tyrrell
+      address: Roughly bounded by the Scuppernong R., US 64, Road St. and Howard St.
+      lon: -76.25184148805195
+      lat: 35.91825926699486
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '94000219'
+        name: Columbia Historic District
+        resourceType: district
+        address: Roughly bounded by the Scuppernong R., US 64, Road St. and Howard St.
+        city: Columbia
+        county: Tyrrell
+        state: NORTH CAROLINA
+        certDate: 1994-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 119
+        point:
+        - -76.25184148805195
+        - 35.91825926699486
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/94000219.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/94000219.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/94000219
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: e9715bef-5fa1-45ae-a56a-3c11e53c2f18
+          version: 1
+          score: 66.9
+          distM: 3.1
+          areaM2: 75.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 3.1m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -76.2517526
+          - 35.9182168
+        - gers: ac42a3c2-616f-4a94-96f4-44cfa0480b10
+          version: 2
+          score: 61.8
+          distM: 8.2
+          areaM2: 100.5
+          height: 3.2896175384521484
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 8.2m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -76.2518352
+          - 35.9183862
+        - gers: 4f983c66-ec4e-40a7-83ba-3f44c75b69cb
+          version: 2
+          score: 54.0
+          distM: 16.0
+          areaM2: 213.6
+          height: 3.5892961025238037
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 16.0m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -76.2516556
+          - 35.9184121
+        - gers: 6bcaf4b5-faf3-45c0-8c00-4e1d4233fb10
+          version: 1
+          score: 50.2
+          distM: 19.8
+          areaM2: 30.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 19.8m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -76.2520691
+          - 35.9183656
+        - gers: b5106481-f0c3-418c-a614-8afd47b65a35
+          version: 2
+          score: 48.7
+          distM: 21.3
+          areaM2: 178.7
+          height: 4.506954193115234
+          name: Rose & Johnson, PC
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -76.2518918
+          - 35.9179758
+      review: null

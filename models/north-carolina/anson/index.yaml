@@ -1,0 +1,730 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Anson
+countySlug: anson
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -80.319922
+- 34.863524
+- -80.063455
+- 34.987097
+counts:
+  entries: 7
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 5
+  publishableRefs: 0
+models:
+  49bdeb43-c882-4afb-ad80-ca94d10e8e64:
+    gersId: 49bdeb43-c882-4afb-ad80-ca94d10e8e64
+    nrhpRefs:
+    - '12000601'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity_held
+      assumptive <=25m score 18.6<34
+    heldRefs:
+    - '12000601'
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture:
+    - gersId: 49bdeb43-c882-4afb-ad80-ca94d10e8e64
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 12000601/candidate.gltf
+    modelPath: models/north-carolina/anson/12000601/candidate.gltf
+    bytes: 73248
+    sha256: d24f212320ad51a827a8b6b87c62a96278dd1ddb1e814bf6179f2712938c6fa2
+    web:
+    - ref: '12000601'
+      name: Barrett--Faulkner House
+      city: Peachland
+      county: Anson
+      address: 2063 Monroe-White Store Rd.
+      lon: -80.307059375
+      lat: 34.905302175
+      gers: 49bdeb43-c882-4afb-ad80-ca94d10e8e64
+      eave: 3.7
+      total: 6.3
+    anchor:
+      lon: -80.307059375
+      lat: 34.905302175
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000500000028716770a51354c05d5727c2e1734140fd2d01f8a71354c01baa189de273414003a61d48a81354c0d5a76620e0734140f948efc0a51354c082959e44df73414028716770a51354c05d5727c2e1734140
+      bbox:
+      - -80.3071461
+      - 34.9052511
+      - -80.3069726
+      - 34.9053532
+    metadata:
+      nrhp:
+        ref: '12000601'
+        name: Barrett--Faulkner House
+        resourceType: building
+        address: 2063 Monroe-White Store Rd.
+        city: Peachland
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 2012-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.30692204099995
+        - 34.90506648400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/12000601.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/12000601.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/12000601
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity_held assumptive <=25m score 18.6<34
+        chosen:
+          gers: 49bdeb43-c882-4afb-ad80-ca94d10e8e64
+          version: 4
+          score: 18.6
+          distM: 21.4
+          areaM2: 123.8
+          height: 5.871376991271973
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 21.4m
+          centroid: &id003
+          - -80.3070594
+          - 34.9053022
+        topCandidates:
+        - gers: 49bdeb43-c882-4afb-ad80-ca94d10e8e64
+          version: 4
+          score: 18.6
+          distM: 21.4
+          areaM2: 123.8
+          height: 5.871376991271973
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8e2bddfe-b408-4375-ad92-760b3a384e70
+          version: 4
+          score: 0.0
+          distM: 128.2
+          areaM2: 152.3
+          height: 3.8613924980163574
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.305694
+          - 34.9057859
+      review:
+        sculptorAgent: acf7dc7d-ab04-419a-8bf0-6a58a346a142 ncC
+        judgeAgent: 9a8ff4e0-6d29-4971-95e7-76c0ebfe3479 J2 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: identity is unverified (score 18.6, 21.4m, no name/address in footprint) and porch, twin end chimneys,
+          colour and front orientation are invented, with no dogtrot plan expressed
+        judgeRounds: 1
+  unmatched-15000201:
+    gersId: null
+    nrhpRefs:
+    - '15000201'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'site: tier S, never forced into a building footprint'
+    heldRefs: []
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '15000201'
+      name: Westview Cemetery
+      city: Wadesboro
+      county: Anson
+      address: W. of Madison Ave., S. of Henry St.
+      lon: -80.08507087899994
+      lat: 34.97074253100004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '15000201'
+        name: Westview Cemetery
+        resourceType: site
+        address: W. of Madison Ave., S. of Henry St.
+        city: Wadesboro
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 2015-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 0
+        point:
+        - -80.08507087899994
+        - 34.97074253100004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/15000201.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/15000201.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/15000201
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier S
+        chosen: null
+        topCandidates:
+        - gers: 698df34f-d973-48fb-878f-e2d60681ef1e
+          version: 4
+          score: 0.0
+          distM: 157.8
+          areaM2: 87.2
+          height: 3.784959077835083
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0836387
+          - 34.9698708
+        - gers: acb11c3c-67b0-4302-ae15-f8efdd830dfb
+          version: 4
+          score: 0.0
+          distM: 140.1
+          areaM2: 125.6
+          height: 5.491837978363037
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0837759
+          - 34.9699545
+        - gers: 9be3b549-c06c-4d8a-a970-79f2caa38943
+          version: 4
+          score: 0.0
+          distM: 78.5
+          areaM2: 138.6
+          height: 4.478295803070068
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0843332
+          - 34.9702735
+        - gers: 5fd9ed05-856d-4671-8e57-7b98073660d1
+          version: 4
+          score: 0.0
+          distM: 58.2
+          areaM2: 130.3
+          height: 4.222422122955322
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0845506
+          - 34.9703589
+        - gers: 156606e9-c5fb-4f41-9cf4-95f185f8aed7
+          version: 4
+          score: 0.0
+          distM: 104.2
+          areaM2: 176.1
+          height: 5.010183811187744
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0838639
+          - 34.9707906
+      review: null
+  ca2979ce-b908-4f8e-989f-acbc15e935c5:
+    gersId: ca2979ce-b908-4f8e-989f-acbc15e935c5
+    nrhpRefs:
+    - '72000923'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; identity_held
+      assumptive <=25m score 32.7<34 merged two-house footprint
+    heldRefs:
+    - '72000923'
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture:
+    - gersId: ca2979ce-b908-4f8e-989f-acbc15e935c5
+      version: 4
+    footprintProblem: one-of-several
+    modelFile: 72000923/candidate.gltf
+    modelPath: models/north-carolina/anson/72000923/candidate.gltf
+    bytes: 86875
+    sha256: 881857e45c04ba6c65aec770acc0db579669a89eb527cad9d0e9e2f1655f6a58
+    web:
+    - ref: '72000923'
+      name: Boggan-Hammond House and Alexander Little Wing
+      city: Wadesboro
+      county: Anson
+      address: 210 Wade St.
+      lon: -80.08070312222223
+      lat: 34.965248188888886
+      gers: ca2979ce-b908-4f8e-989f-acbc15e935c5
+      eave: 6.3
+      total: 8.5
+    anchor:
+      lon: -80.08070312222223
+      lat: 34.965248188888886
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000013000000a4833f0d290554c07b01ac448f7b4140851ca55c2b0554c0343b41518f7b41404f7c105d2b0554c0b76114048f7b4140900cdefc2b0554c00a606f078f7b414078ca0f012c0554c0ee388fd48c7b4140b4ce53782b0554c02ffa0ad28c7b41407f2ebf782b0554c0051f39888c7b4140cce20f502b0554c0051f39888c7b4140f661bd512b0554c0f49fda858b7b414062d630e8290554c04da3247f8b7b414002b7eee6290554c0c4d3861e8c7b41409703988d290554c02f14b01d8c7b4140cda32c8d290554c01d33f55f8c7b4140cd02ed0e290554c0f4b3475e8c7b414003a3810e290554c05f5095a58c7b4140b0ecdd7a280554c0a01111a38c7b41405cee8277280554c040e9faf48e7b414021ea3e00290554c06968a8f68e7b4140a4833f0d290554c07b01ac448f7b4140
+      bbox:
+      - -80.0808108
+      - 34.9651946
+      - -80.0805949
+      - 34.9653112
+    metadata:
+      nrhp:
+        ref: '72000923'
+        name: Boggan-Hammond House and Alexander Little Wing
+        resourceType: building
+        address: 210 Wade St.
+        city: Wadesboro
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 1972-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.08061963199998
+        - 34.96515412000008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000923.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000923.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000923
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; identity_held assumptive <=25m score 32.7<34 merged two-house footprint
+        chosen:
+          gers: ca2979ce-b908-4f8e-989f-acbc15e935c5
+          version: 4
+          score: 32.7
+          distM: 7.3
+          areaM2: 204.1
+          height: 4.066294193267822
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 7.3m
+          centroid: &id006
+          - -80.0807045
+          - 34.9652592
+        topCandidates:
+        - gers: ca2979ce-b908-4f8e-989f-acbc15e935c5
+          version: 4
+          score: 32.7
+          distM: 7.3
+          areaM2: 204.1
+          height: 4.066294193267822
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 209262f7-e589-44f9-8f34-f0aeb3df2529
+          version: 4
+          score: 19.0
+          distM: 21.0
+          areaM2: 231.4
+          height: 4.906980037689209
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 21.0m
+          centroid:
+          - -80.0805111
+          - 34.9648831
+        - gers: 0d65e1cb-2160-4f01-8660-ade8f6e9d6fe
+          version: 4
+          score: 5.4
+          distM: 34.6
+          areaM2: 318.7
+          height: 4.282149314880371
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0810771
+          - 34.9652594
+        - gers: bbe5fae6-e598-45c4-9503-99eca5954773
+          version: 4
+          score: 0.0
+          distM: 158.3
+          areaM2: 1579.4
+          height: 3.737393856048584
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0814057
+          - 34.9636773
+        - gers: d9723381-3434-4fe5-a5dd-b27d1d2594aa
+          version: 4
+          score: 0.0
+          distM: 171.6
+          areaM2: 173.9
+          height: 7.188446521759033
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0821007
+          - 34.9640865
+      review:
+        sculptorAgent: acf7dc7d-ab04-419a-8bf0-6a58a346a142 ncC
+        judgeAgent: 9a8ff4e0-6d29-4971-95e7-76c0ebfe3479 J2 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 3.0
+        - 3.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: two separated houses (Little Wing fronting Wade St, Boggan-Hammond behind it with garden between)
+          are modelled side-by-side east-west as two ~11m-deep volumes filling one stepped footprint
+        judgeRounds: 1
+  unmatched-87001161:
+    gersId: null
+    nrhpRefs:
+    - '87001161'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 175.5m score 0.0'
+    heldRefs: []
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87001161'
+      name: US Post Office
+      city: Wadesboro
+      county: Anson
+      address: 105--111 Martin St.
+      lon: -80.07645454899995
+      lat: 34.977097411000045
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87001161'
+        name: US Post Office
+        resourceType: building
+        address: 105--111 Martin St.
+        city: Wadesboro
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 1987-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -80.07645454899995
+        - 34.977097411000045
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87001161.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87001161.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87001161
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: 17870c65-5444-4e5b-b0e7-722f5bdd5115
+          version: 4
+          score: 0.0
+          distM: 175.5
+          areaM2: 432.1
+          height: 5.038218975067139
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0772551
+          - 34.9754724
+        - gers: e9e3fd14-c448-4973-9954-764081936aeb
+          version: 4
+          score: 0.0
+          distM: 194.0
+          areaM2: 113.6
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0751791
+          - 34.9756158
+        - gers: bab77187-ebe3-4da5-968d-dc3661ae52ff
+          version: 4
+          score: 0.0
+          distM: 187.9
+          areaM2: 165.0
+          height: 3.4489669799804688
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0779073
+          - 34.9757812
+        - gers: 27468bb6-df1f-4c51-87cf-88400f6800eb
+          version: 4
+          score: 0.0
+          distM: 159.0
+          areaM2: 164.1
+          height: 3.5551774501800537
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0773631
+          - 34.9757998
+        - gers: a5bdcdff-4da0-4be6-84ee-2e60cc6e0adb
+          version: 4
+          score: 0.0
+          distM: 166.0
+          areaM2: 171.4
+          height: 2.938305377960205
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -80.0776617
+          - 34.9758658
+      review: null
+  unmatched-89000496:
+    gersId: null
+    nrhpRefs:
+    - '89000496'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '89000496'
+      name: Horne, Billy, Farm
+      city: Polkton
+      county: Anson
+      address: NC 1246, .5 mi. W of jct. NC 1240
+      lon: -80.25528093569456
+      lat: 34.94163080593389
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '89000496'
+        name: Horne, Billy, Farm
+        resourceType: district
+        address: NC 1246, .5 mi. W of jct. NC 1240
+        city: Polkton
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 1989-06-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -80.25528093569456
+        - 34.94163080593389
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/89000496.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/89000496.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/89000496
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-96001526:
+    gersId: null
+    nrhpRefs:
+    - '96001526'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '96001526'
+      name: Chambers--Morgan Farm
+      city: White Store
+      county: Anson
+      address: W side of NC 1228, .1 mi. N of NC 1225
+      lon: -80.29903767360103
+      lat: 34.87352388679911
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '96001526'
+        name: Chambers--Morgan Farm
+        resourceType: district
+        address: W side of NC 1228, .1 mi. N of NC 1225
+        city: White Store
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 1996-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 4
+        point:
+        - -80.29903767360103
+        - 34.87352388679911
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/96001526.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/96001526.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/96001526
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-99000425:
+    gersId: null
+    nrhpRefs:
+    - '99000425'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Anson
+    countySlug: anson
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99000425'
+      name: Wadesboro Downtown Historic District
+      city: Wadesboro
+      county: Anson
+      address: Roughly bounded by Martin, Rutherford, Morgan, Lee, and Brent Sts.
+      lon: -80.07669151059007
+      lat: 34.96590243032441
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99000425'
+        name: Wadesboro Downtown Historic District
+        resourceType: district
+        address: Roughly bounded by Martin, Rutherford, Morgan, Lee, and Brent Sts.
+        city: Wadesboro
+        county: Anson
+        state: NORTH CAROLINA
+        certDate: 1999-04-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 81
+        point:
+        - -80.07669151059007
+        - 34.96590243032441
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99000425.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99000425.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99000425
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
