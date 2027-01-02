@@ -1,0 +1,481 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Alexander
+countySlug: alexander
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -81.187462
+- 35.897158
+- -81.078562
+- 35.934287
+counts:
+  entries: 3
+  finished: 0
+  held: 2
+  queued: 0
+  unmatched: 1
+  publishableRefs: 0
+models:
+  89fcb56f-f418-4906-a7d4-0933d6637343:
+    gersId: 89fcb56f-f418-4906-a7d4-0933d6637343
+    nrhpRefs:
+    - '100004324'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '100004324'
+    county: Alexander
+    countySlug: alexander
+    alsoInCounties: []
+    overture:
+    - gersId: 89fcb56f-f418-4906-a7d4-0933d6637343
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 100004324/candidate.gltf
+    modelPath: models/north-carolina/alexander/100004324/candidate.gltf
+    bytes: 137323
+    sha256: 4061486e093f7739a6b6f5a770769a6486eab697186f8a1861a558e21ad778dc
+    web:
+    - ref: '100004324'
+      name: Taylorsville Milling Company Roller Mill
+      city: Taylorsville
+      county: Alexander
+      address: 53 Second Ave. North
+      lon: -81.1728283
+      lat: 35.92427315
+      gers: 89fcb56f-f418-4906-a7d4-0933d6637343
+      eave: 9.2
+      total: 11.6
+    anchor:
+      lon: -81.1728283
+      lat: 35.92427315
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000050000000bc2cbc20d4b54c0fa9d81ec50f64140638b93b1104b54c09bd7c7f951f641405667107a114b54c02c34c63d4cf64140ff9d488b0e4b54c08cfa7f304bf641400bc2cbc20d4b54c0fa9d81ec50f64140
+      bbox:
+      - -81.1729417
+      - 35.9241696
+      - -81.1727149
+      - 35.9243767
+    metadata:
+      nrhp:
+        ref: '100004324'
+        name: Taylorsville Milling Company Roller Mill
+        resourceType: building
+        address: 53 Second Ave. North
+        city: Taylorsville
+        county: Alexander
+        state: NORTH CAROLINA
+        certDate: 2019-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.17282899999998
+        - 35.92428700000005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100004324.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100004324.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100004324
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 89fcb56f-f418-4906-a7d4-0933d6637343
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 328.8
+          height: 5.730141639709473
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - point-in-footprint
+          - dist 0.0m
+          centroid: &id003
+          - -81.1728283
+          - 35.9242731
+        topCandidates:
+        - gers: 89fcb56f-f418-4906-a7d4-0933d6637343
+          version: 4
+          score: 90.0
+          distM: 0.0
+          areaM2: 328.8
+          height: 5.730141639709473
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 8befa054-c41c-4583-9866-29035208f206
+          version: 4
+          score: 13.3
+          distM: 26.7
+          areaM2: 397.3
+          height: 3.934878349304199
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.1729227
+          - 35.9246151
+        - gers: db6966a9-4b1f-4a9b-90e2-f0cb9a2089ed
+          version: 3
+          score: 0.0
+          distM: 153.7
+          areaM2: 272.6
+          height: 5.775061130523682
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.1724267
+          - 35.9228451
+        - gers: 0bc80fd2-da64-4e42-95db-e8301f5ffc8d
+          version: 3
+          score: 0.0
+          distM: 152.7
+          areaM2: 352.9
+          height: 3.4599108695983887
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.1734225
+          - 35.9228689
+        - gers: 6ecac94b-8afb-46b3-b1d0-f7d503a4b99e
+          version: 1
+          score: 0.0
+          distM: 154.7
+          areaM2: 8.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -81.1729562
+          - 35.9228775
+      review:
+        sculptorAgent: 77ab2823-cb50-4bfe-b96d-a422043dae6e ncA
+        judgeAgent: dd416701-3708-4e80-8337-67aa9f04ec3c J1 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 2.5
+        - 3.0
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: plain rectangular merged footprint forces an invented main/west/south-wing partition, and grey-brown
+          walls miss the extensively rusted corrugated metal
+        judgeRounds: 1
+  unmatched-100010675:
+    gersId: null
+    nrhpRefs:
+    - '100010675'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Alexander
+    countySlug: alexander
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100010675'
+      name: Downtown Taylorsville Historic District
+      city: Taylor
+      county: Alexander
+      address: 12-46 West Main Avenue, 11-163 East Main Avenue (north side), 72-134 Main Avenue Drive (north side), and 1-19
+        South Center Street_
+      lon: -81.17446233396741
+      lat: 35.92310565258348
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100010675'
+        name: Downtown Taylorsville Historic District
+        resourceType: district
+        address: 12-46 West Main Avenue, 11-163 East Main Avenue (north side), 72-134 Main Avenue Drive (north side), and
+          1-19 South Center Street_
+        city: Taylor
+        county: Alexander
+        state: NORTH CAROLINA
+        certDate: 2024-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 29
+        point:
+        - -81.17446233396741
+        - 35.92310565258348
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100010675.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100010675.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100010675
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: dab7a382-621b-4645-a286-0a05efcdcdda
+          version: 1
+          score: 49.7
+          distM: 20.3
+          areaM2: 146.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 20.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -81.1741672
+          - 35.9230405
+        - gers: 7412cb5f-777b-4de3-a4bd-37fb5682d785
+          version: 1
+          score: 43.0
+          distM: 27.0
+          areaM2: 164.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -81.1740925
+          - 35.9230577
+        - gers: c89e827e-7230-4fca-ad50-1c169f0bc318
+          version: 1
+          score: 41.4
+          distM: 28.6
+          areaM2: 141.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -81.1742983
+          - 35.9234258
+        - gers: 28766f3e-be72-448f-ab45-fef9d1cbde3c
+          version: 1
+          score: 36.4
+          distM: 33.6
+          areaM2: 153.8
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -81.1742134
+          - 35.9234388
+        - gers: cc808bf1-d644-485e-b4ee-d8b97901ca24
+          version: 1
+          score: 35.7
+          distM: 34.3
+          areaM2: 162.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -81.1740145
+          - 35.9230766
+      review: null
+  4f11f915-6e8f-492d-97dc-bd23bd105107:
+    gersId: 4f11f915-6e8f-492d-97dc-bd23bd105107
+    nrhpRefs:
+    - '82001279'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.0, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '82001279'
+    county: Alexander
+    countySlug: alexander
+    alsoInCounties: []
+    overture:
+    - gersId: 4f11f915-6e8f-492d-97dc-bd23bd105107
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 82001279/candidate.gltf
+    modelPath: models/north-carolina/alexander/82001279/candidate.gltf
+    bytes: 1071593
+    sha256: 94333f02790b52b6958de6281e65da388a500d5002bdf09238426538c500d1a8
+    web:
+    - ref: '82001279'
+      name: Lucas Mansion
+      city: Hiddenite
+      county: Alexander
+      address: Church St.
+      lon: -81.09150136666666
+      lat: 35.90700585
+      gers: 4f11f915-6e8f-492d-97dc-bd23bd105107
+      eave: 9.6
+      total: 12.9
+    anchor:
+      lon: -81.09150136666666
+      lat: 35.90700585
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 010300000001000000070000003c6876dddb4554c07798405b18f44140cd48731ad84554c06589737918f4414050e27327d84554c0f1796a9a1cf441401e328a8add4554c0b68fcb6e1cf4414000bdba74dd4554c02bd9565815f44140a18ca7d4db4554c0e312ec6415f441403c6876dddb4554c07798405b18f44140
+      bbox:
+      - -81.0916468
+      - 35.9069014
+      - -81.0913149
+      - 35.9071229
+    metadata:
+      nrhp:
+        ref: '82001279'
+        name: Lucas Mansion
+        resourceType: building
+        address: Church St.
+        city: Hiddenite
+        county: Alexander
+        state: NORTH CAROLINA
+        certDate: 1982-12-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -81.09156224499998
+        - 35.907158364000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82001279.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82001279.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82001279
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 4f11f915-6e8f-492d-97dc-bd23bd105107
+          version: 4
+          score: 35.6
+          distM: 4.4
+          areaM2: 504.5
+          height: 4.316227436065674
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 4.4m
+          centroid: &id006
+          - -81.0915008
+          - 35.9070377
+        topCandidates:
+        - gers: 4f11f915-6e8f-492d-97dc-bd23bd105107
+          version: 4
+          score: 35.6
+          distM: 4.4
+          areaM2: 504.5
+          height: 4.316227436065674
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 43f0de9f-b231-4363-b7dd-1cf86d3adfea
+          version: 4
+          score: 21.1
+          distM: 18.9
+          areaM2: 218.2
+          height: 3.2926242351531982
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 18.9m
+          centroid:
+          - -81.0915631
+          - 35.9073936
+        - gers: 90ff90dc-3bed-4fa1-912b-a0c0eb947b0f
+          version: 4
+          score: 0.0
+          distM: 146.3
+          areaM2: 142.5
+          height: 5.305112361907959
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.0909113
+          - 35.9058787
+        - gers: 8e454c9d-c8fa-4aae-b263-1ee684d8e44b
+          version: 4
+          score: 0.0
+          distM: 185.5
+          areaM2: 208.9
+          height: 3.8515625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.0931295
+          - 35.9059363
+        - gers: 4c90dbc4-c94e-4e30-88fa-a81596f2624a
+          version: 4
+          score: 0.0
+          distM: 134.2
+          areaM2: 62.8
+          height: 5.016682147979736
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -81.0912069
+          - 35.9059427
+      review:
+        sculptorAgent: 77ab2823-cb50-4bfe-b96d-a422043dae6e ncA
+        judgeAgent: dd416701-3708-4e80-8337-67aa9f04ec3c J1 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.5
+        - 3.0
+        - 2.5
+        mean: 3.0
+        verdict: HELD
+        largestDiscrepancy: unnamed ML footprint identity is only moderate and projecting Queen Anne gables are roof-only
+          dormer-like caps, not full projecting bays
+        judgeRounds: 1

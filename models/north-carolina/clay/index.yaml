@@ -1,0 +1,373 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Clay
+countySlug: clay
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -83.830834
+- 35.011426
+- -83.758837
+- 35.095749
+counts:
+  entries: 3
+  finished: 0
+  held: 1
+  queued: 0
+  unmatched: 2
+  publishableRefs: 0
+models:
+  unmatched-100001461:
+    gersId: null
+    nrhpRefs:
+    - '100001461'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Clay
+    countySlug: clay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '100001461'
+      name: Chatuge Hydroelectric Project
+      city: Hayesville
+      county: Clay
+      address: 221 Old Ranger Rd.
+      lon: -83.78720475938376
+      lat: 35.021426048887065
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '100001461'
+        name: Chatuge Hydroelectric Project
+        resourceType: district
+        address: 221 Old Ranger Rd.
+        city: Hayesville
+        county: Clay
+        state: NORTH CAROLINA
+        certDate: 2017-08-
+        status: Listed
+        extant: 'True'
+        contributingBuildings: 3
+        point:
+        - -83.78720475938376
+        - 35.021426048887065
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/100001461.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/100001461.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/100001461
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  615f8daf-703e-4274-b2da-91d9224b374b:
+    gersId: 615f8daf-703e-4274-b2da-91d9224b374b
+    nrhpRefs:
+    - '75001250'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.4, verdict HELD); ships with quality noted, iteration continues
+    heldRefs:
+    - '75001250'
+    county: Clay
+    countySlug: clay
+    alsoInCounties: []
+    overture:
+    - gersId: 615f8daf-703e-4274-b2da-91d9224b374b
+      version: 2
+    footprintProblem: too-big
+    modelFile: 75001250/candidate.gltf
+    modelPath: models/north-carolina/clay/75001250/candidate.gltf
+    bytes: 274787
+    sha256: 8fea09c9ad339fe10a4bc682d86ddadacee66358d8fb60025b9a75bf99d5bc1d
+    web:
+    - ref: '75001250'
+      name: Clay County Courthouse
+      city: Hayesville
+      county: Clay
+      address: Main St.
+      lon: -83.81773499285714
+      lat: 35.04584771428571
+      gers: 615f8daf-703e-4274-b2da-91d9224b374b
+      eave: 7.8
+      total: 14.6
+    anchor:
+      lon: -83.81773499285714
+      lat: 35.04584771428571
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000d08bc9d152f454c0458b225ae1854140b1f61cfd54f454c0c74961dee38541405738ee3955f454c0af4f4a52e385414021d73cfd56f454c07058bf3edf854140e58ddd4f57f454c0b7a8609edf85414044c18c2958f454c0e2a30fa7dd85414098ab7a5457f454c0f49e6fb0dc85414044db317557f454c0a144f064dc854140bce3b96356f454c0dd62d927db854140577a6d3656f454c08aeeb490db854140574ff74b55f454c02b76ea80da854140992a189554f454c030a3b327dc8541405de1b8e754f454c077f35487dc854140c4c6061c53f454c016212baee0854140d08bc9d152f454c0458b225ae1854140
+      bbox:
+      - -83.817881
+      - 35.0457307
+      - -83.8175549
+      - 35.0460165
+    metadata:
+      nrhp:
+        ref: '75001250'
+        name: Clay County Courthouse
+        resourceType: building
+        address: Main St.
+        city: Hayesville
+        county: Clay
+        state: NORTH CAROLINA
+        certDate: 1975-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.81783380399997
+        - 35.04574673900004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/75001250.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/75001250.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/75001250
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision
+        chosen:
+          gers: 615f8daf-703e-4274-b2da-91d9224b374b
+          version: 2
+          score: 36.4
+          distM: 3.6
+          areaM2: 445.3
+          height: 8.076542854309082
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 3.6m
+          centroid: &id003
+          - -83.8177149
+          - 35.045871
+        topCandidates:
+        - gers: 615f8daf-703e-4274-b2da-91d9224b374b
+          version: 2
+          score: 36.4
+          distM: 3.6
+          areaM2: 445.3
+          height: 8.076542854309082
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: f8236807-142f-45fb-bd9d-76eaaf95ee37
+          version: 2
+          score: 25.0
+          distM: 121.8
+          areaM2: 324.1
+          height: 3.3382604122161865
+          name: Hayesville Post Office
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -83.8165333
+          - 35.0463004
+        - gers: a6f4b301-9105-4a66-8908-0a5753377e78
+          version: 3
+          score: 15.1
+          distM: 74.1
+          areaM2: 373.1
+          height: 3.8523881435394287
+          name: Clay County Chamber of Commerce
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 0.60 'Clay County Chamber of Commerce'
+          centroid:
+          - -83.8168791
+          - 35.045821
+        - gers: dbfa9a89-5dc8-4b63-a503-aa29728efa6b
+          version: 1
+          score: 14.4
+          distM: 48.6
+          areaM2: 331.6
+          height: null
+          name: Clay County Board of Elections
+          sources:
+          - OpenStreetMap
+          evidence:
+          - name-sim 0.58 'Clay County Board of Elections'
+          centroid:
+          - -83.8174618
+          - 35.0462177
+        - gers: 01bd57e5-3d81-4b34-ad05-4e24bd28d1d8
+          version: 1
+          score: 0.0
+          distM: 168.3
+          areaM2: 27.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.8173275
+          - 35.0442682
+      review:
+        sculptorAgent: 69132d1d-7844-4baf-9406-ce5164b00781 ncB3 (clay partial from 8492d9ef ncB)
+        judgeAgent: dd416701-3708-4e80-8337-67aa9f04ec3c J1 independent (did not sculpt)
+        fixAgent: 54bfc7ea-965b-4f53-8d69-8676377926ca F2
+        rejudgeAgent: 37b9b51a-47dd-486c-a4d7-53647e27f81f RJ independent
+        independent: true
+        scores:
+        - 3.0
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.5
+        mean: 3.4
+        verdict: HELD
+        largestDiscrepancy: The later/merged NE footprint area is now filled, but only by a plain blank-walled mass with inferred
+          height/roof and no openings or detail, which dominates the east side in render and is undocumented as modelled;
+          tower cap is still a single gable, not the documented sharply pitched cross-gable.
+        judgeRounds: 2
+  unmatched-83001840:
+    gersId: null
+    nrhpRefs:
+    - '83001840'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'no defensible footprint: nearest candidate 19.5m score 20.5'
+    heldRefs: []
+    county: Clay
+    countySlug: clay
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '83001840'
+      name: Moore, John Covington, House
+      city: Tusquitee
+      county: Clay
+      address: SR 1307
+      lon: -83.77183733299995
+      lat: 35.08574856400003
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '83001840'
+        name: Moore, John Covington, House
+        resourceType: building
+        address: SR 1307
+        city: Tusquitee
+        county: Clay
+        state: NORTH CAROLINA
+        certDate: 1983-07-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -83.77183733299995
+        - 35.08574856400003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/83001840.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/83001840.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/83001840
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: d7e54829-58cc-4667-ab29-2e1f1ceead3b
+          version: 2
+          score: 20.5
+          distM: 19.5
+          areaM2: 284.5
+          height: 5.329514503479004
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - dist 19.5m
+          centroid:
+          - -83.7715321
+          - 35.0858703
+        - gers: ee2e316e-9955-4a76-9e50-bae428624a85
+          version: 1
+          score: 0.0
+          distM: 110.5
+          areaM2: 122.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.7706473
+          - 35.0852993
+        - gers: e838d207-9a9d-44f6-885c-ea0f693d7d6e
+          version: 1
+          score: 0.0
+          distM: 115.8
+          areaM2: 313.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.7732925
+          - 35.0857395
+        - gers: 6277935f-7f93-485b-8810-8b6bc8f1a4c6
+          version: 1
+          score: 0.0
+          distM: 44.8
+          areaM2: 108.4
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -83.7722088
+          - 35.0861127
+        - gers: 0838a18f-8c48-4e62-ba1a-a1fcc3f058e0
+          version: 2
+          score: 0.0
+          distM: 150.9
+          areaM2: 304.8
+          height: 4.188775539398193
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -83.7726164
+          - 35.0870622
+      review: null

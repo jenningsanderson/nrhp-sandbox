@@ -1,0 +1,1174 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Gates
+countySlug: gates
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -76.80575
+- 36.351409
+- -76.586591
+- 36.560731
+counts:
+  entries: 10
+  finished: 0
+  held: 5
+  queued: 0
+  unmatched: 5
+  publishableRefs: 0
+models:
+  unmatched-00000881:
+    gersId: null
+    nrhpRefs:
+    - 00000881
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no Overture candidates near NRHP point; farm complex (two houses) not in footprint data
+    heldRefs: []
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 00000881
+      name: Rountree Family Farm
+      city: Gatesville
+      county: Gates
+      address: 049 NC 37 N
+      lon: -76.75507106433328
+      lat: 36.44199112533339
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 00000881
+        name: Rountree Family Farm
+        resourceType: building
+        address: 049 NC 37 N
+        city: Gatesville
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 2000-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 9
+        point:
+        - -76.75507106433328
+        - 36.44199112533339
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00000881.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00000881.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00000881
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates: []
+      review: null
+  27287446-6941-43d7-8fd0-753ce99e6f2d:
+    gersId: 27287446-6941-43d7-8fd0-753ce99e6f2d
+    nrhpRefs:
+    - 06000868
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 3.3, verdict HELD); ships with quality noted, iteration continues; assumptive nearest
+      <=25m on Main St; identity held pending judge
+    heldRefs:
+    - 06000868
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture:
+    - gersId: 27287446-6941-43d7-8fd0-753ce99e6f2d
+      version: 2
+    footprintProblem: one-of-several
+    modelFile: 06000868/candidate.gltf
+    modelPath: models/north-carolina/gates/06000868/candidate.gltf
+    bytes: 264816
+    sha256: ccb42078110ca2c87ec2fa2ed929724ff1cbcddb2107a259d6c942381c505de6
+    web:
+    - ref: 06000868
+      name: Eure--Roberts House
+      city: Gatesville
+      county: Gates
+      address: 212 W. Main St.
+      lon: -76.75254413
+      lat: 36.40663997
+      gers: 27287446-6941-43d7-8fd0-753ce99e6f2d
+      eave: 6.4
+      total: 9.2
+    anchor:
+      lon: -76.75254413
+      lat: 36.40663997
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d00000074a61a07283053c071be22090c3442402daf01b6283053c08708eef60f3442403ee94482293053c028767e9b0f3442405c19f961293053c0165344e10e3442401a0d2abb2a3053c088e013460e3442404375ceaa2a3053c0d54f49e70d344240913d8c5a2b3053c02ff76e980d3442406d0b85be2a3053c042b687180a3442403ecf9f362a3053c0b357c4550a3442403297af262a3053c054c554fa0934424051888043283053c0e99898d30a34424080513871283053c04d1652d90b34424074a61a07283053c071be22090c344240
+      bbox:
+      - -76.7526461
+      - 36.4065545
+      - -76.7524431
+      - 36.4067372
+    metadata:
+      nrhp:
+        ref: 06000868
+        name: Eure--Roberts House
+        resourceType: building
+        address: 212 W. Main St.
+        city: Gatesville
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 2006-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -76.75226173499993
+        - 36.40655573300006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/06000868.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/06000868.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/06000868
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest <=25m on Main St; identity held pending judge
+        chosen:
+          gers: 27287446-6941-43d7-8fd0-753ce99e6f2d
+          version: 2
+          score: 22.3
+          distM: 17.7
+          areaM2: 234.2
+          height: 5.7164835929870605
+          name: null
+          sources: &id001
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 17.7m
+          centroid: &id003
+          - -76.75254
+          - 36.406637
+        topCandidates:
+        - gers: 27287446-6941-43d7-8fd0-753ce99e6f2d
+          version: 2
+          score: 22.3
+          distM: 17.7
+          areaM2: 234.2
+          height: 5.7164835929870605
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: c72dea1f-2f58-4049-bbea-21465f895af2
+          version: 1
+          score: 18.6
+          distM: 21.4
+          areaM2: 47.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 21.4m
+          centroid:
+          - -76.7521308
+          - 36.4067719
+        - gers: 27a7c7db-976b-4732-85ef-c3a630d44681
+          version: 2
+          score: 9.7
+          distM: 30.3
+          areaM2: 129.1
+          height: 3.5612375736236572
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.7521717
+          - 36.4062419
+        - gers: b2605863-a401-45a0-8554-a3173ec6c6a2
+          version: 2
+          score: 4.7
+          distM: 35.3
+          areaM2: 190.7
+          height: 3.8734259605407715
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.7525993
+          - 36.4062179
+        - gers: d6d817d8-4c10-452b-be00-1b3f822cca17
+          version: 1
+          score: 0.0
+          distM: 183.7
+          areaM2: 46.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.7531841
+          - 36.405034
+      review:
+        sculptorAgent: 754d4749-bfc5-4e27-8375-e7613ad4264e S4
+        judgeAgent: b7399504-9a43-4ee2-8f57-a3d01c4e51fc J4 independent (did not sculpt)
+        fixAgent: 2aa873d4-d181-4d50-8e59-d6653f62d4ce F3
+        rejudgeAgent: 952da55d-1dbf-4f6c-9efd-e81fda5cf3af RJ3 independent
+        independent: true
+        scores:
+        - 3.5
+        - 3.5
+        - 3.5
+        - 3.0
+        - 3.0
+        mean: 3.3
+        verdict: HELD
+        largestDiscrepancy: Bay count, colours and end chimneys are inferred with no photo viewed (identity assumptive nearest
+          on Main St, coordinate convergence only), the c.1850 smokehouse is still omitted, and the shingled front cross-gable
+          reads in render as a small dormer-like triangle on the roof slope rather than a full front gable.
+        judgeRounds: 2
+  unmatched-09000332:
+    gersId: null
+    nrhpRefs:
+    - 09000332
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest candidate 96.7m score 0; NRHP point ~500m east of published school coordinates, no defensible footprint
+      in candidates
+    heldRefs: []
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000332
+      name: Sunbury High School
+      city: Sunbury
+      county: Gates
+      address: 101 NC 32 N.
+      lon: -76.59959121899993
+      lat: 36.44700103200006
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000332
+        name: Sunbury High School
+        resourceType: building
+        address: 101 NC 32 N.
+        city: Sunbury
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 2009-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 5
+        point:
+        - -76.59959121899993
+        - 36.44700103200006
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000332.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000332.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000332
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates:
+        - gers: 6bc51113-ec09-461c-a305-53d60b4c894b
+          version: 1
+          score: 0.0
+          distM: 96.7
+          areaM2: 200.1
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.6006682
+          - 36.4473875
+        - gers: ca61901b-16b0-4d01-8a0d-2d8040de58be
+          version: 1
+          score: 0.0
+          distM: 112.8
+          areaM2: 31.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.600784
+          - 36.4474202
+        - gers: 48e38603-6879-4c72-be2b-17898bc981af
+          version: 1
+          score: 0.0
+          distM: 115.4
+          areaM2: 22.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.6007467
+          - 36.4475179
+        - gers: d5c486b0-2203-4f4b-a22b-4e281c27ba03
+          version: 2
+          score: 0.0
+          distM: 150.9
+          areaM2: 169.3
+          height: 3.8046581745147705
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.5988536
+          - 36.4483143
+        - gers: 526210ce-ce8b-4952-94e4-f2838c36213f
+          version: 1
+          score: 0.0
+          distM: 171.0
+          areaM2: 89.2
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.5985599
+          - 36.4483591
+      review: null
+  a4e340a4-3de1-4d4c-aa08-a66fa9da827a:
+    gersId: a4e340a4-3de1-4d4c-aa08-a66fa9da827a
+    nrhpRefs:
+    - '11000621'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; assumptive nearest
+      <=25m on Main St/NC37; identity held
+    heldRefs:
+    - '11000621'
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture:
+    - gersId: a4e340a4-3de1-4d4c-aa08-a66fa9da827a
+      version: 2
+    footprintProblem: unsure-match
+    modelFile: 11000621/candidate.gltf
+    modelPath: models/north-carolina/gates/11000621/candidate.gltf
+    bytes: 80287
+    sha256: 3b07a0d48d2b9a19580855388817b099a2de0f121f91f7ece0815099e952f256
+    web:
+    - ref: '11000621'
+      name: Reid's Grove School
+      city: Gatesville
+      county: Gates
+      address: 931 Main St.
+      lon: -76.75763526
+      lat: 36.41836922
+      gers: a4e340a4-3de1-4d4c-aa08-a66fa9da827a
+      eave: 3.9
+      total: 6.6
+    anchor:
+      lon: -76.75763526
+      lat: 36.41836922
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 01030000000100000011000000733d1b037c3053c0fecb5aaf8e3542403293a8177c3053c0635d818d9035424037644d767d3053c00f311466903542407e2ab8697d3053c0ab9fed878e354240787e51827e3053c06ab05f668e35424096dc17867e3053c0110f72288d354240e30396b77e3053c0b80b282f8d3542403cf0d69e7e3053c05f84df3c8b354240e9ac60657e3053c05f84df3c8b354240bf44bc757e3053c0c5f363dd89354240cd71135a7b3053c0b9e985f1893542407385d2727b3053c077da1a118c3542404371c79b7c3053c0d0dd640a8c354240314bf1a77c3053c0822678f98c3542400257c38f7b3053c029232e008d3542409744acb47b3053c0fecb5aaf8e354240733d1b037c3053c0fecb5aaf8e354240
+      bbox:
+      - -76.7577342
+      - 36.4182698
+      - -76.7575288
+      - 36.4184739
+    metadata:
+      nrhp:
+        ref: '11000621'
+        name: Reid's Grove School
+        resourceType: building
+        address: 931 Main St.
+        city: Gatesville
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 2011-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -76.75795681199997
+        - 36.41827155000004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/11000621.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/11000621.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/11000621
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest <=25m on Main St/NC37; identity held
+        chosen:
+          gers: a4e340a4-3de1-4d4c-aa08-a66fa9da827a
+          version: 2
+          score: 19.0
+          distM: 21.0
+          areaM2: 293.2
+          height: 3.361321449279785
+          name: null
+          sources: &id004
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 21.0m
+          centroid: &id006
+          - -76.7576315
+          - 36.4183572
+        topCandidates:
+        - gers: a4e340a4-3de1-4d4c-aa08-a66fa9da827a
+          version: 2
+          score: 19.0
+          distM: 21.0
+          areaM2: 293.2
+          height: 3.361321449279785
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 0474b00c-8bc2-48a6-86b5-0d8cacd1c58e
+          version: 1
+          score: 10.4
+          distM: 29.6
+          areaM2: 203.3
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.757665
+          - 36.4179871
+        - gers: caeabf1c-e96b-47d9-bf27-ebe262fc6705
+          version: 2
+          score: 0.0
+          distM: 152.2
+          areaM2: 116.2
+          height: 4.5847039222717285
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.757678
+          - 36.4168753
+        - gers: 0f4a692b-a47a-422e-afc2-2fafefe7d408
+          version: 1
+          score: 0.0
+          distM: 97.0
+          areaM2: 163.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.7576954
+          - 36.4173332
+        - gers: 66bf92b8-cacb-47dd-a374-492de8874677
+          version: 1
+          score: 0.0
+          distM: 73.3
+          areaM2: 16.9
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.7575862
+          - 36.417656
+      review:
+        sculptorAgent: 754d4749-bfc5-4e27-8375-e7613ad4264e S4
+        judgeAgent: b7399504-9a43-4ee2-8f57-a3d01c4e51fc J4 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.5
+        - 2.5
+        - 2.0
+        - 3.0
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Entrance is placed on the main block opposite the projecting gabled wing, with an invented entry
+          hood — for a Rosenwald school the projecting wing is the identity feature and likely entry/front, so front/back
+          may be flipped; identity is assumptive nearest (21.0 m, score 19.0), no photo viewed.
+        judgeRounds: 1
+  e1e7cca6-dfc0-48bc-a545-319e097e76c1:
+    gersId: e1e7cca6-dfc0-48bc-a545-319e097e76c1
+    nrhpRefs:
+    - '72000963'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity held:
+      >25m from NRHP point, coordinate-convergence match'
+    heldRefs:
+    - '72000963'
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture:
+    - gersId: e1e7cca6-dfc0-48bc-a545-319e097e76c1
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 72000963/candidate.gltf
+    modelPath: models/north-carolina/gates/72000963/candidate.gltf
+    bytes: 83621
+    sha256: 9564fe0b19470b00f6cdc0acc2ca37519216cabd08278e146a525721adced894
+    web:
+    - ref: '72000963'
+      name: Elmwood Plantation
+      city: Gatesville
+      county: Gates
+      address: E of Gatesville near jct. of SR 1400 and NC 37
+      lon: -76.699552
+      lat: 36.3941178
+      gers: e1e7cca6-dfc0-48bc-a545-319e097e76c1
+      eave: 6.2
+      total: 9.0
+    anchor:
+      lon: -76.699552
+      lat: 36.3941178
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000b000000c68a1a4cc32c53c0c10298327032424008944db9c22c53c0a73e90bc73324240adfa5c6dc52c53c0232c2ae2743242407d76c075c52c53c071c971a774324240b84082e2c72c53c07c43e1b375324240d53f8864c82c53c0fbcc599f72324240dc645419c62c53c0904ab1a371324240d68d7747c62c53c0b554de8e703242406c257497c42c53c0cdb051d66f3242404278b471c42c53c0f6436cb070324240c68a1a4cc32c53c0c102983270324240
+      bbox:
+      - -76.699731
+      - 36.394038
+      - -76.699385
+      - 36.394217
+    metadata:
+      nrhp:
+        ref: '72000963'
+        name: Elmwood Plantation
+        resourceType: building
+        address: E of Gatesville near jct. of SR 1400 and NC 37
+        city: Gatesville
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 1972-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -76.69915071799994
+        - 36.393928291000066
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/72000963.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/72000963.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/72000963
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: >25m from NRHP point, coordinate-convergence match'
+        chosen:
+          gers: e1e7cca6-dfc0-48bc-a545-319e097e76c1
+          version: 4
+          score: 12.3
+          distM: 27.7
+          areaM2: 367.8
+          height: 5.042774200439453
+          name: null
+          sources: &id007
+          - Microsoft ML Buildings
+          evidence: &id008 []
+          centroid: &id009
+          - -76.6995531
+          - 36.3941295
+        topCandidates:
+        - gers: e1e7cca6-dfc0-48bc-a545-319e097e76c1
+          version: 4
+          score: 12.3
+          distM: 27.7
+          areaM2: 367.8
+          height: 5.042774200439453
+          name: null
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+      review:
+        sculptorAgent: 754d4749-bfc5-4e27-8375-e7613ad4264e S4
+        judgeAgent: b7399504-9a43-4ee2-8f57-a3d01c4e51fc J4 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 2.0
+        - 2.0
+        - 2.5
+        - 2.5
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: No entrance door is modelled anywhere on the house, and identity rests on the sole candidate 27.7
+          m from the NRHP point (score 12.3) with web-text evidence only and no photo viewed; gambrel-roof kitchen omitted.
+        judgeRounds: 1
+  8c6b89fc-c975-4c2a-9cc3-7091fa5fd030:
+    gersId: 8c6b89fc-c975-4c2a-9cc3-7091fa5fd030
+    nrhpRefs:
+    - '76001325'
+    status: held
+    publishable: false
+    held: true
+    heldReason: 'below judge pass bar (mean 2.4, verdict HELD); ships with quality noted, iteration continues; identity held:
+      named-footprint reassignment, church nearest rejected'
+    heldRefs:
+    - '76001325'
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture:
+    - gersId: 8c6b89fc-c975-4c2a-9cc3-7091fa5fd030
+      version: 2
+    footprintProblem: too-small
+    modelFile: 76001325/candidate.gltf
+    modelPath: models/north-carolina/gates/76001325/candidate.gltf
+    bytes: 110273
+    sha256: 8b9c8d0dacdd32a0c9114f06d80075382a1e54198380df5a8015d1884e150e26
+    web:
+    - ref: '76001325'
+      name: Gates County Courthouse
+      city: Gatesville
+      county: Gates
+      address: Court St.
+      lon: -76.75306252
+      lat: 36.40361903
+      gers: 8c6b89fc-c975-4c2a-9cc3-7091fa5fd030
+      eave: 7.0
+      total: 9.9
+    anchor:
+      lon: -76.75306252
+      lat: 36.40361903
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000e000000c15dac5e343053c04be5ed08a733424086a11f57343053c02fbe0dd6a4334240951c661e2f3053c029e73004a5334240d0d8f2252f3053c0dacde737a73342402963d751303053c04b13002da7334240e7b86466303053c0cb4f0537ad3342402e4e21fc303053c0b9122631ad33424058cdcefd303053c05a9423aead3342404ba07719343053c02ae27492ad33424062e24515343053c0e9b06774ac33424045847f11343053c00ebb945fab33424087318e36333053c049772167ab33424010b97427333053c0da9fd513a7334240c15dac5e343053c04be5ed08a7334240
+      bbox:
+      - -76.7531964
+      - 36.4034679
+      - -76.7528759
+      - 36.4037378
+    metadata:
+      nrhp:
+        ref: '76001325'
+        name: Gates County Courthouse
+        resourceType: building
+        address: Court St.
+        city: Gatesville
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 1976-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -76.75357186299993
+        - 36.40431899600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/76001325.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/76001325.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/76001325
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: 'see README match decision; identity held: named-footprint reassignment, church nearest rejected'
+        chosen:
+          gers: 8c6b89fc-c975-4c2a-9cc3-7091fa5fd030
+          version: 2
+          score: 39.5
+          distM: 73.9
+          areaM2: 587.5
+          height: 4.601469039916992
+          name: Gates County Court House
+          sources: &id010
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id011
+          - name-sim 0.98 'Gates County Court House'
+          - house-number in building name
+          centroid: &id012
+          - -76.753045
+          - 36.4035919
+        topCandidates:
+        - gers: 9d0b74d4-4d35-4d88-9337-26e0878e7844
+          version: 1
+          score: 51.5
+          distM: 13.5
+          areaM2: 1106.1
+          height: null
+          name: Gatesville Baptist Church
+          sources:
+          - OpenStreetMap
+          evidence:
+          - dist 13.5m
+          - road-name in building name
+          centroid:
+          - -76.7536715
+          - 36.4039221
+        - gers: 8c6b89fc-c975-4c2a-9cc3-7091fa5fd030
+          version: 2
+          score: 39.5
+          distM: 73.9
+          areaM2: 587.5
+          height: 4.601469039916992
+          name: Gates County Court House
+          sources: *id010
+          evidence: *id011
+          centroid: *id012
+        - gers: e2a2aa31-3b3e-42e2-bf64-6867b69b716c
+          version: 2
+          score: 25.0
+          distM: 123.5
+          areaM2: 1327.5
+          height: 5.053379535675049
+          name: Gates County Courthouse
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - name-sim 1.00 'Gates County Courthouse'
+          centroid:
+          - -76.7538478
+          - 36.4030088
+        - gers: ed6482d0-4cae-4794-a3f9-bc63e9effc6d
+          version: 2
+          score: 25.0
+          distM: 135.9
+          areaM2: 242.1
+          height: 3.42645001411438
+          name: United States Postal Service
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence:
+          - road-name in building name
+          centroid:
+          - -76.7526227
+          - 36.4032386
+        - gers: e7bd159f-c708-4b09-9f99-fec7d1fd9148
+          version: 1
+          score: 25.0
+          distM: 147.8
+          areaM2: 101.1
+          height: null
+          name: Family Mini Storage Office
+          sources:
+          - OpenStreetMap
+          evidence:
+          - road-name in building name
+          centroid:
+          - -76.7524177
+          - 36.403282
+      review:
+        sculptorAgent: 754d4749-bfc5-4e27-8375-e7613ad4264e S4
+        judgeAgent: b7399504-9a43-4ee2-8f57-a3d01c4e51fc J4 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.0
+        - 2.0
+        - 2.5
+        - 3.5
+        - 2.0
+        mean: 2.4
+        verdict: HELD
+        largestDiscrepancy: 'Model badly underfills the named T-plan footprint (rect union ~434 m2 vs 587.5 m2): the front
+          block is only 7.7 m deep and the projecting three-bay pavilion is a floating box at 6.9-9.9 m with no full-height
+          projection, so the seven-bay Federal facade does not exist as modelled.'
+        judgeRounds: 1
+  cd610a2f-ef8d-4de7-aec4-0e9fa2f3eb0f:
+    gersId: cd610a2f-ef8d-4de7-aec4-0e9fa2f3eb0f
+    nrhpRefs:
+    - '82003454'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.9, verdict HELD); ships with quality noted, iteration continues; assumptive nearest
+      <=25m on US13; identity held
+    heldRefs:
+    - '82003454'
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture:
+    - gersId: cd610a2f-ef8d-4de7-aec4-0e9fa2f3eb0f
+      version: 2
+    footprintProblem: wrong-shape
+    modelFile: 82003454/candidate.gltf
+    modelPath: models/north-carolina/gates/82003454/candidate.gltf
+    bytes: 106197
+    sha256: 53564a157e02910ef325b6b67115f6a8d5dead9e052fd51412f800802116f1d2
+    web:
+    - ref: '82003454'
+      name: Freeman House
+      city: Gates
+      county: Gates
+      address: N of Gates on US 13
+      lon: -76.75472294
+      lat: 36.55074651
+      gers: cd610a2f-ef8d-4de7-aec4-0e9fa2f3eb0f
+      eave: 6.3
+      total: 9.5
+    anchor:
+      lon: -76.75472294
+      lat: 36.55074651
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000f000000968224a24e3053c0f013ac167d464240d843a09f4e3053c0afe29ef87b4642405ccf6b474c3053c0265bb8077c464240a3acdf4c4c3053c0adf0d35d7e464240c2b11d424b3053c054ed89647e46424074cfba464b3053c041069733804642406e0c4b4d4c3053c09b09e12c804642402c4bcf4f4c3053c0411a040c81464240971293814d3053c0719ea00381464240a3337a7f4d3053c0a10ed022804642406d0377a04e3053c06552431b8046424079245e9e4e3053c02a82493b7f464240606cc60e4f3053c06c43c5387f464240198f52094f3053c031d527147d464240968224a24e3053c0f013ac167d464240
+      bbox:
+      - -76.7548253
+      - 36.5506583
+      - -76.7545934
+      - 36.5508132
+    metadata:
+      nrhp:
+        ref: '82003454'
+        name: Freeman House
+        resourceType: building
+        address: N of Gates on US 13
+        city: Gates
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 1982-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 8
+        point:
+        - -76.75503435799999
+        - 36.55073134100007
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/82003454.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/82003454.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/82003454
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; assumptive nearest <=25m on US13; identity held
+        chosen:
+          gers: cd610a2f-ef8d-4de7-aec4-0e9fa2f3eb0f
+          version: 2
+          score: 21.2
+          distM: 18.8
+          areaM2: 249.9
+          height: 3.4796977043151855
+          name: null
+          sources: &id013
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id014
+          - dist 18.8m
+          centroid: &id015
+          - -76.7547166
+          - 36.5507336
+        topCandidates:
+        - gers: cd610a2f-ef8d-4de7-aec4-0e9fa2f3eb0f
+          version: 2
+          score: 21.2
+          distM: 18.8
+          areaM2: 249.9
+          height: 3.4796977043151855
+          name: null
+          sources: *id013
+          evidence: *id014
+          centroid: *id015
+        - gers: 97c5c26e-614c-4bfc-b721-30324c0af218
+          version: 2
+          score: 4.8
+          distM: 35.2
+          areaM2: 373.4
+          height: 3.4491686820983887
+          name: null
+          sources:
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.7555923
+          - 36.5507341
+        - gers: 29dacaf2-6ab4-4fd0-8e6d-6013078d341e
+          version: 1
+          score: 2.6
+          distM: 37.4
+          areaM2: 149.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.7547494
+          - 36.5503821
+        - gers: 199fda02-fc3d-47eb-8921-6ea61e2de367
+          version: 1
+          score: 0.0
+          distM: 88.5
+          areaM2: 83.6
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.7547587
+          - 36.5499153
+        - gers: f767a8e6-f7ca-444a-8bdb-968a1f880a9e
+          version: 1
+          score: 0.0
+          distM: 52.6
+          areaM2: 50.0
+          height: null
+          name: null
+          sources:
+          - OpenStreetMap
+          evidence: []
+          centroid:
+          - -76.7544937
+          - 36.5504544
+      review:
+        sculptorAgent: 754d4749-bfc5-4e27-8375-e7613ad4264e S4
+        judgeAgent: b7399504-9a43-4ee2-8f57-a3d01c4e51fc J4 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 2.5
+        - 2.5
+        - 3.0
+        - 3.5
+        - 3.0
+        mean: 2.9
+        verdict: HELD
+        largestDiscrepancy: A one-story ell is placed east of the front wall, i.e. projecting through the documented shed
+          porch over the three centre bays — porch slab and columns intersect the ell mass — and the documented asymmetrical
+          front fenestration is modelled as a perfectly regular 5-bay x 2 facade.
+        judgeRounds: 1
+  unmatched-84002310:
+    gersId: null
+    nrhpRefs:
+    - '84002310'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: destroyed by tornado 1984 (same year as listing); only candidate 82.3m is not the house
+    heldRefs: []
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '84002310'
+      name: Roberts-Carter House
+      city: Gatesville
+      county: Gates
+      address: Off NC 37
+      lon: -76.71649744199993
+      lat: 36.36140900700008
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '84002310'
+        name: Roberts-Carter House
+        resourceType: building
+        address: Off NC 37
+        city: Gatesville
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 1984-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -76.71649744199993
+        - 36.36140900700008
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/84002310.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/84002310.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/84002310
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates:
+        - gers: 1ce09681-cdac-4f2c-b8d0-ee8887b9e157
+          version: 4
+          score: 0.0
+          distM: 82.3
+          areaM2: 308.3
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -76.7166667
+          - 36.3622067
+      review: null
+  unmatched-86000407:
+    gersId: null
+    nrhpRefs:
+    - '86000407'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no Overture candidates; NRHP point ~700m from published Buckland coordinates
+    heldRefs: []
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '86000407'
+      name: Buckland
+      city: Buckland
+      county: Gates
+      address: NC 37 at SR 1220
+      lon: -76.76903981607374
+      lat: 36.47139553168381
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '86000407'
+        name: Buckland
+        resourceType: building
+        address: NC 37 at SR 1220
+        city: Buckland
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 1986-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -76.76903981607374
+        - 36.47139553168381
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000407.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/86000407.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/86000407
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-99001333:
+    gersId: null
+    nrhpRefs:
+    - '99001333'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Gates
+    countySlug: gates
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '99001333'
+      name: Freeman, Joseph, Farm
+      city: Gates
+      county: Gates
+      address: NW side of SR 1213, .7 mi. NE of Jct. SR 1212
+      lon: -76.79275025183148
+      lat: 36.53695629584981
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '99001333'
+        name: Freeman, Joseph, Farm
+        resourceType: district
+        address: NW side of SR 1213, .7 mi. NE of Jct. SR 1212
+        city: Gates
+        county: Gates
+        state: NORTH CAROLINA
+        certDate: 1999-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -76.79275025183148
+        - 36.53695629584981
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/99001333.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/99001333.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/99001333
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null

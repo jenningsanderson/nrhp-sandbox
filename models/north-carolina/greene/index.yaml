@@ -1,0 +1,1144 @@
+schema: nrhp-county-index/v1
+state: north-carolina
+county: Greene
+countySlug: greene
+overtureRelease: 2026-12-16.0
+censusSource: NPS NRHP GIS mapservices.nps.gov cultural_resources/nrhp_locations query 2027-01-01 (State=NORTH CAROLINA, deduped
+  by ref)
+boundsEnvelopePlus1km:
+- -77.777304
+- 35.401807
+- -77.51228
+- 35.594977
+counts:
+  entries: 11
+  finished: 0
+  held: 3
+  queued: 0
+  unmatched: 8
+  publishableRefs: 0
+models:
+  unmatched-00001122:
+    gersId: null
+    nrhpRefs:
+    - '00001122'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '00001122'
+      name: Snow Hill Historic District
+      city: Snow Hill
+      county: Greene
+      address: Greene, Harper, 1st, 2nd, 3rd, and 4th Sts.
+      lon: -77.67060061322219
+      lat: 35.45256493856854
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '00001122'
+        name: Snow Hill Historic District
+        resourceType: district
+        address: Greene, Harper, 1st, 2nd, 3rd, and 4th Sts.
+        city: Snow Hill
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2000-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 210
+        point:
+        - -77.67060061322219
+        - 35.45256493856854
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/00001122.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/00001122.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/00001122
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates:
+        - gers: 7f044bbe-566e-47b2-a078-4b3347965646
+          version: 4
+          score: 47.7
+          distM: 22.3
+          areaM2: 181.9
+          height: 5.347727298736572
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 22.3m
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -77.6703581
+          - 35.4523311
+        - gers: e74f11d0-6844-4fb6-8164-678363ee7598
+          version: 4
+          score: 38.7
+          distM: 31.3
+          areaM2: 178.7
+          height: 7.026446342468262
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -77.670177
+          - 35.4526877
+        - gers: b939f379-524d-4d67-9b71-84c7eab2a766
+          version: 4
+          score: 30.0
+          distM: 115.1
+          areaM2: 93.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -77.66968
+          - 35.4517611
+        - gers: 9e4d36e7-232f-4bf9-a86a-eceab4e2e97e
+          version: 4
+          score: 30.0
+          distM: 157.6
+          areaM2: 356.9
+          height: 4.75687313079834
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -77.6690464
+          - 35.451774
+        - gers: 7926839f-646b-4945-b21f-fcca005495f4
+          version: 4
+          score: 30.0
+          distM: 134.0
+          areaM2: 260.7
+          height: 4.804264068603516
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - polygon-overlap 1.00 of footprint
+          centroid:
+          - -77.6692728
+          - 35.4518888
+      review: null
+  e6cfc655-e01f-49b4-90d0-e1bbbf9be3d9:
+    gersId: e6cfc655-e01f-49b4-90d0-e1bbbf9be3d9
+    nrhpRefs:
+    - '02000131'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.6, verdict HELD); ships with quality noted, iteration continues; score 32.7 <34,
+      nearest 7.3m, road match not in candidate evidence
+    heldRefs:
+    - '02000131'
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture:
+    - gersId: e6cfc655-e01f-49b4-90d0-e1bbbf9be3d9
+      version: 4
+    footprintProblem: wrong-shape
+    modelFile: 02000131/candidate.gltf
+    modelPath: models/north-carolina/greene/02000131/candidate.gltf
+    bytes: 67198
+    sha256: ba5ccba3798c6b3e85292ce664c50f27c4cdc9538eb418424f8cb845182d6a49
+    web:
+    - ref: '02000131'
+      name: Coward, Edward R. and Sallie Ann, House
+      city: Ormondsville
+      county: Greene
+      address: NC 1405, 0.2 mi. E of jct. with NC 1400
+      lon: -77.54666235
+      lat: 35.44998233
+      gers: e6cfc655-e01f-49b4-90d0-e1bbbf9be3d9
+      eave: 6.9
+      total: 8.7
+    anchor:
+      lon: -77.54666235
+      lat: 35.44998233
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000084d38217fd6253c0a08a1bb798b94140bb09be69fa6253c0c4f06cea97b941407aec1d24fa6253c0feba2e579ab94140fb4800edfd6253c093ea96789bb9414060f76750fe6253c00ce5e90198b9414073c4b535fd6253c0534f30ad97b9414084d38217fd6253c0a08a1bb798b94140
+      bbox:
+      - -77.5467721
+      - 35.4499413
+      - -77.5465174
+      - 35.4500571
+    metadata:
+      nrhp:
+        ref: '02000131'
+        name: Coward, Edward R. and Sallie Ann, House
+        resourceType: building
+        address: NC 1405, 0.2 mi. E of jct. with NC 1400
+        city: Ormondsville
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2002-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.54658446899998
+        - 35.44988924200004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/02000131.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/02000131.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/02000131
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; score 32.7 <34, nearest 7.3m, road match not in candidate evidence
+        chosen:
+          gers: e6cfc655-e01f-49b4-90d0-e1bbbf9be3d9
+          version: 4
+          score: 32.7
+          distM: 7.3
+          areaM2: 200.6
+          height: 4.643657684326172
+          name: null
+          sources: &id001
+          - Microsoft ML Buildings
+          evidence: &id002
+          - dist 7.3m
+          centroid: &id003
+          - -77.5466516
+          - 35.4499983
+        topCandidates:
+        - gers: e6cfc655-e01f-49b4-90d0-e1bbbf9be3d9
+          version: 4
+          score: 32.7
+          distM: 7.3
+          areaM2: 200.6
+          height: 4.643657684326172
+          name: null
+          sources: *id001
+          evidence: *id002
+          centroid: *id003
+        - gers: 1467f9d1-2299-4ba3-a492-907919eb0651
+          version: 4
+          score: 16.5
+          distM: 23.5
+          areaM2: 56.8
+          height: 4.890625
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 23.5m
+          centroid:
+          - -77.5463323
+          - 35.4500515
+        - gers: 362ac39b-ce0e-4527-af9c-cf927324e070
+          version: 4
+          score: 0.0
+          distM: 67.3
+          areaM2: 47.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.547096
+          - 35.4493948
+      review:
+        sculptorAgent: 766e66f3-59ae-4e73-8970-e506c9c48755 S3
+        judgeAgent: d681e7be-0eb7-4cf6-890e-73dad5124ae6 J3 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 3.0
+        - 2.0
+        mean: 2.6
+        verdict: HELD
+        largestDiscrepancy: Model frame ANG 10 is ~20 degrees off the footprint axes (edges at 170/80 degrees; polygon about
+          21.4x11.9 m in that frame vs modelled 15.6 m main block plus ell), and identity is only score 32.7 nearest-neighbour.
+        judgeRounds: 1
+  unmatched-03000853:
+    gersId: null
+    nrhpRefs:
+    - 03000853
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest candidate 114.3m score 0; NRHP point ~1km east of published coordinates (35.449258,-77.683569), candidates
+      are unrelated houses
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 03000853
+      name: Snow Hill Colored High School
+      city: Snow Hill
+      county: Greene
+      address: 602A W. Harper St.
+      lon: -77.67259522399996
+      lat: 35.449596203000056
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 03000853
+        name: Snow Hill Colored High School
+        resourceType: building
+        address: 602A W. Harper St.
+        city: Snow Hill
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2003-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.67259522399996
+        - 35.449596203000056
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03000853.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/03000853.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/03000853
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier B
+        chosen: null
+        topCandidates:
+        - gers: e0a457b2-c32b-4f55-bd23-d4b4bfa23c88
+          version: 4
+          score: 0.0
+          distM: 197.1
+          areaM2: 63.3
+          height: 4.199813365936279
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6711596
+          - 35.4482158
+        - gers: 8ec59c00-5622-4fa6-a2ee-2389a0e7fb1f
+          version: 4
+          score: 0.0
+          distM: 114.3
+          areaM2: 195.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6737653
+          - 35.4490293
+      review: null
+  unmatched-05000349:
+    gersId: null
+    nrhpRefs:
+    - 05000349
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest candidate 71.9m score 0 (337.9m2), no name/address convergence; >25m rule, not defensible
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 05000349
+      name: Best, Benjamin W., House
+      city: Jason
+      county: Greene
+      address: 2193 Mewborn Church Rd.
+      lon: -77.76162975699998
+      lat: 35.41180666400004
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 05000349
+        name: Best, Benjamin W., House
+        resourceType: building
+        address: 2193 Mewborn Church Rd.
+        city: Jason
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2006-02-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.76162975699998
+        - 35.41180666400004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000349.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000349.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000349
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates:
+        - gers: 7cc98cd4-e252-4fc2-ab9a-2bde7dc819d1
+          version: 4
+          score: 0.0
+          distM: 119.8
+          areaM2: 108.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.7608754
+          - 35.4108465
+        - gers: 5d08b212-f101-4023-b6a1-9ad4882d4a81
+          version: 4
+          score: 0.0
+          distM: 71.9
+          areaM2: 337.9
+          height: 5.068874835968018
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.7614969
+          - 35.4110861
+        - gers: 17bfe95d-3a6f-4969-be8c-7ca14cb279d0
+          version: 4
+          score: 0.0
+          distM: 84.1
+          areaM2: 52.0
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.761174
+          - 35.4111
+        - gers: 1c3a111f-4dda-4af7-9dfb-38d9fd83ab40
+          version: 4
+          score: 0.0
+          distM: 130.1
+          areaM2: 89.7
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.760336
+          - 35.4111845
+        - gers: 136809d0-66b4-4eac-b5e8-c0a73591a14c
+          version: 4
+          score: 0.0
+          distM: 119.9
+          areaM2: 157.5
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.760344
+          - 35.411353
+      review: null
+  bd706b25-465c-4fce-babb-2b7839088f31:
+    gersId: bd706b25-465c-4fce-babb-2b7839088f31
+    nrhpRefs:
+    - '05000377'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; score 19.2,
+      nearest 20.8m; long narrow school footprint, road match not in candidate evidence
+    heldRefs:
+    - '05000377'
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture:
+    - gersId: bd706b25-465c-4fce-babb-2b7839088f31
+      version: 4
+    footprintProblem: unsure-match
+    modelFile: 05000377/candidate.gltf
+    modelPath: models/north-carolina/greene/05000377/candidate.gltf
+    bytes: 91070
+    sha256: 55594861a28c80b7b55d1c2742d79479eee8cced32f55932c224bbc6e2bd46f3
+    web:
+    - ref: '05000377'
+      name: Zachariah School
+      city: Wooten's Crossroads
+      county: Greene
+      address: NC 1239, 0.6 mi. S o NC 1244
+      lon: -77.69752853
+      lat: 35.52481733
+      gers: bd706b25-465c-4fce-babb-2b7839088f31
+      eave: 3.7
+      total: 5.9
+    anchor:
+      lon: -77.69752853
+      lat: 35.52481733
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000700000053808351a46c53c013059f8b2bc34140834cd7b8a36c53c0aec964822bc341406bdcf698a36c53c09fc14b1531c34140ff3971dea46c53c0fff7962831c341406aa8ac01a56c53c0e4c8b9032bc34140a67ede54a46c53c0eacda8f92ac3414053808351a46c53c013059f8b2bc34140
+      bbox:
+      - -77.6975712
+      - 35.524749
+      - -77.6974852
+      - 35.5249377
+    metadata:
+      nrhp:
+        ref: '05000377'
+        name: Zachariah School
+        resourceType: building
+        address: NC 1239, 0.6 mi. S o NC 1244
+        city: Wooten's Crossroads
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2005-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.69780024099998
+        - 35.52474899600003
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/05000377.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/05000377.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/05000377
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; score 19.2, nearest 20.8m; long narrow school footprint, road match not in candidate
+          evidence
+        chosen:
+          gers: bd706b25-465c-4fce-babb-2b7839088f31
+          version: 4
+          score: 19.2
+          distM: 20.8
+          areaM2: 140.4
+          height: null
+          name: null
+          sources: &id004
+          - Microsoft ML Buildings
+          evidence: &id005
+          - dist 20.8m
+          centroid: &id006
+          - -77.697529
+          - 35.5248467
+        topCandidates:
+        - gers: bd706b25-465c-4fce-babb-2b7839088f31
+          version: 4
+          score: 19.2
+          distM: 20.8
+          areaM2: 140.4
+          height: null
+          name: null
+          sources: *id004
+          evidence: *id005
+          centroid: *id006
+        - gers: 79892bbc-62c8-419a-958f-e03ea89de3ea
+          version: 4
+          score: 0.0
+          distM: 48.5
+          areaM2: 207.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.697401
+          - 35.5251625
+      review:
+        sculptorAgent: 766e66f3-59ae-4e73-8970-e506c9c48755 S3
+        judgeAgent: d681e7be-0eb7-4cf6-890e-73dad5124ae6 J3 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 2.0
+        - 3.0
+        - 3.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: 'Identity and detail are both thin: score 19.2 nearest footprint at 20.8 m with identity held,
+          while window banks, centre entry, roof form, canopy and chimney are all inferred from Rosenwald type rather than
+          documented for this school.'
+        judgeRounds: 1
+  unmatched-09000658:
+    gersId: null
+    nrhpRefs:
+    - 09000658
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: 09000658
+      name: Snow Hill Historic District (Boundary Increase)
+      city: Snow Hill
+      county: Greene
+      address: W. Harper St. between W. 6th St. and W. 4th St.
+      lon: -77.6764940895621
+      lat: 35.45329268616312
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: 09000658
+        name: Snow Hill Historic District (Boundary Increase)
+        resourceType: district
+        address: W. Harper St. between W. 6th St. and W. 4th St.
+        city: Snow Hill
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2009-08-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 19
+        point:
+        - -77.6764940895621
+        - 35.45329268616312
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/09000658.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/09000658.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/09000658
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-14000703:
+    gersId: null
+    nrhpRefs:
+    - '14000703'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidates; extant per digitized 2014 NPS nomination text, Overture footprint missing in candidate set
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '14000703'
+      name: Hardee House
+      city: Ormondsville
+      county: Greene
+      address: 515 L.A. Moye Rd.
+      lon: -77.52528028299997
+      lat: 35.48580362700005
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '14000703'
+        name: Hardee House
+        resourceType: building
+        address: 515 L.A. Moye Rd.
+        city: Ormondsville
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 2014-09-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.52528028299997
+        - 35.48580362700005
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/14000703.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/14000703.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/14000703
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier A
+        chosen: null
+        topCandidates: []
+      review: null
+  45cd28c4-f263-48af-bbf3-8a2f90866f47:
+    gersId: 45cd28c4-f263-48af-bbf3-8a2f90866f47
+    nrhpRefs:
+    - '79001712'
+    status: held
+    publishable: false
+    held: true
+    heldReason: below judge pass bar (mean 2.8, verdict HELD); ships with quality noted, iteration continues; named match
+      but footprint 2342.9m2 merges later justice-center mass; historic 95x45ft block modelled in west portion, footprint
+      too-big
+    heldRefs:
+    - '79001712'
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture:
+    - gersId: 45cd28c4-f263-48af-bbf3-8a2f90866f47
+      version: 2
+    footprintProblem: too-big
+    modelFile: 79001712/candidate.gltf
+    modelPath: models/north-carolina/greene/79001712/candidate.gltf
+    bytes: 196772
+    sha256: 2fefb6ed708fc5425796d4a0323d4fb93bbeaac8fe9c01ccbb844310057f4d29
+    web:
+    - ref: '79001712'
+      name: Greene County Courthouse
+      city: Snow Hill
+      county: Greene
+      address: Greene and 2nd Sts.
+      lon: -77.66988338
+      lat: 35.45543298
+      gers: 45cd28c4-f263-48af-bbf3-8a2f90866f47
+      eave: 8.6
+      total: 11.2
+    anchor:
+      lon: -77.66988338
+      lat: 35.45543298
+      method: footprint-ring-vertex-mean (sculpt origin)
+      verified: false
+      footprintSource: overture 2026-12-16.0
+      footprintWkbHex: 0103000000010000000d000000f0805770e46a53c0ab8f2c0549ba414008f13790e46a53c0888b378d48ba414001b22149da6a53c008b18e3e41ba41409d68b2dad76a53c0a428e1534aba41404aaf720dd86a53c02c34c63d4cba4140f4531c07de6a53c02a6ad55350ba414052b5dd04df6a53c0de76a1b94eba4140cf2f4ad0df6a53c062331bbf4bba4140d548a69ee06a53c08c6a11514cba4140467a51bbdf6a53c01342aca34fba414050a6d1e4e26a53c053e34ae251ba414067c8c221e56a53c0e0d0008349ba4140f0805770e46a53c0ab8f2c0549ba4140
+      bbox:
+      - -77.6702351
+      - 35.4551161
+      - -77.6694247
+      - 35.4556239
+    metadata:
+      nrhp:
+        ref: '79001712'
+        name: Greene County Courthouse
+        resourceType: building
+        address: Greene and 2nd Sts.
+        city: Snow Hill
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 1979-05-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.66997746499999
+        - 35.45571139500004
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79001712.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79001712.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79001712
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: see README match decision; named match but footprint 2342.9m2 merges later justice-center mass; historic
+          95x45ft block modelled in west portion, footprint too-big
+        chosen:
+          gers: 45cd28c4-f263-48af-bbf3-8a2f90866f47
+          version: 2
+          score: 66.7
+          distM: 13.3
+          areaM2: 2342.9
+          height: 3.212021589279175
+          name: Greene County Courthouse
+          sources: &id007
+          - OpenStreetMap
+          - Microsoft ML Buildings
+          evidence: &id008
+          - dist 13.3m
+          - name-sim 1.00 'Greene County Courthouse'
+          - house-number in building name
+          centroid: &id009
+          - -77.6698111
+          - 35.4553787
+        topCandidates:
+        - gers: 45cd28c4-f263-48af-bbf3-8a2f90866f47
+          version: 2
+          score: 66.7
+          distM: 13.3
+          areaM2: 2342.9
+          height: 3.212021589279175
+          name: Greene County Courthouse
+          sources: *id007
+          evidence: *id008
+          centroid: *id009
+        - gers: bfe25e91-3ee4-46bd-920a-837363628d88
+          version: 4
+          score: 19.1
+          distM: 20.9
+          areaM2: 239.2
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence:
+          - dist 20.9m
+          centroid:
+          - -77.670236
+          - 35.4558813
+        - gers: 6e56331e-d10b-410e-88e4-2e757dddea10
+          version: 4
+          score: 13.9
+          distM: 26.1
+          areaM2: 471.4
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6694959
+          - 35.4556373
+        - gers: 5dec30ba-7485-48f3-81a5-0b6810c556a0
+          version: 4
+          score: 0.0
+          distM: 194.1
+          areaM2: 238.1
+          height: 6.091879844665527
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6710835
+          - 35.4541535
+        - gers: 20086189-49b8-4942-a4ec-2d5fa5f2648b
+          version: 4
+          score: 0.0
+          distM: 177.3
+          areaM2: 80.9
+          height: 4.74799108505249
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6707573
+          - 35.4541888
+      review:
+        sculptorAgent: 766e66f3-59ae-4e73-8970-e506c9c48755 S3
+        judgeAgent: d681e7be-0eb7-4cf6-890e-73dad5124ae6 J3 independent (did not sculpt)
+        fixAgent: null
+        rejudgeAgent: null
+        independent: true
+        scores:
+        - 3.0
+        - 3.0
+        - 3.0
+        - 4.0
+        - 1.0
+        mean: 2.8
+        verdict: HELD
+        largestDiscrepancy: Merged footprint is 2,342.9 m2, about six times the documented 95x45 ft historic plan, merging
+          the courthouse with later justice-center mass; the historic block is placed in its west portion at ANG 90, ~24 degrees
+          off the footprint's 66-degree axis, with placement unverified.
+        judgeRounds: 1
+  unmatched-79003337:
+    gersId: null
+    nrhpRefs:
+    - '79003337'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: nearest candidate 47.0m score 0 (161.7m2), no name convergence; >25m rule, not defensible
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '79003337'
+      name: St. Barnabas Episcopal Church
+      city: Snow Hill
+      county: Greene
+      address: SE 4th St. and St. Barnabas Rd.
+      lon: -77.67053363599996
+      lat: 35.451543765000054
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '79003337'
+        name: St. Barnabas Episcopal Church
+        resourceType: building
+        address: SE 4th St. and St. Barnabas Rd.
+        city: Snow Hill
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 1979-10-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 1
+        point:
+        - -77.67053363599996
+        - 35.451543765000054
+        hasPolygon: false
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/79003337.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/79003337.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/79003337
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier C
+        chosen: null
+        topCandidates:
+        - gers: d63e9dc2-c18c-47bf-9ea2-a7061bdb5c04
+          version: 4
+          score: 0.0
+          distM: 149.9
+          areaM2: 303.7
+          height: 4.134708881378174
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.66959
+          - 35.4503065
+        - gers: b939f379-524d-4d67-9b71-84c7eab2a766
+          version: 4
+          score: 0.0
+          distM: 74.0
+          areaM2: 93.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.66968
+          - 35.4517611
+        - gers: 9e4d36e7-232f-4bf9-a86a-eceab4e2e97e
+          version: 4
+          score: 0.0
+          distM: 124.9
+          areaM2: 356.9
+          height: 4.75687313079834
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6690464
+          - 35.451774
+        - gers: 7926839f-646b-4945-b21f-fcca005495f4
+          version: 4
+          score: 0.0
+          distM: 109.5
+          areaM2: 260.7
+          height: 4.804264068603516
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.6692728
+          - 35.4518888
+        - gers: 1d46cb81-c5d9-47f3-a5fc-e9658108bfbc
+          version: 4
+          score: 0.0
+          distM: 89.9
+          areaM2: 79.9
+          height: null
+          name: null
+          sources:
+          - Microsoft ML Buildings
+          evidence: []
+          centroid:
+          - -77.669575
+          - 35.4519126
+      review: null
+  unmatched-87002013:
+    gersId: null
+    nrhpRefs:
+    - '87002013'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: 'district: census entry only, no single defensible building footprint forced; contributing buildings not individually
+      matched this run'
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '87002013'
+      name: Carr, Titus W., House
+      city: Walstonburg
+      county: Greene
+      address: SR 1244
+      lon: -77.6792268477878
+      lat: 35.537381028037466
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '87002013'
+        name: Carr, Titus W., House
+        resourceType: district
+        address: SR 1244
+        city: Walstonburg
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 1987-11-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 6
+        point:
+        - -77.6792268477878
+        - 35.537381028037466
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/87002013.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/87002013.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/87002013
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier district
+        chosen: null
+        topCandidates: []
+      review: null
+  unmatched-92000148:
+    gersId: null
+    nrhpRefs:
+    - '92000148'
+    status: unmatched
+    publishable: false
+    held: false
+    heldReason: no candidates; extant c.1850 house, Overture footprint missing in candidate set
+    heldRefs: []
+    county: Greene
+    countySlug: greene
+    alsoInCounties: []
+    overture: null
+    footprintProblem: null
+    modelFile: null
+    modelPath: null
+    bytes: null
+    sha256: null
+    web:
+    - ref: '92000148'
+      name: Speight--Bynum House
+      city: Walstonsburg
+      county: Greene
+      address: NC 1231 W side, 0.4 mi. N of jct. with NC 1232
+      lon: -77.764304319976
+      lat: 35.584976821862064
+      gers: null
+      eave: null
+      total: null
+    anchor: null
+    metadata:
+      nrhp:
+        ref: '92000148'
+        name: Speight--Bynum House
+        resourceType: building
+        address: NC 1231 W side, 0.4 mi. N of jct. with NC 1232
+        city: Walstonsburg
+        county: Greene
+        state: NORTH CAROLINA
+        certDate: 1992-03-
+        status: Listed
+        extant: Unknown
+        contributingBuildings: 2
+        point:
+        - -77.764304319976
+        - 35.584976821862064
+        hasPolygon: true
+      materials:
+        text: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/92000148.pdf
+        photos: https://npgallery.nps.gov/pdfhost/docs/NRHP/Photos/92000148.pdf
+        asset: https://npgallery.nps.gov/AssetDetail/NRIS/92000148
+      match:
+        overtureRelease: 2026-12-16.0
+        identity: unmatched tier A
+        chosen: null
+        topCandidates: []
+      review: null
